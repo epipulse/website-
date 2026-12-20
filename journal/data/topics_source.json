@@ -1,0 +1,54 @@
+{
+  "_note": "Topic networks. Each topic sits in a MeSH-based tree and is seeded with real works (matched on OpenAlex by title or DOI). scripts/build_journal_network.py adds real citation links between them, the works that cite the policy documents, and publication trends, and writes topics.json.",
+  "tree": [
+    {"id": "ncd", "label": "Noncommunicable Diseases", "mesh": "Noncommunicable Diseases", "parent": null},
+    {"id": "dm", "label": "Diabetes Mellitus", "mesh": "Diabetes Mellitus", "parent": "ncd"},
+    {"id": "t2dm", "label": "Diabetes Mellitus, Type 2", "mesh": "Diabetes Mellitus, Type 2", "parent": "dm"},
+    {"id": "t2dm-tx", "label": "Type 2 diabetes: drug treatment", "mesh": "Hypoglycemic Agents", "parent": "t2dm", "topic": "t2dm-first-line"},
+    {"id": "htn", "label": "Hypertension", "mesh": "Hypertension", "parent": "ncd", "thread": "htn-control"},
+    {"id": "resp", "label": "Occupational lung disease", "mesh": "Silicosis", "parent": "ncd", "thread": "silicosis"}
+  ],
+  "topics": [
+    {
+      "id": "t2dm-first-line",
+      "title": "First-line drug treatment of type 2 diabetes",
+      "question": "How did the evidence move guidelines from 'metformin first for everyone' to 'choose the first drug by cardiorenal risk'?",
+      "change": {
+        "title": "Metformin is no longer the automatic first step",
+        "summary": "From 2018–19, ADA/EASD consensus reports recommended SGLT2 inhibitors or GLP-1 receptor agonists with proven benefit for people with atherosclerotic cardiovascular disease, heart failure or chronic kidney disease, independent of HbA1c and of metformin use. The ADA Standards of Care 2026 go further, preferring a GLP-1 receptor agonist in advanced CKD and in MASH. Metformin remains a core, low-cost option for many people without these conditions.",
+        "india_note": "In India, the expiry of the empagliflozin patent in March 2025 led to generics priced 80–90% below the original brand, making cardiorenal-first treatment far more affordable in public programmes.",
+        "sources": [
+          {"label": "ADA. Standards of Care in Diabetes—2026, Section 9", "url": "https://doi.org/10.2337/dc26-S009"},
+          {"label": "Summary of Revisions: Standards of Care in Diabetes—2026", "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S6/163930/Summary-of-Revisions-Standards-of-Care-in-Diabetes"},
+          {"label": "Business Today: diabetes drug price war after empagliflozin patent expiry (March 2025)", "url": "https://www.businesstoday.in/industry/pharma/story/diabetes-drug-price-war-heats-up-making-treatment-more-affordable-467858-2025-03-13"}
+        ]
+      },
+      "mesh": ["Diabetes Mellitus, Type 2", "Hypoglycemic Agents", "Metformin", "Sodium-Glucose Transporter 2 Inhibitors", "Glucagon-Like Peptide-1 Receptor Agonists"],
+      "trend_queries": [
+        {"label": "Metformin as first-line therapy", "search": "metformin first-line type 2 diabetes"},
+        {"label": "SGLT2 inhibitors / GLP-1 RA with cardiorenal outcomes", "search": "type 2 diabetes cardiovascular outcomes SGLT2 inhibitor OR GLP-1 receptor agonist"}
+      ],
+      "seeds": [
+        {"role": "landmark", "title": "Effect of intensive blood-glucose control with metformin on complications in overweight patients with type 2 diabetes (UKPDS 34)", "label": "UKPDS 34"},
+        {"role": "trial", "title": "Empagliflozin, Cardiovascular Outcomes, and Mortality in Type 2 Diabetes", "label": "EMPA-REG OUTCOME"},
+        {"role": "trial", "title": "Liraglutide and Cardiovascular Outcomes in Type 2 Diabetes", "label": "LEADER"},
+        {"role": "trial", "title": "Semaglutide and Cardiovascular Outcomes in Patients with Type 2 Diabetes", "label": "SUSTAIN-6"},
+        {"role": "trial", "title": "Canagliflozin and Cardiovascular and Renal Events in Type 2 Diabetes", "label": "CANVAS"},
+        {"role": "trial", "title": "Dapagliflozin and Cardiovascular Outcomes in Type 2 Diabetes", "label": "DECLARE-TIMI 58"},
+        {"role": "trial", "title": "Canagliflozin and Renal Outcomes in Type 2 Diabetes and Nephropathy", "label": "CREDENCE"},
+        {"role": "trial", "title": "Dulaglutide and cardiovascular outcomes in type 2 diabetes (REWIND): a double-blind, randomised placebo-controlled trial", "label": "REWIND"},
+        {"role": "trial", "title": "Dapagliflozin in Patients with Chronic Kidney Disease", "label": "DAPA-CKD"},
+        {"role": "trial", "title": "Tirzepatide versus Semaglutide Once Weekly in Patients with Type 2 Diabetes", "label": "SURPASS-2"},
+        {"role": "trial", "title": "Effects of Semaglutide on Chronic Kidney Disease in Patients with Type 2 Diabetes", "label": "FLOW"},
+        {"role": "synthesis", "title": "SGLT2 inhibitors for primary and secondary prevention of cardiovascular and renal outcomes in type 2 diabetes: a systematic review and meta-analysis of cardiovascular outcome trials", "label": "Zelniker 2019 meta-analysis"},
+        {"role": "synthesis", "title": "Cardiovascular, mortality, and kidney outcomes with GLP-1 receptor agonists in patients with type 2 diabetes: a systematic review and meta-analysis of randomised trials", "label": "Sattar 2021 meta-analysis"},
+        {"role": "synthesis", "title": "Sodium-glucose cotransporter protein-2 (SGLT-2) inhibitors and glucagon-like peptide-1 (GLP-1) receptor agonists for type 2 diabetes: systematic review and network meta-analysis of randomised controlled trials", "label": "Palmer 2021 network meta-analysis"},
+        {"role": "policy", "title": "Management of Hyperglycemia in Type 2 Diabetes, 2018. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)", "label": "ADA/EASD consensus 2018"},
+        {"role": "policy", "title": "2019 Update to: Management of Hyperglycemia in Type 2 Diabetes, 2018. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)", "label": "ADA/EASD 2019 update"},
+        {"role": "policy", "title": "Management of Hyperglycemia in Type 2 Diabetes, 2022. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)", "label": "ADA/EASD consensus 2022", "citing_from": true},
+        {"role": "policy", "title": "2023 ESC Guidelines for the management of cardiovascular disease in patients with diabetes", "label": "ESC 2023 guideline"},
+        {"role": "policy", "doi": "10.2337/dc26-S009", "title": "9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2026", "label": "ADA Standards of Care 2026"}
+      ]
+    }
+  ]
+}

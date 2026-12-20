@@ -4,6 +4,7 @@ project:
   resources:
     - data/news.json
     - journal/data/network.json
+    - journal/data/topics.json
     - journal/gjph.js
     - journal/gjph.css
 
@@ -65,6 +66,8 @@ website:
             text: GJPH Home
           - href: journal/network.qmd
             text: Evidence Network
+          - href: journal/topics.qmd
+            text: Topic Explorer
           - href: journal/submit.qmd
             text: Submit an Article
       - href: public_health_news.qmd

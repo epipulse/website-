@@ -24,6 +24,8 @@ DATA = ROOT / "journal" / "data"
 SOURCE = DATA / "articles_source.json"
 CACHE = DATA / "lookup_cache.json"
 OUTPUTS = [DATA / "network.json", ROOT / "docs" / "journal" / "data" / "network.json"]
+TOPIC_SOURCE = DATA / "topics_source.json"
+TOPIC_OUTPUTS = [DATA / "topics.json", ROOT / "docs" / "journal" / "data" / "topics.json"]
 UA = "EpiPulse-GJPH-network/0.1 (mailto:research@epipulse.org)"
 MATCH_THRESHOLD = 0.88
 MAX_CITING = 25
@@ -120,6 +122,107 @@ def resolve_mesh(term):
             "branches": [{"code": b, "name": branch_name(b)} for b in branches]}
 
 
+def openalex_count(filter_or_search):
+    try:
+        return get_json(f"https://api.openalex.org/works?{filter_or_search}&per_page=1&select=id")["meta"]["count"]
+    except Exception:
+        return None
+
+
+def build_topics(articles):
+    """Topic networks: seed works + real citation links + citing works + trends."""
+    if not TOPIC_SOURCE.exists():
+        return
+    src = json.loads(TOPIC_SOURCE.read_text(encoding="utf-8"))
+    tree = []
+    for node in src["tree"]:
+        m = resolve_mesh(node["mesh"])
+        node = {**node, "mesh_id": m["id"], "mesh_term": m["term"]}
+        if m["id"]:
+            node["openalex_count"] = openalex_count(f"filter=mesh.descriptor_ui:{m['id']}")
+        tree.append(node)
+
+    topics = []
+    for t in src["topics"]:
+        works, links, unmatched = {}, [], []
+        for seed in t["seeds"]:
+            rec = None
+            try:
+                rec = find_reference(seed)
+            except Exception:
+                rec = None
+            if rec is None:
+                unmatched.append(seed["label"])
+                rec = {"id": "unresolved:" + seed["label"], "title": seed["title"], "doi": ("https://doi.org/" + seed["doi"]) if seed.get("doi") else None,
+                       "year": int(re.search(r"20\d\d", seed["title"]).group()) if re.search(r"20\d\d", seed["title"]) else None,
+                       "venue": None, "first_author": "", "cited_by_count": 0}
+            rec.update(role=seed["role"], label=seed["label"])
+            if not rec["id"].startswith("unresolved"):
+                try:
+                    full = get_json(f"https://api.openalex.org/works/{rec['id']}?select=id,referenced_works")
+                    rec["refs"] = [r.rsplit("/", 1)[-1] for r in full.get("referenced_works", [])]
+                except Exception:
+                    rec["refs"] = []
+            else:
+                rec["refs"] = []
+            if seed.get("citing_from"):
+                rec["citing_from"] = True
+            works[rec["id"]] = rec
+
+        # Real citation links among the seeds
+        for a in works.values():
+            for b in a["refs"]:
+                if b in works:
+                    links.append({"source": a["id"], "target": b, "kind": "cites"})
+
+        # Work published after (and citing) the key policy document
+        for anchor in [w for w in works.values() if w.get("citing_from") and not w["id"].startswith("unresolved")]:
+            for extra, tag in (("", "after"), (",title_and_abstract.search:india", "after-india")):
+                url = (f"https://api.openalex.org/works?filter=cites:{anchor['id']}{extra}"
+                       f"&sort=cited_by_count:desc&per_page=8&select={SELECT}")
+                try:
+                    for c in get_json(url)["results"]:
+                        rec = short_work(c)
+                        if rec["id"] in works:
+                            continue
+                        rec.update(role="after", label=(rec["title"] or "")[:60], india=(tag == "after-india"))
+                        works[rec["id"]] = rec
+                        links.append({"source": rec["id"], "target": anchor["id"], "kind": "cites"})
+                except Exception as exc:
+                    print("  citing lookup failed:", exc)
+            anchor["cited_by_total"] = anchor.get("cited_by_count")
+
+        # GJPH articles on this topic
+        topic_terms = set(t["mesh"])
+        gj = [a for a in articles if a["thread"] == t["id"] or topic_terms & set(a.get("mesh", []))]
+        for a in gj:
+            for rid in a.get("ref_ids", []):
+                if rid in works:
+                    links.append({"source": a["id"], "target": rid, "kind": "gjph-cites"})
+            for other in a.get("cites_internal", []):
+                if any(x["id"] == other for x in gj):
+                    links.append({"source": a["id"], "target": other, "kind": "gjph-cites"})
+
+        trends = []
+        for q in t.get("trend_queries", []):
+            try:
+                g = get_json(f"https://api.openalex.org/works?search={urllib.parse.quote(q['search'])}&group_by=publication_year")["group_by"]
+                series = sorted(((int(x["key"]), x["count"]) for x in g if x["key"].isdigit() and 2005 <= int(x["key"]) <= 2026))
+                trends.append({"label": q["label"], "series": series})
+            except Exception as exc:
+                print("  trend failed:", exc)
+
+        topics.append({**{k: v for k, v in t.items() if k != "seeds"},
+                       "works": list(works.values()), "links": links,
+                       "gjph": [a["id"] for a in gj], "trends": trends, "unmatched": unmatched})
+        print(f"topic {t['id']}: {len(works)} works, {len(links)} links, {len(gj)} GJPH articles; unmatched: {unmatched or 'none'}")
+
+    out = {"tree": tree, "topics": topics}
+    for o in TOPIC_OUTPUTS:
+        o.parent.mkdir(parents=True, exist_ok=True)
+        o.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def main():
     src = json.loads(SOURCE.read_text(encoding="utf-8"))
     refs, mesh, links, unmatched, externals = {}, {}, [], [], {}
@@ -176,6 +279,7 @@ def main():
     for out in OUTPUTS:
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    build_topics(src["articles"])
     CACHE.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
     print(f"{len(src['articles'])} articles, {len(refs)} references, {len(mesh)} MeSH terms, {len(links)} links")
     if unmatched:

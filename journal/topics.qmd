@@ -1,0 +1,284 @@
+---
+title: "GJPH Topic Explorer"
+description: "Follow a broad topic (for example NCD → diabetes → type 2 diabetes treatment) down to a practice change, and see the world evidence and the GJPH articles that led to it or were built on it."
+toc: false
+page-layout: full
+---
+
+```{=html}
+<link rel="stylesheet" href="gjph.css">
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="gjph.js"></script>
+<style>
+.tp-tree { display:flex; flex-wrap:wrap; gap:.4rem; align-items:center; margin:1rem 0; font-size:.9rem; }
+.tp-tree button { border:1px solid var(--gj-line); background:#fff; border-radius:999px; padding:.3rem .8rem; cursor:pointer; font:inherit; }
+.tp-tree button.on { background:var(--gj-ink); color:#fff; border-color:var(--gj-ink); }
+.tp-tree button.has { border-color:var(--gj-gold); box-shadow:0 0 0 2px #f6e3a6 inset; }
+.tp-tree .sep { color:var(--gj-muted); }
+.tp-sub { display:flex; flex-wrap:wrap; gap:.4rem; margin:-.4rem 0 1rem; font-size:.85rem; }
+.tp-change { background:linear-gradient(135deg,#fff7dc,#fff); border:2px solid var(--gj-gold); border-radius:1rem; padding:1rem 1.3rem; margin:1rem 0; }
+.tp-change h3 { margin:.1rem 0 .4rem; }
+.tp-change .k { font-size:.75rem; text-transform:uppercase; letter-spacing:.06em; color:#7a5600; font-weight:800; }
+.tp-change .src { font-size:.8rem; color:var(--gj-muted); margin-top:.5rem; }
+.tp-svg { width:100%; height:auto; background:#fff; border:1px solid var(--gj-line); border-radius:1rem; }
+.tp-svg text { font-family:inherit; }
+.tp-lists { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:1rem; margin:1rem 0; }
+.tp-lists ol { padding-left:1.2rem; font-size:.86rem; }
+.tp-lists li { margin:.3rem 0; }
+.tp-trend { background:#fff; border:1px solid var(--gj-line); border-radius:1rem; padding:.8rem; }
+.tp-empty { background:var(--gj-card); border:1px dashed var(--gj-line); border-radius:1rem; padding:1.2rem; }
+@media (max-width: 900px) { .gj-net-wrap { grid-template-columns:1fr; } }
+</style>
+```
+
+# Topic Explorer
+
+[← Journal home](index.qmd) · [Evidence Network](network.qmd)
+
+Start from a **broad topic** and narrow it down. When a topic has seen a **practice or policy change**, the explorer lays out on a timeline the world evidence that led to it, the guidelines that adopted it, and the work published after it. GJPH articles on the same question are added, so you can see whether this journal has contributed. Everything is linked by real citations (from OpenAlex). Click any point to light up the chain of evidence behind it and the work it led to.
+
+```{=html}
+<div class="gj-demo"><b>Prototype:</b> the worked example is <i>type 2 diabetes drug treatment</i>. World papers, citation links and counts are real (OpenAlex, NLM MeSH). GJPH articles marked DEMO are demonstration entries.</div>
+
+<div class="tp-tree" id="tp-tree"></div>
+<div class="tp-sub" id="tp-sub"></div>
+<div id="tp-body"></div>
+
+<script>
+(async function () {
+  const {el} = GJ;
+  const [net, tp] = await Promise.all([GJ.load(), fetch('data/topics.json', {cache: 'no-cache'}).then(r => r.json())]);
+  const tree = tp.tree, byId = Object.fromEntries(tree.map(n => [n.id, n]));
+  const kids = id => tree.filter(n => n.parent === id);
+  const LANES = [
+    {id: 'landmark', label: 'Landmark trials', color: '#64748b'},
+    {id: 'trial', label: 'Outcome trials', color: '#0e7490'},
+    {id: 'synthesis', label: 'Meta-analyses', color: '#7c3aed'},
+    {id: 'policy', label: 'Guidelines & policy', color: '#b45309'},
+    {id: 'after', label: 'Published after the change', color: '#475569'},
+    {id: 'gjph', label: 'GJPH articles', color: '#c2410c'}
+  ];
+  const laneOf = Object.fromEntries(LANES.map((l, i) => [l.id, i]));
+
+  const params = new URLSearchParams(location.search);
+  let current = params.get('node') && byId[params.get('node')] ? params.get('node') : 't2dm-tx';
+
+  function pathTo(id) { const p = []; while (id) { p.unshift(byId[id]); id = byId[id].parent; } return p; }
+  function threadCount(node) {
+    // GJPH articles in this subtree: by thread or by MeSH overlap with the subtree terms
+    const ids = new Set([node.id]); let grew = true;
+    while (grew) { grew = false; for (const n of tree) if (n.parent && ids.has(n.parent) && !ids.has(n.id)) { ids.add(n.id); grew = true; } }
+    const nodes = tree.filter(n => ids.has(n.id));
+    const threads = new Set(nodes.map(n => n.thread || (n.topic)).filter(Boolean));
+    const terms = new Set(nodes.map(n => n.mesh_term));
+    return net.articles.filter(a => threads.has(a.thread) || (a.mesh || []).some(m => terms.has(m)));
+  }
+
+  function renderTree() {
+    const t = document.getElementById('tp-tree'), s = document.getElementById('tp-sub');
+    t.replaceChildren(); s.replaceChildren();
+    pathTo(current).forEach((n, i) => {
+      if (i) t.append(el('span', {class: 'sep'}, '›'));
+      t.append(el('button', {class: (n.id === current ? 'on ' : '') + (n.topic ? 'has' : ''), onclick: () => go(n.id)}, n.label));
+    });
+    const k = kids(current);
+    if (k.length) {
+      s.append(el('span', {style: 'color:var(--gj-muted)'}, 'Narrow down:'));
+      k.forEach(n => s.append(el('span', {class: 'tp-tree'}, el('button', {class: n.topic ? 'has' : '', onclick: () => go(n.id), title: n.topic ? 'Has a practice-change map' : ''}, n.label + (n.topic ? ' ★' : '')))));
+    }
+  }
+
+  function descTopic(id) { for (const k of kids(id)) { if (k.topic) return k; const d = descTopic(k.id); if (d) return d; } return null; }
+  function go(id) { current = id; history.replaceState(null, '', '?node=' + id); render(); }
+
+  function render() {
+    renderTree();
+    const body = document.getElementById('tp-body'); body.replaceChildren();
+    const node = byId[current];
+    const meshLink = node.mesh_id ? el('a', {href: `https://meshb.nlm.nih.gov/record/ui?ui=${node.mesh_id}`, target: '_blank', rel: 'noopener'}, `MeSH: ${node.mesh_term} (${node.mesh_id})`) : null;
+    const topic = node.topic && tp.topics.find(x => x.id === node.topic);
+    if (!topic) {
+      const arts = threadCount(node);
+      body.append(el('div', {class: 'tp-empty'},
+        el('h3', {style: 'margin-top:0'}, node.label), meshLink, el('p', {},
+          `${arts.length} GJPH article${arts.length === 1 ? '' : 's'} sit under this topic. `,
+          node.thread ? el('a', {href: `network.html?thread=${node.thread}`}, 'See them in the evidence network →') : null),
+        el('p', {}, descTopic(current) ? el('span', {}, 'A practice-change map exists further down: ', el('a', {href: '#', onclick: e => { e.preventDefault(); go(descTopic(current).id); }}, descTopic(current).label + ' ★'), '.') :
+          'No practice-change map has been drawn for this topic yet. Editors add one when a guideline or policy changes; authors can start one with a letter or a review.'),
+        el('a', {class: 'gj-btn', href: 'submit.html' + (node.thread ? `?thread=${node.thread}` : '')}, 'Submit on this topic')));
+      if (arts.length) body.append(el('div', {class: 'gj-cards'}, arts.map(a => GJ.card(net, a))));
+      return;
+    }
+    drawTopic(body, topic, meshLink);
+  }
+
+  function drawTopic(body, t, meshLink) {
+    const c = t.change;
+    body.append(el('div', {class: 'tp-change'},
+      el('div', {class: 'k'}, '★ Practice change'),
+      el('h3', {}, c.title), el('p', {style: 'margin:.2rem 0'}, c.summary),
+      c.india_note ? el('p', {style: 'margin:.4rem 0 0'}, el('b', {}, 'India: '), c.india_note) : null,
+      el('div', {class: 'src'}, 'Sources: ', (c.sources || []).flatMap((s, i) => [i ? ' · ' : '', el('a', {href: s.url, target: '_blank', rel: 'noopener'}, s.label)]), meshLink ? [' · ', meshLink] : [])));
+    if (t.question) body.append(el('p', {}, el('b', {}, 'The question for this map: '), t.question));
+
+    // Nodes: world works + GJPH articles
+    const gj = t.gjph.map(id => net.articles.find(a => a.id === id)).filter(Boolean);
+    const nodes = t.works.map(w => ({...w, kind: 'work', lane: laneOf[w.role]}))
+      .concat(gj.map(a => ({id: a.id, kind: 'gjph', lane: laneOf.gjph, year: +a.published.slice(0, 4) + (+a.published.slice(5, 7) - 1) / 12,
+        title: a.title, label: a.title, art: a, cited_by_count: 0})));
+    const nById = Object.fromEntries(nodes.map(n => [n.id, n]));
+    const links = t.links.filter(l => nById[l.source] && nById[l.target]).map(l => ({...l}));
+
+    const wrap = el('div', {class: 'gj-net-wrap'});
+    const svgBox = el('div', {});
+    const panel = el('div', {class: 'gj-panel'}, el('h4', {}, 'How to read this'),
+      el('p', {}, 'Left to right is time; each row is a kind of evidence. Arrows run from a paper to the earlier papers it cites. Bigger circles are cited more worldwide. Gold rings are guidelines and policies.'),
+      el('p', {}, el('b', {}, 'Click a guideline'), ' to see every trial and meta-analysis it rests on. ', el('b', {}, 'Click a trial'), ' to see which guidelines and later papers used it.'));
+    const key = el('div', {class: 'gj-key'}, LANES.map(l => el('span', {}, el('i', {class: 'gj-dot', style: `background:${l.color}`}), l.label)));
+    svgBox.append(key);
+    wrap.append(svgBox, panel); body.append(wrap);
+
+    const W = Math.max(svgBox.clientWidth || 800, 640), H = 680, M = {l: 150, r: 30, t: 20, b: 40};
+    const svg = d3.select(svgBox).append('svg').attr('class', 'tp-svg').attr('viewBox', `0 0 ${W} ${H}`);
+    const years = nodes.map(n => n.year).filter(Boolean);
+    const X0 = 2012.5; // older landmarks sit at the left edge, labelled with their real year
+    const x0 = d3.scaleLinear().domain([X0, 2026.8]).range([M.l + 30, W - M.r]);
+    const x = yr => x0(Math.max(yr, X0));
+    const laneH = (H - M.t - M.b) / LANES.length;
+    const y = i => M.t + laneH * (i + .5);
+    const r = d3.scaleSqrt().domain([0, d3.max(nodes, n => n.cited_by_count) || 1]).range([5, 20]);
+
+    svg.append('defs').append('marker').attr('id', 'tp-arr').attr('viewBox', '0 -4 8 8').attr('refX', 8).attr('markerWidth', 6).attr('markerHeight', 6).attr('orient', 'auto')
+      .append('path').attr('d', 'M0,-4L8,0L0,4').attr('fill', '#94a3b8');
+    LANES.forEach((l, i) => {
+      svg.append('rect').attr('x', 0).attr('y', M.t + laneH * i).attr('width', W).attr('height', laneH).attr('fill', i % 2 ? '#fafaf7' : '#fff');
+      svg.append('text').attr('x', 10).attr('y', y(i) + 4).attr('font-size', 12).attr('font-weight', 700).attr('fill', l.color).text(l.label);
+    });
+    svg.append('g').attr('transform', `translate(0,${H - M.b})`).call(d3.axisBottom(x0).tickFormat(d3.format('d')).ticks(Math.min(14, W / 70)));
+    svg.append('text').attr('x', x0(X0) - 4).attr('y', H - M.b + 28).attr('text-anchor', 'middle').attr('font-size', 10).attr('fill', '#64748b').text('earlier');
+    // Change marker: year of the first ADA/EASD consensus that broke the metformin-first rule
+    const changeYear = t.change_year || 2018.8;
+    svg.append('line').attr('x1', x(changeYear)).attr('x2', x(changeYear)).attr('y1', M.t).attr('y2', H - M.b).attr('stroke', '#e0a100').attr('stroke-width', 2).attr('stroke-dasharray', '6 4');
+    svg.append('text').attr('x', x(changeYear) + 5).attr('y', M.t + 12).attr('font-size', 11).attr('font-weight', 700).attr('fill', '#7a5600').text('Change begins');
+
+    nodes.forEach(n => { n.x = x(n.year || 2026); n.y = y(n.lane); });
+    const sim = d3.forceSimulation(nodes)
+      .force('x', d3.forceX(n => x(n.year || 2026)).strength(1))
+      .force('y', d3.forceY(n => y(n.lane)).strength(.25))
+      .force('c', d3.forceCollide(n => r(n.cited_by_count) + 3))
+      .stop();
+    for (let i = 0; i < 300; i++) {
+      sim.tick();
+      nodes.forEach(n => { const top = M.t + laneH * n.lane + 8, bot = top + laneH - 16; n.y = Math.max(top, Math.min(bot, n.y)); });
+    }
+
+    const linkSel = svg.append('g').selectAll('path').data(links).join('path')
+      .attr('fill', 'none').attr('stroke', l => l.kind === 'gjph-cites' ? '#c2410c' : '#94a3b8').attr('stroke-opacity', .35).attr('stroke-width', 1)
+      .attr('marker-end', 'url(#tp-arr)')
+      .attr('d', l => {
+        const s = nById[l.source], tg = nById[l.target];
+        const dx = tg.x - s.x, dy = tg.y - s.y, d = Math.hypot(dx, dy) || 1, rr = r(tg.cited_by_count) + 2;
+        const ex = tg.x - dx / d * rr, ey = tg.y - dy / d * rr;
+        return `M${s.x},${s.y} Q${(s.x + ex) / 2},${(s.y + ey) / 2 - 18} ${ex},${ey}`;
+      });
+    const nodeSel = svg.append('g').selectAll('g').data(nodes).join('g').attr('transform', n => `translate(${n.x},${n.y})`).style('cursor', 'pointer');
+    nodeSel.append('circle').attr('r', n => n.kind === 'gjph' ? 9 : r(n.cited_by_count))
+      .attr('fill', n => LANES[n.lane].color).attr('fill-opacity', n => n.role === 'after' && !n.india ? .55 : .9)
+      .attr('stroke', n => n.role === 'policy' || (n.art && (n.art.policy || n.art.actionable)) ? '#e0a100' : '#fff')
+      .attr('stroke-width', n => n.role === 'policy' || (n.art && (n.art.policy || n.art.actionable)) ? 3.5 : 1.5);
+    nodeSel.filter(n => n.role !== 'after').append('text').attr('y', n => -(n.kind === 'gjph' ? 9 : r(n.cited_by_count)) - 4).attr('text-anchor', 'middle')
+      .attr('font-size', 10.5).attr('fill', '#14211d').attr('paint-order', 'stroke').attr('stroke', '#fff').attr('stroke-width', 3)
+      .text(n => n.kind === 'gjph' ? 'GJPH ' + n.id.slice(-3) : n.label + (n.year && n.year < X0 ? ` (${n.year})` : ''));
+    nodeSel.filter(n => n.india).append('text').attr('y', 4).attr('text-anchor', 'middle').attr('font-size', 9).attr('font-weight', 800).attr('fill', '#fff').text('IN');
+    nodeSel.append('title').text(n => `${n.title}${n.year ? ' (' + Math.floor(n.year) + ')' : ''}`);
+
+    // Chains: ancestors = what a node cites (transitively); descendants = what cites it
+    const out = {}, inn = {};
+    links.forEach(l => { (out[l.source] ||= []).push(l.target); (inn[l.target] ||= []).push(l.source); });
+    function reach(start, adj) { const seen = new Set([start]), q = [start]; while (q.length) for (const n of adj[q.shift()] || []) if (!seen.has(n)) { seen.add(n); q.push(n); } return seen; }
+
+    function select(n) {
+      const up = reach(n.id, out), down = reach(n.id, inn), on = new Set([...up, ...down]);
+      nodeSel.attr('opacity', d => on.has(d.id) ? 1 : .15);
+      linkSel.attr('stroke-opacity', l => (up.has(l.source) && up.has(l.target)) || (down.has(l.source) && down.has(l.target)) ? .85 : .04)
+        .attr('stroke-width', l => on.has(l.source) && on.has(l.target) ? 1.6 : 1);
+      const list = (ids, title) => {
+        const arr = [...ids].filter(i => i !== n.id).map(i => nById[i]).sort((a, b) => (a.year || 0) - (b.year || 0));
+        return arr.length ? [el('h5', {style: 'margin:.8rem 0 .2rem'}, `${title} (${arr.length})`), el('ul', {style: 'padding-left:1.1rem;margin:0'}, arr.map(m => el('li', {}, m.kind === 'gjph' ? 'GJPH: ' : '', m.label, m.year ? ` (${Math.floor(m.year)})` : '')))] : [];
+      };
+      panel.replaceChildren(...[
+        el('div', {class: 'gj-meta'}, el('span', {class: 'gj-chip', style: `background:${LANES[n.lane].color}`}, LANES[n.lane].label), n.india ? el('span', {class: 'gj-badge'}, 'India') : null),
+        el('h4', {}, n.title),
+        n.kind === 'gjph'
+          ? [el('p', {}, el('b', {}, 'Addresses: '), n.art.problem), el('p', {}, el('b', {}, 'Contribution: '), n.art.contribution),
+             n.art.action ? el('p', {}, el('b', {}, 'Action: '), n.art.action) : null,
+             el('a', {class: 'gj-btn', href: `article.html?id=${n.id}`}, 'Open the article map')]
+          : [el('p', {class: 'gj-meta'}, [n.first_author, n.venue, n.year].filter(Boolean).join(' · '), ` · cited ${(n.cited_by_count || 0).toLocaleString('en-IN')} times`),
+             n.doi ? el('a', {href: n.doi, target: '_blank', rel: 'noopener'}, 'Read (DOI) →') : el('a', {href: `https://openalex.org/${n.id}`, target: '_blank', rel: 'noopener'}, 'OpenAlex record →')],
+        list(up, 'Rests on'), list(down, 'Used by'),
+        el('p', {style: 'margin-top:.8rem'}, el('a', {href: '#', onclick: e => { e.preventDefault(); reset(); }}, 'Clear selection'))].flat(3).filter(Boolean));
+    }
+    function reset() { nodeSel.attr('opacity', 1); linkSel.attr('stroke-opacity', .35).attr('stroke-width', 1); }
+    nodeSel.on('click', (e, n) => select(n));
+    const anchor = nodes.find(n => n.citing_from);
+    if (anchor) select(anchor);
+
+    // Lists
+    const byRole = role => nodes.filter(n => n.role === role).sort((a, b) => a.year - b.year);
+    const li = n => el('li', {}, n.doi ? el('a', {href: n.doi, target: '_blank', rel: 'noopener'}, n.title) : n.title, ` (${n.year})`,
+      el('span', {class: 'gj-meta', style: 'display:inline'}, ` · cited ${(n.cited_by_count || 0).toLocaleString('en-IN')}`));
+    const after = byRole('after');
+    body.append(el('div', {class: 'tp-lists'},
+      el('div', {}, el('h3', {}, 'Evidence that led to the change'), el('ol', {}, [...byRole('landmark'), ...byRole('trial'), ...byRole('synthesis')].map(li))),
+      el('div', {}, el('h3', {}, 'Guidelines that adopted it'), el('ol', {}, byRole('policy').map(li))),
+      el('div', {}, el('h3', {}, 'Built on the change'),
+        el('p', {class: 'gj-meta'}, `Most-cited papers citing the ${anchor ? anchor.label : 'key guideline'}${anchor && anchor.cited_by_count ? ` (cited ${anchor.cited_by_count.toLocaleString('en-IN')} times in all)` : ''}, then work from India.`),
+        el('ol', {}, after.filter(n => !n.india).map(li)), el('h4', {}, 'From India'), el('ol', {}, after.filter(n => n.india).map(li)))));
+
+    // GJPH contribution
+    body.append(el('h3', {}, 'What GJPH has added'),
+      el('p', {}, gj.length ? `${gj.length} GJPH article${gj.length > 1 ? 's' : ''} take this change to the Indian health system. Gaps on the path are open calls for papers.` : 'No GJPH article on this topic yet.'));
+    body.append(GJ.pathway(net, null));
+    const have = new Set(gj.map(a => a.stage));
+    body.append(el('div', {class: 'gj-cover', style: 'margin-bottom:1rem'}, net.stages.map(s => have.has(s.id)
+      ? el('a', {class: 'gj-cell', style: `background:${GJ.STAGE_COLOR[s.id]}`, href: `article.html?id=${gj.find(a => a.stage === s.id).id}`}, `${s.n}. ${s.label}`)
+      : el('a', {class: 'gj-cell gap', href: `submit.html?thread=${t.id}&stage=${s.id}`, title: 'Open gap: submit an article'}, `${s.n}. gap`))));
+    body.append(el('div', {class: 'gj-cards'}, gj.map(a => GJ.card(net, a))));
+
+    // Trend chart
+    if (t.trends && t.trends.length) {
+      const box = el('div', {class: 'tp-trend'}, el('h3', {style: 'margin:.2rem 0'}, 'How research attention moved'),
+        el('p', {class: 'gj-meta'}, 'Papers per year in OpenAlex matching each search (2026 is to date).'));
+      body.append(box);
+      const TW = Math.max(box.clientWidth - 20, 500), TH = 260, tm = {l: 55, r: 20, t: 10, b: 30};
+      const ts = d3.select(box).append('svg').attr('viewBox', `0 0 ${TW} ${TH}`).style('width', '100%');
+      const all = t.trends.flatMap(s => s.series);
+      const tx = d3.scaleLinear().domain(d3.extent(all, d => d[0])).range([tm.l, TW - tm.r]);
+      const ty = d3.scaleLinear().domain([0, d3.max(all, d => d[1])]).nice().range([TH - tm.b, tm.t]);
+      ts.append('g').attr('transform', `translate(0,${TH - tm.b})`).call(d3.axisBottom(tx).tickFormat(d3.format('d')));
+      ts.append('g').attr('transform', `translate(${tm.l},0)`).call(d3.axisLeft(ty).ticks(5).tickFormat(d3.format('~s')));
+      const colors = ['#64748b', '#0e7490'];
+      t.trends.forEach((s, i) => {
+        ts.append('path').datum(s.series).attr('fill', 'none').attr('stroke', colors[i % 2]).attr('stroke-width', 2.5).attr('d', d3.line().x(d => tx(d[0])).y(d => ty(d[1])));
+        const last = s.series[s.series.length - 1];
+        ts.append('text').attr('x', tx(last[0]) - 6).attr('y', ty(last[1]) - 8).attr('text-anchor', 'end').attr('font-size', 12).attr('font-weight', 700).attr('fill', colors[i % 2]).text(s.label);
+      });
+      ts.append('line').attr('x1', tx(changeYear)).attr('x2', tx(changeYear)).attr('y1', tm.t).attr('y2', TH - tm.b).attr('stroke', '#e0a100').attr('stroke-dasharray', '6 4');
+    }
+    if (t.unmatched && t.unmatched.length) body.append(el('p', {class: 'gj-meta'}, 'Not found in OpenAlex: ' + t.unmatched.join(', ')));
+  }
+
+  render();
+})();
+</script>
+```
+
+## How a topic map is made
+
+1. **Topic tree.** Broad areas follow the MeSH hierarchy (for example *Noncommunicable Diseases → Diabetes Mellitus → Type 2 → Hypoglycemic Agents*), so a map can be found from any level.
+2. **The change.** Editors write a short, sourced statement of what changed in practice or policy, and when.
+3. **Seed evidence.** Landmark trials, meta-analyses and the guidelines themselves are listed. The build script (`scripts/build_journal_network.py`) finds each one in OpenAlex and draws an arrow wherever one actually cites another.
+4. **After the change.** The papers citing the key guideline are pulled in automatically: the most-cited ones first, then those from India.
+5. **GJPH articles.** Any GJPH article whose MeSH terms overlap the topic joins the map, linked to the world papers it cites. Empty steps on the path become calls for papers.
+
+The data refreshes each time the build script runs. To propose a new topic map, write to the editors or [submit a letter](submit.qmd).

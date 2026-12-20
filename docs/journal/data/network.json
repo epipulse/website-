@@ -59,6 +59,11 @@
    "id": "tb-nutrition",
    "title": "Undernutrition and tuberculosis outcomes",
    "problem": "Undernutrition drives TB incidence and poor treatment outcomes, but nutrition support has been patchy."
+  },
+  {
+   "id": "t2dm-first-line",
+   "title": "Cardiorenal-first treatment of type 2 diabetes in public programmes",
+   "problem": "Guidelines now recommend SGLT2 inhibitors or GLP-1 RAs for high-risk patients regardless of metformin, but most public-sector patients in India still receive metformin and sulfonylureas only."
   }
  ],
  "articles": [
@@ -657,6 +662,154 @@
    ],
    "ref_ids": [],
    "cited_by_external": []
+  },
+  {
+   "id": "gjph-demo-014",
+   "demo": true,
+   "thread": "t2dm-first-line",
+   "stage": "signal",
+   "title": "Guidelines moved beyond 'metformin first': can public-sector patients follow?",
+   "article_type": "Letter",
+   "authors": [
+    "Demo Author M"
+   ],
+   "published": "2026-02-20",
+   "doi": null,
+   "problem": "International guidelines recommend SGLT2 inhibitors or GLP-1 RAs for people with CVD, heart failure or CKD, but these drugs are rarely available in public facilities.",
+   "contribution": "Highlights the gap between the new recommendations and what NP-NCD patients actually receive.",
+   "action": "Calls for a review of the state essential medicines list now that generic SGLT2 inhibitors are cheap.",
+   "measure": "Proposes tracking the % of diabetics with CKD or CVD on an SGLT2 inhibitor.",
+   "implementation": "Points to district drug procurement and NP-NCD treatment protocols.",
+   "next_questions": "How many high-risk patients are missing cardiorenal protection?",
+   "actionable": false,
+   "policy": null,
+   "mesh": [
+    "Diabetes Mellitus, Type 2",
+    "Sodium-Glucose Transporter 2 Inhibitors",
+    "Metformin",
+    "Practice Guidelines as Topic"
+   ],
+   "cites_internal": [],
+   "references": [
+    {
+     "title": "Management of Hyperglycemia in Type 2 Diabetes, 2022. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)"
+    },
+    {
+     "title": "Empagliflozin, Cardiovascular Outcomes, and Mortality in Type 2 Diabetes"
+    }
+   ],
+   "mesh_ids": [
+    "D003924",
+    "D000077203",
+    "D008687",
+    "D017410"
+   ],
+   "ref_ids": [
+    "W4296802076",
+    "W2146264128"
+   ],
+   "cited_by_external": []
+  },
+  {
+   "id": "gjph-demo-015",
+   "demo": true,
+   "thread": "t2dm-first-line",
+   "stage": "measure",
+   "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
+   "article_type": "Original research",
+   "authors": [
+    "Demo Author M",
+    "Demo Author N"
+   ],
+   "published": "2026-06-30",
+   "doi": null,
+   "problem": "No local data on how many high-risk patients get guideline-recommended drugs.",
+   "contribution": "Among patients with CKD (eGFR or albuminuria criteria), only a small minority were on an SGLT2 inhibitor (demo figures); nearly all were on metformin with or without a sulfonylurea.",
+   "action": "Recommends routine eGFR and urine albumin testing to identify eligible patients.",
+   "measure": "Record review: CKD stage (KDIGO), CVD history, current drugs.",
+   "implementation": "Uses existing NCD registers; the gap indicator can be added to the NCD portal.",
+   "next_questions": "What would a cardiorenal-first protocol cost the state?",
+   "actionable": true,
+   "policy": null,
+   "mesh": [
+    "Diabetes Mellitus, Type 2",
+    "Renal Insufficiency, Chronic",
+    "Sodium-Glucose Transporter 2 Inhibitors",
+    "Practice Patterns, Physicians'"
+   ],
+   "cites_internal": [
+    "gjph-demo-014"
+   ],
+   "references": [
+    {
+     "title": "Dapagliflozin in Patients with Chronic Kidney Disease"
+    },
+    {
+     "title": "Canagliflozin and Renal Outcomes in Type 2 Diabetes and Nephropathy"
+    }
+   ],
+   "mesh_ids": [
+    "D003924",
+    "D051436",
+    "D000077203",
+    "D010818"
+   ],
+   "ref_ids": [
+    "W3088173406",
+    "W2939222610"
+   ],
+   "cited_by_external": []
+  },
+  {
+   "id": "gjph-demo-016",
+   "demo": true,
+   "thread": "t2dm-first-line",
+   "stage": "implement",
+   "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
+   "article_type": "Health economic / implementation study",
+   "authors": [
+    "Demo Author N",
+    "Demo Author O"
+   ],
+   "published": "2026-11-12",
+   "doi": null,
+   "problem": "Programme managers need cost and logistics estimates before changing protocols.",
+   "contribution": "Models drug costs after generic empagliflozin entered India in March 2025 at a fraction of the original price, and the number of patients eligible under ADA/EASD criteria (demo estimates).",
+   "action": "Proposes a stepwise protocol: metformin for most patients; SGLT2 inhibitor added from diagnosis for those with CKD, heart failure or CVD.",
+   "measure": "Budget impact, number needed to treat, and stock-out risk.",
+   "implementation": "Procurement through state drug corporations; protocol cards for CHOs at Ayushman Arogya Mandirs.",
+   "next_questions": "Missing: a pragmatic evaluation of the protocol in routine care (stage 5 gap).",
+   "actionable": true,
+   "policy": null,
+   "mesh": [
+    "Diabetes Mellitus, Type 2",
+    "Sodium-Glucose Transporter 2 Inhibitors",
+    "Drugs, Generic",
+    "Costs and Cost Analysis"
+   ],
+   "cites_internal": [
+    "gjph-demo-015",
+    "gjph-demo-014"
+   ],
+   "references": [
+    {
+     "title": "Management of Hyperglycemia in Type 2 Diabetes, 2022. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)"
+    },
+    {
+     "title": "SGLT2 inhibitors for primary and secondary prevention of cardiovascular and renal outcomes in type 2 diabetes: a systematic review and meta-analysis of cardiovascular outcome trials"
+    }
+   ],
+   "mesh_ids": [
+    "D003924",
+    "D000077203",
+    "D016568",
+    "D003365"
+   ],
+   "ref_ids": [
+    "W4296802076",
+    "W2899764361"
+   ],
+   "cited_by_external": []
   }
  ],
  "references": {
@@ -758,6 +911,51 @@
    "venue": "The Lancet Global Health",
    "first_author": "Anurag Bhargava",
    "cited_by_count": 161
+  },
+  "W4296802076": {
+   "id": "W4296802076",
+   "title": "Management of Hyperglycemia in Type 2 Diabetes, 2022. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)",
+   "doi": "https://doi.org/10.2337/dci22-0034",
+   "year": 2022,
+   "venue": "Diabetes Care",
+   "first_author": "Melanie Jane Davies",
+   "cited_by_count": 2732
+  },
+  "W2146264128": {
+   "id": "W2146264128",
+   "title": "Empagliflozin, Cardiovascular Outcomes, and Mortality in Type 2 Diabetes",
+   "doi": "https://doi.org/10.1056/nejmoa1504720",
+   "year": 2015,
+   "venue": "New England Journal of Medicine",
+   "first_author": "Bernard Zinman",
+   "cited_by_count": 13810
+  },
+  "W3088173406": {
+   "id": "W3088173406",
+   "title": "Dapagliflozin in Patients with Chronic Kidney Disease",
+   "doi": "https://doi.org/10.1056/nejmoa2024816",
+   "year": 2020,
+   "venue": "New England Journal of Medicine",
+   "first_author": "Hiddo J.L. Heerspink",
+   "cited_by_count": 6893
+  },
+  "W2939222610": {
+   "id": "W2939222610",
+   "title": "Canagliflozin and Renal Outcomes in Type 2 Diabetes and Nephropathy",
+   "doi": "https://doi.org/10.1056/nejmoa1811744",
+   "year": 2019,
+   "venue": "New England Journal of Medicine",
+   "first_author": "Vlado Perkovic",
+   "cited_by_count": 7019
+  },
+  "W2899764361": {
+   "id": "W2899764361",
+   "title": "SGLT2 inhibitors for primary and secondary prevention of cardiovascular and renal outcomes in type 2 diabetes: a systematic review and meta-analysis of cardiovascular outcome trials",
+   "doi": "https://doi.org/10.1016/s0140-6736(18)32590-x",
+   "year": 2018,
+   "venue": "The Lancet",
+   "first_author": "Thomas A. Zelniker",
+   "cited_by_count": 3198
   }
  },
  "citing_works": {},
@@ -1289,6 +1487,145 @@
      "name": "Environment and Public Health"
     }
    ]
+  },
+  "D003924": {
+   "term": "Diabetes Mellitus, Type 2",
+   "id": "D003924",
+   "trees": [
+    "C19.246.300",
+    "C18.452.394.750.149"
+   ],
+   "branches": [
+    {
+     "code": "C18",
+     "name": "Nutritional and Metabolic Diseases"
+    },
+    {
+     "code": "C19",
+     "name": "Endocrine System Diseases"
+    }
+   ]
+  },
+  "D000077203": {
+   "term": "Sodium-Glucose Transporter 2 Inhibitors",
+   "id": "D000077203",
+   "trees": [
+    "D27.505.519.936",
+    "D27.505.696.422.750"
+   ],
+   "branches": [
+    {
+     "code": "D27",
+     "name": "Chemical Actions and Uses"
+    }
+   ]
+  },
+  "D008687": {
+   "term": "Metformin",
+   "id": "D008687",
+   "trees": [
+    "D02.078.370.141.450"
+   ],
+   "branches": [
+    {
+     "code": "D02",
+     "name": "Organic Chemicals"
+    }
+   ]
+  },
+  "D017410": {
+   "term": "Practice Guidelines as Topic",
+   "id": "D017410",
+   "trees": [
+    "N04.761.700.350.650",
+    "N05.715.360.325.410.258.001",
+    "N06.850.520.445.346.251.001",
+    "E05.318.370.346.251.001",
+    "N05.700.350.650",
+    "E05.581.500.451.251.001"
+   ],
+   "branches": [
+    {
+     "code": "E05",
+     "name": "Investigative Techniques"
+    },
+    {
+     "code": "N04",
+     "name": "Health Services Administration"
+    },
+    {
+     "code": "N05",
+     "name": "Health Care Quality, Access, and Evaluation"
+    },
+    {
+     "code": "N06",
+     "name": "Environment and Public Health"
+    }
+   ]
+  },
+  "D051436": {
+   "term": "Renal Insufficiency, Chronic",
+   "id": "D051436",
+   "trees": [
+    "C23.550.291.500.906",
+    "C12.950.419.780.750",
+    "C12.200.777.419.780.750",
+    "C12.050.351.968.419.780.750"
+   ],
+   "branches": [
+    {
+     "code": "C12",
+     "name": "Urogenital Diseases"
+    },
+    {
+     "code": "C23",
+     "name": "Pathological Conditions, Signs and Symptoms"
+    }
+   ]
+  },
+  "D010818": {
+   "term": "Practice Patterns, Physicians'",
+   "id": "D010818",
+   "trees": [
+    "N05.300.625",
+    "N04.590.374.577"
+   ],
+   "branches": [
+    {
+     "code": "N04",
+     "name": "Health Services Administration"
+    },
+    {
+     "code": "N05",
+     "name": "Health Care Quality, Access, and Evaluation"
+    }
+   ]
+  },
+  "D016568": {
+   "term": "Drugs, Generic",
+   "id": "D016568",
+   "trees": [
+    "D26.360"
+   ],
+   "branches": [
+    {
+     "code": "D26",
+     "name": "Pharmaceutical Preparations"
+    }
+   ]
+  },
+  "D003365": {
+   "term": "Costs and Cost Analysis",
+   "id": "D003365",
+   "trees": [
+    "N03.219.151"
+   ],
+   "branches": [
+    {
+     "code": "N03",
+     "name": "Health Care Economics and Organizations"
+    }
+   ]
   }
  },
  "links": [
@@ -1700,6 +2037,111 @@
   {
    "source": "gjph-demo-013",
    "target": "gjph-demo-011",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "gjph-demo-014",
+   "target": "mesh:D003924",
+   "kind": "mesh"
+  },
+  {
+   "source": "gjph-demo-014",
+   "target": "mesh:D000077203",
+   "kind": "mesh"
+  },
+  {
+   "source": "gjph-demo-014",
+   "target": "mesh:D008687",
+   "kind": "mesh"
+  },
+  {
+   "source": "gjph-demo-014",
+   "target": "mesh:D017410",
+   "kind": "mesh"
+  },
+  {
+   "source": "gjph-demo-014",
+   "target": "W4296802076",
+   "kind": "cites-external"
+  },
+  {
+   "source": "gjph-demo-014",
+   "target": "W2146264128",
+   "kind": "cites-external"
+  },
+  {
+   "source": "gjph-demo-015",
+   "target": "mesh:D003924",
+   "kind": "mesh"
+  },
+  {
+   "source": "gjph-demo-015",
+   "target": "mesh:D051436",
+   "kind": "mesh"
+  },
+  {
+   "source": "gjph-demo-015",
+   "target": "mesh:D000077203",
+   "kind": "mesh"
+  },
+  {
+   "source": "gjph-demo-015",
+   "target": "mesh:D010818",
+   "kind": "mesh"
+  },
+  {
+   "source": "gjph-demo-015",
+   "target": "W3088173406",
+   "kind": "cites-external"
+  },
+  {
+   "source": "gjph-demo-015",
+   "target": "W2939222610",
+   "kind": "cites-external"
+  },
+  {
+   "source": "gjph-demo-015",
+   "target": "gjph-demo-014",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "gjph-demo-016",
+   "target": "mesh:D003924",
+   "kind": "mesh"
+  },
+  {
+   "source": "gjph-demo-016",
+   "target": "mesh:D000077203",
+   "kind": "mesh"
+  },
+  {
+   "source": "gjph-demo-016",
+   "target": "mesh:D016568",
+   "kind": "mesh"
+  },
+  {
+   "source": "gjph-demo-016",
+   "target": "mesh:D003365",
+   "kind": "mesh"
+  },
+  {
+   "source": "gjph-demo-016",
+   "target": "W4296802076",
+   "kind": "cites-external"
+  },
+  {
+   "source": "gjph-demo-016",
+   "target": "W2899764361",
+   "kind": "cites-external"
+  },
+  {
+   "source": "gjph-demo-016",
+   "target": "gjph-demo-015",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "gjph-demo-016",
+   "target": "gjph-demo-014",
    "kind": "cites-gjph"
   }
  ]
