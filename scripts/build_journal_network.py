@@ -1,0 +1,186 @@
+"""Build journal/data/network.json for the GJPH evidence network.
+
+Reads journal/data/articles_source.json (metadata supplied with each article)
+and enriches it with:
+  * real reference records from OpenAlex (matched on title, or on DOI if given),
+  * official MeSH descriptor IDs and tree branches from the NLM MeSH API,
+  * for articles with a DOI: their references and the works citing them
+    (OpenAlex), so the network grows as the journal is cited.
+
+Standard library only. Lookups are cached in journal/data/lookup_cache.json, so
+a re-run only queries new items. Run:  python scripts/build_journal_network.py
+"""
+
+import json
+import re
+import time
+import urllib.parse
+import urllib.request
+from difflib import SequenceMatcher
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "journal" / "data"
+SOURCE = DATA / "articles_source.json"
+CACHE = DATA / "lookup_cache.json"
+OUTPUTS = [DATA / "network.json", ROOT / "docs" / "journal" / "data" / "network.json"]
+UA = "EpiPulse-GJPH-network/0.1 (mailto:research@epipulse.org)"
+MATCH_THRESHOLD = 0.88
+MAX_CITING = 25
+
+cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
+
+
+def get_json(url):
+    if url in cache:
+        return cache[url]
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        data = json.load(r)
+    cache[url] = data
+    time.sleep(0.15)  # stay polite to the free APIs
+    return data
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9 ]", "", (s or "").lower().replace("–", "-")).strip()
+
+
+def short_work(w):
+    loc = (w.get("primary_location") or {}).get("source") or {}
+    auths = w.get("authorships") or []
+    first = auths[0]["author"]["display_name"] if auths else ""
+    return {
+        "id": w["id"].rsplit("/", 1)[-1],
+        "title": w.get("title") or w.get("display_name"),
+        "doi": w.get("doi"),
+        "year": w.get("publication_year"),
+        "venue": loc.get("display_name"),
+        "first_author": first,
+        "cited_by_count": w.get("cited_by_count", 0),
+    }
+
+
+SELECT = "id,doi,title,display_name,publication_year,cited_by_count,primary_location,authorships"
+
+
+def find_reference(ref):
+    if ref.get("doi"):
+        doi = ref["doi"].replace("https://doi.org/", "")
+        w = get_json(f"https://api.openalex.org/works/doi:{urllib.parse.quote(doi)}?select={SELECT}")
+        return short_work(w)
+    q = urllib.parse.quote(ref["title"])
+    res = get_json(f"https://api.openalex.org/works?search={q}&per_page=5&select={SELECT}")["results"]
+    best, score = None, 0.0
+    for w in res:
+        s = SequenceMatcher(None, norm(ref["title"]), norm(w.get("title"))).ratio()
+        if s > score:
+            best, score = w, s
+    # Very short titles (e.g. "Silicosis") need the hint to pick the right paper
+    if best and len(ref["title"]) < 25 and ref.get("hint"):
+        q2 = urllib.parse.quote(ref["title"] + " " + ref["hint"])
+        res2 = get_json(f"https://api.openalex.org/works?search={q2}&per_page=5&select={SELECT}")["results"]
+        exact = [w for w in res2 if norm(w.get("title")) == norm(ref["title"])]
+        best, score = (max(exact, key=lambda w: w.get("cited_by_count", 0)), 1.0) if exact else (None, 0)
+    if best is None or score < MATCH_THRESHOLD:
+        return None
+    return short_work(best)
+
+
+SPARQL = "https://id.nlm.nih.gov/mesh/sparql"
+
+
+def branch_name(code):
+    """Name of a MeSH tree branch such as C08 -> Respiratory Tract Diseases."""
+    query = (
+        "PREFIX meshv: <http://id.nlm.nih.gov/mesh/vocab#> "
+        "PREFIX mesh: <http://id.nlm.nih.gov/mesh/> "
+        "PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#> "
+        f"SELECT ?label WHERE {{ ?d meshv:treeNumber mesh:{code} . ?d rdfs:label ?label }}"
+    )
+    url = f"{SPARQL}?query={urllib.parse.quote(query)}&format=JSON&inference=false"
+    try:
+        rows = get_json(url)["results"]["bindings"]
+        return rows[0]["label"]["value"] if rows else code
+    except Exception:
+        return code
+
+
+def resolve_mesh(term):
+    url = f"https://id.nlm.nih.gov/mesh/lookup/descriptor?label={urllib.parse.quote(term)}&match=exact&limit=1"
+    hits = get_json(url)
+    if not hits:
+        return {"term": term, "id": None, "trees": [], "branches": []}
+    did = hits[0]["resource"].rsplit("/", 1)[-1]
+    detail = get_json(f"https://id.nlm.nih.gov/mesh/{did}.json")
+    trees = detail.get("treeNumber") or []
+    trees = [t.rsplit("/", 1)[-1] for t in (trees if isinstance(trees, list) else [trees])]
+    branches = sorted({t[:3] for t in trees})
+    return {"term": hits[0]["label"], "id": did, "trees": trees,
+            "branches": [{"code": b, "name": branch_name(b)} for b in branches]}
+
+
+def main():
+    src = json.loads(SOURCE.read_text(encoding="utf-8"))
+    refs, mesh, links, unmatched, externals = {}, {}, [], [], {}
+
+    for art in src["articles"]:
+        art["mesh_ids"] = []
+        for term in art.get("mesh", []):
+            if term not in mesh:
+                mesh[term] = resolve_mesh(term)
+            m = mesh[term]
+            key = m["id"] or term
+            art["mesh_ids"].append(key)
+            links.append({"source": art["id"], "target": "mesh:" + key, "kind": "mesh"})
+
+        art["ref_ids"] = []
+        for ref in art.get("references", []):
+            rec = find_reference(ref)
+            if rec is None:
+                unmatched.append(ref["title"])
+                continue
+            refs[rec["id"]] = rec
+            art["ref_ids"].append(rec["id"])
+            links.append({"source": art["id"], "target": rec["id"], "kind": "cites-external"})
+
+        for target in art.get("cites_internal", []):
+            links.append({"source": art["id"], "target": target, "kind": "cites-gjph"})
+
+        # Real published articles: add their OpenAlex references and citing works
+        art["cited_by_external"] = []
+        if art.get("doi"):
+            doi = art["doi"].replace("https://doi.org/", "")
+            try:
+                w = get_json(f"https://api.openalex.org/works/doi:{urllib.parse.quote(doi)}")
+                wid = w["id"].rsplit("/", 1)[-1]
+                citing = get_json(f"https://api.openalex.org/works?filter=cites:{wid}&per_page={MAX_CITING}&select={SELECT}")
+                for c in citing["results"]:
+                    rec = short_work(c)
+                    externals[rec["id"]] = rec
+                    art["cited_by_external"].append(rec["id"])
+                    links.append({"source": rec["id"], "target": art["id"], "kind": "cited-by"})
+            except Exception as exc:
+                print(f"  could not enrich {art['id']}: {exc}")
+
+    payload = {
+        "journal": "Global Journal of Public Health (GJPH)",
+        "stages": src["stages"],
+        "threads": src["threads"],
+        "articles": src["articles"],
+        "references": refs,
+        "citing_works": externals,
+        "mesh": {(m["id"] or t): m for t, m in mesh.items()},
+        "links": links,
+    }
+    for out in OUTPUTS:
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    CACHE.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
+    print(f"{len(src['articles'])} articles, {len(refs)} references, {len(mesh)} MeSH terms, {len(links)} links")
+    if unmatched:
+        print("No confident match (left out):", *unmatched, sep="\n  - ")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,85 @@
+---
+title: "Global Journal of Public Health (GJPH)"
+description: "An evidence-to-action journal: every article is mapped from the problem it addresses to the solution, measurement, implementation and policy it moves forward."
+toc: false
+---
+
+```{=html}
+<link rel="stylesheet" href="gjph.css">
+<script src="gjph.js"></script>
+```
+
+# Global Journal of Public Health
+
+**Every article should move a health problem closer to a solution.**
+
+GJPH is organised around the *problem* each article tackles, not around article types. A short letter that spots a new problem, a survey that measures it, a review that proposes a fix, a trial that tests it, and a study of how a district delivers it at scale are all steps on the same path. Each article is published as a **mind map** of that path. All articles are linked in an **evidence network**, through the papers they cite, the papers that cite them, and shared MeSH terms, so readers can see where the evidence is strong, where it is missing, and which work has already led to action.
+
+```{=html}
+<div class="gj-demo"><b>Prototype.</b> The articles below are <b>demonstration entries</b> written to show how the journal will work; they are not real publications. Their references and MeSH terms are real, looked up from OpenAlex and the US National Library of Medicine.</div>
+
+<p style="margin-top:1.5rem">
+  <a class="gj-btn" href="network.html">Explore the evidence network</a>
+  <a class="gj-btn ghost" href="submit.html">Submit an article</a>
+</p>
+```
+
+## The evidence-to-action path
+
+Every submission says which step it contributes to. Any kind of article (a letter, a review, original research, an implementation study, a policy analysis) can sit at any step.
+
+```{=html}
+<div id="gj-path"></div>
+```
+
+## Problem threads and evidence gaps
+
+Each thread follows one public health problem along the path. **Filled cells** are steps covered by GJPH articles; **striped cells are evidence gaps**, open for submissions.
+
+```{=html}
+<div id="gj-threads" class="gj-threads"><p>Loading…</p></div>
+<p class="gj-legend">⚑ Actionable: the article proposes or tests a concrete solution. ★ Policy / practice: the work is linked to an adopted programme, guideline or policy. Both are highlighted in gold throughout the journal.</p>
+```
+
+## Latest articles
+
+```{=html}
+<div id="gj-latest" class="gj-cards"></div>
+
+<script>
+GJ.load().then(data => {
+  const {el, STAGE_COLOR} = GJ;
+  document.getElementById('gj-path').replaceChildren(GJ.pathway(data));
+
+  const threads = data.threads.map(t => {
+    const arts = data.articles.filter(a => a.thread === t.id);
+    const cells = data.stages.map(s => {
+      const hit = arts.filter(a => a.stage === s.id);
+      if (!hit.length) return el('a', {class: 'gj-cell gap', href: `submit.html?thread=${t.id}&stage=${s.id}`, title: `Gap: ${s.question} Submit an article for this step`}, `${s.n} · gap`);
+      return el('a', {class: 'gj-cell', style: `background:${STAGE_COLOR[s.id]}`, href: `article.html?id=${hit[0].id}`, title: hit.map(a => a.title).join('\n')},
+        `${s.n} · ${s.label}${hit.some(a => a.policy) ? ' ★' : hit.some(a => a.actionable) ? ' ⚑' : ''}`);
+    });
+    const gaps = data.stages.filter(s => !arts.some(a => a.stage === s.id)).map(s => s.label);
+    return el('div', {class: 'gj-thread'},
+      el('h4', {}, t.title),
+      el('div', {class: 'gj-legend'}, t.problem),
+      el('div', {class: 'gj-cover'}, cells),
+      el('div', {class: 'gj-legend'}, `${arts.length} articles · ${gaps.length ? 'Gaps: ' + gaps.join(', ') : 'Every step covered'} · `,
+        el('a', {href: `network.html?thread=${t.id}`}, 'see this thread in the network')));
+  });
+  document.getElementById('gj-threads').replaceChildren(...threads);
+
+  const latest = [...data.articles].sort((a, b) => b.published.localeCompare(a.published)).slice(0, 6);
+  document.getElementById('gj-latest').replaceChildren(...latest.map(a => GJ.card(data, a)));
+});
+</script>
+```
+
+## About the journal
+
+- **Scope:** public health practice and research, with a focus on student research, health equity, operational research and health systems research.
+- **Open access:** articles are published under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence, with no article processing charge.
+- **Publisher:** EpiPulse (a Section 8 public health organisation).
+- **Contact:** research@epipulse.org
+
+*ISSN, DOI and indexing registrations are in progress.*

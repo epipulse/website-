@@ -3,6 +3,9 @@ project:
   output-dir: docs
   resources:
     - data/news.json
+    - journal/data/network.json
+    - journal/gjph.js
+    - journal/gjph.css
 
 website:
   title: "EpiPulse"
@@ -50,14 +53,20 @@ website:
             text: Resource Hub
           - href: ai_with_r.qmd
             text: AI Workflow for Data Cleaning
-          - href: http://localhost/gjph/
-            text: GJPH
           - href: resources.qmd
             text: Health Reference Materials
           - href: srma_tutorial.qmd
             text: SRMA Tutorial
           - href: railway_setup.qmd
             text: Technical Documentation
+      - text: Journal
+        menu:
+          - href: journal/index.qmd
+            text: GJPH Home
+          - href: journal/network.qmd
+            text: Evidence Network
+          - href: journal/submit.qmd
+            text: Submit an Article
       - href: public_health_news.qmd
         text: News
       - text: Community

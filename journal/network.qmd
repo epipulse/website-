@@ -1,0 +1,225 @@
+---
+title: "GJPH Evidence Network"
+description: "GJPH articles linked to the papers they cite, the papers citing them and shared MeSH terms, grouped into problem networks, with actions and policies highlighted."
+toc: false
+page-layout: full
+---
+
+```{=html}
+<link rel="stylesheet" href="gjph.css">
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="gjph.js"></script>
+```
+
+# Evidence Network
+
+[← Journal home](index.qmd)
+
+Each **coloured circle** is a GJPH article, coloured by its step on the [evidence-to-action path](index.qmd#the-evidence-to-action-path). **Gold rings** mark articles that lead to an action or a policy. Grey circles are the real papers they cite (sized by how often they have been cited worldwide). Diamonds are **MeSH terms** that link articles on related topics. Drag to rearrange, scroll to zoom, and click anything for details.
+
+```{=html}
+<div class="gj-demo"><b>Prototype:</b> GJPH articles shown are demonstration entries. Cited papers, citation counts and MeSH terms are real (OpenAlex, NLM).</div>
+
+<div class="gj-controls">
+  <label>Group by
+    <select id="gj-group">
+      <option value="thread">Problem thread</option>
+      <option value="branch">MeSH branch</option>
+      <option value="stage">Step on the path</option>
+    </select>
+  </label>
+  <label>Step
+    <select id="gj-stage"><option value="">All steps</option></select>
+  </label>
+  <label><input type="checkbox" id="gj-refs" checked> Cited papers</label>
+  <label><input type="checkbox" id="gj-mesh" checked> MeSH links</label>
+  <label><input type="checkbox" id="gj-shared" checked> Shared terms only</label>
+  <label><input type="checkbox" id="gj-hl"> Actions &amp; policies only</label>
+  <input type="search" id="gj-q" placeholder="Search title, MeSH, author…" aria-label="Search the network">
+</div>
+<div class="gj-key" id="gj-key"></div>
+
+<div class="gj-net-wrap">
+  <svg id="gj-net" role="img" aria-label="Network of GJPH articles, cited papers and MeSH terms"></svg>
+  <aside class="gj-panel" id="gj-panel">
+    <h4>How to read this</h4>
+    <p>Arrows point from an article to the work it builds on. Articles in the same problem thread form a chain from <b>Recognise</b> to <b>Adopt</b>.</p>
+    <p>Click a node to see its details. Click an article to open its mind map.</p>
+  </aside>
+</div>
+
+<script>
+GJ.load().then(data => {
+  const {el, STAGE_COLOR} = GJ;
+  const params = new URLSearchParams(location.search);
+  const focusThread = params.get('thread');
+  const $ = id => document.getElementById(id);
+  data.stages.forEach(s => $('gj-stage').append(el('option', {value: s.id}, `${s.n}. ${s.label}`)));
+
+  // Key
+  $('gj-key').replaceChildren(
+    ...data.stages.map(s => el('span', {}, el('i', {class: 'gj-dot', style: `background:${STAGE_COLOR[s.id]}`}), s.label)),
+    el('span', {}, el('i', {class: 'gj-dot', style: 'background:#fff;border:3px solid #e0a100'}), 'Action / policy'),
+    el('span', {}, el('i', {class: 'gj-dot', style: 'background:#b8c2bf'}), 'Cited paper'),
+    el('span', {}, el('i', {class: 'gj-dot', style: 'background:#6b8f9b;border-radius:2px;transform:rotate(45deg)'}), 'MeSH term'));
+
+  // Primary MeSH branch for each article (prefer disease branches, C..)
+  const branchName = {};
+  for (const m of Object.values(data.mesh)) for (const b of m.branches) branchName[b.code] = b.name;
+  data.articles.forEach(a => {
+    const counts = {};
+    a.mesh_ids.forEach(id => (data.mesh[id]?.branches || []).forEach(b => counts[b.code] = (counts[b.code] || 0) + 1));
+    const ranked = Object.entries(counts).filter(([c]) => c !== 'Z01').sort((x, y) => (y[0][0] === 'C') - (x[0][0] === 'C') || y[1] - x[1]);
+    a.branch = ranked.length ? ranked[0][0] : 'Other';
+  });
+  const meshUse = {};
+  data.articles.forEach(a => a.mesh_ids.forEach(id => meshUse[id] = (meshUse[id] || 0) + 1));
+
+  const svg = d3.select('#gj-net');
+  const root = svg.append('g');
+  const zoom = d3.zoom().scaleExtent([0.2, 4]).on('zoom', e => root.attr('transform', e.transform));
+  svg.call(zoom);
+  function fit() {
+    const b = root.node().getBBox(), W = svg.node().clientWidth, H = svg.node().clientHeight;
+    if (!b.width || !b.height) return;
+    const k = Math.min(1.4, 0.92 * Math.min(W / b.width, H / b.height));
+    svg.transition().duration(600).call(zoom.transform,
+      d3.zoomIdentity.translate(W / 2 - k * (b.x + b.width / 2), H / 2 - k * (b.y + b.height / 2)).scale(k));
+  }
+  svg.append('defs').append('marker').attr('id', 'gj-arrow').attr('viewBox', '0 -4 8 8').attr('refX', 8).attr('markerWidth', 7).attr('markerHeight', 7).attr('orient', 'auto')
+    .append('path').attr('d', 'M0,-4L8,0L0,4').attr('fill', '#55706a');
+  let sim;
+
+  function build() {
+    const opt = {group: $('gj-group').value, stage: $('gj-stage').value, refs: $('gj-refs').checked, mesh: $('gj-mesh').checked,
+                 shared: $('gj-shared').checked, hl: $('gj-hl').checked, q: $('gj-q').value.trim().toLowerCase()};
+    const W = svg.node().clientWidth, H = svg.node().clientHeight;
+    let arts = data.articles.filter(a => (!opt.stage || a.stage === opt.stage) && (!opt.hl || a.actionable || a.policy));
+    const artIds = new Set(arts.map(a => a.id));
+    const nodes = arts.map(a => ({id: a.id, kind: 'article', a, label: a.title}));
+    const links = [];
+    for (const l of data.links) {
+      if (l.kind === 'cites-gjph' && artIds.has(l.source) && artIds.has(l.target)) links.push({...l});
+    }
+    if (opt.refs) {
+      const used = new Set();
+      data.links.filter(l => l.kind === 'cites-external' && artIds.has(l.source)).forEach(l => { used.add(l.target); links.push({...l}); });
+      used.forEach(id => nodes.push({id, kind: 'ref', r: data.references[id], label: data.references[id].title}));
+    }
+    if (opt.mesh) {
+      const used = new Set();
+      data.links.filter(l => l.kind === 'mesh' && artIds.has(l.source)).forEach(l => {
+        const mid = l.target.slice(5);
+        if (opt.shared && meshUse[mid] < 2) return;
+        used.add(l.target); links.push({...l});
+      });
+      used.forEach(id => nodes.push({id, kind: 'mesh', m: data.mesh[id.slice(5)], label: data.mesh[id.slice(5)].term}));
+    }
+
+    // Group centres on a circle
+    const keyOf = a => opt.group === 'thread' ? a.thread : opt.group === 'stage' ? a.stage : a.branch;
+    const groups = [...new Set(arts.map(keyOf))];
+    const R = Math.min(W, H) * 0.3;
+    const centre = {};
+    groups.forEach((g, i) => { const t = (2 * Math.PI * i) / groups.length - Math.PI / 2; centre[g] = [W / 2 + R * Math.cos(t), H / 2 + R * Math.sin(t)]; });
+    const groupLabel = g => opt.group === 'thread' ? (GJ.threadOf(data, g)?.title || g)
+      : opt.group === 'stage' ? GJ.stageOf(data, g).label : `${g} · ${branchName[g] || 'Other'}`;
+
+    root.selectAll('*').remove();
+    const hullG = root.append('g');
+    const link = root.append('g').selectAll('line').data(links).join('line')
+      .attr('stroke', d => d.kind === 'cites-gjph' ? '#3b5a54' : d.kind === 'mesh' ? '#9bb3ad' : '#c7cfcc')
+      .attr('stroke-width', d => d.kind === 'cites-gjph' ? 2.2 : 1)
+      .attr('stroke-dasharray', d => d.kind === 'mesh' ? '3,3' : null)
+      .attr('marker-end', d => d.kind === 'mesh' ? null : 'url(#gj-arrow)');
+
+    const match = n => !opt.q || (n.label + ' ' + (n.a ? n.a.mesh.join(' ') + ' ' + n.a.authors.join(' ') : '') + (n.r ? ' ' + n.r.first_author + ' ' + n.r.venue : '')).toLowerCase().includes(opt.q);
+    const dim = n => (focusThread && n.kind === 'article' && n.a.thread !== focusThread) || !match(n);
+    const radius = n => n.kind === 'article' ? 15 : n.kind === 'ref' ? 4 + Math.min(8, Math.log10((n.r.cited_by_count || 1) + 1) * 2.2) : 7;
+
+    const node = root.append('g').selectAll('g').data(nodes).join('g').style('cursor', 'pointer')
+      .attr('opacity', n => dim(n) ? 0.18 : 1)
+      .call(d3.drag().on('start', (e, d) => { if (!e.active) sim.alphaTarget(0.3).restart(); d.fx = d.x; d.fy = d.y; })
+                     .on('drag', (e, d) => { d.fx = e.x; d.fy = e.y; })
+                     .on('end', (e, d) => { if (!e.active) sim.alphaTarget(0); d.fx = null; d.fy = null; }))
+      .on('click', (e, d) => show(d));
+    node.filter(n => n.kind === 'article' && (n.a.actionable || n.a.policy)).append('circle')
+      .attr('r', n => radius(n) + (n.a.policy ? 7 : 5)).attr('fill', 'none').attr('stroke', '#e0a100').attr('stroke-width', n => n.a.policy ? 4 : 2.5);
+    node.filter(n => n.kind !== 'mesh').append('circle').attr('r', radius)
+      .attr('fill', n => n.kind === 'article' ? STAGE_COLOR[n.a.stage] : '#b8c2bf').attr('stroke', '#fff').attr('stroke-width', 1.5);
+    node.filter(n => n.kind === 'mesh').append('rect').attr('x', -6).attr('y', -6).attr('width', 12).attr('height', 12)
+      .attr('transform', 'rotate(45)').attr('fill', '#6b8f9b').attr('stroke', '#fff');
+    node.filter(n => n.kind === 'article').append('text').text(n => `${GJ.stageOf(data, n.a.stage).n}`)
+      .attr('text-anchor', 'middle').attr('dy', 4).attr('fill', '#fff').attr('font-size', 11).attr('font-weight', 800);
+    node.filter(n => n.kind !== 'ref').append('text')
+      .text(n => n.kind === 'mesh' ? n.label : (n.label.length > 34 ? n.label.slice(0, 32) + '…' : n.label))
+      .attr('x', n => radius(n) + 6).attr('dy', 4).attr('font-size', n => n.kind === 'mesh' ? 10 : 11)
+      .attr('fill', n => n.kind === 'mesh' ? '#4d6b66' : '#113f47').attr('font-weight', n => n.kind === 'article' ? 700 : 500);
+    node.append('title').text(n => n.label);
+
+    sim = d3.forceSimulation(nodes)
+      .force('link', d3.forceLink(links).id(d => d.id).distance(l => l.kind === 'cites-gjph' ? 90 : l.kind === 'mesh' ? 70 : 55).strength(l => l.kind === 'mesh' ? 0.15 : 0.5))
+      .force('charge', d3.forceManyBody().strength(n => n.kind === 'article' ? -420 : -90))
+      .force('collide', d3.forceCollide(n => radius(n) + (n.kind === 'article' ? 22 : 6)))
+      .force('x', d3.forceX(n => n.kind === 'article' ? centre[keyOf(n.a)][0] : W / 2).strength(n => n.kind === 'article' ? 0.18 : 0.02))
+      .force('y', d3.forceY(n => n.kind === 'article' ? centre[keyOf(n.a)][1] : H / 2).strength(n => n.kind === 'article' ? 0.18 : 0.02))
+      .on('tick', () => {
+        link.each(function (d) {
+          const r = radius(d.target) + 3, dx = d.target.x - d.source.x, dy = d.target.y - d.source.y, len = Math.hypot(dx, dy) || 1;
+          d3.select(this).attr('x1', d.source.x).attr('y1', d.source.y).attr('x2', d.target.x - dx / len * r).attr('y2', d.target.y - dy / len * r);
+        });
+        node.attr('transform', d => `translate(${d.x},${d.y})`);
+        const hulls = groups.map(g => {
+          const pts = nodes.filter(n => n.kind === 'article' && keyOf(n.a) === g).flatMap(n => [[n.x - 32, n.y - 32], [n.x + 32, n.y - 32], [n.x - 32, n.y + 32], [n.x + 32, n.y + 32]]);
+          return {g, hull: d3.polygonHull(pts)};
+        }).filter(h => h.hull);
+        hullG.selectAll('path').data(hulls, h => h.g).join('path')
+          .attr('d', h => 'M' + h.hull.join('L') + 'Z').attr('fill', '#0e6b61').attr('fill-opacity', 0.04)
+          .attr('stroke', '#0e6b61').attr('stroke-opacity', 0.09).attr('stroke-linejoin', 'round').attr('stroke-width', 30);
+        hullG.selectAll('text').data(hulls, h => h.g).join('text').text(h => groupLabel(h.g))
+          .attr('x', h => d3.min(h.hull, p => p[0])).attr('y', h => d3.min(h.hull, p => p[1]) - 18)
+          .attr('font-size', 12).attr('font-weight', 800).attr('fill', '#0e6b61');
+      })
+      .on('end', fit);
+    setTimeout(fit, 1500);
+  }
+
+  function show(d) {
+    const p = $('gj-panel');
+    if (d.kind === 'article') {
+      const a = d.a, t = GJ.threadOf(data, a.thread);
+      const cites = data.links.filter(l => l.kind === 'cites-gjph' && l.target === a.id).map(l => data.articles.find(x => x.id === l.source));
+      p.replaceChildren(
+        el('div', {class: 'gj-meta'}, GJ.chip(data, a.stage), ...GJ.badges(a)),
+        el('h4', {}, a.title),
+        el('div', {class: 'gj-meta'}, `${a.authors.join(', ')} · ${GJ.fmtDate(a.published)}${a.demo ? ' · DEMO' : ''}`),
+        el('p', {}, el('b', {}, 'Problem: '), a.problem),
+        el('p', {}, el('b', {}, 'Contribution: '), a.contribution),
+        el('p', {}, el('b', {}, 'Action: '), a.action),
+        a.policy ? el('p', {}, el('b', {}, '★ Policy link: '), a.policy) : null,
+        el('p', {class: 'gj-meta'}, `Thread: ${t.title}`),
+        cites.length ? el('p', {class: 'gj-meta'}, `Built on by ${cites.length} later GJPH article(s)`) : null,
+        el('a', {class: 'gj-btn', href: `article.html?id=${a.id}`}, 'Open mind map'));
+    } else if (d.kind === 'ref') {
+      const r = d.r, by = data.links.filter(l => l.target === d.id).map(l => data.articles.find(a => a.id === l.source)?.title);
+      p.replaceChildren(el('h4', {}, r.title),
+        el('p', {class: 'gj-meta'}, `${r.first_author} et al. · ${r.venue || ''} · ${r.year}`),
+        el('p', {}, `Cited ${r.cited_by_count.toLocaleString('en-IN')} times worldwide (OpenAlex).`),
+        r.doi ? el('p', {}, el('a', {href: r.doi, target: '_blank', rel: 'noopener'}, r.doi)) : null,
+        el('p', {}, el('b', {}, 'Cited by GJPH: ')), el('ul', {}, by.map(t => el('li', {}, t))));
+    } else {
+      const m = d.m, arts = data.articles.filter(a => a.mesh_ids.includes(m.id));
+      p.replaceChildren(el('h4', {}, `MeSH: ${m.term}`),
+        el('p', {class: 'gj-meta'}, `${m.id} · ${m.branches.map(b => b.code + ' ' + b.name).join(' · ')}`),
+        el('p', {}, el('a', {href: `https://meshb.nlm.nih.gov/record/ui?ui=${m.id}`, target: '_blank', rel: 'noopener'}, 'View in the NLM MeSH browser')),
+        el('p', {}, el('b', {}, `${arts.length} GJPH article(s) with this term:`)),
+        el('ul', {}, arts.map(a => el('li', {}, el('a', {href: `article.html?id=${a.id}`}, a.title)))));
+    }
+  }
+
+  ['gj-group', 'gj-stage', 'gj-refs', 'gj-mesh', 'gj-shared', 'gj-hl'].forEach(id => $(id).addEventListener('change', build));
+  $('gj-q').addEventListener('input', build);
+  build();
+});
+</script>
+```

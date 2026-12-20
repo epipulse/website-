@@ -1,0 +1,194 @@
+---
+title: "Submit to GJPH"
+description: "How to submit to the Global Journal of Public Health: the review process and the Action Map that places every article on the evidence-to-action path."
+toc: false
+---
+
+```{=html}
+<link rel="stylesheet" href="gjph.css">
+<script src="gjph.js"></script>
+```
+
+# Submit to GJPH
+
+[← Journal home](index.qmd)
+
+Every GJPH submission has two parts: your **manuscript**, of any type (letter, review, original research, implementation or policy study), and an **Action Map**. The Action Map is a short, structured summary that places your work on the evidence-to-action path. It becomes your article's mind map and its place in the [evidence network](network.qmd).
+
+## The process
+
+```{=html}
+<ol class="gj-flow">
+  <li><b>Prepare</b>: your manuscript (Vancouver references, ICMJE authorship, ethics approval where needed) and the Action Map below.</li>
+  <li><b>Submit</b>: download the Action Map and email it with your manuscript to <b>research@epipulse.org</b>. Online submission through the journal system will replace this step once it is live.</li>
+  <li><b>Editorial check</b>: scope, ethics, plagiarism screening, and an <b>Action Map check</b>: is the problem clear, is the step on the path right, and is the action or implementation claim supported?</li>
+  <li><b>Peer review</b>: double-blind review by at least two reviewers, including someone from practice or programme implementation where possible.</li>
+  <li><b>Revision and decision.</b></li>
+  <li><b>Publication</b>: open access (CC BY 4.0, no fee) with a DOI. Your article is published as a mind map and joins the network through its MeSH terms and references.</li>
+  <li><b>The network grows</b>: as later work cites yours, the links are added, and articles that lead to adopted actions or policies are highlighted.</li>
+</ol>
+```
+
+## Action Map
+
+Fill this in to see a live preview of your article's mind map. *Nothing is sent anywhere until you choose to email or download it.*
+
+```{=html}
+<form class="gj-form" id="gj-form" onsubmit="return false">
+  <fieldset>
+    <legend>1 · The article</legend>
+    <label for="f-title">Title</label><input type="text" id="f-title">
+    <label for="f-authors">Authors <span class="hint">(comma separated)</span></label><input type="text" id="f-authors">
+    <label for="f-email">Corresponding author email</label><input type="email" id="f-email">
+    <label for="f-type">Article type <span class="hint">(any type can sit at any step)</span></label>
+    <select id="f-type">
+      <option>Letter</option><option>Editorial / commentary</option><option>Narrative review</option><option>Systematic review / meta-analysis</option>
+      <option>Original research</option><option>Qualitative / mixed-methods study</option><option>Trial / intervention study</option>
+      <option>Implementation / operational research</option><option>Health systems research</option><option>Policy analysis</option><option>Case report / field report</option>
+    </select>
+  </fieldset>
+
+  <fieldset>
+    <legend>2 · Where it sits on the path</legend>
+    <label for="f-thread">Problem thread</label>
+    <select id="f-thread"></select>
+    <div id="f-newthread-wrap" style="display:none"><label for="f-newthread">Name the new problem</label><input type="text" id="f-newthread" placeholder="e.g. Snakebite deaths in rural farmers"></div>
+    <label for="f-stage">Main step your article contributes to</label>
+    <select id="f-stage"></select>
+    <div id="f-stage-q" class="hint"></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>3 · The mind map</legend>
+    <label for="f-problem">Problem it addresses</label><textarea id="f-problem"></textarea>
+    <label for="f-contribution">What it contributes <span class="hint">(what is new)</span></label><textarea id="f-contribution"></textarea>
+    <label for="f-measure">How the problem is measured <span class="hint">(indicator, tool, definition)</span></label><textarea id="f-measure"></textarea>
+    <label for="f-action">Solution or action it points to</label><textarea id="f-action"></textarea>
+    <label for="f-implementation">Implementation / health-system step <span class="hint">(who delivers it, through which programme, at what cost)</span></label><textarea id="f-implementation"></textarea>
+    <label for="f-next">Next questions <span class="hint">(what should the next article on this problem do?)</span></label><textarea id="f-next"></textarea>
+    <label><input type="checkbox" id="f-actionable"> This article proposes or tests a concrete action</label>
+    <label for="f-policy">Linked policy / programme / guideline <span class="hint">(only if real and adopted; editors verify this)</span></label><input type="text" id="f-policy">
+  </fieldset>
+
+  <fieldset>
+    <legend>4 · Links into the network</legend>
+    <label for="f-mesh">MeSH terms <span class="hint">(start typing: suggestions come from the US National Library of Medicine)</span></label>
+    <input type="text" id="f-mesh" autocomplete="off">
+    <div class="gj-suggest" id="f-mesh-s"></div>
+    <div class="gj-tags" id="f-mesh-tags"></div>
+    <label for="f-doi">Key references by DOI <span class="hint">(press Enter to look up)</span></label>
+    <input type="text" id="f-doi" placeholder="10.1183/09031936.00080312">
+    <ol id="f-refs" style="font-size:.88rem"></ol>
+    <label for="f-gjph">Earlier GJPH articles it builds on</label>
+    <select id="f-gjph" multiple size="5"></select>
+  </fieldset>
+</form>
+```
+
+## Live preview
+
+```{=html}
+<div id="gj-preview-path"></div>
+<div id="gj-preview"></div>
+<p>
+  <button class="gj-btn" id="gj-download" type="button">Download Action Map (.json)</button>
+  <a class="gj-btn ghost" id="gj-mail" href="#">Email to the editorial office</a>
+</p>
+<p class="gj-legend">The email opens in your own mail app with the Action Map summary filled in. Attach your manuscript and the downloaded Action Map file before sending.</p>
+
+<script>
+GJ.load().then(data => {
+  const {el} = GJ, $ = id => document.getElementById(id);
+  const params = new URLSearchParams(location.search);
+  data.threads.forEach(t => $('f-thread').append(el('option', {value: t.id}, t.title)));
+  $('f-thread').append(el('option', {value: '__new'}, '+ A new problem'));
+  data.stages.forEach(s => $('f-stage').append(el('option', {value: s.id}, `${s.n}. ${s.label}: ${s.question}`)));
+  data.articles.forEach(a => $('f-gjph').append(el('option', {value: a.id}, a.title)));
+  if (params.get('thread')) $('f-thread').value = params.get('thread');
+  if (params.get('stage')) $('f-stage').value = params.get('stage');
+
+  const mesh = [], refs = [];
+  const val = id => $(id).value.trim();
+
+  function current() {
+    const tid = val('f-thread');
+    return {
+      id: 'gjph-submission', title: val('f-title'), authors: val('f-authors').split(',').map(s => s.trim()).filter(Boolean),
+      corresponding_email: val('f-email'), article_type: val('f-type'),
+      thread: tid === '__new' ? 'new' : tid, new_thread_title: tid === '__new' ? val('f-newthread') : null,
+      stage: val('f-stage'), problem: val('f-problem'), contribution: val('f-contribution'), measure: val('f-measure'),
+      action: val('f-action'), implementation: val('f-implementation'), next_questions: val('f-next'),
+      actionable: $('f-actionable').checked, policy: val('f-policy') || null,
+      mesh: mesh.map(m => m.label), mesh_ids: mesh.map(m => m.id),
+      references: refs, cites_internal: [...$('f-gjph').selectedOptions].map(o => o.value)
+    };
+  }
+
+  function render() {
+    const m = current(), s = GJ.stageOf(data, m.stage);
+    $('f-newthread-wrap').style.display = val('f-thread') === '__new' ? 'block' : 'none';
+    $('f-stage-q').textContent = s.question;
+    $('gj-preview-path').replaceChildren(GJ.pathway(data, m.stage));
+    GJ.mindMap($('gj-preview'), {...m, stageLabel: `Step ${s.n} · ${s.label}`,
+      threadTitle: m.thread === 'new' ? (m.new_thread_title || 'New problem') : GJ.threadOf(data, m.thread).title});
+    const body = [`Title: ${m.title}`, `Authors: ${m.authors.join(', ')}`, `Type: ${m.article_type}`,
+      `Step: ${s.n}. ${s.label}`, `Problem: ${m.problem}`, `Contribution: ${m.contribution}`, `Action: ${m.action}`,
+      `MeSH: ${m.mesh.join('; ')}`, '', 'Manuscript and Action Map file attached.'].join('\n').slice(0, 1800);
+    $('gj-mail').href = `mailto:research@epipulse.org?subject=${encodeURIComponent('GJPH submission: ' + (m.title || 'untitled'))}&body=${encodeURIComponent(body)}`;
+  }
+
+  function drawTags() {
+    $('f-mesh-tags').replaceChildren(...mesh.map((m, i) => el('span', {class: 'gj-tag'}, m.label,
+      el('button', {type: 'button', 'aria-label': 'Remove ' + m.label, onclick: () => { mesh.splice(i, 1); drawTags(); render(); }}, '×'))));
+  }
+
+  let timer;
+  $('f-mesh').addEventListener('input', () => {
+    clearTimeout(timer);
+    const q = val('f-mesh');
+    if (q.length < 3) { $('f-mesh-s').style.display = 'none'; return; }
+    timer = setTimeout(() => {
+      const look = m => fetch(`https://id.nlm.nih.gov/mesh/lookup/descriptor?label=${encodeURIComponent(q)}&match=${m}&limit=10`).then(r => r.json());
+      Promise.all([look('startswith'), look('contains')]).then(([a, b]) => {
+          const seen = new Set(), ql = q.toLowerCase();
+          const hits = [...a, ...b].filter(h => !seen.has(h.resource) && seen.add(h.resource))
+            .sort((x, y) => (y.label.toLowerCase() === ql) - (x.label.toLowerCase() === ql) || (x.label.toLowerCase().startsWith(ql) ? 0 : 1) - (y.label.toLowerCase().startsWith(ql) ? 0 : 1) || x.label.length - y.label.length)
+            .slice(0, 8);
+          const box = $('f-mesh-s');
+          box.replaceChildren(...hits.map(h => el('div', {onclick: () => {
+            const id = h.resource.split('/').pop();
+            if (!mesh.some(m => m.id === id)) mesh.push({id, label: h.label});
+            $('f-mesh').value = ''; box.style.display = 'none'; drawTags(); render();
+          }}, h.label)));
+          box.style.display = hits.length ? 'block' : 'none';
+        }).catch(() => {});
+    }, 250);
+  });
+
+  $('f-doi').addEventListener('keydown', e => {
+    if (e.key !== 'Enter') return;
+    e.preventDefault();
+    const doi = val('f-doi').replace(/^https?:\/\/(dx\.)?doi\.org\//, '');
+    if (!doi) return;
+    fetch(`https://api.crossref.org/works/${encodeURIComponent(doi)}`).then(r => { if (!r.ok) throw 0; return r.json(); }).then(j => {
+      const w = j.message, au = (w.author || [])[0];
+      const ref = {doi, title: (w.title || [''])[0], first_author: au ? `${au.family || ''} ${au.given ? au.given[0] : ''}`.trim() : '',
+        venue: (w['container-title'] || [''])[0], year: ((w.issued || {})['date-parts'] || [[null]])[0][0]};
+      refs.push(ref);
+      $('f-refs').append(el('li', {}, `${ref.first_author} et al. ${ref.title}. ${ref.venue} ${ref.year}. doi:${doi}`));
+      $('f-doi').value = ''; render();
+    }).catch(() => alert('That DOI was not found on Crossref. Please check it.'));
+  });
+
+  $('gj-download').addEventListener('click', () => {
+    const blob = new Blob([JSON.stringify(current(), null, 2)], {type: 'application/json'});
+    const a = el('a', {href: URL.createObjectURL(blob), download: 'gjph-action-map.json'});
+    document.body.append(a); a.click(); a.remove();
+  });
+
+  $('gj-form').addEventListener('input', render);
+  $('gj-form').addEventListener('change', render);
+  render();
+});
+</script>
+```
