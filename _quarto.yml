@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - data/news.json
 
 website:
   title: "EpiPulse"
@@ -40,6 +42,10 @@ website:
             text: CareGrid App
           - href: public_health_calendar.qmd
             text: Health Calendar
+          - href: community_medicine/index.qmd
+            text: Clinico-Social Case Taking
+          - href: public_health_news.qmd
+            text: Public Health News
           - href: public_health_data_analysis.qmd
             text: Resource Hub
           - href: ai_with_r.qmd
@@ -52,6 +58,8 @@ website:
             text: SRMA Tutorial
           - href: railway_setup.qmd
             text: Technical Documentation
+      - href: public_health_news.qmd
+        text: News
       - text: Community
         menu:
           - href: volunteer.qmd
@@ -62,6 +70,18 @@ website:
             text: Contact
           - href: support_us.qmd
             text: Support Us
+  sidebar:
+    - id: case-taking
+      title: "Clinico-Social Case Taking"
+      style: docked
+      contents:
+        - community_medicine/index.qmd
+        - community_medicine/general_proforma.qmd
+        - community_medicine/anc_pnc.qmd
+        - community_medicine/under5_pem.qmd
+        - community_medicine/ncd.qmd
+        - community_medicine/tuberculosis.qmd
+        - community_medicine/geriatric.qmd
   page-footer:
     left: "EpiPulse | Evidence to Action in Public Health"
     right:

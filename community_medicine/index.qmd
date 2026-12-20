@@ -1,0 +1,75 @@
+---
+title: "Clinico-Social Case Taking"
+description: "A wiki-style guide to community medicine case taking: every proforma question linked to why it is asked, probable viva questions with answers, public health relevance and current programme updates."
+toc: true
+toc-depth: 2
+---
+
+# Clinico-Social Case Taking: A Community Medicine Wiki
+
+A clinico-social case asks more than *what disease does this person have?* It also asks **why this person, in this family, in this place, got this disease, and what it is doing to their life**. This guide takes the standard community medicine proforma one question at a time. For each question it gives:
+
+- **Why we ask**: the epidemiological or social reasoning behind the question
+- **Viva**: questions examiners commonly ask, with model answers
+- **Public health relevance**: how the question links to programmes, indicators and policy
+- **Updates**: recent changes to national programmes and guidelines
+
+::: {.callout-warning}
+## Educational resource
+This page is for MBBS and postgraduate learning. Programme figures and guidelines change often. Check against the latest MoHFW, WHO and ICMR documents before you quote them in an exam or use them in practice. *Content last reviewed: December 2026.*
+:::
+
+## Proformas
+
+| Proforma | Use it for | Key tools |
+|---|---|---|
+| [General clinico-social proforma](general_proforma.qmd) | Any individual or family presentation | Kuppuswamy / Udai Pareek SES, 24-hour diet recall, levels of prevention |
+| [Antenatal & postnatal (ANC/PNC)](anc_pnc.qmd) | Pregnant or recently delivered mother | Obstetric formula, high-risk checklist, JSY/PMMVY/PMSMA |
+| [Under-five child / malnutrition](under5_pem.qmd) | Child with failure to thrive, PEM, diarrhoea, ARI | WHO growth standards, IMNCI, MUAC, UIP schedule |
+| [Non-communicable disease (HT/DM)](ncd.qmd) | Hypertension, diabetes, CVD risk | WHO STEPS, WHO CVD risk charts, NP-NCD |
+| [Tuberculosis](tuberculosis.qmd) | Pulmonary or extrapulmonary TB | NTEP case definitions, Ni-kshay, TPT |
+| [Geriatric](geriatric.qmd) | Elderly person | GDS-15, Katz ADL, Lawton IADL, NPHCE |
+
+## How a clinico-social case is presented
+
+1. **Introduction (one line):** "I am presenting the case of Mr X, a 52-year-old male from a nuclear Hindu family of upper-lower socio-economic status, residing in an urban slum for 10 years, migrated from Bihar for work..."
+2. **Clinical history:** presenting complaints, history of present illness *including health-seeking behaviour and expenditure*, past, personal, family, and treatment history.
+3. **Social history:** family, socio-economic status, environment, diet, psychosocial factors, and knowledge, attitude and practice (KAP).
+4. **Examination:** general, anthropometry, systemic examination.
+5. **Clinico-social diagnosis:** clinical diagnosis plus the family, social and environmental factors that affect cause, course, consequence and treatment.
+6. **Management:** a grid of *levels of prevention × individual / family / community*.
+
+::: {.callout-tip collapse="true"}
+## Viva: What is a clinico-social case, and how is it different from a clinical case?
+**A:** A clinical case aims at a diagnosis and its treatment. A clinico-social case studies the patient **as a member of a family and a community**. It looks at the social, economic, cultural and environmental factors that contributed to the disease, the disease's effect on the family, the use of health services, and the gaps in the health system ("levels of failure"). It then plans management across all levels of prevention, for the individual, family and community. It applies the **biopsychosocial model** (Engel, 1977) and the **epidemiological triad** (agent–host–environment).
+:::
+
+::: {.callout-tip collapse="true"}
+## Viva: What are "levels of failure" in a clinico-social case?
+**A:** These are points where the system failed to prevent the disease or its progression. Analyse them at each level:
+
+- **Individual / family:** lack of awareness, delayed care-seeking, poor adherence, addictions
+- **Community:** stigma, unsafe water and sanitation, no peer support
+- **Health system:** missed screening, no follow-up by ASHA or ANM, drug stock-outs, referral delay
+- **Policy / intersectoral:** scheme not reached the person (no ration card, no PM-JAY card), poverty, poor housing
+
+The *three-delays model* (delay in deciding, reaching and receiving care) is a useful way to frame this, especially for maternal cases.
+:::
+
+## Core concepts used throughout
+
+- **Levels of prevention:** see [Management grid](general_proforma.qmd#management)
+- **Socio-economic scales:** see [Socio-economic status](general_proforma.qmd#ses)
+- **Overcrowding and housing standards:** see [Environment](general_proforma.qmd#environment)
+- **Calorie and protein requirements (ICMR-NIN 2020):** see [Diet history](general_proforma.qmd#diet)
+- **Family types and family cycle:** see [Family history](general_proforma.qmd#family)
+
+## Sources
+
+- Park K. *Park's Textbook of Preventive and Social Medicine* (latest edition)
+- ICMR-NIN. *Nutrient Requirements for Indians*, 2020
+- MoHFW / NHM operational guidelines: NTEP, NP-NCD, RMNCAH+N, UIP, NPHCE
+- WHO: HEARTS technical package, child growth standards, STEPS manual
+- Structure informed by departmental clinico-social case formats used at AIIMS New Delhi and JIPMER, Puducherry
+
+*Spotted an error or have an update? Write to research@epipulse.org.*

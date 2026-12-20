@@ -1,0 +1,156 @@
+---
+title: "Geriatric Case Proforma"
+description: "Clinico-social case taking for an elderly person: system-wise complaints, disability, GDS-15, Katz ADL and Lawton IADL, NPHCE and schemes, with viva questions and answers and updates."
+toc: true
+toc-depth: 3
+---
+
+# Geriatric Case
+
+[← Back to Clinico-Social Case Taking](index.qmd) · Uses the [general proforma](general_proforma.qmd) for socio-economic, environmental and family history. For the elderly examination, see [general proforma § 11.3](general_proforma.qmd#elderly-exam).
+
+::: {.callout-note appearance="simple"}
+**How to read each box:** 🔎 *Why we ask & public health relevance* · 🎓 *Viva* · 🆕 *Updates*
+:::
+
+## 1. System-wise chief complaints {#complaints}
+
+| System | Ask about |
+|---|---|
+| Locomotor | Joint stiffness, pain, swelling, deformity, limited movement |
+| Neurological | Syncope, memory loss, dizziness, **falls**, incoordination, paralysis |
+| Cardiovascular | Breathlessness, oedema, palpitations; known hypertension, diabetes, CAD |
+| Respiratory | Cough, sputum, haemoptysis |
+| Skin | Itching, pigmentation |
+| Gastrointestinal | Appetite, heartburn, constipation, diarrhoea, difficulty swallowing |
+| Psychiatric | Depression, sleep disturbance |
+| Genitourinary | Frequency, urgency, dribbling, weak stream, **incontinence**, uterovaginal prolapse |
+| Vision and hearing | Visual change, hearing loss, vertigo, tinnitus |
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. What are the "geriatric giants" (the I's of geriatrics)?**
+A. **Immobility, Instability (falls), Incontinence, Intellectual impairment (dementia, delirium), Iatrogenesis (polypharmacy)**. Some lists add Isolation and Impaired vision and hearing.
+
+**Q. What is polypharmacy? How do you address it?**
+A. Regular use of **5 or more medicines**. It raises the risk of adverse drug reactions, falls and confusion. Review the list against the **Beers criteria** or STOPP/START, stop drugs that are no longer needed, and simplify the regimen.
+
+**Q. How do you screen for fall risk?**
+A. Ask about falls in the past year. The **Timed Up and Go test** (taking more than 12 seconds suggests high risk). Check vision, footwear, postural hypotension, sedative drugs, and home hazards (slippery floors, poor lighting, steep stairs, no grab rails).
+:::
+
+---
+
+## 2. Disability, social history and financial support {#disability}
+
+- **Disability:** difficulty with vision, hearing, walking, and using public transport.
+- **Social:** family support; times when physical limits affect social life; living alone; elder abuse or neglect.
+- **Financial:** pension and other benefits received; monthly health spending; dependence on children.
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+India is ageing quickly. **Over 10%** of the population is now 60 or older, and this is projected to reach about **20% by 2050** (UNFPA *India Ageing Report 2023*). **LASI Wave 1 (2017–18)** found that about three-quarters of older adults have at least one chronic disease and about 40% have some disability. Many older people, especially widows, are financially dependent.
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. What does the Maintenance and Welfare of Parents and Senior Citizens Act, 2007 provide?**
+A. Children and relatives are legally required to maintain senior citizens (60+) and parents. **Maintenance Tribunals** can order a monthly allowance. Abandoning a senior citizen is a punishable offence. States must set up old-age homes.
+
+**Q. Which schemes support the elderly?**
+A. **IGNOAPS** (Indira Gandhi National Old Age Pension, for BPL elderly: central share ₹200/month for ages 60–79 and ₹500 for 80+, topped up by states); **Rashtriya Vayoshri Yojana** (free assistive devices); **Atal Vayo Abhyuday Yojana**; **Elderline helpline 14567**; **PM-JAY** for all aged 70+.
+:::
+
+::: {.callout-warning collapse="true"}
+## 🆕 Updates
+- **PM-JAY extended (October 2024):** every citizen aged **70 and above**, regardless of income, gets ₹5 lakh per family per year of hospital cover through the **Ayushman Vay Vandana card**. This cover is in addition to the family's existing PM-JAY cover.
+- The **NPHCE** (National Programme for Health Care of the Elderly, 2010–11) runs geriatric OPDs and wards at district hospitals, Regional Geriatric Centres, and **National Centres for Ageing** at AIIMS New Delhi and MMC Chennai. Ayushman Arogya Mandirs include an **elderly and palliative care** service package.
+:::
+
+---
+
+## 3. Geriatric Depression Scale: short form (GDS-15) {#gds}
+
+These 15 yes/no questions are asked directly. The answer that **scores 1 point** (suggests depression) is shown.
+
+| # | Question | Scores 1 if |
+|---|---|---|
+| 1 | Are you basically satisfied with your life? | No |
+| 2 | Have you dropped many of your activities and interests? | Yes |
+| 3 | Do you feel that your life is empty? | Yes |
+| 4 | Do you often get bored? | Yes |
+| 5 | Are you in good spirits most of the time? | No |
+| 6 | Are you afraid that something bad is going to happen to you? | Yes |
+| 7 | Do you feel happy most of the time? | No |
+| 8 | Do you often feel helpless? | Yes |
+| 9 | Do you prefer to stay at home rather than going out and doing new things? | Yes |
+| 10 | Do you feel you have more problems with memory than most? | Yes |
+| 11 | Do you think it is wonderful to be alive now? | No |
+| 12 | Do you feel pretty worthless the way you are now? | Yes |
+| 13 | Do you feel full of energy? | No |
+| 14 | Do you feel that your situation is hopeless? | Yes |
+| 15 | Do you think that most people are better off than you are? | Yes |
+
+**Interpretation:** a score **>5 suggests depression** and needs a follow-up interview. A score **≥10 almost always indicates depression**.
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. Why use the GDS rather than other depression scales in the elderly?**
+A. It has simple yes/no answers and avoids somatic items (sleep, appetite, fatigue), which in the elderly may reflect physical illness rather than depression. It was developed by Yesavage and colleagues (1982); Sheikh and Yesavage made the short form in 1986.
+
+**Q. Where can a depressed elderly person get help?**
+A. Through the **District Mental Health Programme**, mental health services at Ayushman Arogya Mandirs, and **Tele-MANAS (14416)**.
+:::
+
+---
+
+## 4. Katz Index of Independence in Activities of Daily Living {#katz}
+
+Six activities score **1 point for independence** and **0 for dependence**: **bathing, dressing, toileting, transferring, continence, feeding**.
+
+**Total:** 6 = fully independent; 4 = moderate impairment; 2 or less = severe functional impairment.
+
+## 5. Lawton Instrumental Activities of Daily Living (IADL) {#iadl}
+
+Eight domains: **using the telephone, shopping, food preparation, housekeeping, laundry, mode of transport, responsibility for own medications, handling finances**. Score 0–8; a **lower score means more dependence**.
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. What is the difference between ADL and IADL?**
+A. **ADL** (basic self-care: Katz, Barthel) covers what is needed to survive at home. **IADL** (Lawton & Brody, 1969) covers the more complex tasks needed to live **independently in the community**. IADL is lost earlier, so it is sensitive to early functional decline, for example in early dementia.
+
+**Q. Can a low IADL score diagnose dementia?**
+A. **No.** Some proformas state that an IADL score "<5 indicates dementia", but this is only a **screening flag**. Confirm cognitive impairment with a cognitive test such as the **MMSE** (out of 30; below 24 suggests impairment, adjusted for education) or the **Hindi Mental State Examination** for low-literacy settings, and then clinical evaluation.
+
+**Q. What is the Barthel Index?**
+A. An ADL scale with 10 items scored 0–100, used often in stroke rehabilitation. A higher score means more independence.
+:::
+
+---
+
+## 6. Diagnosis and management {#management}
+
+Write a clinico-social diagnosis, for example: "*A 72-year-old widow with osteoarthritis of both knees, uncontrolled hypertension, bilateral immature cataract and probable depression (GDS 8), partially dependent in IADL (score 4), living alone in a two-storey house with steep stairs, dependent on an old-age pension...*"
+
+Then fill in the [levels-of-prevention grid](general_proforma.qmd#management):
+
+- **Primary:** physical activity, nutrition (calcium, vitamin D, protein), fall-proofing the home, influenza and pneumococcal vaccines where available, social participation
+- **Secondary:** screening for hypertension, diabetes, cancer, vision (cataract under the NPCBVI) and hearing (NPPCD); depression and cognitive screening; medication review
+- **Tertiary:** physiotherapy, assistive devices (Vayoshri), cataract surgery and spectacles, hearing aids, palliative care, home-based care
+- **Family:** caregiver support, preventing elder abuse
+- **Community:** day-care centres, senior citizens' associations, linking to pension and PM-JAY 70+
+
+---
+
+[← Back to Clinico-Social Case Taking](index.qmd) · [General proforma](general_proforma.qmd) · [ANC/PNC](anc_pnc.qmd) · [Under-five](under5_pem.qmd) · [NCD](ncd.qmd) · [TB](tuberculosis.qmd)
+
+## References {#references}
+
+1. Park K. *Park's Textbook of Preventive and Social Medicine*. 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Chapter: Preventive Medicine in Obstetrics, Paediatrics and Geriatrics.
+2. Ministry of Health and Family Welfare. *National Programme for Health Care of the Elderly (NPHCE): Operational Guidelines*. New Delhi: MoHFW. Available from: <https://mohfw.gov.in>
+3. International Institute for Population Sciences, NPHCE, MoHFW, Harvard T.H. Chan School of Public Health, USC. *Longitudinal Ageing Study in India (LASI) Wave 1, 2017–18, India Report*. Mumbai: IIPS; 2020.
+4. UNFPA, IIPS. *India Ageing Report 2023*. New Delhi: UNFPA; 2023.
+5. Sheikh JI, Yesavage JA. Geriatric Depression Scale (GDS): recent evidence and development of a shorter version. *Clin Gerontol*. 1986;5(1–2):165–73.
+6. Katz S, Downs TD, Cash HR, Grotz RC. Progress in development of the index of ADL. *Gerontologist*. 1970;10(1):20–30.
+7. Lawton MP, Brody EM. Assessment of older people: self-maintaining and instrumental activities of daily living. *Gerontologist*. 1969;9(3):179–86.
+8. National Health Authority. *Ayushman Bharat PM-JAY: Ayushman Vay Vandana*. Available from: <https://pmjay.gov.in>

@@ -1,0 +1,612 @@
+---
+title: "General Clinico-Social Proforma"
+description: "Each question of the general community medicine case proforma, with its rationale, viva questions and answers, public health relevance and recent updates."
+toc: true
+toc-depth: 3
+---
+
+# General Clinico-Social Proforma
+
+[← Back to Clinico-Social Case Taking](index.qmd)
+
+Each heading below is one part of the proforma. Open the boxes to see **why the question is asked**, **viva questions with answers**, and **recent updates**. Links jump to related questions on this page or to the [case-specific proformas](index.qmd#proformas).
+
+::: {.callout-note appearance="simple"}
+**How to read each box:** 🔎 *Why we ask & public health relevance* · 🎓 *Viva* · 🆕 *Updates*
+:::
+
+---
+
+## 1. Demographic details {#demographics}
+
+### 1.1 Name, age and sex {#age-sex}
+
+**Record:** name (or initials, for confidentiality), age in completed years (months for under-fives), sex.
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+- **Age and sex are the first epidemiological variables** ("person" in *time–place–person*). Many diseases have a typical age and sex pattern: diabetes and hypertension after 30, TB in the productive age group, anaemia in women of reproductive age.
+- Age decides **which programme the person falls under**: RMNCAH+N (mothers, children, adolescents), NP-NCD (≥30 years), NPHCE (≥60 years).
+- Sex brings up **gender as a social determinant**: neglect of the girl child, women's late care-seeking, and men's higher tobacco and alcohol use.
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. Why is age important in a clinico-social case?**
+A. It sets the risk profile, the expected milestones and nutritional requirement (RDA depends on age), eligibility for schemes (old-age pension at 60+, PM-JAY for everyone aged 70+), and which screening applies (NCD screening from 30 years).
+
+**Q. What is the sex ratio and the child sex ratio in India?**
+A. Sex ratio is females per 1000 males: 943 in Census 2011. NFHS-5 (2019–21) reported 1020 for the total population. The child sex ratio (0–6 years) was 918 in Census 2011. Sex ratio at birth in NFHS-5 was 929.
+
+**Q. What is the dependency ratio?**
+A. (Population aged 0–14 plus 65+) ÷ population aged 15–64 × 100. It shows the economic burden on the working-age population.
+:::
+
+### 1.2 Religion and caste {#religion-caste}
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+- Religion shapes **dietary habits** (vegetarianism, fasting), **beliefs about disease** and acceptance of contraception and vaccination.
+- Caste is a **structural social determinant of health**. It is linked to income, education and access to services, and decides eligibility for SC/ST welfare schemes and scholarships.
+- Ask sensitively and record only what is relevant to the case.
+:::
+
+::: {.callout-warning collapse="true"}
+## 🆕 Updates
+The next Census (the first digital Census) is notified with **reference date 1 March 2027** and will include caste enumeration. Until then, Census 2011 remains the denominator for most indicators. Projections come from the *Technical Group on Population Projections* (2020).
+:::
+
+### 1.3 Education {#education}
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+- Education predicts **health literacy, adherence and care-seeking**.
+- **Maternal education** is one of the strongest predictors of child survival, immunisation and nutrition.
+- Education is one of the three components of the [Kuppuswamy scale](#ses).
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. Define literacy as used in the Census.**
+A. A person aged 7 years or above who can both read and write with understanding in any language. Census 2011 literacy was 74.04% (males 82.14%, females 65.46%).
+
+**Q. Why does female literacy reduce infant mortality?**
+A. Through later marriage and first pregnancy, better birth spacing, more ANC and institutional delivery, better infant feeding and hygiene, earlier care-seeking for sick children, and more say in household decisions.
+:::
+
+### 1.4 Occupation {#occupation}
+
+**Record:** present (and past) occupation, nature of work, hours, organised or unorganised sector, government or private, social security coverage (ESI, PF).
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+- **Occupational exposure** may be the cause of the disease: silicosis, byssinosis, noise-induced hearing loss, pesticide poisoning, musculoskeletal disorders.
+- Occupation decides **income, social security and time available** for follow-up visits. Daily-wage workers often miss DOTS and NCD follow-up.
+- Occupation is a component of the [Kuppuswamy scale](#ses).
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. Name the benefits under the ESI Act, 1948.**
+A. Medical, sickness, maternity, disablement (temporary and permanent), dependants' benefit, funeral expenses, and unemployment allowance (Rajiv Gandhi Shramik Kalyan Yojana / Atal Bimit Vyakti Kalyan Yojana).
+
+**Q. What is an occupational history? Give a quick mnemonic.**
+A. A history of all jobs held, exposures, protective equipment, and similar illness in co-workers. A common mnemonic is **WHACS**: What do you do? How do you do it? Are you concerned about exposures? Co-workers with similar symptoms? Satisfied with your job?
+:::
+
+::: {.callout-warning collapse="true"}
+## 🆕 Updates
+The **four Labour Codes** (Wages; Industrial Relations; Social Security; Occupational Safety, Health & Working Conditions) were brought into force in November 2025. They consolidate 29 central labour laws, including parts of the Factories Act. The Social Security Code extends coverage to **gig and platform workers**. Unorganised workers can register on the **e-Shram** portal.
+:::
+
+### 1.5 Address, migration and nearest health facility {#address}
+
+**Record:** urban, rural or slum; duration of stay; migration (from where, since when, why); distance to the nearest health facility (Sub-centre or AAM, PHC, CHC, district hospital).
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+- "Place" is an epidemiological variable. Address tells you about endemic diseases (malaria, filariasis, fluorosis), environmental hazards and the urban–rural gradient.
+- **Migrants** often fall outside the health system: they lose ration-card and scheme benefits, miss immunisation and drop out of TB treatment.
+- **Distance to a facility** measures physical access, one of the dimensions of *access* (availability, accessibility, affordability, acceptability).
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. What are the population norms for health facilities in India?**
+
+| Facility | Plain areas | Hilly / tribal areas |
+|---|---|---|
+| Sub-centre (SHC-AAM) | 5,000 | 3,000 |
+| Primary Health Centre | 30,000 | 20,000 |
+| Community Health Centre | 1,20,000 | 80,000 |
+| ASHA | 1 per 1,000 population | 1 per habitation |
+| Anganwadi | 400–800 population | 300–800 |
+
+**Q. What is an Ayushman Arogya Mandir?**
+A. Sub-centres and PHCs upgraded (formerly Health & Wellness Centres, renamed in 2023) to provide **Comprehensive Primary Health Care**: 12 service packages, including NCD screening, mental health, eye/ENT, oral health, elderly and palliative care, and emergency services. The team is led by a **Community Health Officer (CHO)**.
+:::
+
+### 1.6 Marital status {#marital}
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+- Age at marriage affects fertility, maternal and child health. **Child marriage** leads to adolescent pregnancy, anaemia, low birth weight and maternal death.
+- It identifies **eligible couples** for family planning.
+- Widowhood and separation are risk factors for poverty, depression and neglect, especially in the elderly.
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. What is the legal age of marriage in India?**
+A. 18 years for women and 21 years for men (Prohibition of Child Marriage Act, 2006). NFHS-5: 23.3% of women aged 20–24 were married before 18.
+
+**Q. Define an eligible couple.**
+A. A currently married couple in which the wife is in the reproductive age group (15–49 years). In India there are about 150–180 per 1000 population.
+:::
+
+### 1.7 Pregnancy status and obstetric formula {#obstetric-formula}
+
+Record **G P A L** (Gravida, Para, Abortions, Living) for every married woman of reproductive age. See the [ANC/PNC proforma](anc_pnc.qmd) for detail.
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. Write the obstetric formula for a woman pregnant for the third time, with one previous live birth (now alive) and one abortion.**
+A. G3 P1 A1 L1.
+
+**Q. What is the difference between gravida and para?**
+A. Gravida is the number of pregnancies, including the current one, whatever the outcome. Para is the number of pregnancies that reached viability (≥28 weeks in India's legal definition, or ≥20 weeks in some international usage). Twins count as one parity.
+:::
+
+---
+
+## 2. Presenting complaints {#complaints}
+
+**Record:** in the patient's own words, in chronological order, with duration.
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+In community cases, the "complaint" may be a **finding from screening** with no symptoms (for example, hypertension found at an AAM CBAC camp). Record *how the disease came to notice*: symptoms, screening, or an incidental finding. That shows how well **secondary prevention** is working.
+:::
+
+---
+
+## 3. History of present illness, with treatment and health-seeking behaviour {#hpi}
+
+**Record:** onset and progression, in chronological order:
+
+- **where** treatment was sought (traditional healer → private practitioner → government facility?)
+- **who decided**, and why
+- **delay** between symptoms and first contact, and between first contact and diagnosis
+- **expenditure** incurred, including direct, indirect and loss of wages
+- **satisfaction** with the services
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+- The pathway to care shows **patient delay vs health-system delay**. This is the heart of "levels of failure".
+- Expenditure reveals **catastrophic health expenditure** and why patients drop out of treatment.
+- Satisfaction and choice of provider show the **acceptability** and perceived quality of public services.
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. What is health-seeking behaviour? What factors influence it?**
+A. Any action taken by people who perceive themselves as ill, to find a remedy. Andersen's behavioural model groups the influences as **predisposing** (age, education, beliefs), **enabling** (income, insurance, distance) and **need** (perceived and evaluated severity).
+
+**Q. What is catastrophic health expenditure?**
+A. Out-of-pocket health spending above a threshold share of household resources: **>10% of total household consumption or income** (SDG indicator 3.8.2), or >40% of capacity to pay (WHO).
+
+**Q. Explain the "three delays" model.**
+A. Thaddeus & Maine (1994): delay 1 in **deciding** to seek care; delay 2 in **reaching** the facility; delay 3 in **receiving** adequate care at the facility.
+:::
+
+::: {.callout-warning collapse="true"}
+## 🆕 Updates
+- **National Health Accounts:** out-of-pocket expenditure as a share of total health expenditure has fallen from about 64% (2013–14) to below 40% (NHA 2021–22). It remains high by global standards.
+- **PM-JAY** gives ₹5 lakh per family per year for secondary and tertiary hospitalisation. Since October 2024 it covers **all citizens aged 70+ regardless of income** (Ayushman Vay Vandana card).
+:::
+
+---
+
+## 4. Past history {#past}
+
+**Record:** previous similar episodes, hypertension, diabetes, TB, surgery, blood transfusion, allergies, trauma, hospital admissions.
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+- Comorbidities change management and prognosis: **TB–diabetes**, **TB–HIV**, hypertension with diabetes.
+- Blood transfusion is a risk factor for HBV, HCV and HIV.
+- Previous TB treatment changes the regimen and the risk of drug resistance.
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. Why screen TB patients for diabetes and HIV?**
+A. Diabetes roughly triples the risk of TB and worsens TB outcomes. HIV is the strongest risk factor for progression from latent to active TB. NTEP recommends **bidirectional screening** (TB–DM and TB–HIV), and universal HIV and diabetes testing of notified TB patients.
+:::
+
+---
+
+## 5. Personal history {#personal}
+
+### 5.1 Tobacco, alcohol and substance use {#addictions}
+
+**Record:** type (smoked or smokeless), age at initiation, quantity, duration, attempts to quit; for alcohol, frequency and quantity (standard drinks); for other substances, type and route.
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+- Tobacco is the leading preventable cause of death: a risk factor for CVD, cancer, COPD and TB.
+- Alcohol drives household poverty, domestic violence, injuries and liver disease.
+- Addiction diverts income from food and health care, so it is central to the **social diagnosis**.
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. How do you calculate pack-years?**
+A. Packs (20 cigarettes) smoked per day × years smoked. For bidis, about 4 bidis are often treated as 1 cigarette in Indian studies, though this varies.
+
+**Q. What are the 5 A's and 5 R's of tobacco cessation?**
+A. **5 A's** (for those willing to quit): Ask, Advise, Assess, Assist, Arrange follow-up. **5 R's** (for those not ready): Relevance, Risks, Rewards, Roadblocks, Repetition.
+
+**Q. What is the AUDIT score?**
+A. WHO's 10-item Alcohol Use Disorders Identification Test. A score of ≥8 suggests hazardous use; ≥20 suggests likely dependence. **CAGE** is a quick 4-item screen.
+
+**Q. What is the prevalence of tobacco use in India?**
+A. GATS-2 (2016–17): 28.6% of adults use tobacco in some form (smokeless 21.4%, smoking 10.7%).
+:::
+
+::: {.callout-warning collapse="true"}
+## 🆕 Updates
+- National Tobacco Quitline: **1800-11-2356**. mCessation: give a missed call to 011-22901701.
+- Laws: **COTPA 2003**; the **Prohibition of Electronic Cigarettes Act, 2019** bans e-cigarettes; tobacco-free educational institution (ToFEI) guidelines.
+- The **Magnitude of Substance Use in India (2019)** survey found alcohol use in 14.6% of people aged 10–75.
+- **Tele-MANAS (14416)** is the national tele-mental-health helpline and includes de-addiction counselling.
+:::
+
+### 5.2 Sleep, appetite, bowel and bladder habits, hygiene {#habits}
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+- Changes in appetite, weight and sleep can be early markers of TB, cancer, diabetes or depression.
+- **Open defecation** and poor hand hygiene are the route for faecal–oral diseases (diarrhoea, typhoid, worms, hepatitis A/E).
+- Bathing and nail hygiene link to scabies, worms and skin infections.
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. What are the critical times for handwashing?**
+A. After defecation, after cleaning a child's bottom, before preparing food, before eating, and before feeding a child. Washing with soap at these times reduces diarrhoeal disease by about 40%.
+:::
+
+### 5.3 Menstrual history (females) {#menstrual}
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+- Menorrhagia is an important cause of anaemia.
+- Menstrual hygiene practices are linked to RTIs.
+- Age at menarche and menopause is relevant to nutrition and to the risk of breast and endometrial cancer.
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. Which national schemes address menstrual hygiene?**
+A. The **Menstrual Hygiene Scheme** under RKSK (subsidised sanitary napkins through ASHAs), *Suvidha* oxo-biodegradable napkins at ₹1 through Jan Aushadhi Kendras, and state schemes. NFHS-5: 77.6% of women aged 15–24 use hygienic methods.
+:::
+
+---
+
+## 6. Family history {#family}
+
+### 6.1 Type of family and composition {#family-type}
+
+**Record:** a family tree (pedigree chart) with every member's age, sex, education, occupation, income and health status.
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+- The **family is the unit of care** in community medicine.
+- Family type decides the support system: a joint family gives caregivers, while a nuclear family may leave the elderly isolated.
+- The pedigree shows hereditary illness, TB contacts, and other family members who need care, such as under-fives, a pregnant woman or an eligible couple.
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. Classify families.**
+A. **Nuclear** (husband, wife and dependent children); **joint** (several nuclear families living together with a common kitchen and common property, headed by the eldest male); **three-generation** (grandparents, parents and children); **broken** (one parent absent through death, divorce or desertion).
+
+**Q. What are the stages of the family life cycle?**
+A. Duvall's model has 8 stages: beginning family, child-bearing, preschool, school-age, teenage, launching, middle-aged parents (empty nest), and ageing family. Each stage has typical health needs.
+
+**Q. What are the functions of a family?**
+A. Biological (reproduction, child care), psychological (emotional support), economic (income, sharing) and socio-cultural (socialisation, transmitting culture).
+:::
+
+### 6.2 Consanguinity {#consanguinity}
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. Why ask about consanguinity?**
+A. Consanguineous marriage (between second cousins or closer) raises the risk of **autosomal recessive disorders**, such as thalassaemia, sickle-cell disease and inborn errors of metabolism, and of congenital anomalies. It is relevant to premarital and genetic counselling.
+
+**Q. Which national mission targets sickle-cell disease?**
+A. The **National Sickle Cell Anaemia Elimination Mission**, launched in July 2023, aims to eliminate it as a public health problem by 2047. It provides screening of 7 crore people aged 0–40 years in tribal areas, and genetic status cards.
+:::
+
+### 6.3 Family relationships and response to the illness {#family-response}
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+Family support (reminding about drugs, preparing the right diet, accompanying to follow-up) strongly predicts adherence in TB, hypertension and diabetes. Family conflict, domestic violence and neglect of the elderly are **social diagnoses** in their own right.
+:::
+
+---
+
+## 7. Socio-economic status {#ses}
+
+**Record:** total family income, per capita income, education and occupation of the head of family, APL/BPL status, ration card (type and colour), and social security schemes availed.
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+SES is the strongest social determinant of health. It affects nutrition, housing, access to care and exposure to risk. It also decides **eligibility for schemes** (PDS, PM-JAY, pensions) and how realistic your management plan is. Recommending a diet the family cannot afford is a common viva pitfall.
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. Which SES scales are used in India?**
+
+| Scale | Setting | Parameters |
+|---|---|---|
+| **Modified Kuppuswamy** | Urban | Education and occupation of the head of family, total monthly family income. Score 3–29 → Upper (26–29), Upper middle (16–25), Lower middle (11–15), Upper lower (5–10), Lower (<5) |
+| **Modified B.G. Prasad** | Urban and rural | Per capita monthly income only. Classes I–V |
+| **Udai Pareek** | Rural | 9 items: caste, occupation, education, social participation, land, house, farm power, material possessions, family size |
+| **Pareek / SEWA scale, Tiwari scale** | Rural | Alternatives used in some studies |
+
+**Q. Why must income cut-offs be updated?**
+A. Because of inflation. Kuppuswamy and Prasad income slabs are revised using the **Consumer Price Index for Industrial Workers (CPI-IW)**. The current CPI-IW series has base year 2016 = 100, and a linking factor of 2.88 converts to the old 2001 base. Use the latest month's CPI-IW from the Labour Bureau.
+
+**Q. What is the poverty line?**
+A. The Tendulkar method (2011–12) set it at ₹33/day urban and ₹27/day rural per capita. The Rangarajan committee (2014) proposed ₹47 urban and ₹32 rural. NITI Aayog's **Multidimensional Poverty Index** reports that about 24.8 crore people moved out of multidimensional poverty between 2013–14 and 2022–23.
+:::
+
+::: {.callout-warning collapse="true"}
+## 🆕 Updates
+- **NFSA 2013:** covers 75% of the rural and 50% of the urban population. Antyodaya households get 35 kg of grain per household per month; priority households get 5 kg per person per month.
+- Under **PM Garib Kalyan Anna Yojana**, these grains are **free**, extended for 5 years from 1 January 2024.
+- **One Nation One Ration Card** allows ration portability for migrants.
+- Ration card colours differ by state, so record the *category* (AAY / PHH / non-priority) as well as the colour.
+:::
+
+---
+
+## 8. Environmental history {#environment}
+
+**Record:** type of house (pucca, semi-pucca, kutcha; owned or rented), number of rooms and people (overcrowding), lighting and ventilation, cooking fuel and kitchen (indoor air pollution), water source, storage and retrieval, toilet facility, waste disposal, drainage, animals and pets, vectors, and the occupational environment.
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+The environment is the third arm of the epidemiological triad. Overcrowding spreads TB, ARI and scabies. Biomass fuel causes ARI in children, COPD and low birth weight. Unsafe water and sanitation cause diarrhoea, typhoid, hepatitis and worms. Stagnant water breeds mosquitoes. Animals are linked to zoonoses (rabies, brucellosis, leptospirosis).
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva: Overcrowding standards
+**Q. What are the standards for overcrowding?**
+
+*Persons per room:* 1 room = 2 persons; 2 rooms = 3; 3 rooms = 5; 4 rooms = 7; 5 or more rooms = 10, plus 2 for each additional room.
+
+*Floor space per person:* ≥110 sq ft = 2 persons; 90–110 = 1.5; 70–90 = 1; 50–70 = 0.5; <50 sq ft = nil.
+
+*Counting rule:* infants under 1 year are not counted; children aged 1–10 count as half.
+
+*Sex separation:* people over 9 years of opposite sex, other than husband and wife, should not have to sleep in the same room.
+
+**Q. What are the criteria for healthful housing (rural)?**
+A. Set-back (open space) around the house; floor area per room of at least about 100 sq ft; windows of at least one-fifth of floor area, and doors plus windows of at least two-fifths; cross-ventilation; a kitchen separate from living rooms; a sanitary latrine; and a safe water supply.
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva: Water and sanitation
+**Q. What is a sanitary latrine?**
+A. One that keeps excreta out of reach of flies, animals and humans, and that does not contaminate surface water, ground water or soil, with no odour or nuisance. A pit latrine should be at least **15 m (50 ft)** from a water source and downhill from it.
+
+**Q. How is safe storage of drinking water judged?**
+A. A narrow-mouthed, covered vessel kept above floor level, with water drawn by a long-handled ladle or tap (not by dipping a hand or tumbler). Boil, chlorinate or filter the water. Residual chlorine should be **0.5 mg/L after 1 hour of contact**.
+
+**Q. Why ask about cooking fuel?**
+A. Solid fuel (wood, dung, crop residue, coal) in a poorly ventilated kitchen causes household air pollution. It is linked to childhood pneumonia, COPD, lung cancer, cataract, low birth weight and TB. NFHS-5: about 41% of households still primarily use solid fuel.
+:::
+
+::: {.callout-warning collapse="true"}
+## 🆕 Updates
+- **Jal Jeevan Mission (Har Ghar Jal):** functional household tap connection at **55 litres per capita per day** for every rural household. Rural tap coverage has risen from about 17% (2019) to over 80%.
+- **Swachh Bharat Mission (Grameen) Phase II:** sustaining ODF status ("ODF Plus"), with solid and liquid waste management.
+- **PM Ujjwala Yojana:** LPG connections for poor households (10 crore+). Ask whether the cylinder is actually refilled, because many households "stack" LPG with biomass.
+- **Housing for All:** PMAY-G and PMAY-U 2.0 (2024).
+:::
+
+---
+
+## 9. Diet history {#diet}
+
+**Record:** vegetarian or mixed diet; a **24-hour diet recall** (breakfast, lunch, snacks, dinner) with quantities; whether this is the usual diet; per capita salt and oil use (from the monthly household purchase ÷ number of consumption units); food taboos and beliefs; eating outside; intake of fruit, vegetables, fibre and refined carbohydrate.
+
+**Calculate:** calories and protein consumed vs required → *deficient / adequate / excess*.
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+India carries a **double burden of malnutrition**: undernutrition (stunting, wasting, anaemia) alongside overweight and diet-related NCDs. The diet history connects the disease to food insecurity, cultural practices and lifestyle. It is the basis of the dietary advice in your management plan.
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva: Requirements (ICMR-NIN 2020)
+**Q. What is the energy requirement of the Indian reference man and woman?**
+
+| Reference adult | Sedentary | Moderate | Heavy |
+|---|---|---|---|
+| Man (65 kg) | 2110 kcal | 2710 kcal | 3470 kcal |
+| Woman (55 kg) | 1660 kcal | 2130 kcal | 2720 kcal |
+
+**Extra in pregnancy:** +350 kcal/day in the 2nd and 3rd trimesters. **Extra in lactation:** +600 kcal (0–6 months) and +520 kcal (7–12 months).
+
+**Protein:** 0.83 g/kg/day for adults (about 54 g for the reference man, 46 g for the reference woman). Pregnancy adds 9.5 g (2nd trimester) and 22 g (3rd trimester). Lactation adds 17 g (0–6 months) and 13 g (7–12 months).
+
+**Q. How do you classify intake?**
+A. A common teaching convention: **<90% of requirement = deficient**, 90–110% = adequate, >110% = excess.
+
+**Q. What is a consumption unit?**
+A. A way to share household food among members by need. The adult male (sedentary) = 1.0; other members get coefficients by age, sex and activity (for example, adult woman ≈ 0.8). It is used to compute per capita salt and oil intake from household purchases.
+
+**Q. What are the limitations of the 24-hour recall?**
+A. Recall bias; one day may not represent the usual diet; difficulty estimating portion sizes; under-reporting by obese people. Remedies: repeat it on non-consecutive days, use standard household measures, add a food-frequency questionnaire.
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva: Quick calorie values for calculations
+| Item | Approx. energy | Approx. protein |
+|---|---|---|
+| Cereal (rice/atta), 100 g raw | 340–350 kcal | 7–12 g |
+| 1 chapati (≈30 g atta) | ≈100 kcal | ≈3 g |
+| Pulses (dal), 100 g raw | ≈340 kcal | 22–24 g |
+| Milk (cow), 100 mL | ≈67 kcal | ≈3.2 g |
+| Egg, 1 | ≈75 kcal | ≈6 g |
+| Oil/ghee, 1 g | 9 kcal | 0 |
+| Sugar, 1 g | 4 kcal | 0 |
+
+For exact values, use the NIN *Indian Food Composition Tables (IFCT 2017)*.
+:::
+
+::: {.callout-warning collapse="true"}
+## 🆕 Updates
+- **Salt:** WHO recommends **<5 g/day**. Indian intake is about 8–11 g/day.
+- **NIN Dietary Guidelines for Indians (2024):** "My Plate for the Day". It advises limiting oil to about 20–30 g/day, eating ≥400 g of fruit and vegetables, cutting ultra-processed foods (HFSS), and reading food labels.
+- **Eat Right India (FSSAI)**, trans-fat limit of 2% in oils and fats (2022), and fortified rice in PDS, ICDS and PM POSHAN.
+:::
+
+---
+
+## 10. Psychosocial history and KAP {#psychosocial}
+
+**Record:**
+
+- the patient's perception of the disease
+- stigma and social participation
+- relationships with others; stressors (debt, unemployment, disputes, disability)
+- **Knowledge, Attitude and Practice (KAP):** knowledge about the disease and its complications and about schemes; attitude (belief in modern medicine, superstitions, willingness to follow advice, gender bias); practice, and **why it differs from knowledge**
+
+::: {.callout-note collapse="true"}
+## 🔎 Why we ask & public health relevance
+The gap between knowledge and practice is where behaviour change communication must act. Stigma (TB, leprosy, HIV, mental illness) delays care and isolates the family. Psychosocial stress is a risk factor in its own right: depression is common with chronic illness.
+:::
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. Which tools screen for common mental disorders in the community?**
+A. GHQ-12 (General Health Questionnaire), PHQ-9 for depression (≥10 = moderate), GAD-7 for anxiety, K-10. Use **GDS-15** in the elderly (see the [geriatric proforma](geriatric.qmd)).
+
+**Q. Name models of health behaviour change.**
+A. Health Belief Model (perceived susceptibility, severity, benefits, barriers, cues to action, self-efficacy); the Transtheoretical (Stages of Change) model (precontemplation → contemplation → preparation → action → maintenance); the Theory of Planned Behaviour.
+:::
+
+### 10.1 Contacts (for communicable diseases) {#contacts}
+
+Record household, social and workplace contacts. These people need screening and chemoprophylaxis, for example TB preventive therapy (see the [TB proforma](tuberculosis.qmd#tpt)).
+
+### 10.2 Other family members {#other-members}
+
+In a family presentation, review every member: under-fives (growth, immunisation), adolescents, a pregnant woman, the eligible couple (contraception, and if none, why), the elderly (BP, sugar), and anyone with an addiction.
+
+---
+
+## 11. Examination {#examination}
+
+### 11.1 General physical examination and vitals {#gpe}
+
+Pallor, icterus, cyanosis, clubbing, lymphadenopathy, oedema; pulse, BP, respiratory rate, temperature; signs of nutritional deficiency (Bitot's spots, angular stomatitis, koilonychia, goitre, dental fluorosis).
+
+### 11.2 Anthropometry {#anthropometry}
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. What are the BMI cut-offs for Asian Indians?**
+A. Underweight <18.5; normal 18.5–22.9; overweight 23–24.9; obese ≥25 kg/m² (Consensus guidelines, 2009). The WHO international cut-offs are 25 for overweight and 30 for obese.
+
+**Q. What are the cut-offs for abdominal obesity?**
+A. Waist circumference ≥90 cm in men and ≥80 cm in women (Asian Indians). Waist-to-hip ratio >0.90 in men and >0.85 in women (WHO).
+
+**Q. How do you measure waist circumference?**
+A. At the midpoint between the lower margin of the last palpable rib and the top of the iliac crest, at the end of normal expiration, using a non-stretchable tape.
+
+For children, see [WHO growth standards and MUAC](under5_pem.qmd#anthropometry).
+:::
+
+### 11.3 Elderly-specific examination {#elderly-exam}
+
+Vision (finger counting at 6 m, cataract), hearing (whisper test, Rinne and Weber), dentition (missing teeth, dentures), feet (diabetic foot), joints, and the ADL score. See the [geriatric proforma](geriatric.qmd).
+
+---
+
+## 12. Investigations {#investigations}
+
+Record investigations already done (and where, and at what cost) and those planned. Prefer tests available free at the PHC or AAM under the **Free Diagnostics Service Initiative**, where the PHC list has about 63 tests.
+
+---
+
+## 13. Clinico-social diagnosis {#diagnosis}
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva: How to frame the diagnosis
+**Template:**
+"*[Clinical diagnosis with stage/control status]* in a *[age]*-year-old *[sex]*, belonging to a *[type]* family of *[SES class]*, living in *[housing/environment]*, with the following **positive factors**: ... and **negative factors**: ..., which have influenced the *cause / course / consequence / treatment* of the disease."
+
+**Example:**
+"Uncontrolled type 2 diabetes mellitus with peripheral neuropathy, in a 58-year-old male tailor from a nuclear family of upper-lower SES (Modified Kuppuswamy), with a sedentary lifestyle, a high-carbohydrate diet, a family history of diabetes and irregular drug intake because of cost and loss of wages. Positive factors: a literate, supportive wife and an AAM within 1 km."
+:::
+
+---
+
+## 14. Comprehensive management: levels of prevention {#management}
+
+| Level → / Mode ↓ | **Primary**<br>(health promotion, specific protection) | **Secondary**<br>(early diagnosis, treatment) | **Tertiary**<br>(disability limitation, rehabilitation) |
+|---|---|---|---|
+| **Individual** | ... | ... | ... |
+| **Family** | ... | ... | ... |
+| **Community** | ... | ... | ... |
+
+::: {.callout-tip collapse="true"}
+## 🎓 Viva
+**Q. What are the levels of prevention and their modes of intervention?**
+A. Leavell & Clark:
+
+| Level | Phase of disease | Modes |
+|---|---|---|
+| **Primordial** | Before risk factors appear | Preventing the emergence of risk factors: lifestyle, policy (e.g. salt and trans-fat regulation) |
+| **Primary** | Pre-pathogenesis | (1) Health promotion; (2) specific protection (immunisation, chemoprophylaxis) |
+| **Secondary** | Early pathogenesis | (3) Early diagnosis and treatment (screening, case-finding) |
+| **Tertiary** | Late pathogenesis | (4) Disability limitation; (5) rehabilitation (medical, vocational, social, psychological) |
+
+**Quaternary prevention** (Jamoulle, 1986) protects patients from overmedicalisation and unnecessary intervention.
+
+**Q. Distinguish impairment, disability and handicap.**
+A. **Impairment**: loss or abnormality of structure or function (e.g. amputation). **Disability**: restriction in performing an activity (cannot walk). **Handicap**: the resulting social disadvantage (cannot keep their job). The WHO ICF (2001) now uses *impairment, activity limitation, participation restriction*.
+
+**Q. Name the types of rehabilitation.**
+A. Medical, vocational, social and psychological rehabilitation. Under the **RPwD Act, 2016**, 21 disabilities are recognised, and people with benchmark disability (≥40%) get reservations and benefits through the **UDID card**.
+:::
+
+---
+
+[← Back to Clinico-Social Case Taking](index.qmd) · Case-specific: [ANC/PNC](anc_pnc.qmd) · [Under-five](under5_pem.qmd) · [NCD](ncd.qmd) · [TB](tuberculosis.qmd) · [Geriatric](geriatric.qmd)
+
+## References {#references}
+
+1. Park K. *Park's Textbook of Preventive and Social Medicine*. 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Chapters: Concept of Health and Disease; Medicine and Social Sciences; Environment and Health; Nutrition and Health.
+2. ICMR–National Institute of Nutrition. *Nutrient Requirements for Indians: Recommended Dietary Allowances and Estimated Average Requirements*. Hyderabad: ICMR-NIN; 2020. Available from: <https://www.nin.res.in>
+3. ICMR–National Institute of Nutrition. *Dietary Guidelines for Indians*. Hyderabad: ICMR-NIN; 2024.
+4. Longvah T, Ananthan R, Bhaskarachary K, Venkaiah K. *Indian Food Composition Tables 2017*. Hyderabad: ICMR-NIN; 2017.
+5. Labour Bureau, Ministry of Labour & Employment. *Consumer Price Index for Industrial Workers (CPI-IW)*, monthly releases. Available from: <https://labourbureau.gov.in>
+6. Ministry of Health and Family Welfare. *Indian Public Health Standards (IPHS) 2022*. New Delhi: MoHFW; 2022. Available from: <https://nhm.gov.in>
+7. Ministry of Health and Family Welfare. *National Health Accounts Estimates for India*. National Health Systems Resource Centre. Available from: <https://nhsrcindia.org>
+8. Press Information Bureau. *Four Labour Codes brought into force*. Ministry of Labour & Employment; 21 November 2025. Available from: <https://pib.gov.in/PressReleasePage.aspx?PRID=2192463>
+9. International Institute for Population Sciences. *NFHS-5 (2019–21) India Report*. Mumbai: IIPS; 2021. Available from: <https://rchiips.org/nfhs/>
+10. Tata Institute of Social Sciences, MoHFW. *Global Adult Tobacco Survey (GATS-2) India 2016–17*. New Delhi: MoHFW; 2018.
+11. Ambekar A, Agrawal A, Rao R, et al. *Magnitude of Substance Use in India*. New Delhi: Ministry of Social Justice and Empowerment; 2019.
+12. Jal Jeevan Mission dashboard. Available from: <https://ejalshakti.gov.in/jjmreport/JJMIndia.aspx>
+13. National Food Security Portal. Available from: <https://nfsa.gov.in>
+14. Leavell HR, Clark EG. *Preventive Medicine for the Doctor in his Community*. 3rd ed. New York: McGraw-Hill; 1965.
