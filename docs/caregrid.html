@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="CareGrid v2 is Epinava’s free, open-source, offline-first app for grid-based community health and environmental surveillance: houses, families, places, visit plans and alerts.">
 
-<title>CareGrid App – Epinava</title>
+<title>CareGrid: One Health surveillance, house by house – Epinava</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -71,12 +72,12 @@ ul.task-list li input[type="checkbox"] {
 <style>html{ scroll-behavior: smooth; }</style>
 
 
-<meta property="og:title" content="CareGrid App – Epinava">
-<meta property="og:description" content="Epinava is a not-for-profit public health organisation in India: evidence, equity and action for healthier communities.">
+<meta property="og:title" content="CareGrid: One Health surveillance, house by house">
+<meta property="og:description" content="CareGrid v2 is Epinava’s free, open-source, offline-first app for grid-based community health and environmental surveillance: houses, families, places, visit plans and alerts.">
 <meta property="og:site_name" content="Epinava">
 </head>
 
-<body class="nav-fixed quarto-light">
+<body class="nav-fixed fullcontent quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -241,35 +242,21 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<div id="quarto-content" class="quarto-container page-layout-custom page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#about-caregrid" id="toc-about-caregrid" class="nav-link active" data-scroll-target="#about-caregrid">About CareGrid</a></li>
-  <li><a href="#development-status" id="toc-development-status" class="nav-link" data-scroll-target="#development-status">Development Status</a></li>
-  <li><a href="#future-user-manual" id="toc-future-user-manual" class="nav-link" data-scroll-target="#future-user-manual">Future User Manual</a></li>
-  <li><a href="#future-download-links" id="toc-future-download-links" class="nav-link" data-scroll-target="#future-download-links">Future Download Links</a>
-  <ul class="collapse">
-  <li><a href="#mobile" id="toc-mobile" class="nav-link" data-scroll-target="#mobile">Mobile</a></li>
-  <li><a href="#desktop" id="toc-desktop" class="nav-link" data-scroll-target="#desktop">Desktop</a></li>
-  </ul></li>
-  <li><a href="#planned-support" id="toc-planned-support" class="nav-link" data-scroll-target="#planned-support">Planned Support</a></li>
-  <li><a href="#contact" id="toc-contact" class="nav-link" data-scroll-target="#contact">Contact</a></li>
-  </ul>
-</nav>
-    </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">CareGrid App</h1>
+<h1 class="title">CareGrid</h1>
 </div>
 
+<div>
+  <div class="description">
+    CareGrid v2 is Epinava’s free, open-source, offline-first app for grid-based community health and environmental surveillance: houses, families, places, visit plans and alerts.
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -284,56 +271,157 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="about-caregrid" class="level2">
-<h2 class="anchored" data-anchor-id="about-caregrid">About CareGrid</h2>
-<p>CareGrid is an upcoming Epinava digital platform being developed to support public health workflows, coordination, and implementation efficiency.</p>
+<style>
+#title-block-header, .quarto-title-block { display: none !important; }
+.cg-wrap { max-width: 1320px; margin: 0 auto; padding: 0 2rem; }
+.cg-hero { background: radial-gradient(900px 400px at 90% 0%, rgba(127,209,185,.25), transparent 60%), linear-gradient(120deg,#0b2f2a,#0e4c45 55%,#14532d); color: #fff; padding: 4rem 0 3.5rem; }
+.cg-hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3rem; align-items: center; }
+.cg-kicker { font: 700 .8rem/1 Inter, sans-serif; letter-spacing: .2em; color: #F2B632; text-transform: uppercase; }
+.cg-hero h1 { color: #fff; font-size: clamp(2.2rem, 4vw, 3.4rem); line-height: 1.08; margin: .9rem 0 1rem; }
+.cg-hero .lead { color: #d7ebe4; font-size: 1.15rem; max-width: 40rem; }
+.cg-badges { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1.2rem 0 0; }
+.cg-badges span { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); border-radius: 999px; padding: .3rem .8rem; font-size: .82rem; font-weight: 600; }
+.cg-cta { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.6rem; }
+.cg-cta a { text-decoration: none; font-weight: 700; border-radius: .6rem; padding: .75rem 1.25rem; }
+.cg-cta .p { background: #F2B632; color: #0b2f2a; } .cg-cta .g { border: 1.5px solid rgba(255,255,255,.6); color: #fff; }
+.cg-grid-art { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.18); border-radius: 1.2rem; padding: 1.2rem; }
+.cg-grid-art svg { width: 100%; height: auto; display: block; }
+.cg-sec { padding: 3.2rem 0; } .cg-sec.alt { background: #f3f7f5; }
+.cg-sec h2 { margin-top: 0; font-size: 1.9rem; }
+.cg-sub { color: #5f6f69; max-width: 52rem; margin-bottom: 1.6rem; font-size: 1.05rem; }
+.cg-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+.cg-card { background: #fff; border: 1px solid #e3ebe8; border-radius: 1rem; padding: 1.3rem; box-shadow: 0 6px 24px rgba(11,47,42,.05); }
+.cg-card h3 { font-size: 1.1rem; margin: .3rem 0 .4rem; }
+.cg-card p, .cg-card li { color: #4b5a55; font-size: .93rem; }
+.cg-card ul { padding-left: 1.1rem; margin: 0; }
+.cg-ic { font-size: 1.5rem; }
+.cg-steps { counter-reset: s; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+.cg-steps div { background: #fff; border: 1px solid #e3ebe8; border-radius: 1rem; padding: 1.2rem; position: relative; }
+.cg-steps div::before { counter-increment: s; content: counter(s); position: absolute; top: -14px; left: 16px; background: #c2410c; color: #fff; font-weight: 800; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: .85rem; }
+.cg-steps b { display: block; margin: .3rem 0; color: #0b2f2a; }
+.cg-steps span { font-size: .92rem; color: #4b5a55; }
+.cg-status { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+.cg-status h3 { margin-top: 0; font-size: 1.2rem; }
+.cg-ok li::marker { content: "✓  "; color: #0e6b61; } .cg-next li::marker { content: "→  "; color: #c2410c; }
+.cg-code { background: #0b2f2a; color: #e6f2ee; border-radius: .8rem; padding: 1rem 1.2rem; font: .88rem/1.6 ui-monospace, Consolas, monospace; overflow-x: auto; }
+.cg-note { background: #fff8e6; border: 1px solid #f2d48a; border-radius: .8rem; padding: .9rem 1.1rem; font-size: .92rem; }
+@media (max-width: 992px) { .cg-hero-grid, .cg-status { grid-template-columns: 1fr; } .cg-cards { grid-template-columns: 1fr 1fr; } .cg-steps { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .cg-cards, .cg-steps { grid-template-columns: 1fr; } }
+</style>
+
+<section class="cg-hero">
+  <div class="cg-wrap cg-hero-grid">
+    <div>
+      <div class="cg-kicker">An Epinava app · Version 2</div>
+      <h1>CareGrid: One Health surveillance, house by house</h1>
+      <p class="lead">A free, open-source app that divides a field area into small grids of 50 to 100 houses, maps the houses, families, people and public-health places in each grid, and turns that data into a daily visit plan and alerts for action.</p>
+      <div class="cg-badges"><span>Works offline</span><span>Android, browser, laptop</span><span>Built for older phones</span><span>Open source (MIT)</span><span>No Aadhaar, no biometrics</span></div>
+      <div class="cg-cta">
+        <a class="p" href="https://github.com/epipulse/care_gride_v2" target="_blank" rel="noopener">View the code on GitHub</a>
+        <a class="g" href="#try-it">Try the demo</a>
+        <a class="g" href="contact.html">Pilot it with us</a>
+      </div>
+    </div>
+    <div class="cg-grid-art" aria-hidden="true">
+      <svg viewbox="0 0 400 300">
+        <defs><pattern id="g" width="80" height="75" patternunits="userSpaceOnUse"><rect width="80" height="75" fill="none" stroke="rgba(255,255,255,.25)" stroke-dasharray="4 4"></rect></pattern></defs>
+        <rect width="400" height="300" fill="url(#g)"></rect>
+        <g fill="#7FD1B9">
+          <rect x="22" y="18" width="14" height="12" rx="2"></rect><rect x="48" y="40" width="14" height="12" rx="2"></rect><rect x="104" y="22" width="14" height="12" rx="2"></rect><rect x="128" y="50" width="14" height="12" rx="2"></rect>
+          <rect x="190" y="30" width="14" height="12" rx="2"></rect><rect x="262" y="20" width="14" height="12" rx="2"></rect><rect x="300" y="48" width="14" height="12" rx="2"></rect><rect x="345" y="25" width="14" height="12" rx="2"></rect>
+          <rect x="30" y="100" width="14" height="12" rx="2"></rect><rect x="110" y="95" width="14" height="12" rx="2"></rect><rect x="200" y="110" width="14" height="12" rx="2"></rect><rect x="280" y="100" width="14" height="12" rx="2"></rect>
+          <rect x="40" y="180" width="14" height="12" rx="2"></rect><rect x="120" y="170" width="14" height="12" rx="2"></rect><rect x="210" y="185" width="14" height="12" rx="2"></rect><rect x="330" y="175" width="14" height="12" rx="2"></rect>
+          <rect x="60" y="250" width="14" height="12" rx="2"></rect><rect x="150" y="255" width="14" height="12" rx="2"></rect><rect x="250" y="245" width="14" height="12" rx="2"></rect><rect x="350" y="260" width="14" height="12" rx="2"></rect>
+        </g>
+        <rect x="160" y="75" width="80" height="75" fill="rgba(242,182,50,.18)" stroke="#F2B632" stroke-width="2"></rect>
+        <polyline points="168,92 197,116 215,140 232,104" fill="none" stroke="#F2B632" stroke-width="2.5" stroke-dasharray="5 4"></polyline>
+        <circle cx="168" cy="92" r="5" fill="#c2410c"></circle><circle cx="197" cy="116" r="5" fill="#F2B632"></circle><circle cx="215" cy="140" r="5" fill="#F2B632"></circle><circle cx="232" cy="104" r="5" fill="#F2B632"></circle>
+        <circle cx="300" cy="215" r="34" fill="rgba(194,65,12,.15)" stroke="#c2410c" stroke-width="1.5"></circle><circle cx="300" cy="215" r="5" fill="#c2410c"></circle>
+        <text x="245" y="270" fill="#fff" font-size="12" font-family="Inter,Segoe UI,sans-serif">breeding site · flight range</text>
+        <text x="160" y="168" fill="#F2B632" font-size="12" font-family="Inter,Segoe UI,sans-serif">today's visit route</text>
+      </svg>
+    </div>
+  </div>
 </section>
-<section id="development-status" class="level2">
-<h2 class="anchored" data-anchor-id="development-status">Development Status</h2>
-<p>CareGrid is currently under development. Public release links will be activated once testing, compliance, and deployment are complete.</p>
+
+<section class="cg-sec">
+  <div class="cg-wrap">
+    <h2>What CareGrid maps in each grid</h2>
+    <p class="cg-sub">Each grid has a GPS centre, one field staff member and a volunteer. Everything recorded is linked to a place, so problems can be seen on the map and acted on.</p>
+    <div class="cg-cards">
+      <div class="cg-card"><div class="cg-ic">🏠</div><h3>Houses and families</h3><p>Every house with its living environment, every family and person, with a permanent HDSS-style ID. Marriages, moves, family splits, deaths and returns are recorded without losing history.</p></div>
+      <div class="cg-card"><div class="cg-ic">📍</div><h3>Public-health places</h3><p>Breeding sites, drains, water sources, eateries, markets, garbage points, animals, schools, Anganwadis, workplaces and health facilities at every level, with your own site types.</p></div>
+      <div class="cg-card"><div class="cg-ic">🗓️</div><h3>Visit plan</h3><p>Antenatal and postnatal visits, vaccines, child growth, NCD and TB follow-up, referrals and rechecks, arranged in walking order, with urgent items first.</p></div>
+      <div class="cg-card"><div class="cg-ic">🦟</div><h3>Surveillance and alerts</h3><p>Aedes larval indices, illness reports by IDSP syndrome, cluster detection, mosquito flight-range rings and the nearest facility with the service needed.</p></div>
+      <div class="cg-card"><div class="cg-ic">👶</div><h3>Child health</h3><p>WHO growth z-scores calculated automatically, the Universal Immunisation Programme schedule, zero-dose children, and reasons for missed vaccines.</p></div>
+      <div class="cg-card"><div class="cg-ic">🐕</div><h3>One Health</h3><p>Household and free-roaming animals, animal bite follow-up, bird and livestock death alerts, food sellers with FSSAI hygiene checklists, and environment readings (noise, PM2.5, heat).</p></div>
+    </div>
+  </div>
 </section>
-<section id="future-user-manual" class="level2">
-<h2 class="anchored" data-anchor-id="future-user-manual">Future User Manual</h2>
-<p>The user manual will be published here after release:</p>
-<ul>
-<li>Web Manual: [Coming soon]</li>
-<li>PDF Manual: [Coming soon]</li>
-<li>Quick Start Guide: [Coming soon]</li>
-</ul>
+
+<section class="cg-sec alt">
+  <div class="cg-wrap">
+    <h2>A field visit in four steps</h2>
+    <p class="cg-sub">Forms ask only the vital questions, use skip logic by age and sex, and fill in what the app already knows, so each visit stays short.</p>
+    <div class="cg-steps">
+      <div><b>Open the visit plan</b><span>Today's stops in walking order. "Order from where I am" uses the phone's GPS.</span></div>
+      <div><b>Visit the house</b><span>At a revisit, tap "No change" or edit only what changed. A container check takes about 10 seconds.</span></div>
+      <div><b>Record changes</b><span>New members, moves and exits. The person's ID never changes and every change is kept.</span></div>
+      <div><b>Report and act</b><span>Illness reports feed the Alerts tab, which finds clusters and suggests interventions with reasons and references.</span></div>
+    </div>
+  </div>
 </section>
-<section id="future-download-links" class="level2">
-<h2 class="anchored" data-anchor-id="future-download-links">Future Download Links</h2>
-<section id="mobile" class="level3">
-<h3 class="anchored" data-anchor-id="mobile">Mobile</h3>
-<ul>
-<li>Google Play Store: [Coming soon]</li>
-<li>Apple App Store: [Coming soon]</li>
-</ul>
+
+<section class="cg-sec">
+  <div class="cg-wrap">
+    <h2>Who uses it</h2>
+    <div class="cg-cards">
+      <div class="cg-card"><h3>Field staff and volunteers</h3><ul><li>House-to-house enumeration and follow-up</li><li>Container checks and illness reports</li><li>Medicine and supply kits</li></ul></div>
+      <div class="cg-card"><h3>Supervisors and programme managers</h3><ul><li>Grid risk profiles and screening plans</li><li>Team-days and supplies from what is due</li><li>Government data import and request letters</li></ul></div>
+      <div class="cg-card"><h3>Families, shops and departments</h3><ul><li>Families report problems and request services</li><li>Shops keep price lists and hygiene grades</li><li>Municipal, veterinary and water staff close reported problems with a photo</li></ul></div>
+    </div>
+  </div>
 </section>
-<section id="desktop" class="level3">
-<h3 class="anchored" data-anchor-id="desktop">Desktop</h3>
-<ul>
-<li>Windows Installer: [Coming soon]</li>
-</ul>
+
+<section class="cg-sec alt" id="status">
+  <div class="cg-wrap">
+    <h2>Where the project stands</h2>
+    <div class="cg-status">
+      <div class="cg-card cg-ok"><h3>Ready in version 2</h3><ul>
+        <li>Offline app for Android (via Capacitor), any browser and laptops</li>
+        <li>Encrypted backups locked with a recovery code; optional sync server</li>
+        <li>Forms library: house environment, diet (HDDS, 24-hour recall, IYCF), CBAC, AUDIT-C, PHQ-2, RBSK school screening, workplace OSH checklists</li>
+        <li>QR health cards with no personal data in the code</li>
+        <li>Admin page for a local server (NAS), with local AI for photos</li>
+        <li>Automated tests for the core logic</li></ul></div>
+      <div class="cg-card cg-next"><h3>Next steps</h3><ul>
+        <li>User accounts and roles on the server, each user seeing only their grids</li>
+        <li>Supervisor dashboard across grids</li>
+        <li>Telugu labels</li>
+        <li>Android app package for installation</li>
+        <li>Grid boundaries and offline map tiles</li>
+        <li>Full ANC, PNC, CBAC and RBSK clinical checklists</li></ul></div>
+    </div>
+    <p class="cg-note" style="margin-top:1.2rem"><b>Not a medical device.</b> Thresholds and schedules follow Indian programme guidelines as cited in the app. Confirm them with district programme officers before field use. The demo uses made-up people only.</p>
+  </div>
 </section>
+
+<section class="cg-sec" id="try-it">
+  <div class="cg-wrap">
+    <h2>Try it on a computer (2 minutes)</h2>
+    <p class="cg-sub">You need <a href="https://nodejs.org/" target="_blank" rel="noopener">Node.js</a>. Download the code from GitHub, then run:</p>
+    <div class="cg-code">npm install<br>npm start&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;# then open http://localhost:8790</div>
+    <p style="margin-top:1rem">In the app, open <b>Settings → Turn on training mode → Load demo grid</b>.</p>
+    <p><a class="gj-btn" href="https://github.com/epipulse/care_gride_v2" target="_blank" rel="noopener" style="background:#0e6b61;color:#fff;border-radius:.6rem;padding:.6rem 1.1rem;text-decoration:none;font-weight:700">Get the code on GitHub</a>
+       &nbsp; <a href="https://github.com/epipulse/care_gride_v2/blob/main/docs/LITERATURE_REVIEW.md" target="_blank" rel="noopener">Read the literature review of similar tools →</a></p>
+    <h3 style="margin-top:2rem">Partner with us</h3>
+    <p>We are looking for districts, medical colleges and community health programmes to pilot CareGrid in a few grids. <a href="contact.html">Contact us →</a></p>
+  </div>
 </section>
-<section id="planned-support" class="level2">
-<h2 class="anchored" data-anchor-id="planned-support">Planned Support</h2>
-<ul>
-<li>Release notes and version history</li>
-<li>Onboarding tutorials</li>
-<li>FAQ and troubleshooting</li>
-<li>Helpdesk contact pathway</li>
-</ul>
-</section>
-<section id="contact" class="level2">
-<h2 class="anchored" data-anchor-id="contact">Contact</h2>
-<p>For pilot collaboration or early technical discussions, use <a href="./contact.html#partner">Contact</a>.</p>
 
 
-</section>
 
-<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
