@@ -50,6 +50,8 @@ website:
             text: Instructions for authors
           - href: submit.qmd
             text: Action Map and submission
+          - href: status.qmd
+            text: Track your manuscript
       - text: Reviewers
         menu:
           - href: for-reviewers.qmd

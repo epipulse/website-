@@ -1,0 +1,63 @@
+---
+title: "Track your manuscript"
+description: "Check the stage of your manuscript at JEAPH using its manuscript number and the email address you submitted from."
+title-block-banner: true
+---
+
+Enter the manuscript number from our acknowledgement email and the email address you submitted from. You will see the current stage and the date it began. To protect authors and reviewers, this page never shows titles, names of editors or reviewers, or the content of decisions; these always come to you by email.
+
+```{=html}
+<script src="gjph.js"></script>
+<form id="st-form" class="st-form" autocomplete="on">
+  <label>Manuscript number<input id="st-id" name="id" placeholder="JEAPH-2027-0001" required pattern="[Jj][Ee][Aa][Pp][Hh]-\d{4}-\d{4}"></label>
+  <label>Email address used to submit<input id="st-email" name="email" type="email" placeholder="you@institution.edu" required></label>
+  <button type="submit" class="btn btn-primary">Check status</button>
+</form>
+<div id="st-result" class="st-result" aria-live="polite"></div>
+<ol id="st-path" class="st-path">
+  <li>Submitted</li><li>Initial checks</li><li>With the editors</li><li>Under review</li>
+  <li>Decision</li><li>Revision</li><li>Accepted</li><li>Production</li><li>Published</li>
+</ol>
+<style>
+.st-form{display:grid;grid-template-columns:1fr 1fr auto;gap:1rem;align-items:end;max-width:900px;margin:1.5rem 0}
+.st-form label{display:flex;flex-direction:column;font-weight:600;font-size:.9rem;gap:.35rem}
+.st-form input{padding:.55rem .7rem;border:1px solid #b7c4bf;border-radius:6px;font-weight:400}
+.st-result{min-height:1rem;margin:1rem 0;max-width:900px}
+.st-card{border-left:5px solid #0e6b61;background:#f3f7f5;padding:1rem 1.25rem;border-radius:6px}
+.st-card.err{border-color:#c2410c;background:#fff4ec}
+.st-card .stage{font-size:1.3rem;font-weight:700;color:#0b2f2a}
+.st-path{display:flex;flex-wrap:wrap;gap:.4rem;padding:0;list-style:none;counter-reset:s;margin:1.5rem 0}
+.st-path li{counter-increment:s;padding:.35rem .75rem;border-radius:999px;background:#eef2f1;color:#475569;font-size:.85rem}
+.st-path li::before{content:counter(s) ". "}
+.st-path li.done{background:#cfe5df;color:#0b2f2a}.st-path li.now{background:#0e6b61;color:#fff;font-weight:600}
+@media(max-width:760px){.st-form{grid-template-columns:1fr}}
+</style>
+<script>
+(function () {
+  // map the 20 internal stages (0-19) onto the 9 steps shown above
+  const STEP = [0,1,1,1,2,2,3,3,3,4,5,5,5,6,7,7,7,8,4,4];
+  const form = document.getElementById('st-form'), box = document.getElementById('st-result');
+  const show = (html, err) => { box.innerHTML = '<div class="st-card' + (err ? ' err' : '') + '">' + html + '</div>'; };
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const mark = i => document.querySelectorAll('#st-path li').forEach((li, k) => { li.className = i < 0 ? '' : k < i ? 'done' : k === i ? 'now' : ''; });
+  form.addEventListener('submit', async ev => {
+    ev.preventDefault(); mark(-1);
+    const url = (window.GJ && GJ.STATUS_URL) || '';
+    if (!url) { show('The online status check opens soon. Until then, please write to the editorial office with your manuscript number.', true); return; }
+    show('Checking…');
+    try {
+      const q = new URLSearchParams({ id: document.getElementById('st-id').value, email: document.getElementById('st-email').value });
+      const r = await (await fetch(url + '?' + q.toString())).json();
+      if (!r.ok) { show(esc(r.message), true); return; }
+      let h = '<div>' + esc(r.id) + '</div><div class="stage">' + esc(r.stage) + '</div>';
+      if (r.since) h += '<div>Since ' + esc(r.since) + (r.received ? ' · received ' + esc(r.received) : '') + '</div>';
+      if (r.due) h += '<div><strong>Revision due: ' + esc(r.due) + '</strong></div>';
+      if (r.link && /^https:\/\//.test(r.link)) h += '<div><a href="' + esc(r.link) + '">Read the published article</a></div>';
+      show(h); mark(STEP[r.step] !== undefined ? STEP[r.step] : -1);
+    } catch (e) { show('The status service could not be reached. Please try again later.', true); }
+  });
+})();
+</script>
+```
+
+**Typical times:** initial checks within 7 days; first decision within about 6 weeks; publication within 2–3 weeks of acceptance. See [How the journal works](editorial-workflow.qmd).

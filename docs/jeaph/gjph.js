@@ -7,6 +7,8 @@ window.GJ = (function () {
   let cache = null;
   // Journal contact email: set it here once the organisation's mailbox exists ('' = not yet).
   const EMAIL = '';
+  // Author status lookup: paste the Apps Script web app URL (ends in /exec) after deploying it.
+  const STATUS_URL = '';
   document.addEventListener('DOMContentLoaded', () => document.querySelectorAll('.gj-email').forEach(n => {
     n.textContent = EMAIL || 'the editorial office (email address coming soon)'; }));
   // Folder that holds gjph.js (the journal root), so pages in sub-folders find data and links.
@@ -109,5 +111,5 @@ window.GJ = (function () {
     return wrap;
   }
 
-  return {EMAIL, base, articleUrl, STAGE_COLOR, load, el, chip, badges, card, pathway, mindMap, fmtDate, stageOf, threadOf};
+  return {EMAIL, STATUS_URL, base, articleUrl, STAGE_COLOR, load, el, chip, badges, card, pathway, mindMap, fmtDate, stageOf, threadOf};
 })();

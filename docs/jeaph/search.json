@@ -14,88 +14,1005 @@
     "text": "How a topic map is made\n\nTopic tree. Broad areas follow the MeSH hierarchy (for example Noncommunicable Diseases → Diabetes Mellitus → Type 2 → Hypoglycemic Agents), so a map can be found from any level.\nThe change. Editors write a short, sourced statement of what changed in practice or policy, and when.\nSeed evidence. Landmark trials, meta-analyses and the guidelines themselves are listed. The build script (scripts/build_journal_network.py) finds each one in OpenAlex and draws an arrow wherever one actually cites another.\nAfter the change. The papers citing the key guideline are pulled in automatically: the most-cited ones first, then those from India.\nJEAPH articles. Any JEAPH article whose MeSH terms overlap the topic joins the map, linked to the world papers it cites. Empty steps on the path become calls for papers.\n\nThe data refreshes each time the build script runs. To propose a new topic map, write to the editors or submit a letter."
   },
   {
-    "objectID": "policies.html",
-    "href": "policies.html",
-    "title": "Editorial Policies",
+    "objectID": "status.html",
+    "href": "status.html",
+    "title": "Track your manuscript",
     "section": "",
-    "text": "Title\nJournal of Evidence and Action in Public Health (JEAPH)\n\n\nPublisher\nEpinava\n\n\nFormat\nOnline only\n\n\nFrequency\nContinuous publication; articles are grouped into quarterly issues (March, June, September, December)\n\n\nLanguage\nEnglish\n\n\nAccess\nOpen access, free to read on publication\n\n\nLicence\nCreative Commons Attribution 4.0 (CC BY 4.0)\n\n\nFees\nNone: no submission fee and no article processing charge\n\n\nISSN\nApplication in progress\n\n\nContact\nthe Epinava team (email address coming soon)"
+    "text": "Enter the manuscript number from our acknowledgement email and the email address you submitted from. You will see the current stage and the date it began. To protect authors and reviewers, this page never shows titles, names of editors or reviewers, or the content of decisions; these always come to you by email.\n\n\n  Manuscript number\n  Email address used to submit\n  Check status\n\n\n\n  SubmittedInitial checksWith the editorsUnder review\n  DecisionRevisionAcceptedProductionPublished\n\n\n\nTypical times: initial checks within 7 days; first decision within about 6 weeks; publication within 2–3 weeks of acceptance. See How the journal works.\n\n\n\n Back to top"
   },
   {
-    "objectID": "policies.html#journal-information",
-    "href": "policies.html#journal-information",
-    "title": "Editorial Policies",
+    "objectID": "network.html",
+    "href": "network.html",
+    "title": "JEAPH Evidence Network",
     "section": "",
-    "text": "Title\nJournal of Evidence and Action in Public Health (JEAPH)\n\n\nPublisher\nEpinava\n\n\nFormat\nOnline only\n\n\nFrequency\nContinuous publication; articles are grouped into quarterly issues (March, June, September, December)\n\n\nLanguage\nEnglish\n\n\nAccess\nOpen access, free to read on publication\n\n\nLicence\nCreative Commons Attribution 4.0 (CC BY 4.0)\n\n\nFees\nNone: no submission fee and no article processing charge\n\n\nISSN\nApplication in progress\n\n\nContact\nthe Epinava team (email address coming soon)"
+    "text": "Each coloured circle is a JEAPH article, coloured by its step on the evidence-to-action path. Gold rings mark articles that lead to an action or a policy. Grey circles are the real papers they cite (sized by how often they have been cited worldwide). Diamonds are MeSH terms that link articles on related topics. Drag to rearrange, scroll to zoom, and click anything for details.\nPrototype: JEAPH articles shown are demonstration entries. Cited papers, citation counts and MeSH terms are real (OpenAlex, NLM).\n\n\n  Group by\n    \n      Problem thread\n      MeSH branch\n      Step on the path\n    \n  \n  Step\n    All steps\n  \n   Cited papers\n   MeSH links\n   Shared terms only\n   Actions & policies only\n  \n\n\n\n\n  \n  \n    How to read this\n    Arrows point from an article to the work it builds on. Articles in the same problem thread form a chain from Recognise to Adopt.\n    Click a node to see its details. Click an article to open its mind map.\n  \n\n\n\n\n\n\n Back to top"
   },
   {
-    "objectID": "policies.html#aims-and-scope",
-    "href": "policies.html#aims-and-scope",
-    "title": "Editorial Policies",
-    "section": "Aims and scope",
-    "text": "Aims and scope\nJEAPH publishes work that moves a public health problem closer to a solution. Each article is placed on a seven-step evidence-to-action path: recognise a problem, measure it, explain it, propose a solution, test it, implement it, and adopt it in practice or policy. The journal covers public health practice and research, with a focus on operational research, health systems research, health equity, and research by students and early-career public health professionals, particularly from India and other low- and middle-income countries."
-  },
-  {
-    "objectID": "policies.html#peer-review",
-    "href": "policies.html#peer-review",
-    "title": "Editorial Policies",
-    "section": "Peer review",
-    "text": "Peer review\n\nEvery research article, review and policy analysis has double-blind peer review by at least two independent reviewers. Letters and editorials are reviewed by an editor and may be sent for external review.\nSubmissions are first screened by the editors for scope, ethics, completeness and similarity with published work (plagiarism check). Most decisions at this stage are made within 14 days.\nEditors aim for a first decision within 8 weeks of submission.\nWhere possible, one reviewer comes from programme implementation or practice and also checks the article’s Action Map: whether the step on the path is right and whether any claim of action or policy impact is supported.\nThe handling editor recommends a decision (accept, minor revision, major revision or reject). The Editor-in-Chief makes the final decision.\nEditors and board members may submit to JEAPH. Their papers are handled by another editor, and they take no part in the decision.\nReviewers can choose to be thanked by name in an annual reviewer list. Reviews can be recorded on ORCID."
-  },
-  {
-    "objectID": "policies.html#publication-ethics",
-    "href": "policies.html#publication-ethics",
-    "title": "Editorial Policies",
-    "section": "Publication ethics",
-    "text": "Publication ethics\nJEAPH follows the guidance of the Committee on Publication Ethics (COPE) and the ICMJE Recommendations.\n\nAuthorship. Every author must meet all four ICMJE criteria. Contributions are stated using the CRediT taxonomy. Others who helped are acknowledged. Changes to the author list after submission need the agreement of all authors and the editor.\nCompeting interests. All authors, reviewers and editors declare financial and non-financial competing interests.\nResearch ethics. Studies involving people, their data or their biological material need approval from an ethics committee and must follow the ICMR National Ethical Guidelines (2017) or the equivalent rules in the country where the study took place, and the Declaration of Helsinki. Manuscripts must state the approval number and how informed consent was obtained. Trials must be registered (for example with CTRI) before the first participant is enrolled.\nPrivacy. Patients and participants must not be identifiable. Case reports and images need written consent for publication.\nPlagiarism and duplicate publication. All submissions are checked for similarity. Submitting a manuscript already published or under review elsewhere is not allowed. Preprints are welcome and should be declared.\nMisconduct. Suspected fabrication, falsification, plagiarism or undisclosed conflicts are handled following the COPE flowcharts. This may lead to rejection, correction, retraction, or a report to the authors’ institution."
-  },
-  {
-    "objectID": "policies.html#use-of-ai-tools",
-    "href": "policies.html#use-of-ai-tools",
-    "title": "Editorial Policies",
-    "section": "Use of AI tools",
-    "text": "Use of AI tools\n\nAuthors may use AI tools for language editing and to help with code, and must say which tools they used and for what in the Methods or Acknowledgements. AI tools cannot be authors. Authors are responsible for every statement, citation and analysis.\nReviewers and editors must not upload manuscripts or reviews to AI tools, because this breaks confidentiality."
-  },
-  {
-    "objectID": "policies.html#open-access-and-copyright",
-    "href": "policies.html#open-access-and-copyright",
-    "title": "Editorial Policies",
-    "section": "Open access and copyright",
-    "text": "Open access and copyright\nArticles are published under the CC BY 4.0 licence. Anyone may read, download, share and adapt them, with proper credit to the authors and the journal. Authors keep the copyright of their work. There are no charges for authors or readers."
-  },
-  {
-    "objectID": "policies.html#data-sharing",
-    "href": "policies.html#data-sharing",
-    "title": "Editorial Policies",
-    "section": "Data sharing",
-    "text": "Data sharing\nAuthors include a data availability statement. We encourage sharing de-identified data and analysis code in a public repository (for example Zenodo, OSF or GitHub), unless this would put participants’ privacy at risk."
-  },
-  {
-    "objectID": "policies.html#corrections-retractions-and-appeals",
-    "href": "policies.html#corrections-retractions-and-appeals",
-    "title": "Editorial Policies",
-    "section": "Corrections, retractions and appeals",
-    "text": "Corrections, retractions and appeals\n\nErrors are fixed with a published correction linked to the original article.\nArticles with serious errors or misconduct are retracted following COPE guidance. The retraction notice is published, and the article stays online clearly marked as retracted.\nAuthors may appeal a decision once, in writing to the Editor-in-Chief, explaining why the decision should be changed. Appeals are reviewed by an editor who did not handle the original manuscript.\nComplaints about the journal’s processes go to the Epinava team (email address coming soon) and are acknowledged within 7 days."
-  },
-  {
-    "objectID": "policies.html#archiving-and-identifiers",
-    "href": "policies.html#archiving-and-identifiers",
-    "title": "Editorial Policies",
-    "section": "Archiving and identifiers",
-    "text": "Archiving and identifiers\nEach article gets a DOI. Final versions are deposited in Zenodo (CERN), which keeps them available for the long term, and the journal’s website source is archived on GitHub. Article metadata, references and MeSH terms are open, so that each article’s links in the evidence network can be checked."
-  },
-  {
-    "objectID": "policies.html#advertising-and-funding",
-    "href": "policies.html#advertising-and-funding",
-    "title": "Editorial Policies",
-    "section": "Advertising and funding",
-    "text": "Advertising and funding\nJEAPH does not carry advertising. The journal is run by Epinava with volunteer editors and reviewers. Sponsors and funders have no influence on editorial decisions.\nLast updated: December 2026."
-  },
-  {
-    "objectID": "join.html",
-    "href": "join.html",
-    "title": "Review or Edit for JEAPH",
+    "objectID": "issues.html",
+    "href": "issues.html",
+    "title": "Current issue",
     "section": "",
-    "text": "JEAPH is built by practitioners, programme officers, teachers and researchers. We are recruiting peer reviewers and the founding editorial board. Postgraduate students and early-career researchers are welcome to apply as reviewers: we pair new reviewers with an experienced mentor for their first reviews.\n\n  \n    Peer reviewer\n    \n      Review 2–4 manuscripts a year in your area, within 21 days each.\n      Check the science and the Action Map: is the step on the path right, and is the action claim supported?\n      We especially want reviewers from programme implementation and practice.\n    \n    You get: a review certificate, recognition on ORCID, and an annual listing of reviewers.\n  \n  \n    Editorial board\n    \n      Associate editors handle manuscripts in a subject area: choose reviewers and recommend decisions.\n      Statistical / methods editor checks design and analysis.\n      Section editors look after a problem thread or a themed call.\n      About 2 hours a week, with an online meeting each month.\n    \n    Usually needed: a postgraduate degree in public health, community medicine or a related field, and published peer-reviewed work.\n  \n\n\n\n  Apply as reviewer\n  Apply for the editorial board\n\n\n\n  \n    About you\n    \n      Full name *\n      Email *\n    \n    \n      Institution / organisation *\n      Current position *\n    \n    \n      Country *\n      ORCID iD 0000-0000-0000-0000\n    \n    Highest qualification *\n    \n      Choose…\n      MBBS / BDS / BSc Nursing / other bachelor's (currently in postgraduate training)\n      MD / MS / DNB\n      MPH / MSc / MHA / other master's\n      PhD / DM\n      Other\n    \n  \n\n  \n    Your expertise\n    Subject areas Start typing and pick MeSH terms, e.g. \"tuberculosis\", \"hypertension\", \"occupational\"\n    \n    \n    \n    Methods you can review\n    \n      Observational studies\n      Trials\n      Systematic reviews\n      Qualitative\n      Implementation / operational\n      Health economics\n      Biostatistics\n      Health policy\n    \n    Steps on the evidence-to-action path you know best\n    \n    Up to three recent publications DOI or citation, one per line\n    \n    Previous reviewing or editorial experience journals, number of reviews\n    \n  \n\n  \n    Editorial board\n    Role you are applying for *\n    \n      Choose…\n      Associate editor\n      Statistical / methods editor\n      Section editor (problem thread or themed call)\n      Managing / technical editor\n    \n    Why do you want to join, and what would you build at JEAPH? * 150–300 words\n    \n    Time you can give\n    About 1–2 hours a weekAbout 3–5 hours a weekMore than 5 hours a week\n  \n\n  \n    Declarations\n    Competing interests industry funding, consultancies, or \"None\"\n    \n     I will follow the COPE ethical guidelines for peer reviewers, keep manuscripts confidential, and will not upload them to AI tools. *\n     If I am appointed, JEAPH may list my name, position and institution on its website. *\n  \n\n  \n  \n    Send application\n    Copy as text\n  \n  Your email app should now open with the application ready to send to . If it does not, use Copy as text and paste it into an email. We reply to every application within 14 days.\n\n\n\nQuestions? Write to the Epinava team (email address coming soon). Applications are kept confidential and are used only to manage the reviewer pool and the editorial board.\n\n\n\n Back to top"
+    "text": "JEAPH publishes each article online as soon as it is accepted and ready (“online first”), then gathers the articles into a quarterly issue. Volume 1, Issue 1 is open for submissions. Read the call for manuscripts →\nExample articles. The articles listed here are demonstration entries that show how published work will look. They are not real publications.\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\nFrom evidence to entitlement: tracing India’s TB nutrition support policy\n\n\n\nPolicy analysis\n\n7. Adopt\n\n\n\nPolicy has changed, but the evidence-to-policy path is undocumented. Traces how trial and programme evidence fed into higher Ni-kshay Poshan Yojana support and community food support.\n\n\n\n\n\n5 Dec 2026\n\n\nDemo Author L\n\n\n\n\n\n\n\nScaling silicosis screening through the district NCD programme: an implementation research study\n\n\n\nHealth systems research\n\n6. Implement\n\n\n\nPilot success does not guarantee district-wide delivery. Identifies what made scale-up work: a dedicated spirometer per block, a digital register shared with the labour department, and fixed screening days.\n\n\n\n\n\n20 Nov 2026\n\n\nDemo Author A, Demo Author G\n\n\n\n\n\n\n\nAfter generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme\n\n\n\nHealth economic / implementation study\n\n6. Implement\n\n\n\nProgramme managers need cost and logistics estimates before changing protocols. Models drug costs after generic empagliflozin entered India in March 2025 at a fraction of the original price, and the number of patients eligible under ADA/EASD criteria (demo estimates).\n\n\n\n\n\n12 Nov 2026\n\n\nDemo Author N, Demo Author O\n\n\n\n\n\n\n\nIntegrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up\n\n\n\nHealth systems research\n\n6. Implement\n\n\n\nProposed fixes need to work inside routine urban services. Documents the operational changes needed: protocol-based treatment, drug buffer stock, and a digital follow-up list for ASHAs.\n\n\n\n\n\n28 Oct 2026\n\n\nDemo Author H, Demo Author J\n\n\n\n\n\n\n\nPilot of PHC-based silicosis screening with portable spirometry: feasibility and yield\n\n\n\nImplementation pilot\n\n5. Test\n\n\n\nUnknown whether PHC staff can screen reliably for silicosis. Trained CHOs produced acceptable spirometry in most tests; screening found new cases referred for compensation (demo figures).\n\n\n\n\n\n11 Aug 2026\n\n\nDemo Author C, Demo Author F\n\n\n\n\n\n\n\nFood baskets for TB patients through a community partnership: outcomes from a district cohort\n\n\n\nCohort study\n\n5. Test\n\n\n\nProgramme-scale evidence for nutrition support delivered by community partners is limited. Patients receiving monthly food baskets had better weight gain and treatment success than the year before (demo figures).\n\n\n\n\n\n16 Jul 2026\n\n\nDemo Author K, Demo Author L\n\n\n\n\n\n\n\nWho is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics\n\n\n\nOriginal research\n\n2. Measure\n\n\n\nNo local data on how many high-risk patients get guideline-recommended drugs. Among patients with CKD (eGFR or albuminuria criteria), only a small minority were on an SGLT2 inhibitor (demo figures); nearly all were on metformin with or without a sulfonylurea.\n\n\n\n\n\n30 Jun 2026\n\n\nDemo Author M, Demo Author N\n\n\n\n\n\n\n\nLost after diagnosis: patient and provider barriers to continued hypertension treatment\n\n\n\nQualitative study\n\n3. Explain\n\n\n\nPatients stop medicines soon after diagnosis. Barriers: loss of daily wages for clinic visits, 7-day refills, belief that BP medicine is needed only when symptomatic.\n\n\n\n\n\n9 Jun 2026\n\n\nDemo Author I\n\n\n\n\n\n\n\nA package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening\n\n\n\nNarrative review\n\n4. Propose\n\n\n\nInterventions are scattered across sectors with no package suited to small, informal units. Synthesises evidence into a three-part package: engineering control (wet cutting), PPE, and secondary prevention through screening at PHC.\n\n\n\n\n\n25 May 2026\n\n\nDemo Author B, Demo Author E\n\n\n\n\n\n\n\nWhy dry cutting persists: a mixed-methods study of dust exposure among stone workers\n\n\n\nMixed-methods study\n\n3. Explain\n\n\n\nDust-control measures are known but rarely used in small units. Shows that piece-rate wages, water scarcity and no enforcement drive dry cutting; workers see breathlessness as normal ageing.\n\n\n\n\n\n18 Apr 2026\n\n\nDemo Author D\n\n\n\n\n\n\n\nHypertension care cascade in three urban slums: a community-based survey\n\n\n\nOriginal research\n\n2. Measure\n\n\n\nNo local cascade data to plan services. Only a small minority of adults with hypertension had controlled BP (demo figures); drop-off was largest between diagnosis and continued treatment.\n\n\n\n\n\n3 Apr 2026\n\n\nDemo Author H, Demo Author I\n\n\n\n\n\n\n\nPrevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study\n\n\n\nOriginal research\n\n2. Measure\n\n\n\nNo local estimate of silicosis burden exists to justify a screening programme. First district estimate: about one in four workers with ≥5 years’ exposure had abnormal spirometry or radiological silicosis (demo figures).\n\n\n\n\n\n2 Mar 2026\n\n\nDemo Author C, Demo Author A\n\n\n\n\n\n\n\nGuidelines moved beyond ‘metformin first’: can public-sector patients follow?\n\n\n\nLetter\n\n1. Recognise\n\n\n\nInternational guidelines recommend SGLT2 inhibitors or GLP-1 RAs for people with CVD, heart failure or CKD, but these drugs are rarely available in public facilities. Highlights the gap between the new recommendations and what NP-NCD patients actually receive.\n\n\n\n\n\n20 Feb 2026\n\n\nDemo Author M\n\n\n\n\n\n\n\nThe rule of halves revisited: why hypertension control remains elusive in India’s cities\n\n\n\nNarrative review\n\n1. Recognise\n\n\n\nNational data show high prevalence but low control, worst among the urban poor. Pulls together national survey evidence that awareness, treatment and control fall at each step of the care cascade.\n\n\n\n\n\n14 Feb 2026\n\n\nDemo Author H\n\n\n\n\n\n\n\nFood first: undernutrition as the forgotten driver of tuberculosis in India\n\n\n\nEditorial\n\n1. Recognise\n\n\n\nUndernutrition is the largest attributable risk factor for TB in India, yet nutrition support has been an afterthought. Frames undernutrition as a modifiable TB driver needing programmatic action.\n\n\n\n\n\n28 Jan 2026\n\n\nDemo Author K\n\n\n\n\n\n\n\nBreathlessness among stone-crusher workers: a signal from a rural health camp\n\n\n\nLetter\n\n1. Recognise\n\n\n\nSeveral young stone-crusher workers attending a health camp reported progressive breathlessness; none had ever had a chest X-ray or spirometry. Flags a hidden occupational disease cluster that is invisible in routine PHC data.\n\n\n\n\n\n10 Jan 2026\n\n\nDemo Author A, Demo Author B\n\n\n\n\n\nNo matching items\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "for-reviewers.html",
+    "href": "for-reviewers.html",
+    "title": "Guidelines for Reviewers",
+    "section": "",
+    "text": "Thank you for reviewing for JEAPH. Reviewers decide what the public health community gets to read and act on. These guidelines explain what we ask of you. To join the reviewer pool, apply here."
+  },
+  {
+    "objectID": "for-reviewers.html#how-review-works",
+    "href": "for-reviewers.html#how-review-works",
+    "title": "Guidelines for Reviewers",
+    "section": "How review works",
+    "text": "How review works\n\nJEAPH uses double-blind review: you do not see the authors’ names and they do not see yours.\nEach manuscript is reviewed by at least two reviewers. Where possible, one comes from programme implementation or practice.\nPlease reply to an invitation within 3 days and send your review within 21 days. If you need more time or cannot review, tell the editor early.\nDecline if you have a competing interest: you know or have worked with the authors, you compete directly with the work, or you have a financial interest in the topic."
+  },
+  {
+    "objectID": "for-reviewers.html#what-to-assess",
+    "href": "for-reviewers.html#what-to-assess",
+    "title": "Guidelines for Reviewers",
+    "section": "What to assess",
+    "text": "What to assess\n\nThe science\n\nQuestion: is it clear, important and relevant to public health?\nMethods: are the design, sampling, measurement and analysis appropriate? Is the relevant reporting guideline (CONSORT, STROBE, PRISMA and others) followed?\nResults: are they clearly presented, with effect sizes, confidence intervals and denominators? Do the tables and figures support the text?\nInterpretation: do the conclusions follow from the results? Are limitations, bias and generalisability discussed honestly?\nEthics: is there ethics approval and consent where needed, and is the trial registered?\n\n\n\nThe Action Map\nJEAPH is about moving from evidence to action, so please also check the Action Map:\n\nStep on the path: is the article placed on the right step (recognise, measure, explain, propose, test, implement, adopt)?\nProblem: is the public health problem clearly stated, with its size and who is affected?\nAction claim: if the article proposes an action or claims an effect on practice or policy, is that claim supported by the evidence?\nNext questions: are the gaps and next steps sensible?"
+  },
+  {
+    "objectID": "for-reviewers.html#writing-the-review",
+    "href": "for-reviewers.html#writing-the-review",
+    "title": "Guidelines for Reviewers",
+    "section": "Writing the review",
+    "text": "Writing the review\n\nStart with a short summary of the manuscript in your own words and your overall view.\nList major issues (affecting the validity or conclusions) and minor issues (clarity, presentation) separately, numbered, with line or page references.\nBe specific and constructive: suggest how to fix problems. Write as you would like to be reviewed.\nPut anything only for the editor (for example, suspected misconduct) in the confidential comments.\nRecommend one of: accept, minor revision, major revision, or reject. The editor makes the decision."
+  },
+  {
+    "objectID": "for-reviewers.html#confidentiality-and-ai-tools",
+    "href": "for-reviewers.html#confidentiality-and-ai-tools",
+    "title": "Guidelines for Reviewers",
+    "section": "Confidentiality and AI tools",
+    "text": "Confidentiality and AI tools\n\nTreat the manuscript as confidential. Do not share it, discuss it with others, or use its content before publication.\nDo not upload the manuscript or your review to AI tools (such as chatbots or online translators), because this breaks confidentiality.\nIf you would like a trainee to help, ask the editor first and name them.\nFollow the COPE ethical guidelines for peer reviewers."
+  },
+  {
+    "objectID": "for-reviewers.html#recognition",
+    "href": "for-reviewers.html#recognition",
+    "title": "Guidelines for Reviewers",
+    "section": "Recognition",
+    "text": "Recognition\n\nA certificate for each completed review.\nRecognition on your ORCID record.\nAn annual list of reviewers published on the website (if you agree).\nExcellent reviewers may be invited to join the editorial board."
+  },
+  {
+    "objectID": "for-reviewers.html#new-reviewers",
+    "href": "for-reviewers.html#new-reviewers",
+    "title": "Guidelines for Reviewers",
+    "section": "New reviewers",
+    "text": "New reviewers\nPostgraduate students and early-career researchers are welcome. For your first reviews, we pair you with an experienced mentor who reads your draft review and gives feedback before it goes to the editor.\nQuestions? Write to the Epinava team (email address coming soon)."
+  },
+  {
+    "objectID": "editorial-workflow.html",
+    "href": "editorial-workflow.html",
+    "title": "How the journal works",
+    "section": "",
+    "text": "JEAPH runs on free, open tools: the website is a static site on GitHub Pages, each published article is a plain-text Quarto (QMD) file, and every article is archived with a DOI. Manuscripts under review are never placed on the public website or in the public code repository; they are handled privately by the editorial office."
+  },
+  {
+    "objectID": "editorial-workflow.html#from-submission-to-publication",
+    "href": "editorial-workflow.html#from-submission-to-publication",
+    "title": "How the journal works",
+    "section": "From submission to publication",
+    "text": "From submission to publication\n\n\n\n\n\n\n\n\n\nStep\nWhat happens\nWho\nTarget time\n\n\n\n\n1. Submission\nThe author emails the manuscript files and the Action Map to the editorial office.\nAuthor\n–\n\n\n2. Acknowledgement\nThe manuscript gets a number (for example JEAPH-2027-0001) and a private record.\nEditorial office\n5 working days\n\n\n3. Technical check\nScope, completeness, blinding, ethics approval, reporting checklist, similarity check.\nManaging editor\n7 days\n\n\n4. Editor assigned\nA handling editor with matching expertise and no conflicts takes the manuscript.\nEditor-in-chief\n3 days\n\n\n5. Desk decision\nSent for review, or returned to the author with reasons.\nHandling editor\n7 days\n\n\n6. Peer review\nAt least two reviewers read the blinded manuscript and report.\nReviewers\n21 days\n\n\n7. Decision\nAccept, minor revision, major revision or reject, with all reviewer comments.\nHandling editor\n7 days\n\n\n8. Revision\nThe author revises and replies point by point.\nAuthor\n30 days (minor: 14)\n\n\n9. Acceptance\nFinal checks, licence confirmed, Action Map finalised.\nEditor\n7 days\n\n\n10. Production\nThe article is converted to a JEAPH article file, proofs go to the author.\nProduction editor\n14 days\n\n\n11. Publication\nThe article goes online with a DOI, PDF, citation and a place in the evidence network.\nProduction editor\nOn proof approval"
+  },
+  {
+    "objectID": "editorial-workflow.html#keeping-manuscripts-confidential",
+    "href": "editorial-workflow.html#keeping-manuscripts-confidential",
+    "title": "How the journal works",
+    "section": "Keeping manuscripts confidential",
+    "text": "Keeping manuscripts confidential\n\nSubmitted manuscripts, reviews and decision letters are kept in a private editorial record and a private file store that only editors can open.\nReviewers receive a view-only link to the blinded manuscript only, and are asked not to upload it to AI tools.\nOnly accepted articles, after the author has approved the proofs, are added to the public journal."
+  },
+  {
+    "objectID": "editorial-workflow.html#after-publication",
+    "href": "editorial-workflow.html#after-publication",
+    "title": "How the journal works",
+    "section": "After publication",
+    "text": "After publication\n\nEach article has its own page, a downloadable PDF, a suggested citation and a CC BY 4.0 licence.\nEach article is archived with a DOI, and its metadata is open, so indexes such as OpenAlex and Google Scholar can find it.\nCorrections and retractions follow the editorial policies."
+  },
+  {
+    "objectID": "editorial-workflow.html#questions",
+    "href": "editorial-workflow.html#questions",
+    "title": "How the journal works",
+    "section": "Questions",
+    "text": "Questions\nContact the editorial office: the Epinava team (email address coming soon). To help as a reviewer or editor, apply here."
+  },
+  {
+    "objectID": "call-for-papers.html",
+    "href": "call-for-papers.html",
+    "title": "Call for Manuscripts",
+    "section": "",
+    "text": "We publish work that moves a health problem closer to a solution, from the first letter that spots a problem to the study showing that a district delivered the fix at scale.\n  \n    FreeNo submission or publication fee\n    Open accessCC BY 4.0, free to read\n    Double-blindAt least two reviewers\n    RollingPublished as soon as accepted\n  \n  Submit a manuscript\n\n\n\nJEAPH is organised around the problem an article tackles. Tell us which step your work contributes on the evidence-to-action path; any article type can sit at any step.\n\nWe especially welcome:\n\nStudent and early-career research from community medicine, public health and nursing programmes, including well-done postgraduate theses.\nOperational and implementation research from national programmes (NCD, NTEP, RMNCH+A, NHM): what worked, what did not, and why.\nHealth systems research: costs, workforce, supply chains, data systems and financing.\nLetters and short reports that flag a new problem or a gap noticed in the field. A good letter can start a whole thread.\nNegative and null results, and replications in Indian or other low- and middle-income settings.\n\n\n\n\n\n\nEach thread follows one problem along the path. Striped cells are steps with no JEAPH article yet. Click one to start a submission already placed on that step.\nLoading…\n\n\n\nInternational guidelines no longer start everyone on metformin. People with heart disease, heart failure or chronic kidney disease are now advised an SGLT2 inhibitor or a GLP-1 receptor agonist with proven benefit. Since the empagliflozin patent expired in March 2025, generic versions are cheap in India. We invite work on:\n\nhow many people in Indian public facilities are eligible, and how many receive these drugs;\nscreening for kidney disease (eGFR, urine albumin) in NCD clinics;\ncosting, procurement and the Essential Medicines List;\nprimary-care protocols, task-sharing and adherence;\nevaluations of state programmes that adopt cardiorenal-first prescribing.\n\nSee how the evidence changed practice →\n\n\n\n\n\n\n\n\n\n\nTheme\nExamples\n\n\n\n\nOccupational and environmental health\nsilicosis surveillance, heat stress, air pollution, worker compensation under the new Labour Codes\n\n\nTuberculosis and nutrition\nNi-kshay Poshan Yojana, TB preventive therapy, community support\n\n\nHypertension and NCD control\nscreening to control cascades, drug supply, team-based care\n\n\nMaternal and child health\nNFHS-6 trends, anaemia, stunting, HPV vaccination roll-out\n\n\nHealth data and methods\nroutine data quality, small-area estimation, R and open tools for programme data\n\n\n\n\n\n\n\n\n\n\nType\nLength (words)\nAbstract\nReferences\nTypical step\n\n\n\n\nLetter to the editor\n≤ 800\nNone\n≤ 10\nRecognise, or a response to any article\n\n\nShort report / field note\n≤ 1,500\n≤ 150, unstructured\n≤ 15\nRecognise, Measure\n\n\nOriginal research\n≤ 3,500\n≤ 250, structured\n≤ 40\nMeasure, Explain, Test\n\n\nNarrative or systematic review\n≤ 5,000\n≤ 250\nNo limit\nExplain, Propose\n\n\nImplementation / health systems study\n≤ 4,000\n≤ 250, structured\n≤ 40\nImplement\n\n\nPolicy analysis / brief\n≤ 3,000\n≤ 200\n≤ 30\nAdopt\n\n\nProtocol\n≤ 3,500\n≤ 250\n≤ 40\nTest, Implement\n\n\n\n\n\n\n\nTitle page (separate file): title, authors with affiliations and ORCID iDs, corresponding author, contributions (CRediT roles), funding, conflicts of interest, and the ethics committee approval number where needed.\nBlinded manuscript: no author names or institutions. Use IMRaD for research, and follow the relevant reporting guideline (STROBE, CONSORT, PRISMA, COREQ, CHEERS, StaRI or SQUIRE; see the EQUATOR Network).\nReferences in Vancouver style, with DOIs where available.\nAction Map: the short structured summary that becomes your article’s mind map. Fill it in on the submission page.\nData statement: where the data and code can be found, or why they cannot be shared.\n\nSee the editorial policies for authorship, ethics, AI use and peer review.\n\n\n\nEmail your title page, blinded manuscript and Action Map to the Epinava team (email address coming soon), with the subject JEAPH submission: [your title]. You will receive an acknowledgement and a manuscript number within 5 working days. An online submission system will replace email once the journal’s platform is live.\nStart your Action Map Review or edit for JEAPH"
+  },
+  {
+    "objectID": "call-for-papers.html#what-we-are-looking-for",
+    "href": "call-for-papers.html#what-we-are-looking-for",
+    "title": "Call for Manuscripts",
+    "section": "",
+    "text": "JEAPH is organised around the problem an article tackles. Tell us which step your work contributes on the evidence-to-action path; any article type can sit at any step.\n\nWe especially welcome:\n\nStudent and early-career research from community medicine, public health and nursing programmes, including well-done postgraduate theses.\nOperational and implementation research from national programmes (NCD, NTEP, RMNCH+A, NHM): what worked, what did not, and why.\nHealth systems research: costs, workforce, supply chains, data systems and financing.\nLetters and short reports that flag a new problem or a gap noticed in the field. A good letter can start a whole thread.\nNegative and null results, and replications in Indian or other low- and middle-income settings."
+  },
+  {
+    "objectID": "call-for-papers.html#open-calls",
+    "href": "call-for-papers.html#open-calls",
+    "title": "Call for Manuscripts",
+    "section": "",
+    "text": "Each thread follows one problem along the path. Striped cells are steps with no JEAPH article yet. Click one to start a submission already placed on that step.\nLoading…\n\n\n\nInternational guidelines no longer start everyone on metformin. People with heart disease, heart failure or chronic kidney disease are now advised an SGLT2 inhibitor or a GLP-1 receptor agonist with proven benefit. Since the empagliflozin patent expired in March 2025, generic versions are cheap in India. We invite work on:\n\nhow many people in Indian public facilities are eligible, and how many receive these drugs;\nscreening for kidney disease (eGFR, urine albumin) in NCD clinics;\ncosting, procurement and the Essential Medicines List;\nprimary-care protocols, task-sharing and adherence;\nevaluations of state programmes that adopt cardiorenal-first prescribing.\n\nSee how the evidence changed practice →\n\n\n\n\n\n\n\n\n\n\nTheme\nExamples\n\n\n\n\nOccupational and environmental health\nsilicosis surveillance, heat stress, air pollution, worker compensation under the new Labour Codes\n\n\nTuberculosis and nutrition\nNi-kshay Poshan Yojana, TB preventive therapy, community support\n\n\nHypertension and NCD control\nscreening to control cascades, drug supply, team-based care\n\n\nMaternal and child health\nNFHS-6 trends, anaemia, stunting, HPV vaccination roll-out\n\n\nHealth data and methods\nroutine data quality, small-area estimation, R and open tools for programme data"
+  },
+  {
+    "objectID": "call-for-papers.html#article-types",
+    "href": "call-for-papers.html#article-types",
+    "title": "Call for Manuscripts",
+    "section": "",
+    "text": "Type\nLength (words)\nAbstract\nReferences\nTypical step\n\n\n\n\nLetter to the editor\n≤ 800\nNone\n≤ 10\nRecognise, or a response to any article\n\n\nShort report / field note\n≤ 1,500\n≤ 150, unstructured\n≤ 15\nRecognise, Measure\n\n\nOriginal research\n≤ 3,500\n≤ 250, structured\n≤ 40\nMeasure, Explain, Test\n\n\nNarrative or systematic review\n≤ 5,000\n≤ 250\nNo limit\nExplain, Propose\n\n\nImplementation / health systems study\n≤ 4,000\n≤ 250, structured\n≤ 40\nImplement\n\n\nPolicy analysis / brief\n≤ 3,000\n≤ 200\n≤ 30\nAdopt\n\n\nProtocol\n≤ 3,500\n≤ 250\n≤ 40\nTest, Implement"
+  },
+  {
+    "objectID": "call-for-papers.html#how-to-prepare-your-manuscript",
+    "href": "call-for-papers.html#how-to-prepare-your-manuscript",
+    "title": "Call for Manuscripts",
+    "section": "",
+    "text": "Title page (separate file): title, authors with affiliations and ORCID iDs, corresponding author, contributions (CRediT roles), funding, conflicts of interest, and the ethics committee approval number where needed.\nBlinded manuscript: no author names or institutions. Use IMRaD for research, and follow the relevant reporting guideline (STROBE, CONSORT, PRISMA, COREQ, CHEERS, StaRI or SQUIRE; see the EQUATOR Network).\nReferences in Vancouver style, with DOIs where available.\nAction Map: the short structured summary that becomes your article’s mind map. Fill it in on the submission page.\nData statement: where the data and code can be found, or why they cannot be shared.\n\nSee the editorial policies for authorship, ethics, AI use and peer review."
+  },
+  {
+    "objectID": "call-for-papers.html#submit",
+    "href": "call-for-papers.html#submit",
+    "title": "Call for Manuscripts",
+    "section": "",
+    "text": "Email your title page, blinded manuscript and Action Map to the Epinava team (email address coming soon), with the subject JEAPH submission: [your title]. You will receive an acknowledgement and a manuscript number within 5 working days. An online submission system will replace email once the journal’s platform is live.\nStart your Action Map Review or edit for JEAPH"
+  },
+  {
+    "objectID": "articles/jeaph-demo-015.html#the-problem",
+    "href": "articles/jeaph-demo-015.html#the-problem",
+    "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
+    "section": "The problem",
+    "text": "The problem\nNo local data on how many high-risk patients get guideline-recommended drugs."
+  },
+  {
+    "objectID": "articles/jeaph-demo-015.html#what-this-article-adds",
+    "href": "articles/jeaph-demo-015.html#what-this-article-adds",
+    "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
+    "section": "What this article adds",
+    "text": "What this article adds\nAmong patients with CKD (eGFR or albuminuria criteria), only a small minority were on an SGLT2 inhibitor (demo figures); nearly all were on metformin with or without a sulfonylurea."
+  },
+  {
+    "objectID": "articles/jeaph-demo-015.html#how-it-is-measured",
+    "href": "articles/jeaph-demo-015.html#how-it-is-measured",
+    "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
+    "section": "How it is measured",
+    "text": "How it is measured\nRecord review: CKD stage (KDIGO), CVD history, current drugs."
+  },
+  {
+    "objectID": "articles/jeaph-demo-015.html#action-proposed-or-tested",
+    "href": "articles/jeaph-demo-015.html#action-proposed-or-tested",
+    "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
+    "section": "Action proposed or tested",
+    "text": "Action proposed or tested\nRecommends routine eGFR and urine albumin testing to identify eligible patients."
+  },
+  {
+    "objectID": "articles/jeaph-demo-015.html#implementation",
+    "href": "articles/jeaph-demo-015.html#implementation",
+    "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
+    "section": "Implementation",
+    "text": "Implementation\nUses existing NCD registers; the gap indicator can be added to the NCD portal."
+  },
+  {
+    "objectID": "articles/jeaph-demo-015.html#questions-for-the-next-study",
+    "href": "articles/jeaph-demo-015.html#questions-for-the-next-study",
+    "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
+    "section": "Questions for the next study",
+    "text": "Questions for the next study\nWhat would a cardiorenal-first protocol cost the state?"
+  },
+  {
+    "objectID": "articles/jeaph-demo-015.html#action-map",
+    "href": "articles/jeaph-demo-015.html#action-map",
+    "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
+    "section": "Action Map",
+    "text": "Action Map\nLoading the article map…"
+  },
+  {
+    "objectID": "articles/jeaph-demo-013.html#the-problem",
+    "href": "articles/jeaph-demo-013.html#the-problem",
+    "title": "From evidence to entitlement: tracing India’s TB nutrition support policy",
+    "section": "The problem",
+    "text": "The problem\nPolicy has changed, but the evidence-to-policy path is undocumented."
+  },
+  {
+    "objectID": "articles/jeaph-demo-013.html#what-this-article-adds",
+    "href": "articles/jeaph-demo-013.html#what-this-article-adds",
+    "title": "From evidence to entitlement: tracing India’s TB nutrition support policy",
+    "section": "What this article adds",
+    "text": "What this article adds\nTraces how trial and programme evidence fed into higher Ni-kshay Poshan Yojana support and community food support."
+  },
+  {
+    "objectID": "articles/jeaph-demo-013.html#how-it-is-measured",
+    "href": "articles/jeaph-demo-013.html#how-it-is-measured",
+    "title": "From evidence to entitlement: tracing India’s TB nutrition support policy",
+    "section": "How it is measured",
+    "text": "How it is measured\nBenefit coverage and median days to first payment."
+  },
+  {
+    "objectID": "articles/jeaph-demo-013.html#action-proposed-or-tested",
+    "href": "articles/jeaph-demo-013.html#action-proposed-or-tested",
+    "title": "From evidence to entitlement: tracing India’s TB nutrition support policy",
+    "section": "Action proposed or tested",
+    "text": "Action proposed or tested\nRecommends linking benefit amounts to food prices and monitoring delays in payment."
+  },
+  {
+    "objectID": "articles/jeaph-demo-013.html#implementation",
+    "href": "articles/jeaph-demo-013.html#implementation",
+    "title": "From evidence to entitlement: tracing India’s TB nutrition support policy",
+    "section": "Implementation",
+    "text": "Implementation\nIdentifies Ni-kshay data fields needed for monitoring."
+  },
+  {
+    "objectID": "articles/jeaph-demo-013.html#questions-for-the-next-study",
+    "href": "articles/jeaph-demo-013.html#questions-for-the-next-study",
+    "title": "From evidence to entitlement: tracing India’s TB nutrition support policy",
+    "section": "Questions for the next study",
+    "text": "Questions for the next study\nAre the benefits reaching patients on time?"
+  },
+  {
+    "objectID": "articles/jeaph-demo-013.html#action-map",
+    "href": "articles/jeaph-demo-013.html#action-map",
+    "title": "From evidence to entitlement: tracing India’s TB nutrition support policy",
+    "section": "Action Map",
+    "text": "Action Map\nLoading the article map…"
+  },
+  {
+    "objectID": "articles/jeaph-demo-011.html#the-problem",
+    "href": "articles/jeaph-demo-011.html#the-problem",
+    "title": "Food first: undernutrition as the forgotten driver of tuberculosis in India",
+    "section": "The problem",
+    "text": "The problem\nUndernutrition is the largest attributable risk factor for TB in India, yet nutrition support has been an afterthought."
+  },
+  {
+    "objectID": "articles/jeaph-demo-011.html#what-this-article-adds",
+    "href": "articles/jeaph-demo-011.html#what-this-article-adds",
+    "title": "Food first: undernutrition as the forgotten driver of tuberculosis in India",
+    "section": "What this article adds",
+    "text": "What this article adds\nFrames undernutrition as a modifiable TB driver needing programmatic action."
+  },
+  {
+    "objectID": "articles/jeaph-demo-011.html#how-it-is-measured",
+    "href": "articles/jeaph-demo-011.html#how-it-is-measured",
+    "title": "Food first: undernutrition as the forgotten driver of tuberculosis in India",
+    "section": "How it is measured",
+    "text": "How it is measured\nBMI at diagnosis; weight gain during treatment."
+  },
+  {
+    "objectID": "articles/jeaph-demo-011.html#action-proposed-or-tested",
+    "href": "articles/jeaph-demo-011.html#action-proposed-or-tested",
+    "title": "Food first: undernutrition as the forgotten driver of tuberculosis in India",
+    "section": "Action proposed or tested",
+    "text": "Action proposed or tested\nCalls for nutrition support for TB patients and their households."
+  },
+  {
+    "objectID": "articles/jeaph-demo-011.html#implementation",
+    "href": "articles/jeaph-demo-011.html#implementation",
+    "title": "Food first: undernutrition as the forgotten driver of tuberculosis in India",
+    "section": "Implementation",
+    "text": "Implementation\nNotes the role of the public distribution system and community support."
+  },
+  {
+    "objectID": "articles/jeaph-demo-011.html#questions-for-the-next-study",
+    "href": "articles/jeaph-demo-011.html#questions-for-the-next-study",
+    "title": "Food first: undernutrition as the forgotten driver of tuberculosis in India",
+    "section": "Questions for the next study",
+    "text": "Questions for the next study\nWhat is the effect of food support on outcomes?"
+  },
+  {
+    "objectID": "articles/jeaph-demo-011.html#action-map",
+    "href": "articles/jeaph-demo-011.html#action-map",
+    "title": "Food first: undernutrition as the forgotten driver of tuberculosis in India",
+    "section": "Action Map",
+    "text": "Action Map\nLoading the article map…"
+  },
+  {
+    "objectID": "articles/jeaph-demo-009.html#the-problem",
+    "href": "articles/jeaph-demo-009.html#the-problem",
+    "title": "Lost after diagnosis: patient and provider barriers to continued hypertension treatment",
+    "section": "The problem",
+    "text": "The problem\nPatients stop medicines soon after diagnosis."
+  },
+  {
+    "objectID": "articles/jeaph-demo-009.html#what-this-article-adds",
+    "href": "articles/jeaph-demo-009.html#what-this-article-adds",
+    "title": "Lost after diagnosis: patient and provider barriers to continued hypertension treatment",
+    "section": "What this article adds",
+    "text": "What this article adds\nBarriers: loss of daily wages for clinic visits, 7-day refills, belief that BP medicine is needed only when symptomatic."
+  },
+  {
+    "objectID": "articles/jeaph-demo-009.html#how-it-is-measured",
+    "href": "articles/jeaph-demo-009.html#how-it-is-measured",
+    "title": "Lost after diagnosis: patient and provider barriers to continued hypertension treatment",
+    "section": "How it is measured",
+    "text": "How it is measured\nThematic analysis of interviews with patients, ASHAs and medical officers."
+  },
+  {
+    "objectID": "articles/jeaph-demo-009.html#action-proposed-or-tested",
+    "href": "articles/jeaph-demo-009.html#action-proposed-or-tested",
+    "title": "Lost after diagnosis: patient and provider barriers to continued hypertension treatment",
+    "section": "Action proposed or tested",
+    "text": "Action proposed or tested\nSuggests 30-day refills, evening clinics and ASHA home BP checks."
+  },
+  {
+    "objectID": "articles/jeaph-demo-009.html#implementation",
+    "href": "articles/jeaph-demo-009.html#implementation",
+    "title": "Lost after diagnosis: patient and provider barriers to continued hypertension treatment",
+    "section": "Implementation",
+    "text": "Implementation\nBarriers mapped to the health-system building blocks."
+  },
+  {
+    "objectID": "articles/jeaph-demo-009.html#questions-for-the-next-study",
+    "href": "articles/jeaph-demo-009.html#questions-for-the-next-study",
+    "title": "Lost after diagnosis: patient and provider barriers to continued hypertension treatment",
+    "section": "Questions for the next study",
+    "text": "Questions for the next study\nWill an ASHA-led refill and follow-up model improve control?"
+  },
+  {
+    "objectID": "articles/jeaph-demo-009.html#action-map",
+    "href": "articles/jeaph-demo-009.html#action-map",
+    "title": "Lost after diagnosis: patient and provider barriers to continued hypertension treatment",
+    "section": "Action Map",
+    "text": "Action Map\nLoading the article map…"
+  },
+  {
+    "objectID": "articles/jeaph-demo-007.html#the-problem",
+    "href": "articles/jeaph-demo-007.html#the-problem",
+    "title": "The rule of halves revisited: why hypertension control remains elusive in India’s cities",
+    "section": "The problem",
+    "text": "The problem\nNational data show high prevalence but low control, worst among the urban poor."
+  },
+  {
+    "objectID": "articles/jeaph-demo-007.html#what-this-article-adds",
+    "href": "articles/jeaph-demo-007.html#what-this-article-adds",
+    "title": "The rule of halves revisited: why hypertension control remains elusive in India’s cities",
+    "section": "What this article adds",
+    "text": "What this article adds\nPulls together national survey evidence that awareness, treatment and control fall at each step of the care cascade."
+  },
+  {
+    "objectID": "articles/jeaph-demo-007.html#how-it-is-measured",
+    "href": "articles/jeaph-demo-007.html#how-it-is-measured",
+    "title": "The rule of halves revisited: why hypertension control remains elusive in India’s cities",
+    "section": "How it is measured",
+    "text": "How it is measured\nCare cascade: screened → aware → treated → controlled (&lt;140/90)."
+  },
+  {
+    "objectID": "articles/jeaph-demo-007.html#action-proposed-or-tested",
+    "href": "articles/jeaph-demo-007.html#action-proposed-or-tested",
+    "title": "The rule of halves revisited: why hypertension control remains elusive in India’s cities",
+    "section": "Action proposed or tested",
+    "text": "Action proposed or tested\nCalls for local cascade measurement in urban slums."
+  },
+  {
+    "objectID": "articles/jeaph-demo-007.html#implementation",
+    "href": "articles/jeaph-demo-007.html#implementation",
+    "title": "The rule of halves revisited: why hypertension control remains elusive in India’s cities",
+    "section": "Implementation",
+    "text": "Implementation\nNotes urban primary care gaps compared with rural AAMs."
+  },
+  {
+    "objectID": "articles/jeaph-demo-007.html#questions-for-the-next-study",
+    "href": "articles/jeaph-demo-007.html#questions-for-the-next-study",
+    "title": "The rule of halves revisited: why hypertension control remains elusive in India’s cities",
+    "section": "Questions for the next study",
+    "text": "Questions for the next study\nWhat is the cascade in our own urban slums?"
+  },
+  {
+    "objectID": "articles/jeaph-demo-007.html#action-map",
+    "href": "articles/jeaph-demo-007.html#action-map",
+    "title": "The rule of halves revisited: why hypertension control remains elusive in India’s cities",
+    "section": "Action Map",
+    "text": "Action Map\nLoading the article map…"
+  },
+  {
+    "objectID": "articles/jeaph-demo-005.html#the-problem",
+    "href": "articles/jeaph-demo-005.html#the-problem",
+    "title": "Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield",
+    "section": "The problem",
+    "text": "The problem\nUnknown whether PHC staff can screen reliably for silicosis."
+  },
+  {
+    "objectID": "articles/jeaph-demo-005.html#what-this-article-adds",
+    "href": "articles/jeaph-demo-005.html#what-this-article-adds",
+    "title": "Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield",
+    "section": "What this article adds",
+    "text": "What this article adds\nTrained CHOs produced acceptable spirometry in most tests; screening found new cases referred for compensation (demo figures)."
+  },
+  {
+    "objectID": "articles/jeaph-demo-005.html#how-it-is-measured",
+    "href": "articles/jeaph-demo-005.html#how-it-is-measured",
+    "title": "Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield",
+    "section": "How it is measured",
+    "text": "How it is measured\nAcceptability and repeatability of spirometry (ATS/ERS criteria), case yield, referral completion."
+  },
+  {
+    "objectID": "articles/jeaph-demo-005.html#action-proposed-or-tested",
+    "href": "articles/jeaph-demo-005.html#action-proposed-or-tested",
+    "title": "Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield",
+    "section": "Action proposed or tested",
+    "text": "Action proposed or tested\nSupports adding occupational history and spirometry to AAM services in mining districts."
+  },
+  {
+    "objectID": "articles/jeaph-demo-005.html#implementation",
+    "href": "articles/jeaph-demo-005.html#implementation",
+    "title": "Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield",
+    "section": "Implementation",
+    "text": "Implementation\nTraining time, cost per worker screened, and referral pathway documented."
+  },
+  {
+    "objectID": "articles/jeaph-demo-005.html#questions-for-the-next-study",
+    "href": "articles/jeaph-demo-005.html#questions-for-the-next-study",
+    "title": "Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield",
+    "section": "Questions for the next study",
+    "text": "Questions for the next study\nHow can this scale district-wide, and who pays?"
+  },
+  {
+    "objectID": "articles/jeaph-demo-005.html#action-map",
+    "href": "articles/jeaph-demo-005.html#action-map",
+    "title": "Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield",
+    "section": "Action Map",
+    "text": "Action Map\nLoading the article map…"
+  },
+  {
+    "objectID": "articles/jeaph-demo-003.html#the-problem",
+    "href": "articles/jeaph-demo-003.html#the-problem",
+    "title": "Why dry cutting persists: a mixed-methods study of dust exposure among stone workers",
+    "section": "The problem",
+    "text": "The problem\nDust-control measures are known but rarely used in small units."
+  },
+  {
+    "objectID": "articles/jeaph-demo-003.html#what-this-article-adds",
+    "href": "articles/jeaph-demo-003.html#what-this-article-adds",
+    "title": "Why dry cutting persists: a mixed-methods study of dust exposure among stone workers",
+    "section": "What this article adds",
+    "text": "What this article adds\nShows that piece-rate wages, water scarcity and no enforcement drive dry cutting; workers see breathlessness as normal ageing."
+  },
+  {
+    "objectID": "articles/jeaph-demo-003.html#how-it-is-measured",
+    "href": "articles/jeaph-demo-003.html#how-it-is-measured",
+    "title": "Why dry cutting persists: a mixed-methods study of dust exposure among stone workers",
+    "section": "How it is measured",
+    "text": "How it is measured\nPersonal respirable dust sampling plus in-depth interviews with workers and unit owners."
+  },
+  {
+    "objectID": "articles/jeaph-demo-003.html#action-proposed-or-tested",
+    "href": "articles/jeaph-demo-003.html#action-proposed-or-tested",
+    "title": "Why dry cutting persists: a mixed-methods study of dust exposure among stone workers",
+    "section": "Action proposed or tested",
+    "text": "Action proposed or tested\nPoints to wet-cutting subsidies and worker education as levers."
+  },
+  {
+    "objectID": "articles/jeaph-demo-003.html#implementation",
+    "href": "articles/jeaph-demo-003.html#implementation",
+    "title": "Why dry cutting persists: a mixed-methods study of dust exposure among stone workers",
+    "section": "Implementation",
+    "text": "Implementation\nIdentifies the labour department and panchayat as needed partners."
+  },
+  {
+    "objectID": "articles/jeaph-demo-003.html#questions-for-the-next-study",
+    "href": "articles/jeaph-demo-003.html#questions-for-the-next-study",
+    "title": "Why dry cutting persists: a mixed-methods study of dust exposure among stone workers",
+    "section": "Questions for the next study",
+    "text": "Questions for the next study\nWill a low-cost wet-cutting kit plus screening reduce exposure?"
+  },
+  {
+    "objectID": "articles/jeaph-demo-003.html#action-map",
+    "href": "articles/jeaph-demo-003.html#action-map",
+    "title": "Why dry cutting persists: a mixed-methods study of dust exposure among stone workers",
+    "section": "Action Map",
+    "text": "Action Map\nLoading the article map…"
+  },
+  {
+    "objectID": "articles/jeaph-demo-001.html#the-problem",
+    "href": "articles/jeaph-demo-001.html#the-problem",
+    "title": "Breathlessness among stone-crusher workers: a signal from a rural health camp",
+    "section": "The problem",
+    "text": "The problem\nSeveral young stone-crusher workers attending a health camp reported progressive breathlessness; none had ever had a chest X-ray or spirometry."
+  },
+  {
+    "objectID": "articles/jeaph-demo-001.html#what-this-article-adds",
+    "href": "articles/jeaph-demo-001.html#what-this-article-adds",
+    "title": "Breathlessness among stone-crusher workers: a signal from a rural health camp",
+    "section": "What this article adds",
+    "text": "What this article adds\nFlags a hidden occupational disease cluster that is invisible in routine PHC data."
+  },
+  {
+    "objectID": "articles/jeaph-demo-001.html#how-it-is-measured",
+    "href": "articles/jeaph-demo-001.html#how-it-is-measured",
+    "title": "Breathlessness among stone-crusher workers: a signal from a rural health camp",
+    "section": "How it is measured",
+    "text": "How it is measured\nProposes spirometry with GLI-2012 lower limits of normal and chest X-ray (ILO classification)."
+  },
+  {
+    "objectID": "articles/jeaph-demo-001.html#action-proposed-or-tested",
+    "href": "articles/jeaph-demo-001.html#action-proposed-or-tested",
+    "title": "Breathlessness among stone-crusher workers: a signal from a rural health camp",
+    "section": "Action proposed or tested",
+    "text": "Action proposed or tested\nCalls for a systematic survey and for occupational history to be added to the NCD screening form."
+  },
+  {
+    "objectID": "articles/jeaph-demo-001.html#implementation",
+    "href": "articles/jeaph-demo-001.html#implementation",
+    "title": "Breathlessness among stone-crusher workers: a signal from a rural health camp",
+    "section": "Implementation",
+    "text": "Implementation\nSuggests linking camp findings to the district NCD cell."
+  },
+  {
+    "objectID": "articles/jeaph-demo-001.html#questions-for-the-next-study",
+    "href": "articles/jeaph-demo-001.html#questions-for-the-next-study",
+    "title": "Breathlessness among stone-crusher workers: a signal from a rural health camp",
+    "section": "Questions for the next study",
+    "text": "Questions for the next study\nHow common is silicosis in this workforce? What dust levels are workers exposed to?"
+  },
+  {
+    "objectID": "articles/jeaph-demo-001.html#action-map",
+    "href": "articles/jeaph-demo-001.html#action-map",
+    "title": "Breathlessness among stone-crusher workers: a signal from a rural health camp",
+    "section": "Action Map",
+    "text": "Action Map\nLoading the article map…"
+  },
+  {
+    "objectID": "archive.html",
+    "href": "archive.html",
+    "title": "All articles",
+    "section": "",
+    "text": "Example articles. These are demonstration entries, not real publications.\nArchive: Volume 1 (2027): Issue 1, March (in preparation).\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nDate\n\n\n\nTitle\n\n\n\nAuthor\n\n\n\nType · Step\n\n\n\n\n\n\n\n\n5 Dec 2026\n\n\nFrom evidence to entitlement: tracing India’s TB nutrition support policy\n\n\nDemo Author L\n\n\nPolicy analysis, 7. Adopt\n\n\n\n\n\n\n20 Nov 2026\n\n\nScaling silicosis screening through the district NCD programme: an implementation research study\n\n\nDemo Author A, Demo Author G\n\n\nHealth systems research, 6. Implement\n\n\n\n\n\n\n12 Nov 2026\n\n\nAfter generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme\n\n\nDemo Author N, Demo Author O\n\n\nHealth economic / implementation study, 6. Implement\n\n\n\n\n\n\n28 Oct 2026\n\n\nIntegrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up\n\n\nDemo Author H, Demo Author J\n\n\nHealth systems research, 6. Implement\n\n\n\n\n\n\n11 Aug 2026\n\n\nPilot of PHC-based silicosis screening with portable spirometry: feasibility and yield\n\n\nDemo Author C, Demo Author F\n\n\nImplementation pilot, 5. Test\n\n\n\n\n\n\n16 Jul 2026\n\n\nFood baskets for TB patients through a community partnership: outcomes from a district cohort\n\n\nDemo Author K, Demo Author L\n\n\nCohort study, 5. Test\n\n\n\n\n\n\n30 Jun 2026\n\n\nWho is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics\n\n\nDemo Author M, Demo Author N\n\n\nOriginal research, 2. Measure\n\n\n\n\n\n\n9 Jun 2026\n\n\nLost after diagnosis: patient and provider barriers to continued hypertension treatment\n\n\nDemo Author I\n\n\nQualitative study, 3. Explain\n\n\n\n\n\n\n25 May 2026\n\n\nA package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening\n\n\nDemo Author B, Demo Author E\n\n\nNarrative review, 4. Propose\n\n\n\n\n\n\n18 Apr 2026\n\n\nWhy dry cutting persists: a mixed-methods study of dust exposure among stone workers\n\n\nDemo Author D\n\n\nMixed-methods study, 3. Explain\n\n\n\n\n\n\n3 Apr 2026\n\n\nHypertension care cascade in three urban slums: a community-based survey\n\n\nDemo Author H, Demo Author I\n\n\nOriginal research, 2. Measure\n\n\n\n\n\n\n2 Mar 2026\n\n\nPrevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study\n\n\nDemo Author C, Demo Author A\n\n\nOriginal research, 2. Measure\n\n\n\n\n\n\n20 Feb 2026\n\n\nGuidelines moved beyond ‘metformin first’: can public-sector patients follow?\n\n\nDemo Author M\n\n\nLetter, 1. Recognise\n\n\n\n\n\n\n14 Feb 2026\n\n\nThe rule of halves revisited: why hypertension control remains elusive in India’s cities\n\n\nDemo Author H\n\n\nNarrative review, 1. Recognise\n\n\n\n\n\n\n28 Jan 2026\n\n\nFood first: undernutrition as the forgotten driver of tuberculosis in India\n\n\nDemo Author K\n\n\nEditorial, 1. Recognise\n\n\n\n\n\n\n10 Jan 2026\n\n\nBreathlessness among stone-crusher workers: a signal from a rural health camp\n\n\nDemo Author A, Demo Author B\n\n\nLetter, 1. Recognise\n\n\n\n\n\n\nNo matching items\n Back to top"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About the Journal",
+    "section": "",
+    "text": "The Journal of Evidence and Action in Public Health (JEAPH) publishes research and analysis that moves public health problems towards solutions. Its tagline, Path to Action, describes the journal’s idea: every article is a step from recognising a problem to changing practice or policy.\nJEAPH covers the whole of public health: epidemiology, communicable and noncommunicable diseases, maternal and child health, nutrition, occupational and environmental health, health systems and policy, health economics, and public health methods and data. It gives special place to:\n\noperational, implementation and health systems research from national and state programmes;\nhealth equity and the health of underserved communities;\nresearch by students and early-career public health professionals;\nwork from India and other low- and middle-income countries."
+  },
+  {
+    "objectID": "about.html#aims-and-scope",
+    "href": "about.html#aims-and-scope",
+    "title": "About the Journal",
+    "section": "",
+    "text": "The Journal of Evidence and Action in Public Health (JEAPH) publishes research and analysis that moves public health problems towards solutions. Its tagline, Path to Action, describes the journal’s idea: every article is a step from recognising a problem to changing practice or policy.\nJEAPH covers the whole of public health: epidemiology, communicable and noncommunicable diseases, maternal and child health, nutrition, occupational and environmental health, health systems and policy, health economics, and public health methods and data. It gives special place to:\n\noperational, implementation and health systems research from national and state programmes;\nhealth equity and the health of underserved communities;\nresearch by students and early-career public health professionals;\nwork from India and other low- and middle-income countries."
+  },
+  {
+    "objectID": "about.html#what-makes-jeaph-different",
+    "href": "about.html#what-makes-jeaph-different",
+    "title": "About the Journal",
+    "section": "What makes JEAPH different",
+    "text": "What makes JEAPH different\n\nThe evidence-to-action path. Every article is placed on one of seven steps: recognise, measure, explain, propose, test, implement, adopt. Any type of article can sit at any step, from a letter that first spots a problem to a study of how a district put a solution into practice.\nArticles as maps. Each article is published with an Action Map, a visual summary of the problem, what the work adds, how it is measured, and what can be done.\nAn open evidence network. Articles are linked to the papers they cite, the papers that cite them, and shared MeSH terms. Readers can see where evidence is strong, where it is missing, and which work has led to action. Explore the network or see how evidence changed practice.\nGaps become calls for papers. Steps on the path that no article covers yet are shown as open calls."
+  },
+  {
+    "objectID": "about.html#journal-information",
+    "href": "about.html#journal-information",
+    "title": "About the Journal",
+    "section": "Journal information",
+    "text": "Journal information\n\n\n\n\n\n\n\nFull title\nJournal of Evidence and Action in Public Health\n\n\nAbbreviation\nJEAPH\n\n\nTagline\nPath to Action\n\n\nPublisher\nEpinava (Section 8 not-for-profit organisation, India)\n\n\nOnline ISSN\nApplied for\n\n\nFrequency\nContinuous publication, collected into quarterly issues\n\n\nPeer review\nDouble-blind, at least two reviewers\n\n\nAccess and licence\nOpen access, CC BY 4.0\n\n\nFees\nNone for authors or readers\n\n\nLanguage\nEnglish\n\n\nReference style\nVancouver\n\n\nContact\nthe Epinava team (email address coming soon)"
+  },
+  {
+    "objectID": "about.html#indexing-and-archiving",
+    "href": "about.html#indexing-and-archiving",
+    "title": "About the Journal",
+    "section": "Indexing and archiving",
+    "text": "Indexing and archiving\nJEAPH is a new journal. Its plans:\n\nDOIs for every article, and long-term archiving of every article in Zenodo.\nOpen metadata, references and MeSH terms, so articles can be found through OpenAlex, Crossref and Google Scholar.\nApplications to the Directory of Open Access Journals (DOAJ) and other indexes once the journal meets their requirements (usually a year of regular publication).\n\nThe journal will list here only the indexes it has actually been accepted into."
+  },
+  {
+    "objectID": "about.html#ethics-and-policies",
+    "href": "about.html#ethics-and-policies",
+    "title": "About the Journal",
+    "section": "Ethics and policies",
+    "text": "Ethics and policies\nJEAPH follows the guidance of the Committee on Publication Ethics (COPE) and the ICMJE Recommendations. See the full editorial policies."
+  },
+  {
+    "objectID": "about.html#publisher",
+    "href": "about.html#publisher",
+    "title": "About the Journal",
+    "section": "Publisher",
+    "text": "Publisher\nJEAPH is published by Epinava, a not-for-profit public health organisation in India that works on health data, non-communicable diseases, maternal and child health, environmental and occupational health, and public health education. The publisher supports the journal but does not take part in editorial decisions.\nVisit the publisher's website →"
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "About the Journal",
+    "section": "Contact",
+    "text": "Contact\n\nEditorial office: the Epinava team (email address coming soon)\nSubmissions: see instructions for authors\nJoin as reviewer or editor: apply here"
+  },
+  {
+    "objectID": "articles/jeaph-demo-002.html#the-problem",
+    "href": "articles/jeaph-demo-002.html#the-problem",
+    "title": "Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study",
+    "section": "The problem",
+    "text": "The problem\nNo local estimate of silicosis burden exists to justify a screening programme."
+  },
+  {
+    "objectID": "articles/jeaph-demo-002.html#what-this-article-adds",
+    "href": "articles/jeaph-demo-002.html#what-this-article-adds",
+    "title": "Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study",
+    "section": "What this article adds",
+    "text": "What this article adds\nFirst district estimate: about one in four workers with ≥5 years’ exposure had abnormal spirometry or radiological silicosis (demo figures)."
+  },
+  {
+    "objectID": "articles/jeaph-demo-002.html#how-it-is-measured",
+    "href": "articles/jeaph-demo-002.html#how-it-is-measured",
+    "title": "Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study",
+    "section": "How it is measured",
+    "text": "How it is measured\nSpirometry interpreted against GLI-2012 LLN (ATS/ERS 2019 technique); ILO radiograph reading; exposure years."
+  },
+  {
+    "objectID": "articles/jeaph-demo-002.html#action-proposed-or-tested",
+    "href": "articles/jeaph-demo-002.html#action-proposed-or-tested",
+    "title": "Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study",
+    "section": "Action proposed or tested",
+    "text": "Action proposed or tested\nRecommends annual screening for workers with more than 3 years’ exposure."
+  },
+  {
+    "objectID": "articles/jeaph-demo-002.html#implementation",
+    "href": "articles/jeaph-demo-002.html#implementation",
+    "title": "Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study",
+    "section": "Implementation",
+    "text": "Implementation\nScreening can be done with a portable spirometer by a trained technician at the AAM."
+  },
+  {
+    "objectID": "articles/jeaph-demo-002.html#questions-for-the-next-study",
+    "href": "articles/jeaph-demo-002.html#questions-for-the-next-study",
+    "title": "Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study",
+    "section": "Questions for the next study",
+    "text": "Questions for the next study\nWhich workplace and household factors explain who gets sick?"
+  },
+  {
+    "objectID": "articles/jeaph-demo-002.html#action-map",
+    "href": "articles/jeaph-demo-002.html#action-map",
+    "title": "Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study",
+    "section": "Action Map",
+    "text": "Action Map\nLoading the article map…"
+  },
+  {
+    "objectID": "articles/jeaph-demo-004.html#the-problem",
+    "href": "articles/jeaph-demo-004.html#the-problem",
+    "title": "A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening",
+    "section": "The problem",
+    "text": "The problem\nInterventions are scattered across sectors with no package suited to small, informal units."
+  },
+  {
+    "objectID": "articles/jeaph-demo-004.html#what-this-article-adds",
+    "href": "articles/jeaph-demo-004.html#what-this-article-adds",
+    "title": "A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening",
+    "section": "What this article adds",
+    "text": "What this article adds\nSynthesises evidence into a three-part package: engineering control (wet cutting), PPE, and secondary prevention through screening at PHC."
+  },
+  {
+    "objectID": "articles/jeaph-demo-004.html#how-it-is-measured",
+    "href": "articles/jeaph-demo-004.html#how-it-is-measured",
+    "title": "A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening",
+    "section": "How it is measured",
+    "text": "How it is measured\nDefines indicators: % units using wet cutting, % workers screened, time from detection to compensation claim."
+  },
+  {
+    "objectID": "articles/jeaph-demo-004.html#action-proposed-or-tested",
+    "href": "articles/jeaph-demo-004.html#action-proposed-or-tested",
+    "title": "A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening",
+    "section": "Action proposed or tested",
+    "text": "Action proposed or tested\nProposes the package with costs and a responsibility matrix across health, labour and mines departments."
+  },
+  {
+    "objectID": "articles/jeaph-demo-004.html#implementation",
+    "href": "articles/jeaph-demo-004.html#implementation",
+    "title": "A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening",
+    "section": "Implementation",
+    "text": "Implementation\nMaps each component to existing schemes and the NP-NCD screening platform."
+  },
+  {
+    "objectID": "articles/jeaph-demo-004.html#questions-for-the-next-study",
+    "href": "articles/jeaph-demo-004.html#questions-for-the-next-study",
+    "title": "A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening",
+    "section": "Questions for the next study",
+    "text": "Questions for the next study\nIs the package feasible and effective in a real district?"
+  },
+  {
+    "objectID": "articles/jeaph-demo-004.html#action-map",
+    "href": "articles/jeaph-demo-004.html#action-map",
+    "title": "A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening",
+    "section": "Action Map",
+    "text": "Action Map\nLoading the article map…"
+  },
+  {
+    "objectID": "articles/jeaph-demo-006.html#the-problem",
+    "href": "articles/jeaph-demo-006.html#the-problem",
+    "title": "Scaling silicosis screening through the district NCD programme: an implementation research study",
+    "section": "The problem",
+    "text": "The problem\nPilot success does not guarantee district-wide delivery."
+  },
+  {
+    "objectID": "articles/jeaph-demo-006.html#what-this-article-adds",
+    "href": "articles/jeaph-demo-006.html#what-this-article-adds",
+    "title": "Scaling silicosis screening through the district NCD programme: an implementation research study",
+    "section": "What this article adds",
+    "text": "What this article adds\nIdentifies what made scale-up work: a dedicated spirometer per block, a digital register shared with the labour department, and fixed screening days."
+  },
+  {
+    "objectID": "articles/jeaph-demo-006.html#how-it-is-measured",
+    "href": "articles/jeaph-demo-006.html#how-it-is-measured",
+    "title": "Scaling silicosis screening through the district NCD programme: an implementation research study",
+    "section": "How it is measured",
+    "text": "How it is measured\nRE-AIM indicators: reach, adoption, fidelity and cost."
+  },
+  {
+    "objectID": "articles/jeaph-demo-006.html#action-proposed-or-tested",
+    "href": "articles/jeaph-demo-006.html#action-proposed-or-tested",
+    "title": "Scaling silicosis screening through the district NCD programme: an implementation research study",
+    "section": "Action proposed or tested",
+    "text": "Action proposed or tested\nRecommends inclusion in state occupational health policy, with compensation linked to screening results."
+  },
+  {
+    "objectID": "articles/jeaph-demo-006.html#implementation",
+    "href": "articles/jeaph-demo-006.html#implementation",
+    "title": "Scaling silicosis screening through the district NCD programme: an implementation research study",
+    "section": "Implementation",
+    "text": "Implementation\nBudget lines identified within NHM programme implementation plans."
+  },
+  {
+    "objectID": "articles/jeaph-demo-006.html#questions-for-the-next-study",
+    "href": "articles/jeaph-demo-006.html#questions-for-the-next-study",
+    "title": "Scaling silicosis screening through the district NCD programme: an implementation research study",
+    "section": "Questions for the next study",
+    "text": "Questions for the next study\nDoes screening plus dust control reduce new silicosis cases over 5 years?"
+  },
+  {
+    "objectID": "articles/jeaph-demo-006.html#action-map",
+    "href": "articles/jeaph-demo-006.html#action-map",
+    "title": "Scaling silicosis screening through the district NCD programme: an implementation research study",
+    "section": "Action Map",
+    "text": "Action Map\nLoading the article map…"
+  },
+  {
+    "objectID": "articles/jeaph-demo-008.html#the-problem",
+    "href": "articles/jeaph-demo-008.html#the-problem",
+    "title": "Hypertension care cascade in three urban slums: a community-based survey",
+    "section": "The problem",
+    "text": "The problem\nNo local cascade data to plan services."
+  },
+  {
+    "objectID": "articles/jeaph-demo-008.html#what-this-article-adds",
+    "href": "articles/jeaph-demo-008.html#what-this-article-adds",
+    "title": "Hypertension care cascade in three urban slums: a community-based survey",
+    "section": "What this article adds",
+    "text": "What this article adds\nOnly a small minority of adults with hypertension had controlled BP (demo figures); drop-off was largest between diagnosis and continued treatment."
+  },
+  {
+    "objectID": "articles/jeaph-demo-008.html#how-it-is-measured",
+    "href": "articles/jeaph-demo-008.html#how-it-is-measured",
+    "title": "Hypertension care cascade in three urban slums: a community-based survey",
+    "section": "How it is measured",
+    "text": "How it is measured\nWHO STEPS protocol; average of 3 BP readings; self-reported treatment verified by medicines."
+  },
+  {
+    "objectID": "articles/jeaph-demo-008.html#action-proposed-or-tested",
+    "href": "articles/jeaph-demo-008.html#action-proposed-or-tested",
+    "title": "Hypertension care cascade in three urban slums: a community-based survey",
+    "section": "Action proposed or tested",
+    "text": "Action proposed or tested\nTargets follow-up and drug refill, not just screening."
+  },
+  {
+    "objectID": "articles/jeaph-demo-008.html#implementation",
+    "href": "articles/jeaph-demo-008.html#implementation",
+    "title": "Hypertension care cascade in three urban slums: a community-based survey",
+    "section": "Implementation",
+    "text": "Implementation\nShares slum-level maps with the urban PHC."
+  },
+  {
+    "objectID": "articles/jeaph-demo-008.html#questions-for-the-next-study",
+    "href": "articles/jeaph-demo-008.html#questions-for-the-next-study",
+    "title": "Hypertension care cascade in three urban slums: a community-based survey",
+    "section": "Questions for the next study",
+    "text": "Questions for the next study\nWhy do people stop treatment?"
+  },
+  {
+    "objectID": "articles/jeaph-demo-008.html#action-map",
+    "href": "articles/jeaph-demo-008.html#action-map",
+    "title": "Hypertension care cascade in three urban slums: a community-based survey",
+    "section": "Action Map",
+    "text": "Action Map\nLoading the article map…"
+  },
+  {
+    "objectID": "articles/jeaph-demo-010.html#the-problem",
+    "href": "articles/jeaph-demo-010.html#the-problem",
+    "title": "Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up",
+    "section": "The problem",
+    "text": "The problem\nProposed fixes need to work inside routine urban services."
+  },
+  {
+    "objectID": "articles/jeaph-demo-010.html#what-this-article-adds",
+    "href": "articles/jeaph-demo-010.html#what-this-article-adds",
+    "title": "Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up",
+    "section": "What this article adds",
+    "text": "What this article adds\nDocuments the operational changes needed: protocol-based treatment, drug buffer stock, and a digital follow-up list for ASHAs."
+  },
+  {
+    "objectID": "articles/jeaph-demo-010.html#how-it-is-measured",
+    "href": "articles/jeaph-demo-010.html#how-it-is-measured",
+    "title": "Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up",
+    "section": "How it is measured",
+    "text": "How it is measured\nQuarterly BP control rate among registered patients; drug stock-outs; follow-up completion."
+  },
+  {
+    "objectID": "articles/jeaph-demo-010.html#action-proposed-or-tested",
+    "href": "articles/jeaph-demo-010.html#action-proposed-or-tested",
+    "title": "Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up",
+    "section": "Action proposed or tested",
+    "text": "Action proposed or tested\nRecommends standard treatment protocols and monthly refills as the district norm."
+  },
+  {
+    "objectID": "articles/jeaph-demo-010.html#implementation",
+    "href": "articles/jeaph-demo-010.html#implementation",
+    "title": "Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up",
+    "section": "Implementation",
+    "text": "Implementation\nBuilds on the India Hypertension Control Initiative model."
+  },
+  {
+    "objectID": "articles/jeaph-demo-010.html#questions-for-the-next-study",
+    "href": "articles/jeaph-demo-010.html#questions-for-the-next-study",
+    "title": "Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up",
+    "section": "Questions for the next study",
+    "text": "Questions for the next study\nMissing: a controlled test of the ASHA refill model (stage 5 gap)."
+  },
+  {
+    "objectID": "articles/jeaph-demo-010.html#action-map",
+    "href": "articles/jeaph-demo-010.html#action-map",
+    "title": "Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up",
+    "section": "Action Map",
+    "text": "Action Map\nLoading the article map…"
+  },
+  {
+    "objectID": "articles/jeaph-demo-012.html#the-problem",
+    "href": "articles/jeaph-demo-012.html#the-problem",
+    "title": "Food baskets for TB patients through a community partnership: outcomes from a district cohort",
+    "section": "The problem",
+    "text": "The problem\nProgramme-scale evidence for nutrition support delivered by community partners is limited."
+  },
+  {
+    "objectID": "articles/jeaph-demo-012.html#what-this-article-adds",
+    "href": "articles/jeaph-demo-012.html#what-this-article-adds",
+    "title": "Food baskets for TB patients through a community partnership: outcomes from a district cohort",
+    "section": "What this article adds",
+    "text": "What this article adds\nPatients receiving monthly food baskets had better weight gain and treatment success than the year before (demo figures)."
+  },
+  {
+    "objectID": "articles/jeaph-demo-012.html#how-it-is-measured",
+    "href": "articles/jeaph-demo-012.html#how-it-is-measured",
+    "title": "Food baskets for TB patients through a community partnership: outcomes from a district cohort",
+    "section": "How it is measured",
+    "text": "How it is measured\nWeight gain at 2 and 6 months, treatment success, loss to follow-up."
+  },
+  {
+    "objectID": "articles/jeaph-demo-012.html#action-proposed-or-tested",
+    "href": "articles/jeaph-demo-012.html#action-proposed-or-tested",
+    "title": "Food baskets for TB patients through a community partnership: outcomes from a district cohort",
+    "section": "Action proposed or tested",
+    "text": "Action proposed or tested\nSupports scaling community food support alongside cash transfers."
+  },
+  {
+    "objectID": "articles/jeaph-demo-012.html#implementation",
+    "href": "articles/jeaph-demo-012.html#implementation",
+    "title": "Food baskets for TB patients through a community partnership: outcomes from a district cohort",
+    "section": "Implementation",
+    "text": "Implementation\nDelivered through NGO partners registered as community supporters."
+  },
+  {
+    "objectID": "articles/jeaph-demo-012.html#questions-for-the-next-study",
+    "href": "articles/jeaph-demo-012.html#questions-for-the-next-study",
+    "title": "Food baskets for TB patients through a community partnership: outcomes from a district cohort",
+    "section": "Questions for the next study",
+    "text": "Questions for the next study\nMissing: barriers to delivering cash and food at scale (stages 2, 3 and 6 are gaps)."
+  },
+  {
+    "objectID": "articles/jeaph-demo-012.html#action-map",
+    "href": "articles/jeaph-demo-012.html#action-map",
+    "title": "Food baskets for TB patients through a community partnership: outcomes from a district cohort",
+    "section": "Action Map",
+    "text": "Action Map\nLoading the article map…"
+  },
+  {
+    "objectID": "articles/jeaph-demo-014.html#the-problem",
+    "href": "articles/jeaph-demo-014.html#the-problem",
+    "title": "Guidelines moved beyond ‘metformin first’: can public-sector patients follow?",
+    "section": "The problem",
+    "text": "The problem\nInternational guidelines recommend SGLT2 inhibitors or GLP-1 RAs for people with CVD, heart failure or CKD, but these drugs are rarely available in public facilities."
+  },
+  {
+    "objectID": "articles/jeaph-demo-014.html#what-this-article-adds",
+    "href": "articles/jeaph-demo-014.html#what-this-article-adds",
+    "title": "Guidelines moved beyond ‘metformin first’: can public-sector patients follow?",
+    "section": "What this article adds",
+    "text": "What this article adds\nHighlights the gap between the new recommendations and what NP-NCD patients actually receive."
+  },
+  {
+    "objectID": "articles/jeaph-demo-014.html#how-it-is-measured",
+    "href": "articles/jeaph-demo-014.html#how-it-is-measured",
+    "title": "Guidelines moved beyond ‘metformin first’: can public-sector patients follow?",
+    "section": "How it is measured",
+    "text": "How it is measured\nProposes tracking the % of diabetics with CKD or CVD on an SGLT2 inhibitor."
+  },
+  {
+    "objectID": "articles/jeaph-demo-014.html#action-proposed-or-tested",
+    "href": "articles/jeaph-demo-014.html#action-proposed-or-tested",
+    "title": "Guidelines moved beyond ‘metformin first’: can public-sector patients follow?",
+    "section": "Action proposed or tested",
+    "text": "Action proposed or tested\nCalls for a review of the state essential medicines list now that generic SGLT2 inhibitors are cheap."
+  },
+  {
+    "objectID": "articles/jeaph-demo-014.html#implementation",
+    "href": "articles/jeaph-demo-014.html#implementation",
+    "title": "Guidelines moved beyond ‘metformin first’: can public-sector patients follow?",
+    "section": "Implementation",
+    "text": "Implementation\nPoints to district drug procurement and NP-NCD treatment protocols."
+  },
+  {
+    "objectID": "articles/jeaph-demo-014.html#questions-for-the-next-study",
+    "href": "articles/jeaph-demo-014.html#questions-for-the-next-study",
+    "title": "Guidelines moved beyond ‘metformin first’: can public-sector patients follow?",
+    "section": "Questions for the next study",
+    "text": "Questions for the next study\nHow many high-risk patients are missing cardiorenal protection?"
+  },
+  {
+    "objectID": "articles/jeaph-demo-014.html#action-map",
+    "href": "articles/jeaph-demo-014.html#action-map",
+    "title": "Guidelines moved beyond ‘metformin first’: can public-sector patients follow?",
+    "section": "Action Map",
+    "text": "Action Map\nLoading the article map…"
+  },
+  {
+    "objectID": "articles/jeaph-demo-016.html#the-problem",
+    "href": "articles/jeaph-demo-016.html#the-problem",
+    "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
+    "section": "The problem",
+    "text": "The problem\nProgramme managers need cost and logistics estimates before changing protocols."
+  },
+  {
+    "objectID": "articles/jeaph-demo-016.html#what-this-article-adds",
+    "href": "articles/jeaph-demo-016.html#what-this-article-adds",
+    "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
+    "section": "What this article adds",
+    "text": "What this article adds\nModels drug costs after generic empagliflozin entered India in March 2025 at a fraction of the original price, and the number of patients eligible under ADA/EASD criteria (demo estimates)."
+  },
+  {
+    "objectID": "articles/jeaph-demo-016.html#how-it-is-measured",
+    "href": "articles/jeaph-demo-016.html#how-it-is-measured",
+    "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
+    "section": "How it is measured",
+    "text": "How it is measured\nBudget impact, number needed to treat, and stock-out risk."
+  },
+  {
+    "objectID": "articles/jeaph-demo-016.html#action-proposed-or-tested",
+    "href": "articles/jeaph-demo-016.html#action-proposed-or-tested",
+    "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
+    "section": "Action proposed or tested",
+    "text": "Action proposed or tested\nProposes a stepwise protocol: metformin for most patients; SGLT2 inhibitor added from diagnosis for those with CKD, heart failure or CVD."
+  },
+  {
+    "objectID": "articles/jeaph-demo-016.html#implementation",
+    "href": "articles/jeaph-demo-016.html#implementation",
+    "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
+    "section": "Implementation",
+    "text": "Implementation\nProcurement through state drug corporations; protocol cards for CHOs at Ayushman Arogya Mandirs."
+  },
+  {
+    "objectID": "articles/jeaph-demo-016.html#questions-for-the-next-study",
+    "href": "articles/jeaph-demo-016.html#questions-for-the-next-study",
+    "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
+    "section": "Questions for the next study",
+    "text": "Questions for the next study\nMissing: a pragmatic evaluation of the protocol in routine care (stage 5 gap)."
+  },
+  {
+    "objectID": "articles/jeaph-demo-016.html#action-map",
+    "href": "articles/jeaph-demo-016.html#action-map",
+    "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
+    "section": "Action Map",
+    "text": "Action Map\nLoading the article map…"
+  },
+  {
+    "objectID": "editorial-board.html",
+    "href": "editorial-board.html",
+    "title": "Editorial Board",
+    "section": "",
+    "text": "The founding editorial board is being formed. Every manuscript is handled by an editor with no conflict of interest, and editors never handle their own papers or papers from their own department. Board members are listed with their position, institution and ORCID iD.\nPositions open. The roles below are being filled. Each appointment is published here once accepted. Apply for the editorial board →\n\nEditor-in-Chief\n\n  Editor-in-ChiefTo be appointedOverall editorial responsibility, final decisions on appeals, journal policy.\n\n\nEditors\n\n  Managing editorTo be appointedRuns the workflow from submission to publication, handles DOIs and archiving.\n  Statistical / methods editorTo be appointedReviews design and analysis of quantitative studies.\n  Associate editorNoncommunicable diseasesDiabetes, hypertension, cancer screening, NCD programme research.\n  Associate editorCommunicable diseases and TBNTEP, outbreaks, vaccine-preventable disease, One Health.\n  Associate editorOccupational and environmental healthSilicosis, heat, air pollution, workers' health.\n  Associate editorMaternal, child and adolescent healthRMNCH+A, nutrition, immunisation.\n  Associate editorHealth systems and policyImplementation, financing, workforce, health economics.\n  Student editorEarly-career and student researchPostgraduate thesis papers, mentoring new reviewers.\n\n\nPublisher\n\nJEAPH is published by Epinava, a public health organisation. The publisher has no say in editorial decisions.Contact: \n\n\n\n Back to top"
   },
   {
     "objectID": "for-authors.html",
@@ -189,998 +1106,88 @@
     "text": "Fees\nNone. JEAPH charges no submission fee and no article processing charge."
   },
   {
-    "objectID": "editorial-board.html",
-    "href": "editorial-board.html",
-    "title": "Editorial Board",
+    "objectID": "join.html",
+    "href": "join.html",
+    "title": "Review or Edit for JEAPH",
     "section": "",
-    "text": "The founding editorial board is being formed. Every manuscript is handled by an editor with no conflict of interest, and editors never handle their own papers or papers from their own department. Board members are listed with their position, institution and ORCID iD.\nPositions open. The roles below are being filled. Each appointment is published here once accepted. Apply for the editorial board →\n\nEditor-in-Chief\n\n  Editor-in-ChiefTo be appointedOverall editorial responsibility, final decisions on appeals, journal policy.\n\n\nEditors\n\n  Managing editorTo be appointedRuns the workflow from submission to publication, handles DOIs and archiving.\n  Statistical / methods editorTo be appointedReviews design and analysis of quantitative studies.\n  Associate editorNoncommunicable diseasesDiabetes, hypertension, cancer screening, NCD programme research.\n  Associate editorCommunicable diseases and TBNTEP, outbreaks, vaccine-preventable disease, One Health.\n  Associate editorOccupational and environmental healthSilicosis, heat, air pollution, workers' health.\n  Associate editorMaternal, child and adolescent healthRMNCH+A, nutrition, immunisation.\n  Associate editorHealth systems and policyImplementation, financing, workforce, health economics.\n  Student editorEarly-career and student researchPostgraduate thesis papers, mentoring new reviewers.\n\n\nPublisher\n\nJEAPH is published by Epinava, a public health organisation. The publisher has no say in editorial decisions.Contact: \n\n\n\n Back to top"
+    "text": "JEAPH is built by practitioners, programme officers, teachers and researchers. We are recruiting peer reviewers and the founding editorial board. Postgraduate students and early-career researchers are welcome to apply as reviewers: we pair new reviewers with an experienced mentor for their first reviews.\n\n  \n    Peer reviewer\n    \n      Review 2–4 manuscripts a year in your area, within 21 days each.\n      Check the science and the Action Map: is the step on the path right, and is the action claim supported?\n      We especially want reviewers from programme implementation and practice.\n    \n    You get: a review certificate, recognition on ORCID, and an annual listing of reviewers.\n  \n  \n    Editorial board\n    \n      Associate editors handle manuscripts in a subject area: choose reviewers and recommend decisions.\n      Statistical / methods editor checks design and analysis.\n      Section editors look after a problem thread or a themed call.\n      About 2 hours a week, with an online meeting each month.\n    \n    Usually needed: a postgraduate degree in public health, community medicine or a related field, and published peer-reviewed work.\n  \n\n\n\n  Apply as reviewer\n  Apply for the editorial board\n\n\n\n  \n    About you\n    \n      Full name *\n      Email *\n    \n    \n      Institution / organisation *\n      Current position *\n    \n    \n      Country *\n      ORCID iD 0000-0000-0000-0000\n    \n    Highest qualification *\n    \n      Choose…\n      MBBS / BDS / BSc Nursing / other bachelor's (currently in postgraduate training)\n      MD / MS / DNB\n      MPH / MSc / MHA / other master's\n      PhD / DM\n      Other\n    \n  \n\n  \n    Your expertise\n    Subject areas Start typing and pick MeSH terms, e.g. \"tuberculosis\", \"hypertension\", \"occupational\"\n    \n    \n    \n    Methods you can review\n    \n      Observational studies\n      Trials\n      Systematic reviews\n      Qualitative\n      Implementation / operational\n      Health economics\n      Biostatistics\n      Health policy\n    \n    Steps on the evidence-to-action path you know best\n    \n    Up to three recent publications DOI or citation, one per line\n    \n    Previous reviewing or editorial experience journals, number of reviews\n    \n  \n\n  \n    Editorial board\n    Role you are applying for *\n    \n      Choose…\n      Associate editor\n      Statistical / methods editor\n      Section editor (problem thread or themed call)\n      Managing / technical editor\n    \n    Why do you want to join, and what would you build at JEAPH? * 150–300 words\n    \n    Time you can give\n    About 1–2 hours a weekAbout 3–5 hours a weekMore than 5 hours a week\n  \n\n  \n    Declarations\n    Competing interests industry funding, consultancies, or \"None\"\n    \n     I will follow the COPE ethical guidelines for peer reviewers, keep manuscripts confidential, and will not upload them to AI tools. *\n     If I am appointed, JEAPH may list my name, position and institution on its website. *\n  \n\n  \n  \n    Send application\n    Copy as text\n  \n  Your email app should now open with the application ready to send to . If it does not, use Copy as text and paste it into an email. We reply to every application within 14 days.\n\n\n\nQuestions? Write to the Epinava team (email address coming soon). Applications are kept confidential and are used only to manage the reviewer pool and the editorial board.\n\n\n\n Back to top"
   },
   {
-    "objectID": "articles/jeaph-demo-016.html#the-problem",
-    "href": "articles/jeaph-demo-016.html#the-problem",
-    "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
-    "section": "The problem",
-    "text": "The problem\nProgramme managers need cost and logistics estimates before changing protocols."
-  },
-  {
-    "objectID": "articles/jeaph-demo-016.html#what-this-article-adds",
-    "href": "articles/jeaph-demo-016.html#what-this-article-adds",
-    "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
-    "section": "What this article adds",
-    "text": "What this article adds\nModels drug costs after generic empagliflozin entered India in March 2025 at a fraction of the original price, and the number of patients eligible under ADA/EASD criteria (demo estimates)."
-  },
-  {
-    "objectID": "articles/jeaph-demo-016.html#how-it-is-measured",
-    "href": "articles/jeaph-demo-016.html#how-it-is-measured",
-    "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
-    "section": "How it is measured",
-    "text": "How it is measured\nBudget impact, number needed to treat, and stock-out risk."
-  },
-  {
-    "objectID": "articles/jeaph-demo-016.html#action-proposed-or-tested",
-    "href": "articles/jeaph-demo-016.html#action-proposed-or-tested",
-    "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
-    "section": "Action proposed or tested",
-    "text": "Action proposed or tested\nProposes a stepwise protocol: metformin for most patients; SGLT2 inhibitor added from diagnosis for those with CKD, heart failure or CVD."
-  },
-  {
-    "objectID": "articles/jeaph-demo-016.html#implementation",
-    "href": "articles/jeaph-demo-016.html#implementation",
-    "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
-    "section": "Implementation",
-    "text": "Implementation\nProcurement through state drug corporations; protocol cards for CHOs at Ayushman Arogya Mandirs."
-  },
-  {
-    "objectID": "articles/jeaph-demo-016.html#questions-for-the-next-study",
-    "href": "articles/jeaph-demo-016.html#questions-for-the-next-study",
-    "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
-    "section": "Questions for the next study",
-    "text": "Questions for the next study\nMissing: a pragmatic evaluation of the protocol in routine care (stage 5 gap)."
-  },
-  {
-    "objectID": "articles/jeaph-demo-016.html#action-map",
-    "href": "articles/jeaph-demo-016.html#action-map",
-    "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
-    "section": "Action Map",
-    "text": "Action Map\nLoading the article map…"
-  },
-  {
-    "objectID": "articles/jeaph-demo-014.html#the-problem",
-    "href": "articles/jeaph-demo-014.html#the-problem",
-    "title": "Guidelines moved beyond ‘metformin first’: can public-sector patients follow?",
-    "section": "The problem",
-    "text": "The problem\nInternational guidelines recommend SGLT2 inhibitors or GLP-1 RAs for people with CVD, heart failure or CKD, but these drugs are rarely available in public facilities."
-  },
-  {
-    "objectID": "articles/jeaph-demo-014.html#what-this-article-adds",
-    "href": "articles/jeaph-demo-014.html#what-this-article-adds",
-    "title": "Guidelines moved beyond ‘metformin first’: can public-sector patients follow?",
-    "section": "What this article adds",
-    "text": "What this article adds\nHighlights the gap between the new recommendations and what NP-NCD patients actually receive."
-  },
-  {
-    "objectID": "articles/jeaph-demo-014.html#how-it-is-measured",
-    "href": "articles/jeaph-demo-014.html#how-it-is-measured",
-    "title": "Guidelines moved beyond ‘metformin first’: can public-sector patients follow?",
-    "section": "How it is measured",
-    "text": "How it is measured\nProposes tracking the % of diabetics with CKD or CVD on an SGLT2 inhibitor."
-  },
-  {
-    "objectID": "articles/jeaph-demo-014.html#action-proposed-or-tested",
-    "href": "articles/jeaph-demo-014.html#action-proposed-or-tested",
-    "title": "Guidelines moved beyond ‘metformin first’: can public-sector patients follow?",
-    "section": "Action proposed or tested",
-    "text": "Action proposed or tested\nCalls for a review of the state essential medicines list now that generic SGLT2 inhibitors are cheap."
-  },
-  {
-    "objectID": "articles/jeaph-demo-014.html#implementation",
-    "href": "articles/jeaph-demo-014.html#implementation",
-    "title": "Guidelines moved beyond ‘metformin first’: can public-sector patients follow?",
-    "section": "Implementation",
-    "text": "Implementation\nPoints to district drug procurement and NP-NCD treatment protocols."
-  },
-  {
-    "objectID": "articles/jeaph-demo-014.html#questions-for-the-next-study",
-    "href": "articles/jeaph-demo-014.html#questions-for-the-next-study",
-    "title": "Guidelines moved beyond ‘metformin first’: can public-sector patients follow?",
-    "section": "Questions for the next study",
-    "text": "Questions for the next study\nHow many high-risk patients are missing cardiorenal protection?"
-  },
-  {
-    "objectID": "articles/jeaph-demo-014.html#action-map",
-    "href": "articles/jeaph-demo-014.html#action-map",
-    "title": "Guidelines moved beyond ‘metformin first’: can public-sector patients follow?",
-    "section": "Action Map",
-    "text": "Action Map\nLoading the article map…"
-  },
-  {
-    "objectID": "articles/jeaph-demo-012.html#the-problem",
-    "href": "articles/jeaph-demo-012.html#the-problem",
-    "title": "Food baskets for TB patients through a community partnership: outcomes from a district cohort",
-    "section": "The problem",
-    "text": "The problem\nProgramme-scale evidence for nutrition support delivered by community partners is limited."
-  },
-  {
-    "objectID": "articles/jeaph-demo-012.html#what-this-article-adds",
-    "href": "articles/jeaph-demo-012.html#what-this-article-adds",
-    "title": "Food baskets for TB patients through a community partnership: outcomes from a district cohort",
-    "section": "What this article adds",
-    "text": "What this article adds\nPatients receiving monthly food baskets had better weight gain and treatment success than the year before (demo figures)."
-  },
-  {
-    "objectID": "articles/jeaph-demo-012.html#how-it-is-measured",
-    "href": "articles/jeaph-demo-012.html#how-it-is-measured",
-    "title": "Food baskets for TB patients through a community partnership: outcomes from a district cohort",
-    "section": "How it is measured",
-    "text": "How it is measured\nWeight gain at 2 and 6 months, treatment success, loss to follow-up."
-  },
-  {
-    "objectID": "articles/jeaph-demo-012.html#action-proposed-or-tested",
-    "href": "articles/jeaph-demo-012.html#action-proposed-or-tested",
-    "title": "Food baskets for TB patients through a community partnership: outcomes from a district cohort",
-    "section": "Action proposed or tested",
-    "text": "Action proposed or tested\nSupports scaling community food support alongside cash transfers."
-  },
-  {
-    "objectID": "articles/jeaph-demo-012.html#implementation",
-    "href": "articles/jeaph-demo-012.html#implementation",
-    "title": "Food baskets for TB patients through a community partnership: outcomes from a district cohort",
-    "section": "Implementation",
-    "text": "Implementation\nDelivered through NGO partners registered as community supporters."
-  },
-  {
-    "objectID": "articles/jeaph-demo-012.html#questions-for-the-next-study",
-    "href": "articles/jeaph-demo-012.html#questions-for-the-next-study",
-    "title": "Food baskets for TB patients through a community partnership: outcomes from a district cohort",
-    "section": "Questions for the next study",
-    "text": "Questions for the next study\nMissing: barriers to delivering cash and food at scale (stages 2, 3 and 6 are gaps)."
-  },
-  {
-    "objectID": "articles/jeaph-demo-012.html#action-map",
-    "href": "articles/jeaph-demo-012.html#action-map",
-    "title": "Food baskets for TB patients through a community partnership: outcomes from a district cohort",
-    "section": "Action Map",
-    "text": "Action Map\nLoading the article map…"
-  },
-  {
-    "objectID": "articles/jeaph-demo-010.html#the-problem",
-    "href": "articles/jeaph-demo-010.html#the-problem",
-    "title": "Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up",
-    "section": "The problem",
-    "text": "The problem\nProposed fixes need to work inside routine urban services."
-  },
-  {
-    "objectID": "articles/jeaph-demo-010.html#what-this-article-adds",
-    "href": "articles/jeaph-demo-010.html#what-this-article-adds",
-    "title": "Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up",
-    "section": "What this article adds",
-    "text": "What this article adds\nDocuments the operational changes needed: protocol-based treatment, drug buffer stock, and a digital follow-up list for ASHAs."
-  },
-  {
-    "objectID": "articles/jeaph-demo-010.html#how-it-is-measured",
-    "href": "articles/jeaph-demo-010.html#how-it-is-measured",
-    "title": "Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up",
-    "section": "How it is measured",
-    "text": "How it is measured\nQuarterly BP control rate among registered patients; drug stock-outs; follow-up completion."
-  },
-  {
-    "objectID": "articles/jeaph-demo-010.html#action-proposed-or-tested",
-    "href": "articles/jeaph-demo-010.html#action-proposed-or-tested",
-    "title": "Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up",
-    "section": "Action proposed or tested",
-    "text": "Action proposed or tested\nRecommends standard treatment protocols and monthly refills as the district norm."
-  },
-  {
-    "objectID": "articles/jeaph-demo-010.html#implementation",
-    "href": "articles/jeaph-demo-010.html#implementation",
-    "title": "Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up",
-    "section": "Implementation",
-    "text": "Implementation\nBuilds on the India Hypertension Control Initiative model."
-  },
-  {
-    "objectID": "articles/jeaph-demo-010.html#questions-for-the-next-study",
-    "href": "articles/jeaph-demo-010.html#questions-for-the-next-study",
-    "title": "Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up",
-    "section": "Questions for the next study",
-    "text": "Questions for the next study\nMissing: a controlled test of the ASHA refill model (stage 5 gap)."
-  },
-  {
-    "objectID": "articles/jeaph-demo-010.html#action-map",
-    "href": "articles/jeaph-demo-010.html#action-map",
-    "title": "Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up",
-    "section": "Action Map",
-    "text": "Action Map\nLoading the article map…"
-  },
-  {
-    "objectID": "articles/jeaph-demo-008.html#the-problem",
-    "href": "articles/jeaph-demo-008.html#the-problem",
-    "title": "Hypertension care cascade in three urban slums: a community-based survey",
-    "section": "The problem",
-    "text": "The problem\nNo local cascade data to plan services."
-  },
-  {
-    "objectID": "articles/jeaph-demo-008.html#what-this-article-adds",
-    "href": "articles/jeaph-demo-008.html#what-this-article-adds",
-    "title": "Hypertension care cascade in three urban slums: a community-based survey",
-    "section": "What this article adds",
-    "text": "What this article adds\nOnly a small minority of adults with hypertension had controlled BP (demo figures); drop-off was largest between diagnosis and continued treatment."
-  },
-  {
-    "objectID": "articles/jeaph-demo-008.html#how-it-is-measured",
-    "href": "articles/jeaph-demo-008.html#how-it-is-measured",
-    "title": "Hypertension care cascade in three urban slums: a community-based survey",
-    "section": "How it is measured",
-    "text": "How it is measured\nWHO STEPS protocol; average of 3 BP readings; self-reported treatment verified by medicines."
-  },
-  {
-    "objectID": "articles/jeaph-demo-008.html#action-proposed-or-tested",
-    "href": "articles/jeaph-demo-008.html#action-proposed-or-tested",
-    "title": "Hypertension care cascade in three urban slums: a community-based survey",
-    "section": "Action proposed or tested",
-    "text": "Action proposed or tested\nTargets follow-up and drug refill, not just screening."
-  },
-  {
-    "objectID": "articles/jeaph-demo-008.html#implementation",
-    "href": "articles/jeaph-demo-008.html#implementation",
-    "title": "Hypertension care cascade in three urban slums: a community-based survey",
-    "section": "Implementation",
-    "text": "Implementation\nShares slum-level maps with the urban PHC."
-  },
-  {
-    "objectID": "articles/jeaph-demo-008.html#questions-for-the-next-study",
-    "href": "articles/jeaph-demo-008.html#questions-for-the-next-study",
-    "title": "Hypertension care cascade in three urban slums: a community-based survey",
-    "section": "Questions for the next study",
-    "text": "Questions for the next study\nWhy do people stop treatment?"
-  },
-  {
-    "objectID": "articles/jeaph-demo-008.html#action-map",
-    "href": "articles/jeaph-demo-008.html#action-map",
-    "title": "Hypertension care cascade in three urban slums: a community-based survey",
-    "section": "Action Map",
-    "text": "Action Map\nLoading the article map…"
-  },
-  {
-    "objectID": "articles/jeaph-demo-006.html#the-problem",
-    "href": "articles/jeaph-demo-006.html#the-problem",
-    "title": "Scaling silicosis screening through the district NCD programme: an implementation research study",
-    "section": "The problem",
-    "text": "The problem\nPilot success does not guarantee district-wide delivery."
-  },
-  {
-    "objectID": "articles/jeaph-demo-006.html#what-this-article-adds",
-    "href": "articles/jeaph-demo-006.html#what-this-article-adds",
-    "title": "Scaling silicosis screening through the district NCD programme: an implementation research study",
-    "section": "What this article adds",
-    "text": "What this article adds\nIdentifies what made scale-up work: a dedicated spirometer per block, a digital register shared with the labour department, and fixed screening days."
-  },
-  {
-    "objectID": "articles/jeaph-demo-006.html#how-it-is-measured",
-    "href": "articles/jeaph-demo-006.html#how-it-is-measured",
-    "title": "Scaling silicosis screening through the district NCD programme: an implementation research study",
-    "section": "How it is measured",
-    "text": "How it is measured\nRE-AIM indicators: reach, adoption, fidelity and cost."
-  },
-  {
-    "objectID": "articles/jeaph-demo-006.html#action-proposed-or-tested",
-    "href": "articles/jeaph-demo-006.html#action-proposed-or-tested",
-    "title": "Scaling silicosis screening through the district NCD programme: an implementation research study",
-    "section": "Action proposed or tested",
-    "text": "Action proposed or tested\nRecommends inclusion in state occupational health policy, with compensation linked to screening results."
-  },
-  {
-    "objectID": "articles/jeaph-demo-006.html#implementation",
-    "href": "articles/jeaph-demo-006.html#implementation",
-    "title": "Scaling silicosis screening through the district NCD programme: an implementation research study",
-    "section": "Implementation",
-    "text": "Implementation\nBudget lines identified within NHM programme implementation plans."
-  },
-  {
-    "objectID": "articles/jeaph-demo-006.html#questions-for-the-next-study",
-    "href": "articles/jeaph-demo-006.html#questions-for-the-next-study",
-    "title": "Scaling silicosis screening through the district NCD programme: an implementation research study",
-    "section": "Questions for the next study",
-    "text": "Questions for the next study\nDoes screening plus dust control reduce new silicosis cases over 5 years?"
-  },
-  {
-    "objectID": "articles/jeaph-demo-006.html#action-map",
-    "href": "articles/jeaph-demo-006.html#action-map",
-    "title": "Scaling silicosis screening through the district NCD programme: an implementation research study",
-    "section": "Action Map",
-    "text": "Action Map\nLoading the article map…"
-  },
-  {
-    "objectID": "articles/jeaph-demo-004.html#the-problem",
-    "href": "articles/jeaph-demo-004.html#the-problem",
-    "title": "A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening",
-    "section": "The problem",
-    "text": "The problem\nInterventions are scattered across sectors with no package suited to small, informal units."
-  },
-  {
-    "objectID": "articles/jeaph-demo-004.html#what-this-article-adds",
-    "href": "articles/jeaph-demo-004.html#what-this-article-adds",
-    "title": "A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening",
-    "section": "What this article adds",
-    "text": "What this article adds\nSynthesises evidence into a three-part package: engineering control (wet cutting), PPE, and secondary prevention through screening at PHC."
-  },
-  {
-    "objectID": "articles/jeaph-demo-004.html#how-it-is-measured",
-    "href": "articles/jeaph-demo-004.html#how-it-is-measured",
-    "title": "A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening",
-    "section": "How it is measured",
-    "text": "How it is measured\nDefines indicators: % units using wet cutting, % workers screened, time from detection to compensation claim."
-  },
-  {
-    "objectID": "articles/jeaph-demo-004.html#action-proposed-or-tested",
-    "href": "articles/jeaph-demo-004.html#action-proposed-or-tested",
-    "title": "A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening",
-    "section": "Action proposed or tested",
-    "text": "Action proposed or tested\nProposes the package with costs and a responsibility matrix across health, labour and mines departments."
-  },
-  {
-    "objectID": "articles/jeaph-demo-004.html#implementation",
-    "href": "articles/jeaph-demo-004.html#implementation",
-    "title": "A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening",
-    "section": "Implementation",
-    "text": "Implementation\nMaps each component to existing schemes and the NP-NCD screening platform."
-  },
-  {
-    "objectID": "articles/jeaph-demo-004.html#questions-for-the-next-study",
-    "href": "articles/jeaph-demo-004.html#questions-for-the-next-study",
-    "title": "A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening",
-    "section": "Questions for the next study",
-    "text": "Questions for the next study\nIs the package feasible and effective in a real district?"
-  },
-  {
-    "objectID": "articles/jeaph-demo-004.html#action-map",
-    "href": "articles/jeaph-demo-004.html#action-map",
-    "title": "A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening",
-    "section": "Action Map",
-    "text": "Action Map\nLoading the article map…"
-  },
-  {
-    "objectID": "articles/jeaph-demo-002.html#the-problem",
-    "href": "articles/jeaph-demo-002.html#the-problem",
-    "title": "Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study",
-    "section": "The problem",
-    "text": "The problem\nNo local estimate of silicosis burden exists to justify a screening programme."
-  },
-  {
-    "objectID": "articles/jeaph-demo-002.html#what-this-article-adds",
-    "href": "articles/jeaph-demo-002.html#what-this-article-adds",
-    "title": "Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study",
-    "section": "What this article adds",
-    "text": "What this article adds\nFirst district estimate: about one in four workers with ≥5 years’ exposure had abnormal spirometry or radiological silicosis (demo figures)."
-  },
-  {
-    "objectID": "articles/jeaph-demo-002.html#how-it-is-measured",
-    "href": "articles/jeaph-demo-002.html#how-it-is-measured",
-    "title": "Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study",
-    "section": "How it is measured",
-    "text": "How it is measured\nSpirometry interpreted against GLI-2012 LLN (ATS/ERS 2019 technique); ILO radiograph reading; exposure years."
-  },
-  {
-    "objectID": "articles/jeaph-demo-002.html#action-proposed-or-tested",
-    "href": "articles/jeaph-demo-002.html#action-proposed-or-tested",
-    "title": "Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study",
-    "section": "Action proposed or tested",
-    "text": "Action proposed or tested\nRecommends annual screening for workers with more than 3 years’ exposure."
-  },
-  {
-    "objectID": "articles/jeaph-demo-002.html#implementation",
-    "href": "articles/jeaph-demo-002.html#implementation",
-    "title": "Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study",
-    "section": "Implementation",
-    "text": "Implementation\nScreening can be done with a portable spirometer by a trained technician at the AAM."
-  },
-  {
-    "objectID": "articles/jeaph-demo-002.html#questions-for-the-next-study",
-    "href": "articles/jeaph-demo-002.html#questions-for-the-next-study",
-    "title": "Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study",
-    "section": "Questions for the next study",
-    "text": "Questions for the next study\nWhich workplace and household factors explain who gets sick?"
-  },
-  {
-    "objectID": "articles/jeaph-demo-002.html#action-map",
-    "href": "articles/jeaph-demo-002.html#action-map",
-    "title": "Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study",
-    "section": "Action Map",
-    "text": "Action Map\nLoading the article map…"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About the Journal",
+    "objectID": "policies.html",
+    "href": "policies.html",
+    "title": "Editorial Policies",
     "section": "",
-    "text": "The Journal of Evidence and Action in Public Health (JEAPH) publishes research and analysis that moves public health problems towards solutions. Its tagline, Path to Action, describes the journal’s idea: every article is a step from recognising a problem to changing practice or policy.\nJEAPH covers the whole of public health: epidemiology, communicable and noncommunicable diseases, maternal and child health, nutrition, occupational and environmental health, health systems and policy, health economics, and public health methods and data. It gives special place to:\n\noperational, implementation and health systems research from national and state programmes;\nhealth equity and the health of underserved communities;\nresearch by students and early-career public health professionals;\nwork from India and other low- and middle-income countries."
+    "text": "Title\nJournal of Evidence and Action in Public Health (JEAPH)\n\n\nPublisher\nEpinava\n\n\nFormat\nOnline only\n\n\nFrequency\nContinuous publication; articles are grouped into quarterly issues (March, June, September, December)\n\n\nLanguage\nEnglish\n\n\nAccess\nOpen access, free to read on publication\n\n\nLicence\nCreative Commons Attribution 4.0 (CC BY 4.0)\n\n\nFees\nNone: no submission fee and no article processing charge\n\n\nISSN\nApplication in progress\n\n\nContact\nthe Epinava team (email address coming soon)"
   },
   {
-    "objectID": "about.html#aims-and-scope",
-    "href": "about.html#aims-and-scope",
-    "title": "About the Journal",
+    "objectID": "policies.html#journal-information",
+    "href": "policies.html#journal-information",
+    "title": "Editorial Policies",
     "section": "",
-    "text": "The Journal of Evidence and Action in Public Health (JEAPH) publishes research and analysis that moves public health problems towards solutions. Its tagline, Path to Action, describes the journal’s idea: every article is a step from recognising a problem to changing practice or policy.\nJEAPH covers the whole of public health: epidemiology, communicable and noncommunicable diseases, maternal and child health, nutrition, occupational and environmental health, health systems and policy, health economics, and public health methods and data. It gives special place to:\n\noperational, implementation and health systems research from national and state programmes;\nhealth equity and the health of underserved communities;\nresearch by students and early-career public health professionals;\nwork from India and other low- and middle-income countries."
+    "text": "Title\nJournal of Evidence and Action in Public Health (JEAPH)\n\n\nPublisher\nEpinava\n\n\nFormat\nOnline only\n\n\nFrequency\nContinuous publication; articles are grouped into quarterly issues (March, June, September, December)\n\n\nLanguage\nEnglish\n\n\nAccess\nOpen access, free to read on publication\n\n\nLicence\nCreative Commons Attribution 4.0 (CC BY 4.0)\n\n\nFees\nNone: no submission fee and no article processing charge\n\n\nISSN\nApplication in progress\n\n\nContact\nthe Epinava team (email address coming soon)"
   },
   {
-    "objectID": "about.html#what-makes-jeaph-different",
-    "href": "about.html#what-makes-jeaph-different",
-    "title": "About the Journal",
-    "section": "What makes JEAPH different",
-    "text": "What makes JEAPH different\n\nThe evidence-to-action path. Every article is placed on one of seven steps: recognise, measure, explain, propose, test, implement, adopt. Any type of article can sit at any step, from a letter that first spots a problem to a study of how a district put a solution into practice.\nArticles as maps. Each article is published with an Action Map, a visual summary of the problem, what the work adds, how it is measured, and what can be done.\nAn open evidence network. Articles are linked to the papers they cite, the papers that cite them, and shared MeSH terms. Readers can see where evidence is strong, where it is missing, and which work has led to action. Explore the network or see how evidence changed practice.\nGaps become calls for papers. Steps on the path that no article covers yet are shown as open calls."
+    "objectID": "policies.html#aims-and-scope",
+    "href": "policies.html#aims-and-scope",
+    "title": "Editorial Policies",
+    "section": "Aims and scope",
+    "text": "Aims and scope\nJEAPH publishes work that moves a public health problem closer to a solution. Each article is placed on a seven-step evidence-to-action path: recognise a problem, measure it, explain it, propose a solution, test it, implement it, and adopt it in practice or policy. The journal covers public health practice and research, with a focus on operational research, health systems research, health equity, and research by students and early-career public health professionals, particularly from India and other low- and middle-income countries."
   },
   {
-    "objectID": "about.html#journal-information",
-    "href": "about.html#journal-information",
-    "title": "About the Journal",
-    "section": "Journal information",
-    "text": "Journal information\n\n\n\n\n\n\n\nFull title\nJournal of Evidence and Action in Public Health\n\n\nAbbreviation\nJEAPH\n\n\nTagline\nPath to Action\n\n\nPublisher\nEpinava (Section 8 not-for-profit organisation, India)\n\n\nOnline ISSN\nApplied for\n\n\nFrequency\nContinuous publication, collected into quarterly issues\n\n\nPeer review\nDouble-blind, at least two reviewers\n\n\nAccess and licence\nOpen access, CC BY 4.0\n\n\nFees\nNone for authors or readers\n\n\nLanguage\nEnglish\n\n\nReference style\nVancouver\n\n\nContact\nthe Epinava team (email address coming soon)"
+    "objectID": "policies.html#peer-review",
+    "href": "policies.html#peer-review",
+    "title": "Editorial Policies",
+    "section": "Peer review",
+    "text": "Peer review\n\nEvery research article, review and policy analysis has double-blind peer review by at least two independent reviewers. Letters and editorials are reviewed by an editor and may be sent for external review.\nSubmissions are first screened by the editors for scope, ethics, completeness and similarity with published work (plagiarism check). Most decisions at this stage are made within 14 days.\nEditors aim for a first decision within 8 weeks of submission.\nWhere possible, one reviewer comes from programme implementation or practice and also checks the article’s Action Map: whether the step on the path is right and whether any claim of action or policy impact is supported.\nThe handling editor recommends a decision (accept, minor revision, major revision or reject). The Editor-in-Chief makes the final decision.\nEditors and board members may submit to JEAPH. Their papers are handled by another editor, and they take no part in the decision.\nReviewers can choose to be thanked by name in an annual reviewer list. Reviews can be recorded on ORCID."
   },
   {
-    "objectID": "about.html#indexing-and-archiving",
-    "href": "about.html#indexing-and-archiving",
-    "title": "About the Journal",
-    "section": "Indexing and archiving",
-    "text": "Indexing and archiving\nJEAPH is a new journal. Its plans:\n\nDOIs for every article, and long-term archiving of every article in Zenodo.\nOpen metadata, references and MeSH terms, so articles can be found through OpenAlex, Crossref and Google Scholar.\nApplications to the Directory of Open Access Journals (DOAJ) and other indexes once the journal meets their requirements (usually a year of regular publication).\n\nThe journal will list here only the indexes it has actually been accepted into."
+    "objectID": "policies.html#publication-ethics",
+    "href": "policies.html#publication-ethics",
+    "title": "Editorial Policies",
+    "section": "Publication ethics",
+    "text": "Publication ethics\nJEAPH follows the guidance of the Committee on Publication Ethics (COPE) and the ICMJE Recommendations.\n\nAuthorship. Every author must meet all four ICMJE criteria. Contributions are stated using the CRediT taxonomy. Others who helped are acknowledged. Changes to the author list after submission need the agreement of all authors and the editor.\nCompeting interests. All authors, reviewers and editors declare financial and non-financial competing interests.\nResearch ethics. Studies involving people, their data or their biological material need approval from an ethics committee and must follow the ICMR National Ethical Guidelines (2017) or the equivalent rules in the country where the study took place, and the Declaration of Helsinki. Manuscripts must state the approval number and how informed consent was obtained. Trials must be registered (for example with CTRI) before the first participant is enrolled.\nPrivacy. Patients and participants must not be identifiable. Case reports and images need written consent for publication.\nPlagiarism and duplicate publication. All submissions are checked for similarity. Submitting a manuscript already published or under review elsewhere is not allowed. Preprints are welcome and should be declared.\nMisconduct. Suspected fabrication, falsification, plagiarism or undisclosed conflicts are handled following the COPE flowcharts. This may lead to rejection, correction, retraction, or a report to the authors’ institution."
   },
   {
-    "objectID": "about.html#ethics-and-policies",
-    "href": "about.html#ethics-and-policies",
-    "title": "About the Journal",
-    "section": "Ethics and policies",
-    "text": "Ethics and policies\nJEAPH follows the guidance of the Committee on Publication Ethics (COPE) and the ICMJE Recommendations. See the full editorial policies."
+    "objectID": "policies.html#use-of-ai-tools",
+    "href": "policies.html#use-of-ai-tools",
+    "title": "Editorial Policies",
+    "section": "Use of AI tools",
+    "text": "Use of AI tools\n\nAuthors may use AI tools for language editing and to help with code, and must say which tools they used and for what in the Methods or Acknowledgements. AI tools cannot be authors. Authors are responsible for every statement, citation and analysis.\nReviewers and editors must not upload manuscripts or reviews to AI tools, because this breaks confidentiality."
   },
   {
-    "objectID": "about.html#publisher",
-    "href": "about.html#publisher",
-    "title": "About the Journal",
-    "section": "Publisher",
-    "text": "Publisher\nJEAPH is published by Epinava, a not-for-profit public health organisation in India that works on health data, non-communicable diseases, maternal and child health, environmental and occupational health, and public health education. The publisher supports the journal but does not take part in editorial decisions.\nVisit the publisher's website →"
+    "objectID": "policies.html#open-access-and-copyright",
+    "href": "policies.html#open-access-and-copyright",
+    "title": "Editorial Policies",
+    "section": "Open access and copyright",
+    "text": "Open access and copyright\nArticles are published under the CC BY 4.0 licence. Anyone may read, download, share and adapt them, with proper credit to the authors and the journal. Authors keep the copyright of their work. There are no charges for authors or readers."
   },
   {
-    "objectID": "about.html#contact",
-    "href": "about.html#contact",
-    "title": "About the Journal",
-    "section": "Contact",
-    "text": "Contact\n\nEditorial office: the Epinava team (email address coming soon)\nSubmissions: see instructions for authors\nJoin as reviewer or editor: apply here"
+    "objectID": "policies.html#data-sharing",
+    "href": "policies.html#data-sharing",
+    "title": "Editorial Policies",
+    "section": "Data sharing",
+    "text": "Data sharing\nAuthors include a data availability statement. We encourage sharing de-identified data and analysis code in a public repository (for example Zenodo, OSF or GitHub), unless this would put participants’ privacy at risk."
   },
   {
-    "objectID": "archive.html",
-    "href": "archive.html",
-    "title": "All articles",
-    "section": "",
-    "text": "Example articles. These are demonstration entries, not real publications.\nArchive: Volume 1 (2027): Issue 1, March (in preparation).\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\nDate\n\n\n\nTitle\n\n\n\nAuthor\n\n\n\nType · Step\n\n\n\n\n\n\n\n\n5 Dec 2026\n\n\nFrom evidence to entitlement: tracing India’s TB nutrition support policy\n\n\nDemo Author L\n\n\nPolicy analysis, 7. Adopt\n\n\n\n\n\n\n20 Nov 2026\n\n\nScaling silicosis screening through the district NCD programme: an implementation research study\n\n\nDemo Author A, Demo Author G\n\n\nHealth systems research, 6. Implement\n\n\n\n\n\n\n12 Nov 2026\n\n\nAfter generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme\n\n\nDemo Author N, Demo Author O\n\n\nHealth economic / implementation study, 6. Implement\n\n\n\n\n\n\n28 Oct 2026\n\n\nIntegrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up\n\n\nDemo Author H, Demo Author J\n\n\nHealth systems research, 6. Implement\n\n\n\n\n\n\n11 Aug 2026\n\n\nPilot of PHC-based silicosis screening with portable spirometry: feasibility and yield\n\n\nDemo Author C, Demo Author F\n\n\nImplementation pilot, 5. Test\n\n\n\n\n\n\n16 Jul 2026\n\n\nFood baskets for TB patients through a community partnership: outcomes from a district cohort\n\n\nDemo Author K, Demo Author L\n\n\nCohort study, 5. Test\n\n\n\n\n\n\n30 Jun 2026\n\n\nWho is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics\n\n\nDemo Author M, Demo Author N\n\n\nOriginal research, 2. Measure\n\n\n\n\n\n\n9 Jun 2026\n\n\nLost after diagnosis: patient and provider barriers to continued hypertension treatment\n\n\nDemo Author I\n\n\nQualitative study, 3. Explain\n\n\n\n\n\n\n25 May 2026\n\n\nA package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening\n\n\nDemo Author B, Demo Author E\n\n\nNarrative review, 4. Propose\n\n\n\n\n\n\n18 Apr 2026\n\n\nWhy dry cutting persists: a mixed-methods study of dust exposure among stone workers\n\n\nDemo Author D\n\n\nMixed-methods study, 3. Explain\n\n\n\n\n\n\n3 Apr 2026\n\n\nHypertension care cascade in three urban slums: a community-based survey\n\n\nDemo Author H, Demo Author I\n\n\nOriginal research, 2. Measure\n\n\n\n\n\n\n2 Mar 2026\n\n\nPrevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study\n\n\nDemo Author C, Demo Author A\n\n\nOriginal research, 2. Measure\n\n\n\n\n\n\n20 Feb 2026\n\n\nGuidelines moved beyond ‘metformin first’: can public-sector patients follow?\n\n\nDemo Author M\n\n\nLetter, 1. Recognise\n\n\n\n\n\n\n14 Feb 2026\n\n\nThe rule of halves revisited: why hypertension control remains elusive in India’s cities\n\n\nDemo Author H\n\n\nNarrative review, 1. Recognise\n\n\n\n\n\n\n28 Jan 2026\n\n\nFood first: undernutrition as the forgotten driver of tuberculosis in India\n\n\nDemo Author K\n\n\nEditorial, 1. Recognise\n\n\n\n\n\n\n10 Jan 2026\n\n\nBreathlessness among stone-crusher workers: a signal from a rural health camp\n\n\nDemo Author A, Demo Author B\n\n\nLetter, 1. Recognise\n\n\n\n\n\n\nNo matching items\n Back to top"
+    "objectID": "policies.html#corrections-retractions-and-appeals",
+    "href": "policies.html#corrections-retractions-and-appeals",
+    "title": "Editorial Policies",
+    "section": "Corrections, retractions and appeals",
+    "text": "Corrections, retractions and appeals\n\nErrors are fixed with a published correction linked to the original article.\nArticles with serious errors or misconduct are retracted following COPE guidance. The retraction notice is published, and the article stays online clearly marked as retracted.\nAuthors may appeal a decision once, in writing to the Editor-in-Chief, explaining why the decision should be changed. Appeals are reviewed by an editor who did not handle the original manuscript.\nComplaints about the journal’s processes go to the Epinava team (email address coming soon) and are acknowledged within 7 days."
   },
   {
-    "objectID": "articles/jeaph-demo-001.html#the-problem",
-    "href": "articles/jeaph-demo-001.html#the-problem",
-    "title": "Breathlessness among stone-crusher workers: a signal from a rural health camp",
-    "section": "The problem",
-    "text": "The problem\nSeveral young stone-crusher workers attending a health camp reported progressive breathlessness; none had ever had a chest X-ray or spirometry."
+    "objectID": "policies.html#archiving-and-identifiers",
+    "href": "policies.html#archiving-and-identifiers",
+    "title": "Editorial Policies",
+    "section": "Archiving and identifiers",
+    "text": "Archiving and identifiers\nEach article gets a DOI. Final versions are deposited in Zenodo (CERN), which keeps them available for the long term, and the journal’s website source is archived on GitHub. Article metadata, references and MeSH terms are open, so that each article’s links in the evidence network can be checked."
   },
   {
-    "objectID": "articles/jeaph-demo-001.html#what-this-article-adds",
-    "href": "articles/jeaph-demo-001.html#what-this-article-adds",
-    "title": "Breathlessness among stone-crusher workers: a signal from a rural health camp",
-    "section": "What this article adds",
-    "text": "What this article adds\nFlags a hidden occupational disease cluster that is invisible in routine PHC data."
-  },
-  {
-    "objectID": "articles/jeaph-demo-001.html#how-it-is-measured",
-    "href": "articles/jeaph-demo-001.html#how-it-is-measured",
-    "title": "Breathlessness among stone-crusher workers: a signal from a rural health camp",
-    "section": "How it is measured",
-    "text": "How it is measured\nProposes spirometry with GLI-2012 lower limits of normal and chest X-ray (ILO classification)."
-  },
-  {
-    "objectID": "articles/jeaph-demo-001.html#action-proposed-or-tested",
-    "href": "articles/jeaph-demo-001.html#action-proposed-or-tested",
-    "title": "Breathlessness among stone-crusher workers: a signal from a rural health camp",
-    "section": "Action proposed or tested",
-    "text": "Action proposed or tested\nCalls for a systematic survey and for occupational history to be added to the NCD screening form."
-  },
-  {
-    "objectID": "articles/jeaph-demo-001.html#implementation",
-    "href": "articles/jeaph-demo-001.html#implementation",
-    "title": "Breathlessness among stone-crusher workers: a signal from a rural health camp",
-    "section": "Implementation",
-    "text": "Implementation\nSuggests linking camp findings to the district NCD cell."
-  },
-  {
-    "objectID": "articles/jeaph-demo-001.html#questions-for-the-next-study",
-    "href": "articles/jeaph-demo-001.html#questions-for-the-next-study",
-    "title": "Breathlessness among stone-crusher workers: a signal from a rural health camp",
-    "section": "Questions for the next study",
-    "text": "Questions for the next study\nHow common is silicosis in this workforce? What dust levels are workers exposed to?"
-  },
-  {
-    "objectID": "articles/jeaph-demo-001.html#action-map",
-    "href": "articles/jeaph-demo-001.html#action-map",
-    "title": "Breathlessness among stone-crusher workers: a signal from a rural health camp",
-    "section": "Action Map",
-    "text": "Action Map\nLoading the article map…"
-  },
-  {
-    "objectID": "articles/jeaph-demo-003.html#the-problem",
-    "href": "articles/jeaph-demo-003.html#the-problem",
-    "title": "Why dry cutting persists: a mixed-methods study of dust exposure among stone workers",
-    "section": "The problem",
-    "text": "The problem\nDust-control measures are known but rarely used in small units."
-  },
-  {
-    "objectID": "articles/jeaph-demo-003.html#what-this-article-adds",
-    "href": "articles/jeaph-demo-003.html#what-this-article-adds",
-    "title": "Why dry cutting persists: a mixed-methods study of dust exposure among stone workers",
-    "section": "What this article adds",
-    "text": "What this article adds\nShows that piece-rate wages, water scarcity and no enforcement drive dry cutting; workers see breathlessness as normal ageing."
-  },
-  {
-    "objectID": "articles/jeaph-demo-003.html#how-it-is-measured",
-    "href": "articles/jeaph-demo-003.html#how-it-is-measured",
-    "title": "Why dry cutting persists: a mixed-methods study of dust exposure among stone workers",
-    "section": "How it is measured",
-    "text": "How it is measured\nPersonal respirable dust sampling plus in-depth interviews with workers and unit owners."
-  },
-  {
-    "objectID": "articles/jeaph-demo-003.html#action-proposed-or-tested",
-    "href": "articles/jeaph-demo-003.html#action-proposed-or-tested",
-    "title": "Why dry cutting persists: a mixed-methods study of dust exposure among stone workers",
-    "section": "Action proposed or tested",
-    "text": "Action proposed or tested\nPoints to wet-cutting subsidies and worker education as levers."
-  },
-  {
-    "objectID": "articles/jeaph-demo-003.html#implementation",
-    "href": "articles/jeaph-demo-003.html#implementation",
-    "title": "Why dry cutting persists: a mixed-methods study of dust exposure among stone workers",
-    "section": "Implementation",
-    "text": "Implementation\nIdentifies the labour department and panchayat as needed partners."
-  },
-  {
-    "objectID": "articles/jeaph-demo-003.html#questions-for-the-next-study",
-    "href": "articles/jeaph-demo-003.html#questions-for-the-next-study",
-    "title": "Why dry cutting persists: a mixed-methods study of dust exposure among stone workers",
-    "section": "Questions for the next study",
-    "text": "Questions for the next study\nWill a low-cost wet-cutting kit plus screening reduce exposure?"
-  },
-  {
-    "objectID": "articles/jeaph-demo-003.html#action-map",
-    "href": "articles/jeaph-demo-003.html#action-map",
-    "title": "Why dry cutting persists: a mixed-methods study of dust exposure among stone workers",
-    "section": "Action Map",
-    "text": "Action Map\nLoading the article map…"
-  },
-  {
-    "objectID": "articles/jeaph-demo-005.html#the-problem",
-    "href": "articles/jeaph-demo-005.html#the-problem",
-    "title": "Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield",
-    "section": "The problem",
-    "text": "The problem\nUnknown whether PHC staff can screen reliably for silicosis."
-  },
-  {
-    "objectID": "articles/jeaph-demo-005.html#what-this-article-adds",
-    "href": "articles/jeaph-demo-005.html#what-this-article-adds",
-    "title": "Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield",
-    "section": "What this article adds",
-    "text": "What this article adds\nTrained CHOs produced acceptable spirometry in most tests; screening found new cases referred for compensation (demo figures)."
-  },
-  {
-    "objectID": "articles/jeaph-demo-005.html#how-it-is-measured",
-    "href": "articles/jeaph-demo-005.html#how-it-is-measured",
-    "title": "Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield",
-    "section": "How it is measured",
-    "text": "How it is measured\nAcceptability and repeatability of spirometry (ATS/ERS criteria), case yield, referral completion."
-  },
-  {
-    "objectID": "articles/jeaph-demo-005.html#action-proposed-or-tested",
-    "href": "articles/jeaph-demo-005.html#action-proposed-or-tested",
-    "title": "Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield",
-    "section": "Action proposed or tested",
-    "text": "Action proposed or tested\nSupports adding occupational history and spirometry to AAM services in mining districts."
-  },
-  {
-    "objectID": "articles/jeaph-demo-005.html#implementation",
-    "href": "articles/jeaph-demo-005.html#implementation",
-    "title": "Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield",
-    "section": "Implementation",
-    "text": "Implementation\nTraining time, cost per worker screened, and referral pathway documented."
-  },
-  {
-    "objectID": "articles/jeaph-demo-005.html#questions-for-the-next-study",
-    "href": "articles/jeaph-demo-005.html#questions-for-the-next-study",
-    "title": "Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield",
-    "section": "Questions for the next study",
-    "text": "Questions for the next study\nHow can this scale district-wide, and who pays?"
-  },
-  {
-    "objectID": "articles/jeaph-demo-005.html#action-map",
-    "href": "articles/jeaph-demo-005.html#action-map",
-    "title": "Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield",
-    "section": "Action Map",
-    "text": "Action Map\nLoading the article map…"
-  },
-  {
-    "objectID": "articles/jeaph-demo-007.html#the-problem",
-    "href": "articles/jeaph-demo-007.html#the-problem",
-    "title": "The rule of halves revisited: why hypertension control remains elusive in India’s cities",
-    "section": "The problem",
-    "text": "The problem\nNational data show high prevalence but low control, worst among the urban poor."
-  },
-  {
-    "objectID": "articles/jeaph-demo-007.html#what-this-article-adds",
-    "href": "articles/jeaph-demo-007.html#what-this-article-adds",
-    "title": "The rule of halves revisited: why hypertension control remains elusive in India’s cities",
-    "section": "What this article adds",
-    "text": "What this article adds\nPulls together national survey evidence that awareness, treatment and control fall at each step of the care cascade."
-  },
-  {
-    "objectID": "articles/jeaph-demo-007.html#how-it-is-measured",
-    "href": "articles/jeaph-demo-007.html#how-it-is-measured",
-    "title": "The rule of halves revisited: why hypertension control remains elusive in India’s cities",
-    "section": "How it is measured",
-    "text": "How it is measured\nCare cascade: screened → aware → treated → controlled (&lt;140/90)."
-  },
-  {
-    "objectID": "articles/jeaph-demo-007.html#action-proposed-or-tested",
-    "href": "articles/jeaph-demo-007.html#action-proposed-or-tested",
-    "title": "The rule of halves revisited: why hypertension control remains elusive in India’s cities",
-    "section": "Action proposed or tested",
-    "text": "Action proposed or tested\nCalls for local cascade measurement in urban slums."
-  },
-  {
-    "objectID": "articles/jeaph-demo-007.html#implementation",
-    "href": "articles/jeaph-demo-007.html#implementation",
-    "title": "The rule of halves revisited: why hypertension control remains elusive in India’s cities",
-    "section": "Implementation",
-    "text": "Implementation\nNotes urban primary care gaps compared with rural AAMs."
-  },
-  {
-    "objectID": "articles/jeaph-demo-007.html#questions-for-the-next-study",
-    "href": "articles/jeaph-demo-007.html#questions-for-the-next-study",
-    "title": "The rule of halves revisited: why hypertension control remains elusive in India’s cities",
-    "section": "Questions for the next study",
-    "text": "Questions for the next study\nWhat is the cascade in our own urban slums?"
-  },
-  {
-    "objectID": "articles/jeaph-demo-007.html#action-map",
-    "href": "articles/jeaph-demo-007.html#action-map",
-    "title": "The rule of halves revisited: why hypertension control remains elusive in India’s cities",
-    "section": "Action Map",
-    "text": "Action Map\nLoading the article map…"
-  },
-  {
-    "objectID": "articles/jeaph-demo-009.html#the-problem",
-    "href": "articles/jeaph-demo-009.html#the-problem",
-    "title": "Lost after diagnosis: patient and provider barriers to continued hypertension treatment",
-    "section": "The problem",
-    "text": "The problem\nPatients stop medicines soon after diagnosis."
-  },
-  {
-    "objectID": "articles/jeaph-demo-009.html#what-this-article-adds",
-    "href": "articles/jeaph-demo-009.html#what-this-article-adds",
-    "title": "Lost after diagnosis: patient and provider barriers to continued hypertension treatment",
-    "section": "What this article adds",
-    "text": "What this article adds\nBarriers: loss of daily wages for clinic visits, 7-day refills, belief that BP medicine is needed only when symptomatic."
-  },
-  {
-    "objectID": "articles/jeaph-demo-009.html#how-it-is-measured",
-    "href": "articles/jeaph-demo-009.html#how-it-is-measured",
-    "title": "Lost after diagnosis: patient and provider barriers to continued hypertension treatment",
-    "section": "How it is measured",
-    "text": "How it is measured\nThematic analysis of interviews with patients, ASHAs and medical officers."
-  },
-  {
-    "objectID": "articles/jeaph-demo-009.html#action-proposed-or-tested",
-    "href": "articles/jeaph-demo-009.html#action-proposed-or-tested",
-    "title": "Lost after diagnosis: patient and provider barriers to continued hypertension treatment",
-    "section": "Action proposed or tested",
-    "text": "Action proposed or tested\nSuggests 30-day refills, evening clinics and ASHA home BP checks."
-  },
-  {
-    "objectID": "articles/jeaph-demo-009.html#implementation",
-    "href": "articles/jeaph-demo-009.html#implementation",
-    "title": "Lost after diagnosis: patient and provider barriers to continued hypertension treatment",
-    "section": "Implementation",
-    "text": "Implementation\nBarriers mapped to the health-system building blocks."
-  },
-  {
-    "objectID": "articles/jeaph-demo-009.html#questions-for-the-next-study",
-    "href": "articles/jeaph-demo-009.html#questions-for-the-next-study",
-    "title": "Lost after diagnosis: patient and provider barriers to continued hypertension treatment",
-    "section": "Questions for the next study",
-    "text": "Questions for the next study\nWill an ASHA-led refill and follow-up model improve control?"
-  },
-  {
-    "objectID": "articles/jeaph-demo-009.html#action-map",
-    "href": "articles/jeaph-demo-009.html#action-map",
-    "title": "Lost after diagnosis: patient and provider barriers to continued hypertension treatment",
-    "section": "Action Map",
-    "text": "Action Map\nLoading the article map…"
-  },
-  {
-    "objectID": "articles/jeaph-demo-011.html#the-problem",
-    "href": "articles/jeaph-demo-011.html#the-problem",
-    "title": "Food first: undernutrition as the forgotten driver of tuberculosis in India",
-    "section": "The problem",
-    "text": "The problem\nUndernutrition is the largest attributable risk factor for TB in India, yet nutrition support has been an afterthought."
-  },
-  {
-    "objectID": "articles/jeaph-demo-011.html#what-this-article-adds",
-    "href": "articles/jeaph-demo-011.html#what-this-article-adds",
-    "title": "Food first: undernutrition as the forgotten driver of tuberculosis in India",
-    "section": "What this article adds",
-    "text": "What this article adds\nFrames undernutrition as a modifiable TB driver needing programmatic action."
-  },
-  {
-    "objectID": "articles/jeaph-demo-011.html#how-it-is-measured",
-    "href": "articles/jeaph-demo-011.html#how-it-is-measured",
-    "title": "Food first: undernutrition as the forgotten driver of tuberculosis in India",
-    "section": "How it is measured",
-    "text": "How it is measured\nBMI at diagnosis; weight gain during treatment."
-  },
-  {
-    "objectID": "articles/jeaph-demo-011.html#action-proposed-or-tested",
-    "href": "articles/jeaph-demo-011.html#action-proposed-or-tested",
-    "title": "Food first: undernutrition as the forgotten driver of tuberculosis in India",
-    "section": "Action proposed or tested",
-    "text": "Action proposed or tested\nCalls for nutrition support for TB patients and their households."
-  },
-  {
-    "objectID": "articles/jeaph-demo-011.html#implementation",
-    "href": "articles/jeaph-demo-011.html#implementation",
-    "title": "Food first: undernutrition as the forgotten driver of tuberculosis in India",
-    "section": "Implementation",
-    "text": "Implementation\nNotes the role of the public distribution system and community support."
-  },
-  {
-    "objectID": "articles/jeaph-demo-011.html#questions-for-the-next-study",
-    "href": "articles/jeaph-demo-011.html#questions-for-the-next-study",
-    "title": "Food first: undernutrition as the forgotten driver of tuberculosis in India",
-    "section": "Questions for the next study",
-    "text": "Questions for the next study\nWhat is the effect of food support on outcomes?"
-  },
-  {
-    "objectID": "articles/jeaph-demo-011.html#action-map",
-    "href": "articles/jeaph-demo-011.html#action-map",
-    "title": "Food first: undernutrition as the forgotten driver of tuberculosis in India",
-    "section": "Action Map",
-    "text": "Action Map\nLoading the article map…"
-  },
-  {
-    "objectID": "articles/jeaph-demo-013.html#the-problem",
-    "href": "articles/jeaph-demo-013.html#the-problem",
-    "title": "From evidence to entitlement: tracing India’s TB nutrition support policy",
-    "section": "The problem",
-    "text": "The problem\nPolicy has changed, but the evidence-to-policy path is undocumented."
-  },
-  {
-    "objectID": "articles/jeaph-demo-013.html#what-this-article-adds",
-    "href": "articles/jeaph-demo-013.html#what-this-article-adds",
-    "title": "From evidence to entitlement: tracing India’s TB nutrition support policy",
-    "section": "What this article adds",
-    "text": "What this article adds\nTraces how trial and programme evidence fed into higher Ni-kshay Poshan Yojana support and community food support."
-  },
-  {
-    "objectID": "articles/jeaph-demo-013.html#how-it-is-measured",
-    "href": "articles/jeaph-demo-013.html#how-it-is-measured",
-    "title": "From evidence to entitlement: tracing India’s TB nutrition support policy",
-    "section": "How it is measured",
-    "text": "How it is measured\nBenefit coverage and median days to first payment."
-  },
-  {
-    "objectID": "articles/jeaph-demo-013.html#action-proposed-or-tested",
-    "href": "articles/jeaph-demo-013.html#action-proposed-or-tested",
-    "title": "From evidence to entitlement: tracing India’s TB nutrition support policy",
-    "section": "Action proposed or tested",
-    "text": "Action proposed or tested\nRecommends linking benefit amounts to food prices and monitoring delays in payment."
-  },
-  {
-    "objectID": "articles/jeaph-demo-013.html#implementation",
-    "href": "articles/jeaph-demo-013.html#implementation",
-    "title": "From evidence to entitlement: tracing India’s TB nutrition support policy",
-    "section": "Implementation",
-    "text": "Implementation\nIdentifies Ni-kshay data fields needed for monitoring."
-  },
-  {
-    "objectID": "articles/jeaph-demo-013.html#questions-for-the-next-study",
-    "href": "articles/jeaph-demo-013.html#questions-for-the-next-study",
-    "title": "From evidence to entitlement: tracing India’s TB nutrition support policy",
-    "section": "Questions for the next study",
-    "text": "Questions for the next study\nAre the benefits reaching patients on time?"
-  },
-  {
-    "objectID": "articles/jeaph-demo-013.html#action-map",
-    "href": "articles/jeaph-demo-013.html#action-map",
-    "title": "From evidence to entitlement: tracing India’s TB nutrition support policy",
-    "section": "Action Map",
-    "text": "Action Map\nLoading the article map…"
-  },
-  {
-    "objectID": "articles/jeaph-demo-015.html#the-problem",
-    "href": "articles/jeaph-demo-015.html#the-problem",
-    "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
-    "section": "The problem",
-    "text": "The problem\nNo local data on how many high-risk patients get guideline-recommended drugs."
-  },
-  {
-    "objectID": "articles/jeaph-demo-015.html#what-this-article-adds",
-    "href": "articles/jeaph-demo-015.html#what-this-article-adds",
-    "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
-    "section": "What this article adds",
-    "text": "What this article adds\nAmong patients with CKD (eGFR or albuminuria criteria), only a small minority were on an SGLT2 inhibitor (demo figures); nearly all were on metformin with or without a sulfonylurea."
-  },
-  {
-    "objectID": "articles/jeaph-demo-015.html#how-it-is-measured",
-    "href": "articles/jeaph-demo-015.html#how-it-is-measured",
-    "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
-    "section": "How it is measured",
-    "text": "How it is measured\nRecord review: CKD stage (KDIGO), CVD history, current drugs."
-  },
-  {
-    "objectID": "articles/jeaph-demo-015.html#action-proposed-or-tested",
-    "href": "articles/jeaph-demo-015.html#action-proposed-or-tested",
-    "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
-    "section": "Action proposed or tested",
-    "text": "Action proposed or tested\nRecommends routine eGFR and urine albumin testing to identify eligible patients."
-  },
-  {
-    "objectID": "articles/jeaph-demo-015.html#implementation",
-    "href": "articles/jeaph-demo-015.html#implementation",
-    "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
-    "section": "Implementation",
-    "text": "Implementation\nUses existing NCD registers; the gap indicator can be added to the NCD portal."
-  },
-  {
-    "objectID": "articles/jeaph-demo-015.html#questions-for-the-next-study",
-    "href": "articles/jeaph-demo-015.html#questions-for-the-next-study",
-    "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
-    "section": "Questions for the next study",
-    "text": "Questions for the next study\nWhat would a cardiorenal-first protocol cost the state?"
-  },
-  {
-    "objectID": "articles/jeaph-demo-015.html#action-map",
-    "href": "articles/jeaph-demo-015.html#action-map",
-    "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
-    "section": "Action Map",
-    "text": "Action Map\nLoading the article map…"
-  },
-  {
-    "objectID": "call-for-papers.html",
-    "href": "call-for-papers.html",
-    "title": "Call for Manuscripts",
-    "section": "",
-    "text": "We publish work that moves a health problem closer to a solution, from the first letter that spots a problem to the study showing that a district delivered the fix at scale.\n  \n    FreeNo submission or publication fee\n    Open accessCC BY 4.0, free to read\n    Double-blindAt least two reviewers\n    RollingPublished as soon as accepted\n  \n  Submit a manuscript\n\n\n\nJEAPH is organised around the problem an article tackles. Tell us which step your work contributes on the evidence-to-action path; any article type can sit at any step.\n\nWe especially welcome:\n\nStudent and early-career research from community medicine, public health and nursing programmes, including well-done postgraduate theses.\nOperational and implementation research from national programmes (NCD, NTEP, RMNCH+A, NHM): what worked, what did not, and why.\nHealth systems research: costs, workforce, supply chains, data systems and financing.\nLetters and short reports that flag a new problem or a gap noticed in the field. A good letter can start a whole thread.\nNegative and null results, and replications in Indian or other low- and middle-income settings.\n\n\n\n\n\n\nEach thread follows one problem along the path. Striped cells are steps with no JEAPH article yet. Click one to start a submission already placed on that step.\nLoading…\n\n\n\nInternational guidelines no longer start everyone on metformin. People with heart disease, heart failure or chronic kidney disease are now advised an SGLT2 inhibitor or a GLP-1 receptor agonist with proven benefit. Since the empagliflozin patent expired in March 2025, generic versions are cheap in India. We invite work on:\n\nhow many people in Indian public facilities are eligible, and how many receive these drugs;\nscreening for kidney disease (eGFR, urine albumin) in NCD clinics;\ncosting, procurement and the Essential Medicines List;\nprimary-care protocols, task-sharing and adherence;\nevaluations of state programmes that adopt cardiorenal-first prescribing.\n\nSee how the evidence changed practice →\n\n\n\n\n\n\n\n\n\n\nTheme\nExamples\n\n\n\n\nOccupational and environmental health\nsilicosis surveillance, heat stress, air pollution, worker compensation under the new Labour Codes\n\n\nTuberculosis and nutrition\nNi-kshay Poshan Yojana, TB preventive therapy, community support\n\n\nHypertension and NCD control\nscreening to control cascades, drug supply, team-based care\n\n\nMaternal and child health\nNFHS-6 trends, anaemia, stunting, HPV vaccination roll-out\n\n\nHealth data and methods\nroutine data quality, small-area estimation, R and open tools for programme data\n\n\n\n\n\n\n\n\n\n\nType\nLength (words)\nAbstract\nReferences\nTypical step\n\n\n\n\nLetter to the editor\n≤ 800\nNone\n≤ 10\nRecognise, or a response to any article\n\n\nShort report / field note\n≤ 1,500\n≤ 150, unstructured\n≤ 15\nRecognise, Measure\n\n\nOriginal research\n≤ 3,500\n≤ 250, structured\n≤ 40\nMeasure, Explain, Test\n\n\nNarrative or systematic review\n≤ 5,000\n≤ 250\nNo limit\nExplain, Propose\n\n\nImplementation / health systems study\n≤ 4,000\n≤ 250, structured\n≤ 40\nImplement\n\n\nPolicy analysis / brief\n≤ 3,000\n≤ 200\n≤ 30\nAdopt\n\n\nProtocol\n≤ 3,500\n≤ 250\n≤ 40\nTest, Implement\n\n\n\n\n\n\n\nTitle page (separate file): title, authors with affiliations and ORCID iDs, corresponding author, contributions (CRediT roles), funding, conflicts of interest, and the ethics committee approval number where needed.\nBlinded manuscript: no author names or institutions. Use IMRaD for research, and follow the relevant reporting guideline (STROBE, CONSORT, PRISMA, COREQ, CHEERS, StaRI or SQUIRE; see the EQUATOR Network).\nReferences in Vancouver style, with DOIs where available.\nAction Map: the short structured summary that becomes your article’s mind map. Fill it in on the submission page.\nData statement: where the data and code can be found, or why they cannot be shared.\n\nSee the editorial policies for authorship, ethics, AI use and peer review.\n\n\n\nEmail your title page, blinded manuscript and Action Map to the Epinava team (email address coming soon), with the subject JEAPH submission: [your title]. You will receive an acknowledgement and a manuscript number within 5 working days. An online submission system will replace email once the journal’s platform is live.\nStart your Action Map Review or edit for JEAPH"
-  },
-  {
-    "objectID": "call-for-papers.html#what-we-are-looking-for",
-    "href": "call-for-papers.html#what-we-are-looking-for",
-    "title": "Call for Manuscripts",
-    "section": "",
-    "text": "JEAPH is organised around the problem an article tackles. Tell us which step your work contributes on the evidence-to-action path; any article type can sit at any step.\n\nWe especially welcome:\n\nStudent and early-career research from community medicine, public health and nursing programmes, including well-done postgraduate theses.\nOperational and implementation research from national programmes (NCD, NTEP, RMNCH+A, NHM): what worked, what did not, and why.\nHealth systems research: costs, workforce, supply chains, data systems and financing.\nLetters and short reports that flag a new problem or a gap noticed in the field. A good letter can start a whole thread.\nNegative and null results, and replications in Indian or other low- and middle-income settings."
-  },
-  {
-    "objectID": "call-for-papers.html#open-calls",
-    "href": "call-for-papers.html#open-calls",
-    "title": "Call for Manuscripts",
-    "section": "",
-    "text": "Each thread follows one problem along the path. Striped cells are steps with no JEAPH article yet. Click one to start a submission already placed on that step.\nLoading…\n\n\n\nInternational guidelines no longer start everyone on metformin. People with heart disease, heart failure or chronic kidney disease are now advised an SGLT2 inhibitor or a GLP-1 receptor agonist with proven benefit. Since the empagliflozin patent expired in March 2025, generic versions are cheap in India. We invite work on:\n\nhow many people in Indian public facilities are eligible, and how many receive these drugs;\nscreening for kidney disease (eGFR, urine albumin) in NCD clinics;\ncosting, procurement and the Essential Medicines List;\nprimary-care protocols, task-sharing and adherence;\nevaluations of state programmes that adopt cardiorenal-first prescribing.\n\nSee how the evidence changed practice →\n\n\n\n\n\n\n\n\n\n\nTheme\nExamples\n\n\n\n\nOccupational and environmental health\nsilicosis surveillance, heat stress, air pollution, worker compensation under the new Labour Codes\n\n\nTuberculosis and nutrition\nNi-kshay Poshan Yojana, TB preventive therapy, community support\n\n\nHypertension and NCD control\nscreening to control cascades, drug supply, team-based care\n\n\nMaternal and child health\nNFHS-6 trends, anaemia, stunting, HPV vaccination roll-out\n\n\nHealth data and methods\nroutine data quality, small-area estimation, R and open tools for programme data"
-  },
-  {
-    "objectID": "call-for-papers.html#article-types",
-    "href": "call-for-papers.html#article-types",
-    "title": "Call for Manuscripts",
-    "section": "",
-    "text": "Type\nLength (words)\nAbstract\nReferences\nTypical step\n\n\n\n\nLetter to the editor\n≤ 800\nNone\n≤ 10\nRecognise, or a response to any article\n\n\nShort report / field note\n≤ 1,500\n≤ 150, unstructured\n≤ 15\nRecognise, Measure\n\n\nOriginal research\n≤ 3,500\n≤ 250, structured\n≤ 40\nMeasure, Explain, Test\n\n\nNarrative or systematic review\n≤ 5,000\n≤ 250\nNo limit\nExplain, Propose\n\n\nImplementation / health systems study\n≤ 4,000\n≤ 250, structured\n≤ 40\nImplement\n\n\nPolicy analysis / brief\n≤ 3,000\n≤ 200\n≤ 30\nAdopt\n\n\nProtocol\n≤ 3,500\n≤ 250\n≤ 40\nTest, Implement"
-  },
-  {
-    "objectID": "call-for-papers.html#how-to-prepare-your-manuscript",
-    "href": "call-for-papers.html#how-to-prepare-your-manuscript",
-    "title": "Call for Manuscripts",
-    "section": "",
-    "text": "Title page (separate file): title, authors with affiliations and ORCID iDs, corresponding author, contributions (CRediT roles), funding, conflicts of interest, and the ethics committee approval number where needed.\nBlinded manuscript: no author names or institutions. Use IMRaD for research, and follow the relevant reporting guideline (STROBE, CONSORT, PRISMA, COREQ, CHEERS, StaRI or SQUIRE; see the EQUATOR Network).\nReferences in Vancouver style, with DOIs where available.\nAction Map: the short structured summary that becomes your article’s mind map. Fill it in on the submission page.\nData statement: where the data and code can be found, or why they cannot be shared.\n\nSee the editorial policies for authorship, ethics, AI use and peer review."
-  },
-  {
-    "objectID": "call-for-papers.html#submit",
-    "href": "call-for-papers.html#submit",
-    "title": "Call for Manuscripts",
-    "section": "",
-    "text": "Email your title page, blinded manuscript and Action Map to the Epinava team (email address coming soon), with the subject JEAPH submission: [your title]. You will receive an acknowledgement and a manuscript number within 5 working days. An online submission system will replace email once the journal’s platform is live.\nStart your Action Map Review or edit for JEAPH"
-  },
-  {
-    "objectID": "editorial-workflow.html",
-    "href": "editorial-workflow.html",
-    "title": "How the journal works",
-    "section": "",
-    "text": "JEAPH runs on free, open tools: the website is a static site on GitHub Pages, each published article is a plain-text Quarto (QMD) file, and every article is archived with a DOI. Manuscripts under review are never placed on the public website or in the public code repository; they are handled privately by the editorial office."
-  },
-  {
-    "objectID": "editorial-workflow.html#from-submission-to-publication",
-    "href": "editorial-workflow.html#from-submission-to-publication",
-    "title": "How the journal works",
-    "section": "From submission to publication",
-    "text": "From submission to publication\n\n\n\n\n\n\n\n\n\nStep\nWhat happens\nWho\nTarget time\n\n\n\n\n1. Submission\nThe author emails the manuscript files and the Action Map to the editorial office.\nAuthor\n–\n\n\n2. Acknowledgement\nThe manuscript gets a number (for example JEAPH-2027-0001) and a private record.\nEditorial office\n5 working days\n\n\n3. Technical check\nScope, completeness, blinding, ethics approval, reporting checklist, similarity check.\nManaging editor\n7 days\n\n\n4. Editor assigned\nA handling editor with matching expertise and no conflicts takes the manuscript.\nEditor-in-chief\n3 days\n\n\n5. Desk decision\nSent for review, or returned to the author with reasons.\nHandling editor\n7 days\n\n\n6. Peer review\nAt least two reviewers read the blinded manuscript and report.\nReviewers\n21 days\n\n\n7. Decision\nAccept, minor revision, major revision or reject, with all reviewer comments.\nHandling editor\n7 days\n\n\n8. Revision\nThe author revises and replies point by point.\nAuthor\n30 days (minor: 14)\n\n\n9. Acceptance\nFinal checks, licence confirmed, Action Map finalised.\nEditor\n7 days\n\n\n10. Production\nThe article is converted to a JEAPH article file, proofs go to the author.\nProduction editor\n14 days\n\n\n11. Publication\nThe article goes online with a DOI, PDF, citation and a place in the evidence network.\nProduction editor\nOn proof approval"
-  },
-  {
-    "objectID": "editorial-workflow.html#keeping-manuscripts-confidential",
-    "href": "editorial-workflow.html#keeping-manuscripts-confidential",
-    "title": "How the journal works",
-    "section": "Keeping manuscripts confidential",
-    "text": "Keeping manuscripts confidential\n\nSubmitted manuscripts, reviews and decision letters are kept in a private editorial record and a private file store that only editors can open.\nReviewers receive a view-only link to the blinded manuscript only, and are asked not to upload it to AI tools.\nOnly accepted articles, after the author has approved the proofs, are added to the public journal."
-  },
-  {
-    "objectID": "editorial-workflow.html#after-publication",
-    "href": "editorial-workflow.html#after-publication",
-    "title": "How the journal works",
-    "section": "After publication",
-    "text": "After publication\n\nEach article has its own page, a downloadable PDF, a suggested citation and a CC BY 4.0 licence.\nEach article is archived with a DOI, and its metadata is open, so indexes such as OpenAlex and Google Scholar can find it.\nCorrections and retractions follow the editorial policies."
-  },
-  {
-    "objectID": "editorial-workflow.html#questions",
-    "href": "editorial-workflow.html#questions",
-    "title": "How the journal works",
-    "section": "Questions",
-    "text": "Questions\nContact the editorial office: the Epinava team (email address coming soon). To help as a reviewer or editor, apply here."
-  },
-  {
-    "objectID": "for-reviewers.html",
-    "href": "for-reviewers.html",
-    "title": "Guidelines for Reviewers",
-    "section": "",
-    "text": "Thank you for reviewing for JEAPH. Reviewers decide what the public health community gets to read and act on. These guidelines explain what we ask of you. To join the reviewer pool, apply here."
-  },
-  {
-    "objectID": "for-reviewers.html#how-review-works",
-    "href": "for-reviewers.html#how-review-works",
-    "title": "Guidelines for Reviewers",
-    "section": "How review works",
-    "text": "How review works\n\nJEAPH uses double-blind review: you do not see the authors’ names and they do not see yours.\nEach manuscript is reviewed by at least two reviewers. Where possible, one comes from programme implementation or practice.\nPlease reply to an invitation within 3 days and send your review within 21 days. If you need more time or cannot review, tell the editor early.\nDecline if you have a competing interest: you know or have worked with the authors, you compete directly with the work, or you have a financial interest in the topic."
-  },
-  {
-    "objectID": "for-reviewers.html#what-to-assess",
-    "href": "for-reviewers.html#what-to-assess",
-    "title": "Guidelines for Reviewers",
-    "section": "What to assess",
-    "text": "What to assess\n\nThe science\n\nQuestion: is it clear, important and relevant to public health?\nMethods: are the design, sampling, measurement and analysis appropriate? Is the relevant reporting guideline (CONSORT, STROBE, PRISMA and others) followed?\nResults: are they clearly presented, with effect sizes, confidence intervals and denominators? Do the tables and figures support the text?\nInterpretation: do the conclusions follow from the results? Are limitations, bias and generalisability discussed honestly?\nEthics: is there ethics approval and consent where needed, and is the trial registered?\n\n\n\nThe Action Map\nJEAPH is about moving from evidence to action, so please also check the Action Map:\n\nStep on the path: is the article placed on the right step (recognise, measure, explain, propose, test, implement, adopt)?\nProblem: is the public health problem clearly stated, with its size and who is affected?\nAction claim: if the article proposes an action or claims an effect on practice or policy, is that claim supported by the evidence?\nNext questions: are the gaps and next steps sensible?"
-  },
-  {
-    "objectID": "for-reviewers.html#writing-the-review",
-    "href": "for-reviewers.html#writing-the-review",
-    "title": "Guidelines for Reviewers",
-    "section": "Writing the review",
-    "text": "Writing the review\n\nStart with a short summary of the manuscript in your own words and your overall view.\nList major issues (affecting the validity or conclusions) and minor issues (clarity, presentation) separately, numbered, with line or page references.\nBe specific and constructive: suggest how to fix problems. Write as you would like to be reviewed.\nPut anything only for the editor (for example, suspected misconduct) in the confidential comments.\nRecommend one of: accept, minor revision, major revision, or reject. The editor makes the decision."
-  },
-  {
-    "objectID": "for-reviewers.html#confidentiality-and-ai-tools",
-    "href": "for-reviewers.html#confidentiality-and-ai-tools",
-    "title": "Guidelines for Reviewers",
-    "section": "Confidentiality and AI tools",
-    "text": "Confidentiality and AI tools\n\nTreat the manuscript as confidential. Do not share it, discuss it with others, or use its content before publication.\nDo not upload the manuscript or your review to AI tools (such as chatbots or online translators), because this breaks confidentiality.\nIf you would like a trainee to help, ask the editor first and name them.\nFollow the COPE ethical guidelines for peer reviewers."
-  },
-  {
-    "objectID": "for-reviewers.html#recognition",
-    "href": "for-reviewers.html#recognition",
-    "title": "Guidelines for Reviewers",
-    "section": "Recognition",
-    "text": "Recognition\n\nA certificate for each completed review.\nRecognition on your ORCID record.\nAn annual list of reviewers published on the website (if you agree).\nExcellent reviewers may be invited to join the editorial board."
-  },
-  {
-    "objectID": "for-reviewers.html#new-reviewers",
-    "href": "for-reviewers.html#new-reviewers",
-    "title": "Guidelines for Reviewers",
-    "section": "New reviewers",
-    "text": "New reviewers\nPostgraduate students and early-career researchers are welcome. For your first reviews, we pair you with an experienced mentor who reads your draft review and gives feedback before it goes to the editor.\nQuestions? Write to the Epinava team (email address coming soon)."
-  },
-  {
-    "objectID": "issues.html",
-    "href": "issues.html",
-    "title": "Current issue",
-    "section": "",
-    "text": "JEAPH publishes each article online as soon as it is accepted and ready (“online first”), then gathers the articles into a quarterly issue. Volume 1, Issue 1 is open for submissions. Read the call for manuscripts →\nExample articles. The articles listed here are demonstration entries that show how published work will look. They are not real publications.\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\nFrom evidence to entitlement: tracing India’s TB nutrition support policy\n\n\n\nPolicy analysis\n\n7. Adopt\n\n\n\n\nPolicy has changed, but the evidence-to-policy path is undocumented. Traces how trial and programme evidence fed into higher Ni-kshay Poshan Yojana support and community food support.\n\n\n\n\n\n\n5 Dec 2026\n\n\nDemo Author L\n\n\n\n\n\n\n\nScaling silicosis screening through the district NCD programme: an implementation research study\n\n\n\nHealth systems research\n\n6. Implement\n\n\n\n\nPilot success does not guarantee district-wide delivery. Identifies what made scale-up work: a dedicated spirometer per block, a digital register shared with the labour department, and fixed screening days.\n\n\n\n\n\n\n20 Nov 2026\n\n\nDemo Author A, Demo Author G\n\n\n\n\n\n\n\nAfter generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme\n\n\n\nHealth economic / implementation study\n\n6. Implement\n\n\n\n\nProgramme managers need cost and logistics estimates before changing protocols. Models drug costs after generic empagliflozin entered India in March 2025 at a fraction of the original price, and the number of patients eligible under ADA/EASD criteria (demo estimates).\n\n\n\n\n\n\n12 Nov 2026\n\n\nDemo Author N, Demo Author O\n\n\n\n\n\n\n\nIntegrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up\n\n\n\nHealth systems research\n\n6. Implement\n\n\n\n\nProposed fixes need to work inside routine urban services. Documents the operational changes needed: protocol-based treatment, drug buffer stock, and a digital follow-up list for ASHAs.\n\n\n\n\n\n\n28 Oct 2026\n\n\nDemo Author H, Demo Author J\n\n\n\n\n\n\n\nPilot of PHC-based silicosis screening with portable spirometry: feasibility and yield\n\n\n\nImplementation pilot\n\n5. Test\n\n\n\n\nUnknown whether PHC staff can screen reliably for silicosis. Trained CHOs produced acceptable spirometry in most tests; screening found new cases referred for compensation (demo figures).\n\n\n\n\n\n\n11 Aug 2026\n\n\nDemo Author C, Demo Author F\n\n\n\n\n\n\n\nFood baskets for TB patients through a community partnership: outcomes from a district cohort\n\n\n\nCohort study\n\n5. Test\n\n\n\n\nProgramme-scale evidence for nutrition support delivered by community partners is limited. Patients receiving monthly food baskets had better weight gain and treatment success than the year before (demo figures).\n\n\n\n\n\n\n16 Jul 2026\n\n\nDemo Author K, Demo Author L\n\n\n\n\n\n\n\nWho is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics\n\n\n\nOriginal research\n\n2. Measure\n\n\n\n\nNo local data on how many high-risk patients get guideline-recommended drugs. Among patients with CKD (eGFR or albuminuria criteria), only a small minority were on an SGLT2 inhibitor (demo figures); nearly all were on metformin with or without a sulfonylurea.\n\n\n\n\n\n\n30 Jun 2026\n\n\nDemo Author M, Demo Author N\n\n\n\n\n\n\n\nLost after diagnosis: patient and provider barriers to continued hypertension treatment\n\n\n\nQualitative study\n\n3. Explain\n\n\n\n\nPatients stop medicines soon after diagnosis. Barriers: loss of daily wages for clinic visits, 7-day refills, belief that BP medicine is needed only when symptomatic.\n\n\n\n\n\n\n9 Jun 2026\n\n\nDemo Author I\n\n\n\n\n\n\n\nA package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening\n\n\n\nNarrative review\n\n4. Propose\n\n\n\n\nInterventions are scattered across sectors with no package suited to small, informal units. Synthesises evidence into a three-part package: engineering control (wet cutting), PPE, and secondary prevention through screening at PHC.\n\n\n\n\n\n\n25 May 2026\n\n\nDemo Author B, Demo Author E\n\n\n\n\n\n\n\nWhy dry cutting persists: a mixed-methods study of dust exposure among stone workers\n\n\n\nMixed-methods study\n\n3. Explain\n\n\n\n\nDust-control measures are known but rarely used in small units. Shows that piece-rate wages, water scarcity and no enforcement drive dry cutting; workers see breathlessness as normal ageing.\n\n\n\n\n\n\n18 Apr 2026\n\n\nDemo Author D\n\n\n\n\n\n\n\nHypertension care cascade in three urban slums: a community-based survey\n\n\n\nOriginal research\n\n2. Measure\n\n\n\n\nNo local cascade data to plan services. Only a small minority of adults with hypertension had controlled BP (demo figures); drop-off was largest between diagnosis and continued treatment.\n\n\n\n\n\n\n3 Apr 2026\n\n\nDemo Author H, Demo Author I\n\n\n\n\n\n\n\nPrevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study\n\n\n\nOriginal research\n\n2. Measure\n\n\n\n\nNo local estimate of silicosis burden exists to justify a screening programme. First district estimate: about one in four workers with ≥5 years’ exposure had abnormal spirometry or radiological silicosis (demo figures).\n\n\n\n\n\n\n2 Mar 2026\n\n\nDemo Author C, Demo Author A\n\n\n\n\n\n\n\nGuidelines moved beyond ‘metformin first’: can public-sector patients follow?\n\n\n\nLetter\n\n1. Recognise\n\n\n\n\nInternational guidelines recommend SGLT2 inhibitors or GLP-1 RAs for people with CVD, heart failure or CKD, but these drugs are rarely available in public facilities. Highlights the gap between the new recommendations and what NP-NCD patients actually receive.\n\n\n\n\n\n\n20 Feb 2026\n\n\nDemo Author M\n\n\n\n\n\n\n\nThe rule of halves revisited: why hypertension control remains elusive in India’s cities\n\n\n\nNarrative review\n\n1. Recognise\n\n\n\n\nNational data show high prevalence but low control, worst among the urban poor. Pulls together national survey evidence that awareness, treatment and control fall at each step of the care cascade.\n\n\n\n\n\n\n14 Feb 2026\n\n\nDemo Author H\n\n\n\n\n\n\n\nFood first: undernutrition as the forgotten driver of tuberculosis in India\n\n\n\nEditorial\n\n1. Recognise\n\n\n\n\nUndernutrition is the largest attributable risk factor for TB in India, yet nutrition support has been an afterthought. Frames undernutrition as a modifiable TB driver needing programmatic action.\n\n\n\n\n\n\n28 Jan 2026\n\n\nDemo Author K\n\n\n\n\n\n\n\nBreathlessness among stone-crusher workers: a signal from a rural health camp\n\n\n\nLetter\n\n1. Recognise\n\n\n\n\nSeveral young stone-crusher workers attending a health camp reported progressive breathlessness; none had ever had a chest X-ray or spirometry. Flags a hidden occupational disease cluster that is invisible in routine PHC data.\n\n\n\n\n\n\n10 Jan 2026\n\n\nDemo Author A, Demo Author B\n\n\n\n\n\nNo matching items\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "network.html",
-    "href": "network.html",
-    "title": "JEAPH Evidence Network",
-    "section": "",
-    "text": "Each coloured circle is a JEAPH article, coloured by its step on the evidence-to-action path. Gold rings mark articles that lead to an action or a policy. Grey circles are the real papers they cite (sized by how often they have been cited worldwide). Diamonds are MeSH terms that link articles on related topics. Drag to rearrange, scroll to zoom, and click anything for details.\nPrototype: JEAPH articles shown are demonstration entries. Cited papers, citation counts and MeSH terms are real (OpenAlex, NLM).\n\n\n  Group by\n    \n      Problem thread\n      MeSH branch\n      Step on the path\n    \n  \n  Step\n    All steps\n  \n   Cited papers\n   MeSH links\n   Shared terms only\n   Actions & policies only\n  \n\n\n\n\n  \n  \n    How to read this\n    Arrows point from an article to the work it builds on. Articles in the same problem thread form a chain from Recognise to Adopt.\n    Click a node to see its details. Click an article to open its mind map.\n  \n\n\n\n\n\n\n Back to top"
+    "objectID": "policies.html#advertising-and-funding",
+    "href": "policies.html#advertising-and-funding",
+    "title": "Editorial Policies",
+    "section": "Advertising and funding",
+    "text": "Advertising and funding\nJEAPH does not carry advertising. The journal is run by Epinava with volunteer editors and reviewers. Sponsors and funders have no influence on editorial decisions.\nLast updated: December 2026."
   },
   {
     "objectID": "submit.html",
