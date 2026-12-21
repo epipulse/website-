@@ -1,13 +1,13 @@
-"""Build journal/data/network.json for the GJPH evidence network.
+"""Build gjph/data/network.json for the GJPH evidence network.
 
-Reads journal/data/articles_source.json (metadata supplied with each article)
+Reads gjph/data/articles_source.json (metadata supplied with each article)
 and enriches it with:
   * real reference records from OpenAlex (matched on title, or on DOI if given),
   * official MeSH descriptor IDs and tree branches from the NLM MeSH API,
   * for articles with a DOI: their references and the works citing them
     (OpenAlex), so the network grows as the journal is cited.
 
-Standard library only. Lookups are cached in journal/data/lookup_cache.json, so
+Standard library only. Lookups are cached in gjph/data/lookup_cache.json, so
 a re-run only queries new items. Run:  python scripts/build_journal_network.py
 """
 
@@ -20,12 +20,12 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "journal" / "data"
+DATA = ROOT / "gjph" / "data"
 SOURCE = DATA / "articles_source.json"
 CACHE = DATA / "lookup_cache.json"
-OUTPUTS = [DATA / "network.json", ROOT / "docs" / "journal" / "data" / "network.json"]
+OUTPUTS = [DATA / "network.json", ROOT / "docs" / "gjph" / "data" / "network.json"]
 TOPIC_SOURCE = DATA / "topics_source.json"
-TOPIC_OUTPUTS = [DATA / "topics.json", ROOT / "docs" / "journal" / "data" / "topics.json"]
+TOPIC_OUTPUTS = [DATA / "topics.json", ROOT / "docs" / "gjph" / "data" / "topics.json"]
 UA = "EpiPulse-GJPH-network/0.1 (mailto:research@epipulse.org)"
 MATCH_THRESHOLD = 0.88
 MAX_CITING = 25

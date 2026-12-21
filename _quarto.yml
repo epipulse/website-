@@ -3,10 +3,10 @@ project:
   output-dir: docs
   resources:
     - data/news.json
-    - journal/data/network.json
-    - journal/data/topics.json
-    - journal/gjph.js
-    - journal/gjph.css
+    - gjph/data/network.json
+    - gjph/data/topics.json
+    - gjph/gjph.js
+    - gjph/gjph.css
 
 website:
   title: "EpiPulse"
@@ -62,14 +62,24 @@ website:
             text: Technical Documentation
       - text: Journal
         menu:
-          - href: journal/index.qmd
+          - href: gjph/index.qmd
             text: GJPH Home
-          - href: journal/network.qmd
-            text: Evidence Network
-          - href: journal/topics.qmd
-            text: Topic Explorer
-          - href: journal/submit.qmd
+          - href: gjph/call-for-papers.qmd
+            text: Call for Manuscripts
+          - href: gjph/submit.qmd
             text: Submit an Article
+          - href: gjph/join.qmd
+            text: Become a Reviewer or Editor
+          - text: "---"
+          - href: gjph/network.qmd
+            text: Evidence Network
+          - href: gjph/topics.qmd
+            text: Topic Explorer
+          - text: "---"
+          - href: gjph/editorial-board.qmd
+            text: Editorial Board
+          - href: gjph/policies.qmd
+            text: Editorial Policies
       - href: public_health_news.qmd
         text: News
       - text: Community

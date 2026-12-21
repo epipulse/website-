@@ -1,0 +1,223 @@
+---
+title: "Review or Edit for GJPH"
+description: "Join the Global Journal of Public Health as a peer reviewer or an editorial board member. Apply online."
+toc: false
+---
+
+```{=html}
+<link rel="stylesheet" href="gjph.css">
+<script src="gjph.js"></script>
+<style>
+.jn-roles { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1rem; margin:1rem 0 1.5rem; }
+.jn-role { background:var(--gj-card); border:1px solid var(--gj-line); border-radius:1rem; padding:1rem 1.2rem; }
+.jn-role h3 { margin:.1rem 0 .4rem; }
+.jn-role ul { padding-left:1.1rem; font-size:.9rem; margin:.3rem 0; }
+.jn-tabs { display:flex; gap:.5rem; margin:1rem 0; }
+.jn-tabs button { border:1px solid #0e6b61; background:#fff; color:#0e6b61; border-radius:999px; padding:.45rem 1.1rem; font-weight:700; cursor:pointer; }
+.jn-tabs button.on { background:#0e6b61; color:#fff; }
+.jn-row { display:grid; grid-template-columns:1fr 1fr; gap:0 1rem; }
+@media (max-width:700px) { .jn-row { grid-template-columns:1fr; } }
+.jn-err { color:#b91c1c; font-size:.82rem; font-weight:600; }
+.jn-ok { background:#e3efe9; border:1px solid #9cc9b8; border-radius:.8rem; padding:.8rem 1rem; display:none; }
+.gj-form input[type=checkbox] { width:auto; margin-right:.4rem; }
+.gj-form .chk { font-weight:400; display:flex; align-items:flex-start; gap:.2rem; }
+</style>
+```
+
+# Review or edit for GJPH
+
+[← Journal home](index.qmd) · [Editorial board](editorial-board.qmd) · [Policies](policies.qmd)
+
+GJPH is built by practitioners, programme officers, teachers and researchers. We are recruiting **peer reviewers** and the founding **editorial board**. Postgraduate students and early-career researchers are welcome to apply as reviewers: we pair new reviewers with an experienced mentor for their first reviews.
+
+```{=html}
+<div class="jn-roles">
+  <div class="jn-role" style="border-top:5px solid #0e7490">
+    <h3>Peer reviewer</h3>
+    <ul>
+      <li>Review 2–4 manuscripts a year in your area, within 21 days each.</li>
+      <li>Check the science <i>and</i> the Action Map: is the step on the path right, and is the action claim supported?</li>
+      <li>We especially want reviewers from programme implementation and practice.</li>
+    </ul>
+    <p style="font-size:.85rem;margin:.4rem 0 0"><b>You get:</b> a review certificate, recognition on ORCID, and an annual listing of reviewers.</p>
+  </div>
+  <div class="jn-role" style="border-top:5px solid #14532d">
+    <h3>Editorial board</h3>
+    <ul>
+      <li><b>Associate editors</b> handle manuscripts in a subject area: choose reviewers and recommend decisions.</li>
+      <li><b>Statistical / methods editor</b> checks design and analysis.</li>
+      <li><b>Section editors</b> look after a problem thread or a themed call.</li>
+      <li>About 2 hours a week, with an online meeting each month.</li>
+    </ul>
+    <p style="font-size:.85rem;margin:.4rem 0 0"><b>Usually needed:</b> a postgraduate degree in public health, community medicine or a related field, and published peer-reviewed work.</p>
+  </div>
+</div>
+
+<div class="jn-tabs">
+  <button type="button" id="t-rev" class="on">Apply as reviewer</button>
+  <button type="button" id="t-ed">Apply for the editorial board</button>
+</div>
+
+<form class="gj-form" id="jn-form" novalidate>
+  <fieldset>
+    <legend>About you</legend>
+    <div class="jn-row">
+      <div><label for="j-name">Full name *</label><input type="text" id="j-name" autocomplete="name"></div>
+      <div><label for="j-email">Email *</label><input type="email" id="j-email" autocomplete="email"></div>
+    </div>
+    <div class="jn-row">
+      <div><label for="j-aff">Institution / organisation *</label><input type="text" id="j-aff" autocomplete="organization"></div>
+      <div><label for="j-pos">Current position *</label><input type="text" id="j-pos" placeholder="e.g. Assistant Professor, Community Medicine"></div>
+    </div>
+    <div class="jn-row">
+      <div><label for="j-country">Country *</label><input type="text" id="j-country" value="India"></div>
+      <div><label for="j-orcid">ORCID iD <span class="hint">0000-0000-0000-0000</span></label><input type="text" id="j-orcid" placeholder="0000-0002-1825-0097"><div class="jn-err" id="j-orcid-e"></div></div>
+    </div>
+    <label for="j-deg">Highest qualification *</label>
+    <select id="j-deg">
+      <option value="">Choose…</option>
+      <option>MBBS / BDS / BSc Nursing / other bachelor's (currently in postgraduate training)</option>
+      <option>MD / MS / DNB</option>
+      <option>MPH / MSc / MHA / other master's</option>
+      <option>PhD / DM</option>
+      <option>Other</option>
+    </select>
+  </fieldset>
+
+  <fieldset>
+    <legend>Your expertise</legend>
+    <label for="j-mesh">Subject areas <span class="hint">Start typing and pick MeSH terms, e.g. "tuberculosis", "hypertension", "occupational"</span></label>
+    <input type="text" id="j-mesh" autocomplete="off">
+    <div class="gj-suggest" id="j-mesh-s"></div>
+    <div class="gj-tags" id="j-mesh-tags"></div>
+    <label>Methods you can review</label>
+    <div id="j-methods" class="gj-tags" style="gap:.3rem .9rem">
+      <label class="chk"><input type="checkbox" value="Epidemiology / observational studies">Observational studies</label>
+      <label class="chk"><input type="checkbox" value="Trials">Trials</label>
+      <label class="chk"><input type="checkbox" value="Systematic reviews and meta-analysis">Systematic reviews</label>
+      <label class="chk"><input type="checkbox" value="Qualitative research">Qualitative</label>
+      <label class="chk"><input type="checkbox" value="Implementation and operational research">Implementation / operational</label>
+      <label class="chk"><input type="checkbox" value="Health economics">Health economics</label>
+      <label class="chk"><input type="checkbox" value="Biostatistics">Biostatistics</label>
+      <label class="chk"><input type="checkbox" value="Health policy">Health policy</label>
+    </div>
+    <label for="j-steps">Steps on the evidence-to-action path you know best</label>
+    <div id="j-steps" class="gj-tags" style="gap:.3rem .9rem"></div>
+    <label for="j-pubs">Up to three recent publications <span class="hint">DOI or citation, one per line</span></label>
+    <textarea id="j-pubs"></textarea>
+    <label for="j-prev">Previous reviewing or editorial experience <span class="hint">journals, number of reviews</span></label>
+    <textarea id="j-prev"></textarea>
+  </fieldset>
+
+  <fieldset id="j-ed-only" style="display:none">
+    <legend>Editorial board</legend>
+    <label for="j-role">Role you are applying for *</label>
+    <select id="j-role">
+      <option value="">Choose…</option>
+      <option>Associate editor</option>
+      <option>Statistical / methods editor</option>
+      <option>Section editor (problem thread or themed call)</option>
+      <option>Managing / technical editor</option>
+    </select>
+    <label for="j-why">Why do you want to join, and what would you build at GJPH? * <span class="hint">150–300 words</span></label>
+    <textarea id="j-why" style="min-height:120px"></textarea>
+    <label for="j-hours">Time you can give</label>
+    <select id="j-hours"><option>About 1–2 hours a week</option><option>About 3–5 hours a week</option><option>More than 5 hours a week</option></select>
+  </fieldset>
+
+  <fieldset>
+    <legend>Declarations</legend>
+    <label for="j-coi">Competing interests <span class="hint">industry funding, consultancies, or "None"</span></label>
+    <input type="text" id="j-coi" value="None">
+    <label class="chk"><input type="checkbox" id="j-cope"> I will follow the <a href="https://publicationethics.org/guidance/guideline/ethical-guidelines-peer-reviewers" target="_blank" rel="noopener">COPE ethical guidelines for peer reviewers</a>, keep manuscripts confidential, and will not upload them to AI tools. *</label>
+    <label class="chk"><input type="checkbox" id="j-list"> If I am appointed, GJPH may list my name, position and institution on its website. *</label>
+  </fieldset>
+
+  <div class="jn-err" id="j-err"></div>
+  <p>
+    <button type="submit" class="gj-btn">Send application</button>
+    <button type="button" class="gj-btn ghost" id="j-copy">Copy as text</button>
+  </p>
+  <div class="jn-ok" id="j-ok">Your email app should now open with the application ready to send to <b>research@epipulse.org</b>. If it does not, use <b>Copy as text</b> and paste it into an email. We reply to every application within 14 days.</div>
+</form>
+
+<script>
+(async function () {
+  const $ = id => document.getElementById(id);
+  let mode = 'reviewer', mesh = [];
+  function setMode(m) {
+    mode = m;
+    $('t-rev').classList.toggle('on', m === 'reviewer'); $('t-ed').classList.toggle('on', m === 'editor');
+    $('j-ed-only').style.display = m === 'editor' ? '' : 'none';
+  }
+  $('t-rev').onclick = () => setMode('reviewer'); $('t-ed').onclick = () => setMode('editor');
+  if (new URLSearchParams(location.search).get('role') === 'editor') setMode('editor');
+
+  const data = await GJ.load();
+  $('j-steps').replaceChildren(...data.stages.map(s => GJ.el('label', {class: 'chk'}, GJ.el('input', {type: 'checkbox', value: `${s.n}. ${s.label}`}), `${s.n}. ${s.label}`)));
+
+  // MeSH autocomplete (NLM lookup API)
+  function drawTags() {
+    $('j-mesh-tags').replaceChildren(...mesh.map((m, i) => GJ.el('span', {class: 'gj-tag'}, m,
+      GJ.el('button', {type: 'button', 'aria-label': 'Remove ' + m, onclick: () => { mesh.splice(i, 1); drawTags(); }}, '×'))));
+  }
+  let timer;
+  $('j-mesh').addEventListener('input', e => {
+    clearTimeout(timer); const q = e.target.value.trim(); const box = $('j-mesh-s');
+    if (q.length < 3) { box.style.display = 'none'; return; }
+    timer = setTimeout(async () => {
+      const look = m => fetch(`https://id.nlm.nih.gov/mesh/lookup/descriptor?label=${encodeURIComponent(q)}&match=${m}&limit=10`).then(r => r.json()).catch(() => []);
+      const [a, b] = await Promise.all([look('startswith'), look('contains')]);
+      const seen = new Set(), list = [];
+      [...a, ...b].forEach(d => { if (!seen.has(d.label)) { seen.add(d.label); list.push(d.label); } });
+      list.sort((x, y) => (y.toLowerCase() === q.toLowerCase()) - (x.toLowerCase() === q.toLowerCase()));
+      box.replaceChildren(...list.slice(0, 10).map(l => GJ.el('div', {onclick: () => {
+        if (!mesh.includes(l)) mesh.push(l); drawTags(); $('j-mesh').value = ''; box.style.display = 'none'; }}, l)));
+      box.style.display = list.length ? 'block' : 'none';
+    }, 250);
+  });
+
+  const checked = id => [...$(id).querySelectorAll('input:checked')].map(i => i.value);
+  function validate() {
+    const errs = [];
+    const req = [['j-name', 'name'], ['j-email', 'email'], ['j-aff', 'institution'], ['j-pos', 'position'], ['j-country', 'country'], ['j-deg', 'qualification']];
+    if (mode === 'editor') req.push(['j-role', 'role'], ['j-why', 'reason for joining']);
+    req.forEach(([id, l]) => { if (!$(id).value.trim()) errs.push(l); });
+    if ($('j-email').value && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($('j-email').value)) errs.push('a valid email');
+    const orcid = $('j-orcid').value.trim();
+    $('j-orcid-e').textContent = orcid && !/^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$/.test(orcid) ? 'ORCID should look like 0000-0002-1825-0097' : '';
+    if ($('j-orcid-e').textContent) errs.push('a valid ORCID');
+    if (!mesh.length) errs.push('at least one subject area');
+    if (!$('j-cope').checked || !$('j-list').checked) errs.push('both declarations');
+    $('j-err').textContent = errs.length ? 'Please add: ' + errs.join(', ') + '.' : '';
+    return !errs.length;
+  }
+  function text() {
+    const v = id => $(id).value.trim();
+    const lines = [
+      `GJPH ${mode === 'editor' ? 'EDITORIAL BOARD' : 'REVIEWER'} APPLICATION`, '',
+      `Name: ${v('j-name')}`, `Email: ${v('j-email')}`, `Institution: ${v('j-aff')}`, `Position: ${v('j-pos')}`,
+      `Country: ${v('j-country')}`, `ORCID: ${v('j-orcid') || '-'}`, `Qualification: ${v('j-deg')}`, '',
+      `Subject areas (MeSH): ${mesh.join('; ')}`, `Methods: ${checked('j-methods').join('; ') || '-'}`,
+      `Steps on the path: ${checked('j-steps').join('; ') || '-'}`, '', 'Recent publications:', v('j-pubs') || '-', '',
+      'Reviewing / editorial experience:', v('j-prev') || '-'];
+    if (mode === 'editor') lines.push('', `Role: ${v('j-role')}`, `Time available: ${v('j-hours')}`, '', 'Why I want to join:', v('j-why'));
+    lines.push('', `Competing interests: ${v('j-coi') || 'None'}`, 'Agrees to COPE reviewer guidelines and confidentiality: yes', 'Agrees to be listed if appointed: yes');
+    return lines.join('\n');
+  }
+  $('jn-form').addEventListener('submit', e => {
+    e.preventDefault(); if (!validate()) return;
+    const subject = `GJPH ${mode === 'editor' ? 'editorial board' : 'reviewer'} application: ${$('j-name').value.trim()}`;
+    location.href = `mailto:research@epipulse.org?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text())}`;
+    $('j-ok').style.display = 'block';
+  });
+  $('j-copy').onclick = async () => {
+    if (!validate()) return;
+    await navigator.clipboard.writeText(text());
+    $('j-copy').textContent = 'Copied ✓'; setTimeout(() => $('j-copy').textContent = 'Copy as text', 2000);
+  };
+})();
+</script>
+```
+
+Questions? Write to research@epipulse.org. Applications are kept confidential and are used only to manage the reviewer pool and the editorial board.

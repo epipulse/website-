@@ -1,0 +1,140 @@
+---
+title: "Call for Manuscripts"
+description: "GJPH invites letters, reviews, original research, implementation and policy studies that move a public health problem closer to a solution. Open access, no article processing charge."
+toc: true
+toc-location: right
+---
+
+```{=html}
+<link rel="stylesheet" href="gjph.css">
+<script src="gjph.js"></script>
+<style>
+.cf-hero { background:linear-gradient(135deg,#0f4c45,#14532d); color:#fff; border-radius:1.2rem; padding:1.5rem 1.6rem; margin:1rem 0 1.5rem; }
+.cf-hero h2 { color:#fff; margin:0 0 .4rem; border:none; }
+.cf-hero p { margin:.2rem 0; color:#eaf5f1 !important; }
+.cf-facts div, .cf-facts b { color:#fff; }
+.cf-facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:.7rem; margin-top:1rem; }
+.cf-facts div { background:rgba(255,255,255,.12); border-radius:.8rem; padding:.6rem .8rem; font-size:.85rem; }
+.cf-facts b { display:block; font-size:1.05rem; }
+.cf-gap { display:flex; flex-wrap:wrap; gap:.4rem; margin:.4rem 0 .2rem; }
+.cf-gap a { text-decoration:none; }
+.cf-types td, .cf-types th { font-size:.88rem; vertical-align:top; }
+</style>
+```
+
+# Call for Manuscripts
+
+[← Journal home](index.qmd)
+
+```{=html}
+<div class="cf-hero">
+  <h2>Global Journal of Public Health: submissions are open</h2>
+  <p>We publish work that moves a health problem closer to a solution, from the first letter that spots a problem to the study showing that a district delivered the fix at scale.</p>
+  <div class="cf-facts">
+    <div><b>Free</b>No submission or publication fee</div>
+    <div><b>Open access</b>CC BY 4.0, free to read</div>
+    <div><b>Double-blind</b>At least two reviewers</div>
+    <div><b>Rolling</b>Published as soon as accepted</div>
+  </div>
+  <p style="margin-top:1rem"><a class="gj-btn" style="background:#fff;color:#0f4c45" href="submit.html">Submit a manuscript</a></p>
+</div>
+```
+
+## What we are looking for
+
+GJPH is organised around the **problem** an article tackles. Tell us which step your work contributes on the evidence-to-action path; any article type can sit at any step.
+
+```{=html}
+<div id="cf-path"></div>
+```
+
+We especially welcome:
+
+- **Student and early-career research** from community medicine, public health and nursing programmes, including well-done postgraduate theses.
+- **Operational and implementation research** from national programmes (NCD, NTEP, RMNCH+A, NHM): what worked, what did not, and why.
+- **Health systems research**: costs, workforce, supply chains, data systems and financing.
+- **Letters and short reports** that flag a new problem or a gap noticed in the field. A good letter can start a whole thread.
+- **Negative and null results**, and replications in Indian or other low- and middle-income settings.
+
+## Open calls
+
+### Evidence gaps in current threads
+
+Each thread follows one problem along the path. Striped cells are **steps with no GJPH article yet**. Click one to start a submission already placed on that step.
+
+```{=html}
+<div id="cf-threads"><p>Loading…</p></div>
+```
+
+### Themed call: from guideline to clinic in type 2 diabetes
+
+International guidelines no longer start everyone on metformin. People with heart disease, heart failure or chronic kidney disease are now advised an SGLT2 inhibitor or a GLP-1 receptor agonist with proven benefit. Since the empagliflozin patent expired in March 2025, generic versions are cheap in India. We invite work on:
+
+- how many people in Indian public facilities are eligible, and how many receive these drugs;
+- screening for kidney disease (eGFR, urine albumin) in NCD clinics;
+- costing, procurement and the Essential Medicines List;
+- primary-care protocols, task-sharing and adherence;
+- evaluations of state programmes that adopt cardiorenal-first prescribing.
+
+[See how the evidence changed practice →](topics.qmd)
+
+### Standing themes
+
+| Theme | Examples |
+|---|---|
+| Occupational and environmental health | silicosis surveillance, heat stress, air pollution, worker compensation under the new Labour Codes |
+| Tuberculosis and nutrition | Ni-kshay Poshan Yojana, TB preventive therapy, community support |
+| Hypertension and NCD control | screening to control cascades, drug supply, team-based care |
+| Maternal and child health | NFHS-6 trends, anaemia, stunting, HPV vaccination roll-out |
+| Health data and methods | routine data quality, small-area estimation, R and open tools for programme data |
+
+## Article types
+
+```{=html}
+<table class="table cf-types">
+<thead><tr><th>Type</th><th>Length (words)</th><th>Abstract</th><th>References</th><th>Typical step</th></tr></thead>
+<tbody>
+<tr><td>Letter to the editor</td><td>≤ 800</td><td>None</td><td>≤ 10</td><td>Recognise, or a response to any article</td></tr>
+<tr><td>Short report / field note</td><td>≤ 1,500</td><td>≤ 150, unstructured</td><td>≤ 15</td><td>Recognise, Measure</td></tr>
+<tr><td>Original research</td><td>≤ 3,500</td><td>≤ 250, structured</td><td>≤ 40</td><td>Measure, Explain, Test</td></tr>
+<tr><td>Narrative or systematic review</td><td>≤ 5,000</td><td>≤ 250</td><td>No limit</td><td>Explain, Propose</td></tr>
+<tr><td>Implementation / health systems study</td><td>≤ 4,000</td><td>≤ 250, structured</td><td>≤ 40</td><td>Implement</td></tr>
+<tr><td>Policy analysis / brief</td><td>≤ 3,000</td><td>≤ 200</td><td>≤ 30</td><td>Adopt</td></tr>
+<tr><td>Protocol</td><td>≤ 3,500</td><td>≤ 250</td><td>≤ 40</td><td>Test, Implement</td></tr>
+</tbody></table>
+```
+
+## How to prepare your manuscript
+
+1. **Title page** (separate file): title, authors with affiliations and ORCID iDs, corresponding author, contributions (CRediT roles), funding, conflicts of interest, and the ethics committee approval number where needed.
+2. **Blinded manuscript**: no author names or institutions. Use IMRaD for research, and follow the relevant reporting guideline (STROBE, CONSORT, PRISMA, COREQ, CHEERS, StaRI or SQUIRE; see the [EQUATOR Network](https://www.equator-network.org/)).
+3. **References** in Vancouver style, with DOIs where available.
+4. **Action Map**: the short structured summary that becomes your article's mind map. Fill it in on the [submission page](submit.qmd).
+5. **Data statement**: where the data and code can be found, or why they cannot be shared.
+
+See the [editorial policies](policies.qmd) for authorship, ethics, AI use and peer review.
+
+## Submit
+
+Email your title page, blinded manuscript and Action Map to **research@epipulse.org**, with the subject *GJPH submission: [your title]*. You will receive an acknowledgement and a manuscript number within 5 working days. An online submission system will replace email once the journal's platform is live.
+
+```{=html}
+<p><a class="gj-btn" href="submit.html">Start your Action Map</a> <a class="gj-btn ghost" href="join.html">Review or edit for GJPH</a></p>
+
+<script>
+GJ.load().then(data => {
+  const {el, STAGE_COLOR} = GJ;
+  document.getElementById('cf-path').replaceChildren(GJ.pathway(data));
+  document.getElementById('cf-threads').replaceChildren(...data.threads.map(t => {
+    const arts = data.articles.filter(a => a.thread === t.id);
+    const gaps = data.stages.filter(s => !arts.some(a => a.stage === s.id));
+    return el('div', {class: 'gj-thread', style: 'margin-bottom:.8rem'},
+      el('h4', {}, t.title), el('div', {class: 'gj-legend'}, t.problem),
+      el('div', {class: 'gj-cover'}, data.stages.map(s => arts.some(a => a.stage === s.id)
+        ? el('span', {class: 'gj-cell', style: `background:${STAGE_COLOR[s.id]}`}, `${s.n} · ${s.label}`)
+        : el('a', {class: 'gj-cell gap', href: `submit.html?thread=${t.id}&stage=${s.id}`, title: s.question}, `${s.n} · open`))),
+      el('div', {class: 'gj-legend'}, gaps.length ? `Open for: ${gaps.map(s => s.label).join(', ')}` : 'Every step covered: new work can extend or challenge it.'));
+  }));
+});
+</script>
+```

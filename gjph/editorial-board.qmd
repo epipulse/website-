@@ -1,0 +1,48 @@
+---
+title: "Editorial Board"
+description: "The editorial board of the Global Journal of Public Health (GJPH), published by EpiPulse."
+toc: false
+---
+
+```{=html}
+<link rel="stylesheet" href="gjph.css">
+<style>
+.eb-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:1rem; margin:1rem 0 1.5rem; }
+.eb-card { background:var(--gj-card); border:1px solid var(--gj-line); border-radius:1rem; padding:1rem 1.1rem; }
+.eb-card .r { font-size:.75rem; text-transform:uppercase; letter-spacing:.06em; color:#0e6b61; font-weight:800; }
+.eb-card h4 { margin:.25rem 0 .2rem; font-size:1.05rem; }
+.eb-card p { margin:.1rem 0; font-size:.86rem; color:var(--gj-muted); }
+.eb-card.open { border-style:dashed; background:#fbfaf6; }
+.eb-card.open h4 { color:#8a7d66; }
+</style>
+```
+
+# Editorial Board
+
+[← Journal home](index.qmd) · [Join the board](join.qmd?role=editor)
+
+The founding editorial board is being formed. Every manuscript is handled by an editor with no conflict of interest, and editors never handle their own papers or papers from their own department. Board members are listed with their position, institution and ORCID iD.
+
+```{=html}
+<div class="gj-demo"><b>Positions open.</b> The roles below are being filled. Each appointment is published here once accepted. <a href="join.html?role=editor">Apply for the editorial board →</a></div>
+
+<h2>Editor-in-Chief</h2>
+<div class="eb-grid">
+  <div class="eb-card open"><div class="r">Editor-in-Chief</div><h4>To be appointed</h4><p>Overall editorial responsibility, final decisions on appeals, journal policy.</p></div>
+</div>
+
+<h2>Editors</h2>
+<div class="eb-grid">
+  <div class="eb-card open"><div class="r">Managing editor</div><h4>To be appointed</h4><p>Runs the workflow from submission to publication, handles DOIs and archiving.</p></div>
+  <div class="eb-card open"><div class="r">Statistical / methods editor</div><h4>To be appointed</h4><p>Reviews design and analysis of quantitative studies.</p></div>
+  <div class="eb-card open"><div class="r">Associate editor</div><h4>Noncommunicable diseases</h4><p>Diabetes, hypertension, cancer screening, NCD programme research.</p></div>
+  <div class="eb-card open"><div class="r">Associate editor</div><h4>Communicable diseases and TB</h4><p>NTEP, outbreaks, vaccine-preventable disease, One Health.</p></div>
+  <div class="eb-card open"><div class="r">Associate editor</div><h4>Occupational and environmental health</h4><p>Silicosis, heat, air pollution, workers' health.</p></div>
+  <div class="eb-card open"><div class="r">Associate editor</div><h4>Maternal, child and adolescent health</h4><p>RMNCH+A, nutrition, immunisation.</p></div>
+  <div class="eb-card open"><div class="r">Associate editor</div><h4>Health systems and policy</h4><p>Implementation, financing, workforce, health economics.</p></div>
+  <div class="eb-card open"><div class="r">Student editor</div><h4>Early-career and student research</h4><p>Postgraduate thesis papers, mentoring new reviewers.</p></div>
+</div>
+
+<h2>Publisher</h2>
+<p>GJPH is published by <b>EpiPulse</b>, a public health organisation. The publisher has no say in editorial decisions.<br>Contact: research@epipulse.org</p>
+```

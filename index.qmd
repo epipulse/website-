@@ -34,6 +34,7 @@ EpiPulse connects evidence, community action, and implementation support so heal
 :::
 
 ::: {.pixel-hero-visual}
+```{=html}
 <div class="device-stage">
   <div class="device-shell">
     <div class="device-screen">
@@ -57,6 +58,7 @@ EpiPulse connects evidence, community action, and implementation support so heal
     <strong>Compliance, systems thinking, and measurable social benefit</strong>
   </div>
 </div>
+```
 :::
 :::
 
@@ -179,6 +181,13 @@ Embed ethics, equity, One Health thinking, and data responsibility across every 
 ## Start Here
 
 ::: {.quick-links-grid}
+::: {.quick-link-card}
+### GJPH Journal
+The Global Journal of Public Health: free, open access, double-blind review. Submissions, reviewers and founding editors wanted.
+
+[Call for Manuscripts](gjph/call-for-papers.qmd)
+:::
+
 ::: {.quick-link-card}
 ### Transparency
 Understand the legal, compliance, and accountability foundation of the organization.
