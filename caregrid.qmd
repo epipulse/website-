@@ -53,7 +53,8 @@ toc: false
       <p class="lead">A free, open-source app that divides a field area into small grids of 50 to 100 houses, maps the houses, families, people and public-health places in each grid, and turns that data into a daily visit plan and alerts for action.</p>
       <div class="cg-badges"><span>Works offline</span><span>Android, browser, laptop</span><span>Built for older phones</span><span>Open source (MIT)</span><span>No Aadhaar, no biometrics</span></div>
       <div class="cg-cta">
-        <a class="p" href="https://github.com/epipulse/care_gride_v2" target="_blank" rel="noopener">View the code on GitHub</a>
+        <a class="p" href="https://epipulse.github.io/care_gride_v2/" target="_blank" rel="noopener">Visit the CareGrid website</a>
+        <a class="g" href="https://github.com/epipulse/care_gride_v2" target="_blank" rel="noopener">Code on GitHub</a>
         <a class="g" href="#try-it">Try the demo</a>
         <a class="g" href="contact.html">Pilot it with us</a>
       </div>
@@ -119,7 +120,22 @@ toc: false
   </div>
 </section>
 
-<section class="cg-sec alt" id="status">
+<section class="cg-sec alt">
+  <div class="cg-wrap">
+    <h2>Guides on the CareGrid website</h2>
+    <p class="cg-sub">The CareGrid website explains the One Health idea with an interactive system map, and has a guide for each role in the field.</p>
+    <div class="cg-cards">
+      <div class="cg-card"><div class="cg-ic">🧭</div><h3>The idea and system map</h3><p>How grids, houses, places and alerts fit together.</p><a href="https://epipulse.github.io/care_gride_v2/" target="_blank" rel="noopener">Open →</a></div>
+      <div class="cg-card"><div class="cg-ic">👥</div><h3>Guide for each role</h3><p>For each role: the device it uses, what it sends and receives, and what it does.</p><a href="https://epipulse.github.io/care_gride_v2/role.html" target="_blank" rel="noopener">Open →</a></div>
+      <div class="cg-card"><div class="cg-ic">⬇️</div><h3>Install</h3><p>Android phones and tablets, and Windows PCs through Chrome or Edge. Practise first in training mode, whose data is never sent.</p><a href="https://epipulse.github.io/care_gride_v2/install.html" target="_blank" rel="noopener">Open →</a></div>
+      <div class="cg-card"><div class="cg-ic">📶</div><h3>Devices, network and logistics</h3><p>Which device for whom, the office NAS and PC, connectivity, and indicative costs for planning.</p><a href="https://epipulse.github.io/care_gride_v2/deploy.html" target="_blank" rel="noopener">Open →</a></div>
+      <div class="cg-card"><div class="cg-ic">🚁</div><h3>Drone and camera capture</h3><p>Cameras flag possible risks such as water, tyres and blocked drains; a field worker confirms each one on foot.</p><a href="https://epipulse.github.io/care_gride_v2/drone.html" target="_blank" rel="noopener">Open →</a></div>
+      <div class="cg-card"><div class="cg-ic">ℹ️</div><h3>About CareGrid</h3><p>How CareGrid grew from community medicine field work, and its principles: offline first, your own server, least data.</p><a href="https://epipulse.github.io/care_gride_v2/about.html" target="_blank" rel="noopener">Open →</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="cg-sec" id="status">
   <div class="cg-wrap">
     <h2>Where the project stands</h2>
     <div class="cg-status">
@@ -142,7 +158,7 @@ toc: false
   </div>
 </section>
 
-<section class="cg-sec" id="try-it">
+<section class="cg-sec alt" id="try-it">
   <div class="cg-wrap">
     <h2>Try it on a computer (2 minutes)</h2>
     <p class="cg-sub">You need <a href="https://nodejs.org/" target="_blank" rel="noopener">Node.js</a>. Download the code from GitHub, then run:</p>
