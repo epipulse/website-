@@ -1,11 +1,11 @@
 ---
 title: "Appointments & Consultations"
-description: "Book healthcare appointments and online consultations with EpiPulse professionals."
+description: "Book healthcare appointments and online consultations with Epinava professionals."
 ---
 
 # Appointments & Consultations
 
-Schedule healthcare appointments and online consultations with EpiPulse professionals through our secure booking system.
+Schedule healthcare appointments and online consultations with Epinava professionals through our secure booking system.
 
 ## Book Your Appointment
 
@@ -104,7 +104,7 @@ Access our comprehensive appointment booking system for all healthcare services.
 ## Contact & Support
 
 ### For Appointment Help
-- **Email**: appointments@epipulse.org
+- **Email**: {{< var contact.email >}}
 - **Phone**: [Your contact number]
 - **WhatsApp**: [Your WhatsApp number]
 - **Hours**: Monday-Saturday, 9 AM - 6 PM

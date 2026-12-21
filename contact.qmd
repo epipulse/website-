@@ -7,9 +7,9 @@ format:
 
 ## Contact
 
-- General inquiries: [info@epipulse.org]
-- Programs: [programs@epipulse.org]
-- Media: [media@epipulse.org]
+- General inquiries: {{< var contact.email >}}
+- Programs: {{< var contact.email >}}
+- Media: {{< var contact.email >}}
 
 ## Volunteer {#volunteer}
 
@@ -20,13 +20,13 @@ Send:
 - Area of interest
 - Availability
 
-Email: [volunteer@epipulse.org]
+Email: {{< var contact.email >}}
 
 ## Partner With Us {#partner}
 
 For collaborations with institutions, local governments, and implementation partners:
 
-Email: [partnerships@epipulse.org]
+Email: {{< var contact.email >}}
 
 Include:
 - Organization profile

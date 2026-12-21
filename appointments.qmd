@@ -54,7 +54,7 @@ Thank you,
 #### Step 1: Notify Us
 **Email:**
 ```
-To: appointments@epipulse.org
+To: {{< var contact.email >}}
 Subject: Cancel Appointment - [Your Appointment ID]
 
 I would like to cancel my appointment.
@@ -187,7 +187,7 @@ We send:
 If you have multiple upcoming appointments:
 
 ### View All Appointments
-- Email: appointments@epipulse.org with subject "View my appointments"
+- Email: {{< var contact.email >}} with subject "View my appointments"
 - Phone/WhatsApp: Call and ask for your appointment list
 - Include your phone number and email for quick lookup
 
@@ -220,7 +220,7 @@ If you have multiple upcoming appointments:
    - Shareable with other doctors if needed
 
 ### Request Medical Records
-- Email: records@epipulse.org
+- Email: {{< var contact.email >}}
 - Include your full name and phone number
 - Specify which records you need
 - Records provided within 24-48 hours
@@ -267,7 +267,7 @@ If you have multiple upcoming appointments:
 
 ### For Corporate/Group Bookings
 - Bulk appointment discounts available
-- Contact: corporate@epipulse.org
+- Contact: {{< var contact.email >}}
 - Minimum 10 people required
 - Special time slots available
 
@@ -304,7 +304,7 @@ A: Not recommended. Your appointment is personal and confidential.
 ## Contact & Support
 
 **Appointment Queries:**
-- Email: appointments@epipulse.org
+- Email: {{< var contact.email >}}
 - Phone: [Your phone number]
 - WhatsApp: [Your WhatsApp number]
 - Hours: 9 AM - 6 PM, Monday to Saturday
@@ -315,7 +315,7 @@ A: Not recommended. Your appointment is personal and confidential.
 - Do not wait for telemedicine appointment
 
 **Feedback & Complaints:**
-- Email: feedback@epipulse.org
+- Email: {{< var contact.email >}}
 - We value your feedback
 - Complaints addressed within 48 hours
 

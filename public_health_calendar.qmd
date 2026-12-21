@@ -1,392 +1,149 @@
 ---
-title: "2026 Health Calendar"
-description: "Public health calendar with important health observances and awareness dates throughout 2026."
+title: "Health Calendar 2027"
+description: "Global and Indian public health days and campaigns for 2027, with one-click links to add any day, or the whole calendar, to Google Calendar, Outlook or Apple Calendar."
+title-block-banner: true
+page-layout: full
+toc: false
 ---
-
-# 2026 Health Calendar
-
----
-title: "2026 Health Calendar"
-description: "Public health calendar with important health observances and awareness dates throughout 2026."
----
-
-# 2026 Health Calendar
 
 ```{=html}
 <style>
-.month-calendar {
-  background: white;
-  border: 2px solid #0d5c63;
-  border-radius: 1rem;
-  overflow: hidden;
-  box-shadow: 0 8px 25px rgba(13, 92, 99, 0.15);
-  margin: 2rem 0;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.month-calendar:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 35px rgba(13, 92, 99, 0.2);
-}
-
-.month-header {
-  background: linear-gradient(135deg, #0d5c63 0%, #124559 100%);
-  color: white;
-  padding: 1.2rem;
-  text-align: center;
-  font-size: 1.4rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  position: relative;
-}
-
-.month-header::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 60%;
-  height: 3px;
-  background: rgba(255, 255, 255, 0.3);
-  border-radius: 2px;
-}
-
-.calendar-grid {
-  display: grid;
-  grid-template-columns: repeat(7, 1fr);
-  gap: 1px;
-  background: #e0e0e0;
-}
-
-.day-header {
-  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
-  padding: 0.8rem 0.5rem;
-  text-align: center;
-  font-weight: 700;
-  font-size: 0.85rem;
-  color: #495057;
-  border: 1px solid #dee2e6;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.day-cell {
-  background: white;
-  min-height: 100px;
-  padding: 0.4rem;
-  border: 1px solid #dee2e6;
-  position: relative;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: flex-start;
-}
-
-.day-cell:hover {
-  background-color: #f8f9fa;
-  transform: scale(1.02);
-}
-
-.day-cell.empty {
-  background: #fafbfc;
-  cursor: default;
-}
-
-.day-cell.empty:hover {
-  background: #fafbfc;
-  transform: none;
-}
-
-.day-number {
-  font-size: 1rem;
-  font-weight: 600;
-  color: #495057;
-  margin-bottom: 0.3rem;
-  align-self: flex-end;
-}
-
-.health-day {
-  background: linear-gradient(135deg, #0d5c63 0%, #4CAF50 100%) !important;
-  color: white;
-  border: 2px solid #0d5c63;
-  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
-}
-
-.health-day .day-number {
-  color: white;
-  font-weight: 700;
-  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
-}
-
-.health-day:hover {
-  background: linear-gradient(135deg, #124559 0%, #388E3C 100%) !important;
-  transform: scale(1.03);
-}
-
-.health-event {
-  font-size: 0.75rem;
-  line-height: 1.3;
-  color: inherit;
-  font-weight: 600;
-  margin-top: 0.2rem;
-  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
-  word-wrap: break-word;
-  hyphens: auto;
-}
-
-.health-day .health-event {
-  color: white;
-}
-
-.months-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
-  gap: 2.5rem;
-  margin: 2rem 0;
-}
-
-.calendar-note {
-  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
-  border: 2px solid #0d5c63;
-  border-radius: 0.8rem;
-  padding: 1.5rem;
-  margin: 2rem 0;
-  text-align: center;
-  font-style: italic;
-  color: #495057;
-}
-
-.calendar-note strong {
-  color: #0d5c63;
-  font-weight: 700;
-}
+.hc-wrap { max-width: 1320px; margin: 0 auto; }
+.hc-sub { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; background: #fff; border: 1px solid #e3ebe8; border-radius: 1rem; padding: 1.2rem 1.4rem; box-shadow: 0 6px 24px rgba(11,47,42,.05); margin-bottom: 1.6rem; }
+.hc-sub h3 { margin: 0 0 .2rem; font-size: 1.2rem; }
+.hc-sub p { margin: 0; color: #5f6f69; font-size: .92rem; }
+.hc-btns { display: flex; flex-wrap: wrap; gap: .5rem; }
+.hc-btn { display: inline-flex; align-items: center; gap: .4rem; text-decoration: none; font-weight: 700; font-size: .9rem; border-radius: .6rem; padding: .6rem 1rem; border: 1.5px solid #0e6b61; color: #0e6b61; background: #fff; cursor: pointer; }
+.hc-btn.p { background: #0e6b61; color: #fff; }
+.hc-btn:hover { filter: brightness(.95); }
+.hc-tools { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 0 0 1.2rem; }
+.hc-tools select, .hc-tools input { border: 1px solid #cfdcd7; border-radius: .55rem; padding: .45rem .7rem; font-size: .9rem; }
+.hc-tabs button { border: 1px solid #cfdcd7; background: #fff; border-radius: .55rem; padding: .45rem .9rem; font-weight: 600; cursor: pointer; }
+.hc-tabs button.on { background: #0b2f2a; color: #fff; border-color: #0b2f2a; }
+.hc-months { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.2rem; }
+.hc-month { background: #fff; border: 1px solid #e3ebe8; border-radius: 1rem; overflow: hidden; }
+.hc-month h4 { margin: 0; padding: .7rem 1rem; background: linear-gradient(120deg,#0b2f2a,#0e4c45); color: #fff; font-size: 1rem; letter-spacing: .04em; }
+.hc-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; padding: .6rem; font-size: .8rem; text-align: center; }
+.hc-grid .h { font-weight: 700; color: #5f6f69; font-size: .7rem; padding: .2rem 0; }
+.hc-grid .d { padding: .35rem 0; border-radius: .4rem; color: #33413c; }
+.hc-grid .d.ev { background: #0e6b61; color: #fff; font-weight: 700; cursor: pointer; }
+.hc-grid .d.ev.in { background: #c2410c; }
+.hc-grid .d.today { outline: 2px solid #F2B632; }
+.hc-mlist { list-style: none; padding: 0 1rem .9rem; margin: 0; font-size: .83rem; }
+.hc-mlist li { padding: .25rem 0; border-top: 1px dashed #eef1ef; }
+.hc-mlist b { color: #0e6b61; margin-right: .3rem; }
+.hc-list { display: grid; gap: .7rem; }
+.hc-ev { display: grid; grid-template-columns: 92px 1fr auto; gap: 1rem; align-items: center; background: #fff; border: 1px solid #e3ebe8; border-radius: .9rem; padding: .8rem 1rem; scroll-margin-top: 90px; }
+.hc-ev:target { outline: 3px solid #F2B632; }
+.hc-date { text-align: center; background: #eef6f2; border-radius: .7rem; padding: .45rem .3rem; }
+.hc-date .m { font-size: .72rem; font-weight: 800; letter-spacing: .1em; color: #0e6b61; text-transform: uppercase; }
+.hc-date .n { font: 700 1.6rem/1.1 "Source Serif 4", Georgia, serif; color: #0b2f2a; }
+.hc-date .w { font-size: .7rem; color: #5f6f69; }
+.hc-ev h5 { margin: 0 0 .2rem; font-size: 1.02rem; }
+.hc-meta { font-size: .8rem; color: #5f6f69; }
+.hc-tag { display: inline-block; font-size: .7rem; font-weight: 700; border-radius: 999px; padding: .05rem .5rem; margin-right: .3rem; }
+.hc-tag.g { background: #e4eef7; color: #1d4f7a; } .hc-tag.i { background: #fde7d9; color: #9a3412; }
+.hc-add { white-space: nowrap; }
+.hc-note { font-size: .85rem; color: #5f6f69; margin-top: 1.4rem; }
+@media (max-width: 700px) { .hc-ev { grid-template-columns: 72px 1fr; } .hc-add { grid-column: 1 / -1; } }
 </style>
-```
 
-<div class="calendar-note">
-<strong>💡 Health observance days are highlighted in green</strong><br>
-Click on any highlighted date to learn more about that health awareness day
+<div class="hc-wrap">
+  <div class="hc-sub">
+    <div>
+      <h3>Add the whole calendar to your phone or computer</h3>
+      <p>Subscribe once and every 2027 health day appears in your own calendar. Or add single days with the button next to each one.</p>
+    </div>
+    <div class="hc-btns">
+      <a class="hc-btn p" id="hc-google-all" target="_blank" rel="noopener">＋ Add all to Google Calendar</a>
+      <a class="hc-btn" href="data/epinava-health-calendar-2027.ics" download>⬇ Download .ics (Outlook, Apple)</a>
+      <button class="hc-btn" id="hc-copy" type="button">Copy subscription link</button>
+    </div>
+  </div>
+
+  <div class="hc-tools">
+    <div class="hc-tabs"><button class="on" data-v="list">List</button> <button data-v="months">Month view</button></div>
+    <select id="hc-scope"><option value="">Global and India</option><option>Global</option><option>India</option></select>
+    <select id="hc-theme"><option value="">All themes</option></select>
+    <input id="hc-q" type="search" placeholder="Search, e.g. diabetes">
+    <span class="hc-meta" id="hc-count"></span>
+  </div>
+
+  <div id="hc-view"><p>Loading the calendar…</p></div>
+
+  <p class="hc-note">Days fixed by a rule (for example World Kidney Day, the second Thursday of March) are calculated for 2027. Themes are announced by the organisers each year; check their announcement before planning an event. Spotted a missing day? Tell us via the <a href="contact.html">contact page</a>.</p>
 </div>
 
-<div class="months-container">
-  border: 1px solid #dee2e6;
-  position: relative;
-  cursor: pointer;
-  transition: background-color 0.2s ease;
-}
-
-.day-cell:hover {
-  background-color: #f8f9fa;
-}
-
-.day-cell.empty {
-  background: #f8f9fa;
-}
-
-.day-number {
-  font-size: 0.9rem;
-  font-weight: 500;
-  color: #495057;
-  margin-bottom: 0.25rem;
-}
-
-.health-day {
-  background: linear-gradient(135deg, #0d5c63 0%, #4CAF50 100%) !important;
-  color: white;
-  border: 2px solid #0d5c63;
-}
-
-.health-day .day-number {
-  color: white;
-  font-weight: 700;
-}
-
-.health-event {
-  font-size: 0.7rem;
-  line-height: 1.2;
-  color: inherit;
-  font-weight: 600;
-  margin-top: 0.25rem;
-}
-
-.health-day .health-event {
-  color: white;
-}
-
-.months-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
-  gap: 2.5rem;
-  margin: 2rem 0;
-}
-
-.calendar-note {
-  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
-  border: 2px solid #0d5c63;
-  border-radius: 0.8rem;
-  padding: 1.5rem;
-  margin: 2rem 0;
-  text-align: center;
-  font-style: italic;
-  color: #495057;
-}
-
-.calendar-note strong {
-  color: #0d5c63;
-  font-weight: 700;
-}
-</style>
-```
-
-<div class="calendar-note">
-<strong>💡 Health observance days are highlighted in green</strong><br>
-Click on any highlighted date to learn more about that health awareness day
-</div>
-
-<div class="months-container">
-
-```{=html}
 <script>
-// Health observances data for 2026
-const healthEvents = {
-  1: { // January
-    12: "National Youth Day",
-    24: "National Girl Child Day", 
-    30: "World Leprosy Eradication Day"
-  },
-  2: { // February
-    4: "World Cancer Day",
-    6: "FGM Zero Tolerance Day",
-    9: "International Epilepsy Day",
-    10: "National Deworming Day",
-    11: "Women in Science Day",
-    20: "Social Justice Day",
-    28: "National Science Day"
-  },
-  3: { // March
-    3: "World Hearing Day",
-    8: "International Women's Day",
-    12: "World Kidney Day",
-    16: "National Vaccination Day",
-    20: "World Oral Health Day",
-    21: "Down Syndrome Day",
-    22: "World Water Day",
-    24: "World Tuberculosis Day",
-    25: "International Day for Unborn Child",
-    26: "Epilepsy Awareness Day"
-  },
-  4: { // April
-    1: "Prevention of Blindness Week",
-    2: "World Autism Awareness Day",
-    7: "World Health Day",
-    11: "Safe Motherhood Day",
-    25: "World Malaria Day"
-  },
-  5: { // May
-    5: "World Asthma Day",
-    12: "International Nurses Day",
-    17: "Hypertension Day",
-    28: "Menstrual Hygiene Day",
-    31: "World No Tobacco Day"
-  },
-  6: { // June
-    5: "World Environment Day",
-    14: "World Blood Donor Day",
-    21: "International Yoga Day",
-    26: "Day Against Drug Abuse"
-  },
-  7: { // July
-    1: "Doctor's Day",
-    11: "World Population Day",
-    28: "World Hepatitis Day"
-  },
-  8: { // August
-    1: "World Breastfeeding Week",
-    13: "Organ Donation Day",
-    20: "Mosquito Day"
-  },
-  9: { // September
-    1: "Nutrition Week",
-    8: "Physiotherapy Day",
-    10: "World Suicide Prevention Day",
-    29: "World Heart Day"
-  },
-  10: { // October
-    1: "Day of Older Persons",
-    8: "World Sight Day",
-    10: "World Mental Health Day",
-    24: "World Polio Day",
-    29: "World Stroke Day"
-  },
-  11: { // November
-    12: "World Pneumonia Day",
-    14: "World Diabetes Day",
-    16: "World COPD Day",
-    19: "World Toilet Day"
-  },
-  12: { // December
-    1: "World AIDS Day",
-    3: "Day of Persons with Disabilities",
-    12: "Universal Health Coverage Day"
-  }
-};
+(async () => {
+  const data = await fetch('data/calendar-2027.json', {cache: 'no-cache'}).then(r => r.json());
+  const evs = data.events;
+  const icsUrl = new URL('data/epinava-health-calendar-2027.ics', location.href).href;
+  // Google Calendar: subscribe to the public .ics (works once the site is online, not from a local file)
+  document.getElementById('hc-google-all').href = 'https://calendar.google.com/calendar/render?cid=' + encodeURIComponent(icsUrl.replace(/^https?:/, 'webcal:'));
+  document.getElementById('hc-copy').onclick = async e => { await navigator.clipboard.writeText(icsUrl); e.target.textContent = 'Link copied ✓'; setTimeout(() => e.target.textContent = 'Copy subscription link', 2000); };
 
-const monthNames = [
-  "January", "February", "March", "April", "May", "June",
-  "July", "August", "September", "October", "November", "December"
-];
+  const themes = [...new Set(evs.map(e => e.theme))].sort();
+  document.getElementById('hc-theme').append(...themes.map(t => Object.assign(document.createElement('option'), {value: t, textContent: t})));
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  const ymd = d => d.replaceAll('-', '');
+  const localIso = x => `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, '0')}-${String(x.getDate()).padStart(2, '0')}`;
+  const nextDay = d => { const x = new Date(d + 'T00:00'); x.setDate(x.getDate() + 1); return localIso(x); };
+  const gcal = e => 'https://calendar.google.com/calendar/render?action=TEMPLATE'
+    + '&text=' + encodeURIComponent(e.title)
+    + '&dates=' + ymd(e.start) + '/' + ymd(nextDay(e.end || e.start))
+    + '&details=' + encodeURIComponent(`${e.scope} · ${e.theme} · ${e.organiser}\nFrom the Epinava Health Calendar 2027: ${location.href.split('#')[0]}`);
+  const fmt = (d, o) => new Date(d + 'T00:00').toLocaleDateString('en-IN', o);
+  const today = localIso(new Date());
+  let view = 'list';
 
-function createCalendar(month, year) {
-  const firstDay = new Date(year, month, 1);
-  const lastDay = new Date(year, month + 1, 0);
-  const startDate = firstDay.getDay(); // 0 = Sunday, 1 = Monday, etc.
-  const totalDays = lastDay.getDate();
-  
-  let calendarHTML = `
-    <div class="month-calendar">
-      <div class="month-header">${monthNames[month]} ${year}</div>
-      <div class="calendar-grid">
-        <div class="day-header">Sun</div>
-        <div class="day-header">Mon</div>
-        <div class="day-header">Tue</div>
-        <div class="day-header">Wed</div>
-        <div class="day-header">Thu</div>
-        <div class="day-header">Fri</div>
-        <div class="day-header">Sat</div>
-  `;
-  
-  // Empty cells for days before the first day of the month
-  for (let i = 0; i < startDate; i++) {
-    calendarHTML += '<div class="day-cell empty"></div>';
+  function filtered() {
+    const s = document.getElementById('hc-scope').value, t = document.getElementById('hc-theme').value, q = document.getElementById('hc-q').value.toLowerCase();
+    return evs.filter(e => (!s || e.scope === s) && (!t || e.theme === t) && (!q || (e.title + ' ' + e.theme + ' ' + e.organiser).toLowerCase().includes(q)));
   }
-  
-  // Days of the month
-  for (let day = 1; day <= totalDays; day++) {
-    const isHealthDay = healthEvents[month + 1] && healthEvents[month + 1][day];
-    const eventName = isHealthDay ? healthEvents[month + 1][day] : '';
-    
-    calendarHTML += `
-      <div class="day-cell ${isHealthDay ? 'health-day' : ''}">
-        <div class="day-number">${day}</div>
-        ${eventName ? `<div class="health-event">${eventName}</div>` : ''}
-      </div>
-    `;
+  function list(items) {
+    return '<div class="hc-list">' + items.map(e => `
+      <div class="hc-ev" id="${e.id}">
+        <div class="hc-date"><div class="m">${fmt(e.start, {month: 'short'})}</div><div class="n">${fmt(e.start, {day: 'numeric'})}</div><div class="w">${fmt(e.start, {weekday: 'short'})}</div></div>
+        <div><h5>${esc(e.title)}</h5>
+          <div class="hc-meta"><span class="hc-tag ${e.scope === 'India' ? 'i' : 'g'}">${e.scope}</span>${esc(e.theme)} · ${esc(e.organiser)}${e.end ? ` · until ${fmt(e.end, {day: 'numeric', month: 'short'})}` : ''}</div></div>
+        <a class="hc-btn hc-add" href="${gcal(e)}" target="_blank" rel="noopener">＋ Google Calendar</a>
+      </div>`).join('') + '</div>';
   }
-  
-  calendarHTML += '</div></div>';
-  return calendarHTML;
-}
-
-// Generate all months
-document.addEventListener('DOMContentLoaded', function() {
-  const container = document.querySelector('.months-container');
-  for (let month = 0; month < 12; month++) {
-    container.innerHTML += createCalendar(month, 2026);
+  function months(items) {
+    let html = '<div class="hc-months">';
+    for (let m = 0; m < 12; m++) {
+      const first = new Date(data.year, m, 1), days = new Date(data.year, m + 1, 0).getDate();
+      const mine = items.filter(e => { const s = new Date(e.start + 'T00:00'), en = new Date((e.end || e.start) + 'T00:00'); return s <= new Date(data.year, m, days) && en >= first; });
+      const on = {};
+      mine.forEach(e => { for (let d = new Date(e.start + 'T00:00'); d <= new Date((e.end || e.start) + 'T00:00'); d.setDate(d.getDate() + 1))
+        if (d.getMonth() === m) (on[d.getDate()] ||= []).push(e); });
+      html += `<div class="hc-month"><h4>${first.toLocaleDateString('en-IN', {month: 'long'})} ${data.year}</h4><div class="hc-grid">`
+        + ['S', 'M', 'T', 'W', 'T', 'F', 'S'].map(h => `<div class="h">${h}</div>`).join('')
+        + '<div></div>'.repeat(first.getDay());
+      for (let d = 1; d <= days; d++) {
+        const iso = `${data.year}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`, es = on[d] || [];
+        html += es.length ? `<a class="d ev ${es.some(e => e.scope === 'India') ? 'in' : ''} ${iso === today ? 'today' : ''}" href="#${es[0].id}" title="${esc(es.map(e => e.title).join('\n'))}" data-jump="${es[0].id}">${d}</a>`
+          : `<div class="d ${iso === today ? 'today' : ''}">${d}</div>`;
+      }
+      html += '</div><ul class="hc-mlist">' + mine.map(e => `<li><b>${fmt(e.start, {day: 'numeric'})}${e.end ? '–' + fmt(e.end, {day: 'numeric', month: 'short'}) : ''}</b>${esc(e.title)} · <a href="${gcal(e)}" target="_blank" rel="noopener">add</a></li>`).join('') + '</ul></div>';
+    }
+    return html + '</div>';
   }
-});
+  function render() {
+    const items = filtered();
+    document.getElementById('hc-count').textContent = `${items.length} of ${evs.length} days`;
+    document.getElementById('hc-view').innerHTML = items.length ? (view === 'list' ? list(items) : months(items)) : '<p>No days match.</p>';
+  }
+  document.querySelectorAll('.hc-tabs button').forEach(b => b.onclick = () => {
+    view = b.dataset.v; document.querySelectorAll('.hc-tabs button').forEach(x => x.classList.toggle('on', x === b)); render(); });
+  document.getElementById('hc-view').addEventListener('click', ev => {
+    const a = ev.target.closest('[data-jump]'); if (!a) return;
+    ev.preventDefault(); view = 'list'; document.querySelectorAll('.hc-tabs button').forEach(x => x.classList.toggle('on', x.dataset.v === 'list'));
+    render(); location.hash = a.dataset.jump; });
+  ['hc-scope', 'hc-theme', 'hc-q'].forEach(id => document.getElementById(id).addEventListener('input', render));
+  render();
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+})();
 </script>
 ```

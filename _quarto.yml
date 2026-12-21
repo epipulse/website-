@@ -7,66 +7,82 @@ project:
     - "!_admin/"
   resources:
     - data/news.json
+    - data/calendar-2027.json
+    - data/epinava-health-calendar-2027.ics
     - gjph/*.html
     - journal/*.html
 
 website:
-  title: "EpiPulse"
-  favicon: images/epipulse-logo.svg
+  title: "Epinava"
+  description: "Epinava is a not-for-profit public health organisation in India: evidence, equity and action for healthier communities."
+  site-url: "https://epipulse.github.io/website-"
+  favicon: images/epinava-mark.svg
+  open-graph: true
   page-navigation: true
+  back-to-top-navigation: true
+  search:
+    location: navbar
+    type: overlay
   navbar:
-    logo: images/epipulse-logo.svg
-    background: primary
+    logo: images/epinava-logo.svg
+    logo-alt: "Epinava: Evidence, Equity, Action"
+    title: false
+    background: light
+    collapse-below: lg
     left:
-      - href: index.qmd
-        text: Home
       - text: About
         menu:
           - href: about.qmd
-            text: About Us
+            text: About us
           - href: programs.qmd
-            text: Programs
+            text: Programmes
           - href: impact.qmd
             text: Impact
-      - text: Services
+          - href: transparency.qmd
+            text: Transparency
+      - text: What we do
         menu:
+          - href: services.qmd
+            text: All services
+          - text: "---"
           - href: health_data_analysis_service.qmd
-            text: Health Data Analysis & Research
+            text: Health data analysis and research
           - href: ncd_support_service.qmd
-            text: NCD Prevention & Management
+            text: NCD prevention and management
           - href: mcah_support_service.qmd
-            text: Maternal, Child & Adolescent Health
+            text: Maternal, child and adolescent health
           - href: environmental_health_service.qmd
-            text: Environmental & Occupational Health
+            text: Environmental and occupational health
           - href: education_capacity_service.qmd
-            text: Education & Capacity Building
+            text: Education and capacity building
+          - text: "---"
           - href: book_appointment.qmd
-            text: Book Appointment
-      - text: Resources
+            text: Book an appointment
+          - href: online_consultations.qmd
+            text: Online consultations
+      - text: Learn
         menu:
-          - href: caregrid.qmd
-            text: CareGrid App
-          - href: public_health_calendar.qmd
-            text: Health Calendar
           - href: community_medicine/index.qmd
-            text: Clinico-Social Case Taking
-          - href: public_health_news.qmd
-            text: Public Health News
+            text: Clinico-social case taking
           - href: public_health_data_analysis.qmd
-            text: Resource Hub
-          - href: ai_with_r.qmd
-            text: AI Workflow for Data Cleaning
-          - href: resources.qmd
-            text: Health Reference Materials
+            text: Data analysis resource hub
           - href: srma_tutorial.qmd
-            text: SRMA Tutorial
-          - href: railway_setup.qmd
-            text: Technical Documentation
+            text: Systematic review and meta-analysis
+          - href: ai_with_r.qmd
+            text: AI workflow for data cleaning
+          - href: resources.qmd
+            text: Health reference materials
+          - href: caregrid.qmd
+            text: CareGrid app
+      - text: News and calendar
+        menu:
+          - href: public_health_news.qmd
+            text: Public health news
+          - href: public_health_calendar.qmd
+            text: Health calendar 2027
       - href: jeaph/index.html
         text: Journal (JEAPH)
-      - href: public_health_news.qmd
-        text: News
-      - text: Community
+      - text: Get involved
         menu:
           - href: volunteer.qmd
             text: Volunteer
@@ -74,8 +90,9 @@ website:
             text: Community
           - href: contact.qmd
             text: Contact
-          - href: support_us.qmd
-            text: Support Us
+    right:
+      - href: support_us.qmd
+        text: Support us
   sidebar:
     - id: case-taking
       title: "Clinico-Social Case Taking"
@@ -89,18 +106,36 @@ website:
         - community_medicine/tuberculosis.qmd
         - community_medicine/geriatric.qmd
   page-footer:
-    left: "EpiPulse | Evidence to Action in Public Health"
-    right:
+    background: "#0b2f2a"
+    left: |
+      **Epinava** · Evidence · Equity · Action<br>
+      Not-for-profit public health organisation, India (registration in progress)
+    center:
       - href: transparency.qmd
         text: Transparency
-      - href: support_us.qmd
-        text: Support Us
+      - href: contact.qmd
+        text: Contact
+      - href: jeaph/index.html
+        text: JEAPH journal
+      - href: railway_setup.qmd
+        text: Technical documentation
+    right:
+      - icon: github
+        href: https://github.com/epipulse/website-
+        aria-label: Source on GitHub
 
 format:
   html:
     theme:
       - litera
       - publichealth.scss
+      - epinava.scss
     toc: true
     number-sections: false
     smooth-scroll: true
+    link-external-newwindow: true
+    grid:
+      body-width: 1000px
+      margin-width: 260px
+      sidebar-width: 270px
+      gutter-width: 2rem

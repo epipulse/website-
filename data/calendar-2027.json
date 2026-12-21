@@ -1,0 +1,709 @@
+{
+ "year": 2027,
+ "generated": "2026-12-21",
+ "note": "Dates set by a rule (for example 'second Thursday of March') are calculated. Check the organiser's announcement for theme and any change of date.",
+ "events": [
+  {
+   "id": "2027-01-12-national-youth-day",
+   "title": "National Youth Day",
+   "start": "2027-01-12",
+   "end": null,
+   "scope": "India",
+   "theme": "Youth and adolescent health",
+   "organiser": "Government of India"
+  },
+  {
+   "id": "2027-01-24-national-girl-child-day",
+   "title": "National Girl Child Day",
+   "start": "2027-01-24",
+   "end": null,
+   "scope": "India",
+   "theme": "Maternal and child health",
+   "organiser": "Ministry of Women and Child Development"
+  },
+  {
+   "id": "2027-01-30-anti-leprosy-day-sparsh-leprosy-awareness-campaign-begins",
+   "title": "Anti-Leprosy Day (Sparsh Leprosy Awareness Campaign begins)",
+   "start": "2027-01-30",
+   "end": null,
+   "scope": "India",
+   "theme": "Communicable diseases",
+   "organiser": "MoHFW, National Leprosy Eradication Programme"
+  },
+  {
+   "id": "2027-01-30-world-neglected-tropical-diseases-day",
+   "title": "World Neglected Tropical Diseases Day",
+   "start": "2027-01-30",
+   "end": null,
+   "scope": "Global",
+   "theme": "Communicable diseases",
+   "organiser": "WHO"
+  },
+  {
+   "id": "2027-01-31-world-leprosy-day",
+   "title": "World Leprosy Day",
+   "start": "2027-01-31",
+   "end": null,
+   "scope": "Global",
+   "theme": "Communicable diseases",
+   "organiser": "Observed on the last Sunday of January"
+  },
+  {
+   "id": "2027-02-04-world-cancer-day",
+   "title": "World Cancer Day",
+   "start": "2027-02-04",
+   "end": null,
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "Union for International Cancer Control"
+  },
+  {
+   "id": "2027-02-06-international-day-of-zero-tolerance-for-female-genital-mutil",
+   "title": "International Day of Zero Tolerance for Female Genital Mutilation",
+   "start": "2027-02-06",
+   "end": null,
+   "scope": "Global",
+   "theme": "Gender and health",
+   "organiser": "United Nations"
+  },
+  {
+   "id": "2027-02-08-international-epilepsy-day",
+   "title": "International Epilepsy Day",
+   "start": "2027-02-08",
+   "end": null,
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "Observed on the second Monday of February"
+  },
+  {
+   "id": "2027-02-10-national-deworming-day-round-1",
+   "title": "National Deworming Day (round 1)",
+   "start": "2027-02-10",
+   "end": null,
+   "scope": "India",
+   "theme": "Maternal and child health",
+   "organiser": "MoHFW"
+  },
+  {
+   "id": "2027-02-11-international-day-of-women-and-girls-in-science",
+   "title": "International Day of Women and Girls in Science",
+   "start": "2027-02-11",
+   "end": null,
+   "scope": "Global",
+   "theme": "Gender and health",
+   "organiser": "United Nations"
+  },
+  {
+   "id": "2027-02-28-rare-disease-day",
+   "title": "Rare Disease Day",
+   "start": "2027-02-28",
+   "end": null,
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "Observed on the last day of February"
+  },
+  {
+   "id": "2027-02-28-national-science-day",
+   "title": "National Science Day",
+   "start": "2027-02-28",
+   "end": null,
+   "scope": "India",
+   "theme": "Science and research",
+   "organiser": "Government of India"
+  },
+  {
+   "id": "2027-03-03-world-hearing-day",
+   "title": "World Hearing Day",
+   "start": "2027-03-03",
+   "end": null,
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "WHO"
+  },
+  {
+   "id": "2027-03-08-international-women-s-day",
+   "title": "International Women's Day",
+   "start": "2027-03-08",
+   "end": null,
+   "scope": "Global",
+   "theme": "Gender and health",
+   "organiser": "United Nations"
+  },
+  {
+   "id": "2027-03-11-world-kidney-day",
+   "title": "World Kidney Day",
+   "start": "2027-03-11",
+   "end": null,
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "Observed on the second Thursday of March"
+  },
+  {
+   "id": "2027-03-16-national-vaccination-day",
+   "title": "National Vaccination Day",
+   "start": "2027-03-16",
+   "end": null,
+   "scope": "India",
+   "theme": "Immunisation",
+   "organiser": "MoHFW"
+  },
+  {
+   "id": "2027-03-20-world-oral-health-day",
+   "title": "World Oral Health Day",
+   "start": "2027-03-20",
+   "end": null,
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "FDI World Dental Federation"
+  },
+  {
+   "id": "2027-03-21-world-down-syndrome-day",
+   "title": "World Down Syndrome Day",
+   "start": "2027-03-21",
+   "end": null,
+   "scope": "Global",
+   "theme": "Disability and inclusion",
+   "organiser": "United Nations"
+  },
+  {
+   "id": "2027-03-22-world-water-day",
+   "title": "World Water Day",
+   "start": "2027-03-22",
+   "end": null,
+   "scope": "Global",
+   "theme": "Environmental health",
+   "organiser": "United Nations"
+  },
+  {
+   "id": "2027-03-24-world-tuberculosis-day",
+   "title": "World Tuberculosis Day",
+   "start": "2027-03-24",
+   "end": null,
+   "scope": "Global",
+   "theme": "Communicable diseases",
+   "organiser": "WHO"
+  },
+  {
+   "id": "2027-04-02-world-autism-awareness-day",
+   "title": "World Autism Awareness Day",
+   "start": "2027-04-02",
+   "end": null,
+   "scope": "Global",
+   "theme": "Disability and inclusion",
+   "organiser": "United Nations"
+  },
+  {
+   "id": "2027-04-07-world-health-day",
+   "title": "World Health Day",
+   "start": "2027-04-07",
+   "end": null,
+   "scope": "Global",
+   "theme": "Health systems",
+   "organiser": "WHO"
+  },
+  {
+   "id": "2027-04-11-national-safe-motherhood-day",
+   "title": "National Safe Motherhood Day",
+   "start": "2027-04-11",
+   "end": null,
+   "scope": "India",
+   "theme": "Maternal and child health",
+   "organiser": "White Ribbon Alliance India"
+  },
+  {
+   "id": "2027-04-14-world-chagas-disease-day",
+   "title": "World Chagas Disease Day",
+   "start": "2027-04-14",
+   "end": null,
+   "scope": "Global",
+   "theme": "Communicable diseases",
+   "organiser": "WHO"
+  },
+  {
+   "id": "2027-04-17-world-haemophilia-day",
+   "title": "World Haemophilia Day",
+   "start": "2027-04-17",
+   "end": null,
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "World Federation of Hemophilia"
+  },
+  {
+   "id": "2027-04-24-world-immunization-week",
+   "title": "World Immunization Week",
+   "start": "2027-04-24",
+   "end": "2027-04-30",
+   "scope": "Global",
+   "theme": "Immunisation",
+   "organiser": "WHO"
+  },
+  {
+   "id": "2027-04-25-world-malaria-day",
+   "title": "World Malaria Day",
+   "start": "2027-04-25",
+   "end": null,
+   "scope": "Global",
+   "theme": "Communicable diseases",
+   "organiser": "WHO"
+  },
+  {
+   "id": "2027-05-04-world-asthma-day",
+   "title": "World Asthma Day",
+   "start": "2027-05-04",
+   "end": null,
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "Observed on the first Tuesday of May (GINA)"
+  },
+  {
+   "id": "2027-05-05-world-hand-hygiene-day",
+   "title": "World Hand Hygiene Day",
+   "start": "2027-05-05",
+   "end": null,
+   "scope": "Global",
+   "theme": "Infection prevention",
+   "organiser": "WHO"
+  },
+  {
+   "id": "2027-05-08-world-thalassaemia-day",
+   "title": "World Thalassaemia Day",
+   "start": "2027-05-08",
+   "end": null,
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "Thalassaemia International Federation"
+  },
+  {
+   "id": "2027-05-12-international-nurses-day",
+   "title": "International Nurses Day",
+   "start": "2027-05-12",
+   "end": null,
+   "scope": "Global",
+   "theme": "Health workforce",
+   "organiser": "International Council of Nurses"
+  },
+  {
+   "id": "2027-05-16-national-dengue-day",
+   "title": "National Dengue Day",
+   "start": "2027-05-16",
+   "end": null,
+   "scope": "India",
+   "theme": "Communicable diseases",
+   "organiser": "MoHFW, NCVBDC"
+  },
+  {
+   "id": "2027-05-17-world-hypertension-day",
+   "title": "World Hypertension Day",
+   "start": "2027-05-17",
+   "end": null,
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "World Hypertension League"
+  },
+  {
+   "id": "2027-05-28-menstrual-hygiene-day",
+   "title": "Menstrual Hygiene Day",
+   "start": "2027-05-28",
+   "end": null,
+   "scope": "Global",
+   "theme": "Gender and health",
+   "organiser": "Menstrual Hygiene Day initiative"
+  },
+  {
+   "id": "2027-05-31-world-no-tobacco-day",
+   "title": "World No Tobacco Day",
+   "start": "2027-05-31",
+   "end": null,
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "WHO"
+  },
+  {
+   "id": "2027-06-05-world-environment-day",
+   "title": "World Environment Day",
+   "start": "2027-06-05",
+   "end": null,
+   "scope": "Global",
+   "theme": "Environmental health",
+   "organiser": "UN Environment Programme"
+  },
+  {
+   "id": "2027-06-07-world-food-safety-day",
+   "title": "World Food Safety Day",
+   "start": "2027-06-07",
+   "end": null,
+   "scope": "Global",
+   "theme": "Nutrition and food safety",
+   "organiser": "WHO and FAO"
+  },
+  {
+   "id": "2027-06-14-world-blood-donor-day",
+   "title": "World Blood Donor Day",
+   "start": "2027-06-14",
+   "end": null,
+   "scope": "Global",
+   "theme": "Health systems",
+   "organiser": "WHO"
+  },
+  {
+   "id": "2027-06-15-world-elder-abuse-awareness-day",
+   "title": "World Elder Abuse Awareness Day",
+   "start": "2027-06-15",
+   "end": null,
+   "scope": "Global",
+   "theme": "Healthy ageing",
+   "organiser": "United Nations"
+  },
+  {
+   "id": "2027-06-19-world-sickle-cell-day",
+   "title": "World Sickle Cell Day",
+   "start": "2027-06-19",
+   "end": null,
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "United Nations"
+  },
+  {
+   "id": "2027-06-21-international-day-of-yoga",
+   "title": "International Day of Yoga",
+   "start": "2027-06-21",
+   "end": null,
+   "scope": "Global",
+   "theme": "Healthy lifestyles",
+   "organiser": "United Nations"
+  },
+  {
+   "id": "2027-06-26-international-day-against-drug-abuse-and-illicit-trafficking",
+   "title": "International Day against Drug Abuse and Illicit Trafficking",
+   "start": "2027-06-26",
+   "end": null,
+   "scope": "Global",
+   "theme": "Mental health and substance use",
+   "organiser": "UNODC"
+  },
+  {
+   "id": "2027-07-01-national-doctors-day",
+   "title": "National Doctors' Day",
+   "start": "2027-07-01",
+   "end": null,
+   "scope": "India",
+   "theme": "Health workforce",
+   "organiser": "India"
+  },
+  {
+   "id": "2027-07-06-world-zoonoses-day",
+   "title": "World Zoonoses Day",
+   "start": "2027-07-06",
+   "end": null,
+   "scope": "Global",
+   "theme": "One Health",
+   "organiser": "Observed globally"
+  },
+  {
+   "id": "2027-07-11-world-population-day",
+   "title": "World Population Day",
+   "start": "2027-07-11",
+   "end": null,
+   "scope": "Global",
+   "theme": "Population and family planning",
+   "organiser": "UNFPA"
+  },
+  {
+   "id": "2027-07-25-world-drowning-prevention-day",
+   "title": "World Drowning Prevention Day",
+   "start": "2027-07-25",
+   "end": null,
+   "scope": "Global",
+   "theme": "Injury prevention",
+   "organiser": "WHO"
+  },
+  {
+   "id": "2027-07-28-world-hepatitis-day",
+   "title": "World Hepatitis Day",
+   "start": "2027-07-28",
+   "end": null,
+   "scope": "Global",
+   "theme": "Communicable diseases",
+   "organiser": "WHO"
+  },
+  {
+   "id": "2027-07-29-ors-day",
+   "title": "ORS Day",
+   "start": "2027-07-29",
+   "end": null,
+   "scope": "India",
+   "theme": "Maternal and child health",
+   "organiser": "India"
+  },
+  {
+   "id": "2027-08-01-world-breastfeeding-week",
+   "title": "World Breastfeeding Week",
+   "start": "2027-08-01",
+   "end": "2027-08-07",
+   "scope": "Global",
+   "theme": "Maternal and child health",
+   "organiser": "WABA, WHO and UNICEF"
+  },
+  {
+   "id": "2027-08-10-national-deworming-day-round-2",
+   "title": "National Deworming Day (round 2)",
+   "start": "2027-08-10",
+   "end": null,
+   "scope": "India",
+   "theme": "Maternal and child health",
+   "organiser": "MoHFW"
+  },
+  {
+   "id": "2027-08-25-national-eye-donation-fortnight",
+   "title": "National Eye Donation Fortnight",
+   "start": "2027-08-25",
+   "end": "2027-09-08",
+   "scope": "India",
+   "theme": "Non-communicable diseases",
+   "organiser": "MoHFW, NPCBVI"
+  },
+  {
+   "id": "2027-08-29-national-sports-day",
+   "title": "National Sports Day",
+   "start": "2027-08-29",
+   "end": null,
+   "scope": "India",
+   "theme": "Healthy lifestyles",
+   "organiser": "Government of India"
+  },
+  {
+   "id": "2027-09-01-rashtriya-poshan-maah-national-nutrition-month",
+   "title": "Rashtriya Poshan Maah (National Nutrition Month)",
+   "start": "2027-09-01",
+   "end": "2027-09-30",
+   "scope": "India",
+   "theme": "Nutrition and food safety",
+   "organiser": "Ministry of Women and Child Development"
+  },
+  {
+   "id": "2027-09-01-national-nutrition-week",
+   "title": "National Nutrition Week",
+   "start": "2027-09-01",
+   "end": "2027-09-07",
+   "scope": "India",
+   "theme": "Nutrition and food safety",
+   "organiser": "India"
+  },
+  {
+   "id": "2027-09-10-world-suicide-prevention-day",
+   "title": "World Suicide Prevention Day",
+   "start": "2027-09-10",
+   "end": null,
+   "scope": "Global",
+   "theme": "Mental health and substance use",
+   "organiser": "IASP and WHO"
+  },
+  {
+   "id": "2027-09-11-world-first-aid-day",
+   "title": "World First Aid Day",
+   "start": "2027-09-11",
+   "end": null,
+   "scope": "Global",
+   "theme": "Injury prevention",
+   "organiser": "Observed on the second Saturday of September (IFRC)"
+  },
+  {
+   "id": "2027-09-17-world-patient-safety-day",
+   "title": "World Patient Safety Day",
+   "start": "2027-09-17",
+   "end": null,
+   "scope": "Global",
+   "theme": "Health systems",
+   "organiser": "WHO"
+  },
+  {
+   "id": "2027-09-21-world-alzheimer-s-day",
+   "title": "World Alzheimer's Day",
+   "start": "2027-09-21",
+   "end": null,
+   "scope": "Global",
+   "theme": "Healthy ageing",
+   "organiser": "Alzheimer's Disease International"
+  },
+  {
+   "id": "2027-09-26-world-contraception-day",
+   "title": "World Contraception Day",
+   "start": "2027-09-26",
+   "end": null,
+   "scope": "Global",
+   "theme": "Population and family planning",
+   "organiser": "Observed globally"
+  },
+  {
+   "id": "2027-09-28-world-rabies-day",
+   "title": "World Rabies Day",
+   "start": "2027-09-28",
+   "end": null,
+   "scope": "Global",
+   "theme": "One Health",
+   "organiser": "Global Alliance for Rabies Control"
+  },
+  {
+   "id": "2027-09-29-world-heart-day",
+   "title": "World Heart Day",
+   "start": "2027-09-29",
+   "end": null,
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "World Heart Federation"
+  },
+  {
+   "id": "2027-10-01-international-day-of-older-persons",
+   "title": "International Day of Older Persons",
+   "start": "2027-10-01",
+   "end": null,
+   "scope": "Global",
+   "theme": "Healthy ageing",
+   "organiser": "United Nations"
+  },
+  {
+   "id": "2027-10-10-world-mental-health-day",
+   "title": "World Mental Health Day",
+   "start": "2027-10-10",
+   "end": null,
+   "scope": "Global",
+   "theme": "Mental health and substance use",
+   "organiser": "World Federation for Mental Health"
+  },
+  {
+   "id": "2027-10-14-world-sight-day",
+   "title": "World Sight Day",
+   "start": "2027-10-14",
+   "end": null,
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "Observed on the second Thursday of October (IAPB)"
+  },
+  {
+   "id": "2027-10-15-global-handwashing-day",
+   "title": "Global Handwashing Day",
+   "start": "2027-10-15",
+   "end": null,
+   "scope": "Global",
+   "theme": "Infection prevention",
+   "organiser": "Global Handwashing Partnership"
+  },
+  {
+   "id": "2027-10-16-world-food-day",
+   "title": "World Food Day",
+   "start": "2027-10-16",
+   "end": null,
+   "scope": "Global",
+   "theme": "Nutrition and food safety",
+   "organiser": "FAO"
+  },
+  {
+   "id": "2027-10-21-global-iodine-deficiency-disorders-prevention-day",
+   "title": "Global Iodine Deficiency Disorders Prevention Day",
+   "start": "2027-10-21",
+   "end": null,
+   "scope": "Global",
+   "theme": "Nutrition and food safety",
+   "organiser": "Observed globally"
+  },
+  {
+   "id": "2027-10-24-world-polio-day",
+   "title": "World Polio Day",
+   "start": "2027-10-24",
+   "end": null,
+   "scope": "Global",
+   "theme": "Immunisation",
+   "organiser": "Rotary International"
+  },
+  {
+   "id": "2027-10-29-world-stroke-day",
+   "title": "World Stroke Day",
+   "start": "2027-10-29",
+   "end": null,
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "World Stroke Organization"
+  },
+  {
+   "id": "2027-11-12-world-pneumonia-day",
+   "title": "World Pneumonia Day",
+   "start": "2027-11-12",
+   "end": null,
+   "scope": "Global",
+   "theme": "Communicable diseases",
+   "organiser": "Stop Pneumonia"
+  },
+  {
+   "id": "2027-11-14-world-diabetes-day",
+   "title": "World Diabetes Day",
+   "start": "2027-11-14",
+   "end": null,
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "International Diabetes Federation and WHO"
+  },
+  {
+   "id": "2027-11-15-national-newborn-week",
+   "title": "National Newborn Week",
+   "start": "2027-11-15",
+   "end": "2027-11-21",
+   "scope": "India",
+   "theme": "Maternal and child health",
+   "organiser": "MoHFW"
+  },
+  {
+   "id": "2027-11-17-world-copd-day",
+   "title": "World COPD Day",
+   "start": "2027-11-17",
+   "end": null,
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "Observed on the third Wednesday of November (GOLD)"
+  },
+  {
+   "id": "2027-11-18-world-amr-awareness-week",
+   "title": "World AMR Awareness Week",
+   "start": "2027-11-18",
+   "end": "2027-11-24",
+   "scope": "Global",
+   "theme": "Infection prevention",
+   "organiser": "WHO, FAO, UNEP and WOAH"
+  },
+  {
+   "id": "2027-11-19-world-toilet-day",
+   "title": "World Toilet Day",
+   "start": "2027-11-19",
+   "end": null,
+   "scope": "Global",
+   "theme": "Environmental health",
+   "organiser": "United Nations"
+  },
+  {
+   "id": "2027-12-01-world-aids-day",
+   "title": "World AIDS Day",
+   "start": "2027-12-01",
+   "end": null,
+   "scope": "Global",
+   "theme": "Communicable diseases",
+   "organiser": "UNAIDS"
+  },
+  {
+   "id": "2027-12-03-international-day-of-persons-with-disabilities",
+   "title": "International Day of Persons with Disabilities",
+   "start": "2027-12-03",
+   "end": null,
+   "scope": "Global",
+   "theme": "Disability and inclusion",
+   "organiser": "United Nations"
+  },
+  {
+   "id": "2027-12-12-universal-health-coverage-day",
+   "title": "Universal Health Coverage Day",
+   "start": "2027-12-12",
+   "end": null,
+   "scope": "Global",
+   "theme": "Health systems",
+   "organiser": "United Nations"
+  }
+ ]
+}

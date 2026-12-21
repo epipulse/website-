@@ -120,7 +120,7 @@ Documentation for technical setup, deployment, and systems integration.
 
 Looking for specific resources or need customized training materials?
 
-**Contact us:** research@epipulse.org or visit [Contact Page](contact.qmd)
+**Contact us:** {{< var contact.email >}} or visit [Contact Page](contact.qmd)
 
 ---
 
@@ -143,6 +143,6 @@ Looking for specific resources or need customized training materials?
 
 ## Contribute Resources
 
-Help us expand our resource library! If you have health education materials you'd like to share, please contact us at resources@epipulse.org.
+Help us expand our resource library! If you have health education materials you'd like to share, please contact us at {{< var contact.email >}}.
 
 *All resources are reviewed for accuracy and relevance. For medical advice, please consult healthcare professionals.*

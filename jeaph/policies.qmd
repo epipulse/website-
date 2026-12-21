@@ -12,7 +12,7 @@ toc: true
 | | |
 |---|---|
 | **Title** | Journal of Evidence and Action in Public Health (JEAPH) |
-| **Publisher** | EpiPulse |
+| **Publisher** | Epinava |
 | **Format** | Online only |
 | **Frequency** | Continuous publication; articles are grouped into quarterly issues (March, June, September, December) |
 | **Language** | English |
@@ -20,7 +20,7 @@ toc: true
 | **Licence** | Creative Commons Attribution 4.0 (CC BY 4.0) |
 | **Fees** | None: no submission fee and no article processing charge |
 | **ISSN** | Application in progress |
-| **Contact** | research@epipulse.org |
+| **Contact** | {{< var contact.email >}} |
 
 ## Aims and scope
 
@@ -65,7 +65,7 @@ Authors include a data availability statement. We encourage sharing de-identifie
 - Errors are fixed with a published **correction** linked to the original article.
 - Articles with serious errors or misconduct are **retracted** following COPE guidance. The retraction notice is published, and the article stays online clearly marked as retracted.
 - Authors may **appeal** a decision once, in writing to the Editor-in-Chief, explaining why the decision should be changed. Appeals are reviewed by an editor who did not handle the original manuscript.
-- **Complaints** about the journal's processes go to research@epipulse.org and are acknowledged within 7 days.
+- **Complaints** about the journal's processes go to {{< var contact.email >}} and are acknowledged within 7 days.
 
 ## Archiving and identifiers
 
@@ -73,6 +73,6 @@ Each article gets a DOI. Final versions are deposited in [Zenodo](https://zenodo
 
 ## Advertising and funding
 
-JEAPH does not carry advertising. The journal is run by EpiPulse with volunteer editors and reviewers. Sponsors and funders have no influence on editorial decisions.
+JEAPH does not carry advertising. The journal is run by Epinava with volunteer editors and reviewers. Sponsors and funders have no influence on editorial decisions.
 
 *Last updated: December 2026.*

@@ -232,7 +232,7 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="the-process">The process</h2>
 <ol class="gj-flow">
   <li><b>Prepare</b>: your manuscript (Vancouver references, ICMJE authorship, ethics approval where needed) and the Action Map below.</li>
-  <li><b>Submit</b>: download the Action Map and email it with your manuscript to <b>research@epipulse.org</b>. Online submission through the journal system will replace this step once it is live.</li>
+  <li><b>Submit</b>: download the Action Map and email it with your manuscript to <b class="gj-email"></b>. Online submission through the journal system will replace this step once it is live.</li>
   <li><b>Editorial check</b>: scope, ethics, plagiarism screening, and an <b>Action Map check</b>: is the problem clear, is the step on the path right, and is the action or implementation claim supported?</li>
   <li><b>Peer review</b>: double-blind review by at least two reviewers, including someone from practice or programme implementation where possible.</li>
   <li><b>Revision and decision.</b></li>
@@ -341,7 +341,7 @@ GJ.load().then(data => {
     const body = [`Title: ${m.title}`, `Authors: ${m.authors.join(', ')}`, `Type: ${m.article_type}`,
       `Step: ${s.n}. ${s.label}`, `Problem: ${m.problem}`, `Contribution: ${m.contribution}`, `Action: ${m.action}`,
       `MeSH: ${m.mesh.join('; ')}`, '', 'Manuscript and Action Map file attached.'].join('\n').slice(0, 1800);
-    $('gj-mail').href = `mailto:research@epipulse.org?subject=${encodeURIComponent('JEAPH submission: ' + (m.title || 'untitled'))}&body=${encodeURIComponent(body)}`;
+    $('gj-mail').href = !GJ.EMAIL ? '#' : `mailto:${GJ.EMAIL}?subject=${encodeURIComponent('JEAPH submission: ' + (m.title || 'untitled'))}&body=${encodeURIComponent(body)}`;
   }
 
   function drawTags() {

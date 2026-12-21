@@ -1,11 +1,11 @@
 ---
 title: "Railway Deployment Guide"
-description: "Step-by-step guide to deploy EpiPulse's appointment booking system on Railway. Free hosting for your appointment platform."
+description: "Step-by-step guide to deploy Epinava's appointment booking system on Railway. Free hosting for your appointment platform."
 ---
 
 # Railway Deployment Guide
 
-This guide walks you through deploying EpiPulse's custom appointment booking system on Railway - a free, easy-to-use cloud hosting platform perfect for NGOs.
+This guide walks you through deploying Epinava's custom appointment booking system on Railway - a free, easy-to-use cloud hosting platform perfect for NGOs.
 
 ## What is Railway?
 
@@ -73,7 +73,7 @@ This guide walks you through deploying EpiPulse's custom appointment booking sys
    - Click "+" in top right
    - Select "New repository"
    - Name: `epipulse-appointments`
-   - Description: "EpiPulse Online Appointment Booking System"
+   - Description: "Epinava Online Appointment Booking System"
    - Select "Public"
    - Check "Add README"
    - Click "Create repository"
@@ -140,7 +140,7 @@ node_modules/
 
 ```bash
 git add .
-git commit -m "Initial EpiPulse appointment booking system"
+git commit -m "Initial Epinava appointment booking system"
 git push origin main
 ```
 
@@ -271,7 +271,7 @@ INSERT INTO services (name, description, duration_minutes, fee) VALUES
 
 ```bash
 git add .
-git commit -m "Customize for EpiPulse"
+git commit -m "Customize for Epinava"
 git push origin main
 ```
 
@@ -305,7 +305,7 @@ Replace `your-railway-app` with your actual Railway app URL (found in Railway da
 
 2. **Example**
    - Instead of: `epipulse-123456.railway.app`
-   - Use: `appointments.epipulse.org`
+   - Use: `appointments.<your-domain>`
 
 ---
 
@@ -465,7 +465,7 @@ Includes:
 - SSL certificate
 - Automatic backups
 
-For EpiPulse:
+For Epinava:
 - ~50-100 appointments/month
 - 1GB database space used
 - Cost: **COMPLETELY FREE**
@@ -530,7 +530,7 @@ If you exceed free tier:
 5. **Go Live** → Add to your website
 
 **Need Help?**
-- Email: tech-support@epipulse.org
+- Email: {{< var contact.email >}}
 - Consult: [Railway Documentation](https://docs.railway.app)
 - GitHub: [Railway GitHub](https://github.com/railwayapp/railway)
 

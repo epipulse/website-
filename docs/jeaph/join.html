@@ -350,7 +350,7 @@ ul.task-list li input[type="checkbox"] {
     <button type="submit" class="gj-btn">Send application</button>
     <button type="button" class="gj-btn ghost" id="j-copy">Copy as text</button>
   </p>
-  <div class="jn-ok" id="j-ok">Your email app should now open with the application ready to send to <b>research@epipulse.org</b>. If it does not, use <b>Copy as text</b> and paste it into an email. We reply to every application within 14 days.</div>
+  <div class="jn-ok" id="j-ok">Your email app should now open with the application ready to send to <b class="gj-email"></b>. If it does not, use <b>Copy as text</b> and paste it into an email. We reply to every application within 14 days.</div>
 </form>
 
 <script>
@@ -420,7 +420,8 @@ ul.task-list li input[type="checkbox"] {
   $('jn-form').addEventListener('submit', e => {
     e.preventDefault(); if (!validate()) return;
     const subject = `JEAPH ${mode === 'editor' ? 'editorial board' : 'reviewer'} application: ${$('j-name').value.trim()}`;
-    location.href = `mailto:research@epipulse.org?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text())}`;
+    if (!GJ.EMAIL) { alert('The journal email address is not set up yet. Use Copy as text and keep it until the address is published.'); return; }
+    location.href = `mailto:${GJ.EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text())}`;
     $('j-ok').style.display = 'block';
   });
   $('j-copy').onclick = async () => {
@@ -430,7 +431,7 @@ ul.task-list li input[type="checkbox"] {
   };
 })();
 </script>
-<p>Questions? Write to research@epipulse.org. Applications are kept confidential and are used only to manage the reviewer pool and the editorial board.</p>
+<p>Questions? Write to the Epinava team (email address coming soon). Applications are kept confidential and are used only to manage the reviewer pool and the editorial board.</p>
 
 
 

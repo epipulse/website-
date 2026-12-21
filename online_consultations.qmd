@@ -16,7 +16,7 @@ For booking online consultations, please visit our appointments page.
 
 **Having trouble joining your consultation?**
 
-- **Email**: appointments@epipulse.org
+- **Email**: {{< var contact.email >}}
 - **Contact**: [Reach Out](contact.qmd)
 
 ---
@@ -162,7 +162,7 @@ Before your appointment, test your connection:
 ### Contact Support
 
 If issues persist:
-- **Email**: support@epipulse.org
+- **Email**: {{< var contact.email >}}
 - **Phone**: [Your phone number]
 - **WhatsApp**: [Your WhatsApp number]
 - **Hours**: 9 AM - 6 PM, Monday to Saturday
@@ -253,7 +253,7 @@ If issues persist:
 
 ### How to Cancel/Reschedule
 
-1. **Email**: appointments@epipulse.org
+1. **Email**: {{< var contact.email >}}
 2. **Phone**: [Your phone number] 
 3. **WhatsApp**: [Your WhatsApp number]
 4. Mention your appointment ID
@@ -286,7 +286,7 @@ If issues persist:
 
 5. **Share Feedback**
    - Help us improve the service
-   - Email feedback to: feedback@epipulse.org
+   - Email feedback to: {{< var contact.email >}}
    - Your input is valuable!
 
 ---
@@ -327,7 +327,7 @@ A: Doctor will attempt to reconnect. If unable, a callback will be arranged.
 
 ## Need Help?
 
-- **Email**: support@epipulse.org
+- **Email**: {{< var contact.email >}}
 - **Phone**: [Your phone number]
 - **WhatsApp**: [Your WhatsApp number]
 - **Hours**: 9 AM - 6 PM, Monday to Saturday

@@ -31,7 +31,7 @@ JEAPH covers the whole of public health: epidemiology, communicable and noncommu
 | **Full title** | Journal of Evidence and Action in Public Health |
 | **Abbreviation** | JEAPH |
 | **Tagline** | Path to Action |
-| **Publisher** | EpiPulse (Section 8 not-for-profit organisation, India) |
+| **Publisher** | Epinava (Section 8 not-for-profit organisation, India) |
 | **Online ISSN** | Applied for |
 | **Frequency** | Continuous publication, collected into quarterly issues |
 | **Peer review** | Double-blind, at least two reviewers |
@@ -39,7 +39,7 @@ JEAPH covers the whole of public health: epidemiology, communicable and noncommu
 | **Fees** | None for authors or readers |
 | **Language** | English |
 | **Reference style** | Vancouver |
-| **Contact** | research@epipulse.org |
+| **Contact** | {{< var contact.email >}} |
 
 ## Indexing and archiving
 
@@ -57,7 +57,7 @@ JEAPH follows the guidance of the [Committee on Publication Ethics (COPE)](https
 
 ## Publisher
 
-JEAPH is published by **EpiPulse**, a not-for-profit public health organisation in India that works on health data, non-communicable diseases, maternal and child health, environmental and occupational health, and public health education. The publisher supports the journal but does not take part in editorial decisions.
+JEAPH is published by **Epinava**, a not-for-profit public health organisation in India that works on health data, non-communicable diseases, maternal and child health, environmental and occupational health, and public health education. The publisher supports the journal but does not take part in editorial decisions.
 
 ```{=html}
 <p><a class="gj-btn" href="../index.html">Visit the publisher's website →</a></p>
@@ -65,6 +65,6 @@ JEAPH is published by **EpiPulse**, a not-for-profit public health organisation 
 
 ## Contact
 
-- **Editorial office**: research@epipulse.org
+- **Editorial office**: {{< var contact.email >}}
 - **Submissions**: see [instructions for authors](for-authors.qmd)
 - **Join as reviewer or editor**: [apply here](join.qmd)

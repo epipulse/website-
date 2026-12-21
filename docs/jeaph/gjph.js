@@ -5,6 +5,10 @@ window.GJ = (function () {
     test: '#0e7490', implement: '#0f766e', policy: '#14532d'
   };
   let cache = null;
+  // Journal contact email: set it here once the organisation's mailbox exists ('' = not yet).
+  const EMAIL = '';
+  document.addEventListener('DOMContentLoaded', () => document.querySelectorAll('.gj-email').forEach(n => {
+    n.textContent = EMAIL || 'the editorial office (email address coming soon)'; }));
   // Folder that holds gjph.js (the journal root), so pages in sub-folders find data and links.
   const base = (document.currentScript && document.currentScript.src || '').replace(/gjph\.js(\?.*)?$/, '');
   const articleUrl = a => base + (a.url || `articles/${a.id}.html`);
@@ -105,5 +109,5 @@ window.GJ = (function () {
     return wrap;
   }
 
-  return {base, articleUrl, STAGE_COLOR, load, el, chip, badges, card, pathway, mindMap, fmtDate, stageOf, threadOf};
+  return {EMAIL, base, articleUrl, STAGE_COLOR, load, el, chip, badges, card, pathway, mindMap, fmtDate, stageOf, threadOf};
 })();

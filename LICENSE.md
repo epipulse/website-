@@ -13,7 +13,7 @@ This work is licensed under the [Creative Commons Attribution 4.0 International 
 ---
 
 ## ⚖️ Under the following terms:
-- **Attribution** — You must give appropriate credit to **Epipulse NGO**, provide a link to the license, and indicate if changes were made.  
+- **Attribution** — You must give appropriate credit to **Epinava NGO**, provide a link to the license, and indicate if changes were made.  
 
 ---
 

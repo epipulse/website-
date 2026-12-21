@@ -1,211 +1,183 @@
 ---
-title: "EpiPulse"
-page-layout: full
-execute:
-  eval: false
-format:
-  html:
-    toc: false
-editor: visual
+title: "Epinava"
+pagetitle: "Epinava: Evidence, Equity, Action in Public Health"
+description: "Epinava is a not-for-profit public health organisation in India that turns evidence into action: research, programmes, education and the JEAPH journal."
+page-layout: custom
+toc: false
 ---
 
-::: {.pixel-hero}
-::: {.pixel-hero-copy}
-<div class="hero-brand-lockup">
-  <img src="images/epipulse-logo.svg" alt="EpiPulse logo" class="hero-logo">
-  <span class="hero-kicker">Section 8 Public Health Organization</span>
-</div>
-
-# Public health, made more human.
-
-EpiPulse connects evidence, community action, and implementation support so health programs can move from ideas to real-world outcomes with more clarity, trust, and speed.
-
-<div class="hero-cta-row">
-  <a class="btn btn-dark btn-lg" href="about.qmd">Explore Our Mission</a>
-  <a class="btn btn-outline-dark btn-lg" href="programs.qmd">View Programs</a>
-  <a class="btn btn-outline-dark btn-lg" href="contact.qmd#volunteer">Join as a Volunteer</a>
-</div>
-
-<div class="hero-trust-row">
-  <div class="trust-pill"><strong>8</strong> internal divisions</div>
-  <div class="trust-pill"><strong>Research</strong> to implementation</div>
-  <div class="trust-pill"><strong>Ethics</strong> and transparency first</div>
-</div>
-:::
-
-::: {.pixel-hero-visual}
 ```{=html}
-<div class="device-stage">
-  <div class="device-shell">
-    <div class="device-screen">
-      <div class="screen-orb orb-one"></div>
-      <div class="screen-orb orb-two"></div>
-      <div class="screen-orb orb-three"></div>
-      <div class="screen-copy">
-        <span>Field-ready public health support</span>
-        <strong>Evidence. Equity. Action.</strong>
+<style>
+#title-block-header, .quarto-title-block { display: none !important; }
+.ep-wrap { max-width: 1320px; margin: 0 auto; padding: 0 2rem; }
+.ep-hero { position: relative; overflow: hidden; background: radial-gradient(900px 420px at 85% 0%, rgba(242,182,50,.20), transparent 60%), radial-gradient(700px 500px at 0% 100%, rgba(127,209,185,.22), transparent 60%), linear-gradient(120deg,#0b2f2a,#0e4c45 55%,#14532d); color: #fff; padding: 4.5rem 0 4rem; }
+.ep-hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3rem; align-items: center; }
+.ep-kicker { font: 700 .8rem/1 Inter, sans-serif; letter-spacing: .22em; color: #F2B632; text-transform: uppercase; }
+.ep-hero h1 { color: #fff; font-size: clamp(2.3rem, 4.4vw, 3.8rem); line-height: 1.06; margin: 1rem 0 1.2rem; }
+.ep-hero .lead { color: #d7ebe4; font-size: 1.2rem; max-width: 40rem; }
+.ep-cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.8rem; }
+.ep-cta a { text-decoration: none; font-weight: 700; border-radius: .65rem; padding: .8rem 1.35rem; transition: transform .15s, box-shadow .15s; }
+.ep-cta a:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0,0,0,.25); }
+.ep-cta .p { background: #F2B632; color: #0b2f2a; } .ep-cta .s { background: #fff; color: #0b2f2a; } .ep-cta .g { border: 1.5px solid rgba(255,255,255,.6); color: #fff; }
+.ep-panel { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); border-radius: 1.2rem; padding: 1.6rem; backdrop-filter: blur(6px); }
+.ep-panel img { width: 100%; max-width: 360px; display: block; margin-bottom: 1rem; }
+.ep-mvo { display: grid; gap: .7rem; }
+.ep-mvo div { background: rgba(255,255,255,.08); border-radius: .8rem; padding: .8rem 1rem; }
+.ep-mvo span { display: block; font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: #F2B632; font-weight: 700; }
+.ep-mvo b { color: #fff; font-weight: 600; }
+.ep-strip { background: #fff; border-bottom: 1px solid #e3ebe8; }
+.ep-strip .ep-wrap { display: grid; grid-template-columns: repeat(4, 1fr); }
+.ep-strip div div { padding: 1.2rem 1.2rem 1.2rem 0; }
+.ep-strip b { display: block; font: 700 1.1rem "Source Serif 4", Georgia, serif; color: #0b2f2a; }
+.ep-strip span { font-size: .85rem; color: #5f6f69; }
+.ep-sec { padding: 3.5rem 0; } .ep-sec.alt { background: #f3f7f5; }
+.ep-sec h2 { margin-top: 0; font-size: 2rem; }
+.ep-sub { color: #5f6f69; max-width: 52rem; margin-bottom: 1.8rem; font-size: 1.05rem; }
+.ep-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+.ep-grid.three { grid-template-columns: repeat(3, 1fr); }
+.ep-card { background: #fff; border: 1px solid #e3ebe8; border-radius: 1rem; padding: 1.4rem; box-shadow: 0 6px 24px rgba(11,47,42,.05); transition: transform .15s, box-shadow .15s; display: flex; flex-direction: column; }
+.ep-card:hover { transform: translateY(-3px); box-shadow: 0 14px 32px rgba(11,47,42,.10); }
+.ep-card .ic { width: 44px; height: 44px; border-radius: .7rem; display: grid; place-items: center; font-size: 1.3rem; margin-bottom: .8rem; }
+.ep-card h3 { font-size: 1.15rem; margin: 0 0 .4rem; }
+.ep-card p { color: #4b5a55; font-size: .95rem; margin: 0 0 .8rem; flex: 1; }
+.ep-card a.more { font-weight: 700; text-decoration: none; }
+.ep-div { display: grid; grid-template-columns: repeat(4, 1fr); gap: .8rem; }
+.ep-div div { background: #fff; border: 1px solid #e3ebe8; border-radius: .8rem; padding: .9rem 1rem; font-weight: 600; color: #0b2f2a; }
+.ep-div span { color: #c2410c; font-weight: 800; margin-right: .4rem; }
+.ep-two { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.ep-list { list-style: none; padding: 0; margin: 0; }
+.ep-list li { padding: .75rem 0; border-bottom: 1px solid #eef1ef; }
+.ep-list li:last-child { border: 0; }
+.ep-list .d { font-size: .78rem; font-weight: 700; color: #0e6b61; text-transform: uppercase; letter-spacing: .06em; }
+.ep-list a { color: #1c2624; font-weight: 600; text-decoration: none; }
+.ep-list a:hover { color: #0e6b61; text-decoration: underline; }
+.ep-journal { background: linear-gradient(120deg,#0b2f2a,#0e4c45); color: #fff; border-radius: 1.2rem; padding: 2rem; display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: center; }
+.ep-journal h3 { color: #fff; margin: .4rem 0; font-size: 1.6rem; }
+.ep-journal p { color: #d7ebe4; margin: 0; }
+@media (max-width: 1100px) { .ep-grid { grid-template-columns: repeat(2, 1fr); } .ep-div { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 800px) { .ep-hero-grid, .ep-two, .ep-journal, .ep-grid.three { grid-template-columns: 1fr; } .ep-grid, .ep-strip .ep-wrap { grid-template-columns: 1fr 1fr; } .ep-panel { display: none; } }
+</style>
+
+<section class="ep-hero">
+  <div class="ep-wrap ep-hero-grid">
+    <div>
+      <div class="ep-kicker">Evidence · Equity · Action</div>
+      <h1>Public health that moves from evidence to action.</h1>
+      <p class="lead">Epinava is a not-for-profit public health organisation in India. We bring research, community programmes, education and open publishing together, so that what we learn reaches the people who need it.</p>
+      <div class="ep-cta">
+        <a class="p" href="programs.html">Our programmes</a>
+        <a class="s" href="jeaph/index.html">JEAPH journal</a>
+        <a class="g" href="volunteer.html">Volunteer with us</a>
+      </div>
+    </div>
+    <div class="ep-panel">
+      <img src="images/epinava-logo-white.svg" alt="Epinava: Evidence, Equity, Action">
+      <div class="ep-mvo">
+        <div><span>Mission</span><b>Generate evidence and turn it into action.</b></div>
+        <div><span>Vision</span><b>Healthier, more equitable and more resilient communities.</b></div>
+        <div><span>Commitment</span><b>Rigorous, ethical and transparent public health work.</b></div>
       </div>
     </div>
   </div>
+</section>
 
-  <div class="floating-stat stat-top">
-    <span>Community-centered</span>
-    <strong>Programs designed for people, not just reports</strong>
-  </div>
+<div class="ep-strip"><div class="ep-wrap">
+  <div><b>Research</b><span>Epidemiology, data analysis, evidence reviews</span></div>
+  <div><b>Programmes</b><span>NCDs, maternal and child health, environment</span></div>
+  <div><b>Education</b><span>Training, case-taking guides, open resources</span></div>
+  <div><b>Publishing</b><span>JEAPH: open access, no fees</span></div>
+</div></div>
 
-  <div class="floating-stat stat-bottom">
-    <span>Operationally transparent</span>
-    <strong>Compliance, systems thinking, and measurable social benefit</strong>
+<section class="ep-sec">
+  <div class="ep-wrap">
+    <h2>What we do</h2>
+    <p class="ep-sub">Five areas of work, each linking research to practice in community and institutional settings.</p>
+    <div class="ep-grid">
+      <div class="ep-card"><div class="ic" style="background:#e3f1ec">📊</div><h3>Health data analysis and research</h3><p>Study design, statistical analysis, systematic reviews and evidence synthesis for programmes and researchers.</p><a class="more" href="health_data_analysis_service.html">Learn more →</a></div>
+      <div class="ep-card"><div class="ic" style="background:#fdf0dc">❤️</div><h3>NCD prevention and management</h3><p>Screening, risk-factor reduction and care pathways for hypertension, diabetes and other NCDs.</p><a class="more" href="ncd_support_service.html">Learn more →</a></div>
+      <div class="ep-card"><div class="ic" style="background:#fbe7ea">👶</div><h3>Maternal, child and adolescent health</h3><p>Support for antenatal care, child growth and nutrition, immunisation and adolescent health.</p><a class="more" href="mcah_support_service.html">Learn more →</a></div>
+      <div class="ep-card"><div class="ic" style="background:#e4eef7">🌿</div><h3>Environmental and occupational health</h3><p>Air, water, heat and workplace hazards, with a One Health approach.</p><a class="more" href="environmental_health_service.html">Learn more →</a></div>
+    </div>
+    <div class="ep-grid three" style="margin-top:1.2rem">
+      <div class="ep-card"><div class="ic" style="background:#ece8f7">🎓</div><h3>Education and capacity building</h3><p>Workshops, mentoring and fellowships for students and health workers.</p><a class="more" href="education_capacity_service.html">Learn more →</a></div>
+      <div class="ep-card"><div class="ic" style="background:#e3f1ec">📋</div><h3>Clinico-social case taking</h3><p>Proformas, references and viva questions for community medicine postings.</p><a class="more" href="community_medicine/index.html">Open the guide →</a></div>
+      <div class="ep-card"><div class="ic" style="background:#fdf0dc">🗓️</div><h3>Health calendar 2027</h3><p>Every major health day and campaign, with one-click links to add them to your Google Calendar.</p><a class="more" href="public_health_calendar.html">Open the calendar →</a></div>
+    </div>
   </div>
-</div>
+</section>
+
+<section class="ep-sec alt">
+  <div class="ep-wrap ep-two">
+    <div class="ep-card">
+      <h3>Coming up: health days</h3>
+      <ul class="ep-list" id="ep-days"><li>Loading…</li></ul>
+      <p style="margin-top:.8rem"><a class="more" href="public_health_calendar.html">Full 2027 calendar →</a></p>
+    </div>
+    <div class="ep-card">
+      <h3>Public health news</h3>
+      <ul class="ep-list" id="ep-news"><li>Loading…</li></ul>
+      <p style="margin-top:.8rem"><a class="more" href="public_health_news.html">All news →</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="ep-sec">
+  <div class="ep-wrap">
+    <div class="ep-journal">
+      <div>
+        <div class="ep-kicker">Published by Epinava</div>
+        <h3>Journal of Evidence and Action in Public Health</h3>
+        <p>Open access, double-blind peer review, no fees. Now accepting submissions, reviewers and founding editors.</p>
+      </div>
+      <div class="ep-cta" style="margin:0"><a class="p" href="jeaph/call-for-papers.html">Call for manuscripts</a><a class="g" href="jeaph/index.html">Visit the journal</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="ep-sec alt">
+  <div class="ep-wrap">
+    <h2>How we are organised</h2>
+    <p class="ep-sub">Eight divisions, so that research, operations, governance, education and funding grow together rather than in silos.</p>
+    <div class="ep-div">
+      <div><span>01</span>Research and evidence</div>
+      <div><span>02</span>Public health implementation</div>
+      <div><span>03</span>Collaboration and partnerships</div>
+      <div><span>04</span>Accounts and legal compliance</div>
+      <div><span>05</span>Software and systems</div>
+      <div><span>06</span>Education and fellowship</div>
+      <div><span>07</span>Monitoring, evaluation, impact and ethics</div>
+      <div><span>08</span>Grants, funding and resource mobilisation</div>
+    </div>
+  </div>
+</section>
+
+<section class="ep-sec">
+  <div class="ep-wrap">
+    <h2>Get involved</h2>
+    <div class="ep-grid three">
+      <div class="ep-card"><h3>Volunteer</h3><p>Students, health professionals and data people: give a few hours to field work, analysis or teaching.</p><a class="more" href="volunteer.html">Volunteer →</a></div>
+      <div class="ep-card"><h3>Partner with us</h3><p>Institutions, programmes and funders working on community health.</p><a class="more" href="contact.html">Contact →</a></div>
+      <div class="ep-card"><h3>Transparency</h3><p>Our registration status, governance and accountability, published openly.</p><a class="more" href="transparency.html">Read more →</a></div>
+    </div>
+  </div>
+</section>
+
+<script>
+(async () => {
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  try {
+    const cal = await fetch('data/calendar-2027.json', {cache: 'no-cache'}).then(r => r.json());
+    const t = new Date(), today = `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`;
+    const next = cal.events.filter(e => (e.end || e.start) >= today).slice(0, 5);
+    document.getElementById('ep-days').innerHTML = (next.length ? next : cal.events.slice(0, 5)).map(e =>
+      `<li><div class="d">${new Date(e.start + 'T00:00').toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric'})}</div><a href="public_health_calendar.html#${e.id}">${esc(e.title)}</a></li>`).join('');
+  } catch (e) { document.getElementById('ep-days').innerHTML = '<li><a href="public_health_calendar.html">Open the calendar</a></li>'; }
+  try {
+    const news = await fetch('data/news.json', {cache: 'no-cache'}).then(r => r.json());
+    const items = (news.items || news).slice(0, 5);
+    document.getElementById('ep-news').innerHTML = items.map(n =>
+      `<li><div class="d">${esc(n.source || '')}</div><a href="${esc(n.link || n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a></li>`).join('');
+  } catch (e) { document.getElementById('ep-news').innerHTML = '<li><a href="public_health_news.html">Open the news page</a></li>'; }
+})();
+</script>
 ```
-:::
-:::
-
-::: {.launch-strip}
-<p class="launch-eyebrow">What EpiPulse helps deliver</p>
-<div class="launch-grid">
-  <div>
-    <strong>Applied epidemiology</strong>
-    <p>Research, analysis, and evidence translation for public health decisions.</p>
-  </div>
-  <div>
-    <strong>Implementation support</strong>
-    <p>Programs, workflows, and capacity building for institutions and communities.</p>
-  </div>
-  <div>
-    <strong>Responsible growth</strong>
-    <p>Transparency, ethics, partnerships, and systems built for long-term trust.</p>
-  </div>
-</div>
-:::
-
-## Designed Around Real Public Health Work
-
-::: {.feature-stack}
-::: {.feature-panel .feature-panel-large}
-<div class="feature-copy">
-  <p class="feature-label">Mission platform</p>
-  <h3>One organization, multiple ways to strengthen public health systems.</h3>
-  <p>EpiPulse brings together research quality, implementation science, community partnership, and digital coordination so programs are not fragmented across disconnected efforts.</p>
-</div>
-<div class="feature-art feature-art-gradient">
-  <div class="signal-card">
-    <span>Mission</span>
-    <strong>Generate evidence and turn it into action.</strong>
-  </div>
-  <div class="signal-card">
-    <span>Vision</span>
-    <strong>Healthier, more equitable, and more resilient communities.</strong>
-  </div>
-  <div class="signal-card">
-    <span>Objective</span>
-    <strong>Build rigorous, ethical, transparent public health infrastructure.</strong>
-  </div>
-</div>
-:::
-
-::: {.feature-grid}
-::: {.feature-panel}
-<div class="feature-copy">
-  <p class="feature-label">Research to implementation</p>
-  <h3>From analytics and evidence reviews to community-ready execution.</h3>
-  <p>We support epidemiology, health data analysis, prevention planning, and implementation pathways that can be used by practitioners and institutions.</p>
-</div>
-:::
-
-::: {.feature-panel}
-<div class="feature-copy">
-  <p class="feature-label">People-centered collaboration</p>
-  <h3>Built to work with volunteers, institutions, and partners.</h3>
-  <p>The organization is structured for cross-functional delivery through partnerships, education, software systems, and impact monitoring.</p>
-</div>
-:::
-
-::: {.feature-panel}
-<div class="feature-copy">
-  <p class="feature-label">Safe and transparent growth</p>
-  <h3>Programs activate in line with compliance and verification standards.</h3>
-  <p>EpiPulse is in its setup phase, with public materials and support channels being published carefully and responsibly.</p>
-</div>
-:::
-:::
-:::
-
-## Core Focus Areas
-
-::: {.objective-grid .objective-grid-polished}
-::: {.objective-card}
-### Evidence and Research
-Advance epidemiology, data analysis, and applied public health research around real population health priorities.
-:::
-
-::: {.objective-card}
-### Prevention and Programs
-Strengthen prevention, health promotion, and implementation models in community and institutional settings.
-:::
-
-::: {.objective-card}
-### Capacity and Systems
-Provide training, technical support, and systems inputs that improve delivery quality and readiness.
-:::
-
-::: {.objective-card}
-### Ethics and Equity
-Embed ethics, equity, One Health thinking, and data responsibility across every workflow.
-:::
-:::
-
-## How the Mission Gets Delivered
-
-::: {.division-showcase}
-<div class="division-copy">
-  <p class="feature-label">Internal structure</p>
-  <h3>Eight divisions support delivery from strategy to field execution.</h3>
-  <p>Our setup is designed so scientific rigor, operations, governance, education, and resource mobilization grow together rather than in silos.</p>
-  <p><a class="inline-link" href="public_health_data_analysis.qmd">Explore the Resource Hub</a></p>
-</div>
-
-<div class="division-list">
-  <div class="division-item"><span>01</span> Research and Evidence</div>
-  <div class="division-item"><span>02</span> Public Health Implementation</div>
-  <div class="division-item"><span>03</span> Collaboration and Partnerships</div>
-  <div class="division-item"><span>04</span> Accounts and Legal Compliance</div>
-  <div class="division-item"><span>05</span> Software and Systems</div>
-  <div class="division-item"><span>06</span> Education and Fellowship</div>
-  <div class="division-item"><span>07</span> Monitoring, Evaluation, Impact, and Ethics</div>
-  <div class="division-item"><span>08</span> Grants, Funding, and Resource Mobilization</div>
-</div>
-:::
-
-## Start Here
-
-::: {.quick-links-grid}
-::: {.quick-link-card}
-### JEAPH Journal
-The Journal of Evidence and Action in Public Health: free, open access, double-blind review. Submissions, reviewers and founding editors wanted.
-
-[Call for Manuscripts](jeaph/call-for-papers.html)
-:::
-
-::: {.quick-link-card}
-### Transparency
-Understand the legal, compliance, and accountability foundation of the organization.
-
-[View Transparency](transparency.qmd)
-:::
-
-::: {.quick-link-card}
-### Programs Roadmap
-See the program areas being prepared for activation and public release.
-
-[View Programs](programs.qmd)
-:::
-
-::: {.quick-link-card}
-### Community
-Find ways to collaborate, volunteer, or connect with the EpiPulse network.
-
-[Join the Community](community.qmd)
-:::
-:::

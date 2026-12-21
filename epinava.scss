@@ -1,0 +1,37 @@
+/*-- scss:defaults --*/
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600;700;800&display=swap");
+$primary: #0e6b61;
+$secondary: #0b2f2a;
+$link-color: #0e6b61;
+$body-color: #1c2624;
+$font-family-sans-serif: "Inter", "Segoe UI", system-ui, sans-serif;
+$headings-font-family: "Source Serif 4", Georgia, serif;
+$headings-color: #0b2f2a;
+$navbar-bg: #ffffff;
+$navbar-fg: #1c2624;
+$navbar-hl: #0e6b61;
+$footer-bg: #0b2f2a;
+$footer-fg: #cfe3dc;
+
+/*-- scss:rules --*/
+html { scroll-behavior: smooth; }
+body { background: #fbfcfb; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { letter-spacing: -0.01em; }
+.navbar { background: #fff !important; border-bottom: 1px solid #e3ebe8; box-shadow: 0 2px 14px rgba(11,47,42,.06); }
+.navbar .navbar-brand img, .navbar-logo { max-height: 46px !important; height: 46px; }
+.navbar .nav-link { font-weight: 600; font-size: .95rem; color: #1c2624 !important; }
+.navbar .nav-link:hover, .navbar .nav-link.active { color: #0e6b61 !important; }
+#navbarCollapse .navbar-nav.ms-auto .nav-link { background: #c2410c; color: #fff !important; border-radius: .55rem; padding: .45rem 1.05rem !important; margin-left: .4rem; }
+#navbarCollapse .navbar-nav.ms-auto .nav-link:hover { background: #9a3412; }
+.navbar .dropdown-menu { border: 0; border-radius: .7rem; box-shadow: 0 14px 34px rgba(11,47,42,.15); padding: .5rem; }
+.navbar .dropdown-item { border-radius: .45rem; padding: .45rem .8rem; }
+.navbar .dropdown-item:hover { background: #eef6f2; color: #0e6b61; }
+.nav-footer { font-size: .86rem; color: #cfe3dc; }
+.nav-footer a { color: #F2B632 !important; }
+.nav-footer .nav-footer-left { line-height: 1.5; }
+#quarto-content { max-width: 1440px; margin-left: auto; margin-right: auto; }
+main.content { line-height: 1.7; }
+.quarto-title-banner { background: linear-gradient(120deg,#0b2f2a,#0e4c45 60%,#14532d) !important; color: #fff; }
+.quarto-title-banner h1, .quarto-title-banner .title { color: #fff; }
+.card, .info-card, .quick-link-card { transition: transform .15s ease, box-shadow .15s ease; }
+.card:hover, .info-card:hover, .quick-link-card:hover { transform: translateY(-3px); }

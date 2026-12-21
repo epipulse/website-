@@ -3,7 +3,7 @@ title: "Services"
 redirect: "index.qmd"
 ---
 
-# EpiPulse Services
+# Epinava Services
 
 Our services are organized to support public health institutions and communities with evidence-based solutions aligned with our mission.
 
@@ -62,7 +62,7 @@ For a more robust solution, consider:
 ## Contact Us
 
 For service inquiries or support:
-- Email: services@epipulse.org
+- Email: {{< var contact.email >}}
 - Phone: [Contact number]
 - WhatsApp: [WhatsApp number]
 

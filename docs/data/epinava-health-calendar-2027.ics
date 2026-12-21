@@ -1,0 +1,789 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Epinava//Public Health Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Epinava Public Health Calendar 2027
+X-WR-TIMEZONE:Asia/Kolkata
+X-WR-CALDESC:Global and Indian health days and campaigns, compiled by Epinava
+BEGIN:VEVENT
+UID:2027-01-12-national-youth-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:National Youth Day
+DESCRIPTION:India · Youth and adolescent health · Government of India
+CATEGORIES:Youth and adolescent health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-national-girl-child-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:National Girl Child Day
+DESCRIPTION:India · Maternal and child health · Ministry of Women and Child Development
+CATEGORIES:Maternal and child health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-30-anti-leprosy-day-sparsh-leprosy-awareness-campaign-begins@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Anti-Leprosy Day (Sparsh Leprosy Awareness Campaign begins)
+DESCRIPTION:India · Communicable diseases · MoHFW\, National Leprosy Eradication Programme
+CATEGORIES:Communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-30-world-neglected-tropical-diseases-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:World Neglected Tropical Diseases Day
+DESCRIPTION:Global · Communicable diseases · WHO
+CATEGORIES:Communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-31-world-leprosy-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:World Leprosy Day
+DESCRIPTION:Global · Communicable diseases · Observed on the last Sunday of January
+CATEGORIES:Communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-04-world-cancer-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:World Cancer Day
+DESCRIPTION:Global · Non-communicable diseases · Union for International Cancer Control
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-06-international-day-of-zero-tolerance-for-female-genital-mutil@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:International Day of Zero Tolerance for Female Genital Mutilation
+DESCRIPTION:Global · Gender and health · United Nations
+CATEGORIES:Gender and health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-08-international-epilepsy-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:International Epilepsy Day
+DESCRIPTION:Global · Non-communicable diseases · Observed on the second Monday of February
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-10-national-deworming-day-round-1@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:National Deworming Day (round 1)
+DESCRIPTION:India · Maternal and child health · MoHFW
+CATEGORIES:Maternal and child health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-11-international-day-of-women-and-girls-in-science@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:International Day of Women and Girls in Science
+DESCRIPTION:Global · Gender and health · United Nations
+CATEGORIES:Gender and health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-rare-disease-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:Rare Disease Day
+DESCRIPTION:Global · Non-communicable diseases · Observed on the last day of February
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-28-national-science-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:National Science Day
+DESCRIPTION:India · Science and research · Government of India
+CATEGORIES:Science and research
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-world-hearing-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:World Hearing Day
+DESCRIPTION:Global · Non-communicable diseases · WHO
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-08-international-women-s-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:International Women's Day
+DESCRIPTION:Global · Gender and health · United Nations
+CATEGORIES:Gender and health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-11-world-kidney-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:World Kidney Day
+DESCRIPTION:Global · Non-communicable diseases · Observed on the second Thursday of March
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-16-national-vaccination-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:National Vaccination Day
+DESCRIPTION:India · Immunisation · MoHFW
+CATEGORIES:Immunisation
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-20-world-oral-health-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:World Oral Health Day
+DESCRIPTION:Global · Non-communicable diseases · FDI World Dental Federation
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-21-world-down-syndrome-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:World Down Syndrome Day
+DESCRIPTION:Global · Disability and inclusion · United Nations
+CATEGORIES:Disability and inclusion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-22-world-water-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:World Water Day
+DESCRIPTION:Global · Environmental health · United Nations
+CATEGORIES:Environmental health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-24-world-tuberculosis-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:World Tuberculosis Day
+DESCRIPTION:Global · Communicable diseases · WHO
+CATEGORIES:Communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-02-world-autism-awareness-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:World Autism Awareness Day
+DESCRIPTION:Global · Disability and inclusion · United Nations
+CATEGORIES:Disability and inclusion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-07-world-health-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:World Health Day
+DESCRIPTION:Global · Health systems · WHO
+CATEGORIES:Health systems
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-11-national-safe-motherhood-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:National Safe Motherhood Day
+DESCRIPTION:India · Maternal and child health · White Ribbon Alliance India
+CATEGORIES:Maternal and child health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-14-world-chagas-disease-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:World Chagas Disease Day
+DESCRIPTION:Global · Communicable diseases · WHO
+CATEGORIES:Communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-17-world-haemophilia-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:World Haemophilia Day
+DESCRIPTION:Global · Non-communicable diseases · World Federation of Hemophilia
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-24-world-immunization-week@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270501
+SUMMARY:World Immunization Week
+DESCRIPTION:Global · Immunisation · WHO
+CATEGORIES:Immunisation
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-25-world-malaria-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:World Malaria Day
+DESCRIPTION:Global · Communicable diseases · WHO
+CATEGORIES:Communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-04-world-asthma-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:World Asthma Day
+DESCRIPTION:Global · Non-communicable diseases · Observed on the first Tuesday of May (GINA)
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-05-world-hand-hygiene-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:World Hand Hygiene Day
+DESCRIPTION:Global · Infection prevention · WHO
+CATEGORIES:Infection prevention
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-08-world-thalassaemia-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:World Thalassaemia Day
+DESCRIPTION:Global · Non-communicable diseases · Thalassaemia International Federation
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-12-international-nurses-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:International Nurses Day
+DESCRIPTION:Global · Health workforce · International Council of Nurses
+CATEGORIES:Health workforce
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-16-national-dengue-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:National Dengue Day
+DESCRIPTION:India · Communicable diseases · MoHFW\, NCVBDC
+CATEGORIES:Communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-17-world-hypertension-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:World Hypertension Day
+DESCRIPTION:Global · Non-communicable diseases · World Hypertension League
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-28-menstrual-hygiene-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Menstrual Hygiene Day
+DESCRIPTION:Global · Gender and health · Menstrual Hygiene Day initiative
+CATEGORIES:Gender and health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-31-world-no-tobacco-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:World No Tobacco Day
+DESCRIPTION:Global · Non-communicable diseases · WHO
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-05-world-environment-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:World Environment Day
+DESCRIPTION:Global · Environmental health · UN Environment Programme
+CATEGORIES:Environmental health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-07-world-food-safety-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:World Food Safety Day
+DESCRIPTION:Global · Nutrition and food safety · WHO and FAO
+CATEGORIES:Nutrition and food safety
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-14-world-blood-donor-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:World Blood Donor Day
+DESCRIPTION:Global · Health systems · WHO
+CATEGORIES:Health systems
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-15-world-elder-abuse-awareness-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:World Elder Abuse Awareness Day
+DESCRIPTION:Global · Healthy ageing · United Nations
+CATEGORIES:Healthy ageing
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-19-world-sickle-cell-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:World Sickle Cell Day
+DESCRIPTION:Global · Non-communicable diseases · United Nations
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-21-international-day-of-yoga@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:International Day of Yoga
+DESCRIPTION:Global · Healthy lifestyles · United Nations
+CATEGORIES:Healthy lifestyles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-26-international-day-against-drug-abuse-and-illicit-trafficking@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:International Day against Drug Abuse and Illicit Trafficking
+DESCRIPTION:Global · Mental health and substance use · UNODC
+CATEGORIES:Mental health and substance use
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-01-national-doctors-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:National Doctors' Day
+DESCRIPTION:India · Health workforce · India
+CATEGORIES:Health workforce
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-06-world-zoonoses-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270706
+DTEND;VALUE=DATE:20270707
+SUMMARY:World Zoonoses Day
+DESCRIPTION:Global · One Health · Observed globally
+CATEGORIES:One Health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-11-world-population-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+SUMMARY:World Population Day
+DESCRIPTION:Global · Population and family planning · UNFPA
+CATEGORIES:Population and family planning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-25-world-drowning-prevention-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:World Drowning Prevention Day
+DESCRIPTION:Global · Injury prevention · WHO
+CATEGORIES:Injury prevention
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-28-world-hepatitis-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:World Hepatitis Day
+DESCRIPTION:Global · Communicable diseases · WHO
+CATEGORIES:Communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-29-ors-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:ORS Day
+DESCRIPTION:India · Maternal and child health · India
+CATEGORIES:Maternal and child health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-01-world-breastfeeding-week@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270808
+SUMMARY:World Breastfeeding Week
+DESCRIPTION:Global · Maternal and child health · WABA\, WHO and UNICEF
+CATEGORIES:Maternal and child health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-10-national-deworming-day-round-2@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:National Deworming Day (round 2)
+DESCRIPTION:India · Maternal and child health · MoHFW
+CATEGORIES:Maternal and child health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-25-national-eye-donation-fortnight@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270909
+SUMMARY:National Eye Donation Fortnight
+DESCRIPTION:India · Non-communicable diseases · MoHFW\, NPCBVI
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-29-national-sports-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:National Sports Day
+DESCRIPTION:India · Healthy lifestyles · Government of India
+CATEGORIES:Healthy lifestyles
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-01-rashtriya-poshan-maah-national-nutrition-month@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20271001
+SUMMARY:Rashtriya Poshan Maah (National Nutrition Month)
+DESCRIPTION:India · Nutrition and food safety · Ministry of Women and Child Development
+CATEGORIES:Nutrition and food safety
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-01-national-nutrition-week@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270908
+SUMMARY:National Nutrition Week
+DESCRIPTION:India · Nutrition and food safety · India
+CATEGORIES:Nutrition and food safety
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-10-world-suicide-prevention-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+SUMMARY:World Suicide Prevention Day
+DESCRIPTION:Global · Mental health and substance use · IASP and WHO
+CATEGORIES:Mental health and substance use
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-11-world-first-aid-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:World First Aid Day
+DESCRIPTION:Global · Injury prevention · Observed on the second Saturday of September (IFRC)
+CATEGORIES:Injury prevention
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-17-world-patient-safety-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:World Patient Safety Day
+DESCRIPTION:Global · Health systems · WHO
+CATEGORIES:Health systems
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-21-world-alzheimer-s-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:World Alzheimer's Day
+DESCRIPTION:Global · Healthy ageing · Alzheimer's Disease International
+CATEGORIES:Healthy ageing
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-26-world-contraception-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:World Contraception Day
+DESCRIPTION:Global · Population and family planning · Observed globally
+CATEGORIES:Population and family planning
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-28-world-rabies-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:World Rabies Day
+DESCRIPTION:Global · One Health · Global Alliance for Rabies Control
+CATEGORIES:One Health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-29-world-heart-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:World Heart Day
+DESCRIPTION:Global · Non-communicable diseases · World Heart Federation
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-01-international-day-of-older-persons@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:International Day of Older Persons
+DESCRIPTION:Global · Healthy ageing · United Nations
+CATEGORIES:Healthy ageing
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-10-world-mental-health-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:World Mental Health Day
+DESCRIPTION:Global · Mental health and substance use · World Federation for Mental Health
+CATEGORIES:Mental health and substance use
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-14-world-sight-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:World Sight Day
+DESCRIPTION:Global · Non-communicable diseases · Observed on the second Thursday of October (IAPB)
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-15-global-handwashing-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Global Handwashing Day
+DESCRIPTION:Global · Infection prevention · Global Handwashing Partnership
+CATEGORIES:Infection prevention
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-16-world-food-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:World Food Day
+DESCRIPTION:Global · Nutrition and food safety · FAO
+CATEGORIES:Nutrition and food safety
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-21-global-iodine-deficiency-disorders-prevention-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+SUMMARY:Global Iodine Deficiency Disorders Prevention Day
+DESCRIPTION:Global · Nutrition and food safety · Observed globally
+CATEGORIES:Nutrition and food safety
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-24-world-polio-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:World Polio Day
+DESCRIPTION:Global · Immunisation · Rotary International
+CATEGORIES:Immunisation
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-29-world-stroke-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:World Stroke Day
+DESCRIPTION:Global · Non-communicable diseases · World Stroke Organization
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-12-world-pneumonia-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:World Pneumonia Day
+DESCRIPTION:Global · Communicable diseases · Stop Pneumonia
+CATEGORIES:Communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-14-world-diabetes-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:World Diabetes Day
+DESCRIPTION:Global · Non-communicable diseases · International Diabetes Federation and WHO
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-15-national-newborn-week@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271122
+SUMMARY:National Newborn Week
+DESCRIPTION:India · Maternal and child health · MoHFW
+CATEGORIES:Maternal and child health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-17-world-copd-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:World COPD Day
+DESCRIPTION:Global · Non-communicable diseases · Observed on the third Wednesday of November (GOLD)
+CATEGORIES:Non-communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-18-world-amr-awareness-week@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271125
+SUMMARY:World AMR Awareness Week
+DESCRIPTION:Global · Infection prevention · WHO\, FAO\, UNEP and WOAH
+CATEGORIES:Infection prevention
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-19-world-toilet-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:World Toilet Day
+DESCRIPTION:Global · Environmental health · United Nations
+CATEGORIES:Environmental health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-01-world-aids-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:World AIDS Day
+DESCRIPTION:Global · Communicable diseases · UNAIDS
+CATEGORIES:Communicable diseases
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-03-international-day-of-persons-with-disabilities@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+SUMMARY:International Day of Persons with Disabilities
+DESCRIPTION:Global · Disability and inclusion · United Nations
+CATEGORIES:Disability and inclusion
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-12-12-universal-health-coverage-day@epinava-health-calendar
+DTSTAMP:20261221T062841Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:Universal Health Coverage Day
+DESCRIPTION:Global · Health systems · United Nations
+CATEGORIES:Health systems
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

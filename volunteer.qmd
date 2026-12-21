@@ -1,11 +1,11 @@
 ---
-title: "Volunteer with EpiPulse"
+title: "Volunteer with Epinava"
 description: "Join our team of dedicated volunteers making a difference in public health. Learn about volunteer opportunities, roles, and how to get involved."
 ---
 
-# Volunteer with EpiPulse
+# Volunteer with Epinava
 
-EpiPulse is a public health initiative committed to evidence-based action. We rely on passionate volunteers to help us achieve our mission of improving health outcomes through education, research, and community engagement.
+Epinava is a public health initiative committed to evidence-based action. We rely on passionate volunteers to help us achieve our mission of improving health outcomes through education, research, and community engagement.
 
 ## Why Volunteer with Us?
 
@@ -199,7 +199,7 @@ Interested in volunteering? Here's how to get started:
 
 1. **Review Opportunities**: Read the role descriptions above
 2. **Prepare Application**: Send us your resume/CV and a brief cover letter
-3. **Contact Us**: Email volunteer@epipulse.org with your application
+3. **Contact Us**: Email {{< var contact.email >}} with your application
 4. **Interview**: We'll schedule a quick chat to discuss your interests
 5. **Orientation**: Join our volunteer orientation session
 6. **Get Started**: Begin contributing to our mission!
@@ -215,7 +215,7 @@ Interested in volunteering? Here's how to get started:
 ## Contact Information
 
 For volunteer inquiries:
-- Email: volunteer@epipulse.org
+- Email: {{< var contact.email >}}
 - Phone: [Contact number]
 - Website: [Contact form link]
 

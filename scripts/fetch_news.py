@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT_FILES = [ROOT / "data" / "news.json", ROOT / "docs" / "data" / "news.json"]
 MAX_ITEMS = 160
 PER_FEED = 25  # keeps one busy feed from crowding out the rest
-UA = "Mozilla/5.0 (compatible; EpiPulse-news-aggregator/1.0)"
+UA = "Mozilla/5.0 (compatible; Epinava-news-aggregator/1.0)"
 
 
 def gnews(query):
