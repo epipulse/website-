@@ -1,0 +1,68 @@
+---
+title: 'Food first: undernutrition as the forgotten driver of tuberculosis in India'
+author:
+- name: Demo Author K
+  affiliation: Demonstration entry (not a real author)
+date: '2026-01-28'
+categories:
+- Editorial
+- 1. Recognise
+abstract: Undernutrition is the largest attributable risk factor for TB in India, yet nutrition support has been an afterthought. Frames undernutrition as a modifiable TB driver needing programmatic action.
+keywords:
+- Tuberculosis
+- Malnutrition
+- Food Assistance
+- India
+citation:
+  page: e011
+jeaph:
+  id: jeaph-demo-011
+  demo: true
+  thread: tb-nutrition
+  stage: signal
+  article_type: Editorial
+  problem: Undernutrition is the largest attributable risk factor for TB in India, yet nutrition support has been an afterthought.
+  contribution: Frames undernutrition as a modifiable TB driver needing programmatic action.
+  measure: BMI at diagnosis; weight gain during treatment.
+  action: Calls for nutrition support for TB patients and their households.
+  implementation: Notes the role of the public distribution system and community support.
+  next_questions: What is the effect of food support on outcomes?
+  actionable: false
+  policy: null
+  mesh:
+  - Tuberculosis
+  - Malnutrition
+  - Food Assistance
+  - India
+  cites_internal: []
+  references:
+  - title: 'Nutritional supplementation to prevent tuberculosis incidence in household contacts of patients with pulmonary tuberculosis in India (RATIONS): a field-based, open-label, cluster-randomised, controlled trial'
+---
+
+{{< include ../_article-top.qmd >}}
+
+## The problem
+
+Undernutrition is the largest attributable risk factor for TB in India, yet nutrition support has been an afterthought.
+
+## What this article adds
+
+Frames undernutrition as a modifiable TB driver needing programmatic action.
+
+## How it is measured
+
+BMI at diagnosis; weight gain during treatment.
+
+## Action proposed or tested
+
+Calls for nutrition support for TB patients and their households.
+
+## Implementation
+
+Notes the role of the public distribution system and community support.
+
+## Questions for the next study
+
+What is the effect of food support on outcomes?
+
+{{< include ../_article-map.qmd >}}

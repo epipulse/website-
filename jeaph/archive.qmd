@@ -1,0 +1,22 @@
+---
+title: "All articles"
+description: "Every article published in the Journal of Evidence and Action in Public Health (JEAPH), by date, type and step on the evidence-to-action path."
+title-block-banner: true
+listing:
+  contents: articles/*.qmd
+  type: table
+  sort: "date desc"
+  fields: [date, title, author, categories]
+  field-display-names:
+    categories: "Type · Step"
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  date-format: "D MMM YYYY"
+---
+
+```{=html}
+<div class="gj-demo"><b>Example articles.</b> These are demonstration entries, not real publications.</div>
+```
+
+**Archive:** Volume 1 (2027): Issue 1, March (in preparation).

@@ -5,9 +5,12 @@ window.GJ = (function () {
     test: '#0e7490', implement: '#0f766e', policy: '#14532d'
   };
   let cache = null;
+  // Folder that holds gjph.js (the journal root), so pages in sub-folders find data and links.
+  const base = (document.currentScript && document.currentScript.src || '').replace(/gjph\.js(\?.*)?$/, '');
+  const articleUrl = a => base + (a.url || `articles/${a.id}.html`);
 
   function load() {
-    if (!cache) cache = fetch('data/network.json', {cache: 'no-cache'}).then(r => r.json());
+    if (!cache) cache = fetch(base + 'data/network.json', {cache: 'no-cache'}).then(r => r.json());
     return cache;
   }
 
@@ -46,7 +49,7 @@ window.GJ = (function () {
   function card(data, a) {
     return el('article', {class: 'gj-card' + (a.actionable || a.policy ? ' hl' : '')},
       el('div', {class: 'gj-meta'}, chip(data, a.stage), ...badges(a)),
-      el('a', {class: 't', href: `article.html?id=${encodeURIComponent(a.id)}`}, a.title),
+      el('a', {class: 't', href: articleUrl(a)}, a.title),
       el('div', {class: 'gj-meta'}, `${a.article_type} · ${fmtDate(a.published)}${a.demo ? ' · DEMO' : ''}`),
       el('div', {style: 'font-size:.86rem'}, el('b', {}, 'Addresses: '), a.problem));
   }
@@ -102,5 +105,5 @@ window.GJ = (function () {
     return wrap;
   }
 
-  return {STAGE_COLOR, load, el, chip, badges, card, pathway, mindMap, fmtDate, stageOf, threadOf};
+  return {base, articleUrl, STAGE_COLOR, load, el, chip, badges, card, pathway, mindMap, fmtDate, stageOf, threadOf};
 })();

@@ -1,0 +1,16 @@
+```{=html}
+<script src="../gjph.js"></script>
+<div id="gj-article-top"></div>
+<script>
+GJ.load().then(data => {
+  const id = location.pathname.split('/').pop().replace(/\.html$/, '');
+  const a = data.articles.find(x => x.id === id); if (!a) return;
+  const {el} = GJ;
+  document.getElementById('gj-article-top').replaceChildren(
+    a.demo ? el('div', {class: 'gj-demo'}, el('b', {}, 'Demonstration article.'), ' This entry shows how JEAPH articles will be presented. It is not a real publication; its references and MeSH terms are real.') : '',
+    el('div', {class: 'gj-meta', style: 'margin:.4rem 0 1rem'}, el('span', {class: 'jx-oa'}, '🔓 Open access'), ' ', GJ.chip(data, a.stage), ...GJ.badges(a), ' ', a.article_type),
+    a.policy || a.actionable ? el('div', {class: 'gj-demo', style: 'background:#fff3c4;border-color:#e0a100'},
+      el('b', {}, a.policy ? '★ Policy / practice link: ' : '⚑ Actionable: '), a.policy || a.action) : '');
+});
+</script>
+```

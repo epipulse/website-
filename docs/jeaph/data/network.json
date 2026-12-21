@@ -68,22 +68,15 @@
  ],
  "articles": [
   {
-   "id": "gjph-demo-001",
+   "id": "jeaph-demo-001",
    "demo": true,
    "thread": "silicosis",
    "stage": "signal",
-   "title": "Breathlessness among stone-crusher workers: a signal from a rural health camp",
    "article_type": "Letter",
-   "authors": [
-    "Demo Author A",
-    "Demo Author B"
-   ],
-   "published": "2026-01-10",
-   "doi": null,
    "problem": "Several young stone-crusher workers attending a health camp reported progressive breathlessness; none had ever had a chest X-ray or spirometry.",
    "contribution": "Flags a hidden occupational disease cluster that is invisible in routine PHC data.",
-   "action": "Calls for a systematic survey and for occupational history to be added to the NCD screening form.",
    "measure": "Proposes spirometry with GLI-2012 lower limits of normal and chest X-ray (ILO classification).",
+   "action": "Calls for a systematic survey and for occupational history to be added to the NCD screening form.",
    "implementation": "Suggests linking camp findings to the district NCD cell.",
    "next_questions": "How common is silicosis in this workforce? What dust levels are workers exposed to?",
    "actionable": false,
@@ -101,6 +94,14 @@
      "doi": "10.1016/S0140-6736(12)60235-9"
     }
    ],
+   "title": "Breathlessness among stone-crusher workers: a signal from a rural health camp",
+   "authors": [
+    "Demo Author A",
+    "Demo Author B"
+   ],
+   "published": "2026-01-10",
+   "doi": null,
+   "url": "articles/jeaph-demo-001.html",
    "mesh_ids": [
     "D012829",
     "D016273",
@@ -113,22 +114,15 @@
    "cited_by_external": []
   },
   {
-   "id": "gjph-demo-002",
+   "id": "jeaph-demo-002",
    "demo": true,
    "thread": "silicosis",
    "stage": "measure",
-   "title": "Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study",
    "article_type": "Original research",
-   "authors": [
-    "Demo Author C",
-    "Demo Author A"
-   ],
-   "published": "2026-03-02",
-   "doi": null,
    "problem": "No local estimate of silicosis burden exists to justify a screening programme.",
    "contribution": "First district estimate: about one in four workers with ≥5 years' exposure had abnormal spirometry or radiological silicosis (demo figures).",
-   "action": "Recommends annual screening for workers with more than 3 years' exposure.",
    "measure": "Spirometry interpreted against GLI-2012 LLN (ATS/ERS 2019 technique); ILO radiograph reading; exposure years.",
+   "action": "Recommends annual screening for workers with more than 3 years' exposure.",
    "implementation": "Screening can be done with a portable spirometer by a trained technician at the AAM.",
    "next_questions": "Which workplace and household factors explain who gets sick?",
    "actionable": true,
@@ -141,7 +135,7 @@
     "Occupational Exposure"
    ],
    "cites_internal": [
-    "gjph-demo-001"
+    "jeaph-demo-001"
    ],
    "references": [
     {
@@ -155,6 +149,14 @@
      "doi": "10.1016/S0140-6736(12)60235-9"
     }
    ],
+   "title": "Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study",
+   "authors": [
+    "Demo Author C",
+    "Demo Author A"
+   ],
+   "published": "2026-03-02",
+   "doi": null,
+   "url": "articles/jeaph-demo-002.html",
    "mesh_ids": [
     "D012829",
     "D013147",
@@ -170,21 +172,15 @@
    "cited_by_external": []
   },
   {
-   "id": "gjph-demo-003",
+   "id": "jeaph-demo-003",
    "demo": true,
    "thread": "silicosis",
    "stage": "understand",
-   "title": "Why dry cutting persists: a mixed-methods study of dust exposure among stone workers",
    "article_type": "Mixed-methods study",
-   "authors": [
-    "Demo Author D"
-   ],
-   "published": "2026-04-18",
-   "doi": null,
    "problem": "Dust-control measures are known but rarely used in small units.",
    "contribution": "Shows that piece-rate wages, water scarcity and no enforcement drive dry cutting; workers see breathlessness as normal ageing.",
-   "action": "Points to wet-cutting subsidies and worker education as levers.",
    "measure": "Personal respirable dust sampling plus in-depth interviews with workers and unit owners.",
+   "action": "Points to wet-cutting subsidies and worker education as levers.",
    "implementation": "Identifies the labour department and panchayat as needed partners.",
    "next_questions": "Will a low-cost wet-cutting kit plus screening reduce exposure?",
    "actionable": false,
@@ -196,7 +192,7 @@
     "Qualitative Research"
    ],
    "cites_internal": [
-    "gjph-demo-002"
+    "jeaph-demo-002"
    ],
    "references": [
     {
@@ -204,6 +200,13 @@
      "hint": "International Journal of Tuberculosis and Lung Disease"
     }
    ],
+   "title": "Why dry cutting persists: a mixed-methods study of dust exposure among stone workers",
+   "authors": [
+    "Demo Author D"
+   ],
+   "published": "2026-04-18",
+   "doi": null,
+   "url": "articles/jeaph-demo-003.html",
    "mesh_ids": [
     "D012822",
     "D016273",
@@ -216,22 +219,15 @@
    "cited_by_external": []
   },
   {
-   "id": "gjph-demo-004",
+   "id": "jeaph-demo-004",
    "demo": true,
    "thread": "silicosis",
    "stage": "solution",
-   "title": "A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening",
    "article_type": "Narrative review",
-   "authors": [
-    "Demo Author B",
-    "Demo Author E"
-   ],
-   "published": "2026-05-25",
-   "doi": null,
    "problem": "Interventions are scattered across sectors with no package suited to small, informal units.",
    "contribution": "Synthesises evidence into a three-part package: engineering control (wet cutting), PPE, and secondary prevention through screening at PHC.",
-   "action": "Proposes the package with costs and a responsibility matrix across health, labour and mines departments.",
    "measure": "Defines indicators: % units using wet cutting, % workers screened, time from detection to compensation claim.",
+   "action": "Proposes the package with costs and a responsibility matrix across health, labour and mines departments.",
    "implementation": "Maps each component to existing schemes and the NP-NCD screening platform.",
    "next_questions": "Is the package feasible and effective in a real district?",
    "actionable": true,
@@ -243,8 +239,8 @@
     "Mass Screening"
    ],
    "cites_internal": [
-    "gjph-demo-002",
-    "gjph-demo-003"
+    "jeaph-demo-002",
+    "jeaph-demo-003"
    ],
    "references": [
     {
@@ -255,6 +251,14 @@
      "title": "Prevalence and attributable health burden of chronic respiratory diseases, 1990-2017: a systematic analysis for the Global Burden of Disease Study 2017"
     }
    ],
+   "title": "A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening",
+   "authors": [
+    "Demo Author B",
+    "Demo Author E"
+   ],
+   "published": "2026-05-25",
+   "doi": null,
+   "url": "articles/jeaph-demo-004.html",
    "mesh_ids": [
     "D012829",
     "D011322",
@@ -268,22 +272,15 @@
    "cited_by_external": []
   },
   {
-   "id": "gjph-demo-005",
+   "id": "jeaph-demo-005",
    "demo": true,
    "thread": "silicosis",
    "stage": "test",
-   "title": "Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield",
    "article_type": "Implementation pilot",
-   "authors": [
-    "Demo Author C",
-    "Demo Author F"
-   ],
-   "published": "2026-08-11",
-   "doi": null,
    "problem": "Unknown whether PHC staff can screen reliably for silicosis.",
    "contribution": "Trained CHOs produced acceptable spirometry in most tests; screening found new cases referred for compensation (demo figures).",
-   "action": "Supports adding occupational history and spirometry to AAM services in mining districts.",
    "measure": "Acceptability and repeatability of spirometry (ATS/ERS criteria), case yield, referral completion.",
+   "action": "Supports adding occupational history and spirometry to AAM services in mining districts.",
    "implementation": "Training time, cost per worker screened, and referral pathway documented.",
    "next_questions": "How can this scale district-wide, and who pays?",
    "actionable": true,
@@ -295,14 +292,22 @@
     "Feasibility Studies"
    ],
    "cites_internal": [
-    "gjph-demo-004",
-    "gjph-demo-002"
+    "jeaph-demo-004",
+    "jeaph-demo-002"
    ],
    "references": [
     {
      "title": "Standardization of Spirometry 2019 Update. An Official American Thoracic Society and European Respiratory Society Technical Statement"
     }
    ],
+   "title": "Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield",
+   "authors": [
+    "Demo Author C",
+    "Demo Author F"
+   ],
+   "published": "2026-08-11",
+   "doi": null,
+   "url": "articles/jeaph-demo-005.html",
    "mesh_ids": [
     "D012829",
     "D013147",
@@ -315,22 +320,15 @@
    "cited_by_external": []
   },
   {
-   "id": "gjph-demo-006",
+   "id": "jeaph-demo-006",
    "demo": true,
    "thread": "silicosis",
    "stage": "implement",
-   "title": "Scaling silicosis screening through the district NCD programme: an implementation research study",
    "article_type": "Health systems research",
-   "authors": [
-    "Demo Author A",
-    "Demo Author G"
-   ],
-   "published": "2026-11-20",
-   "doi": null,
    "problem": "Pilot success does not guarantee district-wide delivery.",
    "contribution": "Identifies what made scale-up work: a dedicated spirometer per block, a digital register shared with the labour department, and fixed screening days.",
-   "action": "Recommends inclusion in state occupational health policy, with compensation linked to screening results.",
    "measure": "RE-AIM indicators: reach, adoption, fidelity and cost.",
+   "action": "Recommends inclusion in state occupational health policy, with compensation linked to screening results.",
    "implementation": "Budget lines identified within NHM programme implementation plans.",
    "next_questions": "Does screening plus dust control reduce new silicosis cases over 5 years?",
    "actionable": true,
@@ -342,10 +340,18 @@
     "Delivery of Health Care"
    ],
    "cites_internal": [
-    "gjph-demo-005",
-    "gjph-demo-004"
+    "jeaph-demo-005",
+    "jeaph-demo-004"
    ],
    "references": [],
+   "title": "Scaling silicosis screening through the district NCD programme: an implementation research study",
+   "authors": [
+    "Demo Author A",
+    "Demo Author G"
+   ],
+   "published": "2026-11-20",
+   "doi": null,
+   "url": "articles/jeaph-demo-006.html",
    "mesh_ids": [
     "D012829",
     "D000077626",
@@ -356,21 +362,15 @@
    "cited_by_external": []
   },
   {
-   "id": "gjph-demo-007",
+   "id": "jeaph-demo-007",
    "demo": true,
    "thread": "htn-control",
    "stage": "signal",
-   "title": "The rule of halves revisited: why hypertension control remains elusive in India's cities",
    "article_type": "Narrative review",
-   "authors": [
-    "Demo Author H"
-   ],
-   "published": "2026-02-14",
-   "doi": null,
    "problem": "National data show high prevalence but low control, worst among the urban poor.",
    "contribution": "Pulls together national survey evidence that awareness, treatment and control fall at each step of the care cascade.",
-   "action": "Calls for local cascade measurement in urban slums.",
    "measure": "Care cascade: screened → aware → treated → controlled (<140/90).",
+   "action": "Calls for local cascade measurement in urban slums.",
    "implementation": "Notes urban primary care gaps compared with rural AAMs.",
    "next_questions": "What is the cascade in our own urban slums?",
    "actionable": false,
@@ -390,6 +390,13 @@
      "title": "Worldwide trends in hypertension prevalence and progress in treatment and control from 1990 to 2019: a pooled analysis of 1201 population-representative studies with 104 million participants"
     }
    ],
+   "title": "The rule of halves revisited: why hypertension control remains elusive in India's cities",
+   "authors": [
+    "Demo Author H"
+   ],
+   "published": "2026-02-14",
+   "doi": null,
+   "url": "articles/jeaph-demo-007.html",
    "mesh_ids": [
     "D006973",
     "D011204",
@@ -403,22 +410,15 @@
    "cited_by_external": []
   },
   {
-   "id": "gjph-demo-008",
+   "id": "jeaph-demo-008",
    "demo": true,
    "thread": "htn-control",
    "stage": "measure",
-   "title": "Hypertension care cascade in three urban slums: a community-based survey",
    "article_type": "Original research",
-   "authors": [
-    "Demo Author H",
-    "Demo Author I"
-   ],
-   "published": "2026-04-03",
-   "doi": null,
    "problem": "No local cascade data to plan services.",
    "contribution": "Only a small minority of adults with hypertension had controlled BP (demo figures); drop-off was largest between diagnosis and continued treatment.",
-   "action": "Targets follow-up and drug refill, not just screening.",
    "measure": "WHO STEPS protocol; average of 3 BP readings; self-reported treatment verified by medicines.",
+   "action": "Targets follow-up and drug refill, not just screening.",
    "implementation": "Shares slum-level maps with the urban PHC.",
    "next_questions": "Why do people stop treatment?",
    "actionable": true,
@@ -430,13 +430,21 @@
     "Poverty Areas"
    ],
    "cites_internal": [
-    "gjph-demo-007"
+    "jeaph-demo-007"
    ],
    "references": [
     {
      "title": "Metabolic non-communicable disease health report of India: the ICMR-INDIAB national cross-sectional study (ICMR-INDIAB-17)"
     }
    ],
+   "title": "Hypertension care cascade in three urban slums: a community-based survey",
+   "authors": [
+    "Demo Author H",
+    "Demo Author I"
+   ],
+   "published": "2026-04-03",
+   "doi": null,
+   "url": "articles/jeaph-demo-008.html",
    "mesh_ids": [
     "D006973",
     "D001794",
@@ -449,21 +457,15 @@
    "cited_by_external": []
   },
   {
-   "id": "gjph-demo-009",
+   "id": "jeaph-demo-009",
    "demo": true,
    "thread": "htn-control",
    "stage": "understand",
-   "title": "Lost after diagnosis: patient and provider barriers to continued hypertension treatment",
    "article_type": "Qualitative study",
-   "authors": [
-    "Demo Author I"
-   ],
-   "published": "2026-06-09",
-   "doi": null,
    "problem": "Patients stop medicines soon after diagnosis.",
    "contribution": "Barriers: loss of daily wages for clinic visits, 7-day refills, belief that BP medicine is needed only when symptomatic.",
-   "action": "Suggests 30-day refills, evening clinics and ASHA home BP checks.",
    "measure": "Thematic analysis of interviews with patients, ASHAs and medical officers.",
+   "action": "Suggests 30-day refills, evening clinics and ASHA home BP checks.",
    "implementation": "Barriers mapped to the health-system building blocks.",
    "next_questions": "Will an ASHA-led refill and follow-up model improve control?",
    "actionable": true,
@@ -475,13 +477,20 @@
     "Qualitative Research"
    ],
    "cites_internal": [
-    "gjph-demo-008"
+    "jeaph-demo-008"
    ],
    "references": [
     {
      "title": "Effect of a Community Health Worker-Led Multicomponent Intervention on Blood Pressure Control in Low-Income Patients in Argentina: A Randomized Clinical Trial"
     }
    ],
+   "title": "Lost after diagnosis: patient and provider barriers to continued hypertension treatment",
+   "authors": [
+    "Demo Author I"
+   ],
+   "published": "2026-06-09",
+   "doi": null,
+   "url": "articles/jeaph-demo-009.html",
    "mesh_ids": [
     "D006973",
     "D055118",
@@ -494,22 +503,15 @@
    "cited_by_external": []
   },
   {
-   "id": "gjph-demo-010",
+   "id": "jeaph-demo-010",
    "demo": true,
    "thread": "htn-control",
    "stage": "implement",
-   "title": "Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up",
    "article_type": "Health systems research",
-   "authors": [
-    "Demo Author H",
-    "Demo Author J"
-   ],
-   "published": "2026-10-28",
-   "doi": null,
    "problem": "Proposed fixes need to work inside routine urban services.",
    "contribution": "Documents the operational changes needed: protocol-based treatment, drug buffer stock, and a digital follow-up list for ASHAs.",
-   "action": "Recommends standard treatment protocols and monthly refills as the district norm.",
    "measure": "Quarterly BP control rate among registered patients; drug stock-outs; follow-up completion.",
+   "action": "Recommends standard treatment protocols and monthly refills as the district norm.",
    "implementation": "Builds on the India Hypertension Control Initiative model.",
    "next_questions": "Missing: a controlled test of the ASHA refill model (stage 5 gap).",
    "actionable": true,
@@ -521,10 +523,18 @@
     "Implementation Science"
    ],
    "cites_internal": [
-    "gjph-demo-009",
-    "gjph-demo-008"
+    "jeaph-demo-009",
+    "jeaph-demo-008"
    ],
    "references": [],
+   "title": "Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up",
+   "authors": [
+    "Demo Author H",
+    "Demo Author J"
+   ],
+   "published": "2026-10-28",
+   "doi": null,
+   "url": "articles/jeaph-demo-010.html",
    "mesh_ids": [
     "D006973",
     "D003150",
@@ -535,21 +545,15 @@
    "cited_by_external": []
   },
   {
-   "id": "gjph-demo-011",
+   "id": "jeaph-demo-011",
    "demo": true,
    "thread": "tb-nutrition",
    "stage": "signal",
-   "title": "Food first: undernutrition as the forgotten driver of tuberculosis in India",
    "article_type": "Editorial",
-   "authors": [
-    "Demo Author K"
-   ],
-   "published": "2026-01-28",
-   "doi": null,
    "problem": "Undernutrition is the largest attributable risk factor for TB in India, yet nutrition support has been an afterthought.",
    "contribution": "Frames undernutrition as a modifiable TB driver needing programmatic action.",
-   "action": "Calls for nutrition support for TB patients and their households.",
    "measure": "BMI at diagnosis; weight gain during treatment.",
+   "action": "Calls for nutrition support for TB patients and their households.",
    "implementation": "Notes the role of the public distribution system and community support.",
    "next_questions": "What is the effect of food support on outcomes?",
    "actionable": false,
@@ -566,6 +570,13 @@
      "title": "Nutritional supplementation to prevent tuberculosis incidence in household contacts of patients with pulmonary tuberculosis in India (RATIONS): a field-based, open-label, cluster-randomised, controlled trial"
     }
    ],
+   "title": "Food first: undernutrition as the forgotten driver of tuberculosis in India",
+   "authors": [
+    "Demo Author K"
+   ],
+   "published": "2026-01-28",
+   "doi": null,
+   "url": "articles/jeaph-demo-011.html",
    "mesh_ids": [
     "D014376",
     "D044342",
@@ -578,22 +589,15 @@
    "cited_by_external": []
   },
   {
-   "id": "gjph-demo-012",
+   "id": "jeaph-demo-012",
    "demo": true,
    "thread": "tb-nutrition",
    "stage": "test",
-   "title": "Food baskets for TB patients through a community partnership: outcomes from a district cohort",
    "article_type": "Cohort study",
-   "authors": [
-    "Demo Author K",
-    "Demo Author L"
-   ],
-   "published": "2026-07-16",
-   "doi": null,
    "problem": "Programme-scale evidence for nutrition support delivered by community partners is limited.",
    "contribution": "Patients receiving monthly food baskets had better weight gain and treatment success than the year before (demo figures).",
-   "action": "Supports scaling community food support alongside cash transfers.",
    "measure": "Weight gain at 2 and 6 months, treatment success, loss to follow-up.",
+   "action": "Supports scaling community food support alongside cash transfers.",
    "implementation": "Delivered through NGO partners registered as community supporters.",
    "next_questions": "Missing: barriers to delivering cash and food at scale (stages 2, 3 and 6 are gaps).",
    "actionable": true,
@@ -605,13 +609,21 @@
     "Cohort Studies"
    ],
    "cites_internal": [
-    "gjph-demo-011"
+    "jeaph-demo-011"
    ],
    "references": [
     {
      "title": "Nutritional support for adult patients with microbiologically confirmed pulmonary tuberculosis: outcomes in a programmatic cohort nested within the RATIONS trial in Jharkhand, India"
     }
    ],
+   "title": "Food baskets for TB patients through a community partnership: outcomes from a district cohort",
+   "authors": [
+    "Demo Author K",
+    "Demo Author L"
+   ],
+   "published": "2026-07-16",
+   "doi": null,
+   "url": "articles/jeaph-demo-012.html",
    "mesh_ids": [
     "D014376",
     "D063105",
@@ -624,21 +636,15 @@
    "cited_by_external": []
   },
   {
-   "id": "gjph-demo-013",
+   "id": "jeaph-demo-013",
    "demo": true,
    "thread": "tb-nutrition",
    "stage": "policy",
-   "title": "From evidence to entitlement: tracing India's TB nutrition support policy",
    "article_type": "Policy analysis",
-   "authors": [
-    "Demo Author L"
-   ],
-   "published": "2026-12-05",
-   "doi": null,
    "problem": "Policy has changed, but the evidence-to-policy path is undocumented.",
    "contribution": "Traces how trial and programme evidence fed into higher Ni-kshay Poshan Yojana support and community food support.",
-   "action": "Recommends linking benefit amounts to food prices and monitoring delays in payment.",
    "measure": "Benefit coverage and median days to first payment.",
+   "action": "Recommends linking benefit amounts to food prices and monitoring delays in payment.",
    "implementation": "Identifies Ni-kshay data fields needed for monitoring.",
    "next_questions": "Are the benefits reaching patients on time?",
    "actionable": true,
@@ -650,10 +656,17 @@
     "Malnutrition"
    ],
    "cites_internal": [
-    "gjph-demo-012",
-    "gjph-demo-011"
+    "jeaph-demo-012",
+    "jeaph-demo-011"
    ],
    "references": [],
+   "title": "From evidence to entitlement: tracing India's TB nutrition support policy",
+   "authors": [
+    "Demo Author L"
+   ],
+   "published": "2026-12-05",
+   "doi": null,
+   "url": "articles/jeaph-demo-013.html",
    "mesh_ids": [
     "D014376",
     "D006291",
@@ -664,21 +677,15 @@
    "cited_by_external": []
   },
   {
-   "id": "gjph-demo-014",
+   "id": "jeaph-demo-014",
    "demo": true,
    "thread": "t2dm-first-line",
    "stage": "signal",
-   "title": "Guidelines moved beyond 'metformin first': can public-sector patients follow?",
    "article_type": "Letter",
-   "authors": [
-    "Demo Author M"
-   ],
-   "published": "2026-02-20",
-   "doi": null,
    "problem": "International guidelines recommend SGLT2 inhibitors or GLP-1 RAs for people with CVD, heart failure or CKD, but these drugs are rarely available in public facilities.",
    "contribution": "Highlights the gap between the new recommendations and what NP-NCD patients actually receive.",
-   "action": "Calls for a review of the state essential medicines list now that generic SGLT2 inhibitors are cheap.",
    "measure": "Proposes tracking the % of diabetics with CKD or CVD on an SGLT2 inhibitor.",
+   "action": "Calls for a review of the state essential medicines list now that generic SGLT2 inhibitors are cheap.",
    "implementation": "Points to district drug procurement and NP-NCD treatment protocols.",
    "next_questions": "How many high-risk patients are missing cardiorenal protection?",
    "actionable": false,
@@ -698,6 +705,13 @@
      "title": "Empagliflozin, Cardiovascular Outcomes, and Mortality in Type 2 Diabetes"
     }
    ],
+   "title": "Guidelines moved beyond 'metformin first': can public-sector patients follow?",
+   "authors": [
+    "Demo Author M"
+   ],
+   "published": "2026-02-20",
+   "doi": null,
+   "url": "articles/jeaph-demo-014.html",
    "mesh_ids": [
     "D003924",
     "D000077203",
@@ -711,22 +725,15 @@
    "cited_by_external": []
   },
   {
-   "id": "gjph-demo-015",
+   "id": "jeaph-demo-015",
    "demo": true,
    "thread": "t2dm-first-line",
    "stage": "measure",
-   "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
    "article_type": "Original research",
-   "authors": [
-    "Demo Author M",
-    "Demo Author N"
-   ],
-   "published": "2026-06-30",
-   "doi": null,
    "problem": "No local data on how many high-risk patients get guideline-recommended drugs.",
    "contribution": "Among patients with CKD (eGFR or albuminuria criteria), only a small minority were on an SGLT2 inhibitor (demo figures); nearly all were on metformin with or without a sulfonylurea.",
-   "action": "Recommends routine eGFR and urine albumin testing to identify eligible patients.",
    "measure": "Record review: CKD stage (KDIGO), CVD history, current drugs.",
+   "action": "Recommends routine eGFR and urine albumin testing to identify eligible patients.",
    "implementation": "Uses existing NCD registers; the gap indicator can be added to the NCD portal.",
    "next_questions": "What would a cardiorenal-first protocol cost the state?",
    "actionable": true,
@@ -738,7 +745,7 @@
     "Practice Patterns, Physicians'"
    ],
    "cites_internal": [
-    "gjph-demo-014"
+    "jeaph-demo-014"
    ],
    "references": [
     {
@@ -748,6 +755,14 @@
      "title": "Canagliflozin and Renal Outcomes in Type 2 Diabetes and Nephropathy"
     }
    ],
+   "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
+   "authors": [
+    "Demo Author M",
+    "Demo Author N"
+   ],
+   "published": "2026-06-30",
+   "doi": null,
+   "url": "articles/jeaph-demo-015.html",
    "mesh_ids": [
     "D003924",
     "D051436",
@@ -761,22 +776,15 @@
    "cited_by_external": []
   },
   {
-   "id": "gjph-demo-016",
+   "id": "jeaph-demo-016",
    "demo": true,
    "thread": "t2dm-first-line",
    "stage": "implement",
-   "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
    "article_type": "Health economic / implementation study",
-   "authors": [
-    "Demo Author N",
-    "Demo Author O"
-   ],
-   "published": "2026-11-12",
-   "doi": null,
    "problem": "Programme managers need cost and logistics estimates before changing protocols.",
    "contribution": "Models drug costs after generic empagliflozin entered India in March 2025 at a fraction of the original price, and the number of patients eligible under ADA/EASD criteria (demo estimates).",
-   "action": "Proposes a stepwise protocol: metformin for most patients; SGLT2 inhibitor added from diagnosis for those with CKD, heart failure or CVD.",
    "measure": "Budget impact, number needed to treat, and stock-out risk.",
+   "action": "Proposes a stepwise protocol: metformin for most patients; SGLT2 inhibitor added from diagnosis for those with CKD, heart failure or CVD.",
    "implementation": "Procurement through state drug corporations; protocol cards for CHOs at Ayushman Arogya Mandirs.",
    "next_questions": "Missing: a pragmatic evaluation of the protocol in routine care (stage 5 gap).",
    "actionable": true,
@@ -788,8 +796,8 @@
     "Costs and Cost Analysis"
    ],
    "cites_internal": [
-    "gjph-demo-015",
-    "gjph-demo-014"
+    "jeaph-demo-015",
+    "jeaph-demo-014"
    ],
    "references": [
     {
@@ -799,6 +807,14 @@
      "title": "SGLT2 inhibitors for primary and secondary prevention of cardiovascular and renal outcomes in type 2 diabetes: a systematic review and meta-analysis of cardiovascular outcome trials"
     }
    ],
+   "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
+   "authors": [
+    "Demo Author N",
+    "Demo Author O"
+   ],
+   "published": "2026-11-12",
+   "doi": null,
+   "url": "articles/jeaph-demo-016.html",
    "mesh_ids": [
     "D003924",
     "D000077203",
@@ -1630,518 +1646,518 @@
  },
  "links": [
   {
-   "source": "gjph-demo-001",
+   "source": "jeaph-demo-001",
    "target": "mesh:D012829",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-001",
+   "source": "jeaph-demo-001",
    "target": "mesh:D016273",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-001",
+   "source": "jeaph-demo-001",
    "target": "mesh:D004417",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-001",
+   "source": "jeaph-demo-001",
    "target": "mesh:D007194",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-001",
+   "source": "jeaph-demo-001",
    "target": "W4211204057",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-002",
+   "source": "jeaph-demo-002",
    "target": "mesh:D012829",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-002",
+   "source": "jeaph-demo-002",
    "target": "mesh:D013147",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-002",
+   "source": "jeaph-demo-002",
    "target": "mesh:D015995",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-002",
+   "source": "jeaph-demo-002",
    "target": "mesh:D003430",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-002",
+   "source": "jeaph-demo-002",
    "target": "mesh:D016273",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-002",
+   "source": "jeaph-demo-002",
    "target": "W2099449365",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-002",
+   "source": "jeaph-demo-002",
    "target": "W2981067716",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-002",
+   "source": "jeaph-demo-002",
    "target": "W4211204057",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-002",
-   "target": "gjph-demo-001",
+   "source": "jeaph-demo-002",
+   "target": "jeaph-demo-001",
    "kind": "cites-gjph"
   },
   {
-   "source": "gjph-demo-003",
+   "source": "jeaph-demo-003",
    "target": "mesh:D012822",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-003",
+   "source": "jeaph-demo-003",
    "target": "mesh:D016273",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-003",
+   "source": "jeaph-demo-003",
    "target": "mesh:D004391",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-003",
+   "source": "jeaph-demo-003",
    "target": "mesh:D036301",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-003",
+   "source": "jeaph-demo-003",
    "target": "W2226878536",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-003",
-   "target": "gjph-demo-002",
+   "source": "jeaph-demo-003",
+   "target": "jeaph-demo-002",
    "kind": "cites-gjph"
   },
   {
-   "source": "gjph-demo-004",
+   "source": "jeaph-demo-004",
    "target": "mesh:D012829",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-004",
+   "source": "jeaph-demo-004",
    "target": "mesh:D011322",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-004",
+   "source": "jeaph-demo-004",
    "target": "mesh:D016272",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-004",
+   "source": "jeaph-demo-004",
    "target": "mesh:D008403",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-004",
+   "source": "jeaph-demo-004",
    "target": "W4211204057",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-004",
+   "source": "jeaph-demo-004",
    "target": "W3033438356",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-004",
-   "target": "gjph-demo-002",
+   "source": "jeaph-demo-004",
+   "target": "jeaph-demo-002",
    "kind": "cites-gjph"
   },
   {
-   "source": "gjph-demo-004",
-   "target": "gjph-demo-003",
+   "source": "jeaph-demo-004",
+   "target": "jeaph-demo-003",
    "kind": "cites-gjph"
   },
   {
-   "source": "gjph-demo-005",
+   "source": "jeaph-demo-005",
    "target": "mesh:D012829",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-005",
+   "source": "jeaph-demo-005",
    "target": "mesh:D013147",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-005",
+   "source": "jeaph-demo-005",
    "target": "mesh:D011320",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-005",
+   "source": "jeaph-demo-005",
    "target": "mesh:D005240",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-005",
+   "source": "jeaph-demo-005",
    "target": "W2981067716",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-005",
-   "target": "gjph-demo-004",
+   "source": "jeaph-demo-005",
+   "target": "jeaph-demo-004",
    "kind": "cites-gjph"
   },
   {
-   "source": "gjph-demo-005",
-   "target": "gjph-demo-002",
+   "source": "jeaph-demo-005",
+   "target": "jeaph-demo-002",
    "kind": "cites-gjph"
   },
   {
-   "source": "gjph-demo-006",
+   "source": "jeaph-demo-006",
    "target": "mesh:D012829",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-006",
+   "source": "jeaph-demo-006",
    "target": "mesh:D000077626",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-006",
+   "source": "jeaph-demo-006",
    "target": "mesh:D006291",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-006",
+   "source": "jeaph-demo-006",
    "target": "mesh:D003695",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-006",
-   "target": "gjph-demo-005",
+   "source": "jeaph-demo-006",
+   "target": "jeaph-demo-005",
    "kind": "cites-gjph"
   },
   {
-   "source": "gjph-demo-006",
-   "target": "gjph-demo-004",
+   "source": "jeaph-demo-006",
+   "target": "jeaph-demo-004",
    "kind": "cites-gjph"
   },
   {
-   "source": "gjph-demo-007",
+   "source": "jeaph-demo-007",
    "target": "mesh:D006973",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-007",
+   "source": "jeaph-demo-007",
    "target": "mesh:D011204",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-007",
+   "source": "jeaph-demo-007",
    "target": "mesh:D014505",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-007",
+   "source": "jeaph-demo-007",
    "target": "mesh:D007194",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-007",
+   "source": "jeaph-demo-007",
    "target": "W2943612449",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-007",
+   "source": "jeaph-demo-007",
    "target": "W3193823764",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-008",
+   "source": "jeaph-demo-008",
    "target": "mesh:D006973",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-008",
+   "source": "jeaph-demo-008",
    "target": "mesh:D001794",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-008",
+   "source": "jeaph-demo-008",
    "target": "mesh:D006306",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-008",
+   "source": "jeaph-demo-008",
    "target": "mesh:D011204",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-008",
+   "source": "jeaph-demo-008",
    "target": "W4379741127",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-008",
-   "target": "gjph-demo-007",
+   "source": "jeaph-demo-008",
+   "target": "jeaph-demo-007",
    "kind": "cites-gjph"
   },
   {
-   "source": "gjph-demo-009",
+   "source": "jeaph-demo-009",
    "target": "mesh:D006973",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-009",
+   "source": "jeaph-demo-009",
    "target": "mesh:D055118",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-009",
+   "source": "jeaph-demo-009",
    "target": "mesh:D003150",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-009",
+   "source": "jeaph-demo-009",
    "target": "mesh:D036301",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-009",
+   "source": "jeaph-demo-009",
    "target": "W2756932910",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-009",
-   "target": "gjph-demo-008",
+   "source": "jeaph-demo-009",
+   "target": "jeaph-demo-008",
    "kind": "cites-gjph"
   },
   {
-   "source": "gjph-demo-010",
+   "source": "jeaph-demo-010",
    "target": "mesh:D006973",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-010",
+   "source": "jeaph-demo-010",
    "target": "mesh:D003150",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-010",
+   "source": "jeaph-demo-010",
    "target": "mesh:D011320",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-010",
+   "source": "jeaph-demo-010",
    "target": "mesh:D000077626",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-010",
-   "target": "gjph-demo-009",
+   "source": "jeaph-demo-010",
+   "target": "jeaph-demo-009",
    "kind": "cites-gjph"
   },
   {
-   "source": "gjph-demo-010",
-   "target": "gjph-demo-008",
+   "source": "jeaph-demo-010",
+   "target": "jeaph-demo-008",
    "kind": "cites-gjph"
   },
   {
-   "source": "gjph-demo-011",
+   "source": "jeaph-demo-011",
    "target": "mesh:D014376",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-011",
+   "source": "jeaph-demo-011",
    "target": "mesh:D044342",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-011",
+   "source": "jeaph-demo-011",
    "target": "mesh:D063105",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-011",
+   "source": "jeaph-demo-011",
    "target": "mesh:D007194",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-011",
+   "source": "jeaph-demo-011",
    "target": "W4385651485",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-012",
+   "source": "jeaph-demo-012",
    "target": "mesh:D014376",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-012",
+   "source": "jeaph-demo-012",
    "target": "mesh:D063105",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-012",
+   "source": "jeaph-demo-012",
    "target": "mesh:D016896",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-012",
+   "source": "jeaph-demo-012",
    "target": "mesh:D015331",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-012",
+   "source": "jeaph-demo-012",
    "target": "W4385651852",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-012",
-   "target": "gjph-demo-011",
+   "source": "jeaph-demo-012",
+   "target": "jeaph-demo-011",
    "kind": "cites-gjph"
   },
   {
-   "source": "gjph-demo-013",
+   "source": "jeaph-demo-013",
    "target": "mesh:D014376",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-013",
+   "source": "jeaph-demo-013",
    "target": "mesh:D006291",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-013",
+   "source": "jeaph-demo-013",
    "target": "mesh:D063105",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-013",
+   "source": "jeaph-demo-013",
    "target": "mesh:D044342",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-013",
-   "target": "gjph-demo-012",
+   "source": "jeaph-demo-013",
+   "target": "jeaph-demo-012",
    "kind": "cites-gjph"
   },
   {
-   "source": "gjph-demo-013",
-   "target": "gjph-demo-011",
+   "source": "jeaph-demo-013",
+   "target": "jeaph-demo-011",
    "kind": "cites-gjph"
   },
   {
-   "source": "gjph-demo-014",
+   "source": "jeaph-demo-014",
    "target": "mesh:D003924",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-014",
+   "source": "jeaph-demo-014",
    "target": "mesh:D000077203",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-014",
+   "source": "jeaph-demo-014",
    "target": "mesh:D008687",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-014",
+   "source": "jeaph-demo-014",
    "target": "mesh:D017410",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-014",
+   "source": "jeaph-demo-014",
    "target": "W4296802076",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-014",
+   "source": "jeaph-demo-014",
    "target": "W2146264128",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-015",
+   "source": "jeaph-demo-015",
    "target": "mesh:D003924",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-015",
+   "source": "jeaph-demo-015",
    "target": "mesh:D051436",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-015",
+   "source": "jeaph-demo-015",
    "target": "mesh:D000077203",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-015",
+   "source": "jeaph-demo-015",
    "target": "mesh:D010818",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-015",
+   "source": "jeaph-demo-015",
    "target": "W3088173406",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-015",
+   "source": "jeaph-demo-015",
    "target": "W2939222610",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-015",
-   "target": "gjph-demo-014",
+   "source": "jeaph-demo-015",
+   "target": "jeaph-demo-014",
    "kind": "cites-gjph"
   },
   {
-   "source": "gjph-demo-016",
+   "source": "jeaph-demo-016",
    "target": "mesh:D003924",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-016",
+   "source": "jeaph-demo-016",
    "target": "mesh:D000077203",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-016",
+   "source": "jeaph-demo-016",
    "target": "mesh:D016568",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-016",
+   "source": "jeaph-demo-016",
    "target": "mesh:D003365",
    "kind": "mesh"
   },
   {
-   "source": "gjph-demo-016",
+   "source": "jeaph-demo-016",
    "target": "W4296802076",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-016",
+   "source": "jeaph-demo-016",
    "target": "W2899764361",
    "kind": "cites-external"
   },
   {
-   "source": "gjph-demo-016",
-   "target": "gjph-demo-015",
+   "source": "jeaph-demo-016",
+   "target": "jeaph-demo-015",
    "kind": "cites-gjph"
   },
   {
-   "source": "gjph-demo-016",
-   "target": "gjph-demo-014",
+   "source": "jeaph-demo-016",
+   "target": "jeaph-demo-014",
    "kind": "cites-gjph"
   }
  ]

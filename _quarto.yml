@@ -1,13 +1,14 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - "*.qmd"
+    - "!jeaph/"
+    - "!_admin/"
   resources:
     - data/news.json
-    - jeaph/data/network.json
-    - jeaph/data/topics.json
-    - jeaph/gjph.js
-    - jeaph/gjph.css
-    - jeaph/brand/*.svg
+    - gjph/*.html
+    - journal/*.html
 
 website:
   title: "EpiPulse"
@@ -61,35 +62,8 @@ website:
             text: SRMA Tutorial
           - href: railway_setup.qmd
             text: Technical Documentation
-      - text: Journal
-        menu:
-          - href: jeaph/index.qmd
-            text: JEAPH Home
-          - href: jeaph/about.qmd
-            text: About the Journal
-          - href: jeaph/issues.qmd
-            text: Issues and Archive
-          - text: "---"
-          - href: jeaph/call-for-papers.qmd
-            text: Call for Manuscripts
-          - href: jeaph/for-authors.qmd
-            text: Instructions for Authors
-          - href: jeaph/submit.qmd
-            text: Submit an Article
-          - href: jeaph/for-reviewers.qmd
-            text: Guidelines for Reviewers
-          - href: jeaph/join.qmd
-            text: Become a Reviewer or Editor
-          - text: "---"
-          - href: jeaph/network.qmd
-            text: Evidence Network
-          - href: jeaph/topics.qmd
-            text: Topic Explorer
-          - text: "---"
-          - href: jeaph/editorial-board.qmd
-            text: Editorial Board
-          - href: jeaph/policies.qmd
-            text: Editorial Policies
+      - href: jeaph/index.html
+        text: Journal (JEAPH)
       - href: public_health_news.qmd
         text: News
       - text: Community

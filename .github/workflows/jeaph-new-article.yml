@@ -1,0 +1,72 @@
+name: "JEAPH: add an accepted article"
+
+# A form in the GitHub "Actions" tab for editors. It creates the article file
+# jeaph/articles/<id>.qmd from the details entered and opens a pull request.
+# Paste the article text into that file, check the preview, then merge.
+# Use it ONLY for accepted articles whose proofs the authors have approved:
+# everything in this repository is public.
+
+on:
+  workflow_dispatch:
+    inputs:
+      article_id:
+        description: "Article file name, e.g. jeaph-2027-0001 (lower case, no spaces)"
+        required: true
+      title:
+        description: "Article title"
+        required: true
+      authors:
+        description: "Authors, separated by semicolons: Name|Affiliation|ORCID; Name|Affiliation"
+        required: true
+      article_type:
+        description: "Article type"
+        type: choice
+        options: ["Original research", "Implementation study", "Systematic review", "Narrative review", "Policy analysis", "Study protocol", "Short report", "Letter", "Editorial"]
+      stage:
+        description: "Step on the evidence-to-action path"
+        type: choice
+        options: ["signal", "measure", "understand", "solution", "test", "implement", "policy"]
+      thread:
+        description: "Problem thread id (e.g. t2dm-first-line), or 'new'"
+        required: true
+      published:
+        description: "Publication date (YYYY-MM-DD)"
+        required: true
+      elocator:
+        description: "Article number in the volume, e.g. e001"
+        required: true
+      doi:
+        description: "DOI if already reserved (optional)"
+        required: false
+      mesh:
+        description: "MeSH terms, separated by semicolons"
+        required: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  scaffold:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pyyaml
+      - name: Create the article file
+        env:
+          INPUTS: ${{ toJSON(github.event.inputs) }}
+        run: python scripts/new_jeaph_article.py
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ID: ${{ github.event.inputs.article_id }}
+        run: |
+          git config user.name "jeaph-editorial-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "article/$ID"
+          git add "jeaph/articles/$ID.qmd"
+          git commit -m "JEAPH: add article $ID"
+          git push -u origin "article/$ID"
+          gh pr create --title "JEAPH article $ID" --body "New article file created from the editor form. Paste the final article text into jeaph/articles/$ID.qmd, check it, then merge to publish."

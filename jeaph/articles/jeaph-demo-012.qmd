@@ -1,0 +1,71 @@
+---
+title: 'Food baskets for TB patients through a community partnership: outcomes from a district cohort'
+author:
+- name: Demo Author K
+  affiliation: Demonstration entry (not a real author)
+- name: Demo Author L
+  affiliation: Demonstration entry (not a real author)
+date: '2026-07-16'
+categories:
+- Cohort study
+- 5. Test
+abstract: Programme-scale evidence for nutrition support delivered by community partners is limited. Patients receiving monthly food baskets had better weight gain and treatment success than the year before (demo figures).
+keywords:
+- Tuberculosis
+- Food Assistance
+- Treatment Outcome
+- Cohort Studies
+citation:
+  page: e012
+jeaph:
+  id: jeaph-demo-012
+  demo: true
+  thread: tb-nutrition
+  stage: test
+  article_type: Cohort study
+  problem: Programme-scale evidence for nutrition support delivered by community partners is limited.
+  contribution: Patients receiving monthly food baskets had better weight gain and treatment success than the year before (demo figures).
+  measure: Weight gain at 2 and 6 months, treatment success, loss to follow-up.
+  action: Supports scaling community food support alongside cash transfers.
+  implementation: Delivered through NGO partners registered as community supporters.
+  next_questions: 'Missing: barriers to delivering cash and food at scale (stages 2, 3 and 6 are gaps).'
+  actionable: true
+  policy: null
+  mesh:
+  - Tuberculosis
+  - Food Assistance
+  - Treatment Outcome
+  - Cohort Studies
+  cites_internal:
+  - jeaph-demo-011
+  references:
+  - title: 'Nutritional support for adult patients with microbiologically confirmed pulmonary tuberculosis: outcomes in a programmatic cohort nested within the RATIONS trial in Jharkhand, India'
+---
+
+{{< include ../_article-top.qmd >}}
+
+## The problem
+
+Programme-scale evidence for nutrition support delivered by community partners is limited.
+
+## What this article adds
+
+Patients receiving monthly food baskets had better weight gain and treatment success than the year before (demo figures).
+
+## How it is measured
+
+Weight gain at 2 and 6 months, treatment success, loss to follow-up.
+
+## Action proposed or tested
+
+Supports scaling community food support alongside cash transfers.
+
+## Implementation
+
+Delivered through NGO partners registered as community supporters.
+
+## Questions for the next study
+
+Missing: barriers to delivering cash and food at scale (stages 2, 3 and 6 are gaps).
+
+{{< include ../_article-map.qmd >}}

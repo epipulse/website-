@@ -1,0 +1,40 @@
+## Action Map
+
+```{=html}
+<div id="gj-article-map"><p>Loading the article map…</p></div>
+<script>
+GJ.load().then(data => {
+  const {el} = GJ;
+  const id = location.pathname.split('/').pop().replace(/\.html$/, '');
+  const a = data.articles.find(x => x.id === id), box = document.getElementById('gj-article-map');
+  if (!a) { box.textContent = 'Map not available yet (run the network build).'; return; }
+  const stage = GJ.stageOf(data, a.stage), thread = GJ.threadOf(data, a.thread);
+  const byId = x => data.articles.find(y => y.id === x);
+  const link = x => el('a', {href: GJ.articleUrl(x)}, x.title);
+  const buildsOn = (a.cites_internal || []).map(byId).filter(Boolean);
+  const builtOnBy = data.articles.filter(x => (x.cites_internal || []).includes(a.id));
+  const threadArts = data.articles.filter(x => x.thread === a.thread).sort((p, q) => GJ.stageOf(data, p.stage).n - GJ.stageOf(data, q.stage).n || p.published.localeCompare(q.published));
+  const pos = threadArts.indexOf(a);
+  const vancouver = r => `${r.first_author} et al. ${r.title} ${r.venue ? r.venue + '. ' : ''}${r.year}.`;
+  const mm = el('div');
+  box.replaceChildren(
+    el('p', {}, el('b', {}, 'Problem thread: '), thread.title, ' · ', el('a', {href: GJ.base + `network.html?thread=${thread.id}`}, 'view the thread in the evidence network')),
+    GJ.pathway(data, a.stage),
+    mm,
+    el('h3', {}, 'Evidence links'),
+    el('p', {}, el('b', {}, 'Builds on (JEAPH): ')), buildsOn.length ? el('ul', {}, buildsOn.map(x => el('li', {}, link(x)))) : el('p', {class: 'gj-meta'}, 'This article starts the thread.'),
+    el('p', {}, el('b', {}, 'Built on by (JEAPH): ')), builtOnBy.length ? el('ul', {}, builtOnBy.map(x => el('li', {}, link(x)))) : el('p', {class: 'gj-meta'}, 'No later JEAPH article yet. Could yours be next?'),
+    el('p', {}, el('b', {}, 'MeSH terms: ')),
+    el('div', {class: 'gj-tags'}, a.mesh_ids.map(mid => { const m = data.mesh[mid] || {term: mid};
+      return el('a', {class: 'gj-tag', href: `https://meshb.nlm.nih.gov/record/ui?ui=${m.id || mid}`, target: '_blank', rel: 'noopener'}, m.term); })),
+    el('h3', {}, 'References'),
+    a.ref_ids.length ? el('ol', {}, a.ref_ids.map(rid => { const r = data.references[rid];
+      return el('li', {}, vancouver(r) + ' ', r.doi ? el('a', {href: r.doi, target: '_blank', rel: 'noopener'}, r.doi.replace('https://doi.org/', 'doi:')) : null); }))
+      : el('p', {class: 'gj-meta'}, 'Only JEAPH articles are cited (see Evidence links).'),
+    el('p', {style: 'margin-top:1.2rem'}, pos > 0 ? el('a', {class: 'gj-btn ghost', href: GJ.articleUrl(threadArts[pos - 1])}, '← Previous step on this thread') : null, ' ',
+      pos < threadArts.length - 1 ? el('a', {class: 'gj-btn', href: GJ.articleUrl(threadArts[pos + 1])}, 'Next step →')
+        : el('a', {class: 'gj-btn', href: GJ.base + `submit.html?thread=${a.thread}`}, 'Take this thread further: submit')));
+  GJ.mindMap(mm, {...a, stageLabel: `Step ${stage.n} · ${stage.label}`, threadTitle: thread.title});
+});
+</script>
+```

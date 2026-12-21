@@ -1,0 +1,69 @@
+---
+title: 'The rule of halves revisited: why hypertension control remains elusive in India''s cities'
+author:
+- name: Demo Author H
+  affiliation: Demonstration entry (not a real author)
+date: '2026-02-14'
+categories:
+- Narrative review
+- 1. Recognise
+abstract: National data show high prevalence but low control, worst among the urban poor. Pulls together national survey evidence that awareness, treatment and control fall at each step of the care cascade.
+keywords:
+- Hypertension
+- Poverty Areas
+- Urban Population
+- India
+citation:
+  page: e007
+jeaph:
+  id: jeaph-demo-007
+  demo: true
+  thread: htn-control
+  stage: signal
+  article_type: Narrative review
+  problem: National data show high prevalence but low control, worst among the urban poor.
+  contribution: Pulls together national survey evidence that awareness, treatment and control fall at each step of the care cascade.
+  measure: 'Care cascade: screened → aware → treated → controlled (<140/90).'
+  action: Calls for local cascade measurement in urban slums.
+  implementation: Notes urban primary care gaps compared with rural AAMs.
+  next_questions: What is the cascade in our own urban slums?
+  actionable: false
+  policy: null
+  mesh:
+  - Hypertension
+  - Poverty Areas
+  - Urban Population
+  - India
+  cites_internal: []
+  references:
+  - title: 'Hypertension screening, awareness, treatment, and control in India: A nationally representative cross-sectional study among individuals aged 15 to 49 years'
+  - title: 'Worldwide trends in hypertension prevalence and progress in treatment and control from 1990 to 2019: a pooled analysis of 1201 population-representative studies with 104 million participants'
+---
+
+{{< include ../_article-top.qmd >}}
+
+## The problem
+
+National data show high prevalence but low control, worst among the urban poor.
+
+## What this article adds
+
+Pulls together national survey evidence that awareness, treatment and control fall at each step of the care cascade.
+
+## How it is measured
+
+Care cascade: screened → aware → treated → controlled (<140/90).
+
+## Action proposed or tested
+
+Calls for local cascade measurement in urban slums.
+
+## Implementation
+
+Notes urban primary care gaps compared with rural AAMs.
+
+## Questions for the next study
+
+What is the cascade in our own urban slums?
+
+{{< include ../_article-map.qmd >}}

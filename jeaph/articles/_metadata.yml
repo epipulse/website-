@@ -1,0 +1,27 @@
+# Settings shared by every JEAPH article.
+title-block-banner: true
+toc: true
+toc-location: right
+toc-title: "On this page"
+page-layout: article
+google-scholar: true
+license: "CC BY"
+appendix-cite-as: display
+citation:
+  type: article-journal
+  container-title: "Journal of Evidence and Action in Public Health"
+  volume: 1
+  issue: 1
+  publisher: "EpiPulse"
+format:
+  html:
+    grid:
+      body-width: 860px
+  typst:
+    papersize: a4
+    margin:
+      x: 2cm
+      y: 2cm
+    fontsize: 10.5pt
+    toc: false
+format-links: [typst]

@@ -1,100 +1,149 @@
 ---
-aliases:
-  - /gjph/index.html
-  - /journal/index.html
-title: "Journal of Evidence and Action in Public Health (JEAPH)"
-description: "An evidence-to-action journal: every article is mapped from the problem it addresses to the solution, measurement, implementation and policy it moves forward."
+title: "Journal of Evidence and Action in Public Health"
+pagetitle: "JEAPH: Journal of Evidence and Action in Public Health"
+description: "An open-access, double-blind peer-reviewed public health journal with no fees. Every article is mapped from the problem it addresses to the solution, measurement, implementation and policy it moves forward."
 toc: false
+page-layout: custom
+title-block-style: none
+listing:
+  id: latest
+  contents: articles/*.qmd
+  type: grid
+  sort: "date desc"
+  max-items: 6
+  fields: [date, title, author, categories]
+  date-format: "D MMM YYYY"
+  categories: false
+  grid-columns: 3
 ---
 
-{{< include _masthead.qmd >}}
-
 ```{=html}
-<link rel="stylesheet" href="gjph.css">
 <script src="gjph.js"></script>
+<style>
+#title-block-header, .quarto-title-block { display: none !important; }
+.jh-wrap { max-width: 1320px; margin: 0 auto; padding: 0 2rem; }
+.jh-hero { background: radial-gradient(1200px 400px at 80% -10%, rgba(242,182,50,.18), transparent 60%), linear-gradient(120deg,#0b2f2a,#0e4c45 55%,#14532d); color: #fff; padding: 3.5rem 0 3rem; }
+.jh-hero-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; align-items: center; }
+.jh-kicker { font: 700 .8rem/1 Inter, sans-serif; letter-spacing: .2em; color: #F2B632; }
+.jh-hero h1 { color: #fff; font-size: clamp(2rem, 3.6vw, 3.2rem); line-height: 1.1; margin: .8rem 0 1rem; }
+.jh-hero p.lead { color: #d7ebe4; font-size: 1.15rem; max-width: 40rem; }
+.jh-cta { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.6rem; }
+.jh-cta a { text-decoration: none; font-weight: 700; border-radius: .6rem; padding: .75rem 1.3rem; transition: transform .15s, box-shadow .15s; }
+.jh-cta a:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0,0,0,.25); }
+.jh-cta .p { background: #c2410c; color: #fff; } .jh-cta .s { background: #fff; color: #0b2f2a; } .jh-cta .g { border: 1.5px solid rgba(255,255,255,.6); color: #fff; }
+.jh-card { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.18); border-radius: 1rem; padding: 1.4rem; backdrop-filter: blur(4px); }
+.jh-card img { width: 100%; max-width: 420px; }
+.jh-facts { display: grid; grid-template-columns: repeat(5, 1fr); }
+.jh-facts div { padding: 1.1rem 1.2rem; border-right: 1px solid #eef2f0; }
+.jh-facts b { display: block; font: 700 1.05rem "Source Serif 4", Georgia, serif; color: #0b2f2a; }
+.jh-facts span { font-size: .82rem; color: #5f6f69; }
+.jh-sec { padding: 3rem 0; }
+.jh-sec.alt { background: #f3f7f5; }
+.jh-sec h2 { margin-top: 0; font-size: 1.9rem; }
+.jh-sec .sub { color: #5f6f69; max-width: 52rem; margin-bottom: 1.5rem; }
+.jh-two { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.jh-box { background: #fff; border: 1px solid #e3ebe8; border-radius: 1rem; padding: 1.5rem; box-shadow: 0 6px 24px rgba(11,47,42,.05); }
+.jh-box h3 { margin-top: 0; font-size: 1.25rem; }
+.jh-box a.more { font-weight: 700; text-decoration: none; }
+#latest .card { border-radius: .9rem; border-color: #e3ebe8; transition: transform .15s, box-shadow .15s; }
+#latest .card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(11,47,42,.1); }
+@media (max-width: 992px) { .jh-hero-grid, .jh-two { grid-template-columns: 1fr; } .jh-facts { grid-template-columns: repeat(2, 1fr); } .jh-card { display: none; } }
+</style>
+
+<section class="jh-hero">
+  <div class="jh-wrap jh-hero-grid">
+    <div>
+      <div class="jh-kicker">PATH TO ACTION</div>
+      <h1>Journal of Evidence and Action in Public Health</h1>
+      <p class="lead">An open-access journal for research that moves a public health problem closer to a solution, from the first signal to measurement, testing, implementation and policy.</p>
+      <div class="jh-cta">
+        <a class="p" href="submit.html">Submit a manuscript</a>
+        <a class="s" href="issues.html">Read the current issue</a>
+        <a class="g" href="join.html">Join as reviewer or editor</a>
+      </div>
+    </div>
+    <div class="jh-card">
+      <img src="brand/jeaph-logo-white.svg" alt="JEAPH logo">
+      <p style="color:#d7ebe4;margin:.8rem 0 0;font-size:.95rem"><b style="color:#F2B632">Now accepting submissions</b> for Volume 1, Issue 1 (March 2027).</p>
+    </div>
+  </div>
+</section>
+
+<div style="background:#fff;border-bottom:1px solid #e3ebe8"><div class="jh-wrap jh-facts" style="border:0">
+  <div><b>Open access</b><span>Free to read, CC BY 4.0</span></div>
+  <div><b>No fees</b><span>No submission or publication charges</span></div>
+  <div><b>Double-blind</b><span>At least two peer reviewers</span></div>
+  <div><b>Fast</b><span>First decision target: 6 weeks</span></div>
+  <div><b>Online ISSN</b><span>Applied for</span></div>
+</div></div>
+
+<section class="jh-sec">
+  <div class="jh-wrap">
+    <h2>Latest articles</h2>
+    <div class="gj-demo">Example articles: demonstration entries that show how published work will look. They are not real publications.</div>
 ```
 
-# Journal of Evidence and Action in Public Health
+::: {#latest}
+:::
 
 ```{=html}
-<p style="margin:-.4rem 0 1rem;font-weight:800;letter-spacing:.18em;color:#c2410c;font-size:.9rem">PATH TO ACTION · JEAPH</p>
-```
+    <p><a class="gj-btn ghost" href="archive.html">All articles →</a></p>
+  </div>
+</section>
 
-**Every article should move a health problem closer to a solution.**
+<section class="jh-sec alt">
+  <div class="jh-wrap">
+    <h2>The evidence-to-action path</h2>
+    <p class="sub">Every article says which of seven steps it contributes to. Any kind of article (a letter, a review, original research, an implementation study or a policy analysis) can sit at any step.</p>
+    <div id="gj-path"></div>
+  </div>
+</section>
 
-JEAPH is organised around the *problem* each article tackles, not around article types. A short letter that spots a new problem, a survey that measures it, a review that proposes a fix, a trial that tests it, and a study of how a district delivers it at scale are all steps on the same path. Each article is published as a **mind map** of that path. All articles are linked in an **evidence network**, through the papers they cite, the papers that cite them, and shared MeSH terms, so readers can see where the evidence is strong, where it is missing, and which work has already led to action.
+<section class="jh-sec">
+  <div class="jh-wrap">
+    <h2>Problem threads and evidence gaps</h2>
+    <p class="sub">Each thread follows one public health problem along the path. <b>Filled cells</b> are steps covered by JEAPH articles; <b>striped cells are evidence gaps</b>, open for submissions.</p>
+    <div id="gj-threads" class="gj-threads"><p>Loading…</p></div>
+    <p class="gj-legend">⚑ Actionable: the article proposes or tests a concrete solution. ★ Policy / practice: the work is linked to an adopted programme, guideline or policy.</p>
+  </div>
+</section>
 
-```{=html}
-<div class="gj-demo"><b>Prototype.</b> The articles below are <b>demonstration entries</b> written to show how the journal will work; they are not real publications. Their references and MeSH terms are real, looked up from OpenAlex and the US National Library of Medicine.</div>
-
-<div style="background:linear-gradient(135deg,#0f4c45,#14532d);color:#fff;border-radius:1rem;padding:1rem 1.3rem;margin:1.2rem 0;display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between">
-  <div><b style="font-size:1.1rem">Submissions are open.</b> No fees, open access, double-blind review. Reviewers and founding editors wanted.</div>
-  <div><a class="gj-btn" style="background:#fff;color:#0f4c45" href="call-for-papers.html">Call for manuscripts</a> <a class="gj-btn ghost" style="background:transparent;color:#fff;border-color:#fff" href="join.html">Review or edit for JEAPH</a></div>
-</div>
-<p>
-  <a class="gj-btn" href="network.html">Explore the evidence network</a> <a class="gj-btn ghost" href="topics.html">Topic explorer: how practice changed</a>
-  <a class="gj-btn ghost" href="submit.html">Submit an article</a>
-</p>
-```
-
-## The evidence-to-action path
-
-Every submission says which step it contributes to. Any kind of article (a letter, a review, original research, an implementation study, a policy analysis) can sit at any step.
-
-```{=html}
-<div id="gj-path"></div>
-```
-
-## Problem threads and evidence gaps
-
-Each thread follows one public health problem along the path. **Filled cells** are steps covered by JEAPH articles; **striped cells are evidence gaps**, open for submissions.
-
-```{=html}
-<div id="gj-threads" class="gj-threads"><p>Loading…</p></div>
-<p class="gj-legend">⚑ Actionable: the article proposes or tests a concrete solution. ★ Policy / practice: the work is linked to an adopted programme, guideline or policy. Both are highlighted in gold throughout the journal.</p>
-```
-
-## Latest articles
-
-```{=html}
-<div id="gj-latest" class="gj-cards"></div>
+<section class="jh-sec alt">
+  <div class="jh-wrap jh-two">
+    <div class="jh-box">
+      <h3>For authors</h3>
+      <p>Original research, implementation and health systems studies, reviews, policy analyses, protocols, short reports and letters. Student and early-career research is welcome.</p>
+      <p><a class="more" href="for-authors.html">Instructions for authors →</a> &nbsp; <a class="more" href="call-for-papers.html">Call for manuscripts →</a></p>
+    </div>
+    <div class="jh-box">
+      <h3>Explore the evidence</h3>
+      <p>See how articles connect through the papers they cite, the papers that cite them and shared MeSH terms, and how evidence has changed practice.</p>
+      <p><a class="more" href="network.html">Evidence network →</a> &nbsp; <a class="more" href="topics.html">Topic explorer →</a></p>
+    </div>
+  </div>
+</section>
 
 <script>
 GJ.load().then(data => {
   const {el, STAGE_COLOR} = GJ;
   document.getElementById('gj-path').replaceChildren(GJ.pathway(data));
-
   const threads = data.threads.map(t => {
     const arts = data.articles.filter(a => a.thread === t.id);
+    if (!arts.length) return null;
     const cells = data.stages.map(s => {
       const hit = arts.filter(a => a.stage === s.id);
       if (!hit.length) return el('a', {class: 'gj-cell gap', href: `submit.html?thread=${t.id}&stage=${s.id}`, title: `Gap: ${s.question} Submit an article for this step`}, `${s.n} · gap`);
-      return el('a', {class: 'gj-cell', style: `background:${STAGE_COLOR[s.id]}`, href: `article.html?id=${hit[0].id}`, title: hit.map(a => a.title).join('\n')},
+      return el('a', {class: 'gj-cell', style: `background:${STAGE_COLOR[s.id]}`, href: GJ.articleUrl(hit[0]), title: hit.map(a => a.title).join('\n')},
         `${s.n} · ${s.label}${hit.some(a => a.policy) ? ' ★' : hit.some(a => a.actionable) ? ' ⚑' : ''}`);
     });
     const gaps = data.stages.filter(s => !arts.some(a => a.stage === s.id)).map(s => s.label);
     return el('div', {class: 'gj-thread'},
-      el('h4', {}, t.title),
-      el('div', {class: 'gj-legend'}, t.problem),
+      el('h4', {}, t.title), el('div', {class: 'gj-legend'}, t.problem),
       el('div', {class: 'gj-cover'}, cells),
       el('div', {class: 'gj-legend'}, `${arts.length} articles · ${gaps.length ? 'Gaps: ' + gaps.join(', ') : 'Every step covered'} · `,
         el('a', {href: `network.html?thread=${t.id}`}, 'see this thread in the network')));
-  });
+  }).filter(Boolean);
   document.getElementById('gj-threads').replaceChildren(...threads);
-
-  const latest = [...data.articles].sort((a, b) => b.published.localeCompare(a.published)).slice(0, 6);
-  document.getElementById('gj-latest').replaceChildren(...latest.map(a => GJ.card(data, a)));
 });
 </script>
 ```
-
-## About the journal
-
-- **Scope:** public health practice and research, with a focus on student research, health equity, operational research and health systems research.
-- **Open access:** articles are published under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence, with no article processing charge.
-- **Publisher:** EpiPulse (a Section 8 public health organisation).
-- **Peer review:** double-blind, at least two reviewers. See the [editorial policies](policies.qmd).
-- **Editorial board:** [being formed](editorial-board.qmd); [apply to join](join.qmd).
-- **Contact:** research@epipulse.org
-
-*ISSN, DOI and indexing registrations are in progress.*

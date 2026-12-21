@@ -1,0 +1,72 @@
+---
+title: Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics
+author:
+- name: Demo Author M
+  affiliation: Demonstration entry (not a real author)
+- name: Demo Author N
+  affiliation: Demonstration entry (not a real author)
+date: '2026-06-30'
+categories:
+- Original research
+- 2. Measure
+abstract: No local data on how many high-risk patients get guideline-recommended drugs. Among patients with CKD (eGFR or albuminuria criteria), only a small minority were on an SGLT2 inhibitor (demo figures); nearly all were on metformin with or without a sulfonylurea.
+keywords:
+- Diabetes Mellitus, Type 2
+- Renal Insufficiency, Chronic
+- Sodium-Glucose Transporter 2 Inhibitors
+- Practice Patterns, Physicians'
+citation:
+  page: e015
+jeaph:
+  id: jeaph-demo-015
+  demo: true
+  thread: t2dm-first-line
+  stage: measure
+  article_type: Original research
+  problem: No local data on how many high-risk patients get guideline-recommended drugs.
+  contribution: Among patients with CKD (eGFR or albuminuria criteria), only a small minority were on an SGLT2 inhibitor (demo figures); nearly all were on metformin with or without a sulfonylurea.
+  measure: 'Record review: CKD stage (KDIGO), CVD history, current drugs.'
+  action: Recommends routine eGFR and urine albumin testing to identify eligible patients.
+  implementation: Uses existing NCD registers; the gap indicator can be added to the NCD portal.
+  next_questions: What would a cardiorenal-first protocol cost the state?
+  actionable: true
+  policy: null
+  mesh:
+  - Diabetes Mellitus, Type 2
+  - Renal Insufficiency, Chronic
+  - Sodium-Glucose Transporter 2 Inhibitors
+  - Practice Patterns, Physicians'
+  cites_internal:
+  - jeaph-demo-014
+  references:
+  - title: Dapagliflozin in Patients with Chronic Kidney Disease
+  - title: Canagliflozin and Renal Outcomes in Type 2 Diabetes and Nephropathy
+---
+
+{{< include ../_article-top.qmd >}}
+
+## The problem
+
+No local data on how many high-risk patients get guideline-recommended drugs.
+
+## What this article adds
+
+Among patients with CKD (eGFR or albuminuria criteria), only a small minority were on an SGLT2 inhibitor (demo figures); nearly all were on metformin with or without a sulfonylurea.
+
+## How it is measured
+
+Record review: CKD stage (KDIGO), CVD history, current drugs.
+
+## Action proposed or tested
+
+Recommends routine eGFR and urine albumin testing to identify eligible patients.
+
+## Implementation
+
+Uses existing NCD registers; the gap indicator can be added to the NCD portal.
+
+## Questions for the next study
+
+What would a cardiorenal-first protocol cost the state?
+
+{{< include ../_article-map.qmd >}}

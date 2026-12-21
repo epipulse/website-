@@ -1,0 +1,71 @@
+---
+title: 'Hypertension care cascade in three urban slums: a community-based survey'
+author:
+- name: Demo Author H
+  affiliation: Demonstration entry (not a real author)
+- name: Demo Author I
+  affiliation: Demonstration entry (not a real author)
+date: '2026-04-03'
+categories:
+- Original research
+- 2. Measure
+abstract: No local cascade data to plan services. Only a small minority of adults with hypertension had controlled BP (demo figures); drop-off was largest between diagnosis and continued treatment.
+keywords:
+- Hypertension
+- Blood Pressure
+- Health Surveys
+- Poverty Areas
+citation:
+  page: e008
+jeaph:
+  id: jeaph-demo-008
+  demo: true
+  thread: htn-control
+  stage: measure
+  article_type: Original research
+  problem: No local cascade data to plan services.
+  contribution: Only a small minority of adults with hypertension had controlled BP (demo figures); drop-off was largest between diagnosis and continued treatment.
+  measure: WHO STEPS protocol; average of 3 BP readings; self-reported treatment verified by medicines.
+  action: Targets follow-up and drug refill, not just screening.
+  implementation: Shares slum-level maps with the urban PHC.
+  next_questions: Why do people stop treatment?
+  actionable: true
+  policy: null
+  mesh:
+  - Hypertension
+  - Blood Pressure
+  - Health Surveys
+  - Poverty Areas
+  cites_internal:
+  - jeaph-demo-007
+  references:
+  - title: 'Metabolic non-communicable disease health report of India: the ICMR-INDIAB national cross-sectional study (ICMR-INDIAB-17)'
+---
+
+{{< include ../_article-top.qmd >}}
+
+## The problem
+
+No local cascade data to plan services.
+
+## What this article adds
+
+Only a small minority of adults with hypertension had controlled BP (demo figures); drop-off was largest between diagnosis and continued treatment.
+
+## How it is measured
+
+WHO STEPS protocol; average of 3 BP readings; self-reported treatment verified by medicines.
+
+## Action proposed or tested
+
+Targets follow-up and drug refill, not just screening.
+
+## Implementation
+
+Shares slum-level maps with the urban PHC.
+
+## Questions for the next study
+
+Why do people stop treatment?
+
+{{< include ../_article-map.qmd >}}

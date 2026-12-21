@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Current issue, articles published online first, and the archive of the Journal of Evidence and Action in Public Health (JEAPH).">
+<meta name="description" content="The current issue of the Journal of Evidence and Action in Public Health (JEAPH).">
 
-<title>Issues and Archive – EpiPulse</title>
+<title>Current issue – JEAPH</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -24,25 +24,27 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../site_libs/quarto-nav/headroom.min.js"></script>
-<script src="../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../">
-<link href="../images/epipulse-logo.svg" rel="icon" type="image/svg+xml">
-<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
-<script src="../site_libs/quarto-html/popper.min.js"></script>
-<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-a9c51bd1e91b43cb9bee695b6131e34e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./brand/jeaph-mark.svg" rel="icon" type="image/svg+xml">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-f652716b527f6d5f59b5d255d2809a0d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -55,7 +57,6 @@ ul.task-list li input[type="checkbox"] {
     "/",
     "s"
   ],
-  "show-item-context": false,
   "language": {
     "search-no-results-text": "No results",
     "search-matching-documents-text": "matching documents",
@@ -70,24 +71,83 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-current-issue .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-date','listing-title','listing-author','listing-categories','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-current-issue'] = new List('listing-current-issue', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
 
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="gjph.css">
+<meta property="og:title" content="Current issue – JEAPH">
+<meta property="og:description" content="The current issue of the Journal of Evidence and Action in Public Health (JEAPH).">
+<meta property="og:site_name" content="JEAPH">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a href="../index.html" class="navbar-brand navbar-brand-logo">
-    <img src="../images/epipulse-logo.svg" alt="" class="navbar-logo light-content">
-    <img src="../images/epipulse-logo.svg" alt="" class="navbar-logo dark-content">
-    </a>
-    <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">EpiPulse</span>
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./brand/jeaph-logo-compact-white.svg" alt="Journal of Evidence and Action in Public Health" class="navbar-logo light-content">
+    <img src="./brand/jeaph-logo-compact-white.svg" alt="Journal of Evidence and Action in Public Health" class="navbar-logo dark-content">
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -97,187 +157,95 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
+    <a class="nav-link" href="./index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-articles" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Articles</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-articles">    
+        <li>
+    <a class="dropdown-item" href="./issues.html">
+ <span class="dropdown-text">Current issue</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./archive.html">
+ <span class="dropdown-text">All articles</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./network.html">
+ <span class="dropdown-text">Evidence network</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./topics.html">
+ <span class="dropdown-text">Topic explorer</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-authors" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Authors</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-authors">    
+        <li>
+    <a class="dropdown-item" href="./call-for-papers.html">
+ <span class="dropdown-text">Call for manuscripts</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./for-authors.html">
+ <span class="dropdown-text">Instructions for authors</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./submit.html">
+ <span class="dropdown-text">Action Map and submission</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-reviewers" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Reviewers</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-reviewers">    
+        <li>
+    <a class="dropdown-item" href="./for-reviewers.html">
+ <span class="dropdown-text">Guidelines for reviewers</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./join.html">
+ <span class="dropdown-text">Become a reviewer or editor</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">About</span>
     </a>
     <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
         <li>
-    <a class="dropdown-item" href="../about.html">
- <span class="dropdown-text">About Us</span></a>
+    <a class="dropdown-item" href="./about.html">
+ <span class="dropdown-text">About the journal</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="../programs.html">
- <span class="dropdown-text">Programs</span></a>
+    <a class="dropdown-item" href="./editorial-board.html">
+ <span class="dropdown-text">Editorial board</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="../impact.html">
- <span class="dropdown-text">Impact</span></a>
+    <a class="dropdown-item" href="./policies.html">
+ <span class="dropdown-text">Editorial policies</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./editorial-workflow.html">
+ <span class="dropdown-text">How the journal works</span></a>
   </li>  
     </ul>
   </li>
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-services" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Services</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-services">    
-        <li>
-    <a class="dropdown-item" href="../health_data_analysis_service.html">
- <span class="dropdown-text">Health Data Analysis &amp; Research</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../ncd_support_service.html">
- <span class="dropdown-text">NCD Prevention &amp; Management</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../mcah_support_service.html">
- <span class="dropdown-text">Maternal, Child &amp; Adolescent Health</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../environmental_health_service.html">
- <span class="dropdown-text">Environmental &amp; Occupational Health</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../education_capacity_service.html">
- <span class="dropdown-text">Education &amp; Capacity Building</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../book_appointment.html">
- <span class="dropdown-text">Book Appointment</span></a>
-  </li>  
-    </ul>
-  </li>
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-resources" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Resources</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-resources">    
-        <li>
-    <a class="dropdown-item" href="../caregrid.html">
- <span class="dropdown-text">CareGrid App</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../public_health_calendar.html">
- <span class="dropdown-text">Health Calendar</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../community_medicine/index.html">
- <span class="dropdown-text">Clinico-Social Case Taking</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../public_health_news.html">
- <span class="dropdown-text">Public Health News</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../public_health_data_analysis.html">
- <span class="dropdown-text">Resource Hub</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../ai_with_r.html">
- <span class="dropdown-text">AI Workflow for Data Cleaning</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../resources.html">
- <span class="dropdown-text">Health Reference Materials</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../srma_tutorial.html">
- <span class="dropdown-text">SRMA Tutorial</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../railway_setup.html">
- <span class="dropdown-text">Technical Documentation</span></a>
-  </li>  
-    </ul>
-  </li>
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-journal" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Journal</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-journal">    
-        <li>
-    <a class="dropdown-item" href="../jeaph/index.html">
- <span class="dropdown-text">JEAPH Home</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../jeaph/about.html">
- <span class="dropdown-text">About the Journal</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../jeaph/issues.html">
- <span class="dropdown-text">Issues and Archive</span></a>
-  </li>  
-        <li><hr class="dropdown-divider"></li>
-        <li>
-    <a class="dropdown-item" href="../jeaph/call-for-papers.html">
- <span class="dropdown-text">Call for Manuscripts</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../jeaph/for-authors.html">
- <span class="dropdown-text">Instructions for Authors</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../jeaph/submit.html">
- <span class="dropdown-text">Submit an Article</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../jeaph/for-reviewers.html">
- <span class="dropdown-text">Guidelines for Reviewers</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../jeaph/join.html">
- <span class="dropdown-text">Become a Reviewer or Editor</span></a>
-  </li>  
-        <li><hr class="dropdown-divider"></li>
-        <li>
-    <a class="dropdown-item" href="../jeaph/network.html">
- <span class="dropdown-text">Evidence Network</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../jeaph/topics.html">
- <span class="dropdown-text">Topic Explorer</span></a>
-  </li>  
-        <li><hr class="dropdown-divider"></li>
-        <li>
-    <a class="dropdown-item" href="../jeaph/editorial-board.html">
- <span class="dropdown-text">Editorial Board</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../jeaph/policies.html">
- <span class="dropdown-text">Editorial Policies</span></a>
-  </li>  
-    </ul>
-  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../public_health_news.html"> 
-<span class="menu-text">News</span></a>
+    <a class="nav-link" href="./submit.html"> 
+<span class="menu-text">Submit</span></a>
   </li>  
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-community" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Community</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-community">    
-        <li>
-    <a class="dropdown-item" href="../volunteer.html">
- <span class="dropdown-text">Volunteer</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../community.html">
- <span class="dropdown-text">Community</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../contact.html">
- <span class="dropdown-text">Contact</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="../support_us.html">
- <span class="dropdown-text">Support Us</span></a>
-  </li>  
-    </ul>
-  </li>
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
@@ -286,117 +254,509 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-page-left">
+      <h1 class="title">Current issue</h1>
+            <p class="subtitle lead">Volume 1, Issue 1 · March 2027 (in preparation)</p>
+                  <div>
+        <div class="description">
+          The current issue of the Journal of Evidence and Action in Public Health (JEAPH).
+        </div>
+      </div>
+                </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta column-page-left">
+
+      
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(16)</span></div><div class="category" data-category="MS4lMjBSZWNvZ25pc2U=">1. Recognise <span class="quarto-category-count">(4)</span></div><div class="category" data-category="Mi4lMjBNZWFzdXJl">2. Measure <span class="quarto-category-count">(3)</span></div><div class="category" data-category="My4lMjBFeHBsYWlu">3. Explain <span class="quarto-category-count">(2)</span></div><div class="category" data-category="NC4lMjBQcm9wb3Nl">4. Propose <span class="quarto-category-count">(1)</span></div><div class="category" data-category="NS4lMjBUZXN0">5. Test <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Ni4lMjBJbXBsZW1lbnQ=">6. Implement <span class="quarto-category-count">(3)</span></div><div class="category" data-category="Ny4lMjBBZG9wdA==">7. Adopt <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q29ob3J0JTIwc3R1ZHk=">Cohort study <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RWRpdG9yaWFs">Editorial <span class="quarto-category-count">(1)</span></div><div class="category" data-category="SGVhbHRoJTIwZWNvbm9taWMlMjAlMkYlMjBpbXBsZW1lbnRhdGlvbiUyMHN0dWR5">Health economic / implementation study <span class="quarto-category-count">(1)</span></div><div class="category" data-category="SGVhbHRoJTIwc3lzdGVtcyUyMHJlc2VhcmNo">Health systems research <span class="quarto-category-count">(2)</span></div><div class="category" data-category="SW1wbGVtZW50YXRpb24lMjBwaWxvdA==">Implementation pilot <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TGV0dGVy">Letter <span class="quarto-category-count">(2)</span></div><div class="category" data-category="TWl4ZWQtbWV0aG9kcyUyMHN0dWR5">Mixed-methods study <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TmFycmF0aXZlJTIwcmV2aWV3">Narrative review <span class="quarto-category-count">(2)</span></div><div class="category" data-category="T3JpZ2luYWwlMjByZXNlYXJjaA==">Original research <span class="quarto-category-count">(3)</span></div><div class="category" data-category="UG9saWN5JTIwYW5hbHlzaXM=">Policy analysis <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UXVhbGl0YXRpdmUlMjBzdHVkeQ==">Qualitative study <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title">Issues and Archive</h1>
-</div>
 
-<div>
-  <div class="description">
-    Current issue, articles published online first, and the archive of the Journal of Evidence and Action in Public Health (JEAPH).
+
+
+
+<p>JEAPH publishes each article online as soon as it is accepted and ready (“online first”), then gathers the articles into a quarterly issue. Volume 1, Issue 1 is open for submissions. <a href="./call-for-papers.html">Read the call for manuscripts →</a></p>
+<div class="gj-demo"><b>Example articles.</b> The articles listed here are demonstration entries that show how published work will look. They are not real publications.</div>
+<div id="listing-current-issue" class="quarto-listing quarto-listing-container-default">
+<div class="listing-actions-group">
+   <div class="input-group input-group-sm quarto-listing-sort">
+    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
+    <select id="listing-current-issue-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-current-issue'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
+      <option value="" disabled="" selected="" hidden="">Order By</option>
+      <option value="index" data-direction="asc">Default</option>
+      <option value="listing-title" data-direction="asc">
+        Title
+      </option>
+      <option value="listing-date-sort" data-direction="asc">
+        Date - Oldest
+      </option>
+      <option value="listing-date-sort" data-direction="desc">
+        Date - Newest
+      </option>
+      <option value="listing-author" data-direction="asc">
+        Author
+      </option>
+    </select>
   </div>
+    <div class="input-group input-group-sm quarto-listing-filter">
+      <span class="input-group-text"><i class="bi bi-search"></i></span>
+      <input type="text" class="search form-control" placeholder="Filter">
+    </div>
+</div>
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-categories="UG9saWN5JTIwYW5hbHlzaXMlMkM3LiUyMEFkb3B0" data-listing-date-sort="1796409000000" data-listing-file-modified-sort="1797833173159" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="79">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./articles/jeaph-demo-013.html" class="no-external">From evidence to entitlement: tracing India’s TB nutrition support policy</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('UG9saWN5JTIwYW5hbHlzaXM='); return false;">Policy analysis</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Ny4lMjBBZG9wdA=='); return false;">7. Adopt</div>
+
+</div>
+<div class="delink listing-description"><a href="./articles/jeaph-demo-013.html" class="no-external">
+<p>Policy has changed, but the evidence-to-policy path is undocumented. Traces how trial and programme evidence fed into higher Ni-kshay Poshan Yojana support and community food support.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./articles/jeaph-demo-013.html" class="no-external">
+<div class="listing-date">
+5 Dec 2026
+</div>
+<div class="listing-author">
+Demo Author L
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="SGVhbHRoJTIwc3lzdGVtcyUyMHJlc2VhcmNoJTJDNi4lMjBJbXBsZW1lbnQ=" data-listing-date-sort="1795113000000" data-listing-file-modified-sort="1797833173113" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="88">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./articles/jeaph-demo-006.html" class="no-external">Scaling silicosis screening through the district NCD programme: an implementation research study</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('SGVhbHRoJTIwc3lzdGVtcyUyMHJlc2VhcmNo'); return false;">Health systems research</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Ni4lMjBJbXBsZW1lbnQ='); return false;">6. Implement</div>
+
+</div>
+<div class="delink listing-description"><a href="./articles/jeaph-demo-006.html" class="no-external">
+<p>Pilot success does not guarantee district-wide delivery. Identifies what made scale-up work: a dedicated spirometer per block, a digital register shared with the labour department, and fixed screening days.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./articles/jeaph-demo-006.html" class="no-external">
+<div class="listing-date">
+20 Nov 2026
+</div>
+<div class="listing-author">
+Demo Author A, Demo Author G
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-categories="SGVhbHRoJTIwZWNvbm9taWMlMjAlMkYlMjBpbXBsZW1lbnRhdGlvbiUyMHN0dWR5JTJDNi4lMjBJbXBsZW1lbnQ=" data-listing-date-sort="1794421800000" data-listing-file-modified-sort="1797833173179" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="114">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./articles/jeaph-demo-016.html" class="no-external">After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('SGVhbHRoJTIwZWNvbm9taWMlMjAlMkYlMjBpbXBsZW1lbnRhdGlvbiUyMHN0dWR5'); return false;">Health economic / implementation study</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Ni4lMjBJbXBsZW1lbnQ='); return false;">6. Implement</div>
+
+</div>
+<div class="delink listing-description"><a href="./articles/jeaph-demo-016.html" class="no-external">
+<p>Programme managers need cost and logistics estimates before changing protocols. Models drug costs after generic empagliflozin entered India in March 2025 at a fraction of the original price, and the number of patients eligible under ADA/EASD criteria (demo estimates).</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./articles/jeaph-demo-016.html" class="no-external">
+<div class="listing-date">
+12 Nov 2026
+</div>
+<div class="listing-author">
+Demo Author N, Demo Author O
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="3" data-categories="SGVhbHRoJTIwc3lzdGVtcyUyMHJlc2VhcmNoJTJDNi4lMjBJbXBsZW1lbnQ=" data-listing-date-sort="1793125800000" data-listing-file-modified-sort="1797833173139" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="87">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./articles/jeaph-demo-010.html" class="no-external">Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('SGVhbHRoJTIwc3lzdGVtcyUyMHJlc2VhcmNo'); return false;">Health systems research</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Ni4lMjBJbXBsZW1lbnQ='); return false;">6. Implement</div>
+
+</div>
+<div class="delink listing-description"><a href="./articles/jeaph-demo-010.html" class="no-external">
+<p>Proposed fixes need to work inside routine urban services. Documents the operational changes needed: protocol-based treatment, drug buffer stock, and a digital follow-up list for ASHAs.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./articles/jeaph-demo-010.html" class="no-external">
+<div class="listing-date">
+28 Oct 2026
+</div>
+<div class="listing-author">
+Demo Author H, Demo Author J
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="4" data-categories="SW1wbGVtZW50YXRpb24lMjBwaWxvdCUyQzUuJTIwVGVzdA==" data-listing-date-sort="1786386600000" data-listing-file-modified-sort="1797833173107" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="86">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./articles/jeaph-demo-005.html" class="no-external">Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('SW1wbGVtZW50YXRpb24lMjBwaWxvdA=='); return false;">Implementation pilot</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('NS4lMjBUZXN0'); return false;">5. Test</div>
+
+</div>
+<div class="delink listing-description"><a href="./articles/jeaph-demo-005.html" class="no-external">
+<p>Unknown whether PHC staff can screen reliably for silicosis. Trained CHOs produced acceptable spirometry in most tests; screening found new cases referred for compensation (demo figures).</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./articles/jeaph-demo-005.html" class="no-external">
+<div class="listing-date">
+11 Aug 2026
+</div>
+<div class="listing-author">
+Demo Author C, Demo Author F
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="5" data-categories="Q29ob3J0JTIwc3R1ZHklMkM1LiUyMFRlc3Q=" data-listing-date-sort="1784140200000" data-listing-file-modified-sort="1797833173153" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="92">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./articles/jeaph-demo-012.html" class="no-external">Food baskets for TB patients through a community partnership: outcomes from a district cohort</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('Q29ob3J0JTIwc3R1ZHk='); return false;">Cohort study</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('NS4lMjBUZXN0'); return false;">5. Test</div>
+
+</div>
+<div class="delink listing-description"><a href="./articles/jeaph-demo-012.html" class="no-external">
+<p>Programme-scale evidence for nutrition support delivered by community partners is limited. Patients receiving monthly food baskets had better weight gain and treatment success than the year before (demo figures).</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./articles/jeaph-demo-012.html" class="no-external">
+<div class="listing-date">
+16 Jul 2026
+</div>
+<div class="listing-author">
+Demo Author K, Demo Author L
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="6" data-categories="T3JpZ2luYWwlMjByZXNlYXJjaCUyQzIuJTIwTWVhc3VyZQ==" data-listing-date-sort="1782757800000" data-listing-file-modified-sort="1797833173173" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="101">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./articles/jeaph-demo-015.html" class="no-external">Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('T3JpZ2luYWwlMjByZXNlYXJjaA=='); return false;">Original research</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Mi4lMjBNZWFzdXJl'); return false;">2. Measure</div>
+
+</div>
+<div class="delink listing-description"><a href="./articles/jeaph-demo-015.html" class="no-external">
+<p>No local data on how many high-risk patients get guideline-recommended drugs. Among patients with CKD (eGFR or albuminuria criteria), only a small minority were on an SGLT2 inhibitor (demo figures); nearly all were on metformin with or without a sulfonylurea.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./articles/jeaph-demo-015.html" class="no-external">
+<div class="listing-date">
+30 Jun 2026
+</div>
+<div class="listing-author">
+Demo Author M, Demo Author N
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="7" data-categories="UXVhbGl0YXRpdmUlMjBzdHVkeSUyQzMuJTIwRXhwbGFpbg==" data-listing-date-sort="1780943400000" data-listing-file-modified-sort="1797833173130" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="80">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./articles/jeaph-demo-009.html" class="no-external">Lost after diagnosis: patient and provider barriers to continued hypertension treatment</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('UXVhbGl0YXRpdmUlMjBzdHVkeQ=='); return false;">Qualitative study</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('My4lMjBFeHBsYWlu'); return false;">3. Explain</div>
+
+</div>
+<div class="delink listing-description"><a href="./articles/jeaph-demo-009.html" class="no-external">
+<p>Patients stop medicines soon after diagnosis. Barriers: loss of daily wages for clinic visits, 7-day refills, belief that BP medicine is needed only when symptomatic.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./articles/jeaph-demo-009.html" class="no-external">
+<div class="listing-date">
+9 Jun 2026
+</div>
+<div class="listing-author">
+Demo Author I
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="8" data-categories="TmFycmF0aXZlJTIwcmV2aWV3JTJDNC4lMjBQcm9wb3Nl" data-listing-date-sort="1779647400000" data-listing-file-modified-sort="1797833173101" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="102">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./articles/jeaph-demo-004.html" class="no-external">A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('TmFycmF0aXZlJTIwcmV2aWV3'); return false;">Narrative review</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('NC4lMjBQcm9wb3Nl'); return false;">4. Propose</div>
+
+</div>
+<div class="delink listing-description"><a href="./articles/jeaph-demo-004.html" class="no-external">
+<p>Interventions are scattered across sectors with no package suited to small, informal units. Synthesises evidence into a three-part package: engineering control (wet cutting), PPE, and secondary prevention through screening at PHC.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./articles/jeaph-demo-004.html" class="no-external">
+<div class="listing-date">
+25 May 2026
+</div>
+<div class="listing-author">
+Demo Author B, Demo Author E
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="9" data-categories="TWl4ZWQtbWV0aG9kcyUyMHN0dWR5JTJDMy4lMjBFeHBsYWlu" data-listing-date-sort="1776450600000" data-listing-file-modified-sort="1797833173094" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="86">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./articles/jeaph-demo-003.html" class="no-external">Why dry cutting persists: a mixed-methods study of dust exposure among stone workers</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('TWl4ZWQtbWV0aG9kcyUyMHN0dWR5'); return false;">Mixed-methods study</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('My4lMjBFeHBsYWlu'); return false;">3. Explain</div>
+
+</div>
+<div class="delink listing-description"><a href="./articles/jeaph-demo-003.html" class="no-external">
+<p>Dust-control measures are known but rarely used in small units. Shows that piece-rate wages, water scarcity and no enforcement drive dry cutting; workers see breathlessness as normal ageing.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./articles/jeaph-demo-003.html" class="no-external">
+<div class="listing-date">
+18 Apr 2026
+</div>
+<div class="listing-author">
+Demo Author D
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="10" data-categories="T3JpZ2luYWwlMjByZXNlYXJjaCUyQzIuJTIwTWVhc3VyZQ==" data-listing-date-sort="1775154600000" data-listing-file-modified-sort="1797833173125" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="80">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./articles/jeaph-demo-008.html" class="no-external">Hypertension care cascade in three urban slums: a community-based survey</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('T3JpZ2luYWwlMjByZXNlYXJjaA=='); return false;">Original research</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Mi4lMjBNZWFzdXJl'); return false;">2. Measure</div>
+
+</div>
+<div class="delink listing-description"><a href="./articles/jeaph-demo-008.html" class="no-external">
+<p>No local cascade data to plan services. Only a small minority of adults with hypertension had controlled BP (demo figures); drop-off was largest between diagnosis and continued treatment.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./articles/jeaph-demo-008.html" class="no-external">
+<div class="listing-date">
+3 Apr 2026
+</div>
+<div class="listing-author">
+Demo Author H, Demo Author I
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="11" data-categories="T3JpZ2luYWwlMjByZXNlYXJjaCUyQzIuJTIwTWVhc3VyZQ==" data-listing-date-sort="1772389800000" data-listing-file-modified-sort="1797833173089" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="99">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./articles/jeaph-demo-002.html" class="no-external">Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('T3JpZ2luYWwlMjByZXNlYXJjaA=='); return false;">Original research</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Mi4lMjBNZWFzdXJl'); return false;">2. Measure</div>
+
+</div>
+<div class="delink listing-description"><a href="./articles/jeaph-demo-002.html" class="no-external">
+<p>No local estimate of silicosis burden exists to justify a screening programme. First district estimate: about one in four workers with ≥5 years’ exposure had abnormal spirometry or radiological silicosis (demo figures).</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./articles/jeaph-demo-002.html" class="no-external">
+<div class="listing-date">
+2 Mar 2026
+</div>
+<div class="listing-author">
+Demo Author C, Demo Author A
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="12" data-categories="TGV0dGVyJTJDMS4lMjBSZWNvZ25pc2U=" data-listing-date-sort="1771525800000" data-listing-file-modified-sort="1797833173167" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="105">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./articles/jeaph-demo-014.html" class="no-external">Guidelines moved beyond ‘metformin first’: can public-sector patients follow?</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('TGV0dGVy'); return false;">Letter</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('MS4lMjBSZWNvZ25pc2U='); return false;">1. Recognise</div>
+
+</div>
+<div class="delink listing-description"><a href="./articles/jeaph-demo-014.html" class="no-external">
+<p>International guidelines recommend SGLT2 inhibitors or GLP-1 RAs for people with CVD, heart failure or CKD, but these drugs are rarely available in public facilities. Highlights the gap between the new recommendations and what NP-NCD patients actually receive.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./articles/jeaph-demo-014.html" class="no-external">
+<div class="listing-date">
+20 Feb 2026
+</div>
+<div class="listing-author">
+Demo Author M
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="13" data-categories="TmFycmF0aXZlJTIwcmV2aWV3JTJDMS4lMjBSZWNvZ25pc2U=" data-listing-date-sort="1771007400000" data-listing-file-modified-sort="1797833173120" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="86">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./articles/jeaph-demo-007.html" class="no-external">The rule of halves revisited: why hypertension control remains elusive in India’s cities</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('TmFycmF0aXZlJTIwcmV2aWV3'); return false;">Narrative review</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('MS4lMjBSZWNvZ25pc2U='); return false;">1. Recognise</div>
+
+</div>
+<div class="delink listing-description"><a href="./articles/jeaph-demo-007.html" class="no-external">
+<p>National data show high prevalence but low control, worst among the urban poor. Pulls together national survey evidence that awareness, treatment and control fall at each step of the care cascade.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./articles/jeaph-demo-007.html" class="no-external">
+<div class="listing-date">
+14 Feb 2026
+</div>
+<div class="listing-author">
+Demo Author H
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="14" data-categories="RWRpdG9yaWFsJTJDMS4lMjBSZWNvZ25pc2U=" data-listing-date-sort="1769538600000" data-listing-file-modified-sort="1797833173144" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="84">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./articles/jeaph-demo-011.html" class="no-external">Food first: undernutrition as the forgotten driver of tuberculosis in India</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('RWRpdG9yaWFs'); return false;">Editorial</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('MS4lMjBSZWNvZ25pc2U='); return false;">1. Recognise</div>
+
+</div>
+<div class="delink listing-description"><a href="./articles/jeaph-demo-011.html" class="no-external">
+<p>Undernutrition is the largest attributable risk factor for TB in India, yet nutrition support has been an afterthought. Frames undernutrition as a modifiable TB driver needing programmatic action.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./articles/jeaph-demo-011.html" class="no-external">
+<div class="listing-date">
+28 Jan 2026
+</div>
+<div class="listing-author">
+Demo Author K
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="15" data-categories="TGV0dGVyJTJDMS4lMjBSZWNvZ25pc2U=" data-listing-date-sort="1767983400000" data-listing-file-modified-sort="1797833173081" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="105">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./articles/jeaph-demo-001.html" class="no-external">Breathlessness among stone-crusher workers: a signal from a rural health camp</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('TGV0dGVy'); return false;">Letter</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('MS4lMjBSZWNvZ25pc2U='); return false;">1. Recognise</div>
+
+</div>
+<div class="delink listing-description"><a href="./articles/jeaph-demo-001.html" class="no-external">
+<p>Several young stone-crusher workers attending a health camp reported progressive breathlessness; none had ever had a chest X-ray or spirometry. Flags a hidden occupational disease cluster that is invisible in routine PHC data.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./articles/jeaph-demo-001.html" class="no-external">
+<div class="listing-date">
+10 Jan 2026
+</div>
+<div class="listing-author">
+Demo Author A, Demo Author B
+</div>
+</a>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
 </div>
 
 
-<div class="quarto-title-meta">
-
-    
-  
-    
-  </div>
-  
 
 
-</header>
-
-
-<link rel="stylesheet" href="gjph.css">
-<div class="jx-mast">
-  <a class="jx-brand" href="index.html" aria-label="JEAPH home"><img src="brand/jeaph-logo-white.svg" alt="Journal of Evidence and Action in Public Health: Path to Action"></a>
-  <ul class="jx-facts">
-    <li><b>Online ISSN</b> applied for</li>
-    <li><b>Open access</b> CC BY 4.0</li>
-    <li><b>No fees</b> for authors or readers</li>
-    <li><b>Peer review</b> double-blind</li>
-    <li><b>Publisher</b> EpiPulse</li>
-  </ul>
-</div>
-<nav class="jx-nav" aria-label="Journal">
-  <a href="index.html">Home</a>
-  <a href="about.html">About</a>
-  <a href="issues.html">Issues</a>
-  <a href="call-for-papers.html">Call for papers</a>
-  <a href="for-authors.html">For authors</a>
-  <a href="for-reviewers.html">For reviewers</a>
-  <a href="editorial-board.html">Editorial board</a>
-  <a href="policies.html">Policies</a>
-  <a href="network.html">Evidence network</a>
-  <a class="jx-submit" href="submit.html">Submit</a>
-</nav>
-<script>
-(function () {
-  const here = location.pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('.jx-nav a').forEach(a => { if (a.getAttribute('href') === here) a.classList.add('on'); });
-})();
-</script>
-<script src="gjph.js"></script>
-<style>
-.is-cur { display:grid; grid-template-columns:170px 1fr; gap:1.2rem; background:#fff; border:1px solid var(--gj-line); border-radius:1rem; padding:1.2rem; margin:1rem 0 1.6rem; }
-.is-cover { background:linear-gradient(160deg,#0b3d37,#14532d); color:#fff; border-radius:.6rem; padding:.9rem; display:flex; flex-direction:column; justify-content:space-between; min-height:220px; }
-.is-cover img { width:100%; }
-.is-cover .v { font-size:.8rem; color:#F2B632; font-weight:700; letter-spacing:.06em; }
-.is-toc { list-style:none; padding:0; margin:.4rem 0 0; }
-.is-toc li { padding:.7rem 0; border-bottom:1px solid #eef1ef; }
-.is-toc .ty { font-size:.72rem; text-transform:uppercase; letter-spacing:.06em; color:#c2410c; font-weight:700; }
-.is-toc a { font-weight:700; color:#14211d; text-decoration:none; }
-.is-toc a:hover { text-decoration:underline; }
-.is-toc .au { font-size:.85rem; color:#55625d; }
-.is-arch { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:.8rem; }
-.is-arch div { border:1px dashed #c9bda6; border-radius:.8rem; padding:.8rem; background:#fbfaf6; font-size:.88rem; color:#8a7d66; }
-@media (max-width:700px) { .is-cur { grid-template-columns:1fr; } }
-</style>
-
-<h2 class="anchored">Current issue</h2>
-<div class="is-cur">
-  <div class="is-cover">
-    <img src="brand/jeaph-logo-white.svg" alt="JEAPH">
-    <div><div class="v">VOLUME 1 · ISSUE 1</div><div style="font-size:.9rem">March 2027</div></div>
-  </div>
-  <div>
-    <p><b>Volume 1, Issue 1 (March 2027) is in preparation.</b> JEAPH publishes articles online as soon as they are accepted and ready ("online first"), then collects them into a quarterly issue.</p>
-    <p>Submissions for the first issue are open. <a href="call-for-papers.html">Read the call for papers →</a></p>
-    <div class="gj-demo" style="margin:.6rem 0 0"><b>Example articles.</b> The entries below are demonstration articles that show how published work will appear. They are not real publications.</div>
-    <ul class="is-toc" id="is-toc"><li>Loading…</li></ul>
-  </div>
-</div>
-
-<h2 class="anchored">Archive</h2>
-<div class="is-arch">
-  <div><b>Volume 1 (2027)</b><br>Issue 1 · March: in preparation<br>Issue 2 · June<br>Issue 3 · September<br>Issue 4 · December</div>
-</div>
-
-<script>
-GJ.load().then(data => {
-  const {el} = GJ;
-  const arts = [...data.articles].sort((a, b) => (a.article_type > b.article_type ? 1 : -1) || a.published.localeCompare(b.published));
-  document.getElementById('is-toc').replaceChildren(...arts.map(a => el('li', {},
-    el('div', {class: 'ty'}, a.article_type, a.demo ? ' · Example' : ''),
-    el('a', {href: `article.html?id=${encodeURIComponent(a.id)}`}, a.title),
-    el('div', {class: 'au'}, `${(a.authors || []).join(', ')} · Published online ${GJ.fmtDate(a.published)}`),
-    el('div', {class: 'gj-meta', style: 'margin-top:.25rem'}, GJ.chip(data, a.stage), ...GJ.badges(a)))));
-});
-</script>
-
-
-
-</main> <!-- /main -->
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -470,7 +830,7 @@ GJ.load().then(data => {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/epipulse\.github\.io\/website-\/jeaph");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -484,6 +844,11 @@ GJ.load().then(data => {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
@@ -801,7 +1166,7 @@ GJ.load().then(data => {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>EpiPulse | Evidence to Action in Public Health</p>
+<p><strong>Journal of Evidence and Action in Public Health</strong> · <em>Path to Action</em><br> Open access (CC BY 4.0) · No fees · Online ISSN applied for</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
@@ -809,13 +1174,18 @@ GJ.load().then(data => {
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item">
-    <a class="nav-link" href="../transparency.html">
-<p>Transparency</p>
+    <a class="nav-link" href="./about.html">
+<p>About</p>
 </a>
   </li>  
     <li class="nav-item">
-    <a class="nav-link" href="../support_us.html">
-<p>Support Us</p>
+    <a class="nav-link" href="./policies.html">
+<p>Policies</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./about.html#contact">
+<p>Contact</p>
 </a>
   </li>  
 </ul>
@@ -826,5 +1196,5 @@ GJ.load().then(data => {
 
 
 
-<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>

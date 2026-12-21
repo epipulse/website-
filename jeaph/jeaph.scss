@@ -1,0 +1,37 @@
+/*-- scss:defaults --*/
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap");
+$primary: #0e6b61;
+$secondary: #0b2f2a;
+$dark: #0b2f2a;
+$body-color: #1c2624;
+$link-color: #0e6b61;
+$font-family-sans-serif: "Inter", "Segoe UI", system-ui, sans-serif;
+$headings-font-family: "Source Serif 4", Georgia, serif;
+$font-size-root: 17px;
+$navbar-bg: #0b2f2a;
+$navbar-fg: #e6f2ee;
+$navbar-hl: #F2B632;
+$footer-bg: #0b2f2a;
+$footer-fg: #cfe3dc;
+$headings-color: #0b2f2a;
+
+/*-- scss:rules --*/
+html { scroll-behavior: smooth; }
+body { background: #fbfcfb; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { font-weight: 700; letter-spacing: -0.01em; }
+h2 { margin-top: 2.2rem; }
+.navbar { box-shadow: 0 2px 14px rgba(0,0,0,.18); padding-top: .35rem; padding-bottom: .35rem; }
+.navbar-brand img, .navbar-logo { max-height: 52px !important; height: 52px; }
+.navbar .nav-link { font-weight: 600; font-size: .95rem; }
+.navbar-nav.ms-auto .nav-link, #navbarCollapse .ms-auto .nav-item:last-child .nav-link {
+  background: #c2410c; color: #fff !important; border-radius: .5rem; padding: .4rem 1rem !important; margin-left: .5rem; }
+.navbar .dropdown-menu { border: 0; box-shadow: 0 12px 32px rgba(0,0,0,.16); border-radius: .6rem; }
+.nav-footer { font-size: .85rem; }
+.nav-footer a { color: #F2B632; }
+/* Full-width pages: keep text readable but let layout breathe */
+.page-layout-full #quarto-content { max-width: 1440px; margin: 0 auto; padding-left: 2rem; padding-right: 2rem; }
+main.content { line-height: 1.7; }
+.quarto-title-banner { background: linear-gradient(120deg,#0b2f2a,#0e4c45 60%,#14532d) !important; }
+.quarto-title-meta-heading { color: #0e6b61; }
+table { font-size: .92rem; }
+.listing-categories .listing-category { background: #eef6f2; border-color: #cfe3dc; color: #0e6b61; }

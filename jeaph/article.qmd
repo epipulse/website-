@@ -1,83 +1,13 @@
 ---
-aliases:
-  - /gjph/article.html
-  - /journal/article.html
-title: "JEAPH Article"
-description: "A JEAPH article as an evidence-to-action mind map."
-toc: false
+title: "Article"
+search: false
 ---
 
-{{< include _masthead.qmd >}}
-
 ```{=html}
-<script src="gjph.js"></script>
-
-
-<div id="gj-article"><p>Loading article…</p></div>
-
 <script>
-GJ.load().then(data => {
-  const {el} = GJ;
-  const id = new URLSearchParams(location.search).get('id') || data.articles[0].id;
-  const a = data.articles.find(x => x.id === id);
-  const box = document.getElementById('gj-article');
-  if (!a) { box.replaceChildren(el('p', {}, 'Article not found. '), el('a', {href: 'index.html'}, 'Back to the journal')); return; }
-  document.title = a.title + ' – JEAPH';
-  const stage = GJ.stageOf(data, a.stage), thread = GJ.threadOf(data, a.thread);
-  const byId = x => data.articles.find(y => y.id === x);
-  const buildsOn = (a.cites_internal || []).map(byId).filter(Boolean);
-  const builtOnBy = data.articles.filter(x => (x.cites_internal || []).includes(a.id));
-  const threadArts = data.articles.filter(x => x.thread === a.thread).sort((p, q) => GJ.stageOf(data, p.stage).n - GJ.stageOf(data, q.stage).n || p.published.localeCompare(q.published));
-  const pos = threadArts.indexOf(a);
-  const link = x => el('a', {href: `article.html?id=${x.id}`}, x.title);
-  const vancouver = r => `${r.first_author} et al. ${r.title} ${r.venue ? r.venue + '. ' : ''}${r.year}.`;
-
-  const mm = el('div');
-  const artNo = 'e' + (a.id.match(/(\d+)$/) || ['', '000'])[1];
-  const au = a.authors.map(n => n.replace(/\./g, ''));
-  const citeText = `${au.slice(0, 6).join(', ')}${au.length > 6 ? ', et al' : ''}. ${a.title}. J Evid Action Public Health. ${a.published.slice(0, 4)};1:${artNo}.${a.doi ? ' doi:' + a.doi.replace('https://doi.org/', '') : ''}`;
-  const copyBtn = el('button', {type: 'button', class: 'gj-btn ghost', style: 'padding:.3rem .9rem;font-size:.8rem;margin-top:.5rem',
-    onclick: async () => { await navigator.clipboard.writeText(citeText); copyBtn.textContent = 'Copied ✓'; setTimeout(() => copyBtn.textContent = 'Copy citation', 2000); }}, 'Copy citation');
-  const citeBox = el('div', {class: 'jx-cite'}, el('h4', {}, 'How to cite this article'), el('code', {}, citeText), el('div', {}, copyBtn));
-  box.replaceChildren(
-    a.demo ? el('div', {class: 'gj-demo'}, el('b', {}, 'Demonstration article.'), ' This entry shows how JEAPH articles will be presented. It is not a real publication; its references and MeSH terms are real.') : null,
-    el('div', {class: 'gj-meta'}, GJ.chip(data, a.stage), ...GJ.badges(a), `${a.article_type} · Published ${GJ.fmtDate(a.published)}`),
-    el('h1', {style: 'margin-top:.6rem'}, a.title),
-    el('p', {class: 'gj-meta', style: 'font-size:.95rem'}, a.authors.join(', ') + (a.doi ? ' · ' : ''), a.doi ? el('a', {href: 'https://doi.org/' + a.doi.replace('https://doi.org/', '')}, a.doi) : null),
-    el('div', {class: 'jx-dates'}, el('span', {class: 'jx-oa'}, '🔓 Open access'),
-      el('span', {}, 'Published online: ' + GJ.fmtDate(a.published)),
-      el('span', {}, `JEAPH ${a.published.slice(0, 4)}; 1: ${artNo}`),
-      el('span', {}, 'Licence: CC BY 4.0'),
-      el('a', {href: '#', onclick: e => { e.preventDefault(); window.print(); }}, 'Print / save as PDF')),
-    citeBox,
-    el('h2', {}, 'Where this article sits'),
-    el('p', {}, el('b', {}, 'Problem thread: '), thread.title, ' · ', el('a', {href: `network.html?thread=${thread.id}`}, 'view the thread in the network')),
-    GJ.pathway(data, a.stage),
-    el('h2', {}, 'Article mind map'),
-    mm,
-    a.policy || a.actionable ? el('div', {class: 'gj-demo', style: 'background:#fff3c4;border-color:#e0a100'},
-      el('b', {}, a.policy ? '★ Policy / practice link: ' : '⚑ Actionable: '), a.policy || a.action) : null,
-    el('h2', {}, 'Evidence links'),
-    el('p', {}, el('b', {}, 'Builds on (JEAPH): ')), buildsOn.length ? el('ul', {}, buildsOn.map(x => el('li', {}, link(x)))) : el('p', {class: 'gj-meta'}, 'This article starts the thread.'),
-    el('p', {}, el('b', {}, 'Built on by (JEAPH): ')), builtOnBy.length ? el('ul', {}, builtOnBy.map(x => el('li', {}, link(x)))) : el('p', {class: 'gj-meta'}, 'No later JEAPH article yet. Could yours be next?'),
-    el('p', {}, el('b', {}, 'MeSH terms: ')),
-    el('div', {class: 'gj-tags'}, a.mesh_ids.map(mid => { const m = data.mesh[mid] || {term: mid};
-      return el('a', {class: 'gj-tag', href: m.id ? `https://meshb.nlm.nih.gov/record/ui?ui=${m.id}` : '#', target: '_blank', rel: 'noopener', title: (m.branches || []).map(b => b.code + ' ' + b.name).join('; ')}, m.term); })),
-    el('h2', {}, 'References'),
-    a.ref_ids.length ? el('ol', {}, a.ref_ids.map(rid => { const r = data.references[rid];
-      return el('li', {}, vancouver(r) + ' ', r.doi ? el('a', {href: r.doi, target: '_blank', rel: 'noopener'}, r.doi.replace('https://doi.org/', 'doi:')) : null,
-        el('span', {class: 'gj-meta'}, ` · cited ${r.cited_by_count.toLocaleString('en-IN')} times`)); }))
-      : el('p', {class: 'gj-meta'}, 'Only JEAPH articles are cited (see Evidence links).'),
-    el('h2', {}, 'Continue along the thread'),
-    el('p', {}, pos > 0 ? el('a', {class: 'gj-btn ghost', href: `article.html?id=${threadArts[pos - 1].id}`}, '← Previous step') : null, ' ',
-      pos < threadArts.length - 1 ? el('a', {class: 'gj-btn', href: `article.html?id=${threadArts[pos + 1].id}`}, 'Next step →')
-        : el('a', {class: 'gj-btn', href: `submit.html?thread=${a.thread}`}, 'Take this thread further: submit')),
-    el('p', {class: 'gj-meta', style: 'margin-top:1.5rem;border-top:1px solid #e5e7e6;padding-top:.8rem'},
-      '© The authors. Published by EpiPulse in the Journal of Evidence and Action in Public Health under the ',
-      el('a', {href: 'https://creativecommons.org/licenses/by/4.0/', target: '_blank', rel: 'noopener'}, 'Creative Commons Attribution 4.0 licence'),
-      ', which permits use, sharing and adaptation with appropriate credit.'));
-
-  GJ.mindMap(mm, {...a, stageLabel: `Step ${stage.n} · ${stage.label}`, threadTitle: thread.title});
-});
+// Old article links (article.html?id=...) now go to the article's own page.
+const id = (new URLSearchParams(location.search).get('id') || '').replace('gjph-demo-', 'jeaph-demo-');
+location.replace(id ? `articles/${id}.html` : 'archive.html');
 </script>
+<p>Redirecting to the article… <a href="archive.html">All articles</a></p>
 ```

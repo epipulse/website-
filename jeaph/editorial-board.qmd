@@ -1,15 +1,12 @@
 ---
-aliases:
-  - /gjph/editorial-board.html
+title-block-banner: true
 title: "Editorial Board"
 description: "The editorial board of the Journal of Evidence and Action in Public Health (JEAPH), published by EpiPulse."
 toc: false
 ---
 
-{{< include _masthead.qmd >}}
 
 ```{=html}
-<link rel="stylesheet" href="gjph.css">
 <style>
 .eb-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:1rem; margin:1rem 0 1.5rem; }
 .eb-card { background:var(--gj-card); border:1px solid var(--gj-line); border-radius:1rem; padding:1rem 1.1rem; }
@@ -21,7 +18,6 @@ toc: false
 </style>
 ```
 
-# Editorial Board
 
 
 The founding editorial board is being formed. Every manuscript is handled by an editor with no conflict of interest, and editors never handle their own papers or papers from their own department. Board members are listed with their position, institution and ORCID iD.

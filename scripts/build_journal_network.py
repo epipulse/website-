@@ -1,6 +1,7 @@
 """Build jeaph/data/network.json for the JEAPH evidence network.
 
-Reads jeaph/data/articles_source.json (metadata supplied with each article)
+Reads the article files jeaph/articles/*.qmd (the `jeaph:` block in each front matter;
+stages and threads come from jeaph/data/articles_source.json)
 and enriches it with:
   * real reference records from OpenAlex (matched on title, or on DOI if given),
   * official MeSH descriptor IDs and tree branches from the NLM MeSH API,
@@ -223,8 +224,33 @@ def build_topics(articles):
         o.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def read_articles():
+    """Each article is a QMD file; its front matter holds the journal metadata."""
+    import yaml  # PyYAML
+    arts = []
+    for f in sorted((ROOT / "jeaph" / "articles").glob("*.qmd")):
+        if f.name.startswith("_"):
+            continue
+        fm = yaml.safe_load(f.read_text(encoding="utf-8").split("---", 2)[1])
+        j = dict(fm.get("jeaph") or {})
+        j.setdefault("id", f.stem)
+        j["title"] = fm["title"]
+        j["authors"] = [a["name"] if isinstance(a, dict) else a for a in fm.get("author", [])]
+        j["published"] = str(fm.get("date"))
+        j["doi"] = (fm.get("citation") or {}).get("doi")
+        j["url"] = f"articles/{f.stem}.html"
+        arts.append(j)
+    return arts
+
+
 def main():
     src = json.loads(SOURCE.read_text(encoding="utf-8"))
+    src["articles"] = read_articles()
+    known = {t["id"] for t in src["threads"]}
+    for a in src["articles"]:  # an article may start a new problem thread
+        if a.get("thread") and a["thread"] not in known:
+            src["threads"].append({"id": a["thread"], "title": a["title"], "problem": a.get("problem", "")})
+            known.add(a["thread"])
     refs, mesh, links, unmatched, externals = {}, {}, [], [], {}
 
     for art in src["articles"]:

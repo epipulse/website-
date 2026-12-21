@@ -1,0 +1,72 @@
+---
+title: 'Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield'
+author:
+- name: Demo Author C
+  affiliation: Demonstration entry (not a real author)
+- name: Demo Author F
+  affiliation: Demonstration entry (not a real author)
+date: '2026-08-11'
+categories:
+- Implementation pilot
+- 5. Test
+abstract: Unknown whether PHC staff can screen reliably for silicosis. Trained CHOs produced acceptable spirometry in most tests; screening found new cases referred for compensation (demo figures).
+keywords:
+- Silicosis
+- Spirometry
+- Primary Health Care
+- Feasibility Studies
+citation:
+  page: e005
+jeaph:
+  id: jeaph-demo-005
+  demo: true
+  thread: silicosis
+  stage: test
+  article_type: Implementation pilot
+  problem: Unknown whether PHC staff can screen reliably for silicosis.
+  contribution: Trained CHOs produced acceptable spirometry in most tests; screening found new cases referred for compensation (demo figures).
+  measure: Acceptability and repeatability of spirometry (ATS/ERS criteria), case yield, referral completion.
+  action: Supports adding occupational history and spirometry to AAM services in mining districts.
+  implementation: Training time, cost per worker screened, and referral pathway documented.
+  next_questions: How can this scale district-wide, and who pays?
+  actionable: true
+  policy: null
+  mesh:
+  - Silicosis
+  - Spirometry
+  - Primary Health Care
+  - Feasibility Studies
+  cites_internal:
+  - jeaph-demo-004
+  - jeaph-demo-002
+  references:
+  - title: Standardization of Spirometry 2019 Update. An Official American Thoracic Society and European Respiratory Society Technical Statement
+---
+
+{{< include ../_article-top.qmd >}}
+
+## The problem
+
+Unknown whether PHC staff can screen reliably for silicosis.
+
+## What this article adds
+
+Trained CHOs produced acceptable spirometry in most tests; screening found new cases referred for compensation (demo figures).
+
+## How it is measured
+
+Acceptability and repeatability of spirometry (ATS/ERS criteria), case yield, referral completion.
+
+## Action proposed or tested
+
+Supports adding occupational history and spirometry to AAM services in mining districts.
+
+## Implementation
+
+Training time, cost per worker screened, and referral pathway documented.
+
+## Questions for the next study
+
+How can this scale district-wide, and who pays?
+
+{{< include ../_article-map.qmd >}}

@@ -1,0 +1,73 @@
+---
+title: 'After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme'
+author:
+- name: Demo Author N
+  affiliation: Demonstration entry (not a real author)
+- name: Demo Author O
+  affiliation: Demonstration entry (not a real author)
+date: '2026-11-12'
+categories:
+- Health economic / implementation study
+- 6. Implement
+abstract: Programme managers need cost and logistics estimates before changing protocols. Models drug costs after generic empagliflozin entered India in March 2025 at a fraction of the original price, and the number of patients eligible under ADA/EASD criteria (demo estimates).
+keywords:
+- Diabetes Mellitus, Type 2
+- Sodium-Glucose Transporter 2 Inhibitors
+- Drugs, Generic
+- Costs and Cost Analysis
+citation:
+  page: e016
+jeaph:
+  id: jeaph-demo-016
+  demo: true
+  thread: t2dm-first-line
+  stage: implement
+  article_type: Health economic / implementation study
+  problem: Programme managers need cost and logistics estimates before changing protocols.
+  contribution: Models drug costs after generic empagliflozin entered India in March 2025 at a fraction of the original price, and the number of patients eligible under ADA/EASD criteria (demo estimates).
+  measure: Budget impact, number needed to treat, and stock-out risk.
+  action: 'Proposes a stepwise protocol: metformin for most patients; SGLT2 inhibitor added from diagnosis for those with CKD, heart failure or CVD.'
+  implementation: Procurement through state drug corporations; protocol cards for CHOs at Ayushman Arogya Mandirs.
+  next_questions: 'Missing: a pragmatic evaluation of the protocol in routine care (stage 5 gap).'
+  actionable: true
+  policy: null
+  mesh:
+  - Diabetes Mellitus, Type 2
+  - Sodium-Glucose Transporter 2 Inhibitors
+  - Drugs, Generic
+  - Costs and Cost Analysis
+  cites_internal:
+  - jeaph-demo-015
+  - jeaph-demo-014
+  references:
+  - title: Management of Hyperglycemia in Type 2 Diabetes, 2022. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)
+  - title: 'SGLT2 inhibitors for primary and secondary prevention of cardiovascular and renal outcomes in type 2 diabetes: a systematic review and meta-analysis of cardiovascular outcome trials'
+---
+
+{{< include ../_article-top.qmd >}}
+
+## The problem
+
+Programme managers need cost and logistics estimates before changing protocols.
+
+## What this article adds
+
+Models drug costs after generic empagliflozin entered India in March 2025 at a fraction of the original price, and the number of patients eligible under ADA/EASD criteria (demo estimates).
+
+## How it is measured
+
+Budget impact, number needed to treat, and stock-out risk.
+
+## Action proposed or tested
+
+Proposes a stepwise protocol: metformin for most patients; SGLT2 inhibitor added from diagnosis for those with CKD, heart failure or CVD.
+
+## Implementation
+
+Procurement through state drug corporations; protocol cards for CHOs at Ayushman Arogya Mandirs.
+
+## Questions for the next study
+
+Missing: a pragmatic evaluation of the protocol in routine care (stage 5 gap).
+
+{{< include ../_article-map.qmd >}}

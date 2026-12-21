@@ -1,17 +1,12 @@
 ---
-aliases:
-  - /gjph/topics.html
-  - /journal/topics.html
 title: "JEAPH Topic Explorer"
 description: "Follow a broad topic (for example NCD → diabetes → type 2 diabetes treatment) down to a practice change, and see the world evidence and the JEAPH articles that led to it or were built on it."
 toc: false
 page-layout: full
 ---
 
-{{< include _masthead.qmd >}}
 
 ```{=html}
-<link rel="stylesheet" href="gjph.css">
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <script src="gjph.js"></script>
 <style>
@@ -36,7 +31,6 @@ page-layout: full
 </style>
 ```
 
-# Topic Explorer
 
 
 Start from a **broad topic** and narrow it down. When a topic has seen a **practice or policy change**, the explorer lays out on a timeline the world evidence that led to it, the guidelines that adopted it, and the work published after it. JEAPH articles on the same question are added, so you can see whether this journal has contributed. Everything is linked by real citations (from OpenAlex). Click any point to light up the chain of evidence behind it and the work it led to.
@@ -51,7 +45,7 @@ Start from a **broad topic** and narrow it down. When a topic has seen a **pract
 <script>
 (async function () {
   const {el} = GJ;
-  const [net, tp] = await Promise.all([GJ.load(), fetch('data/topics.json', {cache: 'no-cache'}).then(r => r.json())]);
+  const [net, tp] = await Promise.all([GJ.load(), fetch(GJ.base + 'data/topics.json', {cache: 'no-cache'}).then(r => r.json())]);
   const tree = tp.tree, byId = Object.fromEntries(tree.map(n => [n.id, n]));
   const kids = id => tree.filter(n => n.parent === id);
   const LANES = [
@@ -126,7 +120,7 @@ Start from a **broad topic** and narrow it down. When a topic has seen a **pract
     if (t.question) body.append(el('p', {}, el('b', {}, 'The question for this map: '), t.question));
 
     // Nodes: world works + JEAPH articles
-    const gj = t.gjph.map(id => net.articles.find(a => a.id === id)).filter(Boolean);
+    const gj = (t.jeaph || t.gjph || []).map(id => net.articles.find(a => a.id === id)).filter(Boolean);
     const nodes = t.works.map(w => ({...w, kind: 'work', lane: laneOf[w.role]}))
       .concat(gj.map(a => ({id: a.id, kind: 'gjph', lane: laneOf.gjph, year: +a.published.slice(0, 4) + (+a.published.slice(5, 7) - 1) / 12,
         title: a.title, label: a.title, art: a, cited_by_count: 0})));
@@ -216,7 +210,7 @@ Start from a **broad topic** and narrow it down. When a topic has seen a **pract
         n.kind === 'gjph'
           ? [el('p', {}, el('b', {}, 'Addresses: '), n.art.problem), el('p', {}, el('b', {}, 'Contribution: '), n.art.contribution),
              n.art.action ? el('p', {}, el('b', {}, 'Action: '), n.art.action) : null,
-             el('a', {class: 'gj-btn', href: `article.html?id=${n.id}`}, 'Open the article map')]
+             el('a', {class: 'gj-btn', href: GJ.articleUrl(n)}, 'Open the article map')]
           : [el('p', {class: 'gj-meta'}, [n.first_author, n.venue, n.year].filter(Boolean).join(' · '), ` · cited ${(n.cited_by_count || 0).toLocaleString('en-IN')} times`),
              n.doi ? el('a', {href: n.doi, target: '_blank', rel: 'noopener'}, 'Read (DOI) →') : el('a', {href: `https://openalex.org/${n.id}`, target: '_blank', rel: 'noopener'}, 'OpenAlex record →')],
         list(up, 'Rests on'), list(down, 'Used by'),
@@ -245,7 +239,7 @@ Start from a **broad topic** and narrow it down. When a topic has seen a **pract
     body.append(GJ.pathway(net, null));
     const have = new Set(gj.map(a => a.stage));
     body.append(el('div', {class: 'gj-cover', style: 'margin-bottom:1rem'}, net.stages.map(s => have.has(s.id)
-      ? el('a', {class: 'gj-cell', style: `background:${GJ.STAGE_COLOR[s.id]}`, href: `article.html?id=${gj.find(a => a.stage === s.id).id}`}, `${s.n}. ${s.label}`)
+      ? el('a', {class: 'gj-cell', style: `background:${GJ.STAGE_COLOR[s.id]}`, href: GJ.articleUrl(gj.find(a => a.stage === s.id))}, `${s.n}. ${s.label}`)
       : el('a', {class: 'gj-cell gap', href: `submit.html?thread=${t.id}&stage=${s.id}`, title: 'Open gap: submit an article'}, `${s.n}. gap`))));
     body.append(el('div', {class: 'gj-cards'}, gj.map(a => GJ.card(net, a))));
 

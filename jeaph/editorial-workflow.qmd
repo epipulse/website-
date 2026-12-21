@@ -1,0 +1,40 @@
+---
+title: "How the journal works"
+description: "The path of a manuscript at JEAPH, from submission to publication: checks, double-blind peer review, decisions, production and archiving, with timelines."
+title-block-banner: true
+toc: true
+---
+
+JEAPH runs on free, open tools: the website is a static site on GitHub Pages, each published article is a plain-text Quarto (QMD) file, and every article is archived with a DOI. Manuscripts under review are **never** placed on the public website or in the public code repository; they are handled privately by the editorial office.
+
+## From submission to publication
+
+| Step | What happens | Who | Target time |
+|---|---|---|---|
+| 1. Submission | The author emails the manuscript files and the Action Map to the editorial office. | Author | – |
+| 2. Acknowledgement | The manuscript gets a number (for example **JEAPH-2027-0001**) and a private record. | Editorial office | 5 working days |
+| 3. Technical check | Scope, completeness, blinding, ethics approval, reporting checklist, similarity check. | Managing editor | 7 days |
+| 4. Editor assigned | A handling editor with matching expertise and no conflicts takes the manuscript. | Editor-in-chief | 3 days |
+| 5. Desk decision | Sent for review, or returned to the author with reasons. | Handling editor | 7 days |
+| 6. Peer review | At least two reviewers read the **blinded** manuscript and report. | Reviewers | 21 days |
+| 7. Decision | Accept, minor revision, major revision or reject, with all reviewer comments. | Handling editor | 7 days |
+| 8. Revision | The author revises and replies point by point. | Author | 30 days (minor: 14) |
+| 9. Acceptance | Final checks, licence confirmed, Action Map finalised. | Editor | 7 days |
+| 10. Production | The article is converted to a JEAPH article file, proofs go to the author. | Production editor | 14 days |
+| 11. Publication | The article goes online with a DOI, PDF, citation and a place in the evidence network. | Production editor | On proof approval |
+
+## Keeping manuscripts confidential
+
+- Submitted manuscripts, reviews and decision letters are kept in a **private** editorial record and a private file store that only editors can open.
+- Reviewers receive a view-only link to the **blinded** manuscript only, and are asked not to upload it to AI tools.
+- Only **accepted** articles, after the author has approved the proofs, are added to the public journal.
+
+## After publication
+
+- Each article has its own page, a downloadable PDF, a suggested citation and a CC BY 4.0 licence.
+- Each article is archived with a DOI, and its metadata is open, so indexes such as OpenAlex and Google Scholar can find it.
+- Corrections and retractions follow the [editorial policies](policies.qmd#corrections-retractions-and-appeals).
+
+## Questions
+
+Contact the editorial office: research@epipulse.org. To help as a reviewer or editor, [apply here](join.qmd).

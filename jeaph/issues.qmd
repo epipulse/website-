@@ -1,57 +1,26 @@
 ---
-title: "Issues and Archive"
-description: "Current issue, articles published online first, and the archive of the Journal of Evidence and Action in Public Health (JEAPH)."
-toc: false
+title: "Current issue"
+subtitle: "Volume 1, Issue 1 · March 2027 (in preparation)"
+description: "The current issue of the Journal of Evidence and Action in Public Health (JEAPH)."
+title-block-banner: true
+listing:
+  id: current-issue
+  contents: articles/*.qmd
+  type: default
+  sort: "date desc"
+  fields: [date, title, author, categories, description]
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  date-format: "D MMM YYYY"
+  image-placeholder: brand/jeaph-mark.svg
 ---
 
-{{< include _masthead.qmd >}}
+JEAPH publishes each article online as soon as it is accepted and ready ("online first"), then gathers the articles into a quarterly issue. Volume 1, Issue 1 is open for submissions. [Read the call for manuscripts →](call-for-papers.qmd)
 
 ```{=html}
-<script src="gjph.js"></script>
-<style>
-.is-cur { display:grid; grid-template-columns:170px 1fr; gap:1.2rem; background:#fff; border:1px solid var(--gj-line); border-radius:1rem; padding:1.2rem; margin:1rem 0 1.6rem; }
-.is-cover { background:linear-gradient(160deg,#0b3d37,#14532d); color:#fff; border-radius:.6rem; padding:.9rem; display:flex; flex-direction:column; justify-content:space-between; min-height:220px; }
-.is-cover img { width:100%; }
-.is-cover .v { font-size:.8rem; color:#F2B632; font-weight:700; letter-spacing:.06em; }
-.is-toc { list-style:none; padding:0; margin:.4rem 0 0; }
-.is-toc li { padding:.7rem 0; border-bottom:1px solid #eef1ef; }
-.is-toc .ty { font-size:.72rem; text-transform:uppercase; letter-spacing:.06em; color:#c2410c; font-weight:700; }
-.is-toc a { font-weight:700; color:#14211d; text-decoration:none; }
-.is-toc a:hover { text-decoration:underline; }
-.is-toc .au { font-size:.85rem; color:#55625d; }
-.is-arch { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:.8rem; }
-.is-arch div { border:1px dashed #c9bda6; border-radius:.8rem; padding:.8rem; background:#fbfaf6; font-size:.88rem; color:#8a7d66; }
-@media (max-width:700px) { .is-cur { grid-template-columns:1fr; } }
-</style>
-
-<h2>Current issue</h2>
-<div class="is-cur">
-  <div class="is-cover">
-    <img src="brand/jeaph-logo-white.svg" alt="JEAPH">
-    <div><div class="v">VOLUME 1 · ISSUE 1</div><div style="font-size:.9rem">March 2027</div></div>
-  </div>
-  <div>
-    <p><b>Volume 1, Issue 1 (March 2027) is in preparation.</b> JEAPH publishes articles online as soon as they are accepted and ready ("online first"), then collects them into a quarterly issue.</p>
-    <p>Submissions for the first issue are open. <a href="call-for-papers.html">Read the call for papers →</a></p>
-    <div class="gj-demo" style="margin:.6rem 0 0"><b>Example articles.</b> The entries below are demonstration articles that show how published work will appear. They are not real publications.</div>
-    <ul class="is-toc" id="is-toc"><li>Loading…</li></ul>
-  </div>
-</div>
-
-<h2>Archive</h2>
-<div class="is-arch">
-  <div><b>Volume 1 (2027)</b><br>Issue 1 · March: in preparation<br>Issue 2 · June<br>Issue 3 · September<br>Issue 4 · December</div>
-</div>
-
-<script>
-GJ.load().then(data => {
-  const {el} = GJ;
-  const arts = [...data.articles].sort((a, b) => (a.article_type > b.article_type ? 1 : -1) || a.published.localeCompare(b.published));
-  document.getElementById('is-toc').replaceChildren(...arts.map(a => el('li', {},
-    el('div', {class: 'ty'}, a.article_type, a.demo ? ' · Example' : ''),
-    el('a', {href: `article.html?id=${encodeURIComponent(a.id)}`}, a.title),
-    el('div', {class: 'au'}, `${(a.authors || []).join(', ')} · Published online ${GJ.fmtDate(a.published)}`),
-    el('div', {class: 'gj-meta', style: 'margin-top:.25rem'}, GJ.chip(data, a.stage), ...GJ.badges(a)))));
-});
-</script>
+<div class="gj-demo"><b>Example articles.</b> The articles listed here are demonstration entries that show how published work will look. They are not real publications.</div>
 ```
+
+::: {#current-issue}
+:::

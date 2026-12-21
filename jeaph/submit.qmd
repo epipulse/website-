@@ -1,20 +1,15 @@
 ---
-aliases:
-  - /gjph/submit.html
-  - /journal/submit.html
+title-block-banner: true
 title: "Submit to JEAPH"
 description: "How to submit to the Journal of Evidence and Action in Public Health: the review process and the Action Map that places every article on the evidence-to-action path."
 toc: false
 ---
 
-{{< include _masthead.qmd >}}
 
 ```{=html}
-<link rel="stylesheet" href="gjph.css">
 <script src="gjph.js"></script>
 ```
 
-# Submit to JEAPH
 
 
 Every JEAPH submission has two parts: your **manuscript**, of any type (letter, review, original research, implementation or policy study), and an **Action Map**. The Action Map is a short, structured summary that places your work on the evidence-to-action path. It becomes your article's mind map and its place in the [evidence network](network.qmd).

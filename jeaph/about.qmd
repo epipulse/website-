@@ -2,10 +2,9 @@
 title: "About the Journal"
 description: "Aims and scope, what makes the Journal of Evidence and Action in Public Health (JEAPH) different, journal information, indexing plans and contact."
 toc: true
-toc-location: right
+title-block-banner: true
 ---
 
-{{< include _masthead.qmd >}}
 
 ## Aims and scope
 
@@ -55,6 +54,14 @@ The journal will list here only the indexes it has actually been accepted into.
 ## Ethics and policies
 
 JEAPH follows the guidance of the [Committee on Publication Ethics (COPE)](https://publicationethics.org/) and the [ICMJE Recommendations](https://www.icmje.org/recommendations/). See the full [editorial policies](policies.qmd).
+
+## Publisher
+
+JEAPH is published by **EpiPulse**, a not-for-profit public health organisation in India that works on health data, non-communicable diseases, maternal and child health, environmental and occupational health, and public health education. The publisher supports the journal but does not take part in editorial decisions.
+
+```{=html}
+<p><a class="gj-btn" href="../index.html">Visit the publisher's website →</a></p>
+```
 
 ## Contact
 

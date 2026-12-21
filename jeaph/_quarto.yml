@@ -1,0 +1,99 @@
+project:
+  type: website
+  output-dir: _site
+  post-render: python ../scripts/copy_journal_site.py
+  render:
+    - "*.qmd"
+    - "articles/*.qmd"
+    - "!_*.qmd"
+  resources:
+    - data/network.json
+    - data/topics.json
+    - gjph.js
+    - gjph.css
+    - brand/*.svg
+
+website:
+  title: "JEAPH"
+  description: "Journal of Evidence and Action in Public Health: open-access, double-blind peer-reviewed, no fees. Path to Action."
+  site-url: "https://epipulse.github.io/website-/jeaph"
+  favicon: brand/jeaph-mark.svg
+  search:
+    location: navbar
+    type: overlay
+  page-navigation: false
+  back-to-top-navigation: true
+  open-graph: true
+  navbar:
+    logo: brand/jeaph-logo-compact-white.svg
+    logo-alt: "Journal of Evidence and Action in Public Health"
+    title: false
+    collapse-below: lg
+    left:
+      - href: index.qmd
+        text: Home
+      - text: Articles
+        menu:
+          - href: issues.qmd
+            text: Current issue
+          - href: archive.qmd
+            text: All articles
+          - href: network.qmd
+            text: Evidence network
+          - href: topics.qmd
+            text: Topic explorer
+      - text: Authors
+        menu:
+          - href: call-for-papers.qmd
+            text: Call for manuscripts
+          - href: for-authors.qmd
+            text: Instructions for authors
+          - href: submit.qmd
+            text: Action Map and submission
+      - text: Reviewers
+        menu:
+          - href: for-reviewers.qmd
+            text: Guidelines for reviewers
+          - href: join.qmd
+            text: Become a reviewer or editor
+      - text: About
+        menu:
+          - href: about.qmd
+            text: About the journal
+          - href: editorial-board.qmd
+            text: Editorial board
+          - href: policies.qmd
+            text: Editorial policies
+          - href: editorial-workflow.qmd
+            text: How the journal works
+    right:
+      - href: submit.qmd
+        text: Submit
+        aria-label: Submit a manuscript
+  page-footer:
+    background: "#0b2f2a"
+    left: |
+      **Journal of Evidence and Action in Public Health** · *Path to Action*<br>
+      Open access (CC BY 4.0) · No fees · Online ISSN applied for
+    right:
+      - text: About
+        href: about.qmd
+      - text: Policies
+        href: policies.qmd
+      - text: Contact
+        href: about.qmd#contact
+
+format:
+  html:
+    theme:
+      light: [cosmo, jeaph.scss]
+    css: gjph.css
+    toc: false
+    page-layout: full
+    smooth-scroll: true
+    link-external-newwindow: true
+    grid:
+      body-width: 960px
+      margin-width: 280px
+      sidebar-width: 260px
+      gutter-width: 2rem
