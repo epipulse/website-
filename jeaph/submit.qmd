@@ -1,8 +1,9 @@
 ---
 aliases:
+  - /gjph/submit.html
   - /journal/submit.html
-title: "Submit to GJPH"
-description: "How to submit to the Global Journal of Public Health: the review process and the Action Map that places every article on the evidence-to-action path."
+title: "Submit to JEAPH"
+description: "How to submit to the Journal of Evidence and Action in Public Health: the review process and the Action Map that places every article on the evidence-to-action path."
 toc: false
 ---
 
@@ -11,11 +12,11 @@ toc: false
 <script src="gjph.js"></script>
 ```
 
-# Submit to GJPH
+# Submit to JEAPH
 
 [← Journal home](index.qmd)
 
-Every GJPH submission has two parts: your **manuscript**, of any type (letter, review, original research, implementation or policy study), and an **Action Map**. The Action Map is a short, structured summary that places your work on the evidence-to-action path. It becomes your article's mind map and its place in the [evidence network](network.qmd).
+Every JEAPH submission has two parts: your **manuscript**, of any type (letter, review, original research, implementation or policy study), and an **Action Map**. The Action Map is a short, structured summary that places your work on the evidence-to-action path. It becomes your article's mind map and its place in the [evidence network](network.qmd).
 
 ## The process
 
@@ -81,7 +82,7 @@ Fill this in to see a live preview of your article's mind map. *Nothing is sent 
     <label for="f-doi">Key references by DOI <span class="hint">(press Enter to look up)</span></label>
     <input type="text" id="f-doi" placeholder="10.1183/09031936.00080312">
     <ol id="f-refs" style="font-size:.88rem"></ol>
-    <label for="f-gjph">Earlier GJPH articles it builds on</label>
+    <label for="f-gjph">Earlier JEAPH articles it builds on</label>
     <select id="f-gjph" multiple size="5"></select>
   </fieldset>
 </form>
@@ -136,7 +137,7 @@ GJ.load().then(data => {
     const body = [`Title: ${m.title}`, `Authors: ${m.authors.join(', ')}`, `Type: ${m.article_type}`,
       `Step: ${s.n}. ${s.label}`, `Problem: ${m.problem}`, `Contribution: ${m.contribution}`, `Action: ${m.action}`,
       `MeSH: ${m.mesh.join('; ')}`, '', 'Manuscript and Action Map file attached.'].join('\n').slice(0, 1800);
-    $('gj-mail').href = `mailto:research@epipulse.org?subject=${encodeURIComponent('GJPH submission: ' + (m.title || 'untitled'))}&body=${encodeURIComponent(body)}`;
+    $('gj-mail').href = `mailto:research@epipulse.org?subject=${encodeURIComponent('JEAPH submission: ' + (m.title || 'untitled'))}&body=${encodeURIComponent(body)}`;
   }
 
   function drawTags() {

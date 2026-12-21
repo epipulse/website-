@@ -448,172 +448,144 @@
     "text": "For maternal, child, and adolescent health program support:\nEmail: programs@epipulse.org\nContact: Let’s Collaborate\n\nOur approach is evidence-based, community-centered, and focused on strengthening health systems for lasting impact."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "EpiPulse",
+    "objectID": "jeaph/topics.html#how-a-topic-map-is-made",
+    "href": "jeaph/topics.html#how-a-topic-map-is-made",
+    "title": "JEAPH Topic Explorer",
+    "section": "How a topic map is made",
+    "text": "How a topic map is made\n\nTopic tree. Broad areas follow the MeSH hierarchy (for example Noncommunicable Diseases → Diabetes Mellitus → Type 2 → Hypoglycemic Agents), so a map can be found from any level.\nThe change. Editors write a short, sourced statement of what changed in practice or policy, and when.\nSeed evidence. Landmark trials, meta-analyses and the guidelines themselves are listed. The build script (scripts/build_journal_network.py) finds each one in OpenAlex and draws an arrow wherever one actually cites another.\nAfter the change. The papers citing the key guideline are pulled in automatically: the most-cited ones first, then those from India.\nJEAPH articles. Any JEAPH article whose MeSH terms overlap the topic joins the map, linked to the world papers it cites. Empty steps on the path become calls for papers.\n\nThe data refreshes each time the build script runs. To propose a new topic map, write to the editors or submit a letter."
+  },
+  {
+    "objectID": "jeaph/policies.html",
+    "href": "jeaph/policies.html",
+    "title": "Editorial Policies",
     "section": "",
-    "text": "Section 8 Public Health Organization\n\n\n\nEpiPulse connects evidence, community action, and implementation support so health programs can move from ideas to real-world outcomes with more clarity, trust, and speed.\n\nExplore Our Mission View Programs Join as a Volunteer\n\n\n\n8 internal divisions\n\n\nResearch to implementation\n\n\nEthics and transparency first\n\n\n\n\n\n\n  \n    \n      \n      \n      \n      \n        Field-ready public health support\n        Evidence. Equity. Action.\n      \n    \n  \n\n  \n    Community-centered\n    Programs designed for people, not just reports\n  \n\n  \n    Operationally transparent\n    Compliance, systems thinking, and measurable social benefit"
+    "text": "← Journal home · Call for manuscripts · Editorial board"
   },
   {
-    "objectID": "index.html#designed-around-real-public-health-work",
-    "href": "index.html#designed-around-real-public-health-work",
-    "title": "EpiPulse",
-    "section": "Designed Around Real Public Health Work",
-    "text": "Designed Around Real Public Health Work\n\n\n\n\nMission platform\n\n\nOne organization, multiple ways to strengthen public health systems.\n\n\nEpiPulse brings together research quality, implementation science, community partnership, and digital coordination so programs are not fragmented across disconnected efforts.\n\n\n\n\n&lt;span&gt;Mission&lt;/span&gt;\n&lt;strong&gt;Generate evidence and turn it into action.&lt;/strong&gt;\n\n\n&lt;span&gt;Vision&lt;/span&gt;\n&lt;strong&gt;Healthier, more equitable, and more resilient communities.&lt;/strong&gt;\n\n\n&lt;span&gt;Objective&lt;/span&gt;\n&lt;strong&gt;Build rigorous, ethical, transparent public health infrastructure.&lt;/strong&gt;\n\n\n\n\n\n\n\nResearch to implementation\n\n\nFrom analytics and evidence reviews to community-ready execution.\n\n\nWe support epidemiology, health data analysis, prevention planning, and implementation pathways that can be used by practitioners and institutions.\n\n\n\n\n\n\nPeople-centered collaboration\n\n\nBuilt to work with volunteers, institutions, and partners.\n\n\nThe organization is structured for cross-functional delivery through partnerships, education, software systems, and impact monitoring.\n\n\n\n\n\n\nSafe and transparent growth\n\n\nPrograms activate in line with compliance and verification standards.\n\n\nEpiPulse is in its setup phase, with public materials and support channels being published carefully and responsibly."
+    "objectID": "jeaph/policies.html#journal-information",
+    "href": "jeaph/policies.html#journal-information",
+    "title": "Editorial Policies",
+    "section": "Journal information",
+    "text": "Journal information\n\n\n\n\n\n\n\nTitle\nJournal of Evidence and Action in Public Health (JEAPH)\n\n\nPublisher\nEpiPulse\n\n\nFormat\nOnline only\n\n\nFrequency\nContinuous publication; articles are grouped into quarterly issues (March, June, September, December)\n\n\nLanguage\nEnglish\n\n\nAccess\nOpen access, free to read on publication\n\n\nLicence\nCreative Commons Attribution 4.0 (CC BY 4.0)\n\n\nFees\nNone: no submission fee and no article processing charge\n\n\nISSN\nApplication in progress\n\n\nContact\nresearch@epipulse.org"
   },
   {
-    "objectID": "index.html#core-focus-areas",
-    "href": "index.html#core-focus-areas",
-    "title": "EpiPulse",
-    "section": "Core Focus Areas",
-    "text": "Core Focus Areas\n\n\nEvidence and Research\nAdvance epidemiology, data analysis, and applied public health research around real population health priorities.\n\n\nPrevention and Programs\nStrengthen prevention, health promotion, and implementation models in community and institutional settings.\n\n\nCapacity and Systems\nProvide training, technical support, and systems inputs that improve delivery quality and readiness.\n\n\nEthics and Equity\nEmbed ethics, equity, One Health thinking, and data responsibility across every workflow."
+    "objectID": "jeaph/policies.html#aims-and-scope",
+    "href": "jeaph/policies.html#aims-and-scope",
+    "title": "Editorial Policies",
+    "section": "Aims and scope",
+    "text": "Aims and scope\nJEAPH publishes work that moves a public health problem closer to a solution. Each article is placed on a seven-step evidence-to-action path: recognise a problem, measure it, explain it, propose a solution, test it, implement it, and adopt it in practice or policy. The journal covers public health practice and research, with a focus on operational research, health systems research, health equity, and research by students and early-career public health professionals, particularly from India and other low- and middle-income countries."
   },
   {
-    "objectID": "index.html#how-the-mission-gets-delivered",
-    "href": "index.html#how-the-mission-gets-delivered",
-    "title": "EpiPulse",
-    "section": "How the Mission Gets Delivered",
-    "text": "How the Mission Gets Delivered\n\n\n\nInternal structure\n\n\nEight divisions support delivery from strategy to field execution.\n\n\nOur setup is designed so scientific rigor, operations, governance, education, and resource mobilization grow together rather than in silos.\n\n\nExplore the Resource Hub\n\n\n\n\n01 Research and Evidence\n\n\n02 Public Health Implementation\n\n\n03 Collaboration and Partnerships\n\n\n04 Accounts and Legal Compliance\n\n\n05 Software and Systems\n\n\n06 Education and Fellowship\n\n\n07 Monitoring, Evaluation, Impact, and Ethics\n\n\n08 Grants, Funding, and Resource Mobilization"
+    "objectID": "jeaph/policies.html#peer-review",
+    "href": "jeaph/policies.html#peer-review",
+    "title": "Editorial Policies",
+    "section": "Peer review",
+    "text": "Peer review\n\nEvery research article, review and policy analysis has double-blind peer review by at least two independent reviewers. Letters and editorials are reviewed by an editor and may be sent for external review.\nSubmissions are first screened by the editors for scope, ethics, completeness and similarity with published work (plagiarism check). Most decisions at this stage are made within 14 days.\nEditors aim for a first decision within 8 weeks of submission.\nWhere possible, one reviewer comes from programme implementation or practice and also checks the article’s Action Map: whether the step on the path is right and whether any claim of action or policy impact is supported.\nThe handling editor recommends a decision (accept, minor revision, major revision or reject). The Editor-in-Chief makes the final decision.\nEditors and board members may submit to JEAPH. Their papers are handled by another editor, and they take no part in the decision.\nReviewers can choose to be thanked by name in an annual reviewer list. Reviews can be recorded on ORCID."
   },
   {
-    "objectID": "index.html#start-here",
-    "href": "index.html#start-here",
-    "title": "EpiPulse",
-    "section": "Start Here",
-    "text": "Start Here\n\n\nGJPH Journal\nThe Global Journal of Public Health: free, open access, double-blind review. Submissions, reviewers and founding editors wanted.\nCall for Manuscripts\n\n\nTransparency\nUnderstand the legal, compliance, and accountability foundation of the organization.\nView Transparency\n\n\nPrograms Roadmap\nSee the program areas being prepared for activation and public release.\nView Programs\n\n\nCommunity\nFind ways to collaborate, volunteer, or connect with the EpiPulse network.\nJoin the Community"
+    "objectID": "jeaph/policies.html#publication-ethics",
+    "href": "jeaph/policies.html#publication-ethics",
+    "title": "Editorial Policies",
+    "section": "Publication ethics",
+    "text": "Publication ethics\nJEAPH follows the guidance of the Committee on Publication Ethics (COPE) and the ICMJE Recommendations.\n\nAuthorship. Every author must meet all four ICMJE criteria. Contributions are stated using the CRediT taxonomy. Others who helped are acknowledged. Changes to the author list after submission need the agreement of all authors and the editor.\nCompeting interests. All authors, reviewers and editors declare financial and non-financial competing interests.\nResearch ethics. Studies involving people, their data or their biological material need approval from an ethics committee and must follow the ICMR National Ethical Guidelines (2017) or the equivalent rules in the country where the study took place, and the Declaration of Helsinki. Manuscripts must state the approval number and how informed consent was obtained. Trials must be registered (for example with CTRI) before the first participant is enrolled.\nPrivacy. Patients and participants must not be identifiable. Case reports and images need written consent for publication.\nPlagiarism and duplicate publication. All submissions are checked for similarity. Submitting a manuscript already published or under review elsewhere is not allowed. Preprints are welcome and should be declared.\nMisconduct. Suspected fabrication, falsification, plagiarism or undisclosed conflicts are handled following the COPE flowcharts. This may lead to rejection, correction, retraction, or a report to the authors’ institution."
   },
   {
-    "objectID": "health_data_analysis_service.html",
-    "href": "health_data_analysis_service.html",
-    "title": "Health Data Analysis & Research Support",
+    "objectID": "jeaph/policies.html#use-of-ai-tools",
+    "href": "jeaph/policies.html#use-of-ai-tools",
+    "title": "Editorial Policies",
+    "section": "Use of AI tools",
+    "text": "Use of AI tools\n\nAuthors may use AI tools for language editing and to help with code, and must say which tools they used and for what in the Methods or Acknowledgements. AI tools cannot be authors. Authors are responsible for every statement, citation and analysis.\nReviewers and editors must not upload manuscripts or reviews to AI tools, because this breaks confidentiality."
+  },
+  {
+    "objectID": "jeaph/policies.html#open-access-and-copyright",
+    "href": "jeaph/policies.html#open-access-and-copyright",
+    "title": "Editorial Policies",
+    "section": "Open access and copyright",
+    "text": "Open access and copyright\nArticles are published under the CC BY 4.0 licence. Anyone may read, download, share and adapt them, with proper credit to the authors and the journal. Authors keep the copyright of their work. There are no charges for authors or readers."
+  },
+  {
+    "objectID": "jeaph/policies.html#data-sharing",
+    "href": "jeaph/policies.html#data-sharing",
+    "title": "Editorial Policies",
+    "section": "Data sharing",
+    "text": "Data sharing\nAuthors include a data availability statement. We encourage sharing de-identified data and analysis code in a public repository (for example Zenodo, OSF or GitHub), unless this would put participants’ privacy at risk."
+  },
+  {
+    "objectID": "jeaph/policies.html#corrections-retractions-and-appeals",
+    "href": "jeaph/policies.html#corrections-retractions-and-appeals",
+    "title": "Editorial Policies",
+    "section": "Corrections, retractions and appeals",
+    "text": "Corrections, retractions and appeals\n\nErrors are fixed with a published correction linked to the original article.\nArticles with serious errors or misconduct are retracted following COPE guidance. The retraction notice is published, and the article stays online clearly marked as retracted.\nAuthors may appeal a decision once, in writing to the Editor-in-Chief, explaining why the decision should be changed. Appeals are reviewed by an editor who did not handle the original manuscript.\nComplaints about the journal’s processes go to research@epipulse.org and are acknowledged within 7 days."
+  },
+  {
+    "objectID": "jeaph/policies.html#archiving-and-identifiers",
+    "href": "jeaph/policies.html#archiving-and-identifiers",
+    "title": "Editorial Policies",
+    "section": "Archiving and identifiers",
+    "text": "Archiving and identifiers\nEach article gets a DOI. Final versions are deposited in Zenodo (CERN), which keeps them available for the long term, and the journal’s website source is archived on GitHub. Article metadata, references and MeSH terms are open, so that each article’s links in the evidence network can be checked."
+  },
+  {
+    "objectID": "jeaph/policies.html#advertising-and-funding",
+    "href": "jeaph/policies.html#advertising-and-funding",
+    "title": "Editorial Policies",
+    "section": "Advertising and funding",
+    "text": "Advertising and funding\nJEAPH does not carry advertising. The journal is run by EpiPulse with volunteer editors and reviewers. Sponsors and funders have no influence on editorial decisions.\nLast updated: December 2026."
+  },
+  {
+    "objectID": "jeaph/join.html",
+    "href": "jeaph/join.html",
+    "title": "Review or Edit for JEAPH",
     "section": "",
-    "text": "EpiPulse provides comprehensive health data analysis and research support services to strengthen public health evidence generation and implementation.\n\n\nWe combine rigorous scientific methods with practical implementation tools to help organizations and communities access actionable health intelligence.\n\n\n\n\n\n\nDisease surveillance and trend analysis\nRisk factor identification and quantification\nOutbreak investigation and response support\nPopulation health needs assessment\nCommunicable and non-communicable disease analysis\n\n\n\n\n\nStudy design and protocol development\nSample size calculation and statistical planning\nData collection tool design\nEthical research frameworks\nImplementation research guidance\n\n\n\n\n\nInteractive health dashboards\nDisease surveillance dashboards\nProgram monitoring dashboards\nCustom analytics visualizations\nReal-time health data tracking\n\n\n\n\n\nData quality assurance and improvement\nHealth management information systems (HMIS) optimization\nData standardization and interoperability\nHealth data security and privacy compliance\nDigital health system implementation\n\n\n\n\n\n\n\nAccess our interactive health data analysis platform for: - Disease burden estimation - Risk prediction modeling - Intervention impact assessment - Health equity analysis\nExplore Data Analysis Tool\n\n\n\n\nStatistical methods tutorials\nPublic health data analysis guides\nR programming for health professionals\nData visualization best practices\n\n\n\n\n\n\nPublic Health Departments: Disease surveillance, program monitoring\nNGOs & CSOs: Program evaluation and impact assessment\nAcademic Institutions: Research methodology support\nHealth Facilities: Health management information systems\nCommunity Organizations: Data-driven decision making\n\n\n\n\nContact us for: - Consultation on your data analysis needs - Custom research methodology design - Health data system implementation support - Training and capacity building\nEmail: research@epipulse.org\nConnect: Contact Us"
+    "text": "Review or edit for JEAPH\n← Journal home · Editorial board · Policies\nJEAPH is built by practitioners, programme officers, teachers and researchers. We are recruiting peer reviewers and the founding editorial board. Postgraduate students and early-career researchers are welcome to apply as reviewers: we pair new reviewers with an experienced mentor for their first reviews.\n\n  \n    Peer reviewer\n    \n      Review 2–4 manuscripts a year in your area, within 21 days each.\n      Check the science and the Action Map: is the step on the path right, and is the action claim supported?\n      We especially want reviewers from programme implementation and practice.\n    \n    You get: a review certificate, recognition on ORCID, and an annual listing of reviewers.\n  \n  \n    Editorial board\n    \n      Associate editors handle manuscripts in a subject area: choose reviewers and recommend decisions.\n      Statistical / methods editor checks design and analysis.\n      Section editors look after a problem thread or a themed call.\n      About 2 hours a week, with an online meeting each month.\n    \n    Usually needed: a postgraduate degree in public health, community medicine or a related field, and published peer-reviewed work.\n  \n\n\n\n  Apply as reviewer\n  Apply for the editorial board\n\n\n\n  \n    About you\n    \n      Full name *\n      Email *\n    \n    \n      Institution / organisation *\n      Current position *\n    \n    \n      Country *\n      ORCID iD 0000-0000-0000-0000\n    \n    Highest qualification *\n    \n      Choose…\n      MBBS / BDS / BSc Nursing / other bachelor's (currently in postgraduate training)\n      MD / MS / DNB\n      MPH / MSc / MHA / other master's\n      PhD / DM\n      Other\n    \n  \n\n  \n    Your expertise\n    Subject areas Start typing and pick MeSH terms, e.g. \"tuberculosis\", \"hypertension\", \"occupational\"\n    \n    \n    \n    Methods you can review\n    \n      Observational studies\n      Trials\n      Systematic reviews\n      Qualitative\n      Implementation / operational\n      Health economics\n      Biostatistics\n      Health policy\n    \n    Steps on the evidence-to-action path you know best\n    \n    Up to three recent publications DOI or citation, one per line\n    \n    Previous reviewing or editorial experience journals, number of reviews\n    \n  \n\n  \n    Editorial board\n    Role you are applying for *\n    \n      Choose…\n      Associate editor\n      Statistical / methods editor\n      Section editor (problem thread or themed call)\n      Managing / technical editor\n    \n    Why do you want to join, and what would you build at JEAPH? * 150–300 words\n    \n    Time you can give\n    About 1–2 hours a weekAbout 3–5 hours a weekMore than 5 hours a week\n  \n\n  \n    Declarations\n    Competing interests industry funding, consultancies, or \"None\"\n    \n     I will follow the COPE ethical guidelines for peer reviewers, keep manuscripts confidential, and will not upload them to AI tools. *\n     If I am appointed, JEAPH may list my name, position and institution on its website. *\n  \n\n  \n  \n    Send application\n    Copy as text\n  \n  Your email app should now open with the application ready to send to research@epipulse.org. If it does not, use Copy as text and paste it into an email. We reply to every application within 14 days.\n\n\n\nQuestions? Write to research@epipulse.org. Applications are kept confidential and are used only to manage the reviewer pool and the editorial board."
   },
   {
-    "objectID": "health_data_analysis_service.html#our-approach",
-    "href": "health_data_analysis_service.html#our-approach",
-    "title": "Health Data Analysis & Research Support",
+    "objectID": "jeaph/editorial-board.html",
+    "href": "jeaph/editorial-board.html",
+    "title": "Editorial Board",
     "section": "",
-    "text": "We combine rigorous scientific methods with practical implementation tools to help organizations and communities access actionable health intelligence."
+    "text": "Editorial Board\n← Journal home · Join the board\nThe founding editorial board is being formed. Every manuscript is handled by an editor with no conflict of interest, and editors never handle their own papers or papers from their own department. Board members are listed with their position, institution and ORCID iD.\nPositions open. The roles below are being filled. Each appointment is published here once accepted. Apply for the editorial board →\n\nEditor-in-Chief\n\n  Editor-in-ChiefTo be appointedOverall editorial responsibility, final decisions on appeals, journal policy.\n\n\nEditors\n\n  Managing editorTo be appointedRuns the workflow from submission to publication, handles DOIs and archiving.\n  Statistical / methods editorTo be appointedReviews design and analysis of quantitative studies.\n  Associate editorNoncommunicable diseasesDiabetes, hypertension, cancer screening, NCD programme research.\n  Associate editorCommunicable diseases and TBNTEP, outbreaks, vaccine-preventable disease, One Health.\n  Associate editorOccupational and environmental healthSilicosis, heat, air pollution, workers' health.\n  Associate editorMaternal, child and adolescent healthRMNCH+A, nutrition, immunisation.\n  Associate editorHealth systems and policyImplementation, financing, workforce, health economics.\n  Student editorEarly-career and student researchPostgraduate thesis papers, mentoring new reviewers.\n\n\nPublisher\nJEAPH is published by EpiPulse, a public health organisation. The publisher has no say in editorial decisions.Contact: research@epipulse.org"
   },
   {
-    "objectID": "health_data_analysis_service.html#services-offered",
-    "href": "health_data_analysis_service.html#services-offered",
-    "title": "Health Data Analysis & Research Support",
+    "objectID": "jeaph/article.html",
+    "href": "jeaph/article.html",
+    "title": "JEAPH Article",
     "section": "",
-    "text": "Disease surveillance and trend analysis\nRisk factor identification and quantification\nOutbreak investigation and response support\nPopulation health needs assessment\nCommunicable and non-communicable disease analysis\n\n\n\n\n\nStudy design and protocol development\nSample size calculation and statistical planning\nData collection tool design\nEthical research frameworks\nImplementation research guidance\n\n\n\n\n\nInteractive health dashboards\nDisease surveillance dashboards\nProgram monitoring dashboards\nCustom analytics visualizations\nReal-time health data tracking\n\n\n\n\n\nData quality assurance and improvement\nHealth management information systems (HMIS) optimization\nData standardization and interoperability\nHealth data security and privacy compliance\nDigital health system implementation"
+    "text": "← Journal home · Evidence network\nLoading article…"
   },
   {
-    "objectID": "health_data_analysis_service.html#tools-resources",
-    "href": "health_data_analysis_service.html#tools-resources",
-    "title": "Health Data Analysis & Research Support",
+    "objectID": "impact.html",
+    "href": "impact.html",
+    "title": "Impact",
     "section": "",
-    "text": "Access our interactive health data analysis platform for: - Disease burden estimation - Risk prediction modeling - Intervention impact assessment - Health equity analysis\nExplore Data Analysis Tool\n\n\n\n\nStatistical methods tutorials\nPublic health data analysis guides\nR programming for health professionals\nData visualization best practices"
+    "text": "Impact numbers will be published after verification and internal review.\n\n\n\nQuarterly and annual impact summaries will be published here.\n\n\n\nWe only publish metrics supported by validated source records.\n\n\n\nProgram indicators and utilization details will align with transparency reports."
   },
   {
-    "objectID": "health_data_analysis_service.html#who-can-benefit",
-    "href": "health_data_analysis_service.html#who-can-benefit",
-    "title": "Health Data Analysis & Research Support",
+    "objectID": "impact.html#impact-snapshot",
+    "href": "impact.html#impact-snapshot",
+    "title": "Impact",
     "section": "",
-    "text": "Public Health Departments: Disease surveillance, program monitoring\nNGOs & CSOs: Program evaluation and impact assessment\nAcademic Institutions: Research methodology support\nHealth Facilities: Health management information systems\nCommunity Organizations: Data-driven decision making"
+    "text": "Impact numbers will be published after verification and internal review.\n\n\n\nQuarterly and annual impact summaries will be published here.\n\n\n\nWe only publish metrics supported by validated source records.\n\n\n\nProgram indicators and utilization details will align with transparency reports."
   },
   {
-    "objectID": "health_data_analysis_service.html#getting-started",
-    "href": "health_data_analysis_service.html#getting-started",
-    "title": "Health Data Analysis & Research Support",
-    "section": "",
-    "text": "Contact us for: - Consultation on your data analysis needs - Custom research methodology design - Health data system implementation support - Training and capacity building\nEmail: research@epipulse.org\nConnect: Contact Us"
+    "objectID": "impact.html#program-outcomes",
+    "href": "impact.html#program-outcomes",
+    "title": "Impact",
+    "section": "Program Outcomes",
+    "text": "Program Outcomes\nCurrent outcomes will be added after the first full monitoring and evaluation cycle. This page will then include:\n\nVerified reach and service indicators\nDistrict-wise implementation summaries\nTraining completion and competency indicators\nYear-over-year trend comparisons"
   },
   {
-    "objectID": "gjph/submit.html#the-process",
-    "href": "gjph/submit.html#the-process",
-    "title": "Submit to GJPH",
-    "section": "The process",
-    "text": "The process\n\n  Prepare: your manuscript (Vancouver references, ICMJE authorship, ethics approval where needed) and the Action Map below.\n  Submit: download the Action Map and email it with your manuscript to research@epipulse.org. Online submission through the journal system will replace this step once it is live.\n  Editorial check: scope, ethics, plagiarism screening, and an Action Map check: is the problem clear, is the step on the path right, and is the action or implementation claim supported?\n  Peer review: double-blind review by at least two reviewers, including someone from practice or programme implementation where possible.\n  Revision and decision.\n  Publication: open access (CC BY 4.0, no fee) with a DOI. Your article is published as a mind map and joins the network through its MeSH terms and references.\n  The network grows: as later work cites yours, the links are added, and articles that lead to adopted actions or policies are highlighted."
+    "objectID": "impact.html#field-stories",
+    "href": "impact.html#field-stories",
+    "title": "Impact",
+    "section": "Field Stories",
+    "text": "Field Stories\n\nStory section\nField stories and case studies will be added once participant consent and review steps are completed."
   },
   {
-    "objectID": "gjph/submit.html#action-map",
-    "href": "gjph/submit.html#action-map",
-    "title": "Submit to GJPH",
-    "section": "Action Map",
-    "text": "Action Map\nFill this in to see a live preview of your article’s mind map. Nothing is sent anywhere until you choose to email or download it.\n\n  \n    1 · The article\n    Title\n    Authors (comma separated)\n    Corresponding author email\n    Article type (any type can sit at any step)\n    \n      LetterEditorial / commentaryNarrative reviewSystematic review / meta-analysis\n      Original researchQualitative / mixed-methods studyTrial / intervention study\n      Implementation / operational researchHealth systems researchPolicy analysisCase report / field report\n    \n  \n\n  \n    2 · Where it sits on the path\n    Problem thread\n    \n    Name the new problem\n    Main step your article contributes to\n    \n    \n  \n\n  \n    3 · The mind map\n    Problem it addresses\n    What it contributes (what is new)\n    How the problem is measured (indicator, tool, definition)\n    Solution or action it points to\n    Implementation / health-system step (who delivers it, through which programme, at what cost)\n    Next questions (what should the next article on this problem do?)\n     This article proposes or tests a concrete action\n    Linked policy / programme / guideline (only if real and adopted; editors verify this)\n  \n\n  \n    4 · Links into the network\n    MeSH terms (start typing: suggestions come from the US National Library of Medicine)\n    \n    \n    \n    Key references by DOI (press Enter to look up)\n    \n    \n    Earlier GJPH articles it builds on"
-  },
-  {
-    "objectID": "gjph/submit.html#live-preview",
-    "href": "gjph/submit.html#live-preview",
-    "title": "Submit to GJPH",
-    "section": "Live preview",
-    "text": "Live preview\n\n\n\n  Download Action Map (.json)\n  Email to the editorial office\n\nThe email opens in your own mail app with the Action Map summary filled in. Attach your manuscript and the downloaded Action Map file before sending."
-  },
-  {
-    "objectID": "gjph/network.html",
-    "href": "gjph/network.html",
-    "title": "GJPH Evidence Network",
-    "section": "",
-    "text": "Evidence Network\n← Journal home · Topic Explorer\nEach coloured circle is a GJPH article, coloured by its step on the evidence-to-action path. Gold rings mark articles that lead to an action or a policy. Grey circles are the real papers they cite (sized by how often they have been cited worldwide). Diamonds are MeSH terms that link articles on related topics. Drag to rearrange, scroll to zoom, and click anything for details.\nPrototype: GJPH articles shown are demonstration entries. Cited papers, citation counts and MeSH terms are real (OpenAlex, NLM).\n\n\n  Group by\n    \n      Problem thread\n      MeSH branch\n      Step on the path\n    \n  \n  Step\n    All steps\n  \n   Cited papers\n   MeSH links\n   Shared terms only\n   Actions & policies only\n  \n\n\n\n\n  \n  \n    How to read this\n    Arrows point from an article to the work it builds on. Articles in the same problem thread form a chain from Recognise to Adopt.\n    Click a node to see its details. Click an article to open its mind map."
-  },
-  {
-    "objectID": "gjph/index.html#the-evidence-to-action-path",
-    "href": "gjph/index.html#the-evidence-to-action-path",
-    "title": "Global Journal of Public Health (GJPH)",
-    "section": "The evidence-to-action path",
-    "text": "The evidence-to-action path\nEvery submission says which step it contributes to. Any kind of article (a letter, a review, original research, an implementation study, a policy analysis) can sit at any step."
-  },
-  {
-    "objectID": "gjph/index.html#problem-threads-and-evidence-gaps",
-    "href": "gjph/index.html#problem-threads-and-evidence-gaps",
-    "title": "Global Journal of Public Health (GJPH)",
-    "section": "Problem threads and evidence gaps",
-    "text": "Problem threads and evidence gaps\nEach thread follows one public health problem along the path. Filled cells are steps covered by GJPH articles; striped cells are evidence gaps, open for submissions.\nLoading…\n⚑ Actionable: the article proposes or tests a concrete solution. ★ Policy / practice: the work is linked to an adopted programme, guideline or policy. Both are highlighted in gold throughout the journal."
-  },
-  {
-    "objectID": "gjph/index.html#latest-articles",
-    "href": "gjph/index.html#latest-articles",
-    "title": "Global Journal of Public Health (GJPH)",
-    "section": "Latest articles",
-    "text": "Latest articles"
-  },
-  {
-    "objectID": "gjph/index.html#about-the-journal",
-    "href": "gjph/index.html#about-the-journal",
-    "title": "Global Journal of Public Health (GJPH)",
-    "section": "About the journal",
-    "text": "About the journal\n\nScope: public health practice and research, with a focus on student research, health equity, operational research and health systems research.\nOpen access: articles are published under the CC BY 4.0 licence, with no article processing charge.\nPublisher: EpiPulse (a Section 8 public health organisation).\nPeer review: double-blind, at least two reviewers. See the editorial policies.\nEditorial board: being formed; apply to join.\nContact: research@epipulse.org\n\nISSN, DOI and indexing registrations are in progress."
-  },
-  {
-    "objectID": "gjph/call-for-papers.html#what-we-are-looking-for",
-    "href": "gjph/call-for-papers.html#what-we-are-looking-for",
-    "title": "Call for Manuscripts",
-    "section": "What we are looking for",
-    "text": "What we are looking for\nGJPH is organised around the problem an article tackles. Tell us which step your work contributes on the evidence-to-action path; any article type can sit at any step.\n\nWe especially welcome:\n\nStudent and early-career research from community medicine, public health and nursing programmes, including well-done postgraduate theses.\nOperational and implementation research from national programmes (NCD, NTEP, RMNCH+A, NHM): what worked, what did not, and why.\nHealth systems research: costs, workforce, supply chains, data systems and financing.\nLetters and short reports that flag a new problem or a gap noticed in the field. A good letter can start a whole thread.\nNegative and null results, and replications in Indian or other low- and middle-income settings."
-  },
-  {
-    "objectID": "gjph/call-for-papers.html#open-calls",
-    "href": "gjph/call-for-papers.html#open-calls",
-    "title": "Call for Manuscripts",
-    "section": "Open calls",
-    "text": "Open calls\n\nEvidence gaps in current threads\nEach thread follows one problem along the path. Striped cells are steps with no GJPH article yet. Click one to start a submission already placed on that step.\nLoading…\n\n\nThemed call: from guideline to clinic in type 2 diabetes\nInternational guidelines no longer start everyone on metformin. People with heart disease, heart failure or chronic kidney disease are now advised an SGLT2 inhibitor or a GLP-1 receptor agonist with proven benefit. Since the empagliflozin patent expired in March 2025, generic versions are cheap in India. We invite work on:\n\nhow many people in Indian public facilities are eligible, and how many receive these drugs;\nscreening for kidney disease (eGFR, urine albumin) in NCD clinics;\ncosting, procurement and the Essential Medicines List;\nprimary-care protocols, task-sharing and adherence;\nevaluations of state programmes that adopt cardiorenal-first prescribing.\n\nSee how the evidence changed practice →\n\n\nStanding themes\n\n\n\n\n\n\n\nTheme\nExamples\n\n\n\n\nOccupational and environmental health\nsilicosis surveillance, heat stress, air pollution, worker compensation under the new Labour Codes\n\n\nTuberculosis and nutrition\nNi-kshay Poshan Yojana, TB preventive therapy, community support\n\n\nHypertension and NCD control\nscreening to control cascades, drug supply, team-based care\n\n\nMaternal and child health\nNFHS-6 trends, anaemia, stunting, HPV vaccination roll-out\n\n\nHealth data and methods\nroutine data quality, small-area estimation, R and open tools for programme data"
-  },
-  {
-    "objectID": "gjph/call-for-papers.html#article-types",
-    "href": "gjph/call-for-papers.html#article-types",
-    "title": "Call for Manuscripts",
-    "section": "Article types",
-    "text": "Article types\n\n\n\nType\nLength (words)\nAbstract\nReferences\nTypical step\n\n\n\n\nLetter to the editor\n≤ 800\nNone\n≤ 10\nRecognise, or a response to any article\n\n\nShort report / field note\n≤ 1,500\n≤ 150, unstructured\n≤ 15\nRecognise, Measure\n\n\nOriginal research\n≤ 3,500\n≤ 250, structured\n≤ 40\nMeasure, Explain, Test\n\n\nNarrative or systematic review\n≤ 5,000\n≤ 250\nNo limit\nExplain, Propose\n\n\nImplementation / health systems study\n≤ 4,000\n≤ 250, structured\n≤ 40\nImplement\n\n\nPolicy analysis / brief\n≤ 3,000\n≤ 200\n≤ 30\nAdopt\n\n\nProtocol\n≤ 3,500\n≤ 250\n≤ 40\nTest, Implement"
-  },
-  {
-    "objectID": "gjph/call-for-papers.html#how-to-prepare-your-manuscript",
-    "href": "gjph/call-for-papers.html#how-to-prepare-your-manuscript",
-    "title": "Call for Manuscripts",
-    "section": "How to prepare your manuscript",
-    "text": "How to prepare your manuscript\n\nTitle page (separate file): title, authors with affiliations and ORCID iDs, corresponding author, contributions (CRediT roles), funding, conflicts of interest, and the ethics committee approval number where needed.\nBlinded manuscript: no author names or institutions. Use IMRaD for research, and follow the relevant reporting guideline (STROBE, CONSORT, PRISMA, COREQ, CHEERS, StaRI or SQUIRE; see the EQUATOR Network).\nReferences in Vancouver style, with DOIs where available.\nAction Map: the short structured summary that becomes your article’s mind map. Fill it in on the submission page.\nData statement: where the data and code can be found, or why they cannot be shared.\n\nSee the editorial policies for authorship, ethics, AI use and peer review."
-  },
-  {
-    "objectID": "gjph/call-for-papers.html#submit",
-    "href": "gjph/call-for-papers.html#submit",
-    "title": "Call for Manuscripts",
-    "section": "Submit",
-    "text": "Submit\nEmail your title page, blinded manuscript and Action Map to research@epipulse.org, with the subject GJPH submission: [your title]. You will receive an acknowledgement and a manuscript number within 5 working days. An online submission system will replace email once the journal’s platform is live.\nStart your Action Map Review or edit for GJPH"
+    "objectID": "impact.html#annual-reporting",
+    "href": "impact.html#annual-reporting",
+    "title": "Impact",
+    "section": "Annual Reporting",
+    "text": "Annual Reporting\nFor governance, legal, and reporting documents, see Transparency."
   },
   {
     "objectID": "environmental_health_service.html",
@@ -1855,144 +1827,172 @@
     "text": "Interested in our training or fellowship programs?\nEmail: education@epipulse.org\nLearn More: Contact Us\n\nBuilding a skilled, ethical, and evidence-informed public health workforce for healthier communities."
   },
   {
-    "objectID": "gjph/article.html",
-    "href": "gjph/article.html",
-    "title": "GJPH Article",
+    "objectID": "health_data_analysis_service.html",
+    "href": "health_data_analysis_service.html",
+    "title": "Health Data Analysis & Research Support",
     "section": "",
-    "text": "← Journal home · Evidence network\nLoading article…"
+    "text": "EpiPulse provides comprehensive health data analysis and research support services to strengthen public health evidence generation and implementation.\n\n\nWe combine rigorous scientific methods with practical implementation tools to help organizations and communities access actionable health intelligence.\n\n\n\n\n\n\nDisease surveillance and trend analysis\nRisk factor identification and quantification\nOutbreak investigation and response support\nPopulation health needs assessment\nCommunicable and non-communicable disease analysis\n\n\n\n\n\nStudy design and protocol development\nSample size calculation and statistical planning\nData collection tool design\nEthical research frameworks\nImplementation research guidance\n\n\n\n\n\nInteractive health dashboards\nDisease surveillance dashboards\nProgram monitoring dashboards\nCustom analytics visualizations\nReal-time health data tracking\n\n\n\n\n\nData quality assurance and improvement\nHealth management information systems (HMIS) optimization\nData standardization and interoperability\nHealth data security and privacy compliance\nDigital health system implementation\n\n\n\n\n\n\n\nAccess our interactive health data analysis platform for: - Disease burden estimation - Risk prediction modeling - Intervention impact assessment - Health equity analysis\nExplore Data Analysis Tool\n\n\n\n\nStatistical methods tutorials\nPublic health data analysis guides\nR programming for health professionals\nData visualization best practices\n\n\n\n\n\n\nPublic Health Departments: Disease surveillance, program monitoring\nNGOs & CSOs: Program evaluation and impact assessment\nAcademic Institutions: Research methodology support\nHealth Facilities: Health management information systems\nCommunity Organizations: Data-driven decision making\n\n\n\n\nContact us for: - Consultation on your data analysis needs - Custom research methodology design - Health data system implementation support - Training and capacity building\nEmail: research@epipulse.org\nConnect: Contact Us"
   },
   {
-    "objectID": "gjph/editorial-board.html",
-    "href": "gjph/editorial-board.html",
-    "title": "Editorial Board",
+    "objectID": "health_data_analysis_service.html#our-approach",
+    "href": "health_data_analysis_service.html#our-approach",
+    "title": "Health Data Analysis & Research Support",
     "section": "",
-    "text": "Editorial Board\n← Journal home · Join the board\nThe founding editorial board is being formed. Every manuscript is handled by an editor with no conflict of interest, and editors never handle their own papers or papers from their own department. Board members are listed with their position, institution and ORCID iD.\nPositions open. The roles below are being filled. Each appointment is published here once accepted. Apply for the editorial board →\n\nEditor-in-Chief\n\n  Editor-in-ChiefTo be appointedOverall editorial responsibility, final decisions on appeals, journal policy.\n\n\nEditors\n\n  Managing editorTo be appointedRuns the workflow from submission to publication, handles DOIs and archiving.\n  Statistical / methods editorTo be appointedReviews design and analysis of quantitative studies.\n  Associate editorNoncommunicable diseasesDiabetes, hypertension, cancer screening, NCD programme research.\n  Associate editorCommunicable diseases and TBNTEP, outbreaks, vaccine-preventable disease, One Health.\n  Associate editorOccupational and environmental healthSilicosis, heat, air pollution, workers' health.\n  Associate editorMaternal, child and adolescent healthRMNCH+A, nutrition, immunisation.\n  Associate editorHealth systems and policyImplementation, financing, workforce, health economics.\n  Student editorEarly-career and student researchPostgraduate thesis papers, mentoring new reviewers.\n\n\nPublisher\nGJPH is published by EpiPulse, a public health organisation. The publisher has no say in editorial decisions.Contact: research@epipulse.org"
+    "text": "We combine rigorous scientific methods with practical implementation tools to help organizations and communities access actionable health intelligence."
   },
   {
-    "objectID": "gjph/join.html",
-    "href": "gjph/join.html",
-    "title": "Review or Edit for GJPH",
+    "objectID": "health_data_analysis_service.html#services-offered",
+    "href": "health_data_analysis_service.html#services-offered",
+    "title": "Health Data Analysis & Research Support",
     "section": "",
-    "text": "Review or edit for GJPH\n← Journal home · Editorial board · Policies\nGJPH is built by practitioners, programme officers, teachers and researchers. We are recruiting peer reviewers and the founding editorial board. Postgraduate students and early-career researchers are welcome to apply as reviewers: we pair new reviewers with an experienced mentor for their first reviews.\n\n  \n    Peer reviewer\n    \n      Review 2–4 manuscripts a year in your area, within 21 days each.\n      Check the science and the Action Map: is the step on the path right, and is the action claim supported?\n      We especially want reviewers from programme implementation and practice.\n    \n    You get: a review certificate, recognition on ORCID, and an annual listing of reviewers.\n  \n  \n    Editorial board\n    \n      Associate editors handle manuscripts in a subject area: choose reviewers and recommend decisions.\n      Statistical / methods editor checks design and analysis.\n      Section editors look after a problem thread or a themed call.\n      About 2 hours a week, with an online meeting each month.\n    \n    Usually needed: a postgraduate degree in public health, community medicine or a related field, and published peer-reviewed work.\n  \n\n\n\n  Apply as reviewer\n  Apply for the editorial board\n\n\n\n  \n    About you\n    \n      Full name *\n      Email *\n    \n    \n      Institution / organisation *\n      Current position *\n    \n    \n      Country *\n      ORCID iD 0000-0000-0000-0000\n    \n    Highest qualification *\n    \n      Choose…\n      MBBS / BDS / BSc Nursing / other bachelor's (currently in postgraduate training)\n      MD / MS / DNB\n      MPH / MSc / MHA / other master's\n      PhD / DM\n      Other\n    \n  \n\n  \n    Your expertise\n    Subject areas Start typing and pick MeSH terms, e.g. \"tuberculosis\", \"hypertension\", \"occupational\"\n    \n    \n    \n    Methods you can review\n    \n      Observational studies\n      Trials\n      Systematic reviews\n      Qualitative\n      Implementation / operational\n      Health economics\n      Biostatistics\n      Health policy\n    \n    Steps on the evidence-to-action path you know best\n    \n    Up to three recent publications DOI or citation, one per line\n    \n    Previous reviewing or editorial experience journals, number of reviews\n    \n  \n\n  \n    Editorial board\n    Role you are applying for *\n    \n      Choose…\n      Associate editor\n      Statistical / methods editor\n      Section editor (problem thread or themed call)\n      Managing / technical editor\n    \n    Why do you want to join, and what would you build at GJPH? * 150–300 words\n    \n    Time you can give\n    About 1–2 hours a weekAbout 3–5 hours a weekMore than 5 hours a week\n  \n\n  \n    Declarations\n    Competing interests industry funding, consultancies, or \"None\"\n    \n     I will follow the COPE ethical guidelines for peer reviewers, keep manuscripts confidential, and will not upload them to AI tools. *\n     If I am appointed, GJPH may list my name, position and institution on its website. *\n  \n\n  \n  \n    Send application\n    Copy as text\n  \n  Your email app should now open with the application ready to send to research@epipulse.org. If it does not, use Copy as text and paste it into an email. We reply to every application within 14 days.\n\n\n\nQuestions? Write to research@epipulse.org. Applications are kept confidential and are used only to manage the reviewer pool and the editorial board."
+    "text": "Disease surveillance and trend analysis\nRisk factor identification and quantification\nOutbreak investigation and response support\nPopulation health needs assessment\nCommunicable and non-communicable disease analysis\n\n\n\n\n\nStudy design and protocol development\nSample size calculation and statistical planning\nData collection tool design\nEthical research frameworks\nImplementation research guidance\n\n\n\n\n\nInteractive health dashboards\nDisease surveillance dashboards\nProgram monitoring dashboards\nCustom analytics visualizations\nReal-time health data tracking\n\n\n\n\n\nData quality assurance and improvement\nHealth management information systems (HMIS) optimization\nData standardization and interoperability\nHealth data security and privacy compliance\nDigital health system implementation"
   },
   {
-    "objectID": "gjph/policies.html",
-    "href": "gjph/policies.html",
-    "title": "Editorial Policies",
+    "objectID": "health_data_analysis_service.html#tools-resources",
+    "href": "health_data_analysis_service.html#tools-resources",
+    "title": "Health Data Analysis & Research Support",
     "section": "",
-    "text": "← Journal home · Call for manuscripts · Editorial board"
+    "text": "Access our interactive health data analysis platform for: - Disease burden estimation - Risk prediction modeling - Intervention impact assessment - Health equity analysis\nExplore Data Analysis Tool\n\n\n\n\nStatistical methods tutorials\nPublic health data analysis guides\nR programming for health professionals\nData visualization best practices"
   },
   {
-    "objectID": "gjph/policies.html#journal-information",
-    "href": "gjph/policies.html#journal-information",
-    "title": "Editorial Policies",
-    "section": "Journal information",
-    "text": "Journal information\n\n\n\n\n\n\n\nTitle\nGlobal Journal of Public Health (GJPH)\n\n\nPublisher\nEpiPulse\n\n\nFormat\nOnline only\n\n\nFrequency\nContinuous publication; articles are grouped into quarterly issues (March, June, September, December)\n\n\nLanguage\nEnglish\n\n\nAccess\nOpen access, free to read on publication\n\n\nLicence\nCreative Commons Attribution 4.0 (CC BY 4.0)\n\n\nFees\nNone: no submission fee and no article processing charge\n\n\nISSN\nApplication in progress\n\n\nContact\nresearch@epipulse.org"
-  },
-  {
-    "objectID": "gjph/policies.html#aims-and-scope",
-    "href": "gjph/policies.html#aims-and-scope",
-    "title": "Editorial Policies",
-    "section": "Aims and scope",
-    "text": "Aims and scope\nGJPH publishes work that moves a public health problem closer to a solution. Each article is placed on a seven-step evidence-to-action path: recognise a problem, measure it, explain it, propose a solution, test it, implement it, and adopt it in practice or policy. The journal covers public health practice and research, with a focus on operational research, health systems research, health equity, and research by students and early-career public health professionals, particularly from India and other low- and middle-income countries."
-  },
-  {
-    "objectID": "gjph/policies.html#peer-review",
-    "href": "gjph/policies.html#peer-review",
-    "title": "Editorial Policies",
-    "section": "Peer review",
-    "text": "Peer review\n\nEvery research article, review and policy analysis has double-blind peer review by at least two independent reviewers. Letters and editorials are reviewed by an editor and may be sent for external review.\nSubmissions are first screened by the editors for scope, ethics, completeness and similarity with published work (plagiarism check). Most decisions at this stage are made within 14 days.\nEditors aim for a first decision within 8 weeks of submission.\nWhere possible, one reviewer comes from programme implementation or practice and also checks the article’s Action Map: whether the step on the path is right and whether any claim of action or policy impact is supported.\nThe handling editor recommends a decision (accept, minor revision, major revision or reject). The Editor-in-Chief makes the final decision.\nEditors and board members may submit to GJPH. Their papers are handled by another editor, and they take no part in the decision.\nReviewers can choose to be thanked by name in an annual reviewer list. Reviews can be recorded on ORCID."
-  },
-  {
-    "objectID": "gjph/policies.html#publication-ethics",
-    "href": "gjph/policies.html#publication-ethics",
-    "title": "Editorial Policies",
-    "section": "Publication ethics",
-    "text": "Publication ethics\nGJPH follows the guidance of the Committee on Publication Ethics (COPE) and the ICMJE Recommendations.\n\nAuthorship. Every author must meet all four ICMJE criteria. Contributions are stated using the CRediT taxonomy. Others who helped are acknowledged. Changes to the author list after submission need the agreement of all authors and the editor.\nCompeting interests. All authors, reviewers and editors declare financial and non-financial competing interests.\nResearch ethics. Studies involving people, their data or their biological material need approval from an ethics committee and must follow the ICMR National Ethical Guidelines (2017) or the equivalent rules in the country where the study took place, and the Declaration of Helsinki. Manuscripts must state the approval number and how informed consent was obtained. Trials must be registered (for example with CTRI) before the first participant is enrolled.\nPrivacy. Patients and participants must not be identifiable. Case reports and images need written consent for publication.\nPlagiarism and duplicate publication. All submissions are checked for similarity. Submitting a manuscript already published or under review elsewhere is not allowed. Preprints are welcome and should be declared.\nMisconduct. Suspected fabrication, falsification, plagiarism or undisclosed conflicts are handled following the COPE flowcharts. This may lead to rejection, correction, retraction, or a report to the authors’ institution."
-  },
-  {
-    "objectID": "gjph/policies.html#use-of-ai-tools",
-    "href": "gjph/policies.html#use-of-ai-tools",
-    "title": "Editorial Policies",
-    "section": "Use of AI tools",
-    "text": "Use of AI tools\n\nAuthors may use AI tools for language editing and to help with code, and must say which tools they used and for what in the Methods or Acknowledgements. AI tools cannot be authors. Authors are responsible for every statement, citation and analysis.\nReviewers and editors must not upload manuscripts or reviews to AI tools, because this breaks confidentiality."
-  },
-  {
-    "objectID": "gjph/policies.html#open-access-and-copyright",
-    "href": "gjph/policies.html#open-access-and-copyright",
-    "title": "Editorial Policies",
-    "section": "Open access and copyright",
-    "text": "Open access and copyright\nArticles are published under the CC BY 4.0 licence. Anyone may read, download, share and adapt them, with proper credit to the authors and the journal. Authors keep the copyright of their work. There are no charges for authors or readers."
-  },
-  {
-    "objectID": "gjph/policies.html#data-sharing",
-    "href": "gjph/policies.html#data-sharing",
-    "title": "Editorial Policies",
-    "section": "Data sharing",
-    "text": "Data sharing\nAuthors include a data availability statement. We encourage sharing de-identified data and analysis code in a public repository (for example Zenodo, OSF or GitHub), unless this would put participants’ privacy at risk."
-  },
-  {
-    "objectID": "gjph/policies.html#corrections-retractions-and-appeals",
-    "href": "gjph/policies.html#corrections-retractions-and-appeals",
-    "title": "Editorial Policies",
-    "section": "Corrections, retractions and appeals",
-    "text": "Corrections, retractions and appeals\n\nErrors are fixed with a published correction linked to the original article.\nArticles with serious errors or misconduct are retracted following COPE guidance. The retraction notice is published, and the article stays online clearly marked as retracted.\nAuthors may appeal a decision once, in writing to the Editor-in-Chief, explaining why the decision should be changed. Appeals are reviewed by an editor who did not handle the original manuscript.\nComplaints about the journal’s processes go to research@epipulse.org and are acknowledged within 7 days."
-  },
-  {
-    "objectID": "gjph/policies.html#archiving-and-identifiers",
-    "href": "gjph/policies.html#archiving-and-identifiers",
-    "title": "Editorial Policies",
-    "section": "Archiving and identifiers",
-    "text": "Archiving and identifiers\nEach article gets a DOI. Final versions are deposited in Zenodo (CERN), which keeps them available for the long term, and the journal’s website source is archived on GitHub. Article metadata, references and MeSH terms are open, so that each article’s links in the evidence network can be checked."
-  },
-  {
-    "objectID": "gjph/policies.html#advertising-and-funding",
-    "href": "gjph/policies.html#advertising-and-funding",
-    "title": "Editorial Policies",
-    "section": "Advertising and funding",
-    "text": "Advertising and funding\nGJPH does not carry advertising. The journal is run by EpiPulse with volunteer editors and reviewers. Sponsors and funders have no influence on editorial decisions.\nLast updated: December 2026."
-  },
-  {
-    "objectID": "gjph/topics.html#how-a-topic-map-is-made",
-    "href": "gjph/topics.html#how-a-topic-map-is-made",
-    "title": "GJPH Topic Explorer",
-    "section": "How a topic map is made",
-    "text": "How a topic map is made\n\nTopic tree. Broad areas follow the MeSH hierarchy (for example Noncommunicable Diseases → Diabetes Mellitus → Type 2 → Hypoglycemic Agents), so a map can be found from any level.\nThe change. Editors write a short, sourced statement of what changed in practice or policy, and when.\nSeed evidence. Landmark trials, meta-analyses and the guidelines themselves are listed. The build script (scripts/build_journal_network.py) finds each one in OpenAlex and draws an arrow wherever one actually cites another.\nAfter the change. The papers citing the key guideline are pulled in automatically: the most-cited ones first, then those from India.\nGJPH articles. Any GJPH article whose MeSH terms overlap the topic joins the map, linked to the world papers it cites. Empty steps on the path become calls for papers.\n\nThe data refreshes each time the build script runs. To propose a new topic map, write to the editors or submit a letter."
-  },
-  {
-    "objectID": "impact.html",
-    "href": "impact.html",
-    "title": "Impact",
+    "objectID": "health_data_analysis_service.html#who-can-benefit",
+    "href": "health_data_analysis_service.html#who-can-benefit",
+    "title": "Health Data Analysis & Research Support",
     "section": "",
-    "text": "Impact numbers will be published after verification and internal review.\n\n\n\nQuarterly and annual impact summaries will be published here.\n\n\n\nWe only publish metrics supported by validated source records.\n\n\n\nProgram indicators and utilization details will align with transparency reports."
+    "text": "Public Health Departments: Disease surveillance, program monitoring\nNGOs & CSOs: Program evaluation and impact assessment\nAcademic Institutions: Research methodology support\nHealth Facilities: Health management information systems\nCommunity Organizations: Data-driven decision making"
   },
   {
-    "objectID": "impact.html#impact-snapshot",
-    "href": "impact.html#impact-snapshot",
-    "title": "Impact",
+    "objectID": "health_data_analysis_service.html#getting-started",
+    "href": "health_data_analysis_service.html#getting-started",
+    "title": "Health Data Analysis & Research Support",
     "section": "",
-    "text": "Impact numbers will be published after verification and internal review.\n\n\n\nQuarterly and annual impact summaries will be published here.\n\n\n\nWe only publish metrics supported by validated source records.\n\n\n\nProgram indicators and utilization details will align with transparency reports."
+    "text": "Contact us for: - Consultation on your data analysis needs - Custom research methodology design - Health data system implementation support - Training and capacity building\nEmail: research@epipulse.org\nConnect: Contact Us"
   },
   {
-    "objectID": "impact.html#program-outcomes",
-    "href": "impact.html#program-outcomes",
-    "title": "Impact",
-    "section": "Program Outcomes",
-    "text": "Program Outcomes\nCurrent outcomes will be added after the first full monitoring and evaluation cycle. This page will then include:\n\nVerified reach and service indicators\nDistrict-wise implementation summaries\nTraining completion and competency indicators\nYear-over-year trend comparisons"
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "EpiPulse",
+    "section": "",
+    "text": "Section 8 Public Health Organization\n\n\n\nEpiPulse connects evidence, community action, and implementation support so health programs can move from ideas to real-world outcomes with more clarity, trust, and speed.\n\nExplore Our Mission View Programs Join as a Volunteer\n\n\n\n8 internal divisions\n\n\nResearch to implementation\n\n\nEthics and transparency first\n\n\n\n\n\n\n  \n    \n      \n      \n      \n      \n        Field-ready public health support\n        Evidence. Equity. Action.\n      \n    \n  \n\n  \n    Community-centered\n    Programs designed for people, not just reports\n  \n\n  \n    Operationally transparent\n    Compliance, systems thinking, and measurable social benefit"
   },
   {
-    "objectID": "impact.html#field-stories",
-    "href": "impact.html#field-stories",
-    "title": "Impact",
-    "section": "Field Stories",
-    "text": "Field Stories\n\nStory section\nField stories and case studies will be added once participant consent and review steps are completed."
+    "objectID": "index.html#designed-around-real-public-health-work",
+    "href": "index.html#designed-around-real-public-health-work",
+    "title": "EpiPulse",
+    "section": "Designed Around Real Public Health Work",
+    "text": "Designed Around Real Public Health Work\n\n\n\n\nMission platform\n\n\nOne organization, multiple ways to strengthen public health systems.\n\n\nEpiPulse brings together research quality, implementation science, community partnership, and digital coordination so programs are not fragmented across disconnected efforts.\n\n\n\n\n&lt;span&gt;Mission&lt;/span&gt;\n&lt;strong&gt;Generate evidence and turn it into action.&lt;/strong&gt;\n\n\n&lt;span&gt;Vision&lt;/span&gt;\n&lt;strong&gt;Healthier, more equitable, and more resilient communities.&lt;/strong&gt;\n\n\n&lt;span&gt;Objective&lt;/span&gt;\n&lt;strong&gt;Build rigorous, ethical, transparent public health infrastructure.&lt;/strong&gt;\n\n\n\n\n\n\n\nResearch to implementation\n\n\nFrom analytics and evidence reviews to community-ready execution.\n\n\nWe support epidemiology, health data analysis, prevention planning, and implementation pathways that can be used by practitioners and institutions.\n\n\n\n\n\n\nPeople-centered collaboration\n\n\nBuilt to work with volunteers, institutions, and partners.\n\n\nThe organization is structured for cross-functional delivery through partnerships, education, software systems, and impact monitoring.\n\n\n\n\n\n\nSafe and transparent growth\n\n\nPrograms activate in line with compliance and verification standards.\n\n\nEpiPulse is in its setup phase, with public materials and support channels being published carefully and responsibly."
   },
   {
-    "objectID": "impact.html#annual-reporting",
-    "href": "impact.html#annual-reporting",
-    "title": "Impact",
-    "section": "Annual Reporting",
-    "text": "Annual Reporting\nFor governance, legal, and reporting documents, see Transparency."
+    "objectID": "index.html#core-focus-areas",
+    "href": "index.html#core-focus-areas",
+    "title": "EpiPulse",
+    "section": "Core Focus Areas",
+    "text": "Core Focus Areas\n\n\nEvidence and Research\nAdvance epidemiology, data analysis, and applied public health research around real population health priorities.\n\n\nPrevention and Programs\nStrengthen prevention, health promotion, and implementation models in community and institutional settings.\n\n\nCapacity and Systems\nProvide training, technical support, and systems inputs that improve delivery quality and readiness.\n\n\nEthics and Equity\nEmbed ethics, equity, One Health thinking, and data responsibility across every workflow."
+  },
+  {
+    "objectID": "index.html#how-the-mission-gets-delivered",
+    "href": "index.html#how-the-mission-gets-delivered",
+    "title": "EpiPulse",
+    "section": "How the Mission Gets Delivered",
+    "text": "How the Mission Gets Delivered\n\n\n\nInternal structure\n\n\nEight divisions support delivery from strategy to field execution.\n\n\nOur setup is designed so scientific rigor, operations, governance, education, and resource mobilization grow together rather than in silos.\n\n\nExplore the Resource Hub\n\n\n\n\n01 Research and Evidence\n\n\n02 Public Health Implementation\n\n\n03 Collaboration and Partnerships\n\n\n04 Accounts and Legal Compliance\n\n\n05 Software and Systems\n\n\n06 Education and Fellowship\n\n\n07 Monitoring, Evaluation, Impact, and Ethics\n\n\n08 Grants, Funding, and Resource Mobilization"
+  },
+  {
+    "objectID": "index.html#start-here",
+    "href": "index.html#start-here",
+    "title": "EpiPulse",
+    "section": "Start Here",
+    "text": "Start Here\n\n\nJEAPH Journal\nThe Journal of Evidence and Action in Public Health: free, open access, double-blind review. Submissions, reviewers and founding editors wanted.\nCall for Manuscripts\n\n\nTransparency\nUnderstand the legal, compliance, and accountability foundation of the organization.\nView Transparency\n\n\nPrograms Roadmap\nSee the program areas being prepared for activation and public release.\nView Programs\n\n\nCommunity\nFind ways to collaborate, volunteer, or connect with the EpiPulse network.\nJoin the Community"
+  },
+  {
+    "objectID": "jeaph/call-for-papers.html#what-we-are-looking-for",
+    "href": "jeaph/call-for-papers.html#what-we-are-looking-for",
+    "title": "Call for Manuscripts",
+    "section": "What we are looking for",
+    "text": "What we are looking for\nJEAPH is organised around the problem an article tackles. Tell us which step your work contributes on the evidence-to-action path; any article type can sit at any step.\n\nWe especially welcome:\n\nStudent and early-career research from community medicine, public health and nursing programmes, including well-done postgraduate theses.\nOperational and implementation research from national programmes (NCD, NTEP, RMNCH+A, NHM): what worked, what did not, and why.\nHealth systems research: costs, workforce, supply chains, data systems and financing.\nLetters and short reports that flag a new problem or a gap noticed in the field. A good letter can start a whole thread.\nNegative and null results, and replications in Indian or other low- and middle-income settings."
+  },
+  {
+    "objectID": "jeaph/call-for-papers.html#open-calls",
+    "href": "jeaph/call-for-papers.html#open-calls",
+    "title": "Call for Manuscripts",
+    "section": "Open calls",
+    "text": "Open calls\n\nEvidence gaps in current threads\nEach thread follows one problem along the path. Striped cells are steps with no JEAPH article yet. Click one to start a submission already placed on that step.\nLoading…\n\n\nThemed call: from guideline to clinic in type 2 diabetes\nInternational guidelines no longer start everyone on metformin. People with heart disease, heart failure or chronic kidney disease are now advised an SGLT2 inhibitor or a GLP-1 receptor agonist with proven benefit. Since the empagliflozin patent expired in March 2025, generic versions are cheap in India. We invite work on:\n\nhow many people in Indian public facilities are eligible, and how many receive these drugs;\nscreening for kidney disease (eGFR, urine albumin) in NCD clinics;\ncosting, procurement and the Essential Medicines List;\nprimary-care protocols, task-sharing and adherence;\nevaluations of state programmes that adopt cardiorenal-first prescribing.\n\nSee how the evidence changed practice →\n\n\nStanding themes\n\n\n\n\n\n\n\nTheme\nExamples\n\n\n\n\nOccupational and environmental health\nsilicosis surveillance, heat stress, air pollution, worker compensation under the new Labour Codes\n\n\nTuberculosis and nutrition\nNi-kshay Poshan Yojana, TB preventive therapy, community support\n\n\nHypertension and NCD control\nscreening to control cascades, drug supply, team-based care\n\n\nMaternal and child health\nNFHS-6 trends, anaemia, stunting, HPV vaccination roll-out\n\n\nHealth data and methods\nroutine data quality, small-area estimation, R and open tools for programme data"
+  },
+  {
+    "objectID": "jeaph/call-for-papers.html#article-types",
+    "href": "jeaph/call-for-papers.html#article-types",
+    "title": "Call for Manuscripts",
+    "section": "Article types",
+    "text": "Article types\n\n\n\nType\nLength (words)\nAbstract\nReferences\nTypical step\n\n\n\n\nLetter to the editor\n≤ 800\nNone\n≤ 10\nRecognise, or a response to any article\n\n\nShort report / field note\n≤ 1,500\n≤ 150, unstructured\n≤ 15\nRecognise, Measure\n\n\nOriginal research\n≤ 3,500\n≤ 250, structured\n≤ 40\nMeasure, Explain, Test\n\n\nNarrative or systematic review\n≤ 5,000\n≤ 250\nNo limit\nExplain, Propose\n\n\nImplementation / health systems study\n≤ 4,000\n≤ 250, structured\n≤ 40\nImplement\n\n\nPolicy analysis / brief\n≤ 3,000\n≤ 200\n≤ 30\nAdopt\n\n\nProtocol\n≤ 3,500\n≤ 250\n≤ 40\nTest, Implement"
+  },
+  {
+    "objectID": "jeaph/call-for-papers.html#how-to-prepare-your-manuscript",
+    "href": "jeaph/call-for-papers.html#how-to-prepare-your-manuscript",
+    "title": "Call for Manuscripts",
+    "section": "How to prepare your manuscript",
+    "text": "How to prepare your manuscript\n\nTitle page (separate file): title, authors with affiliations and ORCID iDs, corresponding author, contributions (CRediT roles), funding, conflicts of interest, and the ethics committee approval number where needed.\nBlinded manuscript: no author names or institutions. Use IMRaD for research, and follow the relevant reporting guideline (STROBE, CONSORT, PRISMA, COREQ, CHEERS, StaRI or SQUIRE; see the EQUATOR Network).\nReferences in Vancouver style, with DOIs where available.\nAction Map: the short structured summary that becomes your article’s mind map. Fill it in on the submission page.\nData statement: where the data and code can be found, or why they cannot be shared.\n\nSee the editorial policies for authorship, ethics, AI use and peer review."
+  },
+  {
+    "objectID": "jeaph/call-for-papers.html#submit",
+    "href": "jeaph/call-for-papers.html#submit",
+    "title": "Call for Manuscripts",
+    "section": "Submit",
+    "text": "Submit\nEmail your title page, blinded manuscript and Action Map to research@epipulse.org, with the subject JEAPH submission: [your title]. You will receive an acknowledgement and a manuscript number within 5 working days. An online submission system will replace email once the journal’s platform is live.\nStart your Action Map Review or edit for JEAPH"
+  },
+  {
+    "objectID": "jeaph/index.html#the-evidence-to-action-path",
+    "href": "jeaph/index.html#the-evidence-to-action-path",
+    "title": "Journal of Evidence and Action in Public Health (JEAPH)",
+    "section": "The evidence-to-action path",
+    "text": "The evidence-to-action path\nEvery submission says which step it contributes to. Any kind of article (a letter, a review, original research, an implementation study, a policy analysis) can sit at any step."
+  },
+  {
+    "objectID": "jeaph/index.html#problem-threads-and-evidence-gaps",
+    "href": "jeaph/index.html#problem-threads-and-evidence-gaps",
+    "title": "Journal of Evidence and Action in Public Health (JEAPH)",
+    "section": "Problem threads and evidence gaps",
+    "text": "Problem threads and evidence gaps\nEach thread follows one public health problem along the path. Filled cells are steps covered by JEAPH articles; striped cells are evidence gaps, open for submissions.\nLoading…\n⚑ Actionable: the article proposes or tests a concrete solution. ★ Policy / practice: the work is linked to an adopted programme, guideline or policy. Both are highlighted in gold throughout the journal."
+  },
+  {
+    "objectID": "jeaph/index.html#latest-articles",
+    "href": "jeaph/index.html#latest-articles",
+    "title": "Journal of Evidence and Action in Public Health (JEAPH)",
+    "section": "Latest articles",
+    "text": "Latest articles"
+  },
+  {
+    "objectID": "jeaph/index.html#about-the-journal",
+    "href": "jeaph/index.html#about-the-journal",
+    "title": "Journal of Evidence and Action in Public Health (JEAPH)",
+    "section": "About the journal",
+    "text": "About the journal\n\nScope: public health practice and research, with a focus on student research, health equity, operational research and health systems research.\nOpen access: articles are published under the CC BY 4.0 licence, with no article processing charge.\nPublisher: EpiPulse (a Section 8 public health organisation).\nPeer review: double-blind, at least two reviewers. See the editorial policies.\nEditorial board: being formed; apply to join.\nContact: research@epipulse.org\n\nISSN, DOI and indexing registrations are in progress."
+  },
+  {
+    "objectID": "jeaph/network.html",
+    "href": "jeaph/network.html",
+    "title": "JEAPH Evidence Network",
+    "section": "",
+    "text": "Evidence Network\n← Journal home · Topic Explorer\nEach coloured circle is a JEAPH article, coloured by its step on the evidence-to-action path. Gold rings mark articles that lead to an action or a policy. Grey circles are the real papers they cite (sized by how often they have been cited worldwide). Diamonds are MeSH terms that link articles on related topics. Drag to rearrange, scroll to zoom, and click anything for details.\nPrototype: JEAPH articles shown are demonstration entries. Cited papers, citation counts and MeSH terms are real (OpenAlex, NLM).\n\n\n  Group by\n    \n      Problem thread\n      MeSH branch\n      Step on the path\n    \n  \n  Step\n    All steps\n  \n   Cited papers\n   MeSH links\n   Shared terms only\n   Actions & policies only\n  \n\n\n\n\n  \n  \n    How to read this\n    Arrows point from an article to the work it builds on. Articles in the same problem thread form a chain from Recognise to Adopt.\n    Click a node to see its details. Click an article to open its mind map."
+  },
+  {
+    "objectID": "jeaph/submit.html#the-process",
+    "href": "jeaph/submit.html#the-process",
+    "title": "Submit to JEAPH",
+    "section": "The process",
+    "text": "The process\n\n  Prepare: your manuscript (Vancouver references, ICMJE authorship, ethics approval where needed) and the Action Map below.\n  Submit: download the Action Map and email it with your manuscript to research@epipulse.org. Online submission through the journal system will replace this step once it is live.\n  Editorial check: scope, ethics, plagiarism screening, and an Action Map check: is the problem clear, is the step on the path right, and is the action or implementation claim supported?\n  Peer review: double-blind review by at least two reviewers, including someone from practice or programme implementation where possible.\n  Revision and decision.\n  Publication: open access (CC BY 4.0, no fee) with a DOI. Your article is published as a mind map and joins the network through its MeSH terms and references.\n  The network grows: as later work cites yours, the links are added, and articles that lead to adopted actions or policies are highlighted."
+  },
+  {
+    "objectID": "jeaph/submit.html#action-map",
+    "href": "jeaph/submit.html#action-map",
+    "title": "Submit to JEAPH",
+    "section": "Action Map",
+    "text": "Action Map\nFill this in to see a live preview of your article’s mind map. Nothing is sent anywhere until you choose to email or download it.\n\n  \n    1 · The article\n    Title\n    Authors (comma separated)\n    Corresponding author email\n    Article type (any type can sit at any step)\n    \n      LetterEditorial / commentaryNarrative reviewSystematic review / meta-analysis\n      Original researchQualitative / mixed-methods studyTrial / intervention study\n      Implementation / operational researchHealth systems researchPolicy analysisCase report / field report\n    \n  \n\n  \n    2 · Where it sits on the path\n    Problem thread\n    \n    Name the new problem\n    Main step your article contributes to\n    \n    \n  \n\n  \n    3 · The mind map\n    Problem it addresses\n    What it contributes (what is new)\n    How the problem is measured (indicator, tool, definition)\n    Solution or action it points to\n    Implementation / health-system step (who delivers it, through which programme, at what cost)\n    Next questions (what should the next article on this problem do?)\n     This article proposes or tests a concrete action\n    Linked policy / programme / guideline (only if real and adopted; editors verify this)\n  \n\n  \n    4 · Links into the network\n    MeSH terms (start typing: suggestions come from the US National Library of Medicine)\n    \n    \n    \n    Key references by DOI (press Enter to look up)\n    \n    \n    Earlier JEAPH articles it builds on"
+  },
+  {
+    "objectID": "jeaph/submit.html#live-preview",
+    "href": "jeaph/submit.html#live-preview",
+    "title": "Submit to JEAPH",
+    "section": "Live preview",
+    "text": "Live preview\n\n\n\n  Download Action Map (.json)\n  Email to the editorial office\n\nThe email opens in your own mail app with the Action Map summary filled in. Attach your manuscript and the downloaded Action Map file before sending."
   },
   {
     "objectID": "LICENSE.html",

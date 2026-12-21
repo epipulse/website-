@@ -1,8 +1,9 @@
 ---
 aliases:
+  - /gjph/topics.html
   - /journal/topics.html
-title: "GJPH Topic Explorer"
-description: "Follow a broad topic (for example NCD → diabetes → type 2 diabetes treatment) down to a practice change, and see the world evidence and the GJPH articles that led to it or were built on it."
+title: "JEAPH Topic Explorer"
+description: "Follow a broad topic (for example NCD → diabetes → type 2 diabetes treatment) down to a practice change, and see the world evidence and the JEAPH articles that led to it or were built on it."
 toc: false
 page-layout: full
 ---
@@ -37,10 +38,10 @@ page-layout: full
 
 [← Journal home](index.qmd) · [Evidence Network](network.qmd)
 
-Start from a **broad topic** and narrow it down. When a topic has seen a **practice or policy change**, the explorer lays out on a timeline the world evidence that led to it, the guidelines that adopted it, and the work published after it. GJPH articles on the same question are added, so you can see whether this journal has contributed. Everything is linked by real citations (from OpenAlex). Click any point to light up the chain of evidence behind it and the work it led to.
+Start from a **broad topic** and narrow it down. When a topic has seen a **practice or policy change**, the explorer lays out on a timeline the world evidence that led to it, the guidelines that adopted it, and the work published after it. JEAPH articles on the same question are added, so you can see whether this journal has contributed. Everything is linked by real citations (from OpenAlex). Click any point to light up the chain of evidence behind it and the work it led to.
 
 ```{=html}
-<div class="gj-demo"><b>Prototype:</b> the worked example is <i>type 2 diabetes drug treatment</i>. World papers, citation links and counts are real (OpenAlex, NLM MeSH). GJPH articles marked DEMO are demonstration entries.</div>
+<div class="gj-demo"><b>Prototype:</b> the worked example is <i>type 2 diabetes drug treatment</i>. World papers, citation links and counts are real (OpenAlex, NLM MeSH). JEAPH articles marked DEMO are demonstration entries.</div>
 
 <div class="tp-tree" id="tp-tree"></div>
 <div class="tp-sub" id="tp-sub"></div>
@@ -58,7 +59,7 @@ Start from a **broad topic** and narrow it down. When a topic has seen a **pract
     {id: 'synthesis', label: 'Meta-analyses', color: '#7c3aed'},
     {id: 'policy', label: 'Guidelines & policy', color: '#b45309'},
     {id: 'after', label: 'Published after the change', color: '#475569'},
-    {id: 'gjph', label: 'GJPH articles', color: '#c2410c'}
+    {id: 'gjph', label: 'JEAPH articles', color: '#c2410c'}
   ];
   const laneOf = Object.fromEntries(LANES.map((l, i) => [l.id, i]));
 
@@ -67,7 +68,7 @@ Start from a **broad topic** and narrow it down. When a topic has seen a **pract
 
   function pathTo(id) { const p = []; while (id) { p.unshift(byId[id]); id = byId[id].parent; } return p; }
   function threadCount(node) {
-    // GJPH articles in this subtree: by thread or by MeSH overlap with the subtree terms
+    // JEAPH articles in this subtree: by thread or by MeSH overlap with the subtree terms
     const ids = new Set([node.id]); let grew = true;
     while (grew) { grew = false; for (const n of tree) if (n.parent && ids.has(n.parent) && !ids.has(n.id)) { ids.add(n.id); grew = true; } }
     const nodes = tree.filter(n => ids.has(n.id));
@@ -103,7 +104,7 @@ Start from a **broad topic** and narrow it down. When a topic has seen a **pract
       const arts = threadCount(node);
       body.append(el('div', {class: 'tp-empty'},
         el('h3', {style: 'margin-top:0'}, node.label), meshLink, el('p', {},
-          `${arts.length} GJPH article${arts.length === 1 ? '' : 's'} sit under this topic. `,
+          `${arts.length} JEAPH article${arts.length === 1 ? '' : 's'} sit under this topic. `,
           node.thread ? el('a', {href: `network.html?thread=${node.thread}`}, 'See them in the evidence network →') : null),
         el('p', {}, descTopic(current) ? el('span', {}, 'A practice-change map exists further down: ', el('a', {href: '#', onclick: e => { e.preventDefault(); go(descTopic(current).id); }}, descTopic(current).label + ' ★'), '.') :
           'No practice-change map has been drawn for this topic yet. Editors add one when a guideline or policy changes; authors can start one with a letter or a review.'),
@@ -123,7 +124,7 @@ Start from a **broad topic** and narrow it down. When a topic has seen a **pract
       el('div', {class: 'src'}, 'Sources: ', (c.sources || []).flatMap((s, i) => [i ? ' · ' : '', el('a', {href: s.url, target: '_blank', rel: 'noopener'}, s.label)]), meshLink ? [' · ', meshLink] : [])));
     if (t.question) body.append(el('p', {}, el('b', {}, 'The question for this map: '), t.question));
 
-    // Nodes: world works + GJPH articles
+    // Nodes: world works + JEAPH articles
     const gj = t.gjph.map(id => net.articles.find(a => a.id === id)).filter(Boolean);
     const nodes = t.works.map(w => ({...w, kind: 'work', lane: laneOf[w.role]}))
       .concat(gj.map(a => ({id: a.id, kind: 'gjph', lane: laneOf.gjph, year: +a.published.slice(0, 4) + (+a.published.slice(5, 7) - 1) / 12,
@@ -190,7 +191,7 @@ Start from a **broad topic** and narrow it down. When a topic has seen a **pract
       .attr('stroke-width', n => n.role === 'policy' || (n.art && (n.art.policy || n.art.actionable)) ? 3.5 : 1.5);
     nodeSel.filter(n => n.role !== 'after').append('text').attr('y', n => -(n.kind === 'gjph' ? 9 : r(n.cited_by_count)) - 4).attr('text-anchor', 'middle')
       .attr('font-size', 10.5).attr('fill', '#14211d').attr('paint-order', 'stroke').attr('stroke', '#fff').attr('stroke-width', 3)
-      .text(n => n.kind === 'gjph' ? 'GJPH ' + n.id.slice(-3) : n.label + (n.year && n.year < X0 ? ` (${n.year})` : ''));
+      .text(n => n.kind === 'gjph' ? 'JEAPH ' + n.id.slice(-3) : n.label + (n.year && n.year < X0 ? ` (${n.year})` : ''));
     nodeSel.filter(n => n.india).append('text').attr('y', 4).attr('text-anchor', 'middle').attr('font-size', 9).attr('font-weight', 800).attr('fill', '#fff').text('IN');
     nodeSel.append('title').text(n => `${n.title}${n.year ? ' (' + Math.floor(n.year) + ')' : ''}`);
 
@@ -206,7 +207,7 @@ Start from a **broad topic** and narrow it down. When a topic has seen a **pract
         .attr('stroke-width', l => on.has(l.source) && on.has(l.target) ? 1.6 : 1);
       const list = (ids, title) => {
         const arr = [...ids].filter(i => i !== n.id).map(i => nById[i]).sort((a, b) => (a.year || 0) - (b.year || 0));
-        return arr.length ? [el('h5', {style: 'margin:.8rem 0 .2rem'}, `${title} (${arr.length})`), el('ul', {style: 'padding-left:1.1rem;margin:0'}, arr.map(m => el('li', {}, m.kind === 'gjph' ? 'GJPH: ' : '', m.label, m.year ? ` (${Math.floor(m.year)})` : '')))] : [];
+        return arr.length ? [el('h5', {style: 'margin:.8rem 0 .2rem'}, `${title} (${arr.length})`), el('ul', {style: 'padding-left:1.1rem;margin:0'}, arr.map(m => el('li', {}, m.kind === 'gjph' ? 'JEAPH: ' : '', m.label, m.year ? ` (${Math.floor(m.year)})` : '')))] : [];
       };
       panel.replaceChildren(...[
         el('div', {class: 'gj-meta'}, el('span', {class: 'gj-chip', style: `background:${LANES[n.lane].color}`}, LANES[n.lane].label), n.india ? el('span', {class: 'gj-badge'}, 'India') : null),
@@ -237,9 +238,9 @@ Start from a **broad topic** and narrow it down. When a topic has seen a **pract
         el('p', {class: 'gj-meta'}, `Most-cited papers citing the ${anchor ? anchor.label : 'key guideline'}${anchor && anchor.cited_by_count ? ` (cited ${anchor.cited_by_count.toLocaleString('en-IN')} times in all)` : ''}, then work from India.`),
         el('ol', {}, after.filter(n => !n.india).map(li)), el('h4', {}, 'From India'), el('ol', {}, after.filter(n => n.india).map(li)))));
 
-    // GJPH contribution
-    body.append(el('h3', {}, 'What GJPH has added'),
-      el('p', {}, gj.length ? `${gj.length} GJPH article${gj.length > 1 ? 's' : ''} take this change to the Indian health system. Gaps on the path are open calls for papers.` : 'No GJPH article on this topic yet.'));
+    // JEAPH contribution
+    body.append(el('h3', {}, 'What JEAPH has added'),
+      el('p', {}, gj.length ? `${gj.length} JEAPH article${gj.length > 1 ? 's' : ''} take this change to the Indian health system. Gaps on the path are open calls for papers.` : 'No JEAPH article on this topic yet.'));
     body.append(GJ.pathway(net, null));
     const have = new Set(gj.map(a => a.stage));
     body.append(el('div', {class: 'gj-cover', style: 'margin-bottom:1rem'}, net.stages.map(s => have.has(s.id)
@@ -281,6 +282,6 @@ Start from a **broad topic** and narrow it down. When a topic has seen a **pract
 2. **The change.** Editors write a short, sourced statement of what changed in practice or policy, and when.
 3. **Seed evidence.** Landmark trials, meta-analyses and the guidelines themselves are listed. The build script (`scripts/build_journal_network.py`) finds each one in OpenAlex and draws an arrow wherever one actually cites another.
 4. **After the change.** The papers citing the key guideline are pulled in automatically: the most-cited ones first, then those from India.
-5. **GJPH articles.** Any GJPH article whose MeSH terms overlap the topic joins the map, linked to the world papers it cites. Empty steps on the path become calls for papers.
+5. **JEAPH articles.** Any JEAPH article whose MeSH terms overlap the topic joins the map, linked to the world papers it cites. Empty steps on the path become calls for papers.
 
 The data refreshes each time the build script runs. To propose a new topic map, write to the editors or [submit a letter](submit.qmd).

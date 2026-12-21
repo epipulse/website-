@@ -1,6 +1,8 @@
 ---
-title: "Review or Edit for GJPH"
-description: "Join the Global Journal of Public Health as a peer reviewer or an editorial board member. Apply online."
+aliases:
+  - /gjph/join.html
+title: "Review or Edit for JEAPH"
+description: "Join the Journal of Evidence and Action in Public Health as a peer reviewer or an editorial board member. Apply online."
 toc: false
 ---
 
@@ -24,11 +26,11 @@ toc: false
 </style>
 ```
 
-# Review or edit for GJPH
+# Review or edit for JEAPH
 
 [← Journal home](index.qmd) · [Editorial board](editorial-board.qmd) · [Policies](policies.qmd)
 
-GJPH is built by practitioners, programme officers, teachers and researchers. We are recruiting **peer reviewers** and the founding **editorial board**. Postgraduate students and early-career researchers are welcome to apply as reviewers: we pair new reviewers with an experienced mentor for their first reviews.
+JEAPH is built by practitioners, programme officers, teachers and researchers. We are recruiting **peer reviewers** and the founding **editorial board**. Postgraduate students and early-career researchers are welcome to apply as reviewers: we pair new reviewers with an experienced mentor for their first reviews.
 
 ```{=html}
 <div class="jn-roles">
@@ -119,7 +121,7 @@ GJPH is built by practitioners, programme officers, teachers and researchers. We
       <option>Section editor (problem thread or themed call)</option>
       <option>Managing / technical editor</option>
     </select>
-    <label for="j-why">Why do you want to join, and what would you build at GJPH? * <span class="hint">150–300 words</span></label>
+    <label for="j-why">Why do you want to join, and what would you build at JEAPH? * <span class="hint">150–300 words</span></label>
     <textarea id="j-why" style="min-height:120px"></textarea>
     <label for="j-hours">Time you can give</label>
     <select id="j-hours"><option>About 1–2 hours a week</option><option>About 3–5 hours a week</option><option>More than 5 hours a week</option></select>
@@ -130,7 +132,7 @@ GJPH is built by practitioners, programme officers, teachers and researchers. We
     <label for="j-coi">Competing interests <span class="hint">industry funding, consultancies, or "None"</span></label>
     <input type="text" id="j-coi" value="None">
     <label class="chk"><input type="checkbox" id="j-cope"> I will follow the <a href="https://publicationethics.org/guidance/guideline/ethical-guidelines-peer-reviewers" target="_blank" rel="noopener">COPE ethical guidelines for peer reviewers</a>, keep manuscripts confidential, and will not upload them to AI tools. *</label>
-    <label class="chk"><input type="checkbox" id="j-list"> If I am appointed, GJPH may list my name, position and institution on its website. *</label>
+    <label class="chk"><input type="checkbox" id="j-list"> If I am appointed, JEAPH may list my name, position and institution on its website. *</label>
   </fieldset>
 
   <div class="jn-err" id="j-err"></div>
@@ -195,7 +197,7 @@ GJPH is built by practitioners, programme officers, teachers and researchers. We
   function text() {
     const v = id => $(id).value.trim();
     const lines = [
-      `GJPH ${mode === 'editor' ? 'EDITORIAL BOARD' : 'REVIEWER'} APPLICATION`, '',
+      `JEAPH ${mode === 'editor' ? 'EDITORIAL BOARD' : 'REVIEWER'} APPLICATION`, '',
       `Name: ${v('j-name')}`, `Email: ${v('j-email')}`, `Institution: ${v('j-aff')}`, `Position: ${v('j-pos')}`,
       `Country: ${v('j-country')}`, `ORCID: ${v('j-orcid') || '-'}`, `Qualification: ${v('j-deg')}`, '',
       `Subject areas (MeSH): ${mesh.join('; ')}`, `Methods: ${checked('j-methods').join('; ') || '-'}`,
@@ -207,7 +209,7 @@ GJPH is built by practitioners, programme officers, teachers and researchers. We
   }
   $('jn-form').addEventListener('submit', e => {
     e.preventDefault(); if (!validate()) return;
-    const subject = `GJPH ${mode === 'editor' ? 'editorial board' : 'reviewer'} application: ${$('j-name').value.trim()}`;
+    const subject = `JEAPH ${mode === 'editor' ? 'editorial board' : 'reviewer'} application: ${$('j-name').value.trim()}`;
     location.href = `mailto:research@epipulse.org?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text())}`;
     $('j-ok').style.display = 'block';
   });

@@ -1,7 +1,8 @@
 ---
 aliases:
+  - /gjph/index.html
   - /journal/index.html
-title: "Global Journal of Public Health (GJPH)"
+title: "Journal of Evidence and Action in Public Health (JEAPH)"
 description: "An evidence-to-action journal: every article is mapped from the problem it addresses to the solution, measurement, implementation and policy it moves forward."
 toc: false
 ---
@@ -11,18 +12,22 @@ toc: false
 <script src="gjph.js"></script>
 ```
 
-# Global Journal of Public Health
+# Journal of Evidence and Action in Public Health
+
+```{=html}
+<p style="margin:-.4rem 0 1rem;font-weight:800;letter-spacing:.18em;color:#c2410c;font-size:.9rem">PATH TO ACTION · JEAPH</p>
+```
 
 **Every article should move a health problem closer to a solution.**
 
-GJPH is organised around the *problem* each article tackles, not around article types. A short letter that spots a new problem, a survey that measures it, a review that proposes a fix, a trial that tests it, and a study of how a district delivers it at scale are all steps on the same path. Each article is published as a **mind map** of that path. All articles are linked in an **evidence network**, through the papers they cite, the papers that cite them, and shared MeSH terms, so readers can see where the evidence is strong, where it is missing, and which work has already led to action.
+JEAPH is organised around the *problem* each article tackles, not around article types. A short letter that spots a new problem, a survey that measures it, a review that proposes a fix, a trial that tests it, and a study of how a district delivers it at scale are all steps on the same path. Each article is published as a **mind map** of that path. All articles are linked in an **evidence network**, through the papers they cite, the papers that cite them, and shared MeSH terms, so readers can see where the evidence is strong, where it is missing, and which work has already led to action.
 
 ```{=html}
 <div class="gj-demo"><b>Prototype.</b> The articles below are <b>demonstration entries</b> written to show how the journal will work; they are not real publications. Their references and MeSH terms are real, looked up from OpenAlex and the US National Library of Medicine.</div>
 
 <div style="background:linear-gradient(135deg,#0f4c45,#14532d);color:#fff;border-radius:1rem;padding:1rem 1.3rem;margin:1.2rem 0;display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between">
   <div><b style="font-size:1.1rem">Submissions are open.</b> No fees, open access, double-blind review. Reviewers and founding editors wanted.</div>
-  <div><a class="gj-btn" style="background:#fff;color:#0f4c45" href="call-for-papers.html">Call for manuscripts</a> <a class="gj-btn ghost" style="background:transparent;color:#fff;border-color:#fff" href="join.html">Review or edit for GJPH</a></div>
+  <div><a class="gj-btn" style="background:#fff;color:#0f4c45" href="call-for-papers.html">Call for manuscripts</a> <a class="gj-btn ghost" style="background:transparent;color:#fff;border-color:#fff" href="join.html">Review or edit for JEAPH</a></div>
 </div>
 <p>
   <a class="gj-btn" href="network.html">Explore the evidence network</a> <a class="gj-btn ghost" href="topics.html">Topic explorer: how practice changed</a>
@@ -40,7 +45,7 @@ Every submission says which step it contributes to. Any kind of article (a lette
 
 ## Problem threads and evidence gaps
 
-Each thread follows one public health problem along the path. **Filled cells** are steps covered by GJPH articles; **striped cells are evidence gaps**, open for submissions.
+Each thread follows one public health problem along the path. **Filled cells** are steps covered by JEAPH articles; **striped cells are evidence gaps**, open for submissions.
 
 ```{=html}
 <div id="gj-threads" class="gj-threads"><p>Loading…</p></div>

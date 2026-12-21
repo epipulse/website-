@@ -1,8 +1,9 @@
 ---
 aliases:
+  - /gjph/network.html
   - /journal/network.html
-title: "GJPH Evidence Network"
-description: "GJPH articles linked to the papers they cite, the papers citing them and shared MeSH terms, grouped into problem networks, with actions and policies highlighted."
+title: "JEAPH Evidence Network"
+description: "JEAPH articles linked to the papers they cite, the papers citing them and shared MeSH terms, grouped into problem networks, with actions and policies highlighted."
 toc: false
 page-layout: full
 ---
@@ -17,10 +18,10 @@ page-layout: full
 
 [← Journal home](index.qmd) · [Topic Explorer](topics.qmd)
 
-Each **coloured circle** is a GJPH article, coloured by its step on the [evidence-to-action path](index.qmd#the-evidence-to-action-path). **Gold rings** mark articles that lead to an action or a policy. Grey circles are the real papers they cite (sized by how often they have been cited worldwide). Diamonds are **MeSH terms** that link articles on related topics. Drag to rearrange, scroll to zoom, and click anything for details.
+Each **coloured circle** is a JEAPH article, coloured by its step on the [evidence-to-action path](index.qmd#the-evidence-to-action-path). **Gold rings** mark articles that lead to an action or a policy. Grey circles are the real papers they cite (sized by how often they have been cited worldwide). Diamonds are **MeSH terms** that link articles on related topics. Drag to rearrange, scroll to zoom, and click anything for details.
 
 ```{=html}
-<div class="gj-demo"><b>Prototype:</b> GJPH articles shown are demonstration entries. Cited papers, citation counts and MeSH terms are real (OpenAlex, NLM).</div>
+<div class="gj-demo"><b>Prototype:</b> JEAPH articles shown are demonstration entries. Cited papers, citation counts and MeSH terms are real (OpenAlex, NLM).</div>
 
 <div class="gj-controls">
   <label>Group by
@@ -42,7 +43,7 @@ Each **coloured circle** is a GJPH article, coloured by its step on the [evidenc
 <div class="gj-key" id="gj-key"></div>
 
 <div class="gj-net-wrap">
-  <svg id="gj-net" role="img" aria-label="Network of GJPH articles, cited papers and MeSH terms"></svg>
+  <svg id="gj-net" role="img" aria-label="Network of JEAPH articles, cited papers and MeSH terms"></svg>
   <aside class="gj-panel" id="gj-panel">
     <h4>How to read this</h4>
     <p>Arrows point from an article to the work it builds on. Articles in the same problem thread form a chain from <b>Recognise</b> to <b>Adopt</b>.</p>
@@ -200,7 +201,7 @@ GJ.load().then(data => {
         el('p', {}, el('b', {}, 'Action: '), a.action),
         a.policy ? el('p', {}, el('b', {}, '★ Policy link: '), a.policy) : null,
         el('p', {class: 'gj-meta'}, `Thread: ${t.title}`),
-        cites.length ? el('p', {class: 'gj-meta'}, `Built on by ${cites.length} later GJPH article(s)`) : null,
+        cites.length ? el('p', {class: 'gj-meta'}, `Built on by ${cites.length} later JEAPH article(s)`) : null,
         el('a', {class: 'gj-btn', href: `article.html?id=${a.id}`}, 'Open mind map'));
     } else if (d.kind === 'ref') {
       const r = d.r, by = data.links.filter(l => l.target === d.id).map(l => data.articles.find(a => a.id === l.source)?.title);
@@ -208,13 +209,13 @@ GJ.load().then(data => {
         el('p', {class: 'gj-meta'}, `${r.first_author} et al. · ${r.venue || ''} · ${r.year}`),
         el('p', {}, `Cited ${r.cited_by_count.toLocaleString('en-IN')} times worldwide (OpenAlex).`),
         r.doi ? el('p', {}, el('a', {href: r.doi, target: '_blank', rel: 'noopener'}, r.doi)) : null,
-        el('p', {}, el('b', {}, 'Cited by GJPH: ')), el('ul', {}, by.map(t => el('li', {}, t))));
+        el('p', {}, el('b', {}, 'Cited by JEAPH: ')), el('ul', {}, by.map(t => el('li', {}, t))));
     } else {
       const m = d.m, arts = data.articles.filter(a => a.mesh_ids.includes(m.id));
       p.replaceChildren(el('h4', {}, `MeSH: ${m.term}`),
         el('p', {class: 'gj-meta'}, `${m.id} · ${m.branches.map(b => b.code + ' ' + b.name).join(' · ')}`),
         el('p', {}, el('a', {href: `https://meshb.nlm.nih.gov/record/ui?ui=${m.id}`, target: '_blank', rel: 'noopener'}, 'View in the NLM MeSH browser')),
-        el('p', {}, el('b', {}, `${arts.length} GJPH article(s) with this term:`)),
+        el('p', {}, el('b', {}, `${arts.length} JEAPH article(s) with this term:`)),
         el('ul', {}, arts.map(a => el('li', {}, el('a', {href: `article.html?id=${a.id}`}, a.title)))));
     }
   }

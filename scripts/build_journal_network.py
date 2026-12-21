@@ -1,13 +1,13 @@
-"""Build gjph/data/network.json for the GJPH evidence network.
+"""Build jeaph/data/network.json for the JEAPH evidence network.
 
-Reads gjph/data/articles_source.json (metadata supplied with each article)
+Reads jeaph/data/articles_source.json (metadata supplied with each article)
 and enriches it with:
   * real reference records from OpenAlex (matched on title, or on DOI if given),
   * official MeSH descriptor IDs and tree branches from the NLM MeSH API,
   * for articles with a DOI: their references and the works citing them
     (OpenAlex), so the network grows as the journal is cited.
 
-Standard library only. Lookups are cached in gjph/data/lookup_cache.json, so
+Standard library only. Lookups are cached in jeaph/data/lookup_cache.json, so
 a re-run only queries new items. Run:  python scripts/build_journal_network.py
 """
 
@@ -20,13 +20,13 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "gjph" / "data"
+DATA = ROOT / "jeaph" / "data"
 SOURCE = DATA / "articles_source.json"
 CACHE = DATA / "lookup_cache.json"
-OUTPUTS = [DATA / "network.json", ROOT / "docs" / "gjph" / "data" / "network.json"]
+OUTPUTS = [DATA / "network.json", ROOT / "docs" / "jeaph" / "data" / "network.json"]
 TOPIC_SOURCE = DATA / "topics_source.json"
-TOPIC_OUTPUTS = [DATA / "topics.json", ROOT / "docs" / "gjph" / "data" / "topics.json"]
-UA = "EpiPulse-GJPH-network/0.1 (mailto:research@epipulse.org)"
+TOPIC_OUTPUTS = [DATA / "topics.json", ROOT / "docs" / "jeaph" / "data" / "topics.json"]
+UA = "JEAPH-evidence-network/0.1"
 MATCH_THRESHOLD = 0.88
 MAX_CITING = 25
 
@@ -192,7 +192,7 @@ def build_topics(articles):
                     print("  citing lookup failed:", exc)
             anchor["cited_by_total"] = anchor.get("cited_by_count")
 
-        # GJPH articles on this topic
+        # JEAPH articles on this topic
         topic_terms = set(t["mesh"])
         gj = [a for a in articles if a["thread"] == t["id"] or topic_terms & set(a.get("mesh", []))]
         for a in gj:
@@ -214,8 +214,8 @@ def build_topics(articles):
 
         topics.append({**{k: v for k, v in t.items() if k != "seeds"},
                        "works": list(works.values()), "links": links,
-                       "gjph": [a["id"] for a in gj], "trends": trends, "unmatched": unmatched})
-        print(f"topic {t['id']}: {len(works)} works, {len(links)} links, {len(gj)} GJPH articles; unmatched: {unmatched or 'none'}")
+                       "jeaph": [a["id"] for a in gj], "trends": trends, "unmatched": unmatched})
+        print(f"topic {t['id']}: {len(works)} works, {len(links)} links, {len(gj)} JEAPH articles; unmatched: {unmatched or 'none'}")
 
     out = {"tree": tree, "topics": topics}
     for o in TOPIC_OUTPUTS:
@@ -267,7 +267,7 @@ def main():
                 print(f"  could not enrich {art['id']}: {exc}")
 
     payload = {
-        "journal": "Global Journal of Public Health (GJPH)",
+        "journal": "Journal of Evidence and Action in Public Health (JEAPH)",
         "stages": src["stages"],
         "threads": src["threads"],
         "articles": src["articles"],

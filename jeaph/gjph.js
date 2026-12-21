@@ -1,4 +1,4 @@
-/* GJPH evidence-to-action journal: shared helpers (no build step). */
+/* JEAPH evidence-to-action journal: shared helpers (no build step). */
 window.GJ = (function () {
   const STAGE_COLOR = {
     signal: '#c2410c', measure: '#d97706', understand: '#a16207', solution: '#0891b2',

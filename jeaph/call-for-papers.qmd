@@ -1,6 +1,8 @@
 ---
+aliases:
+  - /gjph/call-for-papers.html
 title: "Call for Manuscripts"
-description: "GJPH invites letters, reviews, original research, implementation and policy studies that move a public health problem closer to a solution. Open access, no article processing charge."
+description: "JEAPH invites letters, reviews, original research, implementation and policy studies that move a public health problem closer to a solution. Open access, no article processing charge."
 toc: true
 toc-location: right
 ---
@@ -28,7 +30,7 @@ toc-location: right
 
 ```{=html}
 <div class="cf-hero">
-  <h2>Global Journal of Public Health: submissions are open</h2>
+  <h2>Journal of Evidence and Action in Public Health: submissions are open</h2>
   <p>We publish work that moves a health problem closer to a solution, from the first letter that spots a problem to the study showing that a district delivered the fix at scale.</p>
   <div class="cf-facts">
     <div><b>Free</b>No submission or publication fee</div>
@@ -42,7 +44,7 @@ toc-location: right
 
 ## What we are looking for
 
-GJPH is organised around the **problem** an article tackles. Tell us which step your work contributes on the evidence-to-action path; any article type can sit at any step.
+JEAPH is organised around the **problem** an article tackles. Tell us which step your work contributes on the evidence-to-action path; any article type can sit at any step.
 
 ```{=html}
 <div id="cf-path"></div>
@@ -60,7 +62,7 @@ We especially welcome:
 
 ### Evidence gaps in current threads
 
-Each thread follows one problem along the path. Striped cells are **steps with no GJPH article yet**. Click one to start a submission already placed on that step.
+Each thread follows one problem along the path. Striped cells are **steps with no JEAPH article yet**. Click one to start a submission already placed on that step.
 
 ```{=html}
 <div id="cf-threads"><p>Loading…</p></div>
@@ -116,10 +118,10 @@ See the [editorial policies](policies.qmd) for authorship, ethics, AI use and pe
 
 ## Submit
 
-Email your title page, blinded manuscript and Action Map to **research@epipulse.org**, with the subject *GJPH submission: [your title]*. You will receive an acknowledgement and a manuscript number within 5 working days. An online submission system will replace email once the journal's platform is live.
+Email your title page, blinded manuscript and Action Map to **research@epipulse.org**, with the subject *JEAPH submission: [your title]*. You will receive an acknowledgement and a manuscript number within 5 working days. An online submission system will replace email once the journal's platform is live.
 
 ```{=html}
-<p><a class="gj-btn" href="submit.html">Start your Action Map</a> <a class="gj-btn ghost" href="join.html">Review or edit for GJPH</a></p>
+<p><a class="gj-btn" href="submit.html">Start your Action Map</a> <a class="gj-btn ghost" href="join.html">Review or edit for JEAPH</a></p>
 
 <script>
 GJ.load().then(data => {
