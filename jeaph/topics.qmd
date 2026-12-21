@@ -8,6 +8,8 @@ toc: false
 page-layout: full
 ---
 
+{{< include _masthead.qmd >}}
+
 ```{=html}
 <link rel="stylesheet" href="gjph.css">
 <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
@@ -36,7 +38,6 @@ page-layout: full
 
 # Topic Explorer
 
-[← Journal home](index.qmd) · [Evidence Network](network.qmd)
 
 Start from a **broad topic** and narrow it down. When a topic has seen a **practice or policy change**, the explorer lays out on a timeline the world evidence that led to it, the guidelines that adopted it, and the work published after it. JEAPH articles on the same question are added, so you can see whether this journal has contributed. Everything is linked by real citations (from OpenAlex). Click any point to light up the chain of evidence behind it and the work it led to.
 

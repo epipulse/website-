@@ -82,3 +82,24 @@
 .gj-flow { counter-reset:f; list-style:none; padding:0; display:grid; gap:.5rem; }
 .gj-flow li { counter-increment:f; background:var(--gj-card); border:1px solid var(--gj-line); border-radius:.8rem; padding:.6rem .9rem .6rem 3rem; position:relative; }
 .gj-flow li::before { content:counter(f); position:absolute; left:.8rem; top:.55rem; width:1.6rem; height:1.6rem; border-radius:50%; background:#0e6b61; color:#fff; font-weight:800; display:flex; align-items:center; justify-content:center; font-size:.85rem; }
+
+/* Journal masthead and navigation */
+.jx-mast { background:linear-gradient(120deg,#0b3d37,#0e4c45 55%,#14532d); border-radius:1.1rem 1.1rem 0 0; padding:1.1rem 1.4rem; display:flex; flex-wrap:wrap; gap:1rem 2rem; align-items:center; justify-content:space-between; margin-top:.5rem; }
+.jx-brand img { height:78px; width:auto; display:block; }
+.jx-facts { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:.25rem 1.2rem; font-size:.78rem; color:#d7ebe4; flex:1 1 320px; max-width:520px; }
+.jx-facts b { color:#F2B632; font-weight:700; margin-right:.25rem; }
+.jx-nav { display:flex; flex-wrap:wrap; gap:.1rem; background:#fff; border:1px solid var(--gj-line); border-top:none; border-radius:0 0 1.1rem 1.1rem; padding:.35rem .6rem; margin-bottom:1.6rem; font-size:.88rem; }
+.jx-nav a { text-decoration:none; color:#14211d; padding:.4rem .7rem; border-radius:.6rem; font-weight:600; }
+.jx-nav a:hover { background:#eef6f2; }
+.jx-nav a.on { background:#e3efe9; color:#0e6b61; }
+.jx-nav a.jx-submit { margin-left:auto; background:#c2410c; color:#fff; }
+.jx-nav a.jx-submit:hover { background:#9a3412; }
+@media (max-width:700px) { .jx-brand img { height:58px; } .jx-nav a.jx-submit { margin-left:0; } }
+
+/* Article meta / citation */
+.jx-cite { background:#f7faf8; border:1px solid var(--gj-line); border-radius:.9rem; padding:.9rem 1.1rem; font-size:.88rem; margin:1rem 0; }
+.jx-cite h4 { margin:0 0 .4rem; font-size:.95rem; }
+.jx-cite code { white-space:normal; background:none; color:#14211d; font-size:.86rem; }
+.jx-dates { display:flex; flex-wrap:wrap; gap:.4rem 1.2rem; font-size:.8rem; color:var(--gj-muted); margin:.3rem 0 .8rem; }
+.jx-oa { display:inline-flex; align-items:center; gap:.3rem; font-size:.75rem; font-weight:700; color:#c2410c; border:1px solid #f3c7b3; background:#fff5f0; border-radius:999px; padding:.1rem .55rem; }
+@media print { .jx-nav, #quarto-header, .gj-demo, footer { display:none !important; } }

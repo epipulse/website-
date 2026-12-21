@@ -7,6 +7,7 @@ project:
     - jeaph/data/topics.json
     - jeaph/gjph.js
     - jeaph/gjph.css
+    - jeaph/brand/*.svg
 
 website:
   title: "EpiPulse"
@@ -64,10 +65,19 @@ website:
         menu:
           - href: jeaph/index.qmd
             text: JEAPH Home
+          - href: jeaph/about.qmd
+            text: About the Journal
+          - href: jeaph/issues.qmd
+            text: Issues and Archive
+          - text: "---"
           - href: jeaph/call-for-papers.qmd
             text: Call for Manuscripts
+          - href: jeaph/for-authors.qmd
+            text: Instructions for Authors
           - href: jeaph/submit.qmd
             text: Submit an Article
+          - href: jeaph/for-reviewers.qmd
+            text: Guidelines for Reviewers
           - href: jeaph/join.qmd
             text: Become a Reviewer or Editor
           - text: "---"

@@ -203,12 +203,29 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">JEAPH Home</span></a>
   </li>  
         <li>
+    <a class="dropdown-item" href="../jeaph/about.html">
+ <span class="dropdown-text">About the Journal</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../jeaph/issues.html">
+ <span class="dropdown-text">Issues and Archive</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
     <a class="dropdown-item" href="../jeaph/call-for-papers.html">
  <span class="dropdown-text">Call for Manuscripts</span></a>
   </li>  
         <li>
+    <a class="dropdown-item" href="../jeaph/for-authors.html">
+ <span class="dropdown-text">Instructions for Authors</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="../jeaph/submit.html">
  <span class="dropdown-text">Submit an Article</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../jeaph/for-reviewers.html">
+ <span class="dropdown-text">Guidelines for Reviewers</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="../jeaph/join.html">
@@ -300,6 +317,35 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<link rel="stylesheet" href="gjph.css">
+<div class="jx-mast">
+  <a class="jx-brand" href="index.html" aria-label="JEAPH home"><img src="brand/jeaph-logo-white.svg" alt="Journal of Evidence and Action in Public Health: Path to Action"></a>
+  <ul class="jx-facts">
+    <li><b>Online ISSN</b> applied for</li>
+    <li><b>Open access</b> CC BY 4.0</li>
+    <li><b>No fees</b> for authors or readers</li>
+    <li><b>Peer review</b> double-blind</li>
+    <li><b>Publisher</b> EpiPulse</li>
+  </ul>
+</div>
+<nav class="jx-nav" aria-label="Journal">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="issues.html">Issues</a>
+  <a href="call-for-papers.html">Call for papers</a>
+  <a href="for-authors.html">For authors</a>
+  <a href="for-reviewers.html">For reviewers</a>
+  <a href="editorial-board.html">Editorial board</a>
+  <a href="policies.html">Policies</a>
+  <a href="network.html">Evidence network</a>
+  <a class="jx-submit" href="submit.html">Submit</a>
+</nav>
+<script>
+(function () {
+  const here = location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('.jx-nav a').forEach(a => { if (a.getAttribute('href') === here) a.classList.add('on'); });
+})();
+</script>
 <link rel="stylesheet" href="gjph.css">
 <script src="gjph.js"></script>
 <section id="journal-of-evidence-and-action-in-public-health" class="level1">

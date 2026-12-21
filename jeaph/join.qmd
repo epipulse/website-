@@ -6,6 +6,8 @@ description: "Join the Journal of Evidence and Action in Public Health as a peer
 toc: false
 ---
 
+{{< include _masthead.qmd >}}
+
 ```{=html}
 <link rel="stylesheet" href="gjph.css">
 <script src="gjph.js"></script>
@@ -28,7 +30,6 @@ toc: false
 
 # Review or edit for JEAPH
 
-[← Journal home](index.qmd) · [Editorial board](editorial-board.qmd) · [Policies](policies.qmd)
 
 JEAPH is built by practitioners, programme officers, teachers and researchers. We are recruiting **peer reviewers** and the founding **editorial board**. Postgraduate students and early-career researchers are welcome to apply as reviewers: we pair new reviewers with an experienced mentor for their first reviews.
 

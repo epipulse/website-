@@ -7,6 +7,8 @@ description: "An evidence-to-action journal: every article is mapped from the pr
 toc: false
 ---
 
+{{< include _masthead.qmd >}}
+
 ```{=html}
 <link rel="stylesheet" href="gjph.css">
 <script src="gjph.js"></script>

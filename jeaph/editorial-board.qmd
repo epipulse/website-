@@ -6,6 +6,8 @@ description: "The editorial board of the Journal of Evidence and Action in Publi
 toc: false
 ---
 
+{{< include _masthead.qmd >}}
+
 ```{=html}
 <link rel="stylesheet" href="gjph.css">
 <style>
@@ -21,7 +23,6 @@ toc: false
 
 # Editorial Board
 
-[← Journal home](index.qmd) · [Join the board](join.qmd?role=editor)
 
 The founding editorial board is being formed. Every manuscript is handled by an editor with no conflict of interest, and editors never handle their own papers or papers from their own department. Board members are listed with their position, institution and ORCID iD.
 

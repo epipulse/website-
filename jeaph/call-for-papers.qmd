@@ -7,6 +7,8 @@ toc: true
 toc-location: right
 ---
 
+{{< include _masthead.qmd >}}
+
 ```{=html}
 <link rel="stylesheet" href="gjph.css">
 <script src="gjph.js"></script>
@@ -26,7 +28,6 @@ toc-location: right
 
 # Call for Manuscripts
 
-[← Journal home](index.qmd)
 
 ```{=html}
 <div class="cf-hero">

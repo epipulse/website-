@@ -1,0 +1,123 @@
+---
+title: "Instructions for Authors"
+description: "How to prepare and submit a manuscript to the Journal of Evidence and Action in Public Health (JEAPH): article types, structure, reporting guidelines, references, figures, ethics statements and the Action Map."
+toc: true
+toc-location: right
+---
+
+{{< include _masthead.qmd >}}
+
+JEAPH publishes work that moves a public health problem closer to a solution. Before you start, read the [aims and scope](about.qmd) and the [editorial policies](policies.qmd). Submission and publication are free.
+
+## Before you submit: checklist
+
+- [ ] The work fits the scope and says which step of the [evidence-to-action path](index.qmd#the-evidence-to-action-path) it contributes to.
+- [ ] The manuscript follows the article type limits below and the relevant reporting guideline.
+- [ ] A separate **title page** carries all author details; the **main manuscript is blinded**.
+- [ ] Ethics approval number and consent statement are included (or a reason why they are not needed).
+- [ ] Trials are registered (for example with [CTRI](https://ctri.nic.in/)) and the number is given.
+- [ ] Every author meets the ICMJE authorship criteria; contributions are stated using CRediT roles.
+- [ ] Funding, competing interests, data availability and any use of AI tools are declared.
+- [ ] References are in Vancouver style, with DOIs where available.
+- [ ] Figures and tables are cited in order and supplied as editable or high-resolution files.
+- [ ] The **Action Map** is complete ([fill it in here](submit.qmd)).
+- [ ] A short cover letter explains what the work adds and who can act on it.
+
+## Article types
+
+| Type | Words* | Abstract | References | Figures + tables | Typical step |
+|---|---|---|---|---|---|
+| Original research | ≤ 3,500 | ≤ 250, structured | ≤ 40 | ≤ 5 | Measure, Explain, Test |
+| Implementation / health systems study | ≤ 4,000 | ≤ 250, structured | ≤ 40 | ≤ 5 | Implement |
+| Systematic review / meta-analysis | ≤ 5,000 | ≤ 250, structured | No limit | ≤ 6 | Explain, Propose |
+| Narrative review | ≤ 4,000 | ≤ 200, unstructured | ≤ 60 | ≤ 4 | Explain, Propose |
+| Policy analysis / brief | ≤ 3,000 | ≤ 200 | ≤ 30 | ≤ 3 | Adopt |
+| Study protocol | ≤ 3,500 | ≤ 250, structured | ≤ 40 | ≤ 4 | Test, Implement |
+| Short report / field note | ≤ 1,500 | ≤ 150 | ≤ 15 | ≤ 2 | Recognise, Measure |
+| Letter to the editor | ≤ 800 | None | ≤ 10 | ≤ 1 | Recognise, or a response |
+| Editorial / commentary | ≤ 1,500 | None | ≤ 15 | ≤ 1 | Any (usually invited) |
+
+*Main text only, excluding abstract, references, tables and figure legends.
+
+## Manuscript structure
+
+### Title page (separate file)
+
+- Title (no more than 25 words, no abbreviations) and a running title (no more than 50 characters).
+- All authors: full name, highest degree, affiliation (department, institution, city, country) and [ORCID iD](https://orcid.org/).
+- Corresponding author: postal address and email.
+- Word counts for the abstract and main text; number of figures and tables.
+- Author contributions using [CRediT roles](https://credit.niso.org/), funding, competing interests, acknowledgements, ethics approval (committee name and number), trial registration and data availability.
+
+### Blinded manuscript
+
+1. **Title** and **structured abstract**: Background, Methods, Results, Conclusions (for research and reviews).
+2. **Keywords**: 3–6 terms, preferably [MeSH](https://meshb.nlm.nih.gov/) terms.
+3. **What this adds**: three short bullet points: what was known, what this study adds, and what it means for policy or practice.
+4. **Main text**: Introduction, Methods, Results, Discussion (with strengths and limitations), Conclusion. Reviews and policy pieces may use suitable headings.
+5. **References**, **tables** (each on a new page) and **figure legends**.
+
+Remove names, institutions, ethics committee names and other identifying details from the blinded file. Write "[blinded for review]" where needed.
+
+## Reporting guidelines
+
+Follow the guideline for your study design and upload the completed checklist. All are available from the [EQUATOR Network](https://www.equator-network.org/).
+
+| Design | Guideline |
+|---|---|
+| Randomised trial | CONSORT |
+| Observational study (cohort, case-control, cross-sectional) | STROBE |
+| Systematic review / meta-analysis | PRISMA 2020 |
+| Diagnostic accuracy | STARD |
+| Qualitative research | COREQ or SRQR |
+| Economic evaluation | CHEERS 2022 |
+| Implementation study | StaRI |
+| Quality improvement | SQUIRE 2.0 |
+| Prediction model | TRIPOD |
+| Study protocol | SPIRIT (trials), PRISMA-P (reviews) |
+
+## Style
+
+- **Language**: clear English (British or American, used consistently). Prefer short sentences and plain words; define abbreviations at first use.
+- **Numbers and statistics**: give exact P values (P = 0.03, or P < 0.001), effect sizes with 95% confidence intervals, and denominators for all percentages. Report the software and version used.
+- **Units**: SI units, with conventional units in brackets where helpful.
+- **Drug names**: international non-proprietary (generic) names.
+- **Inclusive language**: use person-first language and avoid stigmatising terms (for example, "person with tuberculosis", not "TB suspect").
+
+## References
+
+Use **Vancouver style**: number references in the order they are cited, in square brackets or superscript, and list them at the end. Give up to six authors, then "et al." Include the DOI where available.
+
+> 1. Leung CC, Yu ITS, Chen W. Silicosis. Lancet. 2012;379(9830):2008–18. doi:10.1016/S0140-6736(12)60235-9
+
+Reference managers (Zotero, Mendeley, EndNote) have a Vancouver style built in. Cite preprints and grey literature (government reports, guidelines) with a stable URL and access date.
+
+## Figures and tables
+
+- Figures: PNG or TIFF at 300 dpi, or vector formats (SVG, PDF, EPS). Use colour-blind-safe palettes and label axes with units.
+- Tables: editable (not images), with a short title and footnotes for abbreviations.
+- Maps must follow the official boundaries of the Survey of India for Indian territory.
+- Do not reuse published figures without permission.
+
+## Data and code
+
+Include a data availability statement. We encourage sharing de-identified data and analysis code in a public repository such as [Zenodo](https://zenodo.org/), [OSF](https://osf.io/) or GitHub, and citing it with a DOI.
+
+## The Action Map
+
+Every submission includes a short **Action Map** that places the work on the evidence-to-action path: the problem, what the work adds, how the problem is measured, the solution or action, how it can be implemented, and what questions remain. It becomes the article's visual summary (mind map) and its place in the [evidence network](network.qmd). [Fill in the Action Map →](submit.qmd)
+
+## How to submit
+
+Email the cover letter, title page, blinded manuscript, figures, reporting checklist and Action Map to **research@epipulse.org** with the subject *JEAPH submission: [short title]*. You will receive an acknowledgement and manuscript number within 5 working days. An online submission system will replace email once it is live.
+
+## After acceptance
+
+- **Proofs**: the corresponding author checks the proofs within 3 working days.
+- **Licence**: authors keep copyright and publish under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Publication**: articles are published online as soon as they are ready, with a DOI, and are grouped into quarterly issues.
+- **Corrections**: see the [policies](policies.qmd#corrections-retractions-and-appeals).
+
+## Fees
+
+None. JEAPH charges no submission fee and no article processing charge.
