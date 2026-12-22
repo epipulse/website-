@@ -279,11 +279,13 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="funding-calls-workshops" class="level1">
 <h1>Funding, Calls &amp; Workshops</h1>
-<p>Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, courses and conferences for public health, in one place. <strong>Standing programmes</strong> are funders and training providers we have checked by hand; <strong>latest calls</strong> are new announcements gathered automatically every morning (06:00 IST). Always confirm eligibility and deadlines on the official page before applying. Epinava is not affiliated with these organisations. See also <a href="./public_health_news.html">Public health news</a> and the <a href="./public_health_calendar.html">Health calendar</a>.</p>
+<p>Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, courses and conferences for public health, in one place. <strong>Standing programmes</strong> are funders and training providers we have checked by hand; <strong>latest calls</strong> are new announcements gathered automatically every morning (06:00 IST). Calls are removed automatically after their closing date; where a headline does not state the date, the card says so and you can filter by how recently the call was announced. Always confirm eligibility and deadlines on the official page before applying. Epinava is not affiliated with these organisations. See also <a href="./public_health_news.html">Public health news</a> and the <a href="./public_health_calendar.html">Health calendar</a>.</p>
 <div class="op-wrap">
   <div class="op-filters" role="search" aria-label="Filters">
     <input id="op-search" type="search" placeholder="Search (e.g. TB, ICMR, fellowship)…" aria-label="Search opportunities">
     <div class="op-group"><h4 class="anchored">Show</h4><div id="f-source"></div></div>
+    <div class="op-group"><h4 class="anchored">Time limit</h4><div id="f-limit"></div></div>
+    <div class="op-group"><h4 class="anchored">Announced</h4><div id="f-announced"></div></div>
     <div class="op-group"><h4 class="anchored">Type</h4><div id="f-type"></div></div>
     <div class="op-group"><h4 class="anchored">Area of interest</h4><div id="f-area"></div></div>
     <div class="op-group"><h4 class="anchored">Region</h4><div id="f-region"></div></div>
@@ -291,7 +293,8 @@ ul.task-list li input[type="checkbox"] {
     <button id="op-reset" class="op-reset" type="button">Clear all filters</button>
   </div>
   <section>
-    <p id="op-status" class="op-status">Loading…</p>
+    <div class="op-top"><p id="op-status" class="op-status">Loading…</p>
+      <label class="op-sort">Sort <select id="op-sort"><option value="new">Newest first</option><option value="close">Closing soonest</option></select></label></div>
     <div id="op-list" class="op-list"></div>
   </section>
 </div>
@@ -305,7 +308,11 @@ ul.task-list li input[type="checkbox"] {
 .op-group label{display:flex;gap:.45rem;align-items:flex-start;font-size:.9rem;margin:.18rem 0;cursor:pointer;line-height:1.3}
 .op-group label span.n{margin-left:auto;color:#8a9a94;font-size:.8rem}
 .op-reset{margin-top:1rem;border:1px solid #0e6b61;background:#fff;color:#0e6b61;border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer}
-.op-status{color:#5f6f69;font-size:.9rem;margin:0 0 .6rem}
+.op-status{color:#5f6f69;font-size:.9rem;margin:0}
+.op-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin:0 0 .6rem;flex-wrap:wrap}
+.op-sort{font-size:.9rem;color:#33413d}.op-sort select{margin-left:.4rem;padding:.3rem .5rem;border:1px solid #b7c4bf;border-radius:8px;font:inherit}
+.op-due{font-size:.78rem;font-weight:700;border-radius:6px;padding:.12rem .5rem;align-self:flex-start;background:#e3efe9;color:#0e4c45}
+.op-due.soon{background:#fde2e2;color:#9f1239}.op-due.none{background:#f1f5f9;color:#64748b;font-weight:600}
 .op-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1rem}
 .op-card{border:1px solid #dde6e2;border-radius:14px;padding:1rem 1.1rem;background:#fff;display:flex;flex-direction:column;gap:.45rem;box-shadow:0 1px 2px rgba(0,0,0,.03)}
 .op-card.standing{border-left:5px solid #0e6b61}.op-card.latest{border-left:5px solid #e0a100}
@@ -323,6 +330,8 @@ ul.task-list li input[type="checkbox"] {
 (function () {
   const $ = id => document.getElementById(id);
   const FACETS = [
+    ['limit', 'f-limit', x => [x._limit]],
+    ['announced', 'f-announced', x => x._ann ? [x._ann] : []],
     ['source', 'f-source', x => [x.source]],
     ['type', 'f-type', x => [x.type]],
     ['area', 'f-area', x => x.areas || []],
@@ -334,6 +343,26 @@ ul.task-list li input[type="checkbox"] {
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const fmt = iso => { if (!iso) return ''; const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('en-IN', {day:'numeric', month:'short', year:'numeric'}); };
   const params = new URLSearchParams(location.search);
+  const LIMITS = ['Closes within 7 days', 'Closes in 8–30 days', 'Closes after 30 days', 'Deadline not stated', 'Always open / self-paced', 'Periodic calls (check the site)'];
+  const ANNOUNCED = ['This week', '8–30 days ago', 'Over 30 days ago'];
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const daysTo = iso => Math.round((new Date(iso + 'T00:00:00') - today) / 864e5);
+  function derive(x) {
+    x._days = x.deadline_date ? daysTo(x.deadline_date) : null;
+    if (x._days !== null) x._limit = x._days <= 7 ? LIMITS[0] : x._days <= 30 ? LIMITS[1] : LIMITS[2];
+    else if (x.source === 'Latest call') x._limit = LIMITS[3];
+    else x._limit = /any time|ongoing|self-paced|through the year/i.test(x.deadline || '') ? LIMITS[4] : LIMITS[5];
+    if (x.source === 'Latest call' && x.date) {
+      const ago = Math.round((today - new Date(x.date)) / 864e5);
+      x._ann = ago <= 7 ? ANNOUNCED[0] : ago <= 30 ? ANNOUNCED[1] : ANNOUNCED[2];
+    }
+    return x;
+  }
+  function dueBadge(x) {
+    if (x._days === null) return x.source === 'Latest call' ? '<span class="op-due none">Closing date: see the announcement</span>' : '';
+    const when = x._days === 0 ? 'closes today' : x._days === 1 ? 'closes tomorrow' : `closes in ${x._days} days`;
+    return `<span class="op-due ${x._days <= 7 ? 'soon' : ''}">${esc(fmt(x.deadline_date))} · ${when}</span>`;
+  }
 
   function matches(x, skip) {
     const q = $('op-search').value.trim().toLowerCase();
@@ -344,16 +373,24 @@ ul.task-list li input[type="checkbox"] {
     FACETS.forEach(([k, el, get]) => {
       const counts = {};
       all.filter(x => matches(x, k)).forEach(x => get(x).forEach(v => counts[v] = (counts[v] || 0) + 1));
-      const values = [...new Set(all.flatMap(get))].sort((a, b) => a === 'All areas' ? 1 : b === 'All areas' ? -1 : a.localeCompare(b));
+      const ORDER = LIMITS.concat(ANNOUNCED);
+      const values = [...new Set(all.flatMap(get))].sort((a, b) => {
+        const ia = ORDER.indexOf(a), ib = ORDER.indexOf(b);
+        if (ia >= 0 || ib >= 0) return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+        return a === 'All areas' ? 1 : b === 'All areas' ? -1 : a.localeCompare(b);
+      });
       $(el).innerHTML = values.map(v => `<label><input type="checkbox" data-k="${k}" value="${esc(v)}" ${chosen[k].has(v) ? 'checked' : ''}> ${esc(v)}<span class="n">${counts[v] || 0}</span></label>`).join('');
     });
   }
   function drawList() {
-    const rows = all.filter(x => matches(x)).sort((a, b) => (a.source === b.source ? (b.date || '').localeCompare(a.date || '') : a.source === 'Latest call' ? -1 : 1));
+    const bySoon = (a, b) => (a._days === null ? 1e6 : a._days) - (b._days === null ? 1e6 : b._days);
+    const byNew = (a, b) => (a.source === b.source ? (b.date || '').localeCompare(a.date || '') : a.source === 'Latest call' ? -1 : 1);
+    const rows = all.filter(x => matches(x)).sort($('op-sort').value === 'close' ? (a, b) => bySoon(a, b) || byNew(a, b) : byNew);
     $('op-status').textContent = `${rows.length} of ${all.length} opportunities` + (updated ? ` · latest calls updated ${fmt(updated)}` : '');
     $('op-list').innerHTML = rows.map(x => `
       <article class="op-card ${x.source === 'Standing programme' ? 'standing' : 'latest'}">
         <div class="op-tags"><span class="op-tag type">${esc(x.type)}</span><span class="op-tag region">${esc(x.region)}</span>${(x.areas || []).map(a => `<span class="op-tag">${esc(a)}</span>`).join('')}</div>
+        ${dueBadge(x)}
         <a class="t" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>
         <div class="op-org">${esc(x.org)}</div>
         ${x.note ? `<p class="op-note">${esc(x.note)}</p>` : ''}
@@ -363,12 +400,15 @@ ul.task-list li input[type="checkbox"] {
   function redraw() { drawFilters(); drawList(); }
   document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (!k) return; e.target.checked ? chosen[k].add(e.target.value) : chosen[k].delete(e.target.value); redraw(); });
   $('op-search').addEventListener('input', redraw);
+  $('op-sort').addEventListener('change', drawList);
   $('op-reset').addEventListener('click', () => { FACETS.forEach(f => chosen[f[0]].clear()); $('op-search').value = ''; redraw(); });
 
   fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).then(d => {
-    updated = d.updated; all = (d.latest || []).concat(d.standing || []);
+    updated = d.updated;
+    // expired calls are removed every morning; this also hides any that closed since then
+    all = (d.latest || []).concat(d.standing || []).map(derive).filter(x => x._days === null || x._days >= 0);
     // links from other pages: opportunities.html?type=Workshop / training / course&area=NCDs
-    [['type', 'type'], ['area', 'area'], ['region', 'region'], ['for', 'audience']].forEach(([p, k]) => { if (params.get(p)) chosen[k].add(params.get(p)); });
+    [['type', 'type'], ['area', 'area'], ['region', 'region'], ['for', 'audience'], ['limit', 'limit']].forEach(([p, k]) => { if (params.get(p)) chosen[k].add(params.get(p)); });
     if (params.get('q')) $('op-search').value = params.get('q');
     redraw();
   }).catch(() => { $('op-status').textContent = 'Could not load the list. Please try again later.'; });

@@ -27,6 +27,7 @@ from fetch_news import clean, parse_date, text  # noqa: E402  (shared helpers)
 
 ROOT = Path(__file__).resolve().parent.parent
 CURATED = ROOT / "data" / "opportunities_curated.json"
+DEADLINES = ROOT / "data" / "opportunities_deadlines.json"  # office-maintained closing dates
 OUT_FILES = [ROOT / "data" / "opportunities.json", ROOT / "docs" / "data" / "opportunities.json"]
 UA = "Mozilla/5.0 (compatible; Epinava-news-aggregator/1.0)"
 KEEP_DAYS = 60
@@ -112,6 +113,62 @@ def fetch(url):
         return r.read()
 
 
+MONTHS = {m: i for i, m in enumerate(
+    ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+_MON = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?"
+DEADLINE_RX = [
+    # "Deadline: 15 January 2027", "apply by 15th Jan", "last date 31 Dec 2026"
+    re.compile(r"(?:deadline|last date|apply by|apply before|closes?(?: on)?|closing date|due(?: date)?|submit by|until|till)\s*[:\-–]?\s*(?:on\s+)?(\d{1,2})(?:st|nd|rd|th)?\s+" + _MON + r"(?:,?\s+(\d{4}))?", re.I),
+    # "Deadline: January 15, 2027"
+    re.compile(r"(?:deadline|last date|apply by|apply before|closes?(?: on)?|closing date|due(?: date)?|submit by|until|till)\s*[:\-–]?\s*(?:on\s+)?" + _MON + r"\s+(\d{1,2})(?:st|nd|rd|th)?(?:,?\s+(\d{4}))?", re.I),
+]
+
+
+def parse_deadline(title, announced=None):
+    """Closing date written in a headline, as YYYY-MM-DD, or '' if none is stated."""
+    base = announced or datetime.now(timezone.utc)
+    for k, rx in enumerate(DEADLINE_RX):
+        m = rx.search(title)
+        if not m:
+            continue
+        if k == 0:
+            day, mon, year = m.group(1), m.group(2), m.group(3)
+        else:
+            mon, day, year = m.group(1), m.group(2), m.group(3)
+        try:
+            month = MONTHS[mon[:3].lower()]
+            y = int(year) if year else base.year
+            d = datetime(y, month, int(day), tzinfo=timezone.utc)
+            if not year and d < base - timedelta(days=60):
+                d = d.replace(year=y + 1)  # "apply by 15 Jan" announced in December
+            # a yearless date just before the announcement stays in this year (already closed)
+            return d.date().isoformat()
+        except (KeyError, ValueError):
+            continue
+    return ""
+
+
+def manual_deadlines():
+    """[{"match": "text in the title or URL", "deadline": "2027-01-31"}] edited by the office."""
+    try:
+        return json.loads(DEADLINES.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+
+
+def apply_deadline(item, manual, today):
+    for row in manual:
+        m = str(row.get("match", "")).lower()
+        if m and (m in item["title"].lower() or m in item["url"].lower()):
+            item["deadline_date"] = row.get("deadline", "")
+            break
+    else:
+        item.setdefault("deadline_date", "")
+    if item["deadline_date"]:
+        item["deadline"] = "Closes " + datetime.fromisoformat(item["deadline_date"]).strftime("%d %b %Y").lstrip("0")
+    return not item["deadline_date"] or item["deadline_date"] >= today  # False = expired
+
+
 def classify(title, default_type, region_hint):
     typ = next((t for t, rx in TYPE_RULES if rx.search(title)), default_type)
     areas = [a for a, rx in AREA_RULES if rx.search(title)] or ["All areas"]
@@ -158,7 +215,8 @@ def collect():
             items.append({
                 "title": title, "org": source or "News", "type": typ, "areas": areas, "region": region,
                 "audience": who, "url": link, "date": date.isoformat() if date else "",
-                "deadline": "See the announcement", "source": "Latest call",
+                "deadline": "Not stated in the headline", "source": "Latest call",
+                "deadline_date": parse_deadline(title, date),
             })
     items.sort(key=lambda x: x["date"], reverse=True)
     return items[:MAX_LATEST]
@@ -176,6 +234,12 @@ def main():
     if not latest and previous.get("latest"):
         latest = previous["latest"]  # keep yesterday's list if every search failed
         print("no new items; keeping the previous list")
+    today = datetime.now(timezone.utc).date().isoformat()
+    manual = manual_deadlines()
+    latest = [x for x in latest if apply_deadline(x, manual, today)]
+    for x in standing:
+        x.setdefault("deadline_date", "")
+        apply_deadline(x, manual, today)
     data = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
             "standing": standing, "latest": latest}
     for f in OUT_FILES:
