@@ -68,6 +68,15 @@ def new_reports(token, project, only_unnotified):
     return out
 
 
+def pending_people(token, project):
+    """Volunteers who signed in and wait for the admin to assign them work."""
+    base = f"https://firestore.googleapis.com/v1/projects/{project}/databases/(default)/documents"
+    where = {"fieldFilter": {"field": {"fieldPath": "role"}, "op": "EQUAL", "value": {"stringValue": "pending"}}}
+    rows = api(token, "POST", base + ":runQuery",
+               {"structuredQuery": {"from": [{"collectionId": "people"}], "where": where, "limit": 100}})
+    return sum(1 for r in rows if r.get("document"))
+
+
 def mark_notified(token, name):
     api(token, "PATCH", f"https://firestore.googleapis.com/v1/{name}?updateMask.fieldPaths=notified",
         {"fields": {"notified": {"booleanValue": True}}})
@@ -97,7 +106,8 @@ def main(mode):
         counts, connected = pending_counts()
         waiting = {k: v for k, v in counts.items() if v}
         reports = len(new_reports(token, project, False)) if token else None
-        if waiting or reports:
+        requests = pending_people(token, project) if token else 0
+        if waiting or reports or requests:
             lines.append(f"**Cards waiting for review today** ([open the admin app]({admin_url()})):\n")
             for page, n in counts.items():
                 lines.append(f"- {page}: **{n}**")
@@ -105,6 +115,8 @@ def main(mode):
                 lines.append(f"- Reader reports: **{reports}**")
             else:
                 lines.append("- Reader reports: not checked (add the FIREBASE_SERVICE_ACCOUNT secret)")
+            if requests:
+                lines.append(f"- New volunteers waiting for you to assign work: **{requests}** (Team tab)")
     else:
         if not token:
             print("no service account: reader reports are not checked")

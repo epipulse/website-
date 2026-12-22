@@ -11,7 +11,7 @@ include-in-header:
 ```{=html}
 <div id="adm" class="adm">
   <header class="adm-head">
-    <h1>Review</h1>
+    <h1>Epinava review</h1>
     <div id="adm-user" class="adm-user"></div>
   </header>
 
@@ -24,6 +24,8 @@ include-in-header:
       <button type="button" data-deck="events">Conferences &amp; workshops <b id="c-events"></b></button>
       <button type="button" data-deck="reports">Reader reports <b id="c-reports"></b></button>
       <button type="button" data-deck="history">Reviewed</button>
+      <button type="button" data-deck="me">Me</button>
+      <button type="button" data-deck="team" hidden>Team <b id="c-team"></b></button>
       <button type="button" data-deck="status">Status</button>
     </nav>
 
@@ -42,6 +44,24 @@ include-in-header:
     <section id="history" hidden>
       <input id="h-search" type="search" placeholder="Search reviewed items…" class="adm-search">
       <div id="h-list"></div>
+    </section>
+
+    <section id="me" hidden>
+      <h2>My profile</h2>
+      <p class="adm-small">This name appears on the website as <em>Added by …</em> on the items you keep, and on the Volunteer page with your contributions.</p>
+      <form id="me-form" class="adm-form">
+        <label>Name shown on the website <input id="me-name" maxlength="60" required></label>
+        <label class="row"><input type="checkbox" id="me-show"> Show my name publicly (otherwise “Epinava volunteer”)</label>
+        <button type="submit" class="adm-btn">Save</button> <span id="me-saved" class="adm-small"></span>
+      </form>
+      <h2>My contributions <small id="me-count"></small></h2>
+      <div id="me-list"></div>
+    </section>
+
+    <section id="team" hidden>
+      <h2>Team</h2>
+      <p class="adm-small">People who signed in to help. Make someone a <b>volunteer</b> and tick the decks they may review; leave everything unticked to do it yourself. Volunteers see only their decks. <b>Removed</b> people can no longer save anything.</p>
+      <div id="team-list"></div>
     </section>
 
     <section id="status" hidden>
@@ -112,6 +132,17 @@ include-in-header:
 #runs table{width:100%;border-collapse:collapse;font-size:.9rem}
 #runs td,#runs th{text-align:left;padding:.4rem .5rem;border-bottom:1px solid #eef2f0}
 .dot{display:inline-block;width:.6rem;height:.6rem;border-radius:50%;margin-right:.4rem;background:#16a34a}.dot.bad{background:#dc2626}.dot.run{background:#f59e0b}
+.adm-form{display:flex;flex-direction:column;gap:.6rem;max-width:460px}
+.adm-form label{display:flex;flex-direction:column;gap:.25rem;font-size:.9rem;font-weight:600}
+.adm-form label.row{flex-direction:row;align-items:center;font-weight:400}
+.adm-form input:not([type=checkbox]){padding:.45rem .7rem;border:1px solid #b7c4bf;border-radius:8px;font:inherit}
+.tm{border:1px solid #dde6e2;border-radius:12px;padding:.8rem 1rem;margin-bottom:.7rem;display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center}
+.tm .who{flex:1 1 220px}.tm .who small{display:block;color:#5f6f69}
+.tm select{padding:.3rem .5rem;border-radius:8px;border:1px solid #b7c4bf;font:inherit}
+.tm .decks{display:flex;flex-wrap:wrap;gap:.2rem .8rem;font-size:.88rem}
+.tm.pending{border-color:#f59e0b;background:#fffbeb}
+.card .date label{display:flex;flex-direction:column;gap:.15rem;font-size:.82rem;font-weight:600}
+.card .date label.row{flex-direction:row;align-items:center;font-weight:400}
 .adm-links{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:.5rem}
 .adm-links li{border:1px solid #dde6e2;border-radius:10px;padding:.5rem .8rem}
 .adm-links small{display:block;color:#5f6f69}
@@ -121,7 +152,7 @@ include-in-header:
 <script type="module">
 import {initializeApp} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
 import {getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
-import {getFirestore, doc, setDoc, updateDoc, onSnapshot, deleteField, serverTimestamp, collection, query, where} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
+import {getFirestore, doc, setDoc, updateDoc, onSnapshot, deleteField, serverTimestamp, collection, query, where, getDoc, getDocs, limit} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -143,6 +174,7 @@ const auth = getAuth(app), db = getFirestore(app);
 const ref = doc(db, 'public', 'decisions');
 
 // ---------- data ----------
+let me = null, owner = false, allowed = [], people = [];
 let decisions = {}, news = [], opps = [], reports = [], deck = 'news', unsub = null, unsubR = null, lastAction = null;
 const done = {};   // reports handled in this session (instant feedback)
 const [newsData, oppData] = await Promise.all([
@@ -150,9 +182,9 @@ const [newsData, oppData] = await Promise.all([
   fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({latest: []})),
 ]);
 news = (newsData.items || []).map(x => ({kind: 'news', id: keyId('news', x.title), title: x.title, url: x.link, org: x.source, date: x.date, label: x.category, summary: x.summary}));
-opps = (oppData.latest || []).map(x => ({kind: 'opportunity', id: keyId('opportunity', x.title), title: x.title, url: x.url, org: x.org, date: x.date, label: x.type, region: x.region, areas: x.areas, deadline: x.deadline_date || '', rolling: !!x.rolling, event: EVENT_RX.test(x.type)}));
+opps = (oppData.latest || []).map(x => ({kind: 'opportunity', id: keyId('opportunity', x.title), title: x.title, url: x.url, org: x.org, date: x.date, label: x.type, region: x.region, areas: x.areas, deadline: x.deadline_date || '', rolling: !!x.rolling, es: x.event_start || '', ee: x.event_end || '', ab: x.abstract_date || '', event: EVENT_RX.test(x.type), conf: /conference|symposium|congress|summit/i.test(x.type + ' ' + x.title)}));
 
-if (['news', 'calls', 'events', 'reports', 'history', 'status'].includes(location.hash.slice(1))) deck = location.hash.slice(1);
+const wantDeck = location.hash.slice(1);
 const pool = () => deck === 'news' ? news : deck === 'calls' ? opps.filter(x => !x.event) : deck === 'reports' ? reports : opps.filter(x => x.event);
 const pending = list => list.filter(x => x.kind === 'report' ? !done[x.id] : !decisions[x.id]);
 const SITE = location.pathname.replace(/admin\.html$/, '');
@@ -163,26 +195,97 @@ onAuthStateChanged(auth, async user => {
   if (unsubR) { unsubR(); unsubR = null; }
   if (!user) {
     $('adm-main').hidden = true; $('adm-user').innerHTML = '';
-    msg('<p>Sign in with the Google account that has admin rights.</p><button type="button" class="adm-btn" id="signin">Sign in with Google</button>');
+    msg('<p>Admins and review volunteers: sign in with your Google account. New volunteers can sign in too; the admin will then assign you a part of the review work.</p><button type="button" class="adm-btn" id="signin">Sign in with Google</button>');
     $('signin').onclick = () => signInWithPopup(auth, new GoogleAuthProvider()).catch(e => msg('Sign-in did not complete: ' + esc(e.code || e.message), true));
     return;
   }
   $('adm-user').innerHTML = `${user.photoURL ? `<img src="${esc(user.photoURL)}" alt="">` : ''}<span>${esc(user.email)}</span><button type="button" class="adm-btn light" id="signout">Sign out</button>`;
   $('signout').onclick = () => signOut(auth);
+  // my profile: created as "pending" on first sign-in; the owner turns it into a volunteer
+  const myRef = doc(db, 'people', user.uid);
   try {
-    await setDoc(ref, {updated: serverTimestamp()}, {merge: true});   // only admins may write
-  } catch (e) {
-    msg(`<strong>${esc(user.email)} is not an admin.</strong> Ask the owner to add this address to the Firestore rules, or sign out and use the admin account.`, true);
+    const snap = await getDoc(myRef);
+    if (!snap.exists()) await setDoc(myRef, {name: user.displayName || user.email, email: user.email, photo: user.photoURL || '',
+      role: 'pending', decks: [], publicName: user.displayName || 'Epinava volunteer', showName: true, joined: serverTimestamp()});
+    me = (await getDoc(myRef)).data(); me.uid = user.uid;
+  } catch (e) { msg('Could not open your profile: ' + esc(e.code || e.message), true); return; }
+  owner = await getDocs(query(collection(db, 'people'), limit(1))).then(() => true, () => false);   // only the owner may list the team
+  allowed = owner ? ['news', 'calls', 'events', 'reports'] : me.role === 'volunteer' ? (me.decks || []) : [];
+  fillMe();
+  if (!owner && me.role !== 'volunteer') {
+    msg(me.role === 'removed'
+      ? '<strong>Your volunteer access has ended.</strong> Thank you for your help. Contact the Epinava team if this is a mistake.'
+      : `<strong>Thank you for offering to help!</strong> Your request has reached the Epinava admin, who will assign you a part of the review work. Meanwhile you can set the name shown with your contributions:`, me.role === 'removed');
+    $('adm-main').hidden = false; deck = 'me'; showTabs(); draw();
     return;
   }
-  msg('');
+  if (!owner && !allowed.length) msg('You are a volunteer, but no review decks are assigned to you yet. The admin will assign them soon.');
+  else msg('');
   $('adm-main').hidden = false;
-  unsubR = onSnapshot(query(collection(db, 'reports'), where('status', '==', 'new')), snap => {
+  deck = (owner || allowed.includes(wantDeck) || ['history', 'me', 'status'].includes(wantDeck)) && wantDeck ? wantDeck : (allowed[0] || 'me');
+  showTabs();
+  if (allowed.includes('reports')) unsubR = onSnapshot(query(collection(db, 'reports'), where('status', '==', 'new')), snap => {
     reports = snap.docs.map(d => { const r = d.data(); return {kind: 'report', id: d.id, title: r.reason, item: r.item, page: r.page, details: r.details, email: r.email, date: r.at && r.at.toDate ? r.at.toDate() : ''}; })
       .sort((a, b) => (b.date || 0) - (a.date || 0));
     if (!document.querySelector('.card[style*="opacity: 0"]')) draw();
   }, () => {});
-  unsub = onSnapshot(ref, snap => { decisions = (snap.data() || {}).items || {}; prune(); if (!document.querySelector('.card[style*="opacity: 0"]')) draw(); });
+  if (owner) { loadTeam(); setDoc(ref, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); }   // creates the decisions document on first use
+  unsub = onSnapshot(ref, snap => { decisions = (snap.data() || {}).items || {}; if (owner) prune(); if (!document.querySelector('.card[style*="opacity: 0"]')) draw(); });
+});
+
+function showTabs() {
+  document.querySelectorAll('.adm-tabs [data-deck]').forEach(b => {
+    const d = b.dataset.deck;
+    b.hidden = d === 'team' ? !owner : ['news', 'calls', 'events', 'reports'].includes(d) ? !allowed.includes(d)
+      : d === 'history' ? !allowed.length : d === 'status' ? !(owner || (me && me.role === 'volunteer')) : false;
+  });
+}
+
+// ---------- me ----------
+function fillMe() {
+  $('me-name').value = me.publicName || ''; $('me-show').checked = me.showName !== false;
+}
+$('me-form').addEventListener('submit', async e => {
+  e.preventDefault();
+  const upd = {publicName: $('me-name').value.trim().slice(0, 60), showName: $('me-show').checked};
+  try { await updateDoc(doc(db, 'people', me.uid), upd); Object.assign(me, upd); $('me-saved').textContent = 'Saved ✓'; }
+  catch (err) { $('me-saved').textContent = 'Could not save: ' + (err.code || err.message); }
+});
+const credit = () => (me && me.showName !== false && me.publicName) ? me.publicName : 'Epinava volunteer';
+function drawMe() {
+  const mine = Object.values(decisions).filter(d => me && d.by === me.uid);
+  const kept = mine.filter(d => d.s !== 'hidden').length;
+  $('me-count').textContent = mine.length ? `(${mine.length} reviewed, ${kept} added to the website)` : '';
+  $('me-list').innerHTML = mine.sort((a, b) => (b.at && b.at.toMillis ? b.at.toMillis() : 0) - (a.at && a.at.toMillis ? a.at.toMillis() : 0))
+    .map(d => `<div class="hrow"><div class="main"><span class="flag ${esc(d.s)}">${esc({approved: 'Added', hidden: 'Hidden', pinned: 'Pinned'}[d.s] || d.s)}</span>${esc(d.t)}<br><small>${d.k === 'news' ? 'News' : 'Opportunity'}${datesText(d)}</small></div></div>`).join('')
+    || '<p class="adm-small">Nothing yet. Swipe some cards and they will appear here and on the Volunteer page.</p>';
+}
+
+// ---------- team (owner only) ----------
+const DECKS = [['news', 'News'], ['calls', 'Funding calls'], ['events', 'Conferences & workshops'], ['reports', 'Reader reports']];
+async function loadTeam() {
+  onSnapshot(collection(db, 'people'), snap => {
+    people = snap.docs.map(d => Object.assign({uid: d.id}, d.data()));
+    $('c-team').textContent = people.filter(p => p.role === 'pending' && p.uid !== (me && me.uid)).length || '';
+    if (deck === 'team') drawTeam();
+  }, () => {});
+}
+function drawTeam() {
+  const byCount = {}; Object.values(decisions).forEach(d => { if (d.by) byCount[d.by] = (byCount[d.by] || 0) + 1; });
+  const order = {pending: 0, volunteer: 1, removed: 2};
+  $('team-list').innerHTML = people.filter(p => p.uid !== (me && me.uid)).sort((a, b) => (order[a.role] ?? 3) - (order[b.role] ?? 3) || String(a.name).localeCompare(b.name)).map(p => `
+    <div class="tm ${p.role === 'pending' ? 'pending' : ''}" data-uid="${esc(p.uid)}">
+      <div class="who"><strong>${esc(p.name)}</strong><small>${esc(p.email)} · shown as “${esc(p.showName === false ? 'Epinava volunteer' : p.publicName)}” · ${byCount[p.uid] || 0} reviewed</small></div>
+      <select data-role aria-label="Role">${['pending', 'volunteer', 'removed'].map(r => `<option value="${r}" ${p.role === r ? 'selected' : ''}>${{pending: 'Waiting', volunteer: 'Volunteer', removed: 'Removed'}[r]}</option>`).join('')}</select>
+      <div class="decks">${DECKS.map(([k, n]) => `<label><input type="checkbox" data-deckbox="${k}" ${(p.decks || []).includes(k) ? 'checked' : ''}> ${n}</label>`).join('')}</div>
+    </div>`).join('') || '<p class="adm-small">Nobody has offered to help yet. Share the admin link (this page) with volunteers: they sign in with Google and appear here.</p>';
+}
+$('team-list').addEventListener('change', async e => {
+  const row = e.target.closest('.tm'); if (!row) return;
+  const role = row.querySelector('[data-role]').value;
+  const decks = [...row.querySelectorAll('[data-deckbox]:checked')].map(b => b.dataset.deckbox);
+  try { await updateDoc(doc(db, 'people', row.dataset.uid), {role, decks}); }
+  catch (err) { msg('Could not update the team: ' + esc(err.code || err.message), true); }
 });
 
 // remove decisions older than 120 days (their items have left the site) to keep the document small
@@ -202,11 +305,13 @@ async function decideReport(item, status) {
 }
 async function decide(item, status, redraw = true) {
   if (item.kind === 'report') return decideReport(item, status === 'approved' ? 'fixed' : 'dismissed');
-  const d = {k: item.kind, s: status, t: item.title.slice(0, 140), at: serverTimestamp()};
+  const d = {k: item.kind, s: status, t: item.title.slice(0, 140), at: serverTimestamp(), by: me.uid, bn: credit()};
   if (item.kind === 'opportunity' && status !== 'hidden') {
     const card = document.querySelector(`.card[data-id="${item.id}"]`);
-    const date = card && card.querySelector('input[type=date]').value, roll = card && card.querySelector('input[type=checkbox]').checked;
-    if (roll) d.r = true; else if (date) d.d = date;
+    if (card) card.querySelectorAll('[data-f]').forEach(f => {
+      if (f.type === 'checkbox') { if (f.checked) d[f.dataset.f] = true; } else if (f.value) d[f.dataset.f] = f.value;
+    });
+    if (d.r) delete d.d;
   }
   lastAction = item.id;
   decisions[item.id] = d; if (redraw) draw();   // instant on screen; the snapshot confirms
@@ -239,6 +344,20 @@ function reportHtml(x) {
     ${x.email ? `<div class="meta">Reply to the reader: <a href="mailto:${esc(x.email)}?subject=${encodeURIComponent('Your report on the Epinava website')}">${esc(x.email)}</a></div>` : '<div class="meta">No reply address given.</div>'}
   </article>`;
 }
+function dateFields(x) {
+  const f = (name, label, v) => `<label>${label} <input type="date" data-f="${name}" value="${esc(v || '')}"></label>`;
+  if (x.event && x.conf) return `<div class="date">${f('es', 'Conference starts', x.es)}${f('ee', 'ends', x.ee)}${f('ab', 'Abstracts due', x.ab)}${f('d', 'Registration closes', x.deadline)}</div>`;
+  if (x.event) return `<div class="date">${f('es', 'Starts', x.es)}${f('ee', 'Ends (if more than a day)', x.ee)}${f('d', 'Registration closes', x.deadline)}</div>`;
+  return `<div class="date">${f('d', 'Closing date', x.deadline)}<label class="row"><input type="checkbox" data-f="r" ${x.rolling ? 'checked' : ''}> Open, no fixed date</label></div>`;
+}
+function datesText(d) {
+  const p = [];
+  if (d.es) p.push((d.ee && d.ee !== d.es) ? `event ${day(d.es)} – ${day(d.ee)}` : `event ${day(d.es)}`);
+  if (d.ab) p.push('abstracts due ' + day(d.ab));
+  if (d.d) p.push((d.es ? 'registration closes ' : 'closes ') + day(d.d));
+  if (d.r) p.push('open, no fixed date');
+  return p.length ? ' · ' + p.join(' · ') : '';
+}
 function cardHtml(x) {
   if (x.kind === 'report') return reportHtml(x);
   const isOpp = x.kind === 'opportunity';
@@ -249,8 +368,7 @@ function cardHtml(x) {
     <div class="meta">${esc(x.org || '')} · ${esc(day(x.date))}</div>
     ${x.summary ? `<p class="sum">${esc(x.summary)}</p>` : ''}
     <a class="open" href="${esc(x.url)}" target="_blank" rel="noopener">Open the ${isOpp ? 'announcement' : 'article'} ↗</a>
-    ${isOpp ? `<div class="date"><label>Closing date <input type="date" value="${esc(x.deadline)}"></label>
-      <label><input type="checkbox" ${x.rolling ? 'checked' : ''}> Open, no fixed date</label></div>` : ''}
+    ${isOpp ? dateFields(x) : ''}
   </article>`;
 }
 function draw() {
@@ -259,6 +377,9 @@ function draw() {
   const isDeck = ['news', 'calls', 'events', 'reports'].includes(deck);
   $('hint-items').hidden = deck === 'reports'; $('hint-reports').hidden = deck !== 'reports';
   $('deck-wrap').hidden = !isDeck; $('history').hidden = deck !== 'history'; $('status').hidden = deck !== 'status';
+  $('me').hidden = deck !== 'me'; $('team').hidden = deck !== 'team';
+  if (deck === 'me') return drawMe();
+  if (deck === 'team') return drawTeam();
   if (deck === 'history') return drawHistory();
   if (deck === 'status') return drawStatus();
   $('pin-hint').hidden = deck !== 'news';
@@ -266,7 +387,7 @@ function draw() {
   const list = pending(pool());
   const top = $('stack').querySelector('.card');
   // keep cards that are still pending so a half-typed date is not lost
-  if (top && list[0] && top.dataset.id === list[0].id && $('stack').children.length === Math.min(3, list.length)) return;
+  if (top && !top.style.opacity && list[0] && top.dataset.id === list[0].id && $('stack').children.length === Math.min(3, list.length)) return;
   $('stack').innerHTML = list.length ? list.slice(0, 3).map(cardHtml).join('')
     : `<div class="empty"><div class="big">✓</div><p><strong>All reviewed.</strong><br>${deck === 'reports' ? 'No reader reports waiting.' : 'New items arrive every morning at 6 am.'}</p></div>`;
   wire();
@@ -280,8 +401,8 @@ function drawHistory() {
     .sort((a, b) => (b.d.at && b.d.at.toMillis ? b.d.at.toMillis() : 0) - (a.d.at && a.d.at.toMillis ? a.d.at.toMillis() : 0));
   $('h-list').innerHTML = rows.map(({id, d, x}) => `<div class="hrow"><div class="main"><span class="flag ${esc(d.s)}">${esc({approved: 'Kept', hidden: 'Hidden', pinned: 'Pinned'}[d.s] || d.s)}</span>
     ${x ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(d.t)}</a>` : esc(d.t)}
-    <br><small>${d.k === 'news' ? 'News' : 'Opportunity'}${d.d ? ' · closes ' + esc(day(d.d)) : ''}${d.r ? ' · open, no fixed date' : ''}${d.at && d.at.toDate ? ' · reviewed ' + esc(day(d.at.toDate())) : ''}${x ? '' : ' · no longer in the feed'}</small></div>
-    <button type="button" data-undo="${esc(id)}">Review again</button></div>`).join('') || '<p>Nothing reviewed yet.</p>';
+    <br><small>${d.k === 'news' ? 'News' : 'Opportunity'}${esc(datesText(d))}${d.bn ? ' · by ' + esc(d.bn) : ''}${d.at && d.at.toDate ? ' · ' + esc(day(d.at.toDate())) : ''}${x ? '' : ' · no longer in the feed'}</small></div>
+    ${owner || d.by === (me && me.uid) ? `<button type="button" data-undo="${esc(id)}">Review again</button>` : ''}</div>`).join('') || '<p>Nothing reviewed yet.</p>';
 }
 $('h-search').addEventListener('input', drawHistory);
 $('h-list').addEventListener('click', e => { const id = e.target.dataset && e.target.dataset.undo; if (id) undo(id); });
@@ -329,15 +450,22 @@ function fling(status) {
   const item = pool().find(x => x.id === card.dataset.id); if (!item) return;
   // keeping a funding call: ask for the closing date first, if it has none
   if (status === 'approved' && item.kind === 'opportunity' && !card.dataset.force) {
-    const date = card.querySelector('input[type=date]'), roll = card.querySelector('input[type=checkbox]');
-    if (!date.value && !roll.checked) {
+    const F = n => card.querySelector(`[data-f="${n}"]`);
+    // calls need a closing date (or "open"); workshops and conferences need the event date
+    const need = item.event ? [F('es')] : [F('d'), F('r')];
+    const ok = () => need.some(f => f && (f.type === 'checkbox' ? f.checked : f.value));
+    if (!ok()) {
       card.style.transform = ''; card.querySelectorAll('.stamp').forEach(s => s.style.opacity = 0);
       const box = card.querySelector('.date'); box.classList.add('ask');
-      if (!box.querySelector('.ask-msg')) box.insertAdjacentHTML('afterbegin', '<p class="ask-msg">Add the closing date before keeping this call (open the announcement to find it), or tick “Open, no fixed date”. <button type="button" class="nodate">Keep without a date</button></p>');
+      const text = item.event
+        ? `Add the ${item.conf ? 'conference' : 'event'} date before keeping this${item.conf ? ', and the abstract and registration deadlines if given' : ', and the registration deadline if given'} (open the announcement to find them).`
+        : 'Add the closing date before keeping this call (open the announcement to find it), or tick “Open, no fixed date”.';
+      if (!box.querySelector('.ask-msg')) box.insertAdjacentHTML('afterbegin', `<p class="ask-msg">${text} <button type="button" class="nodate">Keep without a date</button></p>`);
       box.querySelector('.nodate').onclick = () => { card.dataset.force = '1'; fling('approved'); };
-      date.focus();
-      const go = () => { if (date.value || roll.checked) { box.classList.remove('ask'); fling('approved'); } };
-      date.onchange = go; roll.onchange = go;
+      need[0].focus();
+      if (!item.event) { const go = () => { if (ok()) { box.classList.remove('ask'); fling('approved'); } }; need.forEach(f => f.onchange = go); }
+      else box.insertAdjacentHTML('beforeend', '<button type="button" class="adm-btn keepnow">Keep with these dates</button>'),
+        box.querySelector('.keepnow').onclick = () => { if (ok()) { box.classList.remove('ask'); fling('approved'); } else need[0].focus(); };
       return;
     }
   }
@@ -348,9 +476,9 @@ function fling(status) {
   setTimeout(() => { card.remove(); draw(); }, 230);
 }
 $('acts').addEventListener('click', e => { const a = (e.target.closest('[data-act]') || {}).dataset; if (!a) return; a.act === 'undo' ? undo() : fling(a.act); });
-document.querySelector('.adm-tabs').addEventListener('click', e => { const b = e.target.closest('[data-deck]'); if (b) { deck = b.dataset.deck; $('stack').innerHTML = ''; draw(); } });
+document.querySelector('.adm-tabs').addEventListener('click', e => { const b = e.target.closest('[data-deck]'); if (b && !b.hidden) { deck = b.dataset.deck; $('stack').innerHTML = ''; draw(); } });
 document.addEventListener('keydown', e => {
-  if ($('adm-main').hidden || e.target.closest('input,textarea') || !['news', 'calls', 'events', 'reports'].includes(deck)) return;
+  if ($('adm-main').hidden || e.target.closest('input,textarea,select') || !allowed.includes(deck)) return;
   if (e.key === 'ArrowRight') fling('approved'); else if (e.key === 'ArrowLeft') fling('hidden');
   else if (e.key === 'ArrowUp' && deck === 'news') { e.preventDefault(); fling('pinned'); } else if (e.key.toLowerCase() === 'z') undo();
 });

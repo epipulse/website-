@@ -152,22 +152,29 @@ def parse_deadline(title, announced=None):
 def apply_deadline(item, D, today):
     """Apply the admin's choice (swipe app) and the closing date.
     Return False when the item should not be shown (hidden, or closed)."""
-    item.pop("rolling", None)
-    item.pop("checked", None)
+    for k in ("rolling", "checked", "added_by", "event_start", "event_end", "abstract_date"):
+        item.pop(k, None)
     d = D.get(decisions.key_id("opportunity", item["title"])) or {}
     if d.get("s") == "hidden":
         return False
     if d:
         item["checked"] = True
+        if d.get("bn"):
+            item["added_by"] = d["bn"]          # "Added by" credit on the website
     if d.get("r"):
         item["deadline_date"], item["rolling"], item["deadline"] = "", True, "Open (no fixed closing date)"
         return True
     if d.get("d"):
         item["deadline_date"] = d["d"]
+    for key, field in (("es", "event_start"), ("ee", "event_end"), ("ab", "abstract_date")):
+        if d.get(key):
+            item[field] = d[key]
     item.setdefault("deadline_date", "")
     if item["deadline_date"]:
         item["deadline"] = "Closes " + datetime.fromisoformat(item["deadline_date"]).strftime("%d %b %Y").lstrip("0")
-    return not item["deadline_date"] or item["deadline_date"] >= today  # False = expired
+    # shown until its last date (event end, event start, abstracts, registration / closing) has passed
+    dates = [item.get(k) for k in ("event_end", "event_start", "abstract_date", "deadline_date") if item.get(k)]
+    return not dates or max(dates) >= today
 
 
 def needs_review(item):

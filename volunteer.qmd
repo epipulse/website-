@@ -204,6 +204,45 @@ Interested in volunteering? Here's how to get started:
 5. **Orientation**: Join our volunteer orientation session
 6. **Get Started**: Begin contributing to our mission!
 
+## Review volunteers: help keep our updates accurate
+
+Every day our website gathers public health news, funding calls, fellowships, workshops and conferences. **Review volunteers** check them from their phone in a simple swipe app: swipe right to keep an item (adding its deadlines and dates), left to hide it. Each item you add carries an **Added by** tag with your name, and your contributions are listed below.
+
+**To join:** open the [review app](admin.html), sign in with your Google account and set the name you would like shown. The Epinava team will then assign you a part of the work (for example funding calls or conferences). It takes a few minutes a day.
+
+```{=html}
+<div id="vol-board" class="vol-board"><p>Loading contributors…</p></div>
+<style>
+.vol-board{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1rem 0 2rem}
+.vol-card{border:1px solid #dde6e2;border-radius:14px;padding:1rem 1.1rem;background:#fff}
+.vol-card h4{margin:0 0 .2rem;font-size:1.05rem;color:#113f47}
+.vol-card .n{font-size:.85rem;color:#5f6f69;margin-bottom:.5rem}
+.vol-card ul{margin:0;padding-left:1.1rem;font-size:.88rem}
+.vol-card li{margin:.2rem 0}
+</style>
+<script src="site-decisions.js"></script>
+<script>
+(async function () {
+  const box = document.getElementById('vol-board');
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const D = await EpinavaDecisions.load();
+  const people = {};
+  Object.values(D.items || {}).forEach(d => {
+    if (!d.by) return;
+    const p = people[d.by] = people[d.by] || {name: d.bn || 'Epinava volunteer', reviewed: 0, added: []};
+    if (d.bn) p.name = d.bn;
+    p.reviewed++;
+    if (d.s !== 'hidden') p.added.push(d);
+  });
+  const list = Object.values(people).sort((a, b) => b.reviewed - a.reviewed);
+  if (!list.length) { box.innerHTML = '<p>Contributions will appear here as volunteers start reviewing.</p>'; return; }
+  box.innerHTML = list.map(p => `<div class="vol-card"><h4>${esc(p.name)}</h4>
+    <div class="n">${p.reviewed} item${p.reviewed > 1 ? 's' : ''} reviewed · ${p.added.length} added to the website (last 4 months)</div>
+    <ul>${p.added.slice(-5).reverse().map(d => `<li><a href="${d.k === 'news' ? 'public_health_news.html' : 'opportunities.html'}?q=${encodeURIComponent(String(d.t).slice(0, 40))}">${esc(d.t)}</a></li>`).join('')}</ul></div>`).join('');
+})();
+</script>
+```
+
 ## Volunteer Guidelines
 
 - **Commitment**: We expect consistent participation based on your agreed schedule

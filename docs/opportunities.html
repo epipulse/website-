@@ -352,7 +352,12 @@ ul.task-list li input[type="checkbox"] {
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const daysTo = iso => Math.round((new Date(iso + 'T00:00:00') - today) / 864e5);
   function derive(x) {
-    x._days = x.deadline_date ? daysTo(x.deadline_date) : null;
+    // the next deadline still ahead: abstracts or registration / closing date; else the event itself
+    const ahead = [x.abstract_date, x.deadline_date].filter(Boolean).map(daysTo).filter(n => n >= 0);
+    x._days = ahead.length ? Math.min(...ahead) : x.event_start && daysTo(x.event_start) >= 0 ? daysTo(x.event_start) : null;
+    // shown until its last date has passed
+    const all = [x.event_end, x.event_start, x.abstract_date, x.deadline_date].filter(Boolean).map(daysTo);
+    x._gone = all.length ? Math.max(...all) < 0 : false;
     if (x._days !== null) x._limit = x._days <= 7 ? LIMITS[0] : x._days <= 30 ? LIMITS[1] : LIMITS[2];
     else if (x.rolling) x._limit = LIMITS[4];
     else if (x.source === 'Latest call') x._limit = LIMITS[3];
@@ -364,6 +369,14 @@ ul.task-list li input[type="checkbox"] {
     return x;
   }
   function dueBadge(x) {
+    if (x.event_start || x.abstract_date) {
+      const rows = [], left = iso => { const n = daysTo(iso); return n < 0 ? 'passed' : n === 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`; };
+      const line = (label, iso) => { const n = daysTo(iso); rows.push(`<span class="op-due ${n >= 0 && n <= 7 ? 'soon' : n < 0 ? 'none' : ''}">${label} ${esc(fmt(iso))} · ${left(iso)}</span>`); };
+      if (x.abstract_date) line('Abstracts due', x.abstract_date);
+      if (x.deadline_date) line('Registration closes', x.deadline_date);
+      if (x.event_start) rows.push(`<span class="op-due">${/conference/i.test(x.type) ? 'Conference' : 'Event'}: ${esc(fmt(x.event_start))}${x.event_end && x.event_end !== x.event_start ? ' – ' + esc(fmt(x.event_end)) : ''}</span>`);
+      return rows.join('');
+    }
     if (x.rolling) return '<span class="op-due">Open · no fixed closing date</span>';
     if (x._days === null) return x.source === 'Latest call' ? '<span class="op-due none">Closing date: see the announcement</span>' : '';
     const when = x._days === 0 ? 'closes today' : x._days === 1 ? 'closes tomorrow' : `closes in ${x._days} days`;
@@ -397,7 +410,7 @@ ul.task-list li input[type="checkbox"] {
     $('op-list').innerHTML = rows.map((x, i) => `
       <article class="op-card ${x.source === 'Standing programme' ? 'standing' : 'latest'}">
         <div class="op-tags"><span class="op-tag type">${esc(x.type)}</span><span class="op-tag region">${esc(x.region)}</span>${(x.areas || []).map(a => `<span class="op-tag">${esc(a)}</span>`).join('')}</div>
-        ${dueBadge(x)}${x.checked ? '<span class="op-checked">✓ Checked by Epinava</span>' : ''}
+        ${dueBadge(x)}${x.checked ? `<span class="op-checked">✓ Added by ${esc(x.added_by || 'Epinava')}</span>` : ''}
         <a class="t" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>
         <div class="op-org">${esc(x.org)}</div>
         ${x.note ? `<p class="op-note">${esc(x.note)}</p>` : ''}
@@ -415,7 +428,7 @@ ul.task-list li input[type="checkbox"] {
     d.latest = await EpinavaDecisions.applyOpportunities(d.latest || []);
     updated = d.updated;
     // expired calls are removed every morning; this also hides any that closed since then
-    all = (d.latest || []).concat(d.standing || []).map(derive).filter(x => x._days === null || x._days >= 0);
+    all = (d.latest || []).concat(d.standing || []).map(derive).filter(x => !x._gone);
     // links from other pages: opportunities.html?type=Workshop / training / course&area=NCDs
     [['type', 'type'], ['area', 'area'], ['region', 'region'], ['for', 'audience'], ['limit', 'limit']].forEach(([p, k]) => { if (params.get(p)) chosen[k].add(params.get(p)); });
     if (params.get('q')) $('op-search').value = params.get('q');

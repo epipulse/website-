@@ -65,7 +65,8 @@ Headlines from **WHO, CDC, ECDC, PIB / Ministry of Health and leading Indian new
       div.append(p);
     }
     const rb = document.createElement('div');
-    rb.innerHTML = EpinavaReport.cardButton(it.title);
+    rb.className = 'news-meta';
+    rb.innerHTML = (it.added_by ? `<span>✓ Added by ${it.added_by.replace(/[&<>"]/g, '')}</span> · ` : '') + EpinavaReport.cardButton(it.title);
     div.append(rb);
     return div;
   }
@@ -96,6 +97,7 @@ Headlines from **WHO, CDC, ECDC, PIB / Ministry of Health and leading Indian new
       items = await EpinavaDecisions.applyNews(data.items || []);
       const when = new Date(data.generated).toLocaleString('en-IN', {dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Kolkata'});
       statusEl.textContent = items.length + ' headlines from the last 7 days · last updated ' + when + ' IST';
+      const q = new URLSearchParams(location.search).get('q'); if (q) searchEl.value = q;
       buildFilters(); render();
     })
     .catch(() => { statusEl.textContent = 'News feed could not be loaded right now. Please try again later.'; });

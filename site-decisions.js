@@ -44,7 +44,7 @@
   async function applyNews(items) {
     const D = await load();
     const out = [];
-    items.forEach(it => { const d = D.get('news', it.title); if (d && d.s === 'hidden') return; if (d && d.s === 'pinned') it.pinned = true; out.push(it); });
+    items.forEach(it => { const d = D.get('news', it.title); if (d && d.s === 'hidden') return; if (d && d.s === 'pinned') it.pinned = true; if (d && d.bn && d.s !== 'hidden') it.added_by = d.bn; out.push(it); });
     return out.filter(x => x.pinned).concat(out.filter(x => !x.pinned));
   }
   // Funding calls: drop hidden ones; add closing dates and the "checked" mark from the admin.
@@ -54,8 +54,12 @@
       const d = D.get('opportunity', x.title); if (!d) return true;
       if (d.s === 'hidden') return false;
       x.checked = true;
+      if (d.bn) x.added_by = d.bn;
       if (d.r) { x.rolling = true; x.deadline_date = ''; x.deadline = 'Open (no fixed closing date)'; }
       else if (d.d) x.deadline_date = d.d;
+      if (d.es) x.event_start = d.es;
+      if (d.ee) x.event_end = d.ee;
+      if (d.ab) x.abstract_date = d.ab;
       return true;
     });
   }
