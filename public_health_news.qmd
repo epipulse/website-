@@ -2,6 +2,7 @@
 title: "Public Health News & Updates"
 description: "Public health headlines from WHO, CDC, ECDC, PIB/MoHFW and Indian news, gathered automatically every day."
 toc: false
+page-layout: full
 ---
 
 # Public Health News & Updates
@@ -28,6 +29,8 @@ Headlines from **WHO, CDC, ECDC, PIB / Ministry of Health and leading Indian new
 <div id="news-list" class="news-list"></div>
 
 <style>
+main.content{max-width:1320px;margin-left:auto !important;margin-right:auto !important}
+main.content > p{max-width:860px}
 .news-toolbar{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;margin:1.5rem 0 .5rem}
 #news-search{flex:1 1 260px;padding:.6rem 1rem;border:1px solid var(--ep-border,#ccd);border-radius:999px;font:inherit;background:#fff}
 .news-filters{display:flex;flex-wrap:wrap;gap:.4rem}
