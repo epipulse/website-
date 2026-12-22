@@ -6,6 +6,9 @@ toc-title: "On this page"
 page-layout: article
 google-scholar: true
 license: "CC BY"
+# Reference lists in Vancouver style (NLM Citing Medicine, numbered in order of citation)
+csl: vancouver.csl
+link-citations: true
 appendix-cite-as: display
 citation:
   type: article-journal
