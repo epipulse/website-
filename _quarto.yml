@@ -7,6 +7,7 @@ project:
     - "!_admin/"
   resources:
     - data/news.json
+    - data/opportunities.json
     - data/calendar-2027.json
     - data/epinava-health-calendar-2027.ics
     - gjph/*.html
@@ -74,10 +75,12 @@ website:
             text: Health reference materials
           - href: caregrid.qmd
             text: CareGrid app
-      - text: News and calendar
+      - text: News and opportunities
         menu:
           - href: public_health_news.qmd
             text: Public health news
+          - href: opportunities.qmd
+            text: Funding, calls and workshops
           - href: public_health_calendar.qmd
             text: Health calendar 2027
       - href: jeaph/index.html

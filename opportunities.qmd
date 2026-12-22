@@ -1,0 +1,114 @@
+---
+title: "Funding, Calls & Workshops"
+description: "Calls for proposals, research grants, fellowships, CSR and NGO grants, workshops, courses and conferences in public health, filtered by area of interest and refreshed every day."
+toc: false
+page-layout: full
+---
+
+# Funding, Calls & Workshops
+
+Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, courses and conferences for public health, in one place. **Standing programmes** are funders and training providers we have checked by hand; **latest calls** are new announcements gathered automatically every morning (06:00 IST). Always confirm eligibility and deadlines on the official page before applying. Epinava is not affiliated with these organisations. See also [Public health news](public_health_news.qmd) and the [Health calendar](public_health_calendar.qmd).
+
+```{=html}
+<div class="op-wrap">
+  <div class="op-filters" role="search" aria-label="Filters">
+    <input id="op-search" type="search" placeholder="Search (e.g. TB, ICMR, fellowship)…" aria-label="Search opportunities">
+    <div class="op-group"><h4>Show</h4><div id="f-source"></div></div>
+    <div class="op-group"><h4>Type</h4><div id="f-type"></div></div>
+    <div class="op-group"><h4>Area of interest</h4><div id="f-area"></div></div>
+    <div class="op-group"><h4>Region</h4><div id="f-region"></div></div>
+    <div class="op-group"><h4>For</h4><div id="f-audience"></div></div>
+    <button id="op-reset" class="op-reset" type="button">Clear all filters</button>
+  </div>
+  <section>
+    <p id="op-status" class="op-status">Loading…</p>
+    <div id="op-list" class="op-list"></div>
+  </section>
+</div>
+
+<style>
+.op-wrap{display:grid !important;grid-template-columns:280px minmax(0,1fr) !important;grid-column:page-start / page-end !important;gap:1.75rem;margin-top:1.25rem;align-items:start}
+.op-wrap > *{grid-column:auto !important}
+.op-filters{position:sticky;top:80px;background:#f6faf8;border:1px solid #d6e4de;border-radius:14px;padding:1rem 1.1rem}
+#op-search{width:100%;padding:.55rem .9rem;border:1px solid #b7c4bf;border-radius:999px;font:inherit;margin-bottom:.6rem}
+.op-group h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:#5f6f69;margin:.9rem 0 .4rem}
+.op-group label{display:flex;gap:.45rem;align-items:flex-start;font-size:.9rem;margin:.18rem 0;cursor:pointer;line-height:1.3}
+.op-group label span.n{margin-left:auto;color:#8a9a94;font-size:.8rem}
+.op-reset{margin-top:1rem;border:1px solid #0e6b61;background:#fff;color:#0e6b61;border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer}
+.op-status{color:#5f6f69;font-size:.9rem;margin:0 0 .6rem}
+.op-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1rem}
+.op-card{border:1px solid #dde6e2;border-radius:14px;padding:1rem 1.1rem;background:#fff;display:flex;flex-direction:column;gap:.45rem;box-shadow:0 1px 2px rgba(0,0,0,.03)}
+.op-card.standing{border-left:5px solid #0e6b61}.op-card.latest{border-left:5px solid #e0a100}
+.op-card a.t{font-weight:700;color:#113f47;text-decoration:none;line-height:1.35}.op-card a.t:hover{text-decoration:underline}
+.op-org{font-size:.85rem;color:#33413d}
+.op-note{font-size:.88rem;color:#475569;margin:0}
+.op-tags{display:flex;flex-wrap:wrap;gap:.3rem}
+.op-tag{font-size:.74rem;border-radius:999px;padding:.08rem .55rem;background:#e3efe9;color:#0e6b61;font-weight:600}
+.op-tag.type{background:#fde7d6;color:#9a3412}.op-tag.region{background:#e8eefc;color:#1e3a8a}
+.op-meta{font-size:.8rem;color:#5f6f69;margin-top:auto}
+@media(max-width:900px){.op-wrap{grid-template-columns:1fr !important}.op-filters{position:static}}
+</style>
+
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  const FACETS = [
+    ['source', 'f-source', x => [x.source]],
+    ['type', 'f-type', x => [x.type]],
+    ['area', 'f-area', x => x.areas || []],
+    ['region', 'f-region', x => [x.region]],
+    ['audience', 'f-audience', x => x.audience || []],
+  ];
+  const chosen = {}; FACETS.forEach(f => chosen[f[0]] = new Set());
+  let all = [], updated = '';
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const fmt = iso => { if (!iso) return ''; const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('en-IN', {day:'numeric', month:'short', year:'numeric'}); };
+  const params = new URLSearchParams(location.search);
+
+  function matches(x, skip) {
+    const q = $('op-search').value.trim().toLowerCase();
+    if (q && ![x.title, x.org, x.note, (x.areas || []).join(' '), x.type].join(' ').toLowerCase().includes(q)) return false;
+    return FACETS.every(([k, , get]) => k === skip || !chosen[k].size || get(x).some(v => chosen[k].has(v)));
+  }
+  function drawFilters() {
+    FACETS.forEach(([k, el, get]) => {
+      const counts = {};
+      all.filter(x => matches(x, k)).forEach(x => get(x).forEach(v => counts[v] = (counts[v] || 0) + 1));
+      const values = [...new Set(all.flatMap(get))].sort((a, b) => a === 'All areas' ? 1 : b === 'All areas' ? -1 : a.localeCompare(b));
+      $(el).innerHTML = values.map(v => `<label><input type="checkbox" data-k="${k}" value="${esc(v)}" ${chosen[k].has(v) ? 'checked' : ''}> ${esc(v)}<span class="n">${counts[v] || 0}</span></label>`).join('');
+    });
+  }
+  function drawList() {
+    const rows = all.filter(x => matches(x)).sort((a, b) => (a.source === b.source ? (b.date || '').localeCompare(a.date || '') : a.source === 'Latest call' ? -1 : 1));
+    $('op-status').textContent = `${rows.length} of ${all.length} opportunities` + (updated ? ` · latest calls updated ${fmt(updated)}` : '');
+    $('op-list').innerHTML = rows.map(x => `
+      <article class="op-card ${x.source === 'Standing programme' ? 'standing' : 'latest'}">
+        <div class="op-tags"><span class="op-tag type">${esc(x.type)}</span><span class="op-tag region">${esc(x.region)}</span>${(x.areas || []).map(a => `<span class="op-tag">${esc(a)}</span>`).join('')}</div>
+        <a class="t" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>
+        <div class="op-org">${esc(x.org)}</div>
+        ${x.note ? `<p class="op-note">${esc(x.note)}</p>` : ''}
+        <div class="op-meta">${x.source === 'Latest call' ? 'Announced ' + esc(fmt(x.date)) : 'Deadline: ' + esc(x.deadline)} · For: ${esc((x.audience || []).join(', '))}</div>
+      </article>`).join('') || '<p>No opportunities match these filters.</p>';
+  }
+  function redraw() { drawFilters(); drawList(); }
+  document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (!k) return; e.target.checked ? chosen[k].add(e.target.value) : chosen[k].delete(e.target.value); redraw(); });
+  $('op-search').addEventListener('input', redraw);
+  $('op-reset').addEventListener('click', () => { FACETS.forEach(f => chosen[f[0]].clear()); $('op-search').value = ''; redraw(); });
+
+  fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).then(d => {
+    updated = d.updated; all = (d.latest || []).concat(d.standing || []);
+    // links from other pages: opportunities.html?type=Workshop / training / course&area=NCDs
+    [['type', 'type'], ['area', 'area'], ['region', 'region'], ['for', 'audience']].forEach(([p, k]) => { if (params.get(p)) chosen[k].add(params.get(p)); });
+    if (params.get('q')) $('op-search').value = params.get('q');
+    redraw();
+  }).catch(() => { $('op-status').textContent = 'Could not load the list. Please try again later.'; });
+})();
+</script>
+```
+
+## Applying as an NGO or a young researcher
+
+- **Registered NGOs** usually need registration certificate, PAN, 12A/80G, [NGO Darpan](https://ngodarpan.gov.in/) ID and, for company CSR funds, CSR-1 registration. Foreign grants need FCRA registration.
+- **Researchers** usually need an institutional affiliation and ethics approval plan; many fellowships have age or experience limits.
+- Keep a ready folder: a one-page concept note, budget template, CVs, registration documents and two recent reports.
+- Never pay a fee to "unlock" a grant. Genuine funders do not charge application fees; check the funder's own website.
