@@ -274,6 +274,7 @@ onAuthStateChanged(auth, async user => {
       .sort((a, b) => (b.date || 0) - (a.date || 0));
     if (!document.querySelector('.card[style*="opacity: 0"]')) draw();
   }, () => {});
+  if (owner && me.role !== 'owner') { me.role = 'owner'; updateDoc(doc(db, 'people', me.uid), {role: 'owner'}).catch(() => {}); }   // the admin is not a waiting volunteer
   if (owner) { loadTeam(); setDoc(ref, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); setDoc(addedRef, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); }   // creates the shared documents on first use
   onSnapshot(addedRef, snap => { added = (snap.data() || {}).items || {}; if (deck === 'add') drawAddList(); }, () => {});
   fillAddKinds();
