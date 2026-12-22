@@ -182,6 +182,11 @@ def classify(title, default_type, region_hint):
         who.append("Health workers")
     if not who or re.search(r"research|scientist|investigator|grant", title, re.I):
         who.append("Researchers")
+    if typ == "Conference / webinar":
+        if re.search(r"webinar|online|virtual|web series", title, re.I):
+            typ = "Webinar / online event"
+        else:
+            typ = "National conference (India)" if region == "India" else "International conference"
     return typ, areas, region, sorted(set(who))
 
 

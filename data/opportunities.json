@@ -457,7 +457,7 @@
   {
    "title": "WHO events, webinars and conferences",
    "org": "World Health Organization",
-   "type": "Conference / webinar",
+   "type": "Webinar / online event",
    "areas": [
     "All areas"
    ],
@@ -474,9 +474,9 @@
    "deadline_date": ""
   },
   {
-   "title": "Indian Public Health Association conferences",
+   "title": "IPHACON – national conference of the Indian Public Health Association",
    "org": "Indian Public Health Association (IPHA)",
-   "type": "Conference / webinar",
+   "type": "National conference (India)",
    "areas": [
     "All areas"
    ],
@@ -487,8 +487,242 @@
     "Students & early career"
    ],
    "url": "https://iphaonline.org/",
-   "deadline": "Annual",
-   "note": "Annual national conference with abstract submission, and state chapter events.",
+   "deadline": "Annual; abstracts usually due 2–3 months before",
+   "note": "Annual national public health conference with state chapter meetings; abstract and award paper sessions.",
+   "source": "Standing programme",
+   "deadline_date": ""
+  },
+  {
+   "title": "IAPSMCON – national conference of community medicine",
+   "org": "Indian Association of Preventive and Social Medicine (IAPSM)",
+   "type": "National conference (India)",
+   "areas": [
+    "All areas"
+   ],
+   "region": "India",
+   "audience": [
+    "Researchers",
+    "Students & early career",
+    "Health workers"
+   ],
+   "url": "https://iapsm.org/",
+   "deadline": "Annual (usually Feb–Mar); abstracts due a few months earlier",
+   "note": "The main national meeting for community medicine faculty and residents; also state and zonal IAPSM conferences, and young-researcher award sessions.",
+   "source": "Standing programme",
+   "deadline_date": ""
+  },
+  {
+   "title": "IEA national conference (EPICON) and workshops",
+   "org": "Indian Epidemiological Association (IEA)",
+   "type": "National conference (India)",
+   "areas": [
+    "Research methods & epidemiology"
+   ],
+   "region": "India",
+   "audience": [
+    "Researchers",
+    "Students & early career",
+    "Health workers"
+   ],
+   "url": "https://ieaindia.org/",
+   "deadline": "Annual; check the site for dates",
+   "note": "Epidemiology conference with pre-conference workshops on study design and analysis.",
+   "source": "Standing programme",
+   "deadline_date": ""
+  },
+  {
+   "title": "World Congress of Epidemiology and regional meetings",
+   "org": "International Epidemiological Association",
+   "type": "International conference",
+   "areas": [
+    "Research methods & epidemiology"
+   ],
+   "region": "Global",
+   "audience": [
+    "Researchers",
+    "Students & early career",
+    "Health workers"
+   ],
+   "url": "https://ieaweb.org/",
+   "deadline": "Every 3 years, with regional (South-East Asia) meetings in between",
+   "note": "Global epidemiology congress; early-career bursaries are often offered.",
+   "source": "Standing programme",
+   "deadline_date": ""
+  },
+  {
+   "title": "World Congress on Public Health",
+   "org": "World Federation of Public Health Associations (WFPHA)",
+   "type": "International conference",
+   "areas": [
+    "All areas",
+    "Health systems & policy"
+   ],
+   "region": "Global",
+   "audience": [
+    "Researchers",
+    "Students & early career",
+    "Health workers"
+   ],
+   "url": "https://www.wfpha.org/",
+   "deadline": "Usually every 2 years; abstracts about 6 months before",
+   "note": "Global meeting of national public health associations (IPHA is a member).",
+   "source": "Standing programme",
+   "deadline_date": ""
+  },
+  {
+   "title": "Union World Conference on Lung Health",
+   "org": "International Union Against Tuberculosis and Lung Disease (The Union)",
+   "type": "International conference",
+   "areas": [
+    "Infectious diseases",
+    "NCDs"
+   ],
+   "region": "Global",
+   "audience": [
+    "Researchers",
+    "Students & early career",
+    "Health workers"
+   ],
+   "url": "https://theunion.org/",
+   "deadline": "Annual (usually Nov); abstracts due around May",
+   "note": "Largest TB and lung health conference; scholarships for low- and middle-income country participants.",
+   "source": "Standing programme",
+   "deadline_date": ""
+  },
+  {
+   "title": "Global Symposium on Health Systems Research",
+   "org": "Health Systems Global",
+   "type": "International conference",
+   "areas": [
+    "Health systems & policy"
+   ],
+   "region": "Global",
+   "audience": [
+    "Researchers",
+    "Students & early career",
+    "Health workers"
+   ],
+   "url": "https://healthsystemsglobal.org/",
+   "deadline": "Every 2 years; abstracts a year before",
+   "note": "Key meeting for health policy and systems research; early-career and LMIC support.",
+   "source": "Standing programme",
+   "deadline_date": ""
+  },
+  {
+   "title": "APHA Annual Meeting and Expo",
+   "org": "American Public Health Association",
+   "type": "International conference",
+   "areas": [
+    "All areas"
+   ],
+   "region": "Global",
+   "audience": [
+    "Researchers",
+    "Students & early career",
+    "Health workers"
+   ],
+   "url": "https://www.apha.org/events-and-meetings/annual",
+   "deadline": "Annual (Oct–Nov); abstracts due about February",
+   "note": "Large public health meeting; online participation options.",
+   "source": "Standing programme",
+   "deadline_date": ""
+  },
+  {
+   "title": "European Public Health Conference",
+   "org": "EUPHA",
+   "type": "International conference",
+   "areas": [
+    "All areas",
+    "Health systems & policy"
+   ],
+   "region": "Global",
+   "audience": [
+    "Researchers",
+    "Students & early career",
+    "Health workers"
+   ],
+   "url": "https://ephconference.eu/",
+   "deadline": "Annual (Nov); abstracts due about May",
+   "note": "Strong on policy, environmental health and health services research.",
+   "source": "Standing programme",
+   "deadline_date": ""
+  },
+  {
+   "title": "ASTMH Annual Meeting",
+   "org": "American Society of Tropical Medicine and Hygiene",
+   "type": "International conference",
+   "areas": [
+    "Infectious diseases",
+    "One Health & AMR"
+   ],
+   "region": "Global",
+   "audience": [
+    "Researchers",
+    "Students & early career",
+    "Health workers"
+   ],
+   "url": "https://www.astmh.org/",
+   "deadline": "Annual (Oct–Nov); abstracts due about April",
+   "note": "Tropical medicine, malaria, NTDs and global health; travel awards for young researchers.",
+   "source": "Standing programme",
+   "deadline_date": ""
+  },
+  {
+   "title": "ESCMID Global (clinical microbiology and infectious diseases)",
+   "org": "ESCMID",
+   "type": "International conference",
+   "areas": [
+    "Infectious diseases",
+    "One Health & AMR"
+   ],
+   "region": "Global",
+   "audience": [
+    "Researchers",
+    "Students & early career",
+    "Health workers"
+   ],
+   "url": "https://www.escmid.org/",
+   "deadline": "Annual (Apr); abstracts due about November",
+   "note": "Infectious diseases and antimicrobial resistance; grants for young scientists.",
+   "source": "Standing programme",
+   "deadline_date": ""
+  },
+  {
+   "title": "IAS conferences on HIV (AIDS / IAS conference)",
+   "org": "International AIDS Society",
+   "type": "International conference",
+   "areas": [
+    "Infectious diseases"
+   ],
+   "region": "Global",
+   "audience": [
+    "Researchers",
+    "Students & early career",
+    "Health workers"
+   ],
+   "url": "https://www.iasociety.org/",
+   "deadline": "Annual (July); abstracts due about January",
+   "note": "HIV science and response; scholarships for participants from low- and middle-income countries.",
+   "source": "Standing programme",
+   "deadline_date": ""
+  },
+  {
+   "title": "CUGH Global Health Conference",
+   "org": "Consortium of Universities for Global Health",
+   "type": "International conference",
+   "areas": [
+    "All areas",
+    "Equity & gender"
+   ],
+   "region": "Global",
+   "audience": [
+    "Researchers",
+    "Students & early career",
+    "Health workers"
+   ],
+   "url": "https://www.cugh.org/",
+   "deadline": "Annual (Mar–Apr); abstracts due about October",
+   "note": "Global health education and research; student poster competitions.",
    "source": "Standing programme",
    "deadline_date": ""
   }
@@ -636,7 +870,7 @@
   {
    "title": "2027 World Malaria Day Symposium",
    "org": "Johns Hopkins Bloomberg School of Public Health",
-   "type": "Conference / webinar",
+   "type": "International conference",
    "areas": [
     "Infectious diseases"
    ],
@@ -896,7 +1130,7 @@
   {
    "title": "Duke Global Mental Health Conference",
    "org": "UNC Gillings School of Global Public Health",
-   "type": "Conference / webinar",
+   "type": "International conference",
    "areas": [
     "Mental health"
    ],
@@ -950,7 +1184,7 @@
   {
    "title": "Sreeja Sumangala Devi: EACR 2027 Releases Abstract Submission Guidelines and Research Topics",
    "org": "Oncodaily",
-   "type": "Conference / webinar",
+   "type": "International conference",
    "areas": [
     "All areas"
    ],
@@ -967,7 +1201,7 @@
   {
    "title": "IAS 2027 Conference on HIV Science in Geneva, Switzerland: Global HIV Research Conference Announces July 2027 Dates",
    "org": "Global South Opportunities",
-   "type": "Conference / webinar",
+   "type": "International conference",
    "areas": [
     "Infectious diseases"
    ],
@@ -1037,7 +1271,7 @@
   {
    "title": "Call for abstracts for Health Humanities Consortium",
    "org": "The University of Utah",
-   "type": "Conference / webinar",
+   "type": "National conference (India)",
    "areas": [
     "All areas"
    ],
