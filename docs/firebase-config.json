@@ -1,7 +1,7 @@
 {
- "_note": "Public Firebase web settings (safe to publish; access is controlled by Firestore rules). Fill these from Firebase console > Project settings > Your apps > Web app.",
- "apiKey": "",
- "authDomain": "",
- "projectId": "",
- "appId": ""
+  "_note": "Public Firebase web settings (safe to publish; access is controlled by Firestore rules). Fill these from Firebase console > Project settings > Your apps > Web app.",
+  "apiKey": "AIzaSyCjgkTUjHbk9R9uKz6t8bd3Hemfz378rMg",
+  "authDomain": "epinava.firebaseapp.com",
+  "projectId": "epinava",
+  "appId": "1:650661408867:web:c738638c5b0fdb9fb80856"
 }
