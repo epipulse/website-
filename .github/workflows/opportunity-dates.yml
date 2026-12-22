@@ -1,0 +1,35 @@
+name: Apply funding call dates
+
+# Runs when closing dates are saved from the admin page (opportunities-admin.html),
+# so the public page updates within a minute without searching the news again.
+on:
+  push:
+    branches: [main]
+    paths: [data/opportunities_deadlines.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: opportunities-data
+  cancel-in-progress: false
+
+jobs:
+  apply-dates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Apply the saved dates
+        run: python scripts/fetch_opportunities.py --apply-only
+      - name: Commit
+        run: |
+          git config user.name "epipulse-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/opportunities.json docs/data/opportunities.json docs/data/opportunities_deadlines.json
+          git diff --cached --quiet || git commit -m "Apply funding call dates from the admin page"
+          git pull --rebase
+          git push

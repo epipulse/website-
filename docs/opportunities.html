@@ -280,6 +280,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="funding-calls-workshops" class="level1">
 <h1>Funding, Calls &amp; Workshops</h1>
 <p>Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, courses and conferences for public health, in one place. <strong>Standing programmes</strong> are funders and training providers we have checked by hand; <strong>latest calls</strong> are new announcements gathered automatically every morning (06:00 IST). Calls are removed automatically after their closing date; where a headline does not state the date, the card says so and you can filter by how recently the call was announced. Always confirm eligibility and deadlines on the official page before applying. Epinava is not affiliated with these organisations. See also <a href="./public_health_news.html">Public health news</a> and the <a href="./public_health_calendar.html">Health calendar</a>.</p>
+<script src="opp-share.js"></script>
 <div class="op-wrap">
   <div class="op-filters" role="search" aria-label="Filters">
     <input id="op-search" type="search" placeholder="Search (e.g. TB, ICMR, fellowship)…" aria-label="Search opportunities">
@@ -350,6 +351,7 @@ ul.task-list li input[type="checkbox"] {
   function derive(x) {
     x._days = x.deadline_date ? daysTo(x.deadline_date) : null;
     if (x._days !== null) x._limit = x._days <= 7 ? LIMITS[0] : x._days <= 30 ? LIMITS[1] : LIMITS[2];
+    else if (x.rolling) x._limit = LIMITS[4];
     else if (x.source === 'Latest call') x._limit = LIMITS[3];
     else x._limit = /any time|ongoing|self-paced|through the year/i.test(x.deadline || '') ? LIMITS[4] : LIMITS[5];
     if (x.source === 'Latest call' && x.date) {
@@ -359,6 +361,7 @@ ul.task-list li input[type="checkbox"] {
     return x;
   }
   function dueBadge(x) {
+    if (x.rolling) return '<span class="op-due">Open · no fixed closing date</span>';
     if (x._days === null) return x.source === 'Latest call' ? '<span class="op-due none">Closing date: see the announcement</span>' : '';
     const when = x._days === 0 ? 'closes today' : x._days === 1 ? 'closes tomorrow' : `closes in ${x._days} days`;
     return `<span class="op-due ${x._days <= 7 ? 'soon' : ''}">${esc(fmt(x.deadline_date))} · ${when}</span>`;
@@ -387,7 +390,8 @@ ul.task-list li input[type="checkbox"] {
     const byNew = (a, b) => (a.source === b.source ? (b.date || '').localeCompare(a.date || '') : a.source === 'Latest call' ? -1 : 1);
     const rows = all.filter(x => matches(x)).sort($('op-sort').value === 'close' ? (a, b) => bySoon(a, b) || byNew(a, b) : byNew);
     $('op-status').textContent = `${rows.length} of ${all.length} opportunities` + (updated ? ` · latest calls updated ${fmt(updated)}` : '');
-    $('op-list').innerHTML = rows.map(x => `
+    OppShare.wire(rows);
+    $('op-list').innerHTML = rows.map((x, i) => `
       <article class="op-card ${x.source === 'Standing programme' ? 'standing' : 'latest'}">
         <div class="op-tags"><span class="op-tag type">${esc(x.type)}</span><span class="op-tag region">${esc(x.region)}</span>${(x.areas || []).map(a => `<span class="op-tag">${esc(a)}</span>`).join('')}</div>
         ${dueBadge(x)}
@@ -395,6 +399,7 @@ ul.task-list li input[type="checkbox"] {
         <div class="op-org">${esc(x.org)}</div>
         ${x.note ? `<p class="op-note">${esc(x.note)}</p>` : ''}
         <div class="op-meta">${x.source === 'Latest call' ? 'Announced ' + esc(fmt(x.date)) : 'Deadline: ' + esc(x.deadline)} · For: ${esc((x.audience || []).join(', '))}</div>
+        <div>${OppShare.button(x, i)}</div>
       </article>`).join('') || '<p>No opportunities match these filters.</p>';
   }
   function redraw() { drawFilters(); drawList(); }

@@ -8,6 +8,7 @@ project:
   resources:
     - data/news.json
     - data/opportunities.json
+    - opp-share.js
     - data/calendar-2027.json
     - data/epinava-health-calendar-2027.ics
     - gjph/*.html

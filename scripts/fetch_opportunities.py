@@ -13,6 +13,7 @@ page. Every item says to confirm details on the official site.
 """
 
 import json
+import os
 import re
 import sys
 import time
@@ -149,24 +150,54 @@ def parse_deadline(title, announced=None):
 
 
 def manual_deadlines():
-    """[{"match": "text in the title or URL", "deadline": "2027-01-31"}] edited by the office."""
+    """Rows set on the admin page (opportunities-admin.html) and saved in data/opportunities_deadlines.json:
+    {"match": "words from the title", "deadline": "2027-01-31"}   closing date
+    {"match": "...", "status": "open"}                            rolling / no closing date
+    {"match": "...", "status": "hide"}                            not relevant: never show it
+    """
     try:
-        return json.loads(DEADLINES.read_text(encoding="utf-8"))
+        rows = json.loads(DEADLINES.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         return []
+    return [r for r in rows if isinstance(r, dict) and str(r.get("match", "")).strip()
+            and not str(r.get("match", "")).startswith("example:")]
 
 
 def apply_deadline(item, manual, today):
+    """Set the closing date; return False when the item should not be shown (closed or hidden)."""
+    item.pop("rolling", None)
     for row in manual:
-        m = str(row.get("match", "")).lower()
-        if m and (m in item["title"].lower() or m in item["url"].lower()):
-            item["deadline_date"] = row.get("deadline", "")
+        m = str(row.get("match", "")).lower().strip()
+        if m in item["title"].lower() or m in item["url"].lower():
+            if row.get("status") == "hide":
+                return False
+            if row.get("status") == "open":
+                item["deadline_date"], item["rolling"], item["deadline"] = "", True, "Open (no fixed closing date)"
+                return True
+            if row.get("deadline"):
+                item["deadline_date"] = row["deadline"]
             break
-    else:
-        item.setdefault("deadline_date", "")
+    item.setdefault("deadline_date", "")
     if item["deadline_date"]:
         item["deadline"] = "Closes " + datetime.fromisoformat(item["deadline_date"]).strftime("%d %b %Y").lstrip("0")
     return not item["deadline_date"] or item["deadline_date"] >= today  # False = expired
+
+
+def needs_date(item):
+    return item.get("source") == "Latest call" and not item.get("deadline_date") and not item.get("rolling")
+
+
+def write_notice(latest, previous_latest):
+    """Markdown list of calls that are new today and still need a closing date (used for the
+    daily GitHub notification). Written to the file named in OPP_NOTICE_FILE, if set."""
+    target = os.environ.get("OPP_NOTICE_FILE")
+    if not target:
+        return
+    before = {x.get("title") for x in previous_latest or []}
+    new = [x for x in latest if needs_date(x) and x["title"] not in before]
+    lines = [f"- [{x['title']}]({x['url']}) ({x['org']})" for x in new]
+    Path(target).write_text("\n".join(lines), encoding="utf-8")
+    print(f"{len(new)} new calls need a closing date")
 
 
 def classify(title, default_type, region_hint):
@@ -227,15 +258,20 @@ def collect():
     return items[:MAX_LATEST]
 
 
-def main():
+def main(apply_only=False):
     standing = json.loads(CURATED.read_text(encoding="utf-8"))
-    latest = collect()
     previous = {}
     if OUT_FILES[0].exists():
         try:
             previous = json.loads(OUT_FILES[0].read_text(encoding="utf-8"))
         except ValueError:
             previous = {}
+    # --apply-only: re-apply dates saved on the admin page without searching again
+    latest = [dict(x) for x in previous.get("latest", [])] if apply_only else collect()
+    if apply_only:
+        for x in latest:
+            x["deadline_date"] = parse_deadline(x["title"], datetime.fromisoformat(x["date"]) if x.get("date") else None)
+            x["deadline"] = "Not stated in the headline"
     if not latest and previous.get("latest"):
         latest = previous["latest"]  # keep yesterday's list if every search failed
         print("no new items; keeping the previous list")
@@ -245,13 +281,18 @@ def main():
     for x in standing:
         x.setdefault("deadline_date", "")
         apply_deadline(x, manual, today)
-    data = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+    if not apply_only:
+        write_notice(latest, previous.get("latest"))
+    data = {"updated": previous.get("updated", "") if apply_only else datetime.now(timezone.utc).isoformat(timespec="minutes"),
             "standing": standing, "latest": latest}
     for f in OUT_FILES:
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    # copy of the saved admin rows, read by the admin page
+    (ROOT / "docs" / "data" / "opportunities_deadlines.json").write_text(
+        json.dumps(manual_deadlines(), ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"standing {len(standing)}, latest {len(latest)}")
 
 
 if __name__ == "__main__":
-    main()
+    main(apply_only="--apply-only" in sys.argv)
