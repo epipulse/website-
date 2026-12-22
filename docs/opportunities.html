@@ -281,6 +281,8 @@ ul.task-list li input[type="checkbox"] {
 <h1>Funding, Calls &amp; Workshops</h1>
 <p>Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, courses and conferences for public health, in one place. <strong>Standing programmes</strong> are funders and training providers we have checked by hand; <strong>latest calls</strong> are new announcements gathered automatically every morning (06:00 IST). Calls are removed automatically after their closing date; where a headline does not state the date, the card says so and you can filter by how recently the call was announced. Always confirm eligibility and deadlines on the official page before applying. Epinava is not affiliated with these organisations. See also <a href="./public_health_news.html">Public health news</a> and the <a href="./public_health_calendar.html">Health calendar</a>.</p>
 <script src="opp-share.js"></script>
+<script src="site-decisions.js"></script>
+<script src="report.js"></script>
 <div class="op-wrap">
   <div class="op-filters" role="search" aria-label="Filters">
     <input id="op-search" type="search" placeholder="Search (e.g. TB, ICMR, fellowship)…" aria-label="Search opportunities">
@@ -323,6 +325,7 @@ ul.task-list li input[type="checkbox"] {
 .op-tags{display:flex;flex-wrap:wrap;gap:.3rem}
 .op-tag{font-size:.74rem;border-radius:999px;padding:.08rem .55rem;background:#e3efe9;color:#0e6b61;font-weight:600}
 .op-tag.type{background:#fde7d6;color:#9a3412}.op-tag.region{background:#e8eefc;color:#1e3a8a}
+.op-checked{font-size:.75rem;font-weight:700;color:#166534;align-self:flex-start}
 .op-meta{font-size:.8rem;color:#5f6f69;margin-top:auto}
 @media(max-width:900px){.op-wrap{grid-template-columns:1fr !important}.op-filters{position:static}}
 </style>
@@ -394,12 +397,12 @@ ul.task-list li input[type="checkbox"] {
     $('op-list').innerHTML = rows.map((x, i) => `
       <article class="op-card ${x.source === 'Standing programme' ? 'standing' : 'latest'}">
         <div class="op-tags"><span class="op-tag type">${esc(x.type)}</span><span class="op-tag region">${esc(x.region)}</span>${(x.areas || []).map(a => `<span class="op-tag">${esc(a)}</span>`).join('')}</div>
-        ${dueBadge(x)}
+        ${dueBadge(x)}${x.checked ? '<span class="op-checked">✓ Checked by Epinava</span>' : ''}
         <a class="t" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>
         <div class="op-org">${esc(x.org)}</div>
         ${x.note ? `<p class="op-note">${esc(x.note)}</p>` : ''}
         <div class="op-meta">${x.source === 'Latest call' ? 'Announced ' + esc(fmt(x.date)) : 'Deadline: ' + esc(x.deadline)} · For: ${esc((x.audience || []).join(', '))}</div>
-        <div>${OppShare.button(x, i)}</div>
+        <div style="display:flex;gap:.8rem;align-items:center">${OppShare.button(x, i)}${EpinavaReport.cardButton(x.title)}</div>
       </article>`).join('') || '<p>No opportunities match these filters.</p>';
   }
   function redraw() { drawFilters(); drawList(); }
@@ -408,7 +411,8 @@ ul.task-list li input[type="checkbox"] {
   $('op-sort').addEventListener('change', drawList);
   $('op-reset').addEventListener('click', () => { FACETS.forEach(f => chosen[f[0]].clear()); $('op-search').value = ''; redraw(); });
 
-  fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).then(d => {
+  fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).then(async d => {
+    d.latest = await EpinavaDecisions.applyOpportunities(d.latest || []);
     updated = d.updated;
     // expired calls are removed every morning; this also hides any that closed since then
     all = (d.latest || []).concat(d.standing || []).map(derive).filter(x => x._days === null || x._days >= 0);
@@ -433,6 +437,14 @@ ul.task-list li input[type="checkbox"] {
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script>
+(function () {  // "Report a mistake" button (report.js at the website root)
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  var s = document.createElement('script');
+  s.src = (m ? m.content : './') + 'report.js'; s.defer = true;
+  document.body.appendChild(s);
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

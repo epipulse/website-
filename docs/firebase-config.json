@@ -1,0 +1,7 @@
+{
+ "_note": "Public Firebase web settings (safe to publish; access is controlled by Firestore rules). Fill these from Firebase console > Project settings > Your apps > Web app.",
+ "apiKey": "",
+ "authDomain": "",
+ "projectId": "",
+ "appId": ""
+}

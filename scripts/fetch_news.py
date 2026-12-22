@@ -8,6 +8,7 @@ sent to the original source for the full story.
 
 import html
 import json
+import sys
 import re
 import urllib.request
 from datetime import datetime, timedelta, timezone
@@ -17,6 +18,39 @@ from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_FILES = [ROOT / "data" / "news.json", ROOT / "docs" / "data" / "news.json"]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import decisions  # noqa: E402  (admin choices from the swipe app, stored in Firebase)
+
+
+def apply_decisions(items, D):
+    """Drop headlines hidden in the admin app and put pinned ones first."""
+    out = []
+    for it in items:
+        it.pop("pinned", None)
+        d = D.get(decisions.key_id("news", it["title"])) or {}
+        if d.get("s") == "hidden":
+            continue
+        if d.get("s") == "pinned":
+            it["pinned"] = True
+        out.append(it)
+    pinned = [x for x in out if x.get("pinned")]
+    rest = sorted((x for x in out if not x.get("pinned")), key=lambda x: x["date"], reverse=True)
+    return pinned + rest
+
+
+def write(payload):
+    for out in OUT_FILES:
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def apply_only():
+    """Re-apply admin settings to today's list without fetching the feeds again."""
+    payload = json.loads(OUT_FILES[0].read_text(encoding="utf-8"))
+    payload["items"] = apply_decisions(payload.get("items", []), decisions.load())
+    payload["count"] = len(payload["items"])
+    write(payload)
+    print(f"Applied admin settings; {payload['count']} items")
 MAX_ITEMS = 160
 PER_FEED = 25  # keeps one busy feed from crowding out the rest
 UA = "Mozilla/5.0 (compatible; Epinava-news-aggregator/1.0)"
@@ -134,17 +168,16 @@ def main():
             taken += 1
 
     items.sort(key=lambda x: x["date"], reverse=True)
+    items = apply_decisions(items, decisions.load())
     payload = {
         "generated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
         "count": len(items[:MAX_ITEMS]),
         "errors": errors,
         "items": items[:MAX_ITEMS],
     }
-    for out in OUT_FILES:
-        out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    write(payload)
     print(f"Wrote {payload['count']} items; feed errors: {errors or 'none'}")
 
 
 if __name__ == "__main__":
-    main()
+    apply_only() if "--apply-only" in sys.argv else main()

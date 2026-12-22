@@ -1,0 +1,49 @@
+name: Admin notifications
+
+# Daily at 06:30 IST: page-wise count of cards waiting in the swipe app (admin.html).
+# Every hour: new "Report a mistake" messages from readers.
+# Posted as comments on GitHub issues, which GitHub e-mails to the repository owner
+# (and pushes to the GitHub mobile app, if installed).
+on:
+  schedule:
+    - cron: "0 1 * * *"     # 06:30 IST daily summary
+    - cron: "20 * * * *"    # hourly reader reports
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "daily or reports"
+        default: daily
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-auth requests
+      - name: Work out what to send
+        id: m
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then mode="${{ inputs.mode }}";
+          elif [ "${{ github.event.schedule }}" = "0 1 * * *" ]; then mode=daily; else mode=reports; fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+      - name: Prepare the message
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          NOTICE_FILE: ${{ runner.temp }}/notice.md
+        run: python scripts/admin_notify.py ${{ steps.m.outputs.mode }}
+      - name: Post it on GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f="${{ runner.temp }}/notice.md"
+          [ -s "$f" ] || { echo "nothing to send"; exit 0; }
+          if [ "${{ steps.m.outputs.mode }}" = "daily" ]; then title="Admin: cards waiting for review"; else title="Admin: reader reports"; fi
+          n=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
+          if [ -z "$n" ]; then gh issue create --title "$title" --body-file "$f"; else gh issue comment "$n" --body-file "$f"; fi

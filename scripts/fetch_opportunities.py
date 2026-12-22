@@ -25,10 +25,10 @@ from xml.etree import ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from fetch_news import clean, parse_date, text  # noqa: E402  (shared helpers)
+import decisions  # noqa: E402  (admin choices from the swipe app, stored in Firebase)
 
 ROOT = Path(__file__).resolve().parent.parent
 CURATED = ROOT / "data" / "opportunities_curated.json"
-DEADLINES = ROOT / "data" / "opportunities_deadlines.json"  # office-maintained closing dates
 OUT_FILES = [ROOT / "data" / "opportunities.json", ROOT / "docs" / "data" / "opportunities.json"]
 UA = "Mozilla/5.0 (compatible; Epinava-news-aggregator/1.0)"
 KEEP_DAYS = 60
@@ -149,55 +149,42 @@ def parse_deadline(title, announced=None):
     return ""
 
 
-def manual_deadlines():
-    """Rows set on the admin page (opportunities-admin.html) and saved in data/opportunities_deadlines.json:
-    {"match": "words from the title", "deadline": "2027-01-31"}   closing date
-    {"match": "...", "status": "open"}                            rolling / no closing date
-    {"match": "...", "status": "hide"}                            not relevant: never show it
-    """
-    try:
-        rows = json.loads(DEADLINES.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        return []
-    return [r for r in rows if isinstance(r, dict) and str(r.get("match", "")).strip()
-            and not str(r.get("match", "")).startswith("example:")]
-
-
-def apply_deadline(item, manual, today):
-    """Set the closing date; return False when the item should not be shown (closed or hidden)."""
+def apply_deadline(item, D, today):
+    """Apply the admin's choice (swipe app) and the closing date.
+    Return False when the item should not be shown (hidden, or closed)."""
     item.pop("rolling", None)
-    for row in manual:
-        m = str(row.get("match", "")).lower().strip()
-        if m in item["title"].lower() or m in item["url"].lower():
-            if row.get("status") == "hide":
-                return False
-            if row.get("status") == "open":
-                item["deadline_date"], item["rolling"], item["deadline"] = "", True, "Open (no fixed closing date)"
-                return True
-            if row.get("deadline"):
-                item["deadline_date"] = row["deadline"]
-            break
+    item.pop("checked", None)
+    d = D.get(decisions.key_id("opportunity", item["title"])) or {}
+    if d.get("s") == "hidden":
+        return False
+    if d:
+        item["checked"] = True
+    if d.get("r"):
+        item["deadline_date"], item["rolling"], item["deadline"] = "", True, "Open (no fixed closing date)"
+        return True
+    if d.get("d"):
+        item["deadline_date"] = d["d"]
     item.setdefault("deadline_date", "")
     if item["deadline_date"]:
         item["deadline"] = "Closes " + datetime.fromisoformat(item["deadline_date"]).strftime("%d %b %Y").lstrip("0")
     return not item["deadline_date"] or item["deadline_date"] >= today  # False = expired
 
 
-def needs_date(item):
-    return item.get("source") == "Latest call" and not item.get("deadline_date") and not item.get("rolling")
+def needs_review(item):
+    return item.get("source") == "Latest call" and not item.get("checked")
 
 
 def write_notice(latest, previous_latest):
-    """Markdown list of calls that are new today and still need a closing date (used for the
-    daily GitHub notification). Written to the file named in OPP_NOTICE_FILE, if set."""
+    """Markdown list of calls that are new today and not yet reviewed in the admin app (used for
+    the daily GitHub notification). Written to the file named in OPP_NOTICE_FILE, if set."""
     target = os.environ.get("OPP_NOTICE_FILE")
     if not target:
         return
     before = {x.get("title") for x in previous_latest or []}
-    new = [x for x in latest if needs_date(x) and x["title"] not in before]
+    new = [x for x in latest if needs_review(x) and x["title"] not in before]
     lines = [f"- [{x['title']}]({x['url']}) ({x['org']})" for x in new]
     Path(target).write_text("\n".join(lines), encoding="utf-8")
-    print(f"{len(new)} new calls need a closing date")
+    print(f"{len(new)} new calls to review")
 
 
 def classify(title, default_type, region_hint):
@@ -276,11 +263,11 @@ def main(apply_only=False):
         latest = previous["latest"]  # keep yesterday's list if every search failed
         print("no new items; keeping the previous list")
     today = datetime.now(timezone.utc).date().isoformat()
-    manual = manual_deadlines()
-    latest = [x for x in latest if apply_deadline(x, manual, today)]
+    D = decisions.load()
+    latest = [x for x in latest if apply_deadline(x, D, today)]
     for x in standing:
         x.setdefault("deadline_date", "")
-        apply_deadline(x, manual, today)
+        apply_deadline(x, {}, today)
     if not apply_only:
         write_notice(latest, previous.get("latest"))
     data = {"updated": previous.get("updated", "") if apply_only else datetime.now(timezone.utc).isoformat(timespec="minutes"),
@@ -288,9 +275,6 @@ def main(apply_only=False):
     for f in OUT_FILES:
         f.parent.mkdir(parents=True, exist_ok=True)
         f.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    # copy of the saved admin rows, read by the admin page
-    (ROOT / "docs" / "data" / "opportunities_deadlines.json").write_text(
-        json.dumps(manual_deadlines(), ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"standing {len(standing)}, latest {len(latest)}")
 
 

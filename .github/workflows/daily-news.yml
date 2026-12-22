@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  issues: write   # daily note about funding calls that need a closing date
 
 jobs:
   update-news:
@@ -25,27 +24,11 @@ jobs:
       - name: Fetch funding calls and workshops
         run: python scripts/fetch_opportunities.py
         continue-on-error: true
-        env:
-          OPP_NOTICE_FILE: ${{ runner.temp }}/opp_notice.md
 
       - name: Commit updated news
         run: |
           git config user.name "epipulse-news-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/news.json docs/data/news.json data/opportunities.json docs/data/opportunities.json docs/data/opportunities_deadlines.json
+          git add data/news.json docs/data/news.json data/opportunities.json docs/data/opportunities.json
           git diff --cached --quiet || git commit -m "Update public health news feed"
           git push
-
-      # GitHub emails the repository owner (and anyone watching) about this issue comment.
-      - name: Notify the admin about calls without a closing date
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          f="${{ runner.temp }}/opp_notice.md"
-          [ -s "$f" ] || { echo "nothing new needs a date"; exit 0; }
-          title="Funding calls needing a closing date"
-          admin="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/opportunities-admin.html"
-          body=$(printf "New calls found today without a closing date. Open the admin page to set each date, or mark it open or hidden:\n%s\n\n%s\n" "$admin" "$(cat "$f")")
-          n=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
-          if [ -z "$n" ]; then gh issue create --title "$title" --body "$body"; else gh issue comment "$n" --body "$body"; fi

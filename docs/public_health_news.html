@@ -303,6 +303,8 @@ ul.task-list li input[type="checkbox"] {
 .news-summary{font-size:.9rem;margin:0;color:#33413d}
 </style>
 
+<script src="site-decisions.js"></script>
+<script src="report.js"></script>
 <script>
 (function () {
   const listEl = document.getElementById('news-list');
@@ -322,6 +324,7 @@ ul.task-list li input[type="checkbox"] {
     const info = document.createElement('span');
     info.textContent = it.source + ' · ' + new Date(it.date).toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata'});
     meta.append(tag, info);
+    if (it.pinned) { const pin = document.createElement('span'); pin.className = 'news-tag'; pin.textContent = 'Pinned'; meta.prepend(pin); }
     const a = document.createElement('a');
     a.href = it.link; a.target = '_blank'; a.rel = 'noopener noreferrer';
     a.textContent = it.title;
@@ -332,6 +335,9 @@ ul.task-list li input[type="checkbox"] {
       p.textContent = it.summary;
       div.append(p);
     }
+    const rb = document.createElement('div');
+    rb.innerHTML = EpinavaReport.cardButton(it.title);
+    div.append(rb);
     return div;
   }
 
@@ -357,8 +363,8 @@ ul.task-list li input[type="checkbox"] {
 
   fetch('data/news.json', {cache: 'no-cache'})
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(data => {
-      items = data.items || [];
+    .then(async data => {
+      items = await EpinavaDecisions.applyNews(data.items || []);
       const when = new Date(data.generated).toLocaleString('en-IN', {dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Kolkata'});
       statusEl.textContent = items.length + ' headlines from the last 7 days · last updated ' + when + ' IST';
       buildFilters(); render();
@@ -388,6 +394,14 @@ ul.task-list li input[type="checkbox"] {
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script>
+(function () {  // "Report a mistake" button (report.js at the website root)
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  var s = document.createElement('script');
+  s.src = (m ? m.content : './') + 'report.js'; s.defer = true;
+  document.body.appendChild(s);
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

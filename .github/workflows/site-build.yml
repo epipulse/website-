@@ -1,0 +1,56 @@
+name: Build edited website pages
+
+# When a page is edited on GitHub (for example from the admin page's "Edit" links),
+# rebuild that page so the change goes live in a few minutes. Changes to the
+# site-wide settings (_quarto.yml, _variables.yml, styles) rebuild every page.
+# Not rebuilt here: ai_with_r.qmd (needs R).
+on:
+  push:
+    branches: [main]
+    paths: ["*.qmd", "community_medicine/**.qmd", "_quarto.yml", "_variables.yml", "*.scss", "*.css"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - name: Work out which pages to rebuild
+        id: pages
+        run: |
+          before="${{ github.event.before }}"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ -z "$before" ] || [ "$before" = "0000000000000000000000000000000000000000" ]; then
+            changed="_quarto.yml"
+          else
+            changed=$(git diff --name-only "$before" "${{ github.sha }}")
+          fi
+          if echo "$changed" | grep -qE '^(_quarto\.yml|_variables\.yml|[^/]+\.s?css)$'; then
+            pages=$(ls *.qmd community_medicine/*.qmd)
+          else
+            pages=$(echo "$changed" | grep -E '^([^/]+|community_medicine/[^/]+)\.qmd$' || true)
+          fi
+          pages=$(echo "$pages" | grep -vE '^ai_with_r\.qmd$' | while read f; do [ -f "$f" ] && echo "$f"; done | tr '\n' ' ')
+          echo "list=$pages" >> "$GITHUB_OUTPUT"
+          echo "Pages to rebuild: ${pages:-none}"
+      - name: Rebuild the pages
+        if: steps.pages.outputs.list != ''
+        run: for f in ${{ steps.pages.outputs.list }}; do echo "== $f"; quarto render "$f"; done
+      - name: Commit
+        if: steps.pages.outputs.list != ''
+        run: |
+          git config user.name "epipulse-site-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git diff --cached --quiet || git commit -m "Rebuild edited website pages"
+          git pull --rebase
+          git push

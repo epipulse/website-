@@ -442,6 +442,14 @@ ul.task-list li input[type="checkbox"] {
 
 
 
+<script>
+(function () {  // "Report a mistake" button (report.js at the website root)
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  var s = document.createElement('script');
+  s.src = (m ? m.content : './') + 'report.js'; s.defer = true;
+  document.body.appendChild(s);
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

@@ -430,6 +430,7 @@ ul.task-list li input[type="checkbox"] {
   </div>
 </section>
 
+<script src="site-decisions.js"></script>
 <script>
 (async () => {
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
@@ -442,7 +443,7 @@ ul.task-list li input[type="checkbox"] {
   } catch (e) { document.getElementById('ep-days').innerHTML = '<li><a href="public_health_calendar.html">Open the calendar</a></li>'; }
   try {
     const news = await fetch('data/news.json', {cache: 'no-cache'}).then(r => r.json());
-    const items = (news.items || news).slice(0, 5);
+    const items = (await EpinavaDecisions.applyNews(news.items || news)).slice(0, 5);
     document.getElementById('ep-news').innerHTML = items.map(n =>
       `<li><div class="d">${esc(n.source || '')}</div><a href="${esc(n.link || n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a></li>`).join('');
   } catch (e) { document.getElementById('ep-news').innerHTML = '<li><a href="public_health_news.html">Open the news page</a></li>'; }
@@ -452,6 +453,14 @@ ul.task-list li input[type="checkbox"] {
 
 
 
+<script>
+(function () {  // "Report a mistake" button (report.js at the website root)
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  var s = document.createElement('script');
+  s.src = (m ? m.content : './') + 'report.js'; s.defer = true;
+  document.body.appendChild(s);
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

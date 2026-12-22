@@ -90,6 +90,7 @@ format:
     theme:
       light: [cosmo, jeaph.scss]
     css: gjph.css
+    include-after-body: _report-include.html
     toc: false
     page-layout: full
     smooth-scroll: true

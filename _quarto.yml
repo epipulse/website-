@@ -9,6 +9,9 @@ project:
     - data/news.json
     - data/opportunities.json
     - opp-share.js
+    - site-decisions.js
+    - report.js
+    - firebase-config.json
     - data/calendar-2027.json
     - data/epinava-health-calendar-2027.ics
     - gjph/*.html
@@ -135,6 +138,7 @@ format:
       - publichealth.scss
       - epinava.scss
     toc: true
+    include-after-body: _report-include.html
     number-sections: false
     smooth-scroll: true
     link-external-newwindow: true
