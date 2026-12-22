@@ -21,38 +21,49 @@
   function load() {
     if (pending) return pending;
     pending = (async () => {
-      let items = {};
+      let items = {}, added = {};
       try {
         const c = sessionStorage.getItem('epinava-decisions');
-        if (c) { const j = JSON.parse(c); if (Date.now() - j.at < 5 * 60e3) items = j.items; else throw 0; }
+        if (c) { const j = JSON.parse(c); if (Date.now() - j.at < 5 * 60e3) { items = j.items; added = j.added || {}; } else throw 0; }
         else throw 0;
       } catch (_) {
         try {
           const cfg = await fetch(base + 'firebase-config.json', {cache: 'no-cache'}).then(r => r.json());
           if (cfg.projectId && cfg.apiKey) {
-            const r = await fetch(`https://firestore.googleapis.com/v1/projects/${cfg.projectId}/databases/(default)/documents/public/decisions?key=${cfg.apiKey}`);
-            if (r.ok) { const d = await r.json(); items = val((d.fields || {}).items || {mapValue: {}}) || {}; }
+            const get = name => fetch(`https://firestore.googleapis.com/v1/projects/${cfg.projectId}/databases/(default)/documents/public/${name}?key=${cfg.apiKey}`)
+              .then(r => r.ok ? r.json() : {}).then(d => val((d.fields || {}).items || {mapValue: {}}) || {}).catch(() => ({}));
+            [items, added] = await Promise.all([get('decisions'), get('added')]);
           }
-          sessionStorage.setItem('epinava-decisions', JSON.stringify({at: Date.now(), items}));
+          sessionStorage.setItem('epinava-decisions', JSON.stringify({at: Date.now(), items, added}));
         } catch (_) { /* offline or not set up: show everything */ }
       }
-      return {items, keyId, get: (kind, title) => items[keyId(kind, title)]};
+      const manual = kind => Object.entries(added).filter(([, x]) => x && x.k === kind && x.title).map(([id, x]) => Object.assign({_id: id}, x));
+      return {items, added, manual, keyId, get: (kind, title) => items[keyId(kind, title)]};
     })();
     return pending;
   }
   // News: drop hidden headlines, put pinned ones first.
   async function applyNews(items) {
     const D = await load();
+    const have = new Set(items.map(it => keyId('news', it.title)));
+    D.manual('news').filter(x => !have.has(x._id) && Date.now() - new Date(x.date) < 14 * 864e5).forEach(x =>
+      items.push({title: x.title, link: x.url, source: x.org, date: x.date, category: x.category || 'India', summary: x.summary || ''}));
+    items.sort((a, b) => String(b.date).localeCompare(String(a.date)));
     const out = [];
-    items.forEach(it => { const d = D.get('news', it.title); if (d && d.s === 'hidden') return; if (d && d.s === 'pinned') it.pinned = true; if (d && d.bn && d.s !== 'hidden') it.added_by = d.bn; out.push(it); });
+    items.forEach(it => { const d = D.get('news', it.title); if (d && d.s === 'hidden') return; if (d && d.s === 'pinned') it.pinned = true; if (d && d.bn && (d.s === 'approved' || d.s === 'pinned')) it.added_by = d.bn; out.push(it); });
     return out.filter(x => x.pinned).concat(out.filter(x => !x.pinned));
   }
   // Funding calls: drop hidden ones; add closing dates and the "checked" mark from the admin.
   async function applyOpportunities(items) {
     const D = await load();
+    const have = new Set(items.map(x => keyId('opportunity', x.title)));
+    D.manual('opportunity').filter(x => !have.has(x._id)).forEach(x => items.unshift({title: x.title, org: x.org, type: x.type, areas: x.areas || ['All areas'],
+      region: x.region || 'India', audience: x.audience || ['Researchers'], url: x.url, date: x.date, note: x.summary || '',
+      deadline: 'Not stated', deadline_date: '', source: 'Latest call'}));
     return items.filter(x => {
       const d = D.get('opportunity', x.title); if (!d) return true;
       if (d.s === 'hidden') return false;
+      if (d.s === 'unsure') return true;          // waiting for the admin: shown as found
       x.checked = true;
       if (d.bn) x.added_by = d.bn;
       if (d.r) { x.rolling = true; x.deadline_date = ''; x.deadline = 'Open (no fixed closing date)'; }

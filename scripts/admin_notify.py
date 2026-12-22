@@ -87,7 +87,9 @@ def pending_counts():
     news = json.loads((ROOT / "data" / "news.json").read_text(encoding="utf-8")).get("items", [])
     opp = json.loads((ROOT / "data" / "opportunities.json").read_text(encoding="utf-8")).get("latest", [])
     todo = lambda kind, xs: [x for x in xs if decisions.key_id(kind, x["title"]) not in D]
+    unsure = sum(1 for d in D.values() if isinstance(d, dict) and d.get("s") == "unsure")
     return {
+        "Not sure (volunteers asked you to decide)": unsure,
         "News": len(todo("news", news)),
         "Funding calls": len(todo("opportunity", [x for x in opp if not EVENT_RX.search(x.get("type", ""))])),
         "Conferences & workshops": len(todo("opportunity", [x for x in opp if EVENT_RX.search(x.get("type", ""))])),

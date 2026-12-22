@@ -42,6 +42,15 @@ def _value(v):
 
 def load():
     """Return {id: decision}. Empty if Firebase is not set up or cannot be reached."""
+    return _load_doc("decisions")
+
+
+def load_added():
+    """Items added by hand in the admin app: {id: {k, title, url, org, type, ...}}."""
+    return _load_doc("added")
+
+
+def _load_doc(name):
     try:
         cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -49,12 +58,12 @@ def load():
     if not cfg.get("projectId") or not cfg.get("apiKey"):
         return {}
     url = (f"https://firestore.googleapis.com/v1/projects/{cfg['projectId']}"
-           f"/databases/(default)/documents/public/decisions?key={cfg['apiKey']}")
+           f"/databases/(default)/documents/public/{name}?key={cfg['apiKey']}")
     try:
         with urllib.request.urlopen(urllib.request.Request(url), timeout=30) as r:
             doc = json.loads(r.read())
     except Exception as e:  # not created yet (404) or offline: carry on without decisions
-        print(f"admin decisions not loaded: {e}")
+        print(f"admin {name} not loaded: {e}")
         return {}
     items = doc.get("fields", {}).get("items", {})
     return _value(items) or {}

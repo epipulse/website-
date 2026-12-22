@@ -23,7 +23,9 @@ include-in-header:
       <button type="button" data-deck="calls">Funding calls <b id="c-calls"></b></button>
       <button type="button" data-deck="events">Conferences &amp; workshops <b id="c-events"></b></button>
       <button type="button" data-deck="reports">Reader reports <b id="c-reports"></b></button>
+      <button type="button" data-deck="unsure" hidden>Not sure <b id="c-unsure"></b></button>
       <button type="button" data-deck="history">Reviewed</button>
+      <button type="button" data-deck="add">＋ Add new</button>
       <button type="button" data-deck="me">Me</button>
       <button type="button" data-deck="team" hidden>Team <b id="c-team"></b></button>
       <button type="button" data-deck="status">Status</button>
@@ -34,16 +36,40 @@ include-in-header:
       <div class="adm-actions" id="acts">
         <button type="button" class="act no" data-act="hidden" title="Hide (← key)" aria-label="Hide">✕</button>
         <button type="button" class="act undo" data-act="undo" title="Undo last (Z key)" aria-label="Undo">↺</button>
-        <button type="button" class="act pin" data-act="pinned" title="Pin to top (↑ key)" aria-label="Pin">★</button>
+        <button type="button" class="act unsure" data-act="unsure" title="Not sure: ask the admin (↑ key)" aria-label="Not sure">?</button>
+        <button type="button" class="act pin" data-act="pinned" title="Pin to the top (P key)" aria-label="Pin">★</button>
         <button type="button" class="act yes" data-act="approved" title="Keep (→ key)" aria-label="Keep">✓</button>
       </div>
-      <p class="adm-hint" id="hint-items">Swipe <b>right</b> to keep (for a funding call you will be asked for the closing date if it is missing), <b>left</b> to hide<span id="pin-hint">, <b>up</b> to pin to the top</span>. Kept items stay on the website; hidden ones disappear within a few minutes. Keys: ← → ↑, Z to undo.</p>
+      <p class="adm-hint" id="hint-items">Swipe <b>right</b> to keep (for a funding call or event you will be asked for missing dates), <b>left</b> to hide, <b>up</b> if you are <b>not sure</b> (the admin decides)<span id="pin-hint">; ★ pins a headline to the top</span>. To scroll the page, touch outside the card. Keys: ← → ↑, P to pin, Z to undo.</p>
+      <p class="adm-hint" id="hint-unsure" hidden>Cards volunteers were not sure about. Swipe <b>right</b> to keep, <b>left</b> to hide.</p>
       <p class="adm-hint" id="hint-reports" hidden>Open the page, correct it if the reader is right, then swipe <b>right</b> for <b>fixed</b>; swipe <b>left</b> to <b>dismiss</b>. To hide a wrong news item or call, find its card under Reviewed or in its deck.</p>
     </section>
 
     <section id="history" hidden>
       <input id="h-search" type="search" placeholder="Search reviewed items…" class="adm-search">
       <div id="h-list"></div>
+    </section>
+
+    <section id="add" hidden>
+      <h2>Add something the robot missed</h2>
+      <p class="adm-small">It appears on the website within a few minutes, with <em>Added by</em> and your name. Please copy facts from the official announcement and link to it.</p>
+      <form id="add-form" class="adm-form">
+        <label>What is it?
+          <select id="a-kind" required></select></label>
+        <label>Title <input id="a-title" maxlength="200" required placeholder="As written in the announcement"></label>
+        <label>Link to the official page or article <input id="a-url" type="url" required placeholder="https://…"></label>
+        <label>Organisation / source <input id="a-org" maxlength="100" required placeholder="e.g. ICMR, WHO, The Hindu"></label>
+        <label id="a-sum-l">Short summary (optional) <textarea id="a-sum" maxlength="300" rows="2"></textarea></label>
+        <div id="a-opp">
+          <label>Region <select id="a-region"><option>India</option><option>Global</option></select></label>
+          <fieldset class="a-areas"><legend>Area(s)</legend><div id="a-areas"></div></fieldset>
+          <fieldset class="a-areas"><legend>For</legend><div id="a-aud"></div></fieldset>
+          <div id="a-dates" class="a-dates"></div>
+        </div>
+        <button type="submit" class="adm-btn">Add to the website</button> <span id="a-msg" class="adm-small"></span>
+      </form>
+      <h2>Added by the team <small id="a-count"></small></h2>
+      <div id="a-list"></div>
     </section>
 
     <section id="me" hidden>
@@ -91,7 +117,9 @@ include-in-header:
 .adm-tabs button.active{background:#113f47;color:#fff;border-color:#113f47}
 .adm-tabs b{background:#9f1239;color:#fff;border-radius:999px;padding:0 .45rem;font-size:.75rem;margin-left:.2rem}
 .adm-tabs b:empty{display:none}
-.stack{position:relative;height:460px;margin:1rem auto;max-width:520px;touch-action:pan-y}
+.stack{position:relative;height:460px;margin:1rem auto;max-width:520px}
+.card{touch-action:none}   /* the card takes every swipe; the page scrolls when touched outside the card */
+.adm{overflow-x:clip}
 .card{position:absolute;inset:0;overflow-y:auto;background:#fff;border:1px solid #dde6e2;border-radius:20px;box-shadow:0 8px 28px rgba(17,63,71,.12);padding:1.3rem 1.4rem;display:flex;flex-direction:column;gap:.6rem;user-select:none;transition:transform .25s ease, opacity .25s ease}
 .card.dragging{transition:none}
 .card:nth-child(1){z-index:3}
@@ -104,7 +132,10 @@ include-in-header:
 .card .tag.t{background:#fde7d6;color:#9a3412}.card .tag.r{background:#e8eefc;color:#1e3a8a}
 .card h3{margin:0;font-size:1.2rem;line-height:1.35;color:#113f47}
 .card .meta{font-size:.85rem;color:#5f6f69}
-.card .sum{font-size:.92rem;color:#33413d;margin:0;overflow:auto}
+.card .sum{font-size:.92rem;color:#33413d;margin:0;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.act.unsure{color:#2563eb;border-color:#bfdbfe}
+.card .stamp.unsure{left:50%;top:40%;transform:translateX(-50%);color:#2563eb}
+.card .from{font-size:.82rem;color:#1e40af;background:#dbeafe;border-radius:6px;padding:.15rem .5rem;align-self:flex-start}
 .card .open{font-weight:600}
 .card .date{margin-top:auto;border-top:1px dashed #d6e4de;padding-top:.7rem;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;font-size:.9rem}
 .card .date.ask{background:#fff7ed;border:2px solid #f59e0b;border-radius:12px;padding:.7rem}
@@ -121,17 +152,26 @@ include-in-header:
 .act.no{color:#dc2626;border-color:#fecaca}.act.yes{color:#16a34a;border-color:#bbf7d0}
 .act.pin{color:#d97706;border-color:#fde68a}.act.undo{width:46px;height:46px;font-size:1.2rem;align-self:center;color:#475569;border-color:#e2e8f0}
 .act:active{transform:scale(.92)}
+@media(hover:hover){.touch-only{display:none}}
 .adm-hint,.adm-small{text-align:center;color:#5f6f69;font-size:.85rem}
 .adm-small{text-align:left}
 .adm-search{width:100%;padding:.5rem .9rem;border:1px solid #b7c4bf;border-radius:999px;font:inherit;margin-bottom:.6rem}
 .hrow{display:flex;gap:.7rem;align-items:flex-start;padding:.55rem .2rem;border-bottom:1px solid #eef2f0}
 .hrow .main{flex:1}.hrow small{color:#5f6f69}
 .flag{font-size:.72rem;font-weight:700;border-radius:6px;padding:.05rem .45rem;margin-right:.35rem}
+.flag.unsure{background:#dbeafe;color:#1e40af}
 .flag.approved{background:#dcfce7;color:#166534}.flag.hidden{background:#fde2e2;color:#9f1239}.flag.pinned{background:#fef3c7;color:#92400e}
 .hrow button{border:1px solid #b7c4bf;background:#fff;border-radius:999px;padding:.2rem .7rem;font-size:.8rem}
 #runs table{width:100%;border-collapse:collapse;font-size:.9rem}
 #runs td,#runs th{text-align:left;padding:.4rem .5rem;border-bottom:1px solid #eef2f0}
 .dot{display:inline-block;width:.6rem;height:.6rem;border-radius:50%;margin-right:.4rem;background:#16a34a}.dot.bad{background:#dc2626}.dot.run{background:#f59e0b}
+.adm-form select,.adm-form textarea{padding:.45rem .7rem;border:1px solid #b7c4bf;border-radius:8px;font:inherit}
+.a-areas{border:1px solid #dde6e2;border-radius:8px;padding:.4rem .7rem;margin:0}
+.a-areas legend{font-size:.85rem;font-weight:600;padding:0 .3rem}
+.a-areas div{display:flex;flex-wrap:wrap;gap:.2rem .9rem}
+.a-areas label{flex-direction:row !important;align-items:center;font-weight:400 !important;font-size:.86rem !important}
+.a-dates{display:flex;flex-wrap:wrap;gap:.6rem}
+.a-dates input[type=date]{padding:.35rem .5rem;border:1px solid #b7c4bf;border-radius:8px;font:inherit}
 .adm-form{display:flex;flex-direction:column;gap:.6rem;max-width:460px}
 .adm-form label{display:flex;flex-direction:column;gap:.25rem;font-size:.9rem;font-weight:600}
 .adm-form label.row{flex-direction:row;align-items:center;font-weight:400}
@@ -141,12 +181,14 @@ include-in-header:
 .tm select{padding:.3rem .5rem;border-radius:8px;border:1px solid #b7c4bf;font:inherit}
 .tm .decks{display:flex;flex-wrap:wrap;gap:.2rem .8rem;font-size:.88rem}
 .tm.pending{border-color:#f59e0b;background:#fffbeb}
+.card .date{display:grid;grid-template-columns:1fr 1fr;gap:.5rem .7rem}
+.card .date .ask-msg,.card .date .keepnow,.card .date label.row{grid-column:1 / -1}
 .card .date label{display:flex;flex-direction:column;gap:.15rem;font-size:.82rem;font-weight:600}
 .card .date label.row{flex-direction:row;align-items:center;font-weight:400}
 .adm-links{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:.5rem}
 .adm-links li{border:1px solid #dde6e2;border-radius:10px;padding:.5rem .8rem}
 .adm-links small{display:block;color:#5f6f69}
-@media(max-width:600px){.stack{height:430px}.card h3{font-size:1.08rem}}
+@media(max-width:600px){.stack{height:520px}.card h3{font-size:1.08rem}}
 </style>
 
 <script type="module">
@@ -174,7 +216,8 @@ const auth = getAuth(app), db = getFirestore(app);
 const ref = doc(db, 'public', 'decisions');
 
 // ---------- data ----------
-let me = null, owner = false, allowed = [], people = [];
+let me = null, owner = false, allowed = [], people = [], added = {};
+const addedRef = doc(db, 'public', 'added');
 let decisions = {}, news = [], opps = [], reports = [], deck = 'news', unsub = null, unsubR = null, lastAction = null;
 const done = {};   // reports handled in this session (instant feedback)
 const [newsData, oppData] = await Promise.all([
@@ -185,8 +228,10 @@ news = (newsData.items || []).map(x => ({kind: 'news', id: keyId('news', x.title
 opps = (oppData.latest || []).map(x => ({kind: 'opportunity', id: keyId('opportunity', x.title), title: x.title, url: x.url, org: x.org, date: x.date, label: x.type, region: x.region, areas: x.areas, deadline: x.deadline_date || '', rolling: !!x.rolling, es: x.event_start || '', ee: x.event_end || '', ab: x.abstract_date || '', event: EVENT_RX.test(x.type), conf: /conference|symposium|congress|summit/i.test(x.type + ' ' + x.title)}));
 
 const wantDeck = location.hash.slice(1);
-const pool = () => deck === 'news' ? news : deck === 'calls' ? opps.filter(x => !x.event) : deck === 'reports' ? reports : opps.filter(x => x.event);
-const pending = list => list.filter(x => x.kind === 'report' ? !done[x.id] : !decisions[x.id]);
+const isUnsure = x => (decisions[x.id] || {}).s === 'unsure';
+const pool = () => deck === 'news' ? news : deck === 'calls' ? opps.filter(x => !x.event) : deck === 'reports' ? reports
+  : deck === 'unsure' ? news.concat(opps).filter(isUnsure) : opps.filter(x => x.event);
+const pending = list => list.filter(x => x.kind === 'report' ? !done[x.id] : deck === 'unsure' && list !== news && list !== opps ? isUnsure(x) : !decisions[x.id]);
 const SITE = location.pathname.replace(/admin\.html$/, '');
 
 // ---------- sign-in ----------
@@ -210,7 +255,7 @@ onAuthStateChanged(auth, async user => {
     me = (await getDoc(myRef)).data(); me.uid = user.uid;
   } catch (e) { msg('Could not open your profile: ' + esc(e.code || e.message), true); return; }
   owner = await getDocs(query(collection(db, 'people'), limit(1))).then(() => true, () => false);   // only the owner may list the team
-  allowed = owner ? ['news', 'calls', 'events', 'reports'] : me.role === 'volunteer' ? (me.decks || []) : [];
+  allowed = owner ? ['news', 'calls', 'events', 'reports', 'unsure'] : me.role === 'volunteer' ? (me.decks || []) : [];
   fillMe();
   if (!owner && me.role !== 'volunteer') {
     msg(me.role === 'removed'
@@ -229,14 +274,17 @@ onAuthStateChanged(auth, async user => {
       .sort((a, b) => (b.date || 0) - (a.date || 0));
     if (!document.querySelector('.card[style*="opacity: 0"]')) draw();
   }, () => {});
-  if (owner) { loadTeam(); setDoc(ref, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); }   // creates the decisions document on first use
+  if (owner) { loadTeam(); setDoc(ref, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); setDoc(addedRef, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); }   // creates the shared documents on first use
+  onSnapshot(addedRef, snap => { added = (snap.data() || {}).items || {}; if (deck === 'add') drawAddList(); }, () => {});
+  fillAddKinds();
   unsub = onSnapshot(ref, snap => { decisions = (snap.data() || {}).items || {}; if (owner) prune(); if (!document.querySelector('.card[style*="opacity: 0"]')) draw(); });
 });
 
 function showTabs() {
   document.querySelectorAll('.adm-tabs [data-deck]').forEach(b => {
     const d = b.dataset.deck;
-    b.hidden = d === 'team' ? !owner : ['news', 'calls', 'events', 'reports'].includes(d) ? !allowed.includes(d)
+    b.hidden = d === 'team' ? !owner : ['news', 'calls', 'events', 'reports', 'unsure'].includes(d) ? !allowed.includes(d)
+      : d === 'add' ? !['news', 'calls', 'events'].some(k => allowed.includes(k))
       : d === 'history' ? !allowed.length : d === 'status' ? !(owner || (me && me.role === 'volunteer')) : false;
   });
 }
@@ -251,13 +299,82 @@ $('me-form').addEventListener('submit', async e => {
   try { await updateDoc(doc(db, 'people', me.uid), upd); Object.assign(me, upd); $('me-saved').textContent = 'Saved ✓'; }
   catch (err) { $('me-saved').textContent = 'Could not save: ' + (err.code || err.message); }
 });
+// ---------- add new (manually) ----------
+const KINDS = [
+  ['news', 'News', 'news', ''],
+  ['call', 'Funding call / grant', 'calls', 'Funding / call for proposals'],
+  ['fellowship', 'Fellowship / scholarship', 'calls', 'Fellowship / scholarship'],
+  ['csr', 'CSR / NGO grant', 'calls', 'CSR / NGO grant'],
+  ['workshop', 'Workshop / training / course', 'events', 'Workshop / training / course'],
+  ['webinar', 'Webinar / online event', 'events', 'Webinar / online event'],
+  ['natconf', 'National conference (India)', 'events', 'National conference (India)'],
+  ['intconf', 'International conference', 'events', 'International conference'],
+];
+const AREAS = ['Research methods & epidemiology', 'Infectious diseases', 'NCDs', 'Maternal & child health', 'Nutrition', 'Environmental & occupational health',
+  'Health systems & policy', 'Digital health & AI', 'Mental health', 'One Health & AMR', 'Equity & gender', 'All areas'];
+const AUD = ['Researchers', 'Students & early career', 'Health workers', 'NGOs'];
+const NEWS_CATS = ['India', 'Global', 'Research', 'Policy & programmes', 'Outbreaks'];
+function fillAddKinds() {
+  $('a-kind').innerHTML = KINDS.filter(k => allowed.includes(k[2])).map(k => `<option value="${k[0]}">${esc(k[1])}</option>`).join('');
+  $('a-areas').innerHTML = AREAS.map(a => `<label><input type="checkbox" value="${esc(a)}"> ${esc(a)}</label>`).join('');
+  $('a-aud').innerHTML = AUD.map(a => `<label><input type="checkbox" value="${esc(a)}" ${a === 'Researchers' ? 'checked' : ''}> ${esc(a)}</label>`).join('');
+  addKindChanged();
+}
+function addKindChanged() {
+  const k = $('a-kind').value, isNews = k === 'news';
+  $('a-opp').hidden = isNews;
+  const conf = /conf/.test(k), ev = ['workshop', 'webinar', 'natconf', 'intconf'].includes(k);
+  const f = (n, l, req) => `<label>${l}${req ? ' *' : ''} <input type="date" data-a="${n}" ${req ? 'required' : ''}></label>`;
+  $('a-dates').innerHTML = isNews ? '' : conf ? f('es', 'Conference starts', 1) + f('ee', 'ends') + f('ab', 'Abstracts due') + f('d', 'Registration closes')
+    : ev ? f('es', 'Starts', 1) + f('ee', 'Ends') + f('d', 'Registration closes')
+    : f('d', 'Closing date') + '<label class="row"><input type="checkbox" data-a="r"> Open, no fixed date</label>';
+  if (k === 'natconf') $('a-region').value = 'India';
+}
+$('a-kind').addEventListener('change', addKindChanged);
+$('add-form').addEventListener('submit', async e => {
+  e.preventDefault();
+  const k = $('a-kind').value, meta = KINDS.find(x => x[0] === k), isNews = k === 'news';
+  const title = $('a-title').value.trim(), url = $('a-url').value.trim();
+  if (!/^https?:\/\//.test(url)) { $('a-msg').textContent = 'Please give a full link starting with https://'; return; }
+  const kind = isNews ? 'news' : 'opportunity', id = keyId(kind, title);
+  const dateVals = {}; $('a-dates').querySelectorAll('[data-a]').forEach(f => { if (f.type === 'checkbox') { if (f.checked) dateVals[f.dataset.a] = true; } else if (f.value) dateVals[f.dataset.a] = f.value; });
+  if (!isNews && !['workshop', 'webinar', 'natconf', 'intconf'].includes(k) && !dateVals.d && !dateVals.r && !confirm('No closing date given. Add it anyway?')) return;
+  const item = {k: kind, title: title.slice(0, 200), url: url.slice(0, 500), org: $('a-org').value.trim().slice(0, 100),
+    summary: $('a-sum').value.trim().slice(0, 300), date: new Date().toISOString(), by: me.uid, bn: credit(), at: serverTimestamp()};
+  if (isNews) item.category = 'India';
+  else Object.assign(item, {type: meta[3], region: $('a-region').value,
+    areas: [...$('a-areas').querySelectorAll(':checked')].map(c => c.value).slice(0, 4),
+    audience: [...$('a-aud').querySelectorAll(':checked')].map(c => c.value)});
+  if (!isNews && !item.areas.length) item.areas = ['All areas'];
+  // the matching decision gives it the dates and the "Added by" credit (also if the robot finds it later)
+  const d = Object.assign({k: kind, s: 'approved', t: title.slice(0, 140), at: serverTimestamp(), by: me.uid, bn: credit()}, dateVals);
+  try {
+    await updateDoc(addedRef, {['items.' + id]: item});
+    await updateDoc(ref, {['items.' + id]: d});
+    $('a-msg').textContent = 'Added ✓ It will show on the website within a few minutes.';
+    $('add-form').reset(); addKindChanged();
+  } catch (err) { $('a-msg').textContent = 'Could not add: ' + (err.code || err.message); }
+});
+function drawAddList() {
+  const rows = Object.entries(added).filter(([, x]) => x && x.title).sort((a, b) => String(b[1].date).localeCompare(String(a[1].date)));
+  $('a-count').textContent = rows.length ? `(${rows.length})` : '';
+  $('a-list').innerHTML = rows.map(([id, x]) => `<div class="hrow"><div class="main"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>
+    <br><small>${esc(x.type || 'News')} · ${esc(x.org)} · added by ${esc(x.bn)} on ${esc(day(x.date))}${esc(datesText(decisions[id] || {}))}</small></div>
+    ${owner || x.by === me.uid ? `<button type="button" data-rm="${esc(id)}">Remove</button>` : ''}</div>`).join('') || '<p class="adm-small">Nothing added by hand yet.</p>';
+}
+$('a-list').addEventListener('click', async e => {
+  const id = e.target.dataset && e.target.dataset.rm; if (!id || !confirm('Remove this from the website?')) return;
+  try { await updateDoc(addedRef, {['items.' + id]: deleteField()}); await updateDoc(ref, {['items.' + id]: deleteField()}); }
+  catch (err) { msg('Could not remove: ' + esc(err.code || err.message), true); }
+});
+
 const credit = () => (me && me.showName !== false && me.publicName) ? me.publicName : 'Epinava volunteer';
 function drawMe() {
   const mine = Object.values(decisions).filter(d => me && d.by === me.uid);
-  const kept = mine.filter(d => d.s !== 'hidden').length;
+  const kept = mine.filter(d => ['approved', 'pinned'].includes(d.s)).length;
   $('me-count').textContent = mine.length ? `(${mine.length} reviewed, ${kept} added to the website)` : '';
   $('me-list').innerHTML = mine.sort((a, b) => (b.at && b.at.toMillis ? b.at.toMillis() : 0) - (a.at && a.at.toMillis ? a.at.toMillis() : 0))
-    .map(d => `<div class="hrow"><div class="main"><span class="flag ${esc(d.s)}">${esc({approved: 'Added', hidden: 'Hidden', pinned: 'Pinned'}[d.s] || d.s)}</span>${esc(d.t)}<br><small>${d.k === 'news' ? 'News' : 'Opportunity'}${datesText(d)}</small></div></div>`).join('')
+    .map(d => `<div class="hrow"><div class="main"><span class="flag ${esc(d.s)}">${esc({approved: 'Added', hidden: 'Hidden', pinned: 'Pinned', unsure: 'Not sure'}[d.s] || d.s)}</span>${esc(d.t)}<br><small>${d.k === 'news' ? 'News' : 'Opportunity'}${datesText(d)}</small></div></div>`).join('')
     || '<p class="adm-small">Nothing yet. Swipe some cards and they will appear here and on the Volunteer page.</p>';
 }
 
@@ -306,7 +423,7 @@ async function decideReport(item, status) {
 async function decide(item, status, redraw = true) {
   if (item.kind === 'report') return decideReport(item, status === 'approved' ? 'fixed' : 'dismissed');
   const d = {k: item.kind, s: status, t: item.title.slice(0, 140), at: serverTimestamp(), by: me.uid, bn: credit()};
-  if (item.kind === 'opportunity' && status !== 'hidden') {
+  if (item.kind === 'opportunity' && !['hidden', 'unsure'].includes(status)) {
     const card = document.querySelector(`.card[data-id="${item.id}"]`);
     if (card) card.querySelectorAll('[data-f]').forEach(f => {
       if (f.type === 'checkbox') { if (f.checked) d[f.dataset.f] = true; } else if (f.value) d[f.dataset.f] = f.value;
@@ -331,7 +448,8 @@ function counts() {
   $('c-calls').textContent = pending(opps.filter(x => !x.event)).length || '';
   $('c-events').textContent = pending(opps.filter(x => x.event)).length || '';
   $('c-reports').textContent = pending(reports).length || '';
-  const n = pending(news).length + pending(opps).length + pending(reports).length;
+  const unsureN = news.concat(opps).filter(isUnsure).length; $('c-unsure').textContent = unsureN || '';
+  const n = pending(news).length + pending(opps).length + pending(reports).length + (owner ? unsureN : 0);
   document.title = (n ? `(${n}) ` : '') + 'Epinava admin';
 }
 function reportHtml(x) {
@@ -362,7 +480,8 @@ function cardHtml(x) {
   if (x.kind === 'report') return reportHtml(x);
   const isOpp = x.kind === 'opportunity';
   return `<article class="card" data-id="${x.id}">
-    <span class="stamp keep">KEEP</span><span class="stamp hide">HIDE</span><span class="stamp pin">PIN</span>
+    <span class="stamp keep">KEEP</span><span class="stamp hide">HIDE</span><span class="stamp unsure">NOT SURE</span><span class="stamp pin">PIN</span>
+    ${isUnsure(x) ? `<span class="from">Not sure: ${esc(decisions[x.id].bn || 'a volunteer')} asked you to decide</span>` : ''}
     <div class="tags"><span class="tag t">${esc(x.label || '')}</span>${x.region ? `<span class="tag r">${esc(x.region)}</span>` : ''}${(x.areas || []).map(a => `<span class="tag">${esc(a)}</span>`).join('')}</div>
     <h3>${esc(x.title)}</h3>
     <div class="meta">${esc(x.org || '')} · ${esc(day(x.date))}</div>
@@ -374,15 +493,18 @@ function cardHtml(x) {
 function draw() {
   counts();
   document.querySelectorAll('.adm-tabs [data-deck]').forEach(b => b.classList.toggle('active', b.dataset.deck === deck));
-  const isDeck = ['news', 'calls', 'events', 'reports'].includes(deck);
+  const isDeck = ['news', 'calls', 'events', 'reports', 'unsure'].includes(deck);
   $('hint-items').hidden = deck === 'reports'; $('hint-reports').hidden = deck !== 'reports';
   $('deck-wrap').hidden = !isDeck; $('history').hidden = deck !== 'history'; $('status').hidden = deck !== 'status';
-  $('me').hidden = deck !== 'me'; $('team').hidden = deck !== 'team';
+  $('me').hidden = deck !== 'me'; $('team').hidden = deck !== 'team'; $('add').hidden = deck !== 'add';
+  if (deck === 'add') { $('add').hidden = false; return drawAddList(); }
   if (deck === 'me') return drawMe();
   if (deck === 'team') return drawTeam();
   if (deck === 'history') return drawHistory();
   if (deck === 'status') return drawStatus();
   $('pin-hint').hidden = deck !== 'news';
+  $('hint-unsure').hidden = deck !== 'unsure'; if (deck === 'unsure') $('hint-items').hidden = true;
+  document.querySelector('.act.unsure').hidden = deck === 'unsure' || deck === 'reports';
   document.querySelector('.act.pin').hidden = deck !== 'news';
   const list = pending(pool());
   const top = $('stack').querySelector('.card');
@@ -399,7 +521,7 @@ function drawHistory() {
   const rows = Object.entries(decisions).map(([id, d]) => ({id, d, x: byId[id]}))
     .filter(r => !q || (r.d.t || '').toLowerCase().includes(q))
     .sort((a, b) => (b.d.at && b.d.at.toMillis ? b.d.at.toMillis() : 0) - (a.d.at && a.d.at.toMillis ? a.d.at.toMillis() : 0));
-  $('h-list').innerHTML = rows.map(({id, d, x}) => `<div class="hrow"><div class="main"><span class="flag ${esc(d.s)}">${esc({approved: 'Kept', hidden: 'Hidden', pinned: 'Pinned'}[d.s] || d.s)}</span>
+  $('h-list').innerHTML = rows.map(({id, d, x}) => `<div class="hrow"><div class="main"><span class="flag ${esc(d.s)}">${esc({approved: 'Kept', hidden: 'Hidden', pinned: 'Pinned', unsure: 'Not sure'}[d.s] || d.s)}</span>
     ${x ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(d.t)}</a>` : esc(d.t)}
     <br><small>${d.k === 'news' ? 'News' : 'Opportunity'}${esc(datesText(d))}${d.bn ? ' · by ' + esc(d.bn) : ''}${d.at && d.at.toDate ? ' · ' + esc(day(d.at.toDate())) : ''}${x ? '' : ' · no longer in the feed'}</small></div>
     ${owner || d.by === (me && me.uid) ? `<button type="button" data-undo="${esc(id)}">Review again</button>` : ''}</div>`).join('') || '<p>Nothing reviewed yet.</p>';
@@ -429,7 +551,8 @@ function drawStatus() {
 function wire() {
   const card = $('stack').querySelector('.card'); if (!card) return;
   let sx = 0, sy = 0, dx = 0, dy = 0, drag = false;
-  const stamps = s => { card.querySelector('.keep').style.opacity = Math.max(0, dx / 120); card.querySelector('.hide').style.opacity = Math.max(0, -dx / 120); card.querySelector('.pin').style.opacity = deck === 'news' ? Math.max(0, -dy / 120) : 0; };
+  const canUp = () => !['unsure', 'reports'].includes(deck);
+  const stamps = s => { card.querySelector('.keep').style.opacity = Math.max(0, dx / 120); card.querySelector('.hide').style.opacity = Math.max(0, -dx / 120); const u = card.querySelector('.stamp.unsure'); if (u) u.style.opacity = canUp() && Math.abs(dy) > Math.abs(dx) ? Math.max(0, -dy / 120) : 0; };
   card.addEventListener('pointerdown', e => {
     if (e.target.closest('a,input,label,button')) return;
     drag = true; sx = e.clientX; sy = e.clientY; dx = dy = 0; card.classList.add('dragging'); card.setPointerCapture(e.pointerId);
@@ -440,7 +563,7 @@ function wire() {
   });
   const end = () => {
     if (!drag) return; drag = false; card.classList.remove('dragging');
-    if (dx > 110) fling('approved'); else if (dx < -110) fling('hidden'); else if (deck === 'news' && dy < -110) fling('pinned');
+    if (dx > 110 && dx > Math.abs(dy)) fling('approved'); else if (dx < -110 && -dx > Math.abs(dy)) fling('hidden'); else if (canUp() && dy < -110) fling('unsure');
     else { card.style.transform = ''; dx = dy = 0; stamps(); }
   };
   card.addEventListener('pointerup', end); card.addEventListener('pointercancel', end);
@@ -469,9 +592,9 @@ function fling(status) {
       return;
     }
   }
-  const x = status === 'approved' ? 700 : status === 'hidden' ? -700 : 0, y = status === 'pinned' ? -700 : 40;
+  const x = status === 'approved' ? 700 : status === 'hidden' ? -700 : 0, y = ['pinned', 'unsure'].includes(status) ? -700 : 40;
   card.style.transform = `translate(${x}px,${y}px) rotate(${x / 25}deg)`; card.style.opacity = 0;
-  card.querySelector('.' + ({approved: 'keep', hidden: 'hide', pinned: 'pin'}[status])).style.opacity = 1;
+  card.querySelector('.stamp.' + ({approved: 'keep', hidden: 'hide', pinned: 'pin', unsure: 'unsure'}[status])).style.opacity = 1;
   decide(item, status, false);          // reads the date from the card before it goes
   setTimeout(() => { card.remove(); draw(); }, 230);
 }
@@ -480,7 +603,8 @@ document.querySelector('.adm-tabs').addEventListener('click', e => { const b = e
 document.addEventListener('keydown', e => {
   if ($('adm-main').hidden || e.target.closest('input,textarea,select') || !allowed.includes(deck)) return;
   if (e.key === 'ArrowRight') fling('approved'); else if (e.key === 'ArrowLeft') fling('hidden');
-  else if (e.key === 'ArrowUp' && deck === 'news') { e.preventDefault(); fling('pinned'); } else if (e.key.toLowerCase() === 'z') undo();
+  else if (e.key === 'ArrowUp' && !['unsure', 'reports'].includes(deck)) { e.preventDefault(); fling('unsure'); }
+  else if (e.key.toLowerCase() === 'p' && deck === 'news') fling('pinned'); else if (e.key.toLowerCase() === 'z') undo();
 });
 </script>
 ```

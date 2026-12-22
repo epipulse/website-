@@ -157,6 +157,8 @@ def apply_deadline(item, D, today):
     d = D.get(decisions.key_id("opportunity", item["title"])) or {}
     if d.get("s") == "hidden":
         return False
+    if d.get("s") == "unsure":       # a volunteer asked the admin to decide: show as found
+        d = {}
     if d:
         item["checked"] = True
         if d.get("bn"):
@@ -271,6 +273,13 @@ def main(apply_only=False):
         print("no new items; keeping the previous list")
     today = datetime.now(timezone.utc).date().isoformat()
     D = decisions.load()
+    have = {decisions.key_id("opportunity", x["title"]) for x in latest}
+    for id_, x in decisions.load_added().items():   # added by hand in the admin app
+        if isinstance(x, dict) and x.get("k") == "opportunity" and id_ not in have and x.get("title"):
+            latest.insert(0, {"title": x["title"], "org": x.get("org", ""), "type": x.get("type", "Funding / call for proposals"),
+                              "areas": x.get("areas") or ["All areas"], "region": x.get("region", "India"),
+                              "audience": x.get("audience") or ["Researchers"], "url": x.get("url", ""), "date": x.get("date", ""),
+                              "note": x.get("summary", ""), "deadline": "Not stated", "deadline_date": "", "source": "Latest call"})
     latest = [x for x in latest if apply_deadline(x, D, today)]
     for x in standing:
         x.setdefault("deadline_date", "")

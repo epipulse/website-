@@ -468,7 +468,7 @@ ul.task-list li input[type="checkbox"] {
     const p = people[d.by] = people[d.by] || {name: d.bn || 'Epinava volunteer', reviewed: 0, added: []};
     if (d.bn) p.name = d.bn;
     p.reviewed++;
-    if (d.s !== 'hidden') p.added.push(d);
+    if (d.s === 'approved' || d.s === 'pinned') p.added.push(d);
   });
   const list = Object.values(people).sort((a, b) => b.reviewed - a.reviewed);
   if (!list.length) { box.innerHTML = '<p>Contributions will appear here as volunteers start reviewing.</p>'; return; }

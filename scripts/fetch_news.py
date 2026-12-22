@@ -22,8 +22,20 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import decisions  # noqa: E402  (admin choices from the swipe app, stored in Firebase)
 
 
+def add_manual(items):
+    """News added by hand in the admin app (kept for 14 days)."""
+    have = {decisions.key_id("news", it["title"]) for it in items}
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=14)).isoformat()
+    for id_, x in decisions.load_added().items():
+        if isinstance(x, dict) and x.get("k") == "news" and id_ not in have and str(x.get("date", "")) >= cutoff:
+            items.append({"title": x.get("title", ""), "link": x.get("url", ""), "source": x.get("org", ""),
+                          "date": x.get("date", ""), "category": x.get("category", "India"), "summary": x.get("summary", "")})
+    return items
+
+
 def apply_decisions(items, D):
     """Drop headlines hidden in the admin app and put pinned ones first."""
+    items = add_manual(items)
     out = []
     for it in items:
         it.pop("pinned", None)
