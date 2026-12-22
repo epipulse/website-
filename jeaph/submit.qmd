@@ -12,14 +12,16 @@ toc: false
 
 
 
-Every JEAPH submission has two parts: your **manuscript**, of any type (letter, review, original research, implementation or policy study), and an **Action Map**. The Action Map is a short, structured summary that places your work on the evidence-to-action path. It becomes your article's mind map and its place in the [evidence network](network.qmd).
+Submit online in one step: fill in the form below, attach your files and press **Submit manuscript**. You receive your manuscript number on screen and by email straight away. No account or sign-in is needed.
+
+Part of the form is the **Action Map**, a short summary that places your work on the evidence-to-action path. Not sure which step your article belongs to? See **[Where does my article fit?](path.qmd)**.
 
 ## The process
 
 ```{=html}
 <ol class="gj-flow">
-  <li><b>Prepare</b>: your manuscript (Vancouver references, ICMJE authorship, ethics approval where needed) and the Action Map below.</li>
-  <li><b>Submit</b>: download the Action Map and email it with your manuscript to <b class="gj-email"></b>. Online submission through the journal system will replace this step once it is live.</li>
+  <li><b>Prepare</b>: an <b>anonymised manuscript</b> (no author names or affiliations; Vancouver references), a separate <b>title page</b> (authors, affiliations, corresponding author, declarations), and any figures or supplementary files. See the <a href="for-authors.qmd">instructions for authors</a>.</li>
+  <li><b>Submit</b>: fill in the form below and attach the files. You get a manuscript number (JEAPH-YYYY-NNNN) at once, and an acknowledgement email. Track it any time on the <a href="status.qmd">status page</a>.</li>
   <li><b>Editorial check</b>: scope, ethics, plagiarism screening, and an <b>Action Map check</b>: is the problem clear, is the step on the path right, and is the action or implementation claim supported?</li>
   <li><b>Peer review</b>: double-blind review by at least two reviewers, including someone from practice or programme implementation where possible.</li>
   <li><b>Revision and decision.</b></li>
@@ -28,17 +30,31 @@ Every JEAPH submission has two parts: your **manuscript**, of any type (letter, 
 </ol>
 ```
 
-## Action Map
+## Submission form
 
-Fill this in to see a live preview of your article's mind map. *Nothing is sent anywhere until you choose to email or download it.*
+Fields marked * are required. The live preview of your Action Map is shown below the form. *Nothing is sent until you press **Submit manuscript**.*
 
 ```{=html}
 <form class="gj-form" id="gj-form" onsubmit="return false">
   <fieldset>
-    <legend>1 · The article</legend>
-    <label for="f-title">Title</label><input type="text" id="f-title">
-    <label for="f-authors">Authors <span class="hint">(comma separated)</span></label><input type="text" id="f-authors">
-    <label for="f-email">Corresponding author email</label><input type="email" id="f-email">
+    <legend>1 · Corresponding author</legend>
+    <label for="f-sal">Title</label>
+    <select id="f-sal"><option>Dr</option><option>Prof</option><option>Mr</option><option>Ms</option><option>Mx</option></select>
+    <label for="f-name">Full name *</label><input type="text" id="f-name" autocomplete="name">
+    <label for="f-email">Email *</label><input type="email" id="f-email" autocomplete="email">
+    <label for="f-orcid">ORCID iD <span class="hint">(free at <a href="https://orcid.org/register" target="_blank">orcid.org</a>)</span></label><input type="text" id="f-orcid" placeholder="0000-0000-0000-0000">
+    <label for="f-inst">Institution(s) of all authors</label><input type="text" id="f-inst" placeholder="e.g. AIIMS Mangalagiri; District Health Office, Guntur">
+    <label for="f-country">Country</label><input type="text" id="f-country" value="India">
+    <div style="position:absolute;left:-9999px" aria-hidden="true"><label>Website <input type="text" id="f-website" tabindex="-1" autocomplete="off"></label></div>
+  </fieldset>
+
+  <fieldset>
+    <legend>2 · The article</legend>
+    <label for="f-title">Title *</label><input type="text" id="f-title">
+    <label for="f-authors">All authors, in order <span class="hint">(comma separated)</span></label><input type="text" id="f-authors">
+    <label for="f-co">Co-authors' emails <span class="hint">(one per line: Name, email. Each co-author is emailed to confirm their authorship, as the ICMJE recommends)</span></label>
+    <textarea id="f-co" rows="3" placeholder="Priya Rao, priya.rao@example.org&#10;Arun Kumar, arun.k@example.org"></textarea>
+    <label for="f-abstract">Abstract</label><textarea id="f-abstract" rows="6"></textarea>
     <label for="f-type">Article type <span class="hint">(any type can sit at any step)</span></label>
     <select id="f-type">
       <option>Letter</option><option>Editorial / commentary</option><option>Narrative review</option><option>Systematic review / meta-analysis</option>
@@ -48,7 +64,7 @@ Fill this in to see a live preview of your article's mind map. *Nothing is sent 
   </fieldset>
 
   <fieldset>
-    <legend>2 · Where it sits on the path</legend>
+    <legend>3 · Where it sits on the path <a href="path.qmd" target="_blank" style="font-weight:normal;font-size:.85rem">(how to choose)</a></legend>
     <label for="f-thread">Problem thread</label>
     <select id="f-thread"></select>
     <div id="f-newthread-wrap" style="display:none"><label for="f-newthread">Name the new problem</label><input type="text" id="f-newthread" placeholder="e.g. Snakebite deaths in rural farmers"></div>
@@ -58,7 +74,7 @@ Fill this in to see a live preview of your article's mind map. *Nothing is sent 
   </fieldset>
 
   <fieldset>
-    <legend>3 · The mind map</legend>
+    <legend>4 · Action Map</legend>
     <label for="f-problem">Problem it addresses</label><textarea id="f-problem"></textarea>
     <label for="f-contribution">What it contributes <span class="hint">(what is new)</span></label><textarea id="f-contribution"></textarea>
     <label for="f-measure">How the problem is measured <span class="hint">(indicator, tool, definition)</span></label><textarea id="f-measure"></textarea>
@@ -70,7 +86,7 @@ Fill this in to see a live preview of your article's mind map. *Nothing is sent 
   </fieldset>
 
   <fieldset>
-    <legend>4 · Links into the network</legend>
+    <legend>5 · Links into the network</legend>
     <label for="f-mesh">MeSH terms <span class="hint">(start typing: suggestions come from the US National Library of Medicine)</span></label>
     <input type="text" id="f-mesh" autocomplete="off">
     <div class="gj-suggest" id="f-mesh-s"></div>
@@ -81,6 +97,40 @@ Fill this in to see a live preview of your article's mind map. *Nothing is sent 
     <label for="f-gjph">Earlier JEAPH articles it builds on</label>
     <select id="f-gjph" multiple size="5"></select>
   </fieldset>
+
+  <fieldset>
+    <legend>6 · Files</legend>
+    <label for="f-ms">Anonymised manuscript * <span class="hint">(Word or PDF; no author names)</span></label><input type="file" id="f-ms" accept=".doc,.docx,.odt,.rtf,.pdf">
+    <label for="f-tp">Title page <span class="hint">(authors, affiliations, declarations)</span></label><input type="file" id="f-tp" accept=".doc,.docx,.odt,.rtf,.pdf">
+    <label for="f-cl">Cover letter <span class="hint">(optional)</span></label><input type="file" id="f-cl" accept=".doc,.docx,.odt,.rtf,.pdf">
+    <label for="f-fig">Figures and supplementary files <span class="hint">(optional, several allowed)</span></label><input type="file" id="f-fig" multiple accept=".png,.jpg,.jpeg,.tif,.tiff,.xls,.xlsx,.csv,.pdf,.doc,.docx,.pptx">
+    <div class="hint">Accepted: Word, PDF, ODT, RTF, images, Excel/CSV, PowerPoint. Up to 8 files, 20 MB in total.</div>
+    <label for="f-guide">Reporting guideline followed <span class="hint">(<a href="https://www.equator-network.org/" target="_blank">EQUATOR Network</a>)</span></label>
+    <select id="f-guide"><option value="">Choose…</option><option>CONSORT (randomised trial)</option><option>STROBE (observational study)</option><option>PRISMA (systematic review)</option><option>COREQ / SRQR (qualitative)</option><option>StaRI (implementation study)</option><option>SQUIRE (quality improvement)</option><option>SPIRIT (trial protocol)</option><option>STARD (diagnostic accuracy)</option><option>TRIPOD (prediction model)</option><option>CHEERS (economic evaluation)</option><option>CARE (case report)</option><option>AGREE / RIGHT (guideline)</option><option>Other</option><option>Not applicable (letter, editorial, commentary)</option></select>
+    <label for="f-chk">Completed reporting checklist <span class="hint">(required for research articles)</span></label><input type="file" id="f-chk" accept=".doc,.docx,.pdf,.odt">
+    <label for="f-note">Message to the editor <span class="hint">(optional)</span></label><textarea id="f-note" rows="3"></textarea>
+  </fieldset>
+
+  <fieldset>
+    <legend>7 · Statements <span class="hint" style="font-weight:normal">(short answers; the same statements go on the title page)</span></legend>
+    <label for="f-ethics">Ethics approval <span class="hint">(committee, approval number and date; or "Not required" with the reason)</span></label><input type="text" id="f-ethics">
+    <label for="f-trial">Trial registration <span class="hint">(e.g. CTRI/2026/01/012345; or "Not applicable")</span></label><input type="text" id="f-trial">
+    <label for="f-fund">Funding <span class="hint">(funder and grant number, or "None")</span></label><input type="text" id="f-fund">
+    <label for="f-coi">Competing interests <span class="hint">(or "None declared")</span></label><input type="text" id="f-coi">
+    <label for="f-data">Data availability</label><input type="text" id="f-data" placeholder="e.g. Available from the corresponding author on reasonable request">
+    <label for="f-ai">Use of AI tools <span class="hint">(which tool and for what, or "None"; AI cannot be an author)</span></label><input type="text" id="f-ai">
+    <label for="f-pre">Preprint <span class="hint">(link, if posted)</span></label><input type="text" id="f-pre">
+  </fieldset>
+
+  <fieldset>
+    <legend>8 · Declarations</legend>
+    <label><input type="checkbox" id="f-d1"> * The work is original, has not been published, and is not under consideration by another journal.</label>
+    <label><input type="checkbox" id="f-d2"> * Every author meets all four <a href="https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html" target="_blank">ICMJE authorship criteria</a> and has approved this submission; no one who qualifies has been left out.</label>
+    <label><input type="checkbox" id="f-d3"> * Ethics approval and informed consent were obtained where needed, following the ICMR National Ethical Guidelines or the local equivalent.</label>
+    <label><input type="checkbox" id="f-d4"> * I understand each co-author will be emailed to confirm their authorship, and that each author will submit an ICMJE disclosure form and the licence agreement if the manuscript is accepted.</label>
+    <label><input type="checkbox" id="f-waiver"> I would like to request a waiver of the publication fee (decided after acceptance; it does not affect peer review).</label>
+    <p class="hint">Your details are used only to process this manuscript (see the <a href="policies.qmd">journal policies</a>).</p>
+  </fieldset>
 </form>
 ```
 
@@ -90,10 +140,10 @@ Fill this in to see a live preview of your article's mind map. *Nothing is sent 
 <div id="gj-preview-path"></div>
 <div id="gj-preview"></div>
 <p>
-  <button class="gj-btn" id="gj-download" type="button">Download Action Map (.json)</button>
-  <a class="gj-btn ghost" id="gj-mail" href="#">Email to the editorial office</a>
+  <button class="gj-btn" id="gj-submit" type="button">Submit manuscript</button>
 </p>
-<p class="gj-legend">The email opens in your own mail app with the Action Map summary filled in. Attach your manuscript and the downloaded Action Map file before sending.</p>
+<div id="gj-result" role="status" aria-live="polite"></div>
+<p class="gj-legend">Problems submitting? Email your files to <b class="gj-email"></b> with "JEAPH submission:" and the title in the subject.</p>
 
 <script>
 GJ.load().then(data => {
@@ -130,10 +180,6 @@ GJ.load().then(data => {
     $('gj-preview-path').replaceChildren(GJ.pathway(data, m.stage));
     GJ.mindMap($('gj-preview'), {...m, stageLabel: `Step ${s.n} · ${s.label}`,
       threadTitle: m.thread === 'new' ? (m.new_thread_title || 'New problem') : GJ.threadOf(data, m.thread).title});
-    const body = [`Title: ${m.title}`, `Authors: ${m.authors.join(', ')}`, `Type: ${m.article_type}`,
-      `Step: ${s.n}. ${s.label}`, `Problem: ${m.problem}`, `Contribution: ${m.contribution}`, `Action: ${m.action}`,
-      `MeSH: ${m.mesh.join('; ')}`, '', 'Manuscript and Action Map file attached.'].join('\n').slice(0, 1800);
-    $('gj-mail').href = !GJ.EMAIL ? '#' : `mailto:${GJ.EMAIL}?subject=${encodeURIComponent('JEAPH submission: ' + (m.title || 'untitled'))}&body=${encodeURIComponent(body)}`;
   }
 
   function drawTags() {
@@ -179,10 +225,48 @@ GJ.load().then(data => {
     }).catch(() => alert('That DOI was not found on Crossref. Please check it.'));
   });
 
-  $('gj-download').addEventListener('click', () => {
-    const blob = new Blob([JSON.stringify(current(), null, 2)], {type: 'application/json'});
-    const a = el('a', {href: URL.createObjectURL(blob), download: 'gjph-action-map.json'});
-    document.body.append(a); a.click(); a.remove();
+  const readFile = (f, role) => new Promise((ok, bad) => {
+    const r = new FileReader();
+    r.onload = () => ok({role, name: f.name, type: f.type, data: String(r.result).split(',')[1]});
+    r.onerror = () => bad(new Error('Could not read ' + f.name));
+    r.readAsDataURL(f);
+  });
+  const say = (cls, html) => { $('gj-result').className = 'gj-result ' + cls; $('gj-result').innerHTML = html; };
+  $('gj-submit').addEventListener('click', async () => {
+    const btn = $('gj-submit');
+    try {
+      if (!GJ.SUBMIT_URL) throw new Error('Online submission is not open yet. Please email your files to the editorial office.');
+      if (!val('f-name') || !val('f-email') || !val('f-title')) throw new Error('Please fill in your name, email and the title.');
+      if (!$('f-ms').files[0]) throw new Error('Please attach the anonymised manuscript.');
+      if (!['f-d1', 'f-d2', 'f-d3', 'f-d4'].every(id => $(id).checked)) throw new Error('Please tick all four declarations.');
+      const coauthors = val('f-co').split('\n').map(l => l.trim()).filter(Boolean).map(l => {
+        const em = (l.match(/[^\s,;<>]+@[^\s,;<>]+\.[^\s,;<>]+/) || [''])[0];
+        return {name: l.replace(em, '').replace(/[<>,;]+/g, ' ').trim(), email: em};
+      });
+      if (coauthors.some(c => !c.email)) throw new Error('Each co-author line needs an email address (Name, email).');
+      const picked = [[$('f-ms').files[0], 'manuscript'], [$('f-tp').files[0], 'titlepage'], [$('f-cl').files[0], 'cover'], [$('f-chk').files[0], 'checklist'],
+        ...[...$('f-fig').files].map(f => [f, /\.(png|jpe?g|tiff?)$/i.test(f.name) ? 'figure' : 'supplement'])].filter(x => x[0]);
+      if (picked.length > 8) throw new Error('Please attach at most 8 files.');
+      if (picked.reduce((n, x) => n + x[0].size, 0) > 20 * 1048576) throw new Error('The files together must be under 20 MB.');
+      btn.disabled = true; say('wait', 'Uploading your files, please wait. Do not close this page…');
+      const files = await Promise.all(picked.map(([f, r]) => readFile(f, r)));
+      const m = current(), st = GJ.stageOf(data, m.stage);
+      const payload = {salutation: val('f-sal'), name: val('f-name'), email: val('f-email'), institutions: val('f-inst'),
+        country: val('f-country'), website: val('f-website'), title: m.title, authors: val('f-authors'), abstract: val('f-abstract'),
+        article_type: m.article_type, cover_note: val('f-note'), waiver: $('f-waiver').checked, orcid: val('f-orcid'), coauthors,
+        guideline: val('f-guide'), ethics: val('f-ethics'), trial: val('f-trial'), funding: val('f-fund'), coi: val('f-coi'),
+        data: val('f-data'), ai: val('f-ai'), preprint: val('f-pre'),
+        declarations: {original: true, authorship: true, ethics: true, coauthors: true},
+        map: {...m, stage_label: `${st.n}. ${st.label}`}, files};
+      const res = await fetch(GJ.SUBMIT_URL, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify(payload)}).then(r => r.json());
+      if (!res.ok) throw new Error(res.message || 'The submission was not accepted.');
+      say('ok', res.held
+        ? '<b>Thank you, your submission has been received.</b> It looks similar to a recent submission, so the editorial office will check it and email you your manuscript number.'
+        : `<b>Thank you, your manuscript has been submitted.</b><br>Your manuscript number is <b>${res.id}</b>. An acknowledgement has been emailed to ${val('f-email')}. You can follow its progress on the <a href="status.qmd">status page</a> with this number and your email address.`);
+      $('gj-form').reset(); btn.style.display = 'none';
+    } catch (e) {
+      say('err', e.message || String(e)); btn.disabled = false;
+    }
   });
 
   $('gj-form').addEventListener('input', render);

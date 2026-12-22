@@ -1,0 +1,151 @@
+---
+title-block-banner: true
+title: "Where does my article fit?"
+description: "The seven steps of the JEAPH evidence-to-action path, what kind of work falls under each, and how online submission works."
+toc: true
+toc-title: "On this page"
+---
+
+Every JEAPH article is placed on one step of an **evidence-to-action path**. The path follows how a public health problem moves from first being noticed to changing policy. It draws on the classic public health approach (define the problem, identify risk factors, develop and test interventions, implement at scale) and the knowledge-to-action cycle used in implementation science.
+
+**Any article type can sit at any step.** A letter can raise a new problem (step 1) or comment on a policy (step 7); a systematic review can summarise determinants (step 3) or effectiveness (step 5). Choose the step where your article makes its **main contribution**. Editors confirm or adjust it during the technical check, so you cannot choose wrongly in a way that harms your submission.
+
+```{=html}
+<div id="gj-path-diagram"></div>
+<script src="gjph.js"></script>
+<script>GJ.load().then(d => document.getElementById('gj-path-diagram').replaceChildren(GJ.pathway(d)));</script>
+```
+
+## The seven steps
+
+::: {.gj-path-stage style="--c:#c2410c"}
+### 1. Problem identification
+[Is there a public health problem that needs attention?]{.q}
+
+**What falls here:** a new or neglected health problem; an unusual cluster, outbreak signal or emerging risk; a gap noticed in routine practice or surveillance data; a problem invisible in official statistics.
+
+**Typical designs:** letters, field reports, case series, short reports, outbreak investigations, commentaries, rapid assessments.
+
+**Example:** *Breathlessness among stone-crusher workers: a signal from a rural health camp.*
+:::
+
+::: {.gj-path-stage style="--c:#d97706"}
+### 2. Burden and distribution
+[How large is the problem, and whom does it affect?]{.q}
+
+**What falls here:** prevalence and incidence; mortality, DALYs and costs; distribution by place, person and time; inequalities; validation of a measurement tool or case definition; surveillance system evaluation.
+
+**Typical designs:** cross-sectional surveys, analyses of HMIS, NFHS or registry data, burden estimates, diagnostic and screening accuracy studies, tool validation.
+
+**Example:** *Prevalence of hypertension and its control among adults in a rural block: a community survey.*
+:::
+
+::: {.gj-path-stage style="--c:#a16207"}
+### 3. Determinants
+[What causes it, and which factors change the risk?]{.q}
+
+**What falls here:** risk and protective factors; social, environmental, behavioural and health-system determinants; mechanisms and pathways; reasons for care-seeking delays or non-adherence.
+
+**Typical designs:** cohort and case-control studies, analytical cross-sectional studies, qualitative and mixed-methods studies, systematic reviews of risk factors.
+
+**Example:** *Why do patients with diabetes stop treatment? A qualitative study in urban primary care.*
+:::
+
+::: {.gj-path-stage style="--c:#0891b2"}
+### 4. Intervention development
+[What intervention could address it?]{.q}
+
+**What falls here:** design or adaptation of an intervention, programme or tool; theory of change; formative research; Delphi or consensus studies; pilot and feasibility work; reviews of possible solutions.
+
+**Typical designs:** formative and co-design studies, feasibility and pilot studies, Delphi studies, scoping and narrative reviews, modelling of options.
+
+**Example:** *Developing an ASHA-led home blood-pressure monitoring package: a co-design study.*
+:::
+
+::: {.gj-path-stage style="--c:#0e7490"}
+### 5. Effectiveness evaluation
+[Does the intervention work, and at what cost?]{.q}
+
+**What falls here:** effect of an intervention on health outcomes or behaviour; cost-effectiveness; comparisons of strategies; protocols for such studies; systematic reviews and meta-analyses of effectiveness.
+
+**Typical designs:** randomised and cluster-randomised trials, quasi-experimental and controlled before-after studies, interrupted time series, economic evaluations, trial protocols, systematic reviews.
+
+**Example:** *Effect of SMS reminders on tuberculosis treatment completion: a cluster-randomised trial.*
+:::
+
+::: {.gj-path-stage style="--c:#0f766e"}
+### 6. Implementation research
+[How can the health system deliver it at scale?]{.q}
+
+**What falls here:** delivery of a proven intervention in routine services; reach, adoption, fidelity, acceptability, cost and sustainability; barriers and enablers; scale-up; health-system and operational research.
+
+**Typical designs:** implementation and hybrid studies (frameworks such as RE-AIM or CFIR), process evaluations, operational research, health-system and quality-improvement studies.
+
+**Example:** *Scaling up opportunistic NCD screening in Health and Wellness Centres: an implementation study.*
+:::
+
+::: {.gj-path-stage style="--c:#14532d"}
+### 7. Policy translation
+[Has the evidence changed practice, guidelines or policy?]{.q}
+
+**What falls here:** analysis of a policy or programme and the evidence behind it; how evidence was or was not taken up; policy briefs; guideline development; evaluation of a policy's effect.
+
+**Typical designs:** policy analyses, policy briefs, guideline papers, stakeholder analyses, evaluations of policy change.
+
+**Example:** *From trial to national guideline: how evidence on fixed-dose combinations shaped the hypertension protocol.*
+:::
+
+### Still not sure?
+
+- **Ask which question your article answers.** Each step has one question; pick the one your results answer.
+- **Your study spans two steps?** Choose the one your conclusion is about. A survey that measures prevalence *and* risk factors goes under step 2 if the headline is how common the problem is, and step 3 if it is why.
+- **A review?** Place it at the step of the studies it reviews.
+- **Problem thread:** the problem your article is about, such as type 2 diabetes treatment. If none fits, choose "+ A new problem". Articles in the same thread are linked on the [evidence network](network.qmd).
+
+## How online submission works
+
+There is nothing to download or email. Everything is done on the [submission page](submit.qmd).
+
+1. **Prepare your files.**
+   - An **anonymised manuscript** for double-blind review: no author names, affiliations or acknowledgements.
+   - A separate **title page** with authors, affiliations, ORCID iDs, CRediT contributions and the statements below.
+   - The completed **reporting checklist** for your study design.
+   - Optional: figures, supplementary files and a cover letter.
+2. **Fill in the form.**
+   - Your details, then the article: title, authors, abstract and type.
+   - **The step on the path**, using this page.
+   - **The Action Map:** six short sentences on the problem, what is new, how it is measured, the action, its implementation and next questions. A live mind map shows how it will look.
+   - **MeSH terms**, suggested as you type from the US National Library of Medicine.
+   - Key references by DOI.
+3. **Statements and declarations.**
+   - Ethics approval, trial registration, funding, competing interests, data availability, use of AI tools, preprint.
+   - Tick four declarations on originality, authorship, ethics, and co-author confirmation.
+4. **Press "Submit manuscript".**
+   - The files go straight to the editorial office's secure Google Drive, and the journal's tracker records the submission.
+   - You see your **manuscript number** (JEAPH-YYYY-NNNN) on screen at once. The acknowledgement email comes from the editorial office.
+5. **Co-authors confirm.**
+   - Each co-author receives an email asking them to confirm, with one click, that they meet the authorship criteria and agree to the submission.
+   - If anyone did not agree to be an author, the manuscript is held until this is resolved.
+6. **Track progress** on the [status page](status.qmd) with your manuscript number and email address.
+
+Your form answers are also stored with the files as a structured record of the Action Map, which the office uses to build your article's mind map if it is accepted. You do not need to handle that file.
+
+## What we ask, and the standard behind it
+
+JEAPH follows the same international standards as established medical journals. Older journals often ask for a form signed by all authors and scanned at submission. Current practice is what JEAPH does: declarations online, each co-author confirming by email, and signed forms only after acceptance.
+
+| When | What we ask | Standard |
+|---|---|---|
+| Submission | Each author meets the 4 authorship criteria; contributions in CRediT roles | [ICMJE Recommendations](https://www.icmje.org/recommendations/), [CRediT](https://credit.niso.org/) |
+| Submission | Every co-author confirms authorship by email | ICMJE; [COPE](https://publicationethics.org/) guidance on authorship disputes |
+| Submission | Ethics approval number and how consent was obtained | [ICMR National Ethical Guidelines 2017](https://ethics.ncdirindia.org/ICMR_Ethical_Guidelines.aspx), Declaration of Helsinki |
+| Submission | Trial registered before the first participant | ICMJE; [CTRI](https://ctri.nic.in/) (India) |
+| Submission | Reporting checklist for the design | [EQUATOR Network](https://www.equator-network.org/) (CONSORT, STROBE, PRISMA …) |
+| Submission | Funding, competing interests, data availability, use of AI, preprint | ICMJE; [WAME](https://wame.org/page3.php?id=106) and COPE positions on AI tools |
+| Submission | Similarity (plagiarism) check by the office | COPE |
+| Peer review | Double-blind review by at least two reviewers | COPE Ethical Guidelines for Peer Reviewers |
+| Acceptance | **ICMJE disclosure form from each author** | [ICMJE disclosure form](https://www.icmje.org/disclosure-of-interest/) |
+| Acceptance | **Licence agreement** (authors keep copyright; CC BY 4.0) | [Creative Commons](https://creativecommons.org/licenses/by/4.0/) |
+| Publication | DOI, ORCID-linked authors, open metadata | Crossref/DataCite, [DOAJ](https://doaj.org/apply/guide/) criteria |
+
+See also the [instructions for authors](for-authors.qmd) and the [editorial policies](policies.qmd).

@@ -103,3 +103,11 @@
 .jx-dates { display:flex; flex-wrap:wrap; gap:.4rem 1.2rem; font-size:.8rem; color:var(--gj-muted); margin:.3rem 0 .8rem; }
 .jx-oa { display:inline-flex; align-items:center; gap:.3rem; font-size:.75rem; font-weight:700; color:#c2410c; border:1px solid #f3c7b3; background:#fff5f0; border-radius:999px; padding:.1rem .55rem; }
 @media print { .jx-nav, #quarto-header, .gj-demo, footer { display:none !important; } }
+.gj-btn:disabled { opacity:.6; cursor:wait; }
+.gj-result { margin:.8rem 0; padding:.8rem 1rem; border-radius:8px; }
+.gj-result.wait { background:#eef6ff; border:1px solid #9cc3ee; }
+.gj-result.ok { background:#e9f7ef; border:1px solid #57b17a; }
+.gj-result.err { background:#fdecec; border:1px solid #e07a7a; }
+.gj-path-stage { border-left:6px solid var(--c, #0e6b61); padding:.4rem 0 .4rem 1rem; margin:1.6rem 0; }
+.gj-path-stage h3 { margin-top:0; }
+.gj-path-stage .q { font-style:italic; color:#444; }

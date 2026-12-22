@@ -6,9 +6,11 @@ window.GJ = (function () {
   };
   let cache = null;
   // Journal contact email: set it here once the organisation's mailbox exists ('' = not yet).
-  const EMAIL = '';
+  const EMAIL = 'office.jeaph@epinava.org';
   // Author status lookup: paste the Apps Script web app URL (ends in /exec) after deploying it.
-  const STATUS_URL = '';
+  const STATUS_URL = 'https://script.google.com/macros/s/AKfycbwxNdrDidGT-icwZhixaZG9YDACIW13U3OvEzV1RjyJCy2chTS_-XZKJsIuTzR3Ki3UgQ/exec';
+  // online submission goes to the same JEAPH Office web app
+  const SUBMIT_URL = STATUS_URL;
   document.addEventListener('DOMContentLoaded', () => document.querySelectorAll('.gj-email').forEach(n => {
     n.textContent = EMAIL || 'the editorial office (email address coming soon)'; }));
   // Folder that holds gjph.js (the journal root), so pages in sub-folders find data and links.
@@ -111,5 +113,5 @@ window.GJ = (function () {
     return wrap;
   }
 
-  return {EMAIL, STATUS_URL, base, articleUrl, STAGE_COLOR, load, el, chip, badges, card, pathway, mindMap, fmtDate, stageOf, threadOf};
+  return {EMAIL, STATUS_URL, SUBMIT_URL, base, articleUrl, STAGE_COLOR, load, el, chip, badges, card, pathway, mindMap, fmtDate, stageOf, threadOf};
 })();

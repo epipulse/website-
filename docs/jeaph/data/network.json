@@ -4,44 +4,44 @@
   {
    "id": "signal",
    "n": 1,
-   "label": "Recognise",
-   "question": "Is there a problem worth solving?"
+   "label": "Problem identification",
+   "question": "Is there a public health problem that needs attention?"
   },
   {
    "id": "measure",
    "n": 2,
-   "label": "Measure",
-   "question": "How big is it, and who is affected?"
+   "label": "Burden and distribution",
+   "question": "How large is the problem, and whom does it affect?"
   },
   {
    "id": "understand",
    "n": 3,
-   "label": "Explain",
-   "question": "Why does it happen?"
+   "label": "Determinants",
+   "question": "What causes it, and which factors change the risk?"
   },
   {
    "id": "solution",
    "n": 4,
-   "label": "Propose",
-   "question": "What could solve it?"
+   "label": "Intervention development",
+   "question": "What intervention could address it?"
   },
   {
    "id": "test",
    "n": 5,
-   "label": "Test",
-   "question": "Does the solution work?"
+   "label": "Effectiveness evaluation",
+   "question": "Does the intervention work, and at what cost?"
   },
   {
    "id": "implement",
    "n": 6,
-   "label": "Implement",
+   "label": "Implementation research",
    "question": "How can the health system deliver it at scale?"
   },
   {
    "id": "policy",
    "n": 7,
-   "label": "Adopt",
-   "question": "Has it changed practice or policy?"
+   "label": "Policy translation",
+   "question": "Has the evidence changed practice, guidelines or policy?"
   }
  ],
  "threads": [
