@@ -1,0 +1,41 @@
+name: Protect admin page
+
+# Encrypts the opportunities admin page with the ADMIN_PAGE_PASSWORD secret
+# (Settings > Secrets and variables > Actions). Runs after each site build that
+# changes the page, and on demand from the Actions tab (use it after changing the password).
+on:
+  push:
+    branches: [main]
+    paths:
+      - docs/opportunities-admin.html
+      - scripts/opportunities_admin_app.html
+      - scripts/protect_admin.mjs
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: protect-admin
+  cancel-in-progress: false
+
+jobs:
+  encrypt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Encrypt the admin page
+        env:
+          ADMIN_PAGE_PASSWORD: ${{ secrets.ADMIN_PAGE_PASSWORD }}
+        run: node scripts/protect_admin.mjs
+      - name: Commit
+        run: |
+          git config user.name "epipulse-news-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/opportunities-admin.html
+          git diff --cached --quiet || git commit -m "Encrypt the admin page"
+          git pull --rebase
+          git push
