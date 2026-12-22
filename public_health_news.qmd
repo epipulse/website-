@@ -9,6 +9,17 @@ toc: false
 Headlines from **WHO, CDC, ECDC, PIB / Ministry of Health and leading Indian news outlets**, refreshed automatically every morning (06:00 IST). Each headline links to the original source. Looking for grants, fellowships or workshops? See [Funding, calls and workshops](opportunities.qmd). For how these updates connect to exam topics, see the [Clinico-Social Case Taking wiki](community_medicine/index.qmd).
 
 ```{=html}
+<section id="brief" class="brief" hidden>
+  <div class="brief-head">
+    <span class="brief-kicker">Daily discussion · AI-generated</span>
+    <select id="brief-day" aria-label="Choose an episode"></select>
+  </div>
+  <h2 id="brief-title"></h2>
+  <audio id="brief-audio" controls preload="none"></audio>
+  <p class="brief-note">Two AI voices (Meera and Arjun) discuss the stories the Epinava team kept today. It is written by Gemini from the reports below, so it can make mistakes: check the original reports before using any fact. <a id="brief-dl" href="#" download>Download MP3</a></p>
+  <details><summary>Stories discussed</summary><ol id="brief-stories"></ol></details>
+  <details><summary>Read the transcript</summary><div id="brief-text" class="brief-text"></div></details>
+</section>
 <div class="news-toolbar">
   <input id="news-search" type="search" placeholder="Search headlines (e.g. TB, dengue, vaccine)…" aria-label="Search headlines">
   <div id="news-filters" class="news-filters" role="group" aria-label="Filter by category"></div>
@@ -30,6 +41,17 @@ Headlines from **WHO, CDC, ECDC, PIB / Ministry of Health and leading Indian new
 .news-meta{font-size:.8rem;color:var(--ep-muted,#5f6f69);display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
 .news-tag{background:#e3efe9;color:#0e6b61;border-radius:999px;padding:.05rem .55rem;font-weight:600}
 .news-summary{font-size:.9rem;margin:0;color:#33413d}
+.news-ai{font-size:.72rem;color:#6b5a1e;background:#fbf1cf;border-radius:4px;padding:0 .35rem;margin-right:.3rem;font-weight:600}
+.brief{background:#f1f7f4;border:1px solid #cfe2da;border-radius:1rem;padding:1rem 1.2rem;margin:1.2rem 0}
+.brief-head{display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;align-items:center}
+.brief-kicker{font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#0e6b61}
+.brief h2{margin:.3rem 0 .6rem;font-size:1.25rem;border:0}
+.brief audio{width:100%}
+.brief-note{font-size:.82rem;color:#5f6f69;margin:.5rem 0}
+.brief details{margin-top:.4rem}.brief summary{cursor:pointer;font-weight:600;font-size:.92rem}
+.brief-text{max-height:420px;overflow:auto;font-size:.92rem;padding:.4rem .2rem}
+.brief-text p{margin:.35rem 0}.brief-text b{color:#0e6b61}
+#brief-day{padding:.25rem .5rem;border-radius:8px;border:1px solid #b7c4bf;font:inherit;font-size:.85rem}
 </style>
 
 <script src="site-decisions.js"></script>
@@ -62,6 +84,7 @@ Headlines from **WHO, CDC, ECDC, PIB / Ministry of Health and leading Indian new
       const p = document.createElement('p');
       p.className = 'news-summary';
       p.textContent = it.summary;
+      if (it.ai_summary) { const ai = document.createElement('span'); ai.className = 'news-ai'; ai.title = 'Summary written by AI (Gemini) from the article text; check the original'; ai.textContent = 'AI summary'; p.prepend(ai); }
       div.append(p);
     }
     const rb = document.createElement('div');
@@ -91,6 +114,27 @@ Headlines from **WHO, CDC, ECDC, PIB / Ministry of Health and leading Indian new
     }));
   }
 
+  // daily AI discussion
+  fetch('data/episodes.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : {}).then(d => {
+    const eps = (d.episodes || []).filter(e => e.turns && e.turns.length);
+    if (!eps.length) return;
+    const $ = id => document.getElementById(id), fmt = iso => new Date(iso + 'T12:00:00').toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric'});
+    $('brief-day').innerHTML = eps.map((e, i) => `<option value="${i}">${fmt(e.date)}</option>`).join('');
+    function show(e) {
+      $('brief-title').textContent = e.title;
+      const au = $('brief-audio');
+      au.hidden = !e.audio; $('brief-dl').hidden = !e.audio;
+      if (e.audio) { au.src = e.audio; $('brief-dl').href = e.audio; }
+      $('brief-stories').innerHTML = '';
+      (e.stories || []).forEach(s => { const li = document.createElement('li'), a = document.createElement('a');
+        a.href = s.link; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = s.title; li.append(a, ' (' + (s.source || '') + ')'); $('brief-stories').append(li); });
+      $('brief-text').innerHTML = '';
+      e.turns.forEach(t => { const p = document.createElement('p'), b = document.createElement('b'); b.textContent = t.speaker + ': '; p.append(b, t.text); $('brief-text').append(p); });
+    }
+    $('brief-day').onchange = () => show(eps[+$('brief-day').value]);
+    show(eps[0]); $('brief').hidden = false;
+  }).catch(() => {});
+
   fetch('data/news.json', {cache: 'no-cache'})
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(async data => {
@@ -108,5 +152,5 @@ Headlines from **WHO, CDC, ECDC, PIB / Ministry of Health and leading Indian new
 
 ::: {.callout-note collapse="true"}
 ## About this page
-Headlines are collected automatically from public RSS feeds and are not edited by Epinava. Selection does not imply endorsement. Always check the original source, and use official MoHFW, WHO and ICMR documents before quoting figures. Suggest a source: {{< var contact.email >}}.
+Headlines are collected automatically from public RSS feeds and reviewed by the Epinava team. Short summaries marked **AI summary** are written by Gemini from the article's own text, and the daily discussion is generated by AI from the stories the team kept; both can contain mistakes. Selection does not imply endorsement. Always check the original source, and use official MoHFW, WHO and ICMR documents before quoting figures. Suggest a source: {{< var contact.email >}}.
 :::

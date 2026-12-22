@@ -7,6 +7,7 @@ project:
     - "!_admin/"
   resources:
     - data/news.json
+    - data/episodes.json
     - data/opportunities.json
     - opp-share.js
     - site-decisions.js

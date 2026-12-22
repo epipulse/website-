@@ -35,6 +35,10 @@ def _value(v):
         return int(v["integerValue"])
     if "doubleValue" in v:
         return v["doubleValue"]
+    if "timestampValue" in v:
+        return v["timestampValue"]
+    if "arrayValue" in v:
+        return [_value(x) for x in v["arrayValue"].get("values", [])]
     if "mapValue" in v:
         return {k: _value(x) for k, x in v["mapValue"].get("fields", {}).items()}
     return None
