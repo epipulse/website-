@@ -4,6 +4,7 @@
    team added by hand), with each story's summary.
 2. Gemini writes the conversation between two hosts, Meera and Arjun, using only those facts.
 3. Gemini reads it aloud in two voices (in two halves, joined), converted to a small MP3.
+   If Gemini's voice is unavailable (free-tier limit), the open-source Kokoro voices are used.
 4. The MP3 is attached to a GitHub Release (not stored in the repository, so it does not
    grow the repository); the transcript goes to data/episodes.json (last 14 days, shown on the
    news page) and permanently to data/archive/episodes-YYYY-MM.json (with each story's summary).
@@ -102,28 +103,52 @@ def halves(turns, limit=1150):
     return chunks + ([cur] if cur else [])
 
 
-def make_audio(turns, path):
-    frames, params = [], None
+KOKORO_DIR = Path(os.environ.get("KOKORO_DIR", ROOT / ".kokoro"))
+KOKORO_VOICES = {"Meera": "af_sarah", "Arjun": "am_michael"}   # backup voices
+
+
+def gemini_pcm(turns):
+    """24 kHz mono 16-bit PCM from Gemini's two-voice speech (made in halves, joined)."""
+    pcm = b""
     for chunk in halves(turns):
-        data, mime = gemini.speech(chunk)
+        data, _ = gemini.speech(chunk)
         if data[:4] == b"RIFF":
             with wave.open(io.BytesIO(data)) as w:
-                params = params or w.getparams()
-                frames.append(w.readframes(w.getnframes()))
+                if w.getframerate() != 24000 or w.getsampwidth() != 2 or w.getnchannels() != 1:
+                    raise RuntimeError(f"unexpected audio format {w.getparams()}")
+                pcm += w.readframes(w.getnframes())
         else:                                   # raw 24 kHz mono 16-bit PCM
-            frames.append(data)
+            pcm += data
+    return pcm, 24000
+
+
+def kokoro_pcm(turns):
+    """Backup: the open-source Kokoro voices, run on the GitHub robot itself (free, no key)."""
+    import numpy as np
+    from kokoro_onnx import Kokoro
+    k = Kokoro(str(KOKORO_DIR / "kokoro-v1.0.onnx"), str(KOKORO_DIR / "voices-v1.0.bin"))
+    out, rate = [], 24000
+    for t in turns:
+        samples, rate = k.create(t["text"], voice=KOKORO_VOICES.get(t["speaker"], "af_sarah"), speed=1.0, lang="en-us")
+        out += [np.asarray(samples, dtype=np.float32).ravel(), np.zeros(int(rate * 0.35), dtype=np.float32)]
+    audio = np.clip(np.concatenate(out), -1, 1)
+    return (audio * 32767).astype("<i2").tobytes(), int(rate)
+
+
+def make_audio(turns, path):
+    """Returns (seconds, voice used). Tries Gemini, falls back to Kokoro."""
+    try:
+        (pcm, rate), voice = gemini_pcm(turns), "gemini"
+    except Exception as e:
+        print("Gemini voice failed, using the Kokoro backup:", e)
+        (pcm, rate), voice = kokoro_pcm(turns), "kokoro"
     wav = path.with_suffix(".wav")
     with wave.open(str(wav), "wb") as w:
-        if params:
-            w.setparams(params)
-        else:
-            w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000)
-        for f in frames:
-            w.writeframes(f)
-    seconds = sum(len(f) for f in frames) // 48000
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate)
+        w.writeframes(pcm)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-ac", "1", "-b:a", "48k", str(path)], check=True)
     wav.unlink()
-    return seconds
+    return len(pcm) // (2 * rate), voice
 
 
 def gh(*args, check=True):
@@ -151,7 +176,7 @@ def main():
     tag, name = f"episode-{today.isoformat()}", f"epinava-public-health-brief-{today.isoformat()}.mp3"
     try:
         mp3 = ROOT / name
-        ep["seconds"] = make_audio(turns, mp3)
+        ep["seconds"], ep["voice"] = make_audio(turns, mp3)
         gh("release", "delete", tag, "--yes", "--cleanup-tag", check=False)
         gh("release", "create", tag, str(mp3), "--title", f"Public Health Brief, {day}",
            "--notes", f"{title}\n\nAI-generated audio discussion. Transcript: https://epipulse.github.io/website-/public_health_news.html",
