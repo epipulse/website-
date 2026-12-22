@@ -9,6 +9,7 @@ license: "CC BY"
 # Reference lists in Vancouver style (NLM Citing Medicine, numbered in order of citation)
 csl: vancouver.csl
 link-citations: true
+reference-section-title: "References"
 appendix-cite-as: display
 citation:
   type: article-journal
@@ -27,4 +28,6 @@ format:
       y: 2cm
     fontsize: 10.5pt
     toc: false
+    include-in-header:
+      - text: '#set bibliography(title: "References")'
 format-links: [typst]

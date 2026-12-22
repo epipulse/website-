@@ -33,6 +33,7 @@ fm = {
     "categories": [i["article_type"]],
     "abstract": "PASTE THE ABSTRACT HERE.",
     "keywords": mesh,
+    "bibliography": f"{aid}.bib",
     "citation": {"page": i["elocator"].strip(), **({"doi": i["doi"].strip()} if i.get("doi") else {})},
     "jeaph": {
         "id": aid, "demo": False, "thread": i["thread"].strip(), "stage": i["stage"],
@@ -55,7 +56,7 @@ body = """
 
 ## Introduction
 
-PASTE THE ARTICLE TEXT HERE (convert the accepted Word file with:
+PASTE THE ARTICLE TEXT HERE. See jeaph/_templates/jeaph-2027-0001.qmd for tables, figures and citations (convert the accepted Word file with:
 quarto pandoc accepted.docx -t markdown -o body.md).
 
 ## Methods
@@ -72,5 +73,8 @@ quarto pandoc accepted.docx -t markdown -o body.md).
 
 {{< include ../_article-map.qmd >}}
 """
+bib = out.with_suffix(".bib")
+if not bib.exists():
+    bib.write_text("@misc{replace_me,\n  title = {Replace with the article's references (BibTeX)},\n  year = {2027}\n}\n", encoding="utf-8")
 out.write_text("---\n" + yaml.dump(fm, Dumper=Dumper, sort_keys=False, allow_unicode=True, width=1000) + "---\n" + body, encoding="utf-8")
 print("created", out)

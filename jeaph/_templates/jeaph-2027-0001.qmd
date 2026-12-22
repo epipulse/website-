@@ -1,0 +1,147 @@
+---
+# ============================================================================
+#  JEAPH ARTICLE TEMPLATE
+#  1. Copy this file and the .bib file to jeaph/articles/, renamed to the
+#     article id in lower case (e.g. jeaph-2027-0001.qmd / jeaph-2027-0001.bib).
+#  2. Replace every [BRACKETED] value. Lines starting with # are notes; you may
+#     delete them. Keep the indentation (two spaces) exactly as it is.
+#  3. Preview: in the jeaph folder run  quarto render articles/<id>.qmd
+#  Layout, fonts, PDF, "Cite this", licence and the Vancouver reference list
+#  are added automatically. Do not add styling here.
+# ============================================================================
+
+title: "[Full title, sentence case, no full stop]"
+# Short title used in the PDF running header (optional, max ~60 characters)
+shorttitle: "[Short running title]"
+
+author:
+  - name: "[First author full name]"
+    affiliation: "[Department, Institution, City, State, Country]"
+    orcid: "[0000-0000-0000-0000]"
+    email: "[corresponding.author@example.org]"
+    corresponding: true
+  - name: "[Second author full name]"
+    affiliation: "[Department, Institution, City, Country]"
+    orcid: "[0000-0000-0000-0000]"
+  # add more authors with the same four-line block; delete orcid if none
+
+# Publication date (YYYY-MM-DD)
+date: "[2027-01-15]"
+
+categories:
+  # 1st: article type, exactly one of: Original research | Implementation study |
+  #      Systematic review | Narrative review | Policy analysis | Study protocol |
+  #      Short report | Letter | Editorial
+  - "[Original research]"
+
+abstract: |
+  **Background:** [text]
+  **Methods:** [text]
+  **Results:** [text]
+  **Conclusion:** [text]
+
+# 4-8 keywords, preferably MeSH terms (https://meshb.nlm.nih.gov)
+keywords:
+  - "[MeSH term 1]"
+  - "[MeSH term 2]"
+  - "[MeSH term 3]"
+
+# The reference file (BibTeX) that sits next to this file
+bibliography: jeaph-2027-0001.bib
+
+citation:
+  # Article number in the volume (e001, e002 ...), given by the office
+  page: "[e001]"
+  # DOI from Zenodo, filled in by the office at publication. Leave the line commented until then.
+  # doi: "10.5281/zenodo.[number]"
+
+# ----------------------------------------------------------------------------
+# Journal fields (they drive the evidence-to-action map). The office gives
+# you thread and stage; the six text lines are one or two sentences each,
+# taken from the abstract.
+# ----------------------------------------------------------------------------
+jeaph:
+  id: jeaph-2027-0001
+  demo: false
+  # problem thread id from the office, e.g. t2dm-first-line
+  thread: "[thread-id]"
+  # one of: signal | measure | understand | solution | test | implement | policy
+  stage: "[understand]"
+  article_type: "[Original research]"
+  problem: "[What public health problem does the article address?]"
+  contribution: "[What does this article add?]"
+  measure: "[How was it measured?]"
+  action: "[What action is proposed or tested?]"
+  implementation: "[What is needed to implement it?]"
+  next_questions: "[What should the next study answer?]"
+  # true if the article gives a concrete, ready-to-use action
+  actionable: false
+  # a policy or guideline it informed, e.g. "Cited in NPCDCS 2027 guidelines"; else null
+  policy: null
+  mesh:
+    - "[MeSH term 1]"
+    - "[MeSH term 2]"
+  # ids of earlier JEAPH articles it cites, e.g. [jeaph-2027-0003]
+  cites_internal: []
+  # key references with DOIs (for the map; the full list comes from the .bib file)
+  references:
+    - title: "[Title of a key reference]"
+      doi: "[10.xxxx/xxxxx]"
+---
+
+{{< include ../_article-top.qmd >}}
+
+## Introduction
+
+[Text. Cite references like this [@leung2012] or several together [@leung2012; @park2023]. Numbers and the reference list are made automatically.]
+
+## Methods
+
+### Study design and setting
+
+[Text]
+
+## Results
+
+[Text. Refer to tables and figures by their labels: @tbl-1 and @fig-1. The numbers are added automatically.]
+
+| Characteristic | Group A (n = 120) | Group B (n = 118) |
+|:---------------|------------------:|------------------:|
+| Age, years, mean (SD) | 42.1 (9.8) | 41.7 (10.2) |
+| Women, n (%) | 61 (50.8) | 58 (49.2) |
+
+: [Table caption, without "Table 1"; the number is added automatically] {#tbl-1}
+
+![[Figure caption, without "Figure 1". Source: if applicable.]](figures/jeaph-2027-0001/fig1.png){#fig-1 width=90%}
+
+## Discussion
+
+[Text]
+
+### Strengths and limitations
+
+[Text]
+
+## Conclusion
+
+[Text]
+
+## Declarations
+
+**Ethics approval:** [Committee name, approval number and date, or "Not applicable"]
+
+**Consent:** [Statement]
+
+**Funding:** [Funder and grant number, or "None"]
+
+**Competing interests:** [Statement, or "None declared"]
+
+**Author contributions (CRediT):** [Initials: Conceptualization, Methodology, Writing – original draft, ...]
+
+**Data availability:** [Where the data can be obtained, or why they cannot be shared]
+
+**Use of AI tools:** [Statement, or "None"]
+
+**Article history:** Received [1 October 2026] · Revised [30 November 2026] · Accepted [20 December 2026]
+
+{{< include ../_article-map.qmd >}}
