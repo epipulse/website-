@@ -307,6 +307,12 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 
     <section id="deck-wrap">
+      <div class="kw" id="kw-bar">
+        <input id="kw" type="search" placeholder="Find cards by word, e.g. inaugur, webinar, ranking" aria-label="Find cards by word">
+        <span id="kw-n" class="adm-small"></span>
+        <button type="button" id="kw-hide" class="adm-btn" hidden="">Hide all</button>
+        <button type="button" id="kw-undo" class="adm-btn ghost" hidden="">Undo</button>
+      </div>
       <div id="stack" class="stack" aria-live="polite"></div>
       <div class="adm-actions" id="acts">
         <button type="button" class="act no" data-act="hidden" title="Hide (← key)" aria-label="Hide">✕</button>
@@ -409,6 +415,10 @@ ul.task-list li input[type="checkbox"] {
 .card h3{margin:0;font-size:1.2rem;line-height:1.35;color:#113f47}
 .card .meta{font-size:.85rem;color:#5f6f69}
 .card .sum{font-size:.92rem;color:#33413d;margin:0;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.kw{max-width:520px;margin:.6rem auto 0;display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.kw input{flex:1 1 220px;padding:.45rem .8rem;border:1px solid #b7c4bf;border-radius:999px;font:inherit}
+.kw .adm-btn{padding:.35rem .8rem;font-size:.88rem}
+.kw .ghost{background:#fff;color:#0e6b61;border:1px solid #0e6b61}
 .brief-count{max-width:520px;margin:.4rem auto;font-size:.88rem;background:#f1f7f4;border:1px solid #cfe2da;border-radius:8px;padding:.45rem .7rem}
 .brief-count.low{background:#fff7e0;border-color:#f0d98c}
 .act.unsure{color:#2563eb;border-color:#bfdbfe}
@@ -783,6 +793,37 @@ function cardHtml(x) {
     ${isOpp ? dateFields(x) : ''}
   </article>`;
 }
+// ---------- find by word, hide all matches ----------
+let lastBulk = null;
+const kwWords = () => $('kw').value.toLowerCase().split(',').map(w => w.trim()).filter(Boolean);
+const kwMatch = x => { const w = kwWords(); if (!w.length) return true;
+  const t = [x.title, x.summary, x.org, x.label, x.type].join(' ').toLowerCase(); return w.some(k => t.includes(k)); };
+function kwInfo(n) {
+  const on = kwWords().length > 0;
+  $('kw-bar').hidden = deck === 'reports';
+  $('kw-n').textContent = on ? `${n} matching card${n === 1 ? '' : 's'}` : '';
+  $('kw-hide').hidden = !on || !n; $('kw-hide').textContent = `Hide all ${n}`;
+  $('kw-undo').hidden = !lastBulk;
+}
+$('kw').addEventListener('input', () => draw());
+$('kw-hide').addEventListener('click', async () => {
+  const list = pending(pool()).filter(kwMatch);
+  if (!list.length || !confirm(`Hide all ${list.length} cards matching "${$('kw').value.trim()}"?\n\nOpen a few first if you are not sure. You can undo straight after.`)) return;
+  const upd = {}, ids = [];
+  list.forEach(item => { const d = {k: item.kind, s: 'hidden', t: item.title.slice(0, 140), at: serverTimestamp(), by: me.uid, bn: credit()};
+    decisions[item.id] = d; upd['items.' + item.id] = d; ids.push(item.id); });
+  lastBulk = ids; $('kw').value = ''; draw();
+  try { await updateDoc(ref, upd); msg(`Hidden ${ids.length} cards.`); }
+  catch (e) { ids.forEach(id => delete decisions[id]); lastBulk = null; draw(); msg('Could not save: ' + esc(e.code || e.message), true); }
+});
+$('kw-undo').addEventListener('click', async () => {
+  if (!lastBulk) return;
+  const ids = lastBulk, upd = {}; lastBulk = null;
+  ids.forEach(id => { delete decisions[id]; upd['items.' + id] = deleteField(); }); draw();
+  await updateDoc(ref, upd).catch(e => msg('Could not undo: ' + esc(e.code || e.message), true));
+  msg(`Brought back ${ids.length} cards.`);
+});
+
 function draw() {
   counts();
   document.querySelectorAll('.adm-tabs [data-deck]').forEach(b => b.classList.toggle('active', b.dataset.deck === deck));
@@ -799,7 +840,8 @@ function draw() {
   $('hint-unsure').hidden = deck !== 'unsure'; if (deck === 'unsure') $('hint-items').hidden = true;
   document.querySelector('.act.unsure').hidden = deck === 'unsure' || deck === 'reports';
   document.querySelector('.act.pin').hidden = deck !== 'news';
-  const list = pending(pool());
+  const list = pending(pool()).filter(kwMatch);
+  kwInfo(list.length);
   const top = $('stack').querySelector('.card');
   // keep cards that are still pending so a half-typed date is not lost
   if (top && !top.style.opacity && list[0] && top.dataset.id === list[0].id && $('stack').children.length === Math.min(3, list.length)) return;
