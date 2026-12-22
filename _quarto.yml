@@ -13,6 +13,7 @@ project:
     - site-decisions.js
     - report.js
     - firebase-config.json
+    - CNAME
     - data/calendar-2027.json
     - data/epinava-health-calendar-2027.ics
     - gjph/*.html
@@ -21,7 +22,7 @@ project:
 website:
   title: "Epinava"
   description: "Epinava is a not-for-profit public health organisation in India: evidence, equity and action for healthier communities."
-  site-url: "https://epipulse.github.io/website-"
+  site-url: "https://epinava.org"
   favicon: images/epinava-mark.svg
   open-graph: true
   page-navigation: true

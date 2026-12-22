@@ -179,7 +179,7 @@ def main():
         ep["seconds"], ep["voice"] = make_audio(turns, mp3)
         gh("release", "delete", tag, "--yes", "--cleanup-tag", check=False)
         gh("release", "create", tag, str(mp3), "--title", f"Public Health Brief, {day}",
-           "--notes", f"{title}\n\nAI-generated audio discussion. Transcript: https://epipulse.github.io/website-/public_health_news.html",
+           "--notes", f"{title}\n\nAI-generated audio discussion. Transcript: https://epinava.org/public_health_news.html",
            "--latest=false")
         ep["audio"] = f"https://github.com/{REPO}/releases/download/{tag}/{name}"
         mp3.unlink()
