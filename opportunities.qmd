@@ -19,13 +19,15 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
     <input id="op-search" type="search" placeholder="Search (e.g. TB, ICMR, fellowship)…" aria-label="Search opportunities">
     <details class="op-group" data-key><summary>I am applying from</summary><div id="f-open"></div></details>
     <details class="op-group" data-key><summary>Area of interest</summary><div id="f-area"></div></details>
+    <details class="op-group" data-key><summary>Who can apply</summary><div id="f-audience"></div></details>
+    <details class="op-group" data-key><summary>What it pays for</summary><div id="f-pays"></div></details>
     <details class="op-group"><summary>Where it is</summary><div id="f-place"></div></details>
     <details class="op-group"><summary>Type</summary><div id="f-type"></div></details>
     <details class="op-group"><summary>Time limit</summary><div id="f-limit"></div></details>
-    <details class="op-group"><summary>For</summary><div id="f-audience"></div></details>
     <details class="op-group"><summary>Announced</summary><div id="f-announced"></div></details>
     <details class="op-group"><summary>Show</summary><div id="f-source"></div></details>
     <button id="op-reset" class="op-reset" type="button">Clear all filters</button>
+    <p id="op-saved" class="op-status" hidden>Your filters are remembered on this device for your next visit.</p>
   </div>
   <section>
     <div class="op-top"><p id="op-status" class="op-status">Loading…</p>
@@ -77,7 +79,8 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
     ['area', 'f-area', x => x.areas || []],
     ['open', 'f-open', x => OppFields.applicants(x)],
     ['place', 'f-place', x => [x.place || OppFields.NOT_STATED]],
-    ['audience', 'f-audience', x => x.audience || []],
+    ['audience', 'f-audience', x => OppFields.forWhom(x)],
+    ['pays', 'f-pays', x => OppFields.paysFor(x)],
   ];
   const chosen = {}; FACETS.forEach(f => chosen[f[0]] = new Set());
   let all = [], updated = '';
@@ -123,14 +126,14 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
 
   function matches(x, skip) {
     const q = $('op-search').value.trim().toLowerCase();
-    if (q && ![x.title, x.org, x.note, (x.areas || []).join(' '), x.type, x.place, x.open_to, x.open_countries].join(' ').toLowerCase().includes(q)) return false;
+    if (q && ![x.title, x.org, x.note, (x.areas || []).join(' '), x.type, x.place, x.open_to, x.open_countries, OppFields.forWhom(x).join(' '), (x.supports || []).join(' ')].join(' ').toLowerCase().includes(q)) return false;
     return FACETS.every(([k, , get]) => k === skip || !chosen[k].size || get(x).some(v => chosen[k].has(v)));
   }
   function drawFilters() {
     FACETS.forEach(([k, el, get]) => {
       const counts = {};
       all.filter(x => matches(x, k)).forEach(x => get(x).forEach(v => counts[v] = (counts[v] || 0) + 1));
-      const ORDER = LIMITS.concat(ANNOUNCED, OppFields.APPLICANTS);
+      const ORDER = LIMITS.concat(ANNOUNCED, OppFields.APPLICANTS, OppFields.AUDIENCES, [OppFields.GOVT], OppFields.SUPPORTS);
       const values = [...new Set(all.flatMap(get))].sort((a, b) => {
         const ia = ORDER.indexOf(a), ib = ORDER.indexOf(b);
         if (ia >= 0 || ib >= 0) return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
@@ -138,7 +141,7 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
         return last(a) - last(b) || first(b) - first(a) || a.localeCompare(b);
       });
       $(el).innerHTML = values.map(v => `<label><input type="checkbox" data-k="${k}" value="${esc(v)}" ${chosen[k].has(v) ? 'checked' : ''}> ${esc(v)}<span class="n">${counts[v] || 0}</span></label>`).join('') +
-        (k === 'open' ? '<p class="op-status">Includes calls open to any country. “Not stated”: check the announcement.</p>' : '');
+        (k === 'open' ? '<p class="op-status">Includes calls open to any country. “Not stated”: check the announcement.</p>' : k === 'audience' ? '<p class="op-status">Tick Not stated too, to see calls that don\'t say who can apply.</p>' : '');
       const sum = $(el).parentNode.querySelector('summary'); let b = sum.querySelector('b');
       if (!b) { b = document.createElement('b'); sum.appendChild(b); }
       b.textContent = chosen[k].size || '';
@@ -158,15 +161,28 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
         <div class="op-org">${esc(x.org)}</div>
         <div class="op-where">Open to: ${esc(OppFields.openText(x))}</div>
         ${x.note ? `<p class="op-note">${esc(x.note)}</p>` : ''}
-        <div class="op-meta">${x.source === 'Latest call' ? 'Announced ' + esc(fmt(x.date)) : 'Deadline: ' + esc(x.deadline)} · For: ${esc((x.audience || []).join(', '))}</div>
+        <div class="op-meta">${x.source === 'Latest call' ? 'Announced ' + esc(fmt(x.date)) : 'Deadline: ' + esc(x.deadline)} · For: ${esc(OppFields.forText(x))}${x.supports && x.supports.length ? ' · Pays for: ' + esc(x.supports.join('; ')) : ''}</div>
         <div style="display:flex;gap:.8rem;align-items:center">${OppShare.button(x, i)}${EpinavaReport.cardButton(x.title)}</div>
       </article>`).join('') || '<p>No opportunities match these filters.</p>';
   }
   function redraw() { drawFilters(); drawList(); }
-  document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (!k) return; e.target.checked ? chosen[k].add(e.target.value) : chosen[k].delete(e.target.value); redraw(); });
+  // a reader's own choice is kept in this browser only (nothing is sent anywhere)
+  const MINE = 'epinava-my-filters', KEEP = ['open', 'area', 'audience', 'pays', 'place', 'type'];
+  function remember() {
+    const o = {}; KEEP.forEach(k => { if (chosen[k].size) o[k] = [...chosen[k]]; });
+    try { Object.keys(o).length ? localStorage.setItem(MINE, JSON.stringify(o)) : localStorage.removeItem(MINE); $('op-saved').hidden = !Object.keys(o).length; } catch (_) { /* private window: not remembered */ }
+  }
+  function recall() {
+    try {
+      const o = JSON.parse(localStorage.getItem(MINE) || '{}'), known = k => new Set(all.flatMap(FACETS.find(f => f[0] === k)[2]));
+      KEEP.forEach(k => { const have = known(k); (Array.isArray(o[k]) ? o[k] : []).filter(v => have.has(v)).forEach(v => chosen[k].add(v)); });
+      $('op-saved').hidden = !KEEP.some(k => chosen[k].size);
+    } catch (_) { /* nothing saved */ }
+  }
+  document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (!k) return; e.target.checked ? chosen[k].add(e.target.value) : chosen[k].delete(e.target.value); remember(); redraw(); });
   $('op-search').addEventListener('input', redraw);
   $('op-sort').addEventListener('change', drawList);
-  $('op-reset').addEventListener('click', () => { FACETS.forEach(f => chosen[f[0]].clear()); $('op-search').value = ''; redraw(); });
+  $('op-reset').addEventListener('click', () => { FACETS.forEach(f => chosen[f[0]].clear()); $('op-search').value = ''; remember(); redraw(); });
 
   fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).then(async d => {
     d.latest = await EpinavaDecisions.applyOpportunities(d.latest || []);
@@ -174,8 +190,9 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
     // expired calls are removed every morning; this also hides any that closed since then
     all = (d.latest || []).concat(d.standing || []).map(derive).filter(x => !x._gone);
     // links from other pages: opportunities.html?type=Workshop / training / course&area=NCDs
-    [['type', 'type'], ['area', 'area'], ['from', 'open'], ['place', 'place'], ['for', 'audience'], ['limit', 'limit']].forEach(([p, k]) => { if (params.get(p)) (k === 'area' ? OppFields.areas([params.get(p)]) : [params.get(p)]).forEach(v => chosen[k].add(v)); });
+    [['type', 'type'], ['area', 'area'], ['from', 'open'], ['place', 'place'], ['for', 'audience'], ['pays', 'pays'], ['limit', 'limit']].forEach(([p, k]) => { if (params.get(p)) (k === 'area' ? OppFields.areas([params.get(p)]) : k === 'audience' && !OppFields.AUDIENCES.includes(params.get(p)) ? OppFields.audiences([params.get(p)]) : [params.get(p)]).forEach(v => chosen[k].add(v)); });
     if (params.get('region') === 'India') chosen.place.add('India');   // older links
+    if (!location.search) recall();                                         // a shared link shows what it links to
     // phones: only the two main filters start open, so the list is close to the top
     document.querySelectorAll('.op-group').forEach(g => g.open = innerWidth > 900 || (g.hasAttribute('data-key') && innerWidth > 600));
     if (params.get('q')) $('op-search').value = params.get('q');

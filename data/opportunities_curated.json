@@ -8,14 +8,18 @@
   ],
   "region": "India",
   "audience": [
-   "Researchers"
+   "Medical college faculty",
+   "Researchers & scientists"
   ],
   "url": "https://epms.icmr.org.in/",
   "deadline": "Calls through the year",
   "note": "Ad-hoc projects and centrally planned task-force studies; apply through the ICMR e-PMS portal.",
   "source": "Standing programme",
   "place": "India",
-  "open_to": "India"
+  "open_to": "India",
+  "supports": [
+   "Research project"
+  ]
  },
  {
   "title": "ICMR calls, fellowships and training",
@@ -26,15 +30,20 @@
   ],
   "region": "India",
   "audience": [
-   "Researchers",
-   "Students & early career"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Researchers & scientists"
   ],
   "url": "https://www.icmr.gov.in/",
   "deadline": "Check announcements",
   "note": "Fellowships, short-term studentships and capacity-building calls are announced on the ICMR website.",
   "source": "Standing programme",
   "place": "India",
-  "open_to": "India"
+  "open_to": "India",
+  "supports": [
+   "Fellowship or degree",
+   "Workshop & training"
+  ]
  },
  {
   "title": "Department of Health Research schemes",
@@ -46,15 +55,21 @@
   ],
   "region": "India",
   "audience": [
-   "Researchers",
-   "Health workers"
+   "Medical college faculty",
+   "Researchers & scientists",
+   "Health workers & clinicians",
+   "Government & institutions"
   ],
   "url": "https://dhr.gov.in/",
   "deadline": "Scheme-wise",
   "note": "Human resource development fellowships, grant-in-aid for health research and inter-sectoral convergence schemes.",
   "source": "Standing programme",
   "place": "India",
-  "open_to": "India"
+  "open_to": "India",
+  "supports": [
+   "Research project",
+   "Fellowship or degree"
+  ]
  },
  {
   "title": "Research grants and fellowships",
@@ -65,15 +80,19 @@
   ],
   "region": "India",
   "audience": [
-   "Researchers",
-   "Students & early career"
+   "PhD & early career",
+   "Researchers & scientists"
   ],
   "url": "https://www.anrfonline.in/",
   "deadline": "Calls through the year",
   "note": "India's national research funder (successor to SERB): core research grants, early-career and fellowship schemes.",
   "source": "Standing programme",
   "place": "India",
-  "open_to": "India"
+  "open_to": "India",
+  "supports": [
+   "Research project",
+   "Fellowship or degree"
+  ]
  },
  {
   "title": "Clinical and public health research fellowships",
@@ -84,16 +103,19 @@
   ],
   "region": "India",
   "audience": [
-   "Researchers",
-   "Students & early career",
-   "Health workers"
+   "PhD & early career",
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://www.indiaalliance.org/fellowships",
   "deadline": "Annual rounds",
   "note": "Early-career, intermediate and senior fellowships, including clinical and public health research.",
   "source": "Standing programme",
   "place": "India",
-  "open_to": "India"
+  "open_to": "India",
+  "supports": [
+   "Fellowship or degree"
+  ]
  },
  {
   "title": "Biotechnology Ignition Grant and innovation funding",
@@ -106,15 +128,18 @@
   ],
   "region": "India",
   "audience": [
-   "Researchers",
-   "NGOs"
+   "NGOs & non-profits",
+   "Start-ups & innovators"
   ],
   "url": "https://birac.nic.in/",
   "deadline": "Calls through the year",
   "note": "For health technology and innovation, including start-ups and not-for-profit innovators.",
   "source": "Standing programme",
   "place": "India",
-  "open_to": "India"
+  "open_to": "India",
+  "supports": [
+   "Innovation & product"
+  ]
  },
  {
   "title": "Research funding schemes",
@@ -125,14 +150,17 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers"
+   "Researchers & scientists"
   ],
   "url": "https://wellcome.org/research-funding",
   "deadline": "Scheme-wise",
   "note": "Discovery research, Climate & Health, Infectious Disease and Mental Health programmes; open to researchers in India.",
   "source": "Standing programme",
   "place": "United Kingdom",
-  "open_to": ""
+  "open_to": "",
+  "supports": [
+   "Research project"
+  ]
  },
  {
   "title": "Grants and calls for research on diseases of poverty",
@@ -146,15 +174,20 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers",
-   "Students & early career"
+   "PhD & early career",
+   "Researchers & scientists"
   ],
   "url": "https://tdr.who.int/grants",
   "deadline": "Call-wise",
   "note": "Implementation research, research training grants and small grants for low- and middle-income countries.",
   "source": "Standing programme",
   "place": "",
-  "open_to": "Low- and middle-income countries"
+  "open_to": "Low- and middle-income countries",
+  "supports": [
+   "Research project",
+   "Implementation & programmes",
+   "Workshop & training"
+  ]
  },
  {
   "title": "Funding for global health research training",
@@ -169,14 +202,18 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers"
+   "Researchers & scientists",
+   "Government & institutions"
   ],
   "url": "https://www.fic.nih.gov/Funding/Pages/default.aspx",
   "deadline": "Annual cycles",
   "note": "Research training and capacity programmes; many need a US partner institution.",
   "source": "Standing programme",
   "place": "United States",
-  "open_to": ""
+  "open_to": "",
+  "supports": [
+   "Workshop & training"
+  ]
  },
  {
   "title": "Grand Challenges",
@@ -187,15 +224,20 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers",
-   "NGOs"
+   "Researchers & scientists",
+   "NGOs & non-profits",
+   "Start-ups & innovators"
   ],
   "url": "https://gcgh.grandchallenges.org/",
   "deadline": "Call-wise",
   "note": "Seed grants for innovative global health and development ideas; short online applications.",
   "source": "Standing programme",
   "place": "",
-  "open_to": ""
+  "open_to": "",
+  "supports": [
+   "Research project",
+   "Innovation & product"
+  ]
  },
  {
   "title": "Funding opportunities",
@@ -208,15 +250,18 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers",
-   "NGOs"
+   "Researchers & scientists",
+   "NGOs & non-profits"
   ],
   "url": "https://idrc-crdi.ca/en/funding",
   "deadline": "Call-wise",
   "note": "Research for development in the Global South, including health systems, climate and gender.",
   "source": "Standing programme",
   "place": "Canada",
-  "open_to": ""
+  "open_to": "",
+  "supports": [
+   "Research project"
+  ]
  },
  {
   "title": "India Health Fund",
@@ -228,15 +273,19 @@
   ],
   "region": "India",
   "audience": [
-   "NGOs",
-   "Researchers"
+   "Researchers & scientists",
+   "NGOs & non-profits",
+   "Start-ups & innovators"
   ],
   "url": "https://www.indiahealthfund.org/",
   "deadline": "Call-wise",
   "note": "Supports innovations against infectious diseases such as TB and malaria.",
   "source": "Standing programme",
   "place": "India",
-  "open_to": ""
+  "open_to": "",
+  "supports": [
+   "Innovation & product"
+  ]
  },
  {
   "title": "Grants and partnerships",
@@ -250,14 +299,17 @@
   ],
   "region": "India",
   "audience": [
-   "NGOs"
+   "NGOs & non-profits"
   ],
   "url": "https://www.tatatrusts.org/",
   "deadline": "Programme-wise",
   "note": "Health, nutrition, water and sanitation, and livelihoods programmes with NGO partners.",
   "source": "Standing programme",
   "place": "India",
-  "open_to": ""
+  "open_to": "",
+  "supports": [
+   "Implementation & programmes"
+  ]
  },
  {
   "title": "Grants to civil society organisations",
@@ -271,14 +323,15 @@
   ],
   "region": "India",
   "audience": [
-   "NGOs"
+   "NGOs & non-profits"
   ],
   "url": "https://azimpremjifoundation.org/",
   "deadline": "Programme-wise",
   "note": "Philanthropic grants to NGOs, including health and nutrition.",
   "source": "Standing programme",
   "place": "India",
-  "open_to": "India"
+  "open_to": "India",
+  "supports": []
  },
  {
   "title": "CSR opportunities and NGO listings",
@@ -289,14 +342,15 @@
   ],
   "region": "India",
   "audience": [
-   "NGOs"
+   "NGOs & non-profits"
   ],
   "url": "https://www.csrbox.org/",
   "deadline": "Ongoing",
   "note": "Platform listing CSR calls and connecting NGOs with companies.",
   "source": "Standing programme",
   "place": "India",
-  "open_to": "India"
+  "open_to": "India",
+  "supports": []
  },
  {
   "title": "NGO Darpan registration (needed for most government grants)",
@@ -307,14 +361,15 @@
   ],
   "region": "India",
   "audience": [
-   "NGOs"
+   "NGOs & non-profits"
   ],
   "url": "https://ngodarpan.gov.in/",
   "deadline": "Any time",
   "note": "Free unique ID for registered NGOs; required by many ministries before funding.",
   "source": "Standing programme",
   "place": "India",
-  "open_to": "India"
+  "open_to": "India",
+  "supports": []
  },
  {
   "title": "Google for Nonprofits",
@@ -325,14 +380,15 @@
   ],
   "region": "Global",
   "audience": [
-   "NGOs"
+   "NGOs & non-profits"
   ],
   "url": "https://www.google.com/nonprofits/",
   "deadline": "Any time",
   "note": "Free Google Workspace, Ad Grants (up to US$10,000 a month in search ads) and YouTube features for registered NGOs.",
   "source": "Standing programme",
   "place": "Online",
-  "open_to": ""
+  "open_to": "",
+  "supports": []
  },
  {
   "title": "Free online public health courses",
@@ -347,15 +403,17 @@
   ],
   "region": "Global",
   "audience": [
-   "Health workers",
-   "Students & early career"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Health workers & clinicians"
   ],
   "url": "https://openwho.org/",
   "deadline": "Self-paced",
   "note": "Free WHO courses on outbreaks, emergencies and public health topics, with certificates.",
   "source": "Standing programme",
   "place": "Online",
-  "open_to": "Any country"
+  "open_to": "Any country",
+  "supports": []
  },
  {
   "title": "Systematic review and evidence training",
@@ -366,15 +424,17 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers",
-   "Students & early career"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Researchers & scientists"
   ],
   "url": "https://training.cochrane.org/",
   "deadline": "Self-paced and live",
   "note": "Interactive learning, webinars and workshops on systematic reviews and meta-analysis.",
   "source": "Standing programme",
   "place": "Online",
-  "open_to": "Any country"
+  "open_to": "Any country",
+  "supports": []
  },
  {
   "title": "Online courses including health research methods",
@@ -385,16 +445,18 @@
   ],
   "region": "India",
   "audience": [
-   "Students & early career",
-   "Health workers",
-   "Researchers"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://nptel.ac.in/",
   "deadline": "Semester-wise",
   "note": "Free courses with optional certification exams; includes health research courses by ICMR institutes.",
   "source": "Standing programme",
   "place": "Online",
-  "open_to": "Any country"
+  "open_to": "Any country",
+  "supports": []
  },
  {
   "title": "Short courses and training programmes",
@@ -407,16 +469,18 @@
   ],
   "region": "India",
   "audience": [
-   "Researchers",
-   "Health workers",
-   "Students & early career"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://www.nie.gov.in/",
   "deadline": "Announced through the year",
   "note": "Epidemiology and biostatistics training, field epidemiology and research methods courses.",
   "source": "Standing programme",
   "place": "India",
-  "open_to": ""
+  "open_to": "",
+  "supports": []
  },
  {
   "title": "Courses and training",
@@ -431,15 +495,17 @@
   ],
   "region": "India",
   "audience": [
-   "Health workers",
-   "Students & early career"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Health workers & clinicians"
   ],
   "url": "https://phfi.org/",
   "deadline": "Announced through the year",
   "note": "Postgraduate, short and online courses through PHFI and the Indian Institutes of Public Health.",
   "source": "Standing programme",
   "place": "India",
-  "open_to": ""
+  "open_to": "",
+  "supports": []
  },
  {
   "title": "Free research training and communities",
@@ -451,15 +517,16 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers",
-   "Health workers"
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://tghn.org/",
   "deadline": "Self-paced",
   "note": "Free e-learning on research methods, ethics and trial conduct, with certificates.",
   "source": "Standing programme",
   "place": "Online",
-  "open_to": "Any country"
+  "open_to": "Any country",
+  "supports": []
  },
  {
   "title": "Field epidemiology training network",
@@ -472,14 +539,15 @@
   ],
   "region": "Global",
   "audience": [
-   "Health workers"
+   "Health workers & clinicians"
   ],
   "url": "https://www.tephinet.org/",
   "deadline": "Ongoing",
   "note": "Network of field epidemiology training programmes; conferences and resources.",
   "source": "Standing programme",
   "place": "",
-  "open_to": ""
+  "open_to": "",
+  "supports": []
  },
  {
   "title": "WHO events, webinars and conferences",
@@ -490,16 +558,18 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers",
-   "Health workers",
-   "Students & early career"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://www.who.int/news-room/events",
   "deadline": "Ongoing",
   "note": "Calendar of WHO meetings, launches and webinars.",
   "source": "Standing programme",
   "place": "",
-  "open_to": ""
+  "open_to": "",
+  "supports": []
  },
  {
   "title": "IPHACON – national conference of the Indian Public Health Association",
@@ -510,16 +580,18 @@
   ],
   "region": "India",
   "audience": [
-   "Researchers",
-   "Health workers",
-   "Students & early career"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://iphaonline.org/",
   "deadline": "Annual; abstracts usually due 2–3 months before",
   "note": "Annual national public health conference with state chapter meetings; abstract and award paper sessions.",
   "source": "Standing programme",
   "place": "India",
-  "open_to": ""
+  "open_to": "",
+  "supports": []
  },
  {
   "title": "IAPSMCON – national conference of community medicine",
@@ -530,16 +602,19 @@
   ],
   "region": "India",
   "audience": [
-   "Researchers",
-   "Students & early career",
-   "Health workers"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Medical college faculty",
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://iapsm.org/",
   "deadline": "Annual (usually Feb–Mar); abstracts due a few months earlier",
   "note": "The main national meeting for community medicine faculty and residents; also state and zonal IAPSM conferences, and young-researcher award sessions.",
   "source": "Standing programme",
   "place": "India",
-  "open_to": ""
+  "open_to": "",
+  "supports": []
  },
  {
   "title": "IEA national conference (EPICON) and workshops",
@@ -551,16 +626,18 @@
   ],
   "region": "India",
   "audience": [
-   "Researchers",
-   "Students & early career",
-   "Health workers"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://ieaindia.org/",
   "deadline": "Annual; check the site for dates",
   "note": "Epidemiology conference with pre-conference workshops on study design and analysis.",
   "source": "Standing programme",
   "place": "India",
-  "open_to": ""
+  "open_to": "",
+  "supports": []
  },
  {
   "title": "World Congress of Epidemiology and regional meetings",
@@ -571,16 +648,20 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers",
-   "Students & early career",
-   "Health workers"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://ieaweb.org/",
   "deadline": "Every 3 years, with regional (South-East Asia) meetings in between",
   "note": "Global epidemiology congress; early-career bursaries are often offered.",
   "source": "Standing programme",
   "place": "",
-  "open_to": ""
+  "open_to": "",
+  "supports": [
+   "Travel & conference"
+  ]
  },
  {
   "title": "World Congress on Public Health",
@@ -592,16 +673,18 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers",
-   "Students & early career",
-   "Health workers"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://www.wfpha.org/",
   "deadline": "Usually every 2 years; abstracts about 6 months before",
   "note": "Global meeting of national public health associations (IPHA is a member).",
   "source": "Standing programme",
   "place": "",
-  "open_to": ""
+  "open_to": "",
+  "supports": []
  },
  {
   "title": "Union World Conference on Lung Health",
@@ -613,16 +696,20 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers",
-   "Students & early career",
-   "Health workers"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://theunion.org/",
   "deadline": "Annual (usually Nov); abstracts due around May",
   "note": "Largest TB and lung health conference; scholarships for low- and middle-income country participants.",
   "source": "Standing programme",
   "place": "",
-  "open_to": ""
+  "open_to": "",
+  "supports": [
+   "Travel & conference"
+  ]
  },
  {
   "title": "Global Symposium on Health Systems Research",
@@ -633,16 +720,20 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers",
-   "Students & early career",
-   "Health workers"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://healthsystemsglobal.org/",
   "deadline": "Every 2 years; abstracts a year before",
   "note": "Key meeting for health policy and systems research; early-career and LMIC support.",
   "source": "Standing programme",
   "place": "",
-  "open_to": ""
+  "open_to": "",
+  "supports": [
+   "Travel & conference"
+  ]
  },
  {
   "title": "APHA Annual Meeting and Expo",
@@ -653,16 +744,18 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers",
-   "Students & early career",
-   "Health workers"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://www.apha.org/events-and-meetings/annual",
   "deadline": "Annual (Oct–Nov); abstracts due about February",
   "note": "Large public health meeting; online participation options.",
   "source": "Standing programme",
   "place": "United States",
-  "open_to": ""
+  "open_to": "",
+  "supports": []
  },
  {
   "title": "European Public Health Conference",
@@ -674,16 +767,18 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers",
-   "Students & early career",
-   "Health workers"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://ephconference.eu/",
   "deadline": "Annual (Nov); abstracts due about May",
   "note": "Strong on policy, environmental health and health services research.",
   "source": "Standing programme",
   "place": "",
-  "open_to": ""
+  "open_to": "",
+  "supports": []
  },
  {
   "title": "ASTMH Annual Meeting",
@@ -696,16 +791,20 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers",
-   "Students & early career",
-   "Health workers"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://www.astmh.org/",
   "deadline": "Annual (Oct–Nov); abstracts due about April",
   "note": "Tropical medicine, malaria, NTDs and global health; travel awards for young researchers.",
   "source": "Standing programme",
   "place": "",
-  "open_to": ""
+  "open_to": "",
+  "supports": [
+   "Travel & conference"
+  ]
  },
  {
   "title": "ESCMID Global (clinical microbiology and infectious diseases)",
@@ -717,16 +816,20 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers",
-   "Students & early career",
-   "Health workers"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://www.escmid.org/",
   "deadline": "Annual (Apr); abstracts due about November",
   "note": "Infectious diseases and antimicrobial resistance; grants for young scientists.",
   "source": "Standing programme",
   "place": "",
-  "open_to": ""
+  "open_to": "",
+  "supports": [
+   "Travel & conference"
+  ]
  },
  {
   "title": "IAS conferences on HIV (AIDS / IAS conference)",
@@ -737,16 +840,20 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers",
-   "Students & early career",
-   "Health workers"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://www.iasociety.org/",
   "deadline": "Annual (July); abstracts due about January",
   "note": "HIV science and response; scholarships for participants from low- and middle-income countries.",
   "source": "Standing programme",
   "place": "",
-  "open_to": ""
+  "open_to": "",
+  "supports": [
+   "Travel & conference"
+  ]
  },
  {
   "title": "CUGH Global Health Conference",
@@ -758,15 +865,17 @@
   ],
   "region": "Global",
   "audience": [
-   "Researchers",
-   "Students & early career",
-   "Health workers"
+   "Students (UG, PG)",
+   "PhD & early career",
+   "Researchers & scientists",
+   "Health workers & clinicians"
   ],
   "url": "https://www.cugh.org/",
   "deadline": "Annual (Mar–Apr); abstracts due about October",
   "note": "Global health education and research; student poster competitions.",
   "source": "Standing programme",
   "place": "",
-  "open_to": ""
+  "open_to": "",
+  "supports": []
  }
 ]

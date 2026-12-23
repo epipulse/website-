@@ -40,6 +40,10 @@ include-in-header:
         <button type="button" id="kw-hide" class="adm-btn" hidden>Hide all</button>
         <button type="button" id="kw-undo" class="adm-btn ghost" hidden>Undo</button>
       </div>
+      <div class="kw" id="label-bar" hidden>
+        <select id="f-for" aria-label="Show cards for"></select>
+        <select id="f-pay" aria-label="Show cards that pay for"></select>
+      </div>
       <div id="stack" class="stack" aria-live="polite"></div>
       <div class="adm-actions" id="acts">
         <button type="button" class="act no" data-act="hidden" title="Hide (← key)" aria-label="Hide">✕</button>
@@ -76,6 +80,8 @@ include-in-header:
           <label>Only some countries? <input id="a-countries" maxlength="120" placeholder="e.g. Kenya, Malawi, Rwanda"></label>
           <fieldset class="a-areas"><legend>Area(s)</legend><div id="a-areas"></div></fieldset>
           <fieldset class="a-areas"><legend>For</legend><div id="a-aud"></div></fieldset>
+          <label><input type="checkbox" id="a-govt"> Government medical colleges only</label>
+          <fieldset class="a-areas"><legend>Pays for</legend><div id="a-sup"></div></fieldset>
           <div id="a-dates" class="a-dates"></div>
         </div>
         <button type="submit" class="adm-btn">Add to the website</button> <span id="a-msg" class="adm-small"></span>
@@ -106,7 +112,7 @@ include-in-header:
       <textarea id="invite" class="invite" rows="6" readonly></textarea>
       <button type="button" class="adm-btn" id="invite-copy">Copy message</button> <span id="invite-ok" class="adm-small"></span>
       <h3>3. Assign the work</h3>
-      <p class="adm-small">Change <b>Waiting</b> to <b>Volunteer</b>, then tick what they review and for which regions. No region ticked means all regions. <b>Removed</b> people can no longer save anything.</p>
+      <p class="adm-small">Change <b>Waiting</b> to <b>Volunteer</b>, then tick what they review. Under regions, who it is for and what it pays for, nothing ticked means all. Calls whose labels are not stated, or match nobody, come to you. <b>Removed</b> people can no longer save anything.</p>
       <div id="team-list"></div>
       <h3>4. Is everything covered?</h3>
       <div id="coverage"></div>
@@ -158,6 +164,7 @@ include-in-header:
 .card .sum{font-size:.92rem;color:#33413d;margin:0;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
 .kw{max-width:520px;margin:.6rem auto 0;display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
 .kw input{flex:1 1 220px;padding:.45rem .8rem;border:1px solid #b7c4bf;border-radius:999px;font:inherit}
+.kw select{flex:1 1 150px;min-width:0;padding:.4rem .6rem;border:1px solid #b7c4bf;border-radius:999px;font:inherit;font-size:.88rem}
 .kw .adm-btn{padding:.35rem .8rem;font-size:.88rem}
 .kw .ghost{background:#fff;color:#0e6b61;border:1px solid #0e6b61}
 .brief-count{max-width:520px;margin:.4rem auto;font-size:.88rem;background:#f1f7f4;border:1px solid #cfe2da;border-radius:8px;padding:.45rem .7rem}
@@ -182,11 +189,12 @@ include-in-header:
 .invite{width:100%;border:1px solid #b7c4bf;border-radius:8px;padding:.6rem;font:inherit;font-size:.9rem;margin-bottom:.4rem}
 .tm .grp{flex:1 1 100%;font-size:.88rem}.tm .grp b{display:block;font-size:.8rem;color:#5f6f69}
 .cov{width:100%;border-collapse:collapse;font-size:.88rem}.cov td,.cov th{text-align:left;padding:.35rem .4rem;border-bottom:1px solid #eef2f0}.cov .none{color:#b42318;font-weight:700}
-.stack.tall{height:600px}
+.stack.tall{height:680px}
 .card .who{display:grid;grid-template-columns:1fr 1fr;gap:.4rem .7rem;font-size:.82rem}
 .card .who label{display:flex;flex-direction:column;gap:.15rem;font-weight:600}
 .card .who .wide{grid-column:1 / -1}
 .card .who select,.card .who input[type=text]{width:100%;min-width:0;padding:.3rem .4rem;border:1px solid #b7c4bf;border-radius:8px;font:inherit}
+.card .who details.ask summary{color:#9a3412;font-weight:700}
 .card .who select.ask{border:2px solid #f59e0b;background:#fff7ed}
 .card .who .areas{max-height:130px;overflow-y:auto;touch-action:pan-y;border:1px solid #dde6e2;border-radius:8px;padding:.3rem .5rem}
 .card .who .areas label{flex-direction:row;font-weight:400;align-items:center;padding:.12rem 0}
@@ -232,7 +240,7 @@ include-in-header:
 .adm-links{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:.5rem}
 .adm-links li{border:1px solid #dde6e2;border-radius:10px;padding:.5rem .8rem}
 .adm-links small{display:block;color:#5f6f69}
-@media(max-width:600px){.stack{height:520px}.stack.tall{height:660px}.card h3{font-size:1.08rem}}
+@media(max-width:600px){.stack{height:520px}.stack.tall{height:740px}.card h3{font-size:1.08rem}}
 </style>
 
 <script type="module">
@@ -269,21 +277,31 @@ const [newsData, oppData] = await Promise.all([
   fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({latest: []})),
 ]);
 news = (newsData.items || []).map(x => ({kind: 'news', id: keyId('news', x.title), title: x.title, url: x.link, org: x.source, date: x.date, label: x.category, summary: x.summary, lane: OppFields.newsLane(x.category, x.title, x.source)}));
-opps = (oppData.latest || []).map(x => ({kind: 'opportunity', id: keyId('opportunity', x.title), title: x.title, url: x.url, org: x.org, date: x.date, label: x.type, region: x.region, place: x.place || '', open: x.open_to || '', countries: x.open_countries || '', lane: OppFields.lane(x), areas: OppFields.areas(x.areas), deadline: x.deadline_date || '', rolling: !!x.rolling, es: x.event_start || '', ee: x.event_end || '', ab: x.abstract_date || '', event: EVENT_RX.test(x.type), conf: /conference|symposium|congress|summit/i.test(x.type + ' ' + x.title)}));
+opps = (oppData.latest || []).map(x => ({kind: 'opportunity', id: keyId('opportunity', x.title), title: x.title, url: x.url, org: x.org, date: x.date, label: x.type, region: x.region, place: x.place || '', open: x.open_to || '', countries: x.open_countries || '', lane: OppFields.lane(x), areas: OppFields.areas(x.areas), audience: OppFields.audiences(x.audience), supports: x.supports || [], govt_college: x.govt_college || '', type: x.type || '', deadline: x.deadline_date || '', rolling: !!x.rolling, es: x.event_start || '', ee: x.event_end || '', ab: x.abstract_date || '', event: EVENT_RX.test(x.type), conf: /conference|symposium|congress|summit/i.test(x.type + ' ' + x.title)}));
 
 const wantDeck = location.hash.slice(1);
 const isUnsure = x => (decisions[x.id] || {}).s === 'unsure';
 // calls that close soonest come first, then the newest without a date
 const nextDate = x => [x.ab, x.deadline, x.es].filter(d => d && d >= new Date().toISOString().slice(0, 10)).sort()[0] || '9999';
 opps.sort((a, b) => nextDate(a).localeCompare(nextDate(b)) || String(b.date).localeCompare(String(a.date)));
-// review regions: people see only the cards of their regions (none chosen = all); the admin can switch to everything
-let showAll = false;
+// review regions: people see only the cards of their regions; the admin can switch to everything
+// (none chosen = all), and of the labels ticked for them: who a call is for and what it pays for.
+// Cards in a volunteer's region and deck whose labels match no volunteer (often "Not stated") come to the admin.
+let showAll = false, onlyFor = '', onlyPays = '';
+const DECK_OF = x => x.kind === 'news' ? 'news' : x.event ? 'events' : 'calls';
+const inLane = (p, x) => (p.decks || []).includes(DECK_OF(x)) && (!(p.lanes || []).length || p.lanes.includes(x.lane));
+const covers = (p, x) => inLane(p, x) && (x.kind === 'news' || OppFields.matchesLabels(p, x));
+const volunteers = () => people.filter(p => p.role === 'volunteer');
+const leftOver = x => { const near = volunteers().filter(p => inLane(p, x)); return near.length > 0 && !near.some(p => covers(p, x)); };
+const nobody = x => !(!myLanes() || myLanes().includes(x.lane)) && !volunteers().some(p => inLane(p, x));
 const myLanes = () => (me && me.lanes && me.lanes.length ? me.lanes : null);
-const inShare = x => (owner && showAll) || !myLanes() || myLanes().includes(x.lane);
+const inShare = x => owner ? showAll || !myLanes() || myLanes().includes(x.lane) || leftOver(x)
+  : (!myLanes() || myLanes().includes(x.lane)) && (x.kind === 'news' || OppFields.matchesLabels(me, x));
+const labelFilter = x => x.kind !== 'opportunity' || ((!onlyFor || OppFields.forWhom(x).includes(onlyFor)) && (!onlyPays || x.event || OppFields.paysFor(x).includes(onlyPays)));
 const deckItems = d => d === 'news' ? news : opps.filter(x => x.event === (d === 'events'));
 const pool = () => deck === 'reports' ? reports : deck === 'unsure' ? news.concat(opps).filter(isUnsure) : deckItems(deck).filter(inShare);
 const pending = (list, unsureToo) => list.filter(x => x.kind === 'report' ? !done[x.id] : unsureToo ? isUnsure(x) : !decisions[x.id]);
-const waiting = () => pending(pool(), deck === 'unsure');
+const waiting = () => pending(pool(), deck === 'unsure').filter(labelFilter);
 const SITE = location.pathname.replace(/admin\.html$/, '');
 
 // ---------- sign-in ----------
@@ -364,12 +382,13 @@ const KINDS = [
   ['intconf', 'International conference', 'events', 'International conference'],
 ];
 const AREAS = OppFields.AREAS;
-const AUD = ['Researchers', 'Students & early career', 'Health workers', 'NGOs'];
+const AUD = OppFields.AUDIENCES, SUP = OppFields.SUPPORTS;
 const NEWS_CATS = ['India', 'Global', 'Research', 'Policy & programmes', 'Outbreaks'];
 function fillAddKinds() {
   $('a-kind').innerHTML = KINDS.filter(k => allowed.includes(k[2])).map(k => `<option value="${k[0]}">${esc(k[1])}</option>`).join('');
   $('a-areas').innerHTML = AREAS.map(a => `<label><input type="checkbox" value="${esc(a)}"> ${esc(a)}</label>`).join('');
-  $('a-aud').innerHTML = AUD.map(a => `<label><input type="checkbox" value="${esc(a)}" ${a === 'Researchers' ? 'checked' : ''}> ${esc(a)}</label>`).join('');
+  $('a-aud').innerHTML = AUD.map(a => `<label><input type="checkbox" value="${esc(a)}"> ${esc(a)}</label>`).join('');
+  $('a-sup').innerHTML = SUP.map(a => `<label><input type="checkbox" value="${esc(a)}"> ${esc(a)}</label>`).join('');
   $('a-place').innerHTML = OppFields.placeOptions('India'); $('a-open').innerHTML = OppFields.openOptions('');
   addKindChanged();
 }
@@ -398,7 +417,8 @@ $('add-form').addEventListener('submit', async e => {
   else Object.assign(item, {type: meta[3], region: $('a-place').value === 'India' || $('a-open').value === 'India' ? 'India' : 'Global',
     place: $('a-place').value, open_to: $('a-open').value, open_countries: $('a-countries').value.trim(),
     areas: [...$('a-areas').querySelectorAll(':checked')].map(c => c.value).slice(0, 4),
-    audience: [...$('a-aud').querySelectorAll(':checked')].map(c => c.value)});
+    audience: [...$('a-aud').querySelectorAll(':checked')].map(c => c.value),
+    supports: [...$('a-sup').querySelectorAll(':checked')].map(c => c.value), govt_college: $('a-govt').checked ? 'only' : ''});
   if (!isNews && !item.areas.length) item.areas = ['All areas'];
   // the matching decision gives it the dates and the "Added by" credit (also if the robot finds it later)
   const d = Object.assign({k: kind, s: 'approved', t: title.slice(0, 140), at: serverTimestamp(), by: me.uid, bn: credit()}, dateVals);
@@ -438,7 +458,7 @@ async function loadTeam() {
   onSnapshot(collection(db, 'people'), snap => {
     people = snap.docs.map(d => Object.assign({uid: d.id}, d.data()));
     $('c-team').textContent = people.filter(p => p.role === 'pending' && p.uid !== (me && me.uid)).length || '';
-    if (deck === 'team') drawTeam();
+    if (deck === 'team') drawTeam(); else draw();
   }, () => {});
 }
 function drawTeam() {
@@ -451,18 +471,21 @@ function drawTeam() {
       <select data-role aria-label="Role">${['pending', 'volunteer', 'removed'].map(r => `<option value="${r}" ${p.role === r ? 'selected' : ''}>${{pending: 'Waiting', volunteer: 'Volunteer', removed: 'Removed'}[r]}</option>`).join('')}</select>
       <div class="decks">${DECKS.map(([k, n]) => `<label><input type="checkbox" data-deckbox="${k}" ${(p.decks || []).includes(k) ? 'checked' : ''}> ${n}</label>`).join('')}</div>
       <div class="grp"><b>Regions</b><div class="decks">${laneBoxes(p.lanes, 'data-lanebox')}</div></div>
+      <div class="grp"><b>Who can apply</b><div class="decks">${labelBoxes(AUD, p.audience, 'data-audbox')}</div></div>
+      <div class="grp"><b>What it pays for</b><div class="decks">${labelBoxes(SUP, p.supports, 'data-supbox')}</div></div>
     </div>`).join('') || '<p class="adm-small">Nobody has signed in to help yet. Send the message in step 2.</p>';
 }
-const laneBoxes = (chosen, attr) => OppFields.LANES.map(l => `<label><input type="checkbox" ${attr}="${esc(l)}" ${(chosen || []).includes(l) ? 'checked' : ''}> ${esc(l)}</label>`).join('');
+const laneBoxes = (chosen, attr) => labelBoxes(OppFields.LANES, chosen, attr);
+const labelBoxes = (all, chosen, attr) => all.map(l => `<label><input type="checkbox" ${attr}="${esc(l)}" ${(chosen || []).includes(l) ? 'checked' : ''}> ${esc(l)}</label>`).join('');
 function drawTeamHelp() {
   $('my-lanes').innerHTML = `<div class="decks">${laneBoxes(me.lanes, 'data-mylane')}</div><span class="adm-small">${me.lanes && me.lanes.length ? '' : 'Nothing ticked: you see every region.'}</span>`;
   $('invite').value = `Thank you for offering to help Epinava! You will check public health calls and news from your phone, a few minutes a day.\n\n1. Open ${location.origin}${location.pathname}\n2. Sign in with your Google account.\n3. Under "Me", set the name to show on the website.\n4. Tell me when you have done this and which region or topic you prefer. I will then switch on your cards.\n\nEach day: open the same link, open the announcement on the card, check who may apply and the closing date, then swipe right to keep, left to hide, or up if you are not sure.`;
-  const vols = people.filter(p => p.role === 'volunteer'), D3 = DECKS.slice(0, 3);
+  const vols = volunteers(), D3 = DECKS.slice(0, 3);
   $('coverage').innerHTML = `<table class="cov"><tr><th>Region</th>${D3.map(d => `<th>${esc(d[1])}</th>`).join('')}</tr>${OppFields.LANES.map(l => `<tr><td><b>${esc(l)}</b></td>${D3.map(([k]) => {
-    const n = pending(deckItems(k).filter(x => x.lane === l)).length;
+    const here = pending(deckItems(k).filter(x => x.lane === l)), n = here.length, left = here.filter(leftOver).length;
     const who = vols.filter(p => (p.decks || []).includes(k) && (!(p.lanes || []).length || p.lanes.includes(l))).map(p => p.publicName || p.name);
     if (!myLanes() || myLanes().includes(l)) who.unshift('You');
-    return `<td>${n} waiting<br><span class="${who.length ? '' : 'none'}">${esc(who.join(', ') || 'Nobody yet')}</span></td>`;
+    return `<td>${n} waiting<br><span class="${who.length ? '' : 'none'}">${esc(who.join(', ') || 'Nobody yet')}</span>${left ? `<br>${left} of these stay with you` : ''}</td>`;
   }).join('')}</tr>`).join('')}</table>`;
 }
 $('my-lanes').addEventListener('change', async () => {
@@ -480,7 +503,8 @@ $('team-list').addEventListener('change', async e => {
   const role = row.querySelector('[data-role]').value;
   const decks = [...row.querySelectorAll('[data-deckbox]:checked')].map(b => b.dataset.deckbox);
   const lanes = [...row.querySelectorAll('[data-lanebox]:checked')].map(b => b.dataset.lanebox);
-  try { await updateDoc(doc(db, 'people', row.dataset.uid), {role, decks, lanes}); }
+  const audience = [...row.querySelectorAll('[data-audbox]:checked')].map(b => b.dataset.audbox), supports = [...row.querySelectorAll('[data-supbox]:checked')].map(b => b.dataset.supbox);
+  try { await updateDoc(doc(db, 'people', row.dataset.uid), {role, decks, lanes, audience, supports}); }
   catch (err) { msg('Could not update the team: ' + esc(err.code || err.message), true); }
 });
 
@@ -519,6 +543,11 @@ async function decide(item, status, redraw = true) {
       let ar = [...card.querySelectorAll('[data-ar]:checked')].map(b => b.dataset.ar);
       if (ar.length > 1) ar = ar.filter(a => a !== 'All areas');
       if (ar.length && ar.join('|') !== (item.areas || []).join('|')) d.ar = ar;   // only if the reviewer changed them
+      [['au', 'audience'], ['su', 'supports']].forEach(([k, f]) => {
+        const v = [...card.querySelectorAll(`[data-${k}]:checked`)].map(b => b.dataset[k]);
+        if (v.join('|') !== (item[f] || []).join('|') && card.querySelector(`[data-${k}]`)) d[k] = v;   // may be empty: a wrong tick taken off
+      });
+      const gm = card.querySelector('[data-gm]').checked; if (gm !== (item.govt_college === 'only')) d.gm = gm;
     }
   }
   lastAction = item.id;
@@ -550,11 +579,15 @@ function briefCount() {
 function shareBar(left) {
   const mine = ['news', 'calls', 'events'].filter(d => allowed.includes(d));
   const n = mine.reduce((t, d) => t + left[d], 0), lanes = myLanes();
+  const all = owner ? pending(news.concat(opps)) : [];
+  const alone = all.filter(nobody).length, extra = lanes ? all.filter(x => !lanes.includes(x.lane) && leftOver(x)).length : 0;
   // rough guide: 10 seconds for a headline, 1 minute for a call or event (its page has to be opened)
   const min = Math.ceil(mine.reduce((t, d) => t + left[d] * (d === 'news' ? 1 / 6 : 1), 0));
   $('share-bar').hidden = !mine.includes(deck);
   $('share-txt').innerHTML = `<b>${owner && showAll ? 'All regions' : lanes ? esc(lanes.join(', ')) : 'All regions'}:</b> ${n} card${n === 1 ? '' : 's'} left in all, about ${min} minute${min === 1 ? '' : 's'}.` +
-    (min > 30 ? ' Calls that close soonest come first, so you can stop when your time is up.' : '');
+    (min > 30 ? ' Calls that close soonest come first, so you can stop when your time is up.' : '') +
+    (owner && lanes && !showAll && extra ? ` This includes ${extra} from other regions that no volunteer's labels match.` : '') +
+    (owner && lanes && !showAll && alone ? ` <b>${alone} more ${alone === 1 ? 'has' : 'have'} no reviewer yet</b> (see Team).` : '');
   $('share-all').hidden = !owner || !lanes;
   $('share-all').textContent = showAll ? 'Show only mine' : 'Show all';
 }
@@ -595,11 +628,17 @@ function dateFields(x) {
   return `<div class="date">${f('d', 'Closing date', x.deadline)}<label class="row"><input type="checkbox" data-f="r" ${x.rolling ? 'checked' : ''}> Open, no fixed date</label></div>`;
 }
 // where it is, who may apply, areas: filled in by the robot when the headline says so, corrected here
+// a closed line that shows the ticks and opens to change them
+const tick = (label, k, all, on) => `<details class="wide ${on.length ? '' : 'ask'}"><summary>${label}: ${esc(on.join('; ') || 'not stated, tap to tick')}</summary><div class="areas">${
+  all.map(a => `<label><input type="checkbox" data-${k}="${esc(a)}" ${on.includes(a) ? 'checked' : ''}> ${esc(a)}</label>`).join('')}</div></details>`;
 function whoFields(x) {
   return `<div class="who">
     <label>Where it is <select data-f="pl">${OppFields.placeOptions(x.place)}</select></label>
     <label>Who may apply <select data-f="op" class="${x.open ? '' : 'ask'}">${OppFields.openOptions(x.open)}</select></label>
     <label class="wide">Only some countries? <input type="text" data-f="oc" maxlength="120" value="${esc(x.countries)}" placeholder="e.g. Kenya, Malawi, Rwanda"></label>
+    ${tick('Who can apply', 'au', AUD, x.audience)}
+    ${x.event ? '' : tick('Pays for', 'su', SUP, x.supports)}
+    <label class="row wide"><input type="checkbox" data-gm ${x.govt_college === 'only' ? 'checked' : ''}> Government medical colleges only</label>
     <details class="wide"><summary>Areas: ${esc((x.areas || []).join(', '))}</summary><div class="areas">${AREAS.map(a => `<label><input type="checkbox" data-ar="${esc(a)}" ${(x.areas || []).includes(a) ? 'checked' : ''}> ${esc(a)}</label>`).join('')}</div></details>
   </div>`;
 }
@@ -632,11 +671,14 @@ const kwMatch = x => { const w = kwWords(); if (!w.length) return true;
   const t = [x.title, x.summary, x.org, x.label, x.type].join(' ').toLowerCase(); return w.some(k => t.includes(k)); };
 function kwInfo(n) {
   const on = kwWords().length > 0;
-  $('kw-bar').hidden = deck === 'reports';
+  $('kw-bar').hidden = deck === 'reports'; $('label-bar').hidden = !['calls', 'events'].includes(deck); $('f-pay').hidden = deck === 'events';
   $('kw-n').textContent = on ? `${n} matching card${n === 1 ? '' : 's'}` : '';
   $('kw-hide').hidden = !on || !n; $('kw-hide').textContent = `Hide all ${n}`;
   $('kw-undo').hidden = !lastBulk;
 }
+$('f-for').innerHTML = '<option value="">For: everyone</option>' + AUD.concat(OppFields.GOVT, OppFields.NOT_STATED).map(a => `<option value="${esc(a)}">For: ${esc(a)}</option>`).join('');
+$('f-pay').innerHTML = '<option value="">Pays for: anything</option>' + SUP.concat(OppFields.NOT_STATED).map(a => `<option value="${esc(a)}">Pays for: ${esc(a)}</option>`).join('');
+$('label-bar').addEventListener('change', () => { onlyFor = $('f-for').value; onlyPays = $('f-pay').value; $('stack').innerHTML = ''; draw(); });
 $('kw').addEventListener('input', () => draw());
 $('kw-hide').addEventListener('click', async () => {
   const list = waiting().filter(kwMatch);
@@ -679,7 +721,7 @@ function draw() {
   // keep cards that are still pending so a half-typed date is not lost
   if (top && !top.style.opacity && list[0] && top.dataset.id === list[0].id && $('stack').children.length === Math.min(3, list.length)) return;
   $('stack').innerHTML = list.length ? list.slice(0, 3).map(cardHtml).join('')
-    : `<div class="empty"><div class="big">✓</div><p><strong>All reviewed.</strong><br>${deck === 'reports' ? 'No reader reports waiting.' : 'New items arrive every morning.'}${owner && myLanes() && !showAll && deck !== 'reports' && deck !== 'unsure' ? '<br>Press <b>Show all</b> to see the other regions.' : ''}</p></div>`;
+    : `<div class="empty"><div class="big">✓</div><p><strong>${(onlyFor || onlyPays) && ['calls', 'events'].includes(deck) ? 'No cards match this filter.' : 'All reviewed.'}</strong><br>${deck === 'reports' ? 'No reader reports waiting.' : 'New items arrive every morning.'}${owner && myLanes() && !showAll && deck !== 'reports' && deck !== 'unsure' ? '<br>Press <b>Show all</b> to see the other regions.' : ''}</p></div>`;
   wire();
 }
 function drawHistory() {

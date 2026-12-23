@@ -23,8 +23,22 @@ for title, area in [("Diploma in travel medicine: apply now", "Travel medicine")
         bad.append((title, f.areas_of(title)))
 if f.areas_of("Scholarships for health workers in primary care") != ["Health systems & policy"]:
     bad.append("health workers must not count as occupational health")
+for title, typ, who, pays in [
+    ("ISEF 2027: South Korea invites Indian scholars for international research fellowship", "Fellowship / scholarship", ["Researchers & scientists"], ["Fellowship or degree"]),
+    ("Seed grants for faculty of government medical colleges to conduct clinical trials", "Funding / call for proposals", ["Medical college faculty"], ["Research project", "Clinical trial"]),
+    ("AHAIC 2027 Media Scholarship in Rwanda for African Health Journalists", "Fellowship / scholarship", ["Other (such as journalists)"], ["Travel & conference"]),
+    ("Travel grants for young researchers", "Funding / call for proposals", ["PhD & early career"], ["Travel & conference"]),
+    ("ICMR invites applications for assistive technology research centres", "Funding / call for proposals", [], ["Centre or equipment"]),
+    ("Implementation research grants for NGOs", "Funding / call for proposals", ["Researchers & scientists", "NGOs & non-profits"], ["Research project", "Implementation & programmes"]),
+    ("Call for Applications: The Aranyani Earth Grant (India)", "Funding / call for proposals", [], []),
+    ("Hospital preparedness training workshop", "Workshop / training / course", [], []),
+]:
+    if (f.audience_of(title), f.supports_of(title, typ)) != (who, pays):
+        bad.append((title, f.audience_of(title), f.supports_of(title, typ)))
+if f.govt_college("Seed grants for government medical colleges") != "only" or f.upgrade_audience(["NGOs", "Students & early career"]) != f.AUDIENCES[:2] + ["NGOs & non-profits"]:
+    bad.append("government medical college mark or old names")
 js = (Path(__file__).resolve().parent.parent / "opp-fields.js").read_text(encoding="utf-8")
-for label in [a for a, _ in f.AREA_RULES] + list(f.COUNTRIES) + f.OPEN_TO + f.OTHER_PLACES:
+for label in [a for a, _ in f.AREA_RULES] + list(f.COUNTRIES) + f.OPEN_TO + f.OTHER_PLACES + f.AUDIENCES + f.SUPPORTS + [f.GOVT_COLLEGE] + list(f.OLD_AUDIENCES):
     if not re.search(r"'" + re.escape(label) + r"'", js):
         bad.append(f"missing in opp-fields.js: {label}")
 print("\n".join(map(str, bad)) or "all good")

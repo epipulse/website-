@@ -60,7 +60,7 @@
     const D = await load();
     const have = new Set(items.map(x => keyId('opportunity', x.title)));
     D.manual('opportunity').filter(x => !have.has(x._id)).forEach(x => items.unshift({title: x.title, org: x.org, type: x.type, areas: x.areas || ['All areas'],
-      region: x.region || 'India', place: x.place || '', open_to: x.open_to || '', open_countries: x.open_countries || '', audience: x.audience || ['Researchers'], url: x.url, date: x.date, note: x.summary || '',
+      region: x.region || 'India', place: x.place || '', open_to: x.open_to || '', open_countries: x.open_countries || '', audience: x.audience || [], supports: x.supports || [], govt_college: x.govt_college || '', url: x.url, date: x.date, note: x.summary || '',
       deadline: 'Not stated', deadline_date: '', source: 'Latest call'}));
     return items.filter(x => {
       const d = D.get('opportunity', x.title); if (!d) return true;
@@ -72,6 +72,9 @@
       if (d.op) x.open_to = d.op;
       if (d.oc) x.open_countries = d.oc;
       if (d.ar && d.ar.length) x.areas = d.ar;
+      if (d.au) x.audience = d.au;
+      if (d.su) x.supports = d.su;
+      if (d.gm != null) x.govt_college = d.gm ? 'only' : '';
       if (d.r) { x.rolling = true; x.deadline_date = ''; x.deadline = 'Open (no fixed closing date)'; }
       else if (d.d) x.deadline_date = d.d;
       if (d.es) x.event_start = d.es;

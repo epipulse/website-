@@ -155,10 +155,16 @@ def apply_deadline(item, D, today):
         item["checked"] = True
         if d.get("bn"):
             item["added_by"] = d["bn"]          # "Added by" credit on the website
-        # corrected by the reviewer: place, who may apply, countries (if only some), areas
+        # corrected by the reviewer: place, who may apply, countries (if only some), areas,
+        # who it is for, what it pays for, whether government medical colleges can apply
         for key, field in (("pl", "place"), ("op", "open_to"), ("oc", "open_countries"), ("ar", "areas")):
             if d.get(key):
                 item[field] = d[key]
+        for key, field in (("au", "audience"), ("su", "supports")):      # may be empty: a wrong tick taken off
+            if key in d:
+                item[field] = d[key]
+        if "gm" in d:
+            item["govt_college"] = "only" if d["gm"] else ""
     if d.get("r"):
         item["deadline_date"], item["rolling"], item["deadline"] = "", True, "Open (no fixed closing date)"
         return True
@@ -197,28 +203,20 @@ def classify(title, default_type, region_hint, org=""):
     areas = opp_fields.areas_of(title)
     place, opened = opp_fields.place_of(title, org), opp_fields.open_to(title)
     region = opp_fields.region_of(place, opened, "India" if re.search(r"NITI|state govt|rupees|₹|\bRs\b", title, re.I) else region_hint)
-    who = []
-    if re.search(r"\bNGOs?\b|civil society|CSR|non-?profit|organisations|organizations", title, re.I):
-        who.append("NGOs")
-    if re.search(r"student|early.career|young|doctoral|phd|postdoc|master|scholar", title, re.I):
-        who.append("Students & early career")
-    if re.search(r"nurs|health worker|ASHA|doctor|clinician|frontline|practitioner", title, re.I):
-        who.append("Health workers")
-    if not who or re.search(r"research|scientist|investigator|grant", title, re.I):
-        who.append("Researchers")
     if typ == "Conference / webinar":
         if re.search(r"webinar|online|virtual|web series", title, re.I):
             typ = "Webinar / online event"
         else:
             typ = "National conference (India)" if region == "India" else "International conference"
-    return typ, areas, region, sorted(set(who)), place, opened
+    return typ, areas, region, opp_fields.audience_of(title), place, opened
 
 
 def refresh_fields(item):
     """Work out place, eligibility and areas again (older lists do not have them)."""
-    typ, item["areas"], item["region"], _, item["place"], item["open_to"] = classify(item["title"], item["type"], item.get("region", ""), item.get("org", ""))
+    typ, item["areas"], item["region"], item["audience"], item["place"], item["open_to"] = classify(item["title"], item["type"], item.get("region", ""), item.get("org", ""))
     if item["type"] in ("National conference (India)", "International conference"):
         item["type"] = "National conference (India)" if item["region"] == "India" else "International conference"
+    item["supports"], item["govt_college"] = opp_fields.supports_of(item["title"], item["type"]), opp_fields.govt_college(item["title"])
 
 
 def collect():
@@ -251,6 +249,7 @@ def collect():
             items.append({
                 "title": title, "org": source or "News", "type": typ, "areas": areas, "region": region,
                 "place": place, "open_to": opened,
+                "supports": opp_fields.supports_of(title, typ), "govt_college": opp_fields.govt_college(title),
                 "audience": who, "url": link, "date": date.isoformat() if date else "",
                 "deadline": "Not stated in the headline", "source": "Latest call",
                 "deadline_date": parse_deadline(title, date),
@@ -288,7 +287,8 @@ def main(apply_only=False):
             latest.insert(0, {"title": x["title"], "org": x.get("org", ""), "type": x.get("type", "Funding / call for proposals"),
                               "areas": opp_fields.upgrade_areas(x.get("areas")), "region": x.get("region", "India"),
                               "place": x.get("place", ""), "open_to": x.get("open_to", ""),
-                              "audience": x.get("audience") or ["Researchers"], "url": x.get("url", ""), "date": x.get("date", ""),
+                              "audience": opp_fields.upgrade_audience(x.get("audience")), "supports": x.get("supports") or [],
+                              "govt_college": x.get("govt_college", ""), "url": x.get("url", ""), "date": x.get("date", ""),
                               "note": x.get("summary", ""), "deadline": "Not stated", "deadline_date": "", "source": "Latest call"})
     latest = [x for x in latest if apply_deadline(x, D, today)]
     for x in standing:

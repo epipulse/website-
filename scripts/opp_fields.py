@@ -74,6 +74,60 @@ AREA_RULES = [(a, re.compile(p, re.I)) for a, p in [
     ("One Health & AMR", r"one health|antimicrobial|\bAMR\b|zoono|animal health|veterinar"),
     ("Equity & gender", r"equity|gender|women|girls|disabilit|tribal|marginali|inclusion|human rights"),
 ]]
+# ---------- who can apply, and what it pays for ----------
+# The standard names. opp-fields.js holds the same two lists for the website, the review page and the Team ticks;
+# test_opp_fields.py fails if they differ. Only what the headline says is ticked: nothing found = "Not stated".
+AUDIENCE_RULES = [(a, re.compile(p, re.I)) for a, p in [
+    ("Students (UG, PG)", r"\bstudents?\b|master['’]?s\b|undergraduate|postgraduate|\binterns?(?:hips?)?\b|studentship|\byouth\b"),
+    ("PhD & early career", r"\bph\.?d\b|(?:pre|post)-?doctoral|early[- ]career|\byoung (?:research|scien|scholar|investigat|profession)"),
+    ("Medical college faculty", r"\bfaculty\b|medical colleges?\b|medical teachers?|professors?\b|medical educat"),
+    ("Researchers & scientists", r"\bresearch (?:grants?|proposals?|fund)|(?<!young )\bresearchers?\b|scientists?\b|investigators?\b|call for abstracts|abstract submission|\bscholars\b|grant for [\w\s-]*research|^(?!.*(?:doctoral|ph\.?d|master)).*research fellowships?"),
+    ("Health workers & clinicians", r"\bnurs(?:e|es|ing)\b|health[- ]?workers?\b|healthcare professionals|\bASHAs?\b|\bdoctors?\b|clinicians?\b|physicians?\b|frontline|midwi"),
+    ("NGOs & non-profits", r"\bNGOs?\b|civil society|\bCSR\b|non-?profits?\b|\bCSOs?\b|voluntary organi"),
+    ("Government & institutions", r"(?:for|to|from|by) (?:\w+ )?(?:institutions|universities|state governments?|medical colleges|hospitals)\b|host institutions?"),
+    ("Start-ups & innovators", r"start-?ups?\b|innovators?\b|entrepreneurs?\b"),
+    ("Other (such as journalists)", r"journalists?\b|\bartists?\b|\bteachers\b"),
+]]
+AUDIENCES = [a for a, _ in AUDIENCE_RULES]
+GOVT_COLLEGE = "Government medical colleges only"
+_GOVT = re.compile(r"(?:government|govt\.?) medical colleges?", re.I)
+OLD_AUDIENCES = {"Researchers": ["Researchers & scientists"], "Students & early career": ["Students (UG, PG)", "PhD & early career"],
+                 "Health workers": ["Health workers & clinicians"], "NGOs": ["NGOs & non-profits"]}
+
+SUPPORT_RULES = [(a, re.compile(p, re.I)) for a, p in [
+    ("Research project", r"\bresearch (?:grants?|proposals?|projects?|fund)|seed grant|(?:grant|fund\w*) for [\w\s-]*research\b"),
+    ("Clinical trial", r"clinical trials?|\bRCTs?\b|randomi[sz]ed|\btrials? (?:funding|grants?|network)"),
+    ("Implementation & programmes", r"implementation|implementing partner|scale-?up|scaling|pilot (?:project|programme)"),
+    ("Fellowship or degree", r"fellowships?\b|\bph\.?d\b|master['’]?s\b|studentship|^(?!.*(?:conference|media|travel)).*scholarships?\b"),
+    ("Workshop & training", r"training (?:grants?|awards?)|(?:to|for) (?:hold|holding|organi[sz]\w+|conduct\w*) [\w\s]*(?:workshop|seminar|training)|capacity[- ]building|internships?\b|summer school"),
+    ("Travel & conference", r"travel (?:grants?|awards?|bursar|fund|support|scholarship|fellowship)|conference (?:scholarship|registration|grants?|bursar)|media (?:scholarship|fellowship)|(?:hold|holding|organi[sz]\w+) [\w\s]*conference"),
+    ("Innovation & product", r"innovations?\b|prototype|product development|start-?ups?\b|\bAI[ -](?:grants?|powered)"),
+    ("Centre or equipment", r"(?:research|excellence|advanced) (?:centres?|centers?)\b|(?:centres?|centers?) (?:of|for) (?:excellence|advanced)|equipment|infrastructure"),
+]]
+SUPPORTS = [a for a, _ in SUPPORT_RULES]
+EVENT = re.compile(r"conference|webinar|workshop|training|course", re.I)     # same as EVENT_RX in admin.qmd
+
+
+def audience_of(title):
+    return [a for a, rx in AUDIENCE_RULES if rx.search(title)]
+
+
+def upgrade_audience(names):
+    """Old "For" names to the standard ones, in the standard order."""
+    new = {n for a in names or [] for n in OLD_AUDIENCES.get(a, [a])}
+    return [a for a in AUDIENCES if a in new]
+
+
+def govt_college(title):
+    return "only" if _GOVT.search(title) else ""
+
+
+def supports_of(title, typ=""):
+    """What a call pays for. A workshop or conference is something to attend: only a travel award counts."""
+    found = [a for a, rx in SUPPORT_RULES if rx.search(title)]
+    return [a for a in found if a == "Travel & conference"] if EVENT.search(typ) else found
+
+
 OLD_AREAS = {
     "Research methods & epidemiology": ["Epidemiology", "Research methods & biostatistics"],
     "Environmental & occupational health": ["Environmental health & climate", "Occupational health"],

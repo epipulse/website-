@@ -43,6 +43,26 @@
   }
   const openText = x => (x.open_to && x.open_to !== NOT_STATED ? x.open_to : 'see the announcement') + (x.open_countries ? ` (${x.open_countries} only)` : '');
 
+  // ---------- who it is for, and what it pays for ----------
+  const AUDIENCES = ['Students (UG, PG)', 'PhD & early career', 'Medical college faculty', 'Researchers & scientists', 'Health workers & clinicians',
+    'NGOs & non-profits', 'Government & institutions', 'Start-ups & innovators', 'Other (such as journalists)'];
+  const OLD_AUDIENCES = {'Researchers': ['Researchers & scientists'], 'Students & early career': ['Students (UG, PG)', 'PhD & early career'],
+    'Health workers': ['Health workers & clinicians'], 'NGOs': ['NGOs & non-profits']};
+  const audiences = list => { const n = (list || []).flatMap(a => OLD_AUDIENCES[a] || [a]); return AUDIENCES.filter(a => n.includes(a)); };
+  const GOVT = 'Government medical colleges only';
+  const SUPPORTS = ['Research project', 'Clinical trial', 'Implementation & programmes', 'Fellowship or degree', 'Workshop & training',
+    'Travel & conference', 'Innovation & product', 'Centre or equipment'];
+  const isEvent = x => /conference|webinar|workshop|training|course/i.test(x.type || '');
+  // values for the filters; an event is something to attend, so "what it pays for" is left out unless stated
+  const forWhom = x => { const a = audiences(x.audience).concat(x.govt_college === 'only' ? [GOVT] : []); return a.length ? a : [NOT_STATED]; };
+  const paysFor = x => x.supports && x.supports.length ? x.supports : isEvent(x) || /registration|listing|nonprofits/i.test(x.title || '') ? [] : [NOT_STATED];
+  const forText = x => forWhom(x).join('; ').replace(NOT_STATED, 'see the announcement');
+
+  /* Does a reviewer with these ticks look at this card? person: {lanes, audience, supports}; nothing ticked = all.
+     A card whose label is not stated never matches a ticked label, so it stays with the admin. */
+  const ticked = (list, values) => !(list && list.length) || values.some(v => list.includes(v));
+  const matchesLabels = (p, x) => ticked(p.audience, forWhom(x)) && (isEvent(x) || ticked(p.supports, paysFor(x)));   // events are attended, not funded
+
   // ---------- review regions: who on the team looks at a card ----------
   const LANES = ['India', 'Rest of Asia', 'Africa', 'International'];
   const laneOf = r => r === 'India' ? 'India' : r === 'Africa' ? 'Africa' : r === 'Asia' ? 'Rest of Asia' : '';
@@ -70,5 +90,5 @@
     Object.entries(REGION_COUNTRIES).filter(([r]) => r !== 'India').map(([r, cs]) => `<optgroup label="${r}">${cs.map(c => opt(c, sel)).join('')}</optgroup>`).join('');
   const openOptions = sel => opt('', sel || '', NOT_STATED) + OPEN_TO.map(o => opt(o, sel)).join('');
 
-  window.OppFields = {NOT_STATED, AREAS, OLD_AREAS, areas, REGION_OF, OTHER_PLACES, OPEN_TO, APPLICANTS, applicants, openText, LANES, lane, newsLane, placeOptions, openOptions};
+  window.OppFields = {NOT_STATED, AUDIENCES, GOVT, SUPPORTS, audiences, isEvent, forWhom, paysFor, forText, matchesLabels, AREAS, OLD_AREAS, areas, REGION_OF, OTHER_PLACES, OPEN_TO, APPLICANTS, applicants, openText, LANES, lane, newsLane, placeOptions, openOptions};
 })();
