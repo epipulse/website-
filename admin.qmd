@@ -10,6 +10,7 @@ include-in-header:
 
 ```{=html}
 <script src="opp-fields.js"></script>
+<script src="opp-import.js"></script>
 <div id="adm" class="adm">
   <header class="adm-head">
     <h1>Epinava review</h1>
@@ -86,6 +87,19 @@ include-in-header:
         </div>
         <button type="submit" class="adm-btn">Add to the website</button> <span id="a-msg" class="adm-small"></span>
       </form>
+      <div id="imp" hidden>
+        <h2>Import a list of calls</h2>
+        <p class="adm-small">For a newsletter or web page that lists many calls. Paste a prepared table, one call to a line, and each becomes its own review card. Readers see a call only after someone keeps it.</p>
+        <div class="adm-form">
+          <label>Where the list is from <input id="i-from" maxlength="80" placeholder="e.g. Impact Funding, December 2026"></label>
+          <label>The table <textarea id="i-text" rows="5" placeholder="Paste here, with the column names in the first line"></textarea></label>
+          <label>Or choose a .csv file <input id="i-file" type="file" accept=".csv,.tsv,.txt,text/csv"></label>
+          <div><button type="button" class="adm-btn" id="i-check">Check the list</button> <button type="button" class="adm-btn ghost" id="i-cols">Copy the column names</button></div>
+        </div>
+        <p id="i-msg" class="adm-small" aria-live="polite"></p>
+        <div id="i-list"></div>
+        <button type="button" class="adm-btn" id="i-save" hidden></button>
+      </div>
       <h2>Added by the team <small id="a-count"></small></h2>
       <div id="a-list"></div>
     </section>
@@ -277,26 +291,34 @@ const [newsData, oppData] = await Promise.all([
   fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({latest: []})),
 ]);
 news = (newsData.items || []).map(x => ({kind: 'news', id: keyId('news', x.title), title: x.title, url: x.link, org: x.source, date: x.date, label: x.category, summary: x.summary, lane: OppFields.newsLane(x.category, x.title, x.source)}));
-opps = (oppData.latest || []).map(x => ({kind: 'opportunity', id: keyId('opportunity', x.title), title: x.title, url: x.url, org: x.org, date: x.date, label: x.type, region: x.region, place: x.place || '', open: x.open_to || '', countries: x.open_countries || '', lane: OppFields.lane(x), areas: OppFields.areas(x.areas), audience: OppFields.audiences(x.audience), supports: x.supports || [], govt_college: x.govt_college || '', type: x.type || '', deadline: x.deadline_date || '', rolling: !!x.rolling, es: x.event_start || '', ee: x.event_end || '', ab: x.abstract_date || '', event: EVENT_RX.test(x.type), conf: /conference|symposium|congress|summit/i.test(x.type + ' ' + x.title)}));
+const oppCard = x => ({kind: 'opportunity', id: keyId('opportunity', x.title), title: x.title, url: x.url, org: x.org, date: x.date, label: x.type, region: x.region, place: x.place || '', open: x.open_to || '', countries: x.open_countries || '', lane: OppFields.lane(x), areas: OppFields.areas(x.areas), audience: OppFields.audiences(x.audience), supports: x.supports || [], govt_college: x.govt_college || '', type: x.type || '', deadline: x.deadline_date || '', rolling: !!x.rolling, es: x.event_start || '', ee: x.event_end || '', ab: x.abstract_date || '', event: EVENT_RX.test(x.type), conf: /conference|symposium|congress|summit/i.test(x.type + ' ' + x.title), roundup: OppFields.isRoundup(x.title), from: x.from || '', summary: x.summary || '', amount: x.amount || ''});
+const robotOpps = (oppData.latest || []).map(oppCard);
 
 const wantDeck = location.hash.slice(1);
 const isUnsure = x => (decisions[x.id] || {}).s === 'unsure';
 // calls that close soonest come first, then the newest without a date
 const nextDate = x => [x.ab, x.deadline, x.es].filter(d => d && d >= new Date().toISOString().slice(0, 10)).sort()[0] || '9999';
-opps.sort((a, b) => nextDate(a).localeCompare(nextDate(b)) || String(b.date).localeCompare(String(a.date)));
+// the robot's calls plus those from an imported list
+function buildOpps() {
+  const have = new Set(robotOpps.map(x => x.id));
+  opps = robotOpps.concat(Object.entries(added).filter(([id, x]) => x && x.hold && x.title && !have.has(id))
+    .map(([, x]) => oppCard(Object.assign({}, x, {deadline_date: x.d || '', rolling: !!x.r}))));
+  opps.sort((a, b) => nextDate(a).localeCompare(nextDate(b)) || String(b.date).localeCompare(String(a.date)));
+}
+buildOpps();
 // review regions: people see only the cards of their regions; the admin can switch to everything
 // (none chosen = all), and of the labels ticked for them: who a call is for and what it pays for.
 // Cards in a volunteer's region and deck whose labels match no volunteer (often "Not stated") come to the admin.
 let showAll = false, onlyFor = '', onlyPays = '';
 const DECK_OF = x => x.kind === 'news' ? 'news' : x.event ? 'events' : 'calls';
 const inLane = (p, x) => (p.decks || []).includes(DECK_OF(x)) && (!(p.lanes || []).length || p.lanes.includes(x.lane));
-const covers = (p, x) => inLane(p, x) && (x.kind === 'news' || OppFields.matchesLabels(p, x));
+const covers = (p, x) => !x.roundup && inLane(p, x) && (x.kind === 'news' || OppFields.matchesLabels(p, x));
 const volunteers = () => people.filter(p => p.role === 'volunteer');
-const leftOver = x => { const near = volunteers().filter(p => inLane(p, x)); return near.length > 0 && !near.some(p => covers(p, x)); };
-const nobody = x => !(!myLanes() || myLanes().includes(x.lane)) && !volunteers().some(p => inLane(p, x));
+const leftOver = x => x.roundup || (() => { const near = volunteers().filter(p => inLane(p, x)); return near.length > 0 && !near.some(p => covers(p, x)); })();     // a list of calls to split is always the admin's
+const nobody = x => !x.roundup && !(!myLanes() || myLanes().includes(x.lane)) && !volunteers().some(p => inLane(p, x));
 const myLanes = () => (me && me.lanes && me.lanes.length ? me.lanes : null);
 const inShare = x => owner ? showAll || !myLanes() || myLanes().includes(x.lane) || leftOver(x)
-  : (!myLanes() || myLanes().includes(x.lane)) && (x.kind === 'news' || OppFields.matchesLabels(me, x));
+  : !x.roundup && (!myLanes() || myLanes().includes(x.lane)) && (x.kind === 'news' || OppFields.matchesLabels(me, x));
 const labelFilter = x => x.kind !== 'opportunity' || ((!onlyFor || OppFields.forWhom(x).includes(onlyFor)) && (!onlyPays || x.event || OppFields.paysFor(x).includes(onlyPays)));
 const deckItems = d => d === 'news' ? news : opps.filter(x => x.event === (d === 'events'));
 const pool = () => deck === 'reports' ? reports : deck === 'unsure' ? news.concat(opps).filter(isUnsure) : deckItems(deck).filter(inShare);
@@ -346,7 +368,7 @@ onAuthStateChanged(auth, async user => {
   }, () => {});
   if (owner && me.role !== 'owner') { me.role = 'owner'; updateDoc(doc(db, 'people', me.uid), {role: 'owner'}).catch(() => {}); }   // the admin is not a waiting volunteer
   if (owner) { loadTeam(); setDoc(ref, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); setDoc(addedRef, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); }   // creates the shared documents on first use
-  onSnapshot(addedRef, snap => { added = (snap.data() || {}).items || {}; if (deck === 'add') drawAddList(); }, () => {});
+  onSnapshot(addedRef, snap => { added = (snap.data() || {}).items || {}; addedReady = true; buildOpps(); if (owner) prune(); if (deck === 'add') drawAddList(); else if (!document.querySelector('.card')) draw(); else counts(); }, () => {});
   fillAddKinds();
   unsub = onSnapshot(ref, snap => { decisions = (snap.data() || {}).items || {}; if (owner) prune(); if (!document.querySelector('.card[style*="opacity: 0"]')) draw(); });
 });
@@ -429,11 +451,49 @@ $('add-form').addEventListener('submit', async e => {
     $('add-form').reset(); addKindChanged();
   } catch (err) { $('a-msg').textContent = 'Could not add: ' + (err.code || err.message); }
 });
+// ---------- import a list of calls (admin only) ----------
+let importRows = [];
+$('i-cols').addEventListener('click', async () => { try { await navigator.clipboard.writeText(OppImport.COLUMNS.join(',')); $('i-msg').textContent = 'Copied ✓'; } catch (_) { $('i-msg').textContent = OppImport.COLUMNS.join(','); } });
+$('i-file').addEventListener('change', async e => { const f = e.target.files[0]; if (f) { $('i-text').value = await f.text(); checkImport(); } });
+$('i-check').addEventListener('click', () => checkImport());
+function checkImport() {
+  const rows = OppImport.parse($('i-text').value); $('i-list').innerHTML = ''; $('i-save').hidden = true; importRows = [];
+  if (!rows) { $('i-msg').textContent = 'The first line must hold the column names, with at least Title and Link.'; return; }
+  const known = opps.filter(x => !x.roundup).concat(oppData.standing || [], Object.values(added).filter(x => x && x.k === 'opportunity'), Object.values(decisions).filter(d => d && d.k === 'opportunity' && d.t && !OppFields.isRoundup(d.t)).map(d => ({title: d.t})));
+  importRows = OppImport.check(rows.slice(0, 100), known, new Date().toISOString().slice(0, 10));
+  const n = s => importRows.filter(x => x.state === s).length;
+  $('i-msg').textContent = `${rows.length} in the list: ${n('new')} new, ${n('same')} already listed, ${n('closed')} closed, ${n('fix')} to correct.` + (rows.length > 100 ? ' Only the first 100 are read.' : '');
+  $('i-list').innerHTML = importRows.map((x, i) => `<div class="hrow"><input type="checkbox" data-imp="${i}" ${x.state === 'new' ? 'checked' : ''} ${['fix', 'closed'].includes(x.state) ? 'disabled' : ''} aria-label="Import"><div class="main">${
+    x.why && !/newsletter/.test(x.why) ? esc(x.title || '(no title)') : `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`}
+    <br><small>${esc([x.org, OppFields.lane(x), x.date.d ? 'closes ' + day(x.date.d) : x.date.r ? 'open, no fixed date' : 'no closing date'].filter(Boolean).join(' · '))}${
+    x.state === 'same' ? `<br><b>Looks already listed:</b> ${esc(x.twin)}` : x.state === 'closed' ? '<br><b>Already closed</b>' : x.why ? `<br><b>${esc(x.why)}</b>` : ''}${x.notes.length ? '<br>' + esc(x.notes.join('; ')) : ''}</small></div></div>`).join('');
+  importButton();
+}
+function importButton() {
+  const pick = [...$('i-list').querySelectorAll('[data-imp]:checked')].map(b => importRows[b.dataset.imp]), by = {};
+  pick.forEach(x => { const l = OppFields.lane(x); by[l] = (by[l] || 0) + 1; });
+  $('i-save').hidden = !pick.length;
+  $('i-save').textContent = `Make ${pick.length} review card${pick.length === 1 ? '' : 's'} (${Object.entries(by).map(([l, c]) => `${l} ${c}`).join(', ')}), about ${pick.length} minute${pick.length === 1 ? '' : 's'} in all`;
+  return pick;
+}
+$('i-list').addEventListener('change', importButton);
+$('i-save').addEventListener('click', async () => {
+  const pick = importButton(), up = {}, from = $('i-from').value.trim() || 'an imported list';
+  pick.forEach(({title, org, url, type, place, open_to, open_countries, region, audience, supports, govt_college, areas, amount, summary, date: w}) => {
+    up['items.' + keyId('opportunity', title)] = Object.assign({k: 'opportunity', hold: true, from, title, org, url, type, place, open_to, open_countries, region, audience, supports, govt_college, areas, amount, summary,
+      date: new Date().toISOString(), by: me.uid, bn: credit(), at: serverTimestamp()}, w);
+  });
+  $('i-save').disabled = true;
+  try { await updateDoc(addedRef, up); $('i-msg').textContent = `${pick.length} review cards made ✓ They are under Funding calls.`; $('i-text').value = ''; $('i-list').innerHTML = ''; $('i-save').hidden = true; }
+  catch (err) { $('i-msg').textContent = 'Could not save the list: ' + (err.code || err.message); }
+  $('i-save').disabled = false;
+});
 function drawAddList() {
+  $('imp').hidden = !owner;
   const rows = Object.entries(added).filter(([, x]) => x && x.title).sort((a, b) => String(b[1].date).localeCompare(String(a[1].date)));
   $('a-count').textContent = rows.length ? `(${rows.length})` : '';
   $('a-list').innerHTML = rows.map(([id, x]) => `<div class="hrow"><div class="main"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>
-    <br><small>${esc(x.type || 'News')} · ${esc(x.org)} · added by ${esc(x.bn)} on ${esc(day(x.date))}${esc(datesText(decisions[id] || {}))}</small></div>
+    <br><small>${esc(x.type || 'News')} · ${esc(x.org)} · added by ${esc(x.bn)} on ${esc(day(x.date))}${esc(datesText(decisions[id] || {}))}${x.hold && !decisions[id] ? ' · waiting for review' : ''}</small></div>
     ${owner || x.by === me.uid ? `<button type="button" data-rm="${esc(id)}">Remove</button>` : ''}</div>`).join('') || '<p class="adm-small">Nothing added by hand yet.</p>';
 }
 $('a-list').addEventListener('click', async e => {
@@ -509,12 +569,16 @@ $('team-list').addEventListener('change', async e => {
 });
 
 // remove decisions older than 120 days (their items have left the site) to keep the document small
-let pruned = false;
+let pruned = false, addedReady = false;
 async function prune() {
-  if (pruned) return; pruned = true;
+  if (pruned || !addedReady || !Object.keys(decisions).length) return; pruned = true;
   const cutoff = Date.now() - 120 * 864e5, del = {};
-  Object.entries(decisions).forEach(([id, d]) => { if (d.at && d.at.toMillis && d.at.toMillis() < cutoff) del['items.' + id] = deleteField(); });
+  Object.entries(decisions).forEach(([id, d]) => { if (!(added[id] || {}).hold && d.at && d.at.toMillis && d.at.toMillis() < cutoff) del['items.' + id] = deleteField(); });
   if (Object.keys(del).length) await updateDoc(ref, del).catch(() => {});
+  // imported calls that were hidden, or closed over a week ago, are no longer needed
+  const old = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10), gone = {};
+  Object.entries(added).forEach(([id, x]) => { const c = decisions[id] || {}; if (x && x.hold && (c.s === 'hidden' || (c.d || (!c.r && x.d) || '9999') < old)) gone['items.' + id] = deleteField(); });
+  if (Object.keys(gone).length) await updateDoc(addedRef, gone).catch(() => {});
 }
 
 // ---------- decide ----------
@@ -539,7 +603,7 @@ async function decide(item, status, redraw = true) {
       if (f.type === 'checkbox') { if (f.checked) d[f.dataset.f] = true; } else if (f.value) d[f.dataset.f] = f.value;
     });
     if (d.r) delete d.d;
-    if (card) {
+    if (card && !item.roundup) {
       let ar = [...card.querySelectorAll('[data-ar]:checked')].map(b => b.dataset.ar);
       if (ar.length > 1) ar = ar.filter(a => a !== 'All areas');
       if (ar.length && ar.join('|') !== (item.areas || []).join('|')) d.ar = ar;   // only if the reviewer changed them
@@ -652,6 +716,12 @@ function datesText(d) {
 }
 function cardHtml(x) {
   if (x.kind === 'report') return reportHtml(x);
+  if (x.roundup) return `<article class="card" data-id="${x.id}">
+    <span class="stamp keep">DONE</span><span class="stamp hide">SKIP</span><span class="stamp unsure">NOT SURE</span><span class="stamp pin"></span>
+    <div class="tags"><span class="tag t">List to split</span></div>
+    <h3>${esc(x.title)}</h3><div class="meta">${esc(x.org || '')} · ${esc(day(x.date))}</div>
+    <p class="sum">This is a list of many calls, so readers don't see it. To use it, make a table of its calls and bring it in under Add new, Import a list of calls. Swipe right when that is done, or left to skip it.</p>
+    <a class="open" href="${esc(x.url)}" target="_blank" rel="noopener">Open the list ↗</a></article>`;
   const isOpp = x.kind === 'opportunity';
   return `<article class="card" data-id="${x.id}">
     <span class="stamp keep">KEEP</span><span class="stamp hide">HIDE</span><span class="stamp unsure">NOT SURE</span><span class="stamp pin">PIN</span>
@@ -659,6 +729,7 @@ function cardHtml(x) {
     <div class="tags"><span class="tag t">${esc(x.label || '')}</span><span class="tag r">${esc(x.lane)}</span></div>
     <h3>${esc(x.title)}</h3>
     <div class="meta">${esc(x.org || '')} · ${esc(day(x.date))}</div>
+    ${x.from ? `<div class="meta">From the list: ${esc(x.from)}. Check the details on the funder's page.</div>` : ''}${x.amount ? `<div class="meta">Amount: ${esc(x.amount)}</div>` : ''}
     ${x.summary ? `<p class="sum">${esc(x.summary)}</p>` : ''}
     <a class="open" href="${esc(x.url)}" target="_blank" rel="noopener">Open the ${isOpp ? 'announcement' : 'article'} ↗</a>
     ${isOpp ? whoFields(x) + dateFields(x) : ''}
@@ -791,7 +862,7 @@ function fling(status) {
   const card = $('stack').querySelector('.card'); if (!card) return;
   const item = pool().find(x => x.id === card.dataset.id); if (!item) return;
   // keeping a funding call: ask for the closing date first, if it has none
-  if (status === 'approved' && item.kind === 'opportunity' && !card.dataset.force) {
+  if (status === 'approved' && item.kind === 'opportunity' && !item.roundup && !card.dataset.force) {
     const F = n => card.querySelector(`[data-f="${n}"]`);
     // calls need a closing date (or "open"); workshops and conferences need the event date
     const need = item.event ? [F('es')] : [F('d'), F('r')];

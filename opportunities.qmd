@@ -160,8 +160,9 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
         <a class="t" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>
         <div class="op-org">${esc(x.org)}</div>
         <div class="op-where">Open to: ${esc(OppFields.openText(x))}</div>
+        ${x.amount ? `<div class="op-where">Amount: ${esc(x.amount)}</div>` : ''}
         ${x.note ? `<p class="op-note">${esc(x.note)}</p>` : ''}
-        <div class="op-meta">${x.source === 'Latest call' ? 'Announced ' + esc(fmt(x.date)) : 'Deadline: ' + esc(x.deadline)} · For: ${esc(OppFields.forText(x))}${x.supports && x.supports.length ? ' · Pays for: ' + esc(x.supports.join('; ')) : ''}</div>
+        <div class="op-meta">${x.source === 'Latest call' ? (x.listed ? 'Listed ' : 'Announced ') + esc(fmt(x.date)) : 'Deadline: ' + esc(x.deadline)} · For: ${esc(OppFields.forText(x))}${x.supports && x.supports.length ? ' · Pays for: ' + esc(x.supports.join('; ')) : ''}</div>
         <div style="display:flex;gap:.8rem;align-items:center">${OppShare.button(x, i)}${EpinavaReport.cardButton(x.title)}</div>
       </article>`).join('') || '<p>No opportunities match these filters.</p>';
   }
@@ -185,7 +186,7 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
   $('op-reset').addEventListener('click', () => { FACETS.forEach(f => chosen[f[0]].clear()); $('op-search').value = ''; remember(); redraw(); });
 
   fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).then(async d => {
-    d.latest = await EpinavaDecisions.applyOpportunities(d.latest || []);
+    d.latest = (await EpinavaDecisions.applyOpportunities(d.latest || [])).filter(x => !OppFields.isRoundup(x.title));   // a list of calls is split by the team first
     updated = d.updated;
     // expired calls are removed every morning; this also hides any that closed since then
     all = (d.latest || []).concat(d.standing || []).map(derive).filter(x => !x._gone);

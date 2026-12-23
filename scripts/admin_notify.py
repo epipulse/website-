@@ -86,6 +86,8 @@ def pending_counts():
     D = decisions.load()
     news = json.loads((ROOT / "data" / "news.json").read_text(encoding="utf-8")).get("items", [])
     opp = json.loads((ROOT / "data" / "opportunities.json").read_text(encoding="utf-8")).get("latest", [])
+    known = {decisions.key_id("opportunity", x["title"]) for x in opp}      # plus the calls from an imported list
+    opp += [x for i, x in decisions.load_added().items() if isinstance(x, dict) and x.get("hold") and x.get("title") and i not in known]
     todo = lambda kind, xs: [x for x in xs if decisions.key_id(kind, x["title"]) not in D]
     unsure = sum(1 for d in D.values() if isinstance(d, dict) and d.get("s") == "unsure")
     return {

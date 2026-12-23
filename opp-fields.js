@@ -38,10 +38,11 @@
     if (o === 'Any country') return APPLICANTS;
     if (o === 'Low- and middle-income countries') return ['India', 'Rest of Asia', 'Africa', 'Latin America'];
     if (o === 'Asia') return ['India', 'Rest of Asia'];
+    if (o === NOT_STATED && regionsNamed(x.open_countries).length) return regionsNamed(x.open_countries);
     if (o === NOT_STATED) return x.place === 'India' ? ['India', NOT_STATED] : [NOT_STATED];
     return [o];
   }
-  const openText = x => (x.open_to && x.open_to !== NOT_STATED ? x.open_to : 'see the announcement') + (x.open_countries ? ` (${x.open_countries} only)` : '');
+  const openText = x => (x.open_to && x.open_to !== NOT_STATED ? x.open_to + (x.open_countries ? ` (${x.open_countries} only)` : '') : x.open_countries ? x.open_countries + ' only' : 'see the announcement');
 
   // ---------- who it is for, and what it pays for ----------
   const AUDIENCES = ['Students (UG, PG)', 'PhD & early career', 'Medical college faculty', 'Researchers & scientists', 'Health workers & clinicians',
@@ -69,10 +70,15 @@
   function lane(x) {
     const o = x.open_to, p = REGION_OF[x.place];
     if (['India', 'Africa', 'Asia'].includes(o)) return o === 'Asia' && p === 'India' ? 'India' : laneOf(o);
+    const named = regionsNamed(x.open_countries);        // e.g. "India, Nepal, Kenya" goes to India, "Kenya, Malawi" to Africa
+    if (!o && named.length) return named.includes('India') ? 'India' : named.length === 1 && LANES.includes(named[0]) ? named[0] : 'International';
     if (p) return laneOf(p) || 'International';
     return x.region === 'India' && !x.place ? 'India' : 'International';
   }
   const WORD = {}; Object.keys(REGION_OF).forEach(c => WORD[c] = new RegExp('\\b' + (c === 'DR Congo' ? 'Congo' : c) + '\\b', 'i'));
+  const regionsNamed = text => { const found = new Set(Object.keys(REGION_OF).filter(c => text && WORD[c].test(text)).map(c => REGION_OF[c] === 'Asia' ? 'Rest of Asia' : REGION_OF[c])); return APPLICANTS.filter(r => found.has(r)); };
+  // a headline that is itself a list ("37 new opportunities"): to be split into single calls, never shown to readers
+  const isRoundup = title => /\b(?!(?:19|20)\d\d\b)([5-9]|\d{2,3})\+? (?:new |open |latest |funding |grant |fully funded )*(?:opportunities|grants|calls|scholarships|fundings)\b|\bfunding round-?up\b|\b(?:monthly|weekly) (?:funding|grants?|opportunit\w+)|\b(?:january|february|march|april|may|june|july|august|september|october|november|december) 20\d\d funding opportunities/i.test(title || '');
   const INDIA_RX = /\bindia|ayushman|\bICMR\b|\bAIIMS\b|telangana|andhra|bengal|kerala|karnataka|maharashtra|tamil nadu|gujarat|odisha|bihar|assam|punjab|delhi|mumbai|rajasthan|uttar|u['’]khand/i;
   function newsLane(category, title, source) {
     const t = String(title || '');
@@ -90,5 +96,5 @@
     Object.entries(REGION_COUNTRIES).filter(([r]) => r !== 'India').map(([r, cs]) => `<optgroup label="${r}">${cs.map(c => opt(c, sel)).join('')}</optgroup>`).join('');
   const openOptions = sel => opt('', sel || '', NOT_STATED) + OPEN_TO.map(o => opt(o, sel)).join('');
 
-  window.OppFields = {NOT_STATED, AUDIENCES, GOVT, SUPPORTS, audiences, isEvent, forWhom, paysFor, forText, matchesLabels, AREAS, OLD_AREAS, areas, REGION_OF, OTHER_PLACES, OPEN_TO, APPLICANTS, applicants, openText, LANES, lane, newsLane, placeOptions, openOptions};
+  window.OppFields = {NOT_STATED, AUDIENCES, GOVT, SUPPORTS, audiences, isEvent, forWhom, paysFor, forText, matchesLabels, AREAS, OLD_AREAS, areas, REGION_OF, OTHER_PLACES, OPEN_TO, APPLICANTS, applicants, openText, LANES, lane, regionsNamed, isRoundup, newsLane, placeOptions, openOptions};
 })();

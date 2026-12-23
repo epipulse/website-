@@ -283,13 +283,17 @@ def main(apply_only=False):
         latest = [x for x in latest if decisions.key_id("opportunity", x["title"]) not in added]
     have = {decisions.key_id("opportunity", x["title"]) for x in latest}
     for id_, x in added.items():   # added by hand in the admin app
+        # calls from an imported list (hold) stay off the website until a reviewer keeps them
+        if isinstance(x, dict) and x.get("hold") and (D.get(id_) or {}).get("s") not in ("approved", "pinned"):
+            latest = [y for y in latest if decisions.key_id("opportunity", y["title"]) != id_]
+            continue
         if isinstance(x, dict) and x.get("k") == "opportunity" and id_ not in have and x.get("title"):
             latest.insert(0, {"title": x["title"], "org": x.get("org", ""), "type": x.get("type", "Funding / call for proposals"),
                               "areas": opp_fields.upgrade_areas(x.get("areas")), "region": x.get("region", "India"),
                               "place": x.get("place", ""), "open_to": x.get("open_to", ""),
                               "audience": opp_fields.upgrade_audience(x.get("audience")), "supports": x.get("supports") or [],
                               "govt_college": x.get("govt_college", ""), "url": x.get("url", ""), "date": x.get("date", ""),
-                              "note": x.get("summary", ""), "deadline": "Not stated", "deadline_date": "", "source": "Latest call"})
+                              "note": x.get("summary", ""), "amount": x.get("amount", ""), "listed": bool(x.get("hold")), "deadline": "Not stated", "deadline_date": "", "source": "Latest call"})
     latest = [x for x in latest if apply_deadline(x, D, today)]
     for x in standing:
         x.setdefault("deadline_date", "")

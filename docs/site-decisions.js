@@ -60,10 +60,12 @@
     const D = await load();
     const have = new Set(items.map(x => keyId('opportunity', x.title)));
     D.manual('opportunity').filter(x => !have.has(x._id)).forEach(x => items.unshift({title: x.title, org: x.org, type: x.type, areas: x.areas || ['All areas'],
-      region: x.region || 'India', place: x.place || '', open_to: x.open_to || '', open_countries: x.open_countries || '', audience: x.audience || [], supports: x.supports || [], govt_college: x.govt_college || '', url: x.url, date: x.date, note: x.summary || '',
+      region: x.region || 'India', place: x.place || '', open_to: x.open_to || '', open_countries: x.open_countries || '', audience: x.audience || [], supports: x.supports || [], govt_college: x.govt_college || '', url: x.url, date: x.date, note: x.summary || '', amount: x.amount || '', listed: !!x.hold,
       deadline: 'Not stated', deadline_date: '', source: 'Latest call'}));
     return items.filter(x => {
-      const d = D.get('opportunity', x.title); if (!d) return true;
+      const d = D.get('opportunity', x.title), a = D.added[keyId('opportunity', x.title)];
+      if (a && a.hold && !(d && ['approved', 'pinned'].includes(d.s))) return false;   // from an imported list: shown only once a reviewer keeps it
+      if (!d) return true;
       if (d.s === 'hidden') return false;
       if (d.s === 'unsure') return true;          // waiting for the admin: shown as found
       x.checked = true;
