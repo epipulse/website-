@@ -39,7 +39,7 @@ main.content > p{max-width:860px}
 .news-filters button.active{background:#0e6b61;color:#fff}
 .news-dom{display:flex;flex-wrap:wrap;gap:.4rem .75rem;align-items:baseline;margin:.3rem 0 .6rem;font-size:.9rem;color:#33413d}.news-dom .news-filters{flex:1 1 300px}
 .news-filters button small{opacity:.75}.news-tag.new{background:#fde7d6;color:#9a3412}
-@media(max-width:700px){.news-dom .news-filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.3rem}.news-dom .news-filters button{flex:none}}
+@media(max-width:700px){.news-dom{display:block}.news-dom .news-filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:.3rem;contain:inline-size;width:100%}.news-dom .news-filters button{flex:none}}
 .news-status{color:var(--ep-muted,#5f6f69);font-size:.9rem}
 .news-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem;margin-top:1rem}
 .news-card{background:var(--ep-surface,#fffaf3);border:1px solid var(--ep-border,#dde);border-radius:1rem;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.4rem}
