@@ -10,6 +10,7 @@ project:
     - data/episodes.json
     - data/opportunities.json
     - opp-share.js
+    - opp-fields.js
     - site-decisions.js
     - report.js
     - firebase-config.json

@@ -26,6 +26,7 @@ from xml.etree import ElementTree as ET
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from fetch_news import clean, parse_date, text  # noqa: E402  (shared helpers)
 import decisions  # noqa: E402  (admin choices from the swipe app, stored in Firebase)
+import opp_fields  # noqa: E402  (place, who may apply, areas of interest)
 
 ROOT = Path(__file__).resolve().parent.parent
 CURATED = ROOT / "data" / "opportunities_curated.json"
@@ -53,6 +54,12 @@ SEARCHES = [
     ('"systematic review" OR "research methodology" workshop registration', "Workshop / training / course", "", 30),
     ('"public health" conference 2027 "abstract submission" OR "call for abstracts"', "Conference / webinar", "", 60),
     ('webinar "public health" OR epidemiology registration', "Conference / webinar", "", 21),
+    ('("travel medicine" OR "travel health") (course OR conference OR fellowship OR workshop)', "Workshop / training / course", "", 60),
+    ('"occupational health" (conference OR workshop OR course OR fellowship OR grant) (apply OR registration OR abstracts)', "Workshop / training / course", "", 45),
+    ('("non-communicable diseases" OR NCD OR hypertension OR diabetes) ("call for proposals" OR "research grant" OR fellowship) applications', "Funding / call for proposals", "", 30),
+    ('epidemiology (fellowship OR scholarship OR course OR "training programme") applications', "Fellowship / scholarship", "", 30),
+    ('health (fellowship OR grant OR scholarship) ("African researchers" OR "African scholars" OR "for Africans" OR "in Africa") applications', "Fellowship / scholarship", "", 30),
+    ('health (fellowship OR grant OR scholarship) ("Asian researchers" OR "Southeast Asia" OR "Asia-Pacific" OR "Indian students") applications', "Fellowship / scholarship", "", 30),
 ]
 
 TYPE_RULES = [
@@ -62,21 +69,6 @@ TYPE_RULES = [
     ("CSR / NGO grant", re.compile(r"\bCSR\b|\bNGOs?\b|civil society|non-?profit|empanelment", re.I)),
     ("Funding / call for proposals", re.compile(r"call for proposals|request for proposals|\bRFP\b|grant|funding|award|prize|challenge|invites proposals", re.I)),
 ]
-
-AREA_RULES = [
-    ("Research methods & epidemiology", r"epidemiolog|biostatist|research method|systematic review|meta-analys|data analys|statistic|implementation research"),
-    ("Infectious diseases", r"tubercul|\bTB\b|malaria|dengue|HIV|hepatitis|vaccin|immuni[sz]|infectious|outbreak|neglected tropical|leprosy|cholera|influenza"),
-    ("NCDs", r"cancer|diabet|hypertens|cardio|heart|stroke|non-?communicable|\bNCDs?\b|tobacco|obesity|kidney"),
-    ("Maternal & child health", r"maternal|child|newborn|neonat|infant|adolescent|reproductive|women's health|anaemi|anemi|pregnan"),
-    ("Nutrition", r"nutrition|malnutrition|stunting|food security|diet|anaemi|anemi"),
-    ("Environmental & occupational health", r"climate|environment|pollution|air quality|heat|\bWASH\b|water|sanitation|occupational|cotton sector"),
-    ("Health systems & policy", r"health system|policy|primary care|primary health|universal health|financing|governance|workforce|insurance|health services"),
-    ("Digital health & AI", r"digital|\bAI\b|artificial intelligence|machine learning|data science|telemedicine|mHealth|technology|innovation"),
-    ("Mental health", r"mental health|depress|suicid|psychiatr|wellbeing|well-being|substance"),
-    ("One Health & AMR", r"one health|antimicrobial|\bAMR\b|zoono|animal health|veterinar"),
-    ("Equity & gender", r"equity|gender|women|disabilit|tribal|marginali|inclusion|safety"),
-]
-AREA_RULES = [(a, re.compile(p, re.I)) for a, p in AREA_RULES]
 
 # Headlines that are articles about funding rather than calls (guides, listicles, results).
 SKIP = re.compile(
@@ -152,7 +144,7 @@ def parse_deadline(title, announced=None):
 def apply_deadline(item, D, today):
     """Apply the admin's choice (swipe app) and the closing date.
     Return False when the item should not be shown (hidden, or closed)."""
-    for k in ("rolling", "checked", "added_by", "event_start", "event_end", "abstract_date"):
+    for k in ("rolling", "checked", "added_by", "event_start", "event_end", "abstract_date", "open_countries"):
         item.pop(k, None)
     d = D.get(decisions.key_id("opportunity", item["title"])) or {}
     if d.get("s") == "hidden":
@@ -163,6 +155,10 @@ def apply_deadline(item, D, today):
         item["checked"] = True
         if d.get("bn"):
             item["added_by"] = d["bn"]          # "Added by" credit on the website
+        # corrected by the reviewer: place, who may apply, countries (if only some), areas
+        for key, field in (("pl", "place"), ("op", "open_to"), ("oc", "open_countries"), ("ar", "areas")):
+            if d.get(key):
+                item[field] = d[key]
     if d.get("r"):
         item["deadline_date"], item["rolling"], item["deadline"] = "", True, "Open (no fixed closing date)"
         return True
@@ -196,10 +192,11 @@ def write_notice(latest, previous_latest):
     print(f"{len(new)} new calls to review")
 
 
-def classify(title, default_type, region_hint):
+def classify(title, default_type, region_hint, org=""):
     typ = next((t for t, rx in TYPE_RULES if rx.search(title)), default_type)
-    areas = [a for a, rx in AREA_RULES if rx.search(title)] or ["All areas"]
-    region = "India" if re.search(r"india|indian|\bICMR\b|\bDBT\b|\bDST\b|\bANRF\b|\bBIRAC\b|NITI|\bCSR\b|state govt|rupees|₹|\bRs\b", title, re.I) else (region_hint or "Global")
+    areas = opp_fields.areas_of(title)
+    place, opened = opp_fields.place_of(title, org), opp_fields.open_to(title)
+    region = opp_fields.region_of(place, opened, "India" if re.search(r"NITI|state govt|rupees|₹|\bRs\b", title, re.I) else region_hint)
     who = []
     if re.search(r"\bNGOs?\b|civil society|CSR|non-?profit|organisations|organizations", title, re.I):
         who.append("NGOs")
@@ -214,7 +211,14 @@ def classify(title, default_type, region_hint):
             typ = "Webinar / online event"
         else:
             typ = "National conference (India)" if region == "India" else "International conference"
-    return typ, areas, region, sorted(set(who))
+    return typ, areas, region, sorted(set(who)), place, opened
+
+
+def refresh_fields(item):
+    """Work out place, eligibility and areas again (older lists do not have them)."""
+    typ, item["areas"], item["region"], _, item["place"], item["open_to"] = classify(item["title"], item["type"], item.get("region", ""), item.get("org", ""))
+    if item["type"] in ("National conference (India)", "International conference"):
+        item["type"] = "National conference (India)" if item["region"] == "India" else "International conference"
 
 
 def collect():
@@ -243,9 +247,10 @@ def collect():
             if key in seen:
                 continue
             seen.add(key)
-            typ, areas, region, who = classify(title, default_type, region_hint)
+            typ, areas, region, who, place, opened = classify(title, default_type, region_hint, source)
             items.append({
                 "title": title, "org": source or "News", "type": typ, "areas": areas, "region": region,
+                "place": place, "open_to": opened,
                 "audience": who, "url": link, "date": date.isoformat() if date else "",
                 "deadline": "Not stated in the headline", "source": "Latest call",
                 "deadline_date": parse_deadline(title, date),
@@ -266,18 +271,23 @@ def main(apply_only=False):
     latest = [dict(x) for x in previous.get("latest", [])] if apply_only else collect()
     if apply_only:
         for x in latest:
+            refresh_fields(x)
             x["deadline_date"] = parse_deadline(x["title"], datetime.fromisoformat(x["date"]) if x.get("date") else None)
             x["deadline"] = "Not stated in the headline"
     if not latest and previous.get("latest"):
-        latest = previous["latest"]  # keep yesterday's list if every search failed
+        latest = [dict(x) for x in previous["latest"]]  # keep yesterday's list if every search failed
         print("no new items; keeping the previous list")
     today = datetime.now(timezone.utc).date().isoformat()
     D = decisions.load()
+    added = decisions.load_added()
+    if apply_only:   # the copy from Firebase below has the details typed in by the team
+        latest = [x for x in latest if decisions.key_id("opportunity", x["title"]) not in added]
     have = {decisions.key_id("opportunity", x["title"]) for x in latest}
-    for id_, x in decisions.load_added().items():   # added by hand in the admin app
+    for id_, x in added.items():   # added by hand in the admin app
         if isinstance(x, dict) and x.get("k") == "opportunity" and id_ not in have and x.get("title"):
             latest.insert(0, {"title": x["title"], "org": x.get("org", ""), "type": x.get("type", "Funding / call for proposals"),
-                              "areas": x.get("areas") or ["All areas"], "region": x.get("region", "India"),
+                              "areas": opp_fields.upgrade_areas(x.get("areas")), "region": x.get("region", "India"),
+                              "place": x.get("place", ""), "open_to": x.get("open_to", ""),
                               "audience": x.get("audience") or ["Researchers"], "url": x.get("url", ""), "date": x.get("date", ""),
                               "note": x.get("summary", ""), "deadline": "Not stated", "deadline_date": "", "source": "Latest call"})
     latest = [x for x in latest if apply_deadline(x, D, today)]

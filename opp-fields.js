@@ -1,0 +1,74 @@
+/* Shared lists for funding calls, workshops and conferences: where they are, who may apply,
+   areas of interest, and which review region ("lane") a card belongs to.
+   Used by opportunities.html and admin.html. The robot has the same lists in scripts/opp_fields.py. */
+(function () {
+  const NOT_STATED = 'Not stated';
+  const AREAS = ['Epidemiology', 'Research methods & biostatistics', 'Infectious diseases', 'NCDs', 'Occupational health', 'Travel medicine',
+    'Environmental health & climate', 'Maternal & child health', 'Nutrition', 'Mental health', 'Health systems & policy', 'Digital health & AI',
+    'One Health & AMR', 'Equity & gender', 'All areas'];
+  // labels used before December 2026, still present in older cards and links
+  const OLD_AREAS = {'Research methods & epidemiology': ['Epidemiology', 'Research methods & biostatistics'],
+    'Environmental & occupational health': ['Environmental health & climate', 'Occupational health']};
+  const areas = list => [...new Set((list && list.length ? list : ['All areas']).flatMap(a => OLD_AREAS[a] || [a]))];
+
+  // country -> part of the world
+  const REGION_COUNTRIES = {
+    'India': ['India'],
+    'Africa': ['Botswana', 'Cameroon', 'DR Congo', 'Egypt', 'Ethiopia', 'Gambia', 'Ghana', 'Ivory Coast', 'Kenya', 'Malawi', 'Mali', 'Morocco', 'Mozambique',
+      'Namibia', 'Nigeria', 'Rwanda', 'Senegal', 'Sierra Leone', 'South Africa', 'Sudan', 'Tanzania', 'Tunisia', 'Uganda', 'Zambia', 'Zimbabwe'],
+    'Asia': ['Bangladesh', 'Bhutan', 'Cambodia', 'China', 'Hong Kong', 'Indonesia', 'Iran', 'Israel', 'Japan', 'Laos', 'Malaysia', 'Maldives', 'Myanmar', 'Nepal',
+      'Pakistan', 'Philippines', 'Qatar', 'Saudi Arabia', 'Singapore', 'South Korea', 'Sri Lanka', 'Taiwan', 'Thailand', 'Turkey', 'United Arab Emirates', 'Vietnam'],
+    'Europe': ['Austria', 'Belgium', 'Denmark', 'Finland', 'France', 'Germany', 'Greece', 'Hungary', 'Ireland', 'Italy', 'Netherlands', 'Norway', 'Poland',
+      'Portugal', 'Spain', 'Sweden', 'Switzerland', 'United Kingdom'],
+    'North America': ['Canada', 'United States'],
+    'Latin America': ['Argentina', 'Brazil', 'Chile', 'Colombia', 'Mexico', 'Peru'],
+    'Oceania': ['Australia', 'New Zealand'],
+  };
+  const REGION_OF = {};
+  Object.entries(REGION_COUNTRIES).forEach(([r, cs]) => cs.forEach(c => REGION_OF[c] = r));
+  const OTHER_PLACES = ['Online', 'Several countries'];
+
+  // who may apply
+  const OPEN_TO = ['Any country', 'India', 'Asia', 'Africa', 'Low- and middle-income countries', 'Europe', 'North America', 'Latin America', 'Oceania'];
+  const APPLICANTS = ['India', 'Rest of Asia', 'Africa', 'Europe', 'North America', 'Latin America', 'Oceania'];
+  /* "I am applying from ...": an Indian applicant may also use calls open to Asia, to low- and
+     middle-income countries and to any country, so the filter includes those. */
+  function applicants(x) {
+    const o = x.open_to || NOT_STATED;
+    if (o === 'Any country') return APPLICANTS;
+    if (o === 'Low- and middle-income countries') return ['India', 'Rest of Asia', 'Africa', 'Latin America'];
+    if (o === 'Asia') return ['India', 'Rest of Asia'];
+    if (o === NOT_STATED) return x.place === 'India' ? ['India', NOT_STATED] : [NOT_STATED];
+    return [o];
+  }
+  const openText = x => (x.open_to && x.open_to !== NOT_STATED ? x.open_to : 'see the announcement') + (x.open_countries ? ` (${x.open_countries} only)` : '');
+
+  // ---------- review regions: who on the team looks at a card ----------
+  const LANES = ['India', 'Rest of Asia', 'Africa', 'International'];
+  const laneOf = r => r === 'India' ? 'India' : r === 'Africa' ? 'Africa' : r === 'Asia' ? 'Rest of Asia' : '';
+  function lane(x) {
+    const o = x.open_to, p = REGION_OF[x.place];
+    if (['India', 'Africa', 'Asia'].includes(o)) return o === 'Asia' && p === 'India' ? 'India' : laneOf(o);
+    if (p) return laneOf(p) || 'International';
+    return x.region === 'India' && !x.place ? 'India' : 'International';
+  }
+  const WORD = {}; Object.keys(REGION_OF).forEach(c => WORD[c] = new RegExp('\\b' + (c === 'DR Congo' ? 'Congo' : c) + '\\b', 'i'));
+  const INDIA_RX = /\bindia|ayushman|\bICMR\b|\bAIIMS\b|telangana|andhra|bengal|kerala|karnataka|maharashtra|tamil nadu|gujarat|odisha|bihar|assam|punjab|delhi|mumbai|rajasthan|uttar|u['’]khand/i;
+  function newsLane(category, title, source) {
+    const t = String(title || '');
+    if (/^India/.test(category || '') || INDIA_RX.test(t)) return 'India';
+    const c = Object.keys(REGION_OF).find(k => WORD[k].test(t));
+    if (c) return laneOf(REGION_OF[c]) || 'International';
+    if (/africa/i.test(t)) return 'Africa';
+    if (category === 'Global' || /\bU\.?S\.?\b|europe|\bEU\b/i.test(t) || /world health|\bWHO\b|\bE?CDC\b/i.test(source || '')) return 'International';
+    return 'India';                     // the other feeds are Indian newspapers
+  }
+
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const opt = (v, sel, label) => `<option value="${esc(v)}" ${v === sel ? 'selected' : ''}>${esc(label || v)}</option>`;
+  const placeOptions = sel => opt('', sel || '', NOT_STATED) + ['India'].concat(OTHER_PLACES).map(p => opt(p, sel)).join('') +
+    Object.entries(REGION_COUNTRIES).filter(([r]) => r !== 'India').map(([r, cs]) => `<optgroup label="${r}">${cs.map(c => opt(c, sel)).join('')}</optgroup>`).join('');
+  const openOptions = sel => opt('', sel || '', NOT_STATED) + OPEN_TO.map(o => opt(o, sel)).join('');
+
+  window.OppFields = {NOT_STATED, AREAS, OLD_AREAS, areas, REGION_OF, OTHER_PLACES, OPEN_TO, APPLICANTS, applicants, openText, LANES, lane, newsLane, placeOptions, openOptions};
+})();

@@ -5,6 +5,8 @@
   const fmt = iso => { const d = new Date(iso + 'T00:00:00'); return isNaN(d) ? '' : d.toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric'}); };
   const pageUrl = () => location.origin + location.pathname.replace(/opportunities-admin\.html$/, 'opportunities.html');
 
+  const openTo = x => window.OppFields ? 'Open to: ' + OppFields.openText(x) : '';
+
   function message(x) {
     const closes = x.deadline_date ? 'Closes: ' + fmt(x.deadline_date)
       : x.rolling ? 'Open (no fixed closing date)'
@@ -14,9 +16,9 @@
       title: x.title,
       // news links are very long, so daily calls point to the Epinava card, which links to the announcement
       text: (x.source === 'Latest call'
-        ? [x.title, x.org, x.type + ' · ' + x.region, closes, 'Details and how to apply: ' + link, '',
+        ? [x.title, x.org, x.type + ' · ' + (x.place || x.region), openTo(x), closes, 'Details and how to apply: ' + link, '',
            'More public health funding calls, fellowships, workshops and conferences, updated daily by Epinava:', pageUrl()]
-        : [x.title, x.org, x.type + ' · ' + x.region, closes, 'Official page: ' + x.url, '',
+        : [x.title, x.org, x.type + ' · ' + (x.place || x.region), openTo(x), closes, 'Official page: ' + x.url, '',
            'More public health funding calls, fellowships, workshops and conferences, updated daily by Epinava:', link]).join('\n'),
       link,
     };

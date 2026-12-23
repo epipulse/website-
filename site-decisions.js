@@ -13,6 +13,8 @@
     if ('booleanValue' in v) return v.booleanValue;
     if ('integerValue' in v) return +v.integerValue;
     if ('doubleValue' in v) return v.doubleValue;
+    if ('timestampValue' in v) return v.timestampValue;
+    if ('arrayValue' in v) return (v.arrayValue.values || []).map(val);
     if ('mapValue' in v) { const o = {}; Object.entries(v.mapValue.fields || {}).forEach(([k, x]) => o[k] = val(x)); return o; }
     return null;
   }
@@ -58,7 +60,7 @@
     const D = await load();
     const have = new Set(items.map(x => keyId('opportunity', x.title)));
     D.manual('opportunity').filter(x => !have.has(x._id)).forEach(x => items.unshift({title: x.title, org: x.org, type: x.type, areas: x.areas || ['All areas'],
-      region: x.region || 'India', audience: x.audience || ['Researchers'], url: x.url, date: x.date, note: x.summary || '',
+      region: x.region || 'India', place: x.place || '', open_to: x.open_to || '', open_countries: x.open_countries || '', audience: x.audience || ['Researchers'], url: x.url, date: x.date, note: x.summary || '',
       deadline: 'Not stated', deadline_date: '', source: 'Latest call'}));
     return items.filter(x => {
       const d = D.get('opportunity', x.title); if (!d) return true;
@@ -66,6 +68,10 @@
       if (d.s === 'unsure') return true;          // waiting for the admin: shown as found
       x.checked = true;
       if (d.bn) x.added_by = d.bn;
+      if (d.pl) x.place = d.pl;                   // corrected by the reviewer
+      if (d.op) x.open_to = d.op;
+      if (d.oc) x.open_countries = d.oc;
+      if (d.ar && d.ar.length) x.areas = d.ar;
       if (d.r) { x.rolling = true; x.deadline_date = ''; x.deadline = 'Open (no fixed closing date)'; }
       else if (d.d) x.deadline_date = d.d;
       if (d.es) x.event_start = d.es;

@@ -1,28 +1,30 @@
 ---
 title: "Funding, Calls & Workshops"
-description: "Calls for proposals, research grants, fellowships, CSR and NGO grants, workshops, courses and conferences in public health, filtered by area of interest and refreshed every day."
+description: "Calls for proposals, research grants, fellowships, CSR and NGO grants, workshops, courses and conferences in public health, filtered by who can apply, place and area of interest, and refreshed every day."
 toc: false
 page-layout: full
 ---
 
 # Funding, Calls & Workshops
 
-Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, courses and conferences for public health, in one place. **Standing programmes** are funders and training providers we have checked by hand; **latest calls** are new announcements gathered automatically every morning (06:00 IST). Calls are removed automatically after their closing date; where a headline does not state the date, the card says so and you can filter by how recently the call was announced. Always confirm eligibility and deadlines on the official page before applying. Epinava is not affiliated with these organisations. See also [Public health news](public_health_news.qmd) and the [Health calendar](public_health_calendar.qmd).
+Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, courses and conferences for public health, in one place. **Standing programmes** are funders and training providers we have checked by hand; **latest calls** are new announcements gathered automatically every morning (06:00 IST). Choose where you are applying from to see the calls you can use. Calls are removed automatically after their closing date; where a headline does not state the date, the card says so and you can filter by how recently the call was announced. Always confirm eligibility and deadlines on the official page before applying. Epinava is not affiliated with these organisations. See also [Public health news](public_health_news.qmd) and the [Health calendar](public_health_calendar.qmd).
 
 ```{=html}
 <script src="opp-share.js"></script>
+<script src="opp-fields.js"></script>
 <script src="site-decisions.js"></script>
 <script src="report.js"></script>
 <div class="op-wrap">
   <div class="op-filters" role="search" aria-label="Filters">
     <input id="op-search" type="search" placeholder="Search (e.g. TB, ICMR, fellowship)…" aria-label="Search opportunities">
-    <div class="op-group"><h4>Show</h4><div id="f-source"></div></div>
-    <div class="op-group"><h4>Time limit</h4><div id="f-limit"></div></div>
-    <div class="op-group"><h4>Announced</h4><div id="f-announced"></div></div>
-    <div class="op-group"><h4>Type</h4><div id="f-type"></div></div>
-    <div class="op-group"><h4>Area of interest</h4><div id="f-area"></div></div>
-    <div class="op-group"><h4>Region</h4><div id="f-region"></div></div>
-    <div class="op-group"><h4>For</h4><div id="f-audience"></div></div>
+    <details class="op-group" data-key><summary>I am applying from</summary><div id="f-open"></div></details>
+    <details class="op-group" data-key><summary>Area of interest</summary><div id="f-area"></div></details>
+    <details class="op-group"><summary>Where it is</summary><div id="f-place"></div></details>
+    <details class="op-group"><summary>Type</summary><div id="f-type"></div></details>
+    <details class="op-group"><summary>Time limit</summary><div id="f-limit"></div></details>
+    <details class="op-group"><summary>For</summary><div id="f-audience"></div></details>
+    <details class="op-group"><summary>Announced</summary><div id="f-announced"></div></details>
+    <details class="op-group"><summary>Show</summary><div id="f-source"></div></details>
     <button id="op-reset" class="op-reset" type="button">Clear all filters</button>
   </div>
   <section>
@@ -37,7 +39,11 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
 .op-wrap > *{grid-column:auto !important}
 .op-filters{position:sticky;top:80px;background:#f6faf8;border:1px solid #d6e4de;border-radius:14px;padding:1rem 1.1rem}
 #op-search{width:100%;padding:.55rem .9rem;border:1px solid #b7c4bf;border-radius:999px;font:inherit;margin-bottom:.6rem}
-.op-group h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:#5f6f69;margin:.9rem 0 .4rem}
+.op-group{border-top:1px solid #e1ebe6;padding:.45rem 0}
+.op-group summary{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#5f6f69;cursor:pointer;padding:.15rem 0}
+.op-group summary b{background:#0e6b61;color:#fff;border-radius:999px;padding:0 .45rem;margin-left:.3rem}
+.op-group summary b:empty{display:none}
+.op-where{font-size:.84rem;color:#33413d}
 .op-group label{display:flex;gap:.45rem;align-items:flex-start;font-size:.9rem;margin:.18rem 0;cursor:pointer;line-height:1.3}
 .op-group label span.n{margin-left:auto;color:#8a9a94;font-size:.8rem}
 .op-reset{margin-top:1rem;border:1px solid #0e6b61;background:#fff;color:#0e6b61;border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer}
@@ -69,7 +75,8 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
     ['source', 'f-source', x => [x.source]],
     ['type', 'f-type', x => [x.type]],
     ['area', 'f-area', x => x.areas || []],
-    ['region', 'f-region', x => [x.region]],
+    ['open', 'f-open', x => OppFields.applicants(x)],
+    ['place', 'f-place', x => [x.place || OppFields.NOT_STATED]],
     ['audience', 'f-audience', x => x.audience || []],
   ];
   const chosen = {}; FACETS.forEach(f => chosen[f[0]] = new Set());
@@ -82,6 +89,7 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const daysTo = iso => Math.round((new Date(iso + 'T00:00:00') - today) / 864e5);
   function derive(x) {
+    x.areas = OppFields.areas(x.areas);
     // the next deadline still ahead: abstracts or registration / closing date; else the event itself
     const ahead = [x.abstract_date, x.deadline_date].filter(Boolean).map(daysTo).filter(n => n >= 0);
     x._days = ahead.length ? Math.min(...ahead) : x.event_start && daysTo(x.event_start) >= 0 ? daysTo(x.event_start) : null;
@@ -115,20 +123,25 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
 
   function matches(x, skip) {
     const q = $('op-search').value.trim().toLowerCase();
-    if (q && ![x.title, x.org, x.note, (x.areas || []).join(' '), x.type].join(' ').toLowerCase().includes(q)) return false;
+    if (q && ![x.title, x.org, x.note, (x.areas || []).join(' '), x.type, x.place, x.open_to, x.open_countries].join(' ').toLowerCase().includes(q)) return false;
     return FACETS.every(([k, , get]) => k === skip || !chosen[k].size || get(x).some(v => chosen[k].has(v)));
   }
   function drawFilters() {
     FACETS.forEach(([k, el, get]) => {
       const counts = {};
       all.filter(x => matches(x, k)).forEach(x => get(x).forEach(v => counts[v] = (counts[v] || 0) + 1));
-      const ORDER = LIMITS.concat(ANNOUNCED);
+      const ORDER = LIMITS.concat(ANNOUNCED, OppFields.APPLICANTS);
       const values = [...new Set(all.flatMap(get))].sort((a, b) => {
         const ia = ORDER.indexOf(a), ib = ORDER.indexOf(b);
         if (ia >= 0 || ib >= 0) return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
-        return a === 'All areas' ? 1 : b === 'All areas' ? -1 : a.localeCompare(b);
+        const last = v => v === 'All areas' || v === OppFields.NOT_STATED, first = v => v === 'India';
+        return last(a) - last(b) || first(b) - first(a) || a.localeCompare(b);
       });
-      $(el).innerHTML = values.map(v => `<label><input type="checkbox" data-k="${k}" value="${esc(v)}" ${chosen[k].has(v) ? 'checked' : ''}> ${esc(v)}<span class="n">${counts[v] || 0}</span></label>`).join('');
+      $(el).innerHTML = values.map(v => `<label><input type="checkbox" data-k="${k}" value="${esc(v)}" ${chosen[k].has(v) ? 'checked' : ''}> ${esc(v)}<span class="n">${counts[v] || 0}</span></label>`).join('') +
+        (k === 'open' ? '<p class="op-status">Includes calls open to any country. “Not stated”: check the announcement.</p>' : '');
+      const sum = $(el).parentNode.querySelector('summary'); let b = sum.querySelector('b');
+      if (!b) { b = document.createElement('b'); sum.appendChild(b); }
+      b.textContent = chosen[k].size || '';
     });
   }
   function drawList() {
@@ -139,10 +152,11 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
     OppShare.wire(rows);
     $('op-list').innerHTML = rows.map((x, i) => `
       <article class="op-card ${x.source === 'Standing programme' ? 'standing' : 'latest'}">
-        <div class="op-tags"><span class="op-tag type">${esc(x.type)}</span><span class="op-tag region">${esc(x.region)}</span>${(x.areas || []).map(a => `<span class="op-tag">${esc(a)}</span>`).join('')}</div>
+        <div class="op-tags"><span class="op-tag type">${esc(x.type)}</span>${x.place ? `<span class="op-tag region">${esc(x.place)}</span>` : ''}${(x.areas || []).map(a => `<span class="op-tag">${esc(a)}</span>`).join('')}</div>
         ${dueBadge(x)}${x.checked ? `<span class="op-checked">✓ Added by ${esc(x.added_by || 'Epinava')}</span>` : ''}
         <a class="t" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>
         <div class="op-org">${esc(x.org)}</div>
+        <div class="op-where">Open to: ${esc(OppFields.openText(x))}</div>
         ${x.note ? `<p class="op-note">${esc(x.note)}</p>` : ''}
         <div class="op-meta">${x.source === 'Latest call' ? 'Announced ' + esc(fmt(x.date)) : 'Deadline: ' + esc(x.deadline)} · For: ${esc((x.audience || []).join(', '))}</div>
         <div style="display:flex;gap:.8rem;align-items:center">${OppShare.button(x, i)}${EpinavaReport.cardButton(x.title)}</div>
@@ -160,7 +174,10 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
     // expired calls are removed every morning; this also hides any that closed since then
     all = (d.latest || []).concat(d.standing || []).map(derive).filter(x => !x._gone);
     // links from other pages: opportunities.html?type=Workshop / training / course&area=NCDs
-    [['type', 'type'], ['area', 'area'], ['region', 'region'], ['for', 'audience'], ['limit', 'limit']].forEach(([p, k]) => { if (params.get(p)) chosen[k].add(params.get(p)); });
+    [['type', 'type'], ['area', 'area'], ['from', 'open'], ['place', 'place'], ['for', 'audience'], ['limit', 'limit']].forEach(([p, k]) => { if (params.get(p)) (k === 'area' ? OppFields.areas([params.get(p)]) : [params.get(p)]).forEach(v => chosen[k].add(v)); });
+    if (params.get('region') === 'India') chosen.place.add('India');   // older links
+    // phones: only the two main filters start open, so the list is close to the top
+    document.querySelectorAll('.op-group').forEach(g => g.open = innerWidth > 900 || (g.hasAttribute('data-key') && innerWidth > 600));
     if (params.get('q')) $('op-search').value = params.get('q');
     redraw();
   }).catch(() => { $('op-status').textContent = 'Could not load the list. Please try again later.'; });
