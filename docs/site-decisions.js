@@ -23,28 +23,31 @@
   function load() {
     if (pending) return pending;
     pending = (async () => {
-      let items = {}, added = {};
+      let items = {}, added = {}, extra = {}, ok = true;
       try {
         const c = sessionStorage.getItem('epinava-decisions');
-        if (c) { const j = JSON.parse(c); if (Date.now() - j.at < 5 * 60e3) { items = j.items; added = j.added || {}; } else throw 0; }
+        if (c) { const j = JSON.parse(c); if (Date.now() - j.at < 5 * 60e3) { items = j.items; added = j.added || {}; extra = j.extra || {}; } else throw 0; }
         else throw 0;
       } catch (_) {
         try {
           const cfg = await fetch(base + 'firebase-config.json', {cache: 'no-cache'}).then(r => r.json());
           if (cfg.projectId && cfg.apiKey) {
             const get = name => fetch(`https://firestore.googleapis.com/v1/projects/${cfg.projectId}/databases/(default)/documents/public/${name}?key=${cfg.apiKey}`)
-              .then(r => r.ok ? r.json() : {}).then(d => val((d.fields || {}).items || {mapValue: {}}) || {}).catch(() => ({}));
-            [items, added] = await Promise.all([get('decisions'), get('added')]);
-          }
-          sessionStorage.setItem('epinava-decisions', JSON.stringify({at: Date.now(), items, added}));
-        } catch (_) { /* offline or not set up: show everything */ }
+              .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => val({mapValue: {fields: d.fields || {}}}) || {});
+            const [d, a] = await Promise.all([get('decisions'), get('added').catch(() => ({}))]);
+            items = d.items || {}; added = a.items || {}; extra = {pairs: a.pairs || {}, awards: a.awards || {}, badges: a.badges || {}};
+          } else ok = false;
+          if (ok) sessionStorage.setItem('epinava-decisions', JSON.stringify({at: Date.now(), items, added, extra}));
+        } catch (_) { ok = false; /* offline: only cards already marked as reviewed in the daily file are shown */ }
       }
       const manual = kind => Object.entries(added).filter(([, x]) => x && x.k === kind && x.title).map(([id, x]) => Object.assign({_id: id}, x));
-      return {items, added, manual, keyId, get: (kind, title) => items[keyId(kind, title)]};
+      return {ok, items, added, extra, manual, keyId, get: (kind, title) => items[keyId(kind, title)]};
     })();
     return pending;
   }
-  // News: drop hidden headlines, put pinned ones first.
+  // The rule for every robot-made card: readers see it only after a person kept (or pinned) it.
+  // If the decisions cannot be loaded, only cards marked as reviewed in this morning's file are shown.
+  const kept = d => !!d && (d.s === 'approved' || d.s === 'pinned');
   async function applyNews(items) {
     const D = await load();
     const have = new Set(items.map(it => keyId('news', it.title)));
@@ -52,24 +55,34 @@
       items.push({title: x.title, link: x.url, source: x.org, date: x.date, category: x.category || 'India', summary: x.summary || ''}));
     items.sort((a, b) => String(b.date).localeCompare(String(a.date)));
     const out = [];
-    items.forEach(it => { const d = D.get('news', it.title); if (d && d.s === 'hidden') return; if (d && d.s === 'pinned') it.pinned = true; if (d && d.bn && (d.s === 'approved' || d.s === 'pinned')) it.added_by = d.bn; out.push(it); });
+    items.forEach(it => {
+      const d = D.get('news', it.title);
+      if (D.ok ? !kept(d) : !it.checked) return;
+      if (d && d.s === 'pinned') it.pinned = true;
+      if (d && d.bn) it.added_by = d.bn;
+      if (d && Array.isArray(d.tg)) it.tags = d.tg.map(String).slice(0, 3);     // tags the reviewer left on the card
+      if (it.ai_summary && !(d && d.sm)) it.summary = '';     // an AI summary that came after the review was not seen by anyone
+      out.push(it);
+    });
     return out.filter(x => x.pinned).concat(out.filter(x => !x.pinned));
   }
-  // Funding calls: drop hidden ones; add closing dates and the "checked" mark from the admin.
+  // Funding calls and events: only kept ones, with what the reviewer corrected; one card per call.
   async function applyOpportunities(items) {
     const D = await load();
     const have = new Set(items.map(x => keyId('opportunity', x.title)));
     D.manual('opportunity').filter(x => !have.has(x._id)).forEach(x => items.unshift({title: x.title, org: x.org, type: x.type, areas: x.areas || ['All areas'],
       region: x.region || 'India', place: x.place || '', open_to: x.open_to || '', open_countries: x.open_countries || '', audience: x.audience || [], supports: x.supports || [], govt_college: x.govt_college || '', url: x.url, date: x.date, note: x.summary || '', amount: x.amount || '', listed: !!x.hold,
-      deadline: 'Not stated', deadline_date: '', source: 'Latest call'}));
+      deadline: 'Not stated', deadline_date: '', source: 'Latest call', original: true}));
+    if (window.OppSame && D.ok) items = OppSame.apply(items, D.extra.pairs, keyId, id => kept(D.items[id]));
     return items.filter(x => {
-      const d = D.get('opportunity', x.title), a = D.added[keyId('opportunity', x.title)];
-      if (a && a.hold && !(d && ['approved', 'pinned'].includes(d.s))) return false;   // from an imported list: shown only once a reviewer keeps it
-      if (!d) return true;
-      if (d.s === 'hidden') return false;
-      if (d.s === 'unsure') return true;          // waiting for the admin: shown as found
+      const d = D.get('opportunity', x.title);
+      if (!D.ok) return !!x.checked;
+      if (!kept(d)) return false;
+      // changed on the funder's page after it was kept: readers see what was reviewed until someone looks again
+      if (x.changed && Date.parse(x.changed.at) > Date.parse(d.at || 0)) Object.entries(x.changed.what || {}).forEach(([f, v]) => { x[f] = v[0]; });
       x.checked = true;
       if (d.bn) x.added_by = d.bn;
+      if (/^https:\/\//.test(d.ln || '')) x.url = d.ln;
       if (d.pl) x.place = d.pl;                   // corrected by the reviewer
       if (d.op) x.open_to = d.op;
       if (d.oc) x.open_countries = d.oc;

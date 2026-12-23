@@ -15,7 +15,7 @@ concurrency:
 jobs:
   update-news:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -26,15 +26,22 @@ jobs:
       - name: Fetch news feeds
         run: python scripts/fetch_news.py
 
-      - name: Fetch funding calls and workshops
+      # Saved first: nothing that follows can hold back the morning's news.
+      - name: Save the news cards
+        run: scripts/commit_data.sh "Update public health news feed" data/news.json docs/data/news.json
+
+      # Calls come from the funders' and organisers' own pages; Google News is only a hint.
+      # If Gemini cannot be used, the pages wait (data/ai_waiting.json) and nothing is lost.
+      - name: Read funders' pages, workshops and conferences
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          AI_GEMINI: ${{ vars.AI_GEMINI }}      # set this repository variable to "off" to leave the work to the laptop
         run: python scripts/fetch_opportunities.py
-        timeout-minutes: 10
+        timeout-minutes: 20
         continue-on-error: true
 
-      # The cards are saved before the summaries are written, so a slow or failing Gemini
-      # cannot hold back the morning's news.
-      - name: Save the new cards
-        run: scripts/commit_data.sh "Update public health news feed" data/news.json docs/data/news.json data/opportunities.json docs/data/opportunities.json
+      - name: Save the calls
+        run: scripts/commit_data.sh "Update funding calls and events" data/opportunities.json docs/data/opportunities.json data/source_state.json data/original_links.json data/ai_waiting.json docs/data/ai_waiting.json
 
       - name: Summarise news cards with Gemini
         id: summaries
@@ -45,6 +52,14 @@ jobs:
         timeout-minutes: 25
         continue-on-error: true
 
+      - name: Suggest keep or hide for the reviewer
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          AI_GEMINI: ${{ vars.AI_GEMINI }}
+        run: python scripts/suggest.py
+        timeout-minutes: 5
+        continue-on-error: true
+
       - name: Save the summaries
         if: ${{ !cancelled() }}
-        run: scripts/commit_data.sh "Add summaries to news cards" data/news.json docs/data/news.json data/summary_cache.json
+        run: scripts/commit_data.sh "Add summaries to news cards" data/news.json docs/data/news.json data/summary_cache.json data/tips.json docs/data/tips.json

@@ -44,6 +44,9 @@ def apply_decisions(items, D):
             continue
         if d.get("s") == "pinned":
             it["pinned"] = True
+        it.pop("checked", None)
+        if d.get("s") in ("approved", "pinned"):
+            it["checked"] = True              # a person kept it: the website may show it
         out.append(it)
     pinned = [x for x in out if x.get("pinned")]
     rest = sorted((x for x in out if not x.get("pinned")), key=lambda x: x["date"], reverse=True)

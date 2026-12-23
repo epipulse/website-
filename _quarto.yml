@@ -9,9 +9,16 @@ project:
     - data/news.json
     - data/episodes.json
     - data/opportunities.json
+    - data/ai_waiting.json
+    - data/tips.json
+    - data/review_rules.txt
     - opp-share.js
     - opp-fields.js
     - opp-import.js
+    - opp-same.js
+    - laptop-ai.js
+    - news-tips.js
+    - review-awards.js
     - site-decisions.js
     - report.js
     - firebase-config.json

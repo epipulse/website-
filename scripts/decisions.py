@@ -54,7 +54,12 @@ def load_added():
     return _load_doc("added")
 
 
-def _load_doc(name):
+def load_extra(field):
+    """Other lists kept beside the added items: "pairs" (same call or not), "sources" (pages to check), "ai" (answers from the laptop)."""
+    return _load_doc("added", field)
+
+
+def _load_doc(name, field="items"):
     try:
         cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -69,5 +74,4 @@ def _load_doc(name):
     except Exception as e:  # not created yet (404) or offline: carry on without decisions
         print(f"admin {name} not loaded: {e}")
         return {}
-    items = doc.get("fields", {}).get("items", {})
-    return _value(items) or {}
+    return _value(doc.get("fields", {}).get(field, {})) or {}

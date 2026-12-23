@@ -1,0 +1,269 @@
+[
+ {
+  "id": "icmr",
+  "name": "Indian Council of Medical Research (ICMR)",
+  "url": "https://www.icmr.gov.in/call-for-proposals",
+  "kind": "calls",
+  "check": "auto",
+  "place": "India",
+  "open_to": "India"
+ },
+ {
+  "id": "birac",
+  "name": "Biotechnology Industry Research Assistance Council (BIRAC)",
+  "url": "https://birac.nic.in/cfp.php",
+  "kind": "calls",
+  "check": "auto",
+  "place": "India",
+  "open_to": "India"
+ },
+ {
+  "id": "anrf",
+  "name": "Anusandhan National Research Foundation (ANRF)",
+  "url": "https://anrfonline.in/ANRF/HomePage",
+  "kind": "calls",
+  "check": "auto",
+  "place": "India",
+  "open_to": "India"
+ },
+ {
+  "id": "ihf",
+  "name": "India Health Fund",
+  "url": "https://www.indiahealthfund.org/request-for-proposals/",
+  "kind": "calls",
+  "check": "auto",
+  "place": "India"
+ },
+ {
+  "id": "azimpremji",
+  "name": "Azim Premji Foundation",
+  "url": "https://azimpremjifoundation.org/who-we-are/how-we-are-organised/grants/",
+  "kind": "calls",
+  "check": "auto",
+  "type": "CSR / NGO grant",
+  "place": "India",
+  "open_to": "India"
+ },
+ {
+  "id": "nie",
+  "name": "ICMR-National Institute of Epidemiology (NIE), Chennai",
+  "url": "https://www.nie.gov.in/",
+  "kind": "events",
+  "check": "auto",
+  "place": "India"
+ },
+ {
+  "id": "wellcome",
+  "name": "Wellcome",
+  "url": "https://wellcome.org/research-funding/schemes",
+  "kind": "calls",
+  "check": "auto"
+ },
+ {
+  "id": "gc",
+  "name": "Grand Challenges",
+  "url": "https://gcgh.grandchallenges.org/grant-opportunities",
+  "kind": "calls",
+  "check": "auto"
+ },
+ {
+  "id": "gcnetwork",
+  "name": "Grand Challenges partners",
+  "url": "https://www.grandchallenges.org/grant-opportunities",
+  "kind": "calls",
+  "check": "auto"
+ },
+ {
+  "id": "idrc",
+  "name": "International Development Research Centre (IDRC), Canada",
+  "url": "https://idrc-crdi.ca/en/funding",
+  "kind": "calls",
+  "check": "auto",
+  "feed": "https://idrc-crdi.ca/en/funding/rss.xml"
+ },
+ {
+  "id": "fogarty",
+  "name": "Fogarty International Center, US NIH",
+  "url": "https://www.fic.nih.gov/Funding/Pages/Fogarty-Funding-Opps.aspx",
+  "kind": "calls",
+  "check": "auto"
+ },
+ {
+  "id": "cheyork",
+  "name": "Centre for Health Economics, University of York",
+  "url": "https://www.york.ac.uk/che/news/",
+  "kind": "calls",
+  "check": "auto",
+  "place": "United Kingdom"
+ },
+ {
+  "id": "dhr",
+  "name": "Department of Health Research (DHR), Government of India",
+  "url": "https://www.dhr.gov.in/",
+  "kind": "calls",
+  "check": "look",
+  "note": "The page is built by a script, so the robot cannot read it. Look here about once a week.",
+  "place": "India",
+  "open_to": "India"
+ },
+ {
+  "id": "indiaalliance",
+  "name": "DBT/Wellcome Trust India Alliance",
+  "url": "https://www.indiaalliance.org/",
+  "kind": "calls",
+  "check": "look",
+  "note": "Built by a script; competition dates are on the home page.",
+  "place": "India",
+  "open_to": "India"
+ },
+ {
+  "id": "tdr",
+  "name": "WHO Special Programme for Research and Training in Tropical Diseases (TDR)",
+  "url": "https://tdr.who.int/grants",
+  "kind": "calls",
+  "check": "look",
+  "note": "Calls are on a separate portal that a robot cannot read."
+ },
+ {
+  "id": "tata",
+  "name": "Tata Trusts",
+  "url": "https://www.tatatrusts.org/join-us/opportunities-for-grantees",
+  "kind": "calls",
+  "check": "look",
+  "note": "Standing invitation, no list of calls.",
+  "place": "India",
+  "open_to": "India"
+ },
+ {
+  "id": "phfi",
+  "name": "Public Health Foundation of India (PHFI)",
+  "url": "https://phfi.org/",
+  "kind": "events",
+  "check": "look",
+  "note": "No list of courses found.",
+  "place": "India"
+ },
+ {
+  "id": "grantsgov",
+  "name": "Grants.gov (United States)",
+  "url": "https://www.grants.gov/",
+  "kind": "calls",
+  "check": "look",
+  "note": "Has an official service for robots, but using it means accepting its terms, so it is not switched on."
+ },
+ {
+  "id": "who",
+  "name": "World Health Organization",
+  "url": "https://www.who.int/news-room/events",
+  "kind": "events",
+  "check": "auto"
+ },
+ {
+  "id": "iapsm",
+  "name": "Indian Association of Preventive and Social Medicine (IAPSM)",
+  "url": "https://iapsm.org/",
+  "kind": "events",
+  "check": "auto",
+  "place": "India"
+ },
+ {
+  "id": "iea",
+  "name": "International Epidemiological Association",
+  "url": "https://ieaweb.org/ieaevents/",
+  "kind": "events",
+  "check": "auto"
+ },
+ {
+  "id": "apha",
+  "name": "American Public Health Association",
+  "url": "https://www.apha.org/events-and-meetings",
+  "kind": "events",
+  "check": "auto",
+  "place": "United States"
+ },
+ {
+  "id": "eupha",
+  "name": "EUPHA",
+  "url": "https://ephconference.eu/",
+  "kind": "events",
+  "check": "auto"
+ },
+ {
+  "id": "cugh",
+  "name": "Consortium of Universities for Global Health",
+  "url": "https://cugh.org/event-index",
+  "kind": "events",
+  "check": "auto"
+ },
+ {
+  "id": "tephinet",
+  "name": "TEPHINET",
+  "url": "https://www.tephinet.org/events/featured-and-upcoming-events",
+  "kind": "events",
+  "check": "auto"
+ },
+ {
+  "id": "cochrane",
+  "name": "Cochrane",
+  "url": "https://www.cochrane.org/about-us/events",
+  "kind": "events",
+  "check": "auto"
+ },
+ {
+  "id": "ipha",
+  "name": "Indian Public Health Association (IPHA)",
+  "url": "https://iphaonline.org/",
+  "kind": "events",
+  "check": "look",
+  "note": "Events are shown as pictures.",
+  "place": "India"
+ },
+ {
+  "id": "ieaindia",
+  "name": "Indian Epidemiological Association (IEA)",
+  "url": "https://ieaindia.org/",
+  "kind": "events",
+  "check": "look",
+  "note": "The site refused our visit.",
+  "place": "India"
+ },
+ {
+  "id": "wfpha",
+  "name": "World Federation of Public Health Associations",
+  "url": "https://www.wfpha.org/",
+  "kind": "events",
+  "check": "look",
+  "note": "No list of events."
+ },
+ {
+  "id": "union",
+  "name": "The Union",
+  "url": "https://theunion.org/",
+  "kind": "events",
+  "check": "look",
+  "note": "No list of events."
+ },
+ {
+  "id": "hsg",
+  "name": "Health Systems Global",
+  "url": "https://healthsystemsglobal.org/",
+  "kind": "events",
+  "check": "look",
+  "note": "No list of events."
+ },
+ {
+  "id": "astmh",
+  "name": "American Society of Tropical Medicine and Hygiene",
+  "url": "https://www.astmh.org/",
+  "kind": "events",
+  "check": "look",
+  "note": "Probably built by a script."
+ },
+ {
+  "id": "escmid",
+  "name": "ESCMID",
+  "url": "https://www.escmid.org/congress-events/",
+  "kind": "events",
+  "check": "auto"
+ }
+]

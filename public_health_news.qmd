@@ -77,7 +77,7 @@ main.content > p{max-width:860px}
     tag.textContent = it.category;
     const info = document.createElement('span');
     info.textContent = it.source + ' · ' + new Date(it.date).toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata'});
-    meta.append(tag, info);
+    meta.append(tag, ...(it.tags || []).map(t => { const s = document.createElement('span'); s.className = 'news-tag'; s.textContent = t; return s; }), info);
     if (it.pinned) { const pin = document.createElement('span'); pin.className = 'news-tag'; pin.textContent = 'Pinned'; meta.prepend(pin); }
     const a = document.createElement('a');
     a.href = it.link; a.target = '_blank'; a.rel = 'noopener noreferrer';
@@ -100,14 +100,14 @@ main.content > p{max-width:860px}
   function render() {
     const q = searchEl.value.trim().toLowerCase();
     const shown = items.filter(it =>
-      (active === 'All' || it.category === active) &&
-      (!q || (it.title + ' ' + it.summary + ' ' + it.source).toLowerCase().includes(q)));
+      (active === 'All' || it.category === active || (it.tags || []).includes(active)) &&
+      (!q || (it.title + ' ' + (it.summary || '') + ' ' + it.source + ' ' + (it.tags || []).join(' ')).toLowerCase().includes(q)));
     listEl.replaceChildren(...shown.map(card));
     if (!shown.length) listEl.textContent = 'No headlines match this filter.';
   }
 
   function buildFilters() {
-    const cats = ['All', ...new Set(items.map(it => it.category))];
+    const cats = ['All', ...new Set(items.map(it => it.category).concat(items.flatMap(it => it.tags || [])))];
     filtersEl.replaceChildren(...cats.map(c => {
       const b = document.createElement('button');
       b.type = 'button'; b.textContent = c;
@@ -143,7 +143,7 @@ main.content > p{max-width:860px}
     .then(async data => {
       items = await EpinavaDecisions.applyNews(data.items || []);
       const when = new Date(data.generated).toLocaleString('en-IN', {dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Kolkata'});
-      statusEl.textContent = items.length + ' headlines from the last 7 days · last updated ' + when + ' IST';
+      statusEl.textContent = items.length + ' reviewed headlines from the last 7 days · last updated ' + when + ' IST';
       const q = new URLSearchParams(location.search).get('q'); if (q) searchEl.value = q;
       buildFilters(); render();
     })
