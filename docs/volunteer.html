@@ -452,7 +452,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="review-volunteers-help-keep-our-updates-accurate" class="level2">
 <h2 class="anchored" data-anchor-id="review-volunteers-help-keep-our-updates-accurate">Review volunteers: help keep our updates accurate</h2>
 <p>Every day our website gathers public health news, funding calls, fellowships, workshops and conferences. <strong>Review volunteers</strong> check them from their phone in a simple swipe app: swipe right to keep an item (adding its deadlines and dates), left to hide it. Each item you add carries an <strong>Added by</strong> tag with your name, and your contributions are listed below.</p>
-<p><strong>To join:</strong> open the <a href="admin.html">review app</a>, sign in with your Google account and set the name you would like shown. The Epinava team will then assign you a part of the work (for example funding calls or conferences). It takes a few minutes a day.</p>
+<p><strong>To join:</strong> open the <a href="admin.html">review app</a>, sign in with your Google account and set the name you would like shown. The Epinava team will then assign you a part of the work, by type (news, funding calls, or conferences and workshops) and by region (India, rest of Asia, Africa or international). It takes a few minutes a day, always at the same link.</p>
 <div id="vol-board" class="vol-board"><p>Loading contributors…</p></div>
 <style>
 .vol-board{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1rem 0 2rem}
@@ -461,6 +461,7 @@ ul.task-list li input[type="checkbox"] {
 .vol-card .n{font-size:.85rem;color:#5f6f69;margin-bottom:.5rem}
 .vol-card ul{margin:0;padding-left:1.1rem;font-size:.88rem}
 .vol-card li{margin:.2rem 0}
+.vol-badge{display:inline-block;border:1px solid #0f766e;color:#0f766e;border-radius:999px;padding:.05rem .55rem;font-size:.8rem}
 </style>
 <script src="site-decisions.js"></script>
 <script>
@@ -471,14 +472,14 @@ ul.task-list li input[type="checkbox"] {
   const people = {};
   Object.values(D.items || {}).forEach(d => {
     if (!d.by) return;
-    const p = people[d.by] = people[d.by] || {name: d.bn || 'Epinava volunteer', reviewed: 0, added: []};
+    const p = people[d.by] = people[d.by] || {name: d.bn || 'Epinava volunteer', reviewed: 0, added: [], badges: (D.extra.badges || {})[d.by] || []};
     if (d.bn) p.name = d.bn;
     p.reviewed++;
     if (d.s === 'approved' || d.s === 'pinned') p.added.push(d);
   });
   const list = Object.values(people).sort((a, b) => b.reviewed - a.reviewed);
   if (!list.length) { box.innerHTML = '<p>Contributions will appear here as volunteers start reviewing.</p>'; return; }
-  box.innerHTML = list.map(p => `<div class="vol-card"><h4>${esc(p.name)}</h4>
+  box.innerHTML = list.map(p => `<div class="vol-card"><h4>${esc(p.name)}</h4>${p.badges.length ? `<div>${p.badges.map(b => `<span class="vol-badge">★ ${esc(b)}</span>`).join(' ')}</div>` : ''}
     <div class="n">${p.reviewed} item${p.reviewed > 1 ? 's' : ''} reviewed · ${p.added.length} added to the website (last 4 months)</div>
     <ul>${p.added.slice(-5).reverse().map(d => `<li><a href="${d.k === 'news' ? 'public_health_news.html' : 'opportunities.html'}?q=${encodeURIComponent(String(d.t).slice(0, 40))}">${esc(d.t)}</a></li>`).join('')}</ul></div>`).join('');
 })();
@@ -510,6 +511,8 @@ ul.task-list li input[type="checkbox"] {
   var s = document.createElement('script');
   s.src = (m ? m.content : './') + 'report.js'; s.defer = true;
   document.body.appendChild(s);
+  // anonymous visit counter, off until its account is set (visits.js)
+  if (!window.EpinavaVisits) { var v = document.createElement('script'); v.src = (m ? m.content : './') + 'visits.js'; v.defer = true; document.body.appendChild(v); }
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

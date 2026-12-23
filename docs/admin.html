@@ -284,6 +284,15 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<script src="opp-fields.js"></script>
+<script src="opp-import.js"></script>
+<script src="opp-same.js"></script>
+<script src="laptop-ai.js"></script>
+<script src="news-tips.js"></script>
+<script src="review-awards.js"></script>
+<script src="lookups.js"></script>
+<script src="review-stats.js"></script>
+<script src="visits.js"></script>
 <div id="adm" class="adm">
   <header class="adm-head">
     <h1>Epinava review</h1>
@@ -297,22 +306,33 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" data-deck="news">News <b id="c-news"></b></button>
       <button type="button" data-deck="calls">Funding calls <b id="c-calls"></b></button>
       <button type="button" data-deck="events">Conferences &amp; workshops <b id="c-events"></b></button>
+      <button type="button" data-deck="jobs" hidden="">Jobs &amp; postdocs <b id="c-jobs"></b></button>
+      <button type="button" data-deck="looks" hidden="">Look-ups <b id="c-looks"></b></button>
       <button type="button" data-deck="reports">Reader reports <b id="c-reports"></b></button>
+      <button type="button" data-deck="same" hidden="">Same call? <b id="c-same"></b></button>
       <button type="button" data-deck="unsure" hidden="">Not sure <b id="c-unsure"></b></button>
       <button type="button" data-deck="history">Reviewed</button>
       <button type="button" data-deck="add">＋ Add new</button>
       <button type="button" data-deck="me">Me</button>
       <button type="button" data-deck="team" hidden="">Team <b id="c-team"></b></button>
+      <button type="button" data-deck="stats" hidden="">Analytics</button>
       <button type="button" data-deck="status">Status</button>
     </nav>
 
     <section id="deck-wrap">
+      <div class="share" id="share-bar" hidden=""><span id="share-txt"></span> <button type="button" id="share-all" class="adm-btn ghost" hidden=""></button></div>
       <div class="kw" id="kw-bar">
         <input id="kw" type="search" placeholder="Find cards by word, e.g. inaugur, webinar, ranking" aria-label="Find cards by word">
         <span id="kw-n" class="adm-small"></span>
         <button type="button" id="kw-hide" class="adm-btn" hidden="">Hide all</button>
         <button type="button" id="kw-undo" class="adm-btn ghost" hidden="">Undo</button>
       </div>
+      <div id="tip-bar" hidden=""><span id="tip-say" class="adm-small"></span> <button type="button" class="adm-btn ghost" id="tip-list" hidden=""></button> <button type="button" class="adm-btn ghost" id="tip-run" hidden="">Ask this laptop's AI</button><div id="tip-box"></div></div>
+      <div class="kw" id="label-bar" hidden="">
+        <select id="f-for" aria-label="Show cards for"></select>
+        <select id="f-pay" aria-label="Show cards that pay for"></select>
+      </div>
+      <div class="kw" id="area-bar" hidden=""><select id="f-dom" aria-label="Show cards of one domain"></select></div>
       <div id="stack" class="stack" aria-live="polite"></div>
       <div class="adm-actions" id="acts">
         <button type="button" class="act no" data-act="hidden" title="Hide (← key)" aria-label="Hide">✕</button>
@@ -323,6 +343,8 @@ ul.task-list li input[type="checkbox"] {
       </div>
       <p class="adm-hint" id="hint-items">Swipe <b>right</b> to keep (for a funding call or event you will be asked for missing dates), <b>left</b> to hide, <b>up</b> if you are <b>not sure</b> (the admin decides)<span id="pin-hint">; ★ pins a headline to the top</span>. To scroll the page, touch outside the card. Keys: ← → ↑, P to pin, Z to undo.</p>
       <p class="brief-count" id="brief-count" hidden=""></p>
+      <p class="adm-hint" id="hint-same" hidden="">Are these two the same call? <b>Yes</b> (swipe right) makes one card with the funder's own link. <b>No</b> (swipe left) keeps both. You are asked only once.</p>
+      <div id="same-list"></div>
       <p class="adm-hint" id="hint-unsure" hidden="">Cards volunteers were not sure about. Swipe <b>right</b> to keep, <b>left</b> to hide.</p>
       <p class="adm-hint" id="hint-reports" hidden="">Open the page, correct it if the reader is right, then swipe <b>right</b> for <b>fixed</b>; swipe <b>left</b> to <b>dismiss</b>. To take a card down, use <b>Remove this card from the website</b> on the report, or find it under <b>Reviewed</b>.</p>
     </section>
@@ -333,7 +355,49 @@ ul.task-list li input[type="checkbox"] {
       <div id="h-list"></div>
     </section>
 
+    <section id="looks" hidden="">
+      <h2 class="anchored">Look-ups</h2>
+      <p class="adm-small">Official pages that a person checks: sites the robot can't read, funding that opens once a year, and yearly conferences. Up to five a day are suggested, by the months a call or event is expected. Open the page yourself, or press Look up with AI: the AI looks only when you ask, the same day, and what it finds comes as review cards.</p>
+      <h3 class="anchored">Suggested for today</h3>
+      <div id="l-ai" hidden=""><button type="button" class="adm-btn ghost" id="l-ask-all"></button> <span id="l-ai-say" class="adm-small"></span></div>
+      <div id="l-due"></div>
+      <details id="l-more" hidden=""><summary></summary><div id="l-more-list"></div></details>
+      <h3 class="anchored">Coming up</h3>
+      <div id="l-next"></div>
+      <div id="l-own" hidden="">
+        <h3 class="anchored">All look-ups: who checks them, and how often</h3>
+        <input id="l-search" type="search" class="adm-search" placeholder="Find a look-up, e.g. DHR, conference" aria-label="Find a look-up">
+        <div id="l-all"></div>
+        <h3 class="anchored">Add a look-up</h3>
+        <form id="l-form" class="adm-form">
+          <label>Name <input id="l-name" maxlength="100" required="" placeholder="e.g. State health department research grants"></label>
+          <label>Page to check <input id="l-url" type="url" placeholder="https://…"></label>
+          <label>What is on it <select id="l-kind"><option value="calls">Funding calls</option><option value="events">Conferences, workshops</option><option value="jobs">Jobs, postdocs</option></select></label>
+          <label>How often <select id="l-every"></select></label>
+          <label id="l-month-l" hidden="">Month it is expected <select id="l-month"></select></label>
+          <label>Who checks it <select id="l-who"></select></label>
+          <label>Note for the reviewer (optional) <input id="l-note" maxlength="200" placeholder="e.g. usually opens in April"></label>
+          <div><button type="submit" class="adm-btn">Add the look-up</button> <span id="l-ok" class="adm-small" aria-live="polite"></span></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="stats" hidden="">
+      <h2 class="anchored">Analytics</h2>
+      <div class="kw"><label class="adm-small">Period <select id="s-days"><option value="7">Last 7 days</option><option value="30" selected="">Last 30 days</option><option value="90">Last 90 days</option></select></label></div>
+      <h3 class="anchored">Visits to the website</h3>
+      <div id="s-visits"></div>
+      <h3 class="anchored">Volunteers' work</h3>
+      <p class="adm-small">To see who needs fewer or more cards, and to thank people. It is not a ranking: some regions simply have more cards.</p>
+      <div id="s-people"></div>
+      <h3 class="anchored">Reviewing</h3>
+      <div id="s-review"></div>
+      <h3 class="anchored">What readers see now</h3>
+      <div id="s-live"></div>
+    </section>
+
     <section id="add" hidden="">
+      <p class="share" id="add-for" hidden=""></p>
       <h2 class="anchored">Add something the robot missed</h2>
       <p class="adm-small">It appears on the website within a few minutes, with <em>Added by</em> and your name. Please copy facts from the official announcement and link to it.</p>
       <form id="add-form" class="adm-form">
@@ -343,14 +407,32 @@ ul.task-list li input[type="checkbox"] {
         <label>Link to the official page or article <input id="a-url" type="url" required="" placeholder="https://…"></label>
         <label>Organisation / source <input id="a-org" maxlength="100" required="" placeholder="e.g. ICMR, WHO, The Hindu"></label>
         <label id="a-sum-l">Short summary (optional) <textarea id="a-sum" maxlength="300" rows="2"></textarea></label>
+        <div id="a-quals" hidden=""><fieldset class="a-areas"><legend>Asks for</legend><div id="a-qual"></div></fieldset></div>
         <div id="a-opp">
-          <label>Region <select id="a-region"><option>India</option><option>Global</option></select></label>
+          <label>Where it is held or based <select id="a-place"></select></label>
+          <label>Who may apply <select id="a-open"></select></label>
+          <label>Only some countries? <input id="a-countries" maxlength="120" placeholder="e.g. Kenya, Malawi, Rwanda"></label>
           <fieldset class="a-areas"><legend>Area(s)</legend><div id="a-areas"></div></fieldset>
           <fieldset class="a-areas"><legend>For</legend><div id="a-aud"></div></fieldset>
+          <label><input type="checkbox" id="a-govt"> Government medical colleges only</label>
+          <fieldset class="a-areas"><legend>Pays for</legend><div id="a-sup"></div></fieldset>
           <div id="a-dates" class="a-dates"></div>
         </div>
         <button type="submit" class="adm-btn">Add to the website</button> <span id="a-msg" class="adm-small"></span>
       </form>
+      <div id="imp" hidden="">
+        <h2 class="anchored">Import a list of calls</h2>
+        <p class="adm-small">For a newsletter or web page that lists many calls. Paste a prepared table, one call to a line, and each becomes its own review card. Readers see a call only after someone keeps it.</p>
+        <div class="adm-form">
+          <label>Where the list is from <input id="i-from" maxlength="80" placeholder="e.g. Impact Funding, December 2026"></label>
+          <label>The table <textarea id="i-text" rows="5" placeholder="Paste here, with the column names in the first line"></textarea></label>
+          <label>Or choose a .csv file <input id="i-file" type="file" accept=".csv,.tsv,.txt,text/csv"></label>
+          <div><button type="button" class="adm-btn" id="i-check">Check the list</button> <button type="button" class="adm-btn ghost" id="i-cols">Copy the column names</button></div>
+        </div>
+        <p id="i-msg" class="adm-small" aria-live="polite"></p>
+        <div id="i-list"></div>
+        <button type="button" class="adm-btn" id="i-save" hidden=""></button>
+      </div>
       <h2 class="anchored">Added by the team <small id="a-count"></small></h2>
       <div id="a-list"></div>
     </section>
@@ -358,6 +440,9 @@ ul.task-list li input[type="checkbox"] {
     <section id="me" hidden="">
       <h2 class="anchored">My profile</h2>
       <p class="adm-small">This name appears on the website as <em>Added by …</em> on the items you keep, and on the Volunteer page with your contributions.</p>
+      <label class="row adm-small"><input type="checkbox" id="me-swipe"> Swipe cards with a finger (untick to use only the buttons)</label>
+      <h2 class="anchored">My awards</h2>
+      <div id="me-awards"></div>
       <form id="me-form" class="adm-form">
         <label>Name shown on the website <input id="me-name" maxlength="60" required=""></label>
         <label class="row"><input type="checkbox" id="me-show"> Show my name publicly (otherwise “Epinava volunteer”)</label>
@@ -369,11 +454,41 @@ ul.task-list li input[type="checkbox"] {
 
     <section id="team" hidden="">
       <h2 class="anchored">Team</h2>
-      <p class="adm-small">People who signed in to help. Make someone a <b>volunteer</b> and tick the decks they may review; leave everything unticked to do it yourself. Volunteers see only their decks. <b>Removed</b> people can no longer save anything.</p>
+      <h3 class="anchored">1. What I review myself</h3>
+      <p class="adm-small">Tick the regions you want to see each day. Everything else waits for the volunteers below, and you can always press <b>Show all</b> above the cards.</p>
+      <div id="my-lanes" class="tm"></div>
+      <h3 class="anchored">2. Invite a volunteer</h3>
+      <p class="adm-small">Send this message. After they sign in, they appear in step 3 as <b>Waiting</b>.</p>
+      <textarea id="invite" class="invite" rows="6" readonly=""></textarea>
+      <button type="button" class="adm-btn" id="invite-copy">Copy message</button> <span id="invite-ok" class="adm-small"></span>
+      <h3 class="anchored">3. Assign the work</h3>
+      <p class="adm-small">Change <b>Waiting</b> to <b>Volunteer</b>, then tick what they review. Under regions, who it is for and what it pays for, nothing ticked means all. Calls whose labels are not stated, or match nobody, come to you. <b>Removed</b> people can no longer save anything.</p>
       <div id="team-list"></div>
+      <h3 class="anchored">4. Active days and awards</h3>
+      <p class="adm-small">Benefits follow total active days; streaks are for recognition. Times are in India time.</p>
+      <form id="aw-form" class="kw"><label>Cards for an active day <input type="number" id="aw-min" min="1" max="50"></label><label>Bronze, Silver, Gold (days) <input id="aw-days" pattern="\s*\d+\s*,\s*\d+\s*,\s*\d+\s*"></label><label>Streak badges (days) <input id="aw-streaks" pattern="\s*\d+\s*,\s*\d+\s*,\s*\d+\s*"></label><button type="submit" class="adm-btn ghost">Save</button> <span id="aw-ok" class="adm-small"></span></form>
+      <button type="button" class="adm-btn" id="aw-csv">Download volunteers (CSV)</button>
+      <h3 class="anchored">5. Jobs and postdocs</h3>
+      <p class="adm-small">For people with an MD in Community Medicine, an MPH or a PhD. Start with <b>Team only</b> to review the first cards, then choose <b>On the website</b>.</p>
+      <select id="jobs-on" class="kwsel"><option value="">Off: nothing is collected</option><option value="team">Team only: collected and reviewed, readers don't see them</option><option value="live">On the website: readers see the posts you keep</option></select> <span id="jobs-ok" class="adm-small"></span>
+      <h3 class="anchored">6. Is everything covered?</h3>
+      <div id="coverage"></div>
     </section>
 
     <section id="status" hidden="">
+      <div id="src" hidden="">
+        <h2 class="anchored">Funders and organisers we check</h2>
+        <p class="adm-small">The robot reads these pages every morning. Untick one to stop reading it. Red means it failed or changed, so look at the page yourself.</p>
+        <p id="ai-say" class="adm-small"></p>
+        <button type="button" class="adm-btn ghost" id="ai-run" hidden="">Use this laptop's AI</button>
+        <div id="src-list"></div>
+        <form id="src-form" class="kw"><input id="src-name" maxlength="100" placeholder="Name, e.g. Wellcome" required=""><input id="src-url" type="url" placeholder="https:// page that lists the calls" required=""><select id="src-kind"><option value="calls">Funding calls</option><option value="events">Conferences, workshops</option><option value="jobs">Jobs, postdocs</option></select><button type="submit" class="adm-btn">Add</button></form>
+        <p id="src-ok" class="adm-small"></p>
+        <h2 class="anchored">Rules the AI follows for news</h2>
+        <p class="adm-small">It suggests keep or hide by these rules. You still decide on every card.</p>
+        <textarea id="rules" class="invite" rows="12" maxlength="3000"></textarea>
+        <button type="button" class="adm-btn" id="rules-save">Save the rules</button> <button type="button" class="adm-btn ghost" id="rules-reset">Use the starting rules</button> <span id="rules-ok" class="adm-small"></span>
+      </div>
       <h2 class="anchored">Robots</h2>
       <p class="adm-small">Automatic jobs that keep the website up to date. Red means the last run failed: open it on GitHub to see why (often a temporary feed problem that fixes itself the next day).</p>
       <div id="runs">Loading…</div>
@@ -385,7 +500,7 @@ ul.task-list li input[type="checkbox"] {
 
 <style>
 .adm{max-width:1100px;margin:0 auto;padding-bottom:3rem}
-.adm #history,.adm #status,.adm #me,.adm #team,.adm #add{max-width:860px;margin-left:auto;margin-right:auto}
+.adm #looks,.adm #stats,.adm #history,.adm #status,.adm #me,.adm #team,.adm #add{max-width:860px;margin-left:auto;margin-right:auto}
 .adm-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
 .adm-head h1{margin:0}
 .adm-user{display:flex;gap:.6rem;align-items:center;font-size:.88rem;color:#475569}
@@ -419,6 +534,7 @@ ul.task-list li input[type="checkbox"] {
 .card .sum{font-size:.92rem;color:#33413d;margin:0;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
 .kw{max-width:520px;margin:.6rem auto 0;display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
 .kw input{flex:1 1 220px;padding:.45rem .8rem;border:1px solid #b7c4bf;border-radius:999px;font:inherit}
+.kw select{flex:1 1 150px;min-width:0;padding:.4rem .6rem;border:1px solid #b7c4bf;border-radius:999px;font:inherit;font-size:.88rem}
 .kw .adm-btn{padding:.35rem .8rem;font-size:.88rem}
 .kw .ghost{background:#fff;color:#0e6b61;border:1px solid #0e6b61}
 .brief-count{max-width:520px;margin:.4rem auto;font-size:.88rem;background:#f1f7f4;border:1px solid #cfe2da;border-radius:8px;padding:.45rem .7rem}
@@ -437,6 +553,21 @@ ul.task-list li input[type="checkbox"] {
 .card .stamp.pin{left:50%;top:auto;bottom:1.2rem;transform:translateX(-50%);color:#d97706}
 .empty{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#475569;border:2px dashed #d6e4de;border-radius:20px;padding:1rem}
 .empty .big{font-size:2.4rem}
+.share{max-width:520px;margin:.4rem auto;font-size:.9rem;background:#eef4fb;border:1px solid #cddcf0;border-radius:8px;padding:.45rem .7rem}
+.share .ghost,.tm .ghost{background:#fff;color:#0e6b61;border:1px solid #0e6b61;padding:.15rem .7rem;font-size:.82rem}
+.adm h3{font-size:1.05rem;margin:1.2rem 0 .3rem}
+.invite{width:100%;border:1px solid #b7c4bf;border-radius:8px;padding:.6rem;font:inherit;font-size:.9rem;margin-bottom:.4rem}
+.tm .grp{flex:1 1 100%;font-size:.88rem}.tm .grp b{display:block;font-size:.8rem;color:#5f6f69}
+.cov{width:100%;border-collapse:collapse;font-size:.88rem}.cov td,.cov th{text-align:left;padding:.35rem .4rem;border-bottom:1px solid #eef2f0}.cov .none{color:#b42318;font-weight:700}
+.stack.tall{height:680px}
+.card .who{display:grid;grid-template-columns:1fr 1fr;gap:.4rem .7rem;font-size:.82rem}
+.card .who label{display:flex;flex-direction:column;gap:.15rem;font-weight:600}
+.card .who .wide{grid-column:1 / -1}
+.card .who select,.card .who input[type=text]{width:100%;min-width:0;padding:.3rem .4rem;border:1px solid #b7c4bf;border-radius:8px;font:inherit}
+.card .who details.ask summary{color:#9a3412;font-weight:700}
+.card .who select.ask{border:2px solid #f59e0b;background:#fff7ed}
+.card .who .areas{max-height:130px;overflow-y:auto;touch-action:pan-y;border:1px solid #dde6e2;border-radius:8px;padding:.3rem .5rem}
+.card .who .areas label{flex-direction:row;font-weight:400;align-items:center;padding:.12rem 0}
 .adm-actions{display:flex;justify-content:center;gap:1.1rem;margin-top:.4rem}
 .act{width:62px;height:62px;border-radius:50%;border:2px solid;background:#fff;font-size:1.6rem;line-height:1;box-shadow:0 4px 14px rgba(0,0,0,.08)}
 .act.no{color:#dc2626;border-color:#fecaca}.act.yes{color:#16a34a;border-color:#bbf7d0}
@@ -446,6 +577,16 @@ ul.task-list li input[type="checkbox"] {
 .adm-hint,.adm-small{text-align:center;color:#5f6f69;font-size:.85rem}
 .adm-small{text-align:left}
 .adm-search{width:100%;padding:.5rem .9rem;border:1px solid #b7c4bf;border-radius:999px;font:inherit;margin-bottom:.6rem}
+.card .pair{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.card .side{border:1px solid #dfe8e4;border-radius:10px;padding:.6rem;min-width:0}.card .side h3{font-size:1rem;overflow-wrap:anywhere}
+.tip{font-size:.88rem;border-radius:8px;padding:.3rem .6rem;margin:.4rem 0;background:#ecfdf5;color:#065f46}.tip.hide{background:#f5f5f4;color:#57534e}.tag.pick{display:inline-flex;gap:.25rem;align-items:center;background:#eef4ff}
+#tip-bar{margin:.3rem 0 .6rem}#tip-box .hrow{cursor:pointer}
+.card .yn{display:flex;gap:.6rem;margin-top:.8rem}.card .yn button{flex:1}
+.card .nolink{font-size:.88rem;background:#fff7ed;border-radius:8px;padding:.5rem .6rem;margin:.4rem 0}.card .nolink input{width:100%;margin-top:.3rem;padding:.4rem .6rem;border:1px solid #b7c4bf;border-radius:8px;font:inherit}.card .nolink.ask{outline:2px solid #c2410c}
+.aw{display:inline-block;margin:.2rem 1rem .2rem 0}.aw b{font-size:1.4rem}
+.badge{display:inline-flex;flex-direction:column;gap:.2rem;border:2px dashed #cbd5d1;border-radius:12px;padding:.5rem .8rem;margin:.2rem .4rem .2rem 0;color:#5f6f69}.badge.got{border:2px solid var(--tone);color:#1f2d29}
+.mini{display:inline-block;border:1px solid var(--tone);border-radius:999px;padding:0 .4rem;margin-left:.2rem}
+.lk{border:1px solid #dde6e2;border-radius:12px;padding:.7rem .9rem;margin-bottom:.6rem}.lk .row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.5rem;align-items:center}.lk small{color:#5f6f69;display:block}
+.lk select,.lk input,.kwsel{max-width:100%;padding:.35rem .5rem;border:1px solid #b7c4bf;border-radius:8px;font:inherit;font-size:.88rem}.lk .ai-note{margin-top:.4rem;background:#eef4fb;border-radius:8px;padding:.35rem .6rem}.lk .why{color:#0e6b61;font-weight:700}#l-more summary{cursor:pointer;margin:.3rem 0 .6rem}.lk .ghost{background:#fff;color:#0e6b61;border:1px solid #0e6b61;text-decoration:none}.lk .adm-btn{padding:.35rem .9rem;font-size:.9rem}.lk .late{color:#b42318;font-weight:700}
 .hrow{display:flex;gap:.7rem;align-items:flex-start;padding:.55rem .2rem;border-bottom:1px solid #eef2f0}
 .hrow .main{flex:1}.hrow small{color:#5f6f69}
 .flag{font-size:.72rem;font-weight:700;border-radius:6px;padding:.05rem .45rem;margin-right:.35rem}
@@ -479,7 +620,7 @@ ul.task-list li input[type="checkbox"] {
 .adm-links{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:.5rem}
 .adm-links li{border:1px solid #dde6e2;border-radius:10px;padding:.5rem .8rem}
 .adm-links small{display:block;color:#5f6f69}
-@media(max-width:600px){.stack{height:520px}.card h3{font-size:1.08rem}}
+@media(max-width:600px){.stack{height:520px}.stack.tall{height:740px}.card h3{font-size:1.08rem}}
 </style>
 
 <script type="module">
@@ -515,14 +656,49 @@ const [newsData, oppData] = await Promise.all([
   fetch('data/news.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({items: []})),
   fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({latest: []})),
 ]);
-news = (newsData.items || []).map(x => ({kind: 'news', id: keyId('news', x.title), title: x.title, url: x.link, org: x.source, date: x.date, label: x.category, summary: x.summary}));
-opps = (oppData.latest || []).map(x => ({kind: 'opportunity', id: keyId('opportunity', x.title), title: x.title, url: x.url, org: x.org, date: x.date, label: x.type, region: x.region, areas: x.areas, deadline: x.deadline_date || '', rolling: !!x.rolling, es: x.event_start || '', ee: x.event_end || '', ab: x.abstract_date || '', event: EVENT_RX.test(x.type), conf: /conference|symposium|congress|summit/i.test(x.type + ' ' + x.title)}));
+news = (newsData.items || []).map(x => ({kind: 'news', id: keyId('news', x.title), title: x.title, url: x.link, org: x.source, date: x.date, label: x.category, summary: x.summary, lane: OppFields.newsLane(x.category, x.title, x.source)}));
+const oppCard = x => ({kind: 'opportunity', id: keyId('opportunity', x.title), title: x.title, url: x.url, org: x.org, date: x.date, label: x.type, region: x.region, place: x.place || '', open: x.open_to || '', countries: x.open_countries || '', lane: OppFields.lane(x), areas: OppFields.areas(x.areas), job: OppFields.isJob(x), quals: x.quals || [], advert: x.advert || '', audience: OppFields.audiences(x.audience), supports: x.supports || [], govt_college: x.govt_college || '', type: x.type || '', deadline: x.deadline_date || '', rolling: !!x.rolling, es: x.event_start || '', ee: x.event_end || '', ab: x.abstract_date || '', event: EVENT_RX.test(x.type), conf: /conference|symposium|congress|summit/i.test(x.type + ' ' + x.title), roundup: OppFields.isRoundup(x.title), from: x.from || '', summary: x.summary || x.note || '', direct: !!x.direct, original: !!x.original, unconfirmed: !!x.unconfirmed, why: x.why || '', changed: x.changed || null, merged: x.merged || [], own: x.own || null, amount: x.amount || ''});
+let robotOpps = [], pairs = {}, extra = {};
 
 const wantDeck = location.hash.slice(1);
 const isUnsure = x => (decisions[x.id] || {}).s === 'unsure';
-const pool = () => deck === 'news' ? news : deck === 'calls' ? opps.filter(x => !x.event) : deck === 'reports' ? reports
-  : deck === 'unsure' ? news.concat(opps).filter(isUnsure) : opps.filter(x => x.event);
-const pending = list => list.filter(x => x.kind === 'report' ? !done[x.id] : deck === 'unsure' && list !== news && list !== opps ? isUnsure(x) : !decisions[x.id]);
+// calls that close soonest come first, then the newest without a date
+const nextDate = x => [x.ab, x.deadline, x.es].filter(d => d && d >= new Date().toISOString().slice(0, 10)).sort()[0] || '9999';
+// the robot's calls plus those from an imported list
+function buildOpps() {
+  const kept = id => decisions[id] && ['approved', 'pinned'].includes(decisions[id].s);
+  robotOpps = OppSame.apply(oppData.latest || [], pairs, keyId, kept).map(oppCard);
+  const have = new Set(robotOpps.map(x => x.id));
+  opps = robotOpps.concat(Object.entries(added).filter(([id, x]) => x && x.hold && x.title && !have.has(id))
+    .map(([, x]) => oppCard(Object.assign({}, x, {deadline_date: x.d || '', rolling: !!x.r}))));
+  opps.sort((a, b) => nextDate(a).localeCompare(nextDate(b)) || String(b.date).localeCompare(String(a.date)));
+}
+buildOpps();
+// review regions: people see only the cards of their regions; the admin can switch to everything
+// (none chosen = all), and of the labels ticked for them: who a call is for and what it pays for.
+// Cards in a volunteer's region and deck whose labels match no volunteer (often "Not stated") come to the admin.
+let showAll = false, onlyFor = '', onlyPays = '', onlyArea = '';
+const jobsOn = () => ['team', 'live'].includes(extra.jobs);
+const DECK_OF = x => x.kind === 'news' ? 'news' : x.job ? 'jobs' : x.event ? 'events' : 'calls';
+const inLane = (p, x) => (p.decks || []).includes(DECK_OF(x)) && (!(p.lanes || []).length || p.lanes.includes(x.lane));
+const covers = (p, x) => !x.roundup && !x.unconfirmed && inLane(p, x) && (x.kind === 'news' || x.job || OppFields.matchesLabels(p, x));
+const volunteers = () => people.filter(p => p.role === 'volunteer');
+const leftOver = x => x.roundup || x.unconfirmed || (() => { const near = volunteers().filter(p => inLane(p, x)); return near.length > 0 && !near.some(p => covers(p, x)); })();     // a list of calls to split is always the admin's
+const nobody = x => !x.roundup && !x.unconfirmed && !(!myLanes() || myLanes().includes(x.lane)) && !volunteers().some(p => inLane(p, x));
+const myLanes = () => (me && me.lanes && me.lanes.length ? me.lanes : null);
+const inShare = x => owner ? showAll || !myLanes() || myLanes().includes(x.lane) || leftOver(x)
+  : !x.roundup && !x.unconfirmed && (!myLanes() || myLanes().includes(x.lane)) && (x.kind === 'news' || x.job || OppFields.matchesLabels(me, x));
+const domains = x => x.kind === 'news' ? OppFields.newsAreas(Object.assign({}, x, {tags: (tip(x) || {}).t})) : x.areas || [];
+const labelFilter = x => (!onlyArea || !['news', 'opportunity'].includes(x.kind) || domains(x).includes(onlyArea)) && (x.kind !== 'opportunity' || x.job || ((!onlyFor || OppFields.forWhom(x).includes(onlyFor)) && (!onlyPays || x.event || OppFields.paysFor(x).includes(onlyPays))));
+const deckItems = d => d === 'news' ? news : opps.filter(x => DECK_OF(x) === d && (d !== 'jobs' || jobsOn()));
+const CARDS = ['news', 'calls', 'events', 'jobs'];
+// two cards that may be one call: the admin is asked once (robot: scripts/dedupe.py)
+const asks = () => (oppData.ask || []).filter(k => !pairs[k]).map(k => { const [a, b] = k.split('_').map(i => opps.find(x => x.id === i)); return a && b && !((decisions[a.id] || {}).s === 'hidden' && (decisions[b.id] || {}).s === 'hidden') ? {kind: 'same', id: k, title: a.title, a, b} : null; }).filter(Boolean);
+// kept earlier, but the dates or eligibility on the organiser's page have changed since
+const stale = x => { const d = decisions[x.id]; return !!(d && x.changed && ['approved', 'pinned'].includes(d.s) && d.at && d.at.toMillis && Date.parse(x.changed.at) > d.at.toMillis()); };
+const pool = () => deck === 'same' ? asks() : deck === 'reports' ? reports : deck === 'unsure' ? news.concat(opps).filter(isUnsure) : deckItems(deck).filter(inShare);
+const pending = (list, unsureToo) => list.filter(x => x.kind === 'same' ? !pairs[x.id] : x.kind === 'report' ? !done[x.id] : unsureToo ? isUnsure(x) : !decisions[x.id] || stale(x));
+const waiting = () => pending(pool(), deck === 'unsure').filter(labelFilter);
 const SITE = location.pathname.replace(/admin\.html$/, '');
 
 // ---------- sign-in ----------
@@ -546,7 +722,7 @@ onAuthStateChanged(auth, async user => {
     me = (await getDoc(myRef)).data(); me.uid = user.uid;
   } catch (e) { msg('Could not open your profile: ' + esc(e.code || e.message), true); return; }
   owner = await getDocs(query(collection(db, 'people'), limit(1))).then(() => true, () => false);   // only the owner may list the team
-  allowed = owner ? ['news', 'calls', 'events', 'reports', 'unsure'] : me.role === 'volunteer' ? (me.decks || []) : [];
+  allowed = owner ? ['news', 'calls', 'events', 'jobs', 'same', 'reports', 'unsure'] : me.role === 'volunteer' ? (me.decks || []) : [];
   fillMe();
   if (!owner && me.role !== 'volunteer') {
     msg(me.role === 'removed'
@@ -555,10 +731,10 @@ onAuthStateChanged(auth, async user => {
     $('adm-main').hidden = false; deck = 'me'; showTabs(); draw();
     return;
   }
-  if (!owner && !allowed.length) msg('You are a volunteer, but no review decks are assigned to you yet. The admin will assign them soon.');
+  if (!owner && !allowed.length) msg('You are a volunteer, but no review decks are assigned to you yet. The admin will assign them soon. Pages to look up, if you have any, are under Look-ups.');
   else msg('');
   $('adm-main').hidden = false;
-  deck = (owner || allowed.includes(wantDeck) || ['history', 'me', 'status'].includes(wantDeck)) && wantDeck ? wantDeck : (allowed[0] || 'me');
+  deck = (owner || allowed.includes(wantDeck) || ['history', 'me', 'status', 'looks', 'stats'].includes(wantDeck)) && wantDeck ? wantDeck : (allowed[0] || 'me');
   showTabs();
   if (allowed.includes('reports')) unsubR = onSnapshot(query(collection(db, 'reports'), where('status', '==', 'new')), snap => {
     reports = snap.docs.map(d => { const r = d.data(); return {kind: 'report', id: d.id, title: r.reason, item: r.item, page: r.page, details: r.details, email: r.email, date: r.at && r.at.toDate ? r.at.toDate() : ''}; })
@@ -567,7 +743,7 @@ onAuthStateChanged(auth, async user => {
   }, () => {});
   if (owner && me.role !== 'owner') { me.role = 'owner'; updateDoc(doc(db, 'people', me.uid), {role: 'owner'}).catch(() => {}); }   // the admin is not a waiting volunteer
   if (owner) { loadTeam(); setDoc(ref, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); setDoc(addedRef, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); }   // creates the shared documents on first use
-  onSnapshot(addedRef, snap => { added = (snap.data() || {}).items || {}; if (deck === 'add') drawAddList(); }, () => {});
+  onSnapshot(addedRef, snap => { extra = snap.data() || {}; added = extra.items || {}; pairs = extra.pairs || {}; addedReady = true; buildOpps(); showTabs(); fillAddKinds(); if (owner) { prune(); if (!autoAI.done) { autoAI.done = true; autoAI(); } } if (deck === 'add') drawAddList(); else if (deck === 'looks') { if (!$('looks').contains(document.activeElement) || !/INPUT|SELECT/.test(document.activeElement.tagName)) draw(); } else if (!document.querySelector('.card')) draw(); else counts(); }, () => {});
   fillAddKinds();
   unsub = onSnapshot(ref, snap => { decisions = (snap.data() || {}).items || {}; if (owner) prune(); if (!document.querySelector('.card[style*="opacity: 0"]')) draw(); });
 });
@@ -575,8 +751,9 @@ onAuthStateChanged(auth, async user => {
 function showTabs() {
   document.querySelectorAll('.adm-tabs [data-deck]').forEach(b => {
     const d = b.dataset.deck;
-    b.hidden = d === 'team' ? !owner : ['news', 'calls', 'events', 'reports', 'unsure'].includes(d) ? !allowed.includes(d)
-      : d === 'add' ? !['news', 'calls', 'events'].some(k => allowed.includes(k))
+    b.hidden = ['team', 'stats'].includes(d) ? !owner : d === 'jobs' ? !jobsOn() || !allowed.includes('jobs') : d === 'looks' ? !looks().some(isMine)
+      : ['news', 'calls', 'events', 'same', 'reports', 'unsure'].includes(d) ? !allowed.includes(d)
+      : d === 'add' ? !CARDS.some(k => allowed.includes(k)) && !looks().some(isMine)
       : d === 'history' ? !allowed.length : d === 'status' ? !(owner || (me && me.role === 'volunteer')) : false;
   });
 }
@@ -601,26 +778,32 @@ const KINDS = [
   ['webinar', 'Webinar / online event', 'events', 'Webinar / online event'],
   ['natconf', 'National conference (India)', 'events', 'National conference (India)'],
   ['intconf', 'International conference', 'events', 'International conference'],
+  ['job', 'Job or post', 'jobs', 'Job / post'],
+  ['postdoc', 'Postdoctoral fellowship', 'jobs', 'Postdoctoral fellowship'],
 ];
-const AREAS = ['Research methods & epidemiology', 'Infectious diseases', 'NCDs', 'Maternal & child health', 'Nutrition', 'Environmental & occupational health',
-  'Health systems & policy', 'Digital health & AI', 'Mental health', 'One Health & AMR', 'Equity & gender', 'All areas'];
-const AUD = ['Researchers', 'Students & early career', 'Health workers', 'NGOs'];
+const AREAS = OppFields.AREAS;
+const AUD = OppFields.AUDIENCES, SUP = OppFields.SUPPORTS;
 const NEWS_CATS = ['India', 'Global', 'Research', 'Policy & programmes', 'Outbreaks'];
 function fillAddKinds() {
-  $('a-kind').innerHTML = KINDS.filter(k => allowed.includes(k[2])).map(k => `<option value="${k[0]}">${esc(k[1])}</option>`).join('');
+  const was = $('a-kind').value, mine = new Set(looks().filter(isMine).map(x => x.kind));
+  if ($('a-kind').options.length && was && $('a-title').value) return;        // someone is typing
+  $('a-kind').innerHTML = KINDS.filter(k => k[2] === 'jobs' ? jobsOn() && (allowed.includes('jobs') || mine.has('jobs')) : allowed.includes(k[2]) || mine.has(k[2])).map(k => `<option value="${k[0]}">${esc(k[1])}</option>`).join('');
   $('a-areas').innerHTML = AREAS.map(a => `<label><input type="checkbox" value="${esc(a)}"> ${esc(a)}</label>`).join('');
-  $('a-aud').innerHTML = AUD.map(a => `<label><input type="checkbox" value="${esc(a)}" ${a === 'Researchers' ? 'checked' : ''}> ${esc(a)}</label>`).join('');
+  $('a-aud').innerHTML = AUD.map(a => `<label><input type="checkbox" value="${esc(a)}"> ${esc(a)}</label>`).join('');
+  $('a-qual').innerHTML = OppFields.QUALS.map(a => `<label><input type="checkbox" value="${esc(a)}"> ${esc(a)}</label>`).join('');
+  $('a-sup').innerHTML = SUP.map(a => `<label><input type="checkbox" value="${esc(a)}"> ${esc(a)}</label>`).join('');
+  $('a-place').innerHTML = OppFields.placeOptions('India'); $('a-open').innerHTML = OppFields.openOptions('');
   addKindChanged();
 }
 function addKindChanged() {
   const k = $('a-kind').value, isNews = k === 'news';
-  $('a-opp').hidden = isNews;
+  $('a-opp').hidden = isNews; $('a-quals').hidden = !['job', 'postdoc'].includes(k);
   const conf = /conf/.test(k), ev = ['workshop', 'webinar', 'natconf', 'intconf'].includes(k);
   const f = (n, l, req) => `<label>${l}${req ? ' *' : ''} <input type="date" data-a="${n}" ${req ? 'required' : ''}></label>`;
   $('a-dates').innerHTML = isNews ? '' : conf ? f('es', 'Conference starts', 1) + f('ee', 'ends') + f('ab', 'Abstracts due') + f('d', 'Registration closes')
     : ev ? f('es', 'Starts', 1) + f('ee', 'Ends') + f('d', 'Registration closes')
     : f('d', 'Closing date') + '<label class="row"><input type="checkbox" data-a="r"> Open, no fixed date</label>';
-  if (k === 'natconf') $('a-region').value = 'India';
+  if (k === 'natconf') $('a-place').value = 'India';
 }
 $('a-kind').addEventListener('change', addKindChanged);
 $('add-form').addEventListener('submit', async e => {
@@ -634,9 +817,12 @@ $('add-form').addEventListener('submit', async e => {
   const item = {k: kind, title: title.slice(0, 200), url: url.slice(0, 500), org: $('a-org').value.trim().slice(0, 100),
     summary: $('a-sum').value.trim().slice(0, 300), date: new Date().toISOString(), by: me.uid, bn: credit(), at: serverTimestamp()};
   if (isNews) item.category = 'India';
-  else Object.assign(item, {type: meta[3], region: $('a-region').value,
+  else Object.assign(item, {type: meta[3], region: $('a-place').value === 'India' || $('a-open').value === 'India' ? 'India' : 'Global',
+    place: $('a-place').value, open_to: $('a-open').value, open_countries: $('a-countries').value.trim(),
     areas: [...$('a-areas').querySelectorAll(':checked')].map(c => c.value).slice(0, 4),
-    audience: [...$('a-aud').querySelectorAll(':checked')].map(c => c.value)});
+    audience: [...$('a-aud').querySelectorAll(':checked')].map(c => c.value),
+    supports: [...$('a-sup').querySelectorAll(':checked')].map(c => c.value), govt_college: $('a-govt').checked ? 'only' : ''});
+  if (['job', 'postdoc'].includes(k)) { item.quals = [...$('a-qual').querySelectorAll(':checked')].map(c => c.value); item.audience = []; item.supports = []; }
   if (!isNews && !item.areas.length) item.areas = ['All areas'];
   // the matching decision gives it the dates and the "Added by" credit (also if the robot finds it later)
   const d = Object.assign({k: kind, s: 'approved', t: title.slice(0, 140), at: serverTimestamp(), by: me.uid, bn: credit()}, dateVals);
@@ -645,13 +831,52 @@ $('add-form').addEventListener('submit', async e => {
     await updateDoc(ref, {['items.' + id]: d});
     $('a-msg').textContent = 'Added ✓ It will show on the website within a few minutes.';
     $('add-form').reset(); addKindChanged();
+    if (addFor) { const x = addFor; setAddFor(null); await lookDone(x, 'added'); $('a-msg').innerHTML = `Added ✓ ${esc(x.name)} is marked as checked. <button type="button" class="adm-btn ghost" data-again>Add another from the same page</button>`; $('a-msg').querySelector('[data-again]').onclick = () => startAdd(x); }
   } catch (err) { $('a-msg').textContent = 'Could not add: ' + (err.code || err.message); }
 });
+// ---------- import a list of calls (admin only) ----------
+let importRows = [];
+$('i-cols').addEventListener('click', async () => { try { await navigator.clipboard.writeText(OppImport.COLUMNS.join(',')); $('i-msg').textContent = 'Copied ✓'; } catch (_) { $('i-msg').textContent = OppImport.COLUMNS.join(','); } });
+$('i-file').addEventListener('change', async e => { const f = e.target.files[0]; if (f) { $('i-text').value = await f.text(); checkImport(); } });
+$('i-check').addEventListener('click', () => checkImport());
+function checkImport() {
+  const rows = OppImport.parse($('i-text').value); $('i-list').innerHTML = ''; $('i-save').hidden = true; importRows = [];
+  if (!rows) { $('i-msg').textContent = 'The first line must hold the column names, with at least Title and Link.'; return; }
+  const known = opps.filter(x => !x.roundup).concat(oppData.standing || [], Object.values(added).filter(x => x && x.k === 'opportunity'), Object.values(decisions).filter(d => d && d.k === 'opportunity' && d.t && !OppFields.isRoundup(d.t)).map(d => ({title: d.t})));
+  importRows = OppImport.check(rows.slice(0, 100), known, new Date().toISOString().slice(0, 10));
+  const n = s => importRows.filter(x => x.state === s).length;
+  $('i-msg').textContent = `${rows.length} in the list: ${n('new')} new, ${n('same')} already listed, ${n('closed')} closed, ${n('fix')} to correct.` + (rows.length > 100 ? ' Only the first 100 are read.' : '');
+  $('i-list').innerHTML = importRows.map((x, i) => `<div class="hrow"><input type="checkbox" data-imp="${i}" ${x.state === 'new' ? 'checked' : ''} ${['fix', 'closed'].includes(x.state) ? 'disabled' : ''} aria-label="Import"><div class="main">${
+    x.why && !/newsletter/.test(x.why) ? esc(x.title || '(no title)') : `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>`}
+    <br><small>${esc([x.org, OppFields.lane(x), x.date.d ? 'closes ' + day(x.date.d) : x.date.r ? 'open, no fixed date' : 'no closing date'].filter(Boolean).join(' · '))}${
+    x.state === 'same' ? `<br><b>Looks already listed:</b> ${esc(x.twin)}` : x.state === 'closed' ? '<br><b>Already closed</b>' : x.why ? `<br><b>${esc(x.why)}</b>` : ''}${x.notes.length ? '<br>' + esc(x.notes.join('; ')) : ''}</small></div></div>`).join('');
+  importButton();
+}
+function importButton() {
+  const pick = [...$('i-list').querySelectorAll('[data-imp]:checked')].map(b => importRows[b.dataset.imp]), by = {};
+  pick.forEach(x => { const l = OppFields.lane(x); by[l] = (by[l] || 0) + 1; });
+  $('i-save').hidden = !pick.length;
+  $('i-save').textContent = `Make ${pick.length} review card${pick.length === 1 ? '' : 's'} (${Object.entries(by).map(([l, c]) => `${l} ${c}`).join(', ')}), about ${pick.length} minute${pick.length === 1 ? '' : 's'} in all`;
+  return pick;
+}
+$('i-list').addEventListener('change', importButton);
+$('i-save').addEventListener('click', async () => {
+  const pick = importButton(), up = {}, from = $('i-from').value.trim() || 'an imported list';
+  pick.forEach(({title, org, url, type, place, open_to, open_countries, region, audience, supports, govt_college, areas, amount, summary, date: w}) => {
+    up['items.' + keyId('opportunity', title)] = Object.assign({k: 'opportunity', hold: true, from, title, org, url, type, place, open_to, open_countries, region, audience, supports, govt_college, areas, amount, summary,
+      date: new Date().toISOString(), by: me.uid, bn: credit(), at: serverTimestamp()}, w);
+  });
+  $('i-save').disabled = true;
+  try { await updateDoc(addedRef, up); $('i-msg').textContent = `${pick.length} review cards made ✓ They are under Funding calls.`; $('i-text').value = ''; $('i-list').innerHTML = ''; $('i-save').hidden = true; }
+  catch (err) { $('i-msg').textContent = 'Could not save the list: ' + (err.code || err.message); }
+  $('i-save').disabled = false;
+});
 function drawAddList() {
+  $('imp').hidden = !owner;
   const rows = Object.entries(added).filter(([, x]) => x && x.title).sort((a, b) => String(b[1].date).localeCompare(String(a[1].date)));
   $('a-count').textContent = rows.length ? `(${rows.length})` : '';
   $('a-list').innerHTML = rows.map(([id, x]) => `<div class="hrow"><div class="main"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>
-    <br><small>${esc(x.type || 'News')} · ${esc(x.org)} · added by ${esc(x.bn)} on ${esc(day(x.date))}${esc(datesText(decisions[id] || {}))}</small></div>
+    <br><small>${esc(x.type || 'News')} · ${esc(x.org)} · added by ${esc(x.bn)} on ${esc(day(x.date))}${esc(datesText(decisions[id] || {}))}${x.hold && !decisions[id] ? ' · waiting for review' : ''}</small></div>
     ${owner || x.by === me.uid ? `<button type="button" data-rm="${esc(id)}">Remove</button>` : ''}</div>`).join('') || '<p class="adm-small">Nothing added by hand yet.</p>';
 }
 $('a-list').addEventListener('click', async e => {
@@ -661,7 +886,21 @@ $('a-list').addEventListener('click', async e => {
 });
 
 const credit = () => (me && me.showName !== false && me.publicName) ? me.publicName : 'Epinava volunteer';
+$('me-swipe').addEventListener('change', e => { try { localStorage.setItem('epinava-swipe', e.target.checked ? 'on' : 'off'); } catch (_) { /* private window */ } });
+const work = () => Object.assign({}, decisions, Lookups.asWork(looks()));       // a finished look-up counts like a card
+const myStats = p => Awards.stats(Awards.tally(p.uid, work(), p.days), extra.awards);
+function drawAwards() {
+  const st = myStats(me), all = Awards.badges(st, extra.awards), s = Awards.settings(extra.awards), goal = all.filter(b => !b.got).sort((a, b) => (a.need - a.have) - (b.need - b.have))[0];
+  $('me-awards').innerHTML = `<div class="aw"><b>${st.active}</b> active day${st.active === 1 ? '' : 's'}</div><div class="aw"><b>${st.streak}</b> day${st.streak === 1 ? '' : 's'} in a row now</div><div class="aw"><b>${st.longest}</b> longest streak</div><div class="aw"><b>${st.cards}</b> cards reviewed</div>
+    <p class="adm-small">A day counts when you review ${s.min} cards, or clear all that were waiting for you.${goal ? ` Next: <b>${esc(goal.name)}</b>, ${goal.need - goal.have} more day${goal.need - goal.have === 1 ? '' : 's'}.` : ' You have earned every badge. Thank you!'}${!st.streak && st.longest > 1 ? ' Your badges stay yours; a new streak can start today.' : ''}</p>
+    ${all.map(b => `<div class="badge ${b.got ? 'got' : ''}" style="--tone:${b.tone}"><b>${esc(b.name)}</b><small>${b.got ? esc(b.text) : `${b.have} of ${b.need} days`}</small>${b.got ? `<button type="button" class="adm-btn ghost" data-badge="${esc(b.id)}">Share</button>` : ''}</div>`).join('')}`;
+}
+$('me-awards').addEventListener('click', async e => {
+  const id = e.target.dataset && e.target.dataset.badge; if (!id) return;
+  const b = Awards.badges(myStats(me), extra.awards).find(x => x.id === id); if (b && b.got) { const r = await Awards.share(b, credit()); e.target.textContent = {shared: 'Shared ✓', saved: 'Saved ✓', closed: 'Share'}[r] || 'Share'; }
+});
 function drawMe() {
+  $('me-swipe').checked = swipeOn(); drawAwards();
   const mine = Object.values(decisions).filter(d => me && d.by === me.uid);
   const kept = mine.filter(d => ['approved', 'pinned'].includes(d.s)).length;
   $('me-count').textContent = mine.length ? `(${mine.length} reviewed, ${kept} added to the website)` : '';
@@ -671,39 +910,103 @@ function drawMe() {
 }
 
 // ---------- team (owner only) ----------
-const DECKS = [['news', 'News'], ['calls', 'Funding calls'], ['events', 'Conferences & workshops'], ['reports', 'Reader reports']];
+const DECKS = [['news', 'News'], ['calls', 'Funding calls'], ['events', 'Conferences & workshops'], ['jobs', 'Jobs & postdocs'], ['reports', 'Reader reports']];
 async function loadTeam() {
   onSnapshot(collection(db, 'people'), snap => {
-    people = snap.docs.map(d => Object.assign({uid: d.id}, d.data()));
+    people = snap.docs.map(d => Object.assign({uid: d.id}, d.data())); peopleReady = true; prune();
+    const mine = people.find(p => me && p.uid === me.uid); if (mine) me.days = mine.days;
     $('c-team').textContent = people.filter(p => p.role === 'pending' && p.uid !== (me && me.uid)).length || '';
-    if (deck === 'team') drawTeam();
+    if (deck === 'team') drawTeam(); else if (deck !== 'looks' || !$('looks').contains(document.activeElement)) draw();
   }, () => {});
 }
 function drawTeam() {
-  const byCount = {}; Object.values(decisions).forEach(d => { if (d.by) byCount[d.by] = (byCount[d.by] || 0) + 1; });
+  const st = Object.fromEntries(people.map(p => [p.uid, myStats(p)]));
+  const aw = Awards.settings(extra.awards); if (!$('aw-form').contains(document.activeElement)) { $('aw-min').value = aw.min; $('aw-days').value = aw.days.join(', '); $('aw-streaks').value = aw.streaks.join(', '); }
   const order = {pending: 0, volunteer: 1, removed: 2};
+  drawTeamHelp();
   $('team-list').innerHTML = people.filter(p => p.uid !== (me && me.uid)).sort((a, b) => (order[a.role] ?? 3) - (order[b.role] ?? 3) || String(a.name).localeCompare(b.name)).map(p => `
     <div class="tm ${p.role === 'pending' ? 'pending' : ''}" data-uid="${esc(p.uid)}">
-      <div class="who"><strong>${esc(p.name)}</strong><small>${esc(p.email)} · shown as “${esc(p.showName === false ? 'Epinava volunteer' : p.publicName)}” · ${byCount[p.uid] || 0} reviewed</small></div>
+      <div class="who"><strong>${esc(p.name)}</strong><small>${esc(p.email)} · shown as “${esc(p.showName === false ? 'Epinava volunteer' : p.publicName)}” · ${st[p.uid].active} active days · streak ${st[p.uid].streak} (longest ${st[p.uid].longest}) · ${st[p.uid].cards} cards${Awards.badges(st[p.uid], extra.awards).filter(b => b.got).map(b => ` <span class="mini" style="--tone:${b.tone}">${esc(b.name)}</span>`).join('')}</small></div>
       <select data-role aria-label="Role">${['pending', 'volunteer', 'removed'].map(r => `<option value="${r}" ${p.role === r ? 'selected' : ''}>${{pending: 'Waiting', volunteer: 'Volunteer', removed: 'Removed'}[r]}</option>`).join('')}</select>
       <div class="decks">${DECKS.map(([k, n]) => `<label><input type="checkbox" data-deckbox="${k}" ${(p.decks || []).includes(k) ? 'checked' : ''}> ${n}</label>`).join('')}</div>
-    </div>`).join('') || '<p class="adm-small">Nobody has offered to help yet. Share the admin link (this page) with volunteers: they sign in with Google and appear here.</p>';
+      <div class="grp"><b>Regions</b><div class="decks">${laneBoxes(p.lanes, 'data-lanebox')}</div></div>
+      <div class="grp"><b>Who can apply</b><div class="decks">${labelBoxes(AUD, p.audience, 'data-audbox')}</div></div>
+      <div class="grp"><b>What it pays for</b><div class="decks">${labelBoxes(SUP, p.supports, 'data-supbox')}</div></div>
+    </div>`).join('') || '<p class="adm-small">Nobody has signed in to help yet. Send the message in step 2.</p>';
 }
+const laneBoxes = (chosen, attr) => labelBoxes(OppFields.LANES, chosen, attr);
+const labelBoxes = (all, chosen, attr) => all.map(l => `<label><input type="checkbox" ${attr}="${esc(l)}" ${(chosen || []).includes(l) ? 'checked' : ''}> ${esc(l)}</label>`).join('');
+$('aw-form').addEventListener('submit', async e => {
+  e.preventDefault(); const nums = v => v.split(',').map(n => parseInt(n, 10)).filter(n => n > 0);
+  const awards = Awards.settings({min: +$('aw-min').value, days: nums($('aw-days').value), streaks: nums($('aw-streaks').value)});
+  try { await updateDoc(addedRef, {awards}); extra.awards = awards; $('aw-ok').textContent = 'Saved ✓'; drawTeam(); } catch (err) { $('aw-ok').textContent = 'Could not save: ' + (err.code || err.message); }
+});
+$('aw-csv').addEventListener('click', () => {
+  const rows = people.filter(p => p.role === 'volunteer').map(p => { const s = myStats(p); return [p.publicName || p.name, p.email, s.active, s.streak, s.longest, s.cards]; });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([Awards.csv(rows)], {type: 'text/csv'})); a.download = `epinava-volunteers-${new Date().toISOString().slice(0, 10)}.csv`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+});
+// once per visit of the admin: each person's days go into their own (private) record, and earned badges of
+// people who show their name go beside it on the Volunteer page
+let peopleReady = false;
+async function saveStats() {
+  const same = (a, b) => JSON.stringify(Object.entries(a || {}).sort()) === JSON.stringify(Object.entries(b || {}).sort()), badges = {};
+  try {
+    for (const p of people) {
+      const days = Awards.tally(p.uid, work(), p.days);
+      if (Object.keys(days).length && !same(days, p.days)) { await updateDoc(doc(db, 'people', p.uid), {days}); p.days = days; }
+      const got = Awards.badges(myStats(p), extra.awards).filter(b => b.got).map(b => b.name);
+      if (got.length && p.showName !== false && p.role !== 'removed') badges[p.uid] = got;
+    }
+    if (!same(badges, extra.badges)) { await updateDoc(addedRef, {badges}); extra.badges = badges; }
+    return true;
+  } catch (e) { return false; }
+}
+function drawTeamHelp() {
+  $('my-lanes').innerHTML = `<div class="decks">${laneBoxes(me.lanes, 'data-mylane')}</div><span class="adm-small">${me.lanes && me.lanes.length ? '' : 'Nothing ticked: you see every region.'}</span>`;
+  $('invite').value = `Thank you for offering to help Epinava! You will check public health calls and news from your phone, a few minutes a day.\n\n1. Open ${location.origin}${location.pathname}\n2. Sign in with your Google account.\n3. Under "Me", set the name to show on the website.\n4. Tell me when you have done this and which region or topic you prefer. I will then switch on your cards.\n\nEach day: open the same link, open the announcement on the card, check who may apply and the closing date, then swipe right to keep, left to hide, or up if you are not sure.`;
+  const vols = volunteers(), D3 = DECKS.slice(0, jobsOn() ? 4 : 3); $('jobs-on').value = extra.jobs || '';
+  $('coverage').innerHTML = `<table class="cov"><tr><th>Region</th>${D3.map(d => `<th>${esc(d[1])}</th>`).join('')}</tr>${OppFields.LANES.map(l => `<tr><td><b>${esc(l)}</b></td>${D3.map(([k]) => {
+    const here = pending(deckItems(k).filter(x => x.lane === l)), n = here.length, left = here.filter(leftOver).length;
+    const who = vols.filter(p => (p.decks || []).includes(k) && (!(p.lanes || []).length || p.lanes.includes(l))).map(p => p.publicName || p.name);
+    if (!myLanes() || myLanes().includes(l)) who.unshift('You');
+    return `<td>${n} waiting<br><span class="${who.length ? '' : 'none'}">${esc(who.join(', ') || 'Nobody yet')}</span>${left ? `<br>${left} of these stay with you` : ''}</td>`;
+  }).join('')}</tr>`).join('')}</table>`;
+}
+$('my-lanes').addEventListener('change', async () => {
+  const lanes = [...$('my-lanes').querySelectorAll(':checked')].map(b => b.dataset.mylane), before = me.lanes;
+  me.lanes = lanes; showAll = false; counts(); drawTeamHelp();
+  try { await updateDoc(doc(db, 'people', me.uid), {lanes}); }
+  catch (err) { me.lanes = before; counts(); drawTeamHelp(); msg('Could not save your regions: ' + esc(err.code || err.message), true); }
+});
+$('invite-copy').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText($('invite').value); $('invite-ok').textContent = 'Copied ✓'; }
+  catch (_) { $('invite').select(); $('invite-ok').textContent = 'Press and hold the message to copy it.'; }
+});
 $('team-list').addEventListener('change', async e => {
   const row = e.target.closest('.tm'); if (!row) return;
   const role = row.querySelector('[data-role]').value;
   const decks = [...row.querySelectorAll('[data-deckbox]:checked')].map(b => b.dataset.deckbox);
-  try { await updateDoc(doc(db, 'people', row.dataset.uid), {role, decks}); }
+  const lanes = [...row.querySelectorAll('[data-lanebox]:checked')].map(b => b.dataset.lanebox);
+  const audience = [...row.querySelectorAll('[data-audbox]:checked')].map(b => b.dataset.audbox), supports = [...row.querySelectorAll('[data-supbox]:checked')].map(b => b.dataset.supbox);
+  try { await updateDoc(doc(db, 'people', row.dataset.uid), {role, decks, lanes, audience, supports}); }
   catch (err) { msg('Could not update the team: ' + esc(err.code || err.message), true); }
 });
 
 // remove decisions older than 120 days (their items have left the site) to keep the document small
-let pruned = false;
+let pruned = false, addedReady = false;
 async function prune() {
-  if (pruned) return; pruned = true;
+  if (pruned || !addedReady || !peopleReady || !Object.keys(decisions).length) return; pruned = true;
+  if (!await saveStats()) return;            // volunteers' older days are kept before their decisions go
+  const answered = Object.keys(extra.ai || {}).filter(k => !(aiWaiting || []).some(p => p.id === k));
+  const oldTips = Object.keys(extra.tips || {}).filter(k => !news.some(x => x.id === k)); if (oldTips.length) await updateDoc(addedRef, Object.fromEntries(oldTips.map(k => ['tips.' + k, deleteField()]))).catch(() => {});
+  if (aiWaiting && answered.length) await updateDoc(addedRef, Object.fromEntries(answered.map(k => ['ai.' + k, deleteField()]))).catch(() => {});
   const cutoff = Date.now() - 120 * 864e5, del = {};
-  Object.entries(decisions).forEach(([id, d]) => { if (d.at && d.at.toMillis && d.at.toMillis() < cutoff) del['items.' + id] = deleteField(); });
+  Object.entries(decisions).forEach(([id, d]) => { if (!(added[id] || {}).hold && !news.some(x => x.id === id) && !opps.some(x => x.id === id) && d.at && d.at.toMillis && d.at.toMillis() < cutoff) del['items.' + id] = deleteField(); });
   if (Object.keys(del).length) await updateDoc(ref, del).catch(() => {});
+  // imported calls that were hidden, or closed over a week ago, are no longer needed
+  const old = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10), gone = {};
+  Object.entries(added).forEach(([id, x]) => { const c = decisions[id] || {}; if (x && x.hold && (c.s === 'hidden' || (c.d || (!c.r && x.d) || '9999') < old)) gone['items.' + id] = deleteField(); });
+  if (Object.keys(gone).length) await updateDoc(addedRef, gone).catch(() => {});
 }
 
 // ---------- decide ----------
@@ -720,22 +1023,60 @@ async function decideReport(item, status) {
   catch (e) { delete done[item.id]; draw(); msg('Could not save: ' + esc(e.code || e.message), true); }
 }
 async function decide(item, status, redraw = true) {
+  if (item.kind === 'same') return decideSame(item, status === 'approved' ? 'same' : 'different');
   if (item.kind === 'report') return decideReport(item, status === 'approved' ? 'fixed' : 'dismissed');
   const d = {k: item.kind, s: status, t: item.title.slice(0, 140), at: serverTimestamp(), by: me.uid, bn: credit()};
+  if (item.kind === 'news' && ['approved', 'pinned'].includes(status)) { const tg = [...document.querySelectorAll(`.card[data-id="${item.id}"] [data-tg]:checked`)].map(b => b.dataset.tg); if (tg.length) d.tg = tg; }
+  if (item.kind === 'news' && item.summary) d.sm = true;          // the summary was on the card when it was reviewed
+  if (['news', 'opportunity'].includes(item.kind) && !CARDS.filter(k => allowed.includes(k)).some(k => pending(deckItems(k).filter(inShare)).some(x => x.id !== item.id))) d.z = true;   // that was the last card waiting for this person
   if (item.kind === 'opportunity' && !['hidden', 'unsure'].includes(status)) {
     const card = document.querySelector(`.card[data-id="${item.id}"]`);
     if (card) card.querySelectorAll('[data-f]').forEach(f => {
       if (f.type === 'checkbox') { if (f.checked) d[f.dataset.f] = true; } else if (f.value) d[f.dataset.f] = f.value;
     });
     if (d.r) delete d.d;
+    if (card && !item.roundup) {
+      let ar = [...card.querySelectorAll('[data-ar]:checked')].map(b => b.dataset.ar);
+      if (ar.length > 1) ar = ar.filter(a => a !== 'All areas');
+      if (ar.length && ar.join('|') !== (item.areas || []).join('|')) d.ar = ar;   // only if the reviewer changed them
+      [['au', 'audience'], ['su', 'supports'], ['qu', 'quals']].forEach(([k, f]) => {
+        const v = [...card.querySelectorAll(`[data-${k}]:checked`)].map(b => b.dataset[k]);
+        if (v.join('|') !== (item[f] || []).join('|') && card.querySelector(`[data-${k}]`)) d[k] = v;   // may be empty: a wrong tick taken off
+      });
+      const gb = card.querySelector('[data-gm]'), gm = !!(gb && gb.checked); if (gb && gm !== (item.govt_college === 'only')) d.gm = gm;
+    }
   }
   lastAction = item.id;
   decisions[item.id] = d; if (redraw) draw();   // instant on screen; the snapshot confirms
   try { await updateDoc(ref, {['items.' + item.id]: d}); }
   catch (e) { delete decisions[item.id]; draw(); msg('Could not save: ' + esc(e.code || e.message), true); }
 }
+async function decideSame(item, a) {
+  pairs[item.id] = {a, at: serverTimestamp(), ta: item.a.title.slice(0, 120), tb: item.b.title.slice(0, 120)}; lastAction = item.id; buildOpps();
+  try { await updateDoc(addedRef, {['pairs.' + item.id]: pairs[item.id]}); }
+  catch (e) { delete pairs[item.id]; buildOpps(); draw(); msg('Could not save: ' + esc(e.code || e.message), true); }
+}
+async function undoSame(id) {
+  delete pairs[id]; if (id === lastAction) lastAction = null; buildOpps(); $('stack').innerHTML = ''; draw();
+  await updateDoc(addedRef, {['pairs.' + id]: deleteField()}).catch(e => msg('Could not undo: ' + esc(e.code || e.message), true));
+}
+// under the cards: what was merged, with a way back
+function drawSameList() {
+  const merged = opps.filter(x => x.merged.length), own = x => keyId('opportunity', (x.own || x).title);
+  const row = (html, btn) => `<div class="hrow"><div class="main">${html}</div>${btn}</div>`;
+  $('same-list').innerHTML = (merged.length ? '<h3>Merged into one card</h3>' : '') + merged.map(x => x.merged.map(m => { const k = OppSame.pairId(own(x), keyId('opportunity', m.title));
+    return row(`<b>${esc(x.title)}</b><br><small>also: ${esc(m.title)} (${esc(m.org || '')})</small>`, `<button type="button" data-split="${esc(k)}" data-ta="${esc((x.own || x).title)}" data-tb="${esc(m.title)}">Not the same call</button>`); }).join('')).join('')
+    + (Object.values(pairs).some(p => p.a === 'different') ? '<h3>You said: not the same</h3>' : '') + Object.entries(pairs).filter(([, p]) => p.a === 'different').map(([k, p]) => row(`<small>${esc(p.ta)}<br>${esc(p.tb)}</small>`, `<button type="button" data-ask="${esc(k)}">Ask me again</button>`)).join('');
+}
+$('same-list').addEventListener('click', async e => {
+  const d = e.target.dataset || {};
+  if (d.ask) return undoSame(d.ask);
+  if (d.split) { const p = {a: 'different', at: serverTimestamp(), ta: d.ta.slice(0, 120), tb: d.tb.slice(0, 120)}; pairs[d.split] = p; buildOpps(); draw();
+    await updateDoc(addedRef, {['pairs.' + d.split]: p}).catch(err => msg('Could not save: ' + esc(err.code || err.message), true)); }
+});
 async function undo(id) {
   id = id || lastAction; if (!id) return;
+  if (pairs[id]) return undoSame(id);
   if (done[id]) { delete done[id]; lastAction = null; draw(); return updateDoc(doc(db, 'reports', id), {status: 'new'}).catch(() => {}); }
   delete decisions[id]; if (id === lastAction) lastAction = null; draw();
   await updateDoc(ref, {['items.' + id]: deleteField()}).catch(e => msg('Could not undo: ' + esc(e.code || e.message), true));
@@ -755,14 +1096,31 @@ function briefCount() {
       : n <= 10 ? 'Good: 6 to 10 is ideal. Pin the 1 or 2 most important; they are discussed first.'
       : n <= 12 ? 'All will be discussed, each more briefly.' : 'Only the 12 most important are discussed (pinned first, then newest).');
 }
+function shareBar(left) {
+  const mine = CARDS.filter(d => allowed.includes(d));
+  const n = mine.reduce((t, d) => t + left[d], 0), lanes = myLanes();
+  const all = owner ? pending(news.concat(opps)) : [];
+  const alone = all.filter(nobody).length, extra = lanes ? all.filter(x => !lanes.includes(x.lane) && leftOver(x)).length : 0;
+  // rough guide: 10 seconds for a headline, 1 minute for a call or event (its page has to be opened)
+  const min = Math.ceil(mine.reduce((t, d) => t + left[d] * (d === 'news' ? 1 / 6 : 1), 0));
+  $('share-bar').hidden = !mine.includes(deck);
+  $('share-txt').innerHTML = `<b>${owner && showAll ? 'All regions' : lanes ? esc(lanes.join(', ')) : 'All regions'}:</b> ${n} card${n === 1 ? '' : 's'} left in all, about ${min} minute${min === 1 ? '' : 's'}.` +
+    (min > 30 ? ' Calls that close soonest come first, so you can stop when your time is up.' : '') +
+    (owner && lanes && !showAll && extra ? ` This includes ${extra} from other regions that no volunteer's labels match.` : '') +
+    (owner && lanes && !showAll && alone ? ` <b>${alone} more ${alone === 1 ? 'has' : 'have'} no reviewer yet</b> (see Team).` : '');
+  $('share-all').hidden = !owner || !lanes;
+  $('share-all').textContent = showAll ? 'Show only mine' : 'Show all';
+}
+$('share-all').addEventListener('click', () => { showAll = !showAll; $('stack').innerHTML = ''; draw(); });
 function counts() {
   briefCount();
-  $('c-news').textContent = pending(news).length || '';
-  $('c-calls').textContent = pending(opps.filter(x => !x.event)).length || '';
-  $('c-events').textContent = pending(opps.filter(x => x.event)).length || '';
+  const left = {}; CARDS.forEach(d => { left[d] = pending(deckItems(d).filter(inShare)).length; $('c-' + d).textContent = left[d] || ''; });
+  shareBar(left);
   $('c-reports').textContent = pending(reports).length || '';
+  const sameN = owner ? asks().length : 0; $('c-same').textContent = sameN || '';
   const unsureN = news.concat(opps).filter(isUnsure).length; $('c-unsure').textContent = unsureN || '';
-  const n = pending(news).length + pending(opps).length + pending(reports).length + (owner ? unsureN : 0);
+  const lookN = todays().length; $('c-looks').textContent = lookN || '';
+  const n = left.news + left.calls + left.events + left.jobs + pending(reports).length + (owner ? unsureN : 0);
   document.title = (n ? `(${n}) ` : '') + 'Epinava admin';
 }
 // the news item or call a reader report is about (reports carry the card's title)
@@ -785,11 +1143,48 @@ function reportHtml(x) {
       : '<div class="meta">The card was not found among current items (it may have left the site already, or the report is about a page).</div>'}
   </article>`;
 }
+// what the advert asks for, read by the robot from the advert itself
+function qualNote(x) {
+  const fit = x.quals.some(q => OppFields.QUALS.slice(0, 2).includes(q));
+  return fit ? `<p class="tip keep"><b>Seems to fit:</b> the ${x.advert === 'read' ? 'advert' : 'title'} names ${esc(x.quals.join(', '))}</p>`
+    : x.advert === 'read' ? `<p class="tip hide"><b>May not fit:</b> the advert ${x.quals.length ? 'asks for ' + esc(x.quals.join(', ')) + ', and' : ''} doesn't mention Community Medicine or MPH</p>`
+    : `<p class="ask-msg">The robot could not read what the advert asks for. Open it and tick below.</p>`;
+}
+function jobFields(x) {
+  return `<div class="who"><label>Where it is <select data-f="pl">${OppFields.placeOptions(x.place)}</select></label>
+    <label>Who may apply <select data-f="op" class="${x.open ? '' : 'ask'}">${OppFields.openOptions(x.open)}</select></label>
+    ${tick('Asks for', 'qu', OppFields.QUALS, x.quals)}
+    <details class="wide"><summary>Areas: ${esc((x.areas || []).join(', '))}</summary><div class="areas">${AREAS.map(a => `<label><input type="checkbox" data-ar="${esc(a)}" ${(x.areas || []).includes(a) ? 'checked' : ''}> ${esc(a)}</label>`).join('')}</div></details></div>`;
+}
 function dateFields(x) {
-  const f = (name, label, v) => `<label>${label} <input type="date" data-f="${name}" value="${esc(v || '')}"></label>`;
-  if (x.event && x.conf) return `<div class="date">${f('es', 'Conference starts', x.es)}${f('ee', 'ends', x.ee)}${f('ab', 'Abstracts due', x.ab)}${f('d', 'Registration closes', x.deadline)}</div>`;
-  if (x.event) return `<div class="date">${f('es', 'Starts', x.es)}${f('ee', 'Ends (if more than a day)', x.ee)}${f('d', 'Registration closes', x.deadline)}</div>`;
+  const f = (name, label, v) => `<label>${label} <input type="date" data-f="${name}" value="${esc(v || '')}" ${name === 'ee' && x.es ? `min="${esc(x.es)}" ${x.ee ? '' : `data-auto="${esc(x.es)}"`}` : ''}></label>`;
+  if (x.event && x.conf) return `<div class="date">${f('es', 'Conference starts', x.es)}${f('ee', 'ends', x.ee || x.es)}${f('ab', 'Abstracts due', x.ab)}${f('d', 'Registration closes', x.deadline)}</div>`;
+  if (x.event) return `<div class="date">${f('es', 'Starts', x.es)}${f('ee', 'Ends (if more than a day)', x.ee || x.es)}${f('d', 'Registration closes', x.deadline)}</div>`;
   return `<div class="date">${f('d', 'Closing date', x.deadline)}<label class="row"><input type="checkbox" data-f="r" ${x.rolling ? 'checked' : ''}> Open, no fixed date</label></div>`;
+}
+// the end date follows the start date, so its calendar opens on the event's month; an end date picked by hand is never changed
+document.addEventListener('change', e => {
+  const t = e.target, n = t.dataset && (t.dataset.f || t.dataset.a); if (!['es', 'ee'].includes(n)) return;
+  if (n === 'ee') { delete t.dataset.auto; return; }
+  const ee = t.closest('.date,.a-dates') && t.closest('.date,.a-dates').querySelector('[data-f="ee"],[data-a="ee"]'); if (!ee) return;
+  if (!t.value) { ee.removeAttribute('min'); if (ee.dataset.auto) { ee.value = ''; delete ee.dataset.auto; } return; }
+  if (!ee.value || ee.dataset.auto === ee.value || ee.value < t.value) { ee.value = t.value; ee.dataset.auto = t.value; }
+  ee.min = t.value;
+});
+// where it is, who may apply, areas: filled in by the robot when the headline says so, corrected here
+// a closed line that shows the ticks and opens to change them
+const tick = (label, k, all, on) => `<details class="wide ${on.length ? '' : 'ask'}"><summary>${label}: ${esc(on.join('; ') || 'not stated, tap to tick')}</summary><div class="areas">${
+  all.map(a => `<label><input type="checkbox" data-${k}="${esc(a)}" ${on.includes(a) ? 'checked' : ''}> ${esc(a)}</label>`).join('')}</div></details>`;
+function whoFields(x) {
+  return `<div class="who">
+    <label>Where it is <select data-f="pl">${OppFields.placeOptions(x.place)}</select></label>
+    <label>Who may apply <select data-f="op" class="${x.open ? '' : 'ask'}">${OppFields.openOptions(x.open)}</select></label>
+    <label class="wide">Only some countries? <input type="text" data-f="oc" maxlength="120" value="${esc(x.countries)}" placeholder="e.g. Kenya, Malawi, Rwanda"></label>
+    ${tick('Who can apply', 'au', AUD, x.audience)}
+    ${x.event ? '' : tick('Pays for', 'su', SUP, x.supports)}
+    <label class="row wide"><input type="checkbox" data-gm ${x.govt_college === 'only' ? 'checked' : ''}> Government medical colleges only</label>
+    <details class="wide"><summary>Areas: ${esc((x.areas || []).join(', '))}</summary><div class="areas">${AREAS.map(a => `<label><input type="checkbox" data-ar="${esc(a)}" ${(x.areas || []).includes(a) ? 'checked' : ''}> ${esc(a)}</label>`).join('')}</div></details>
+  </div>`;
 }
 function datesText(d) {
   const p = [];
@@ -801,16 +1196,33 @@ function datesText(d) {
 }
 function cardHtml(x) {
   if (x.kind === 'report') return reportHtml(x);
-  const isOpp = x.kind === 'opportunity';
+  if (x.kind === 'same') { const side = y => `<div class="side"><h3>${esc(y.title)}</h3><div class="meta">${esc(y.org || '')}${y.direct ? ' · <b>funder\'s own page</b>' : ''}</div>
+      <div class="meta">${y.deadline ? 'Closes ' + esc(day(y.deadline)) : y.es ? 'Event ' + esc(day(y.es)) : 'No date stated'}${decisions[y.id] ? ' · already ' + ({approved: 'kept', pinned: 'pinned', hidden: 'hidden'}[decisions[y.id].s] || 'seen') : ''}</div>
+      <a class="open" href="${esc(y.url)}" target="_blank" rel="noopener">Open ↗</a></div>`;
+    return `<article class="card" data-id="${esc(x.id)}"><span class="stamp keep">SAME</span><span class="stamp hide">TWO CALLS</span><span class="stamp pin"></span>
+      <div class="tags"><span class="tag t">Same call?</span></div><div class="pair">${side(x.a)}${side(x.b)}</div>
+      <div class="yn"><button type="button" class="adm-btn ghost" data-yn="hidden">No, keep both</button><button type="button" class="adm-btn" data-yn="approved">Yes, same call</button></div></article>`; }
+  if (x.roundup) return `<article class="card" data-id="${x.id}">
+    <span class="stamp keep">DONE</span><span class="stamp hide">SKIP</span><span class="stamp unsure">NOT SURE</span><span class="stamp pin"></span>
+    <div class="tags"><span class="tag t">List to split</span></div>
+    <h3>${esc(x.title)}</h3><div class="meta">${esc(x.org || '')} · ${esc(day(x.date))}</div>
+    <p class="sum">This is a list of many calls, so readers don't see it. To use it, make a table of its calls and bring it in under Add new, Import a list of calls. Swipe right when that is done, or left to skip it.</p>
+    <a class="open" href="${esc(x.url)}" target="_blank" rel="noopener">Open the list ↗</a></article>`;
+  const isOpp = x.kind === 'opportunity', tp = tip(x);
   return `<article class="card" data-id="${x.id}">
     <span class="stamp keep">KEEP</span><span class="stamp hide">HIDE</span><span class="stamp unsure">NOT SURE</span><span class="stamp pin">PIN</span>
     ${isUnsure(x) ? `<span class="from">Not sure: ${esc(decisions[x.id].bn || 'a volunteer')} asked you to decide</span>` : ''}
-    <div class="tags"><span class="tag t">${esc(x.label || '')}</span>${x.region ? `<span class="tag r">${esc(x.region)}</span>` : ''}${(x.areas || []).map(a => `<span class="tag">${esc(a)}</span>`).join('')}</div>
+    <div class="tags"><span class="tag t">${esc(x.label || '')}</span><span class="tag r">${esc(x.lane)}</span></div>
     <h3>${esc(x.title)}</h3>
     <div class="meta">${esc(x.org || '')} · ${esc(day(x.date))}</div>
+    ${x.job ? qualNote(x) : ''}
+    ${x.from ? `<div class="meta">From the list: ${esc(x.from)}. Check the details on the funder's page.</div>` : ''}${x.amount ? `<div class="meta">Amount: ${esc(x.amount)}</div>` : ''}
+    ${tp ? `<p class="tip ${tp.s}"><b>${tp.s === 'keep' ? 'Suggest keep' : 'Suggest hide'}</b>${tp.w ? ': ' + esc(tp.w) : ''}</p><div class="tags">${tp.t.map(t => `<label class="tag pick"><input type="checkbox" data-tg="${esc(t)}" checked> ${esc(t)}</label>`).join('')}</div>` : ''}
     ${x.summary ? `<p class="sum">${esc(x.summary)}</p>` : ''}
-    <a class="open" href="${esc(x.url)}" target="_blank" rel="noopener">Open the ${isOpp ? 'announcement' : 'article'} ↗</a>
-    ${isOpp ? dateFields(x) : ''}
+    ${isOpp && stale(x) ? `<p class="ask-msg"><b>Changed since it was kept:</b> ${esc(Object.entries(x.changed.what).map(([f, v]) => `${({deadline_date: 'closing date', event_start: 'start date', event_end: 'end date', abstract_date: 'abstracts due', open_to: 'open to', open_countries: 'countries'})[f] || f} ${v[0] || 'not stated'} → ${v[1]}`).join('; '))}</p>` : ''}
+    ${x.unconfirmed ? `<div class="nolink"><b>Source not confirmed:</b> ${esc(x.why)}. Readers can't see this card. Paste the funder's or organiser's own page:<input type="url" data-f="ln" placeholder="https://…" aria-label="Official page"></div>` : ''}
+    <a class="open" href="${esc(x.url)}" target="_blank" rel="noopener">Open the ${x.unconfirmed ? 'news ' : ''}${isOpp ? 'announcement' : 'article'} ↗</a>
+    ${isOpp ? (x.job ? jobFields(x) : whoFields(x)) + dateFields(x) : ''}
   </article>`;
 }
 // ---------- find by word, hide all matches ----------
@@ -818,16 +1230,54 @@ let lastBulk = null;
 const kwWords = () => $('kw').value.toLowerCase().split(',').map(w => w.trim()).filter(Boolean);
 const kwMatch = x => { const w = kwWords(); if (!w.length) return true;
   const t = [x.title, x.summary, x.org, x.label, x.type].join(' ').toLowerCase(); return w.some(k => t.includes(k)); };
+// ---------- AI suggestions for news (a person still decides on every card) ----------
+let tips = {}, rulesText = '';
+fetch('data/review_rules.txt', {cache: 'no-cache'}).then(r => r.ok ? r.text() : '').then(t => { rulesText = t; }).catch(() => {});
+fetch('data/tips.json', {cache: 'no-cache'}).then(r => r.json()).then(t => { tips = t || {}; if (deck === 'news' && !$('adm-main').hidden) { $('stack').innerHTML = ''; draw(); } }).catch(e => console.error('lookups', e));
+const tip = x => x.kind === 'news' ? (extra.tips || {})[x.id] || tips[x.id] : null;
+const newsLeft = () => pending(news.filter(inShare));
+function drawTipBar() {
+  const left = newsLeft(), hide = left.filter(x => (tip(x) || {}).s === 'hide').length, none = left.filter(x => !tip(x)).length;
+  $('tip-list').hidden = !hide; $('tip-list').textContent = `See the ${hide} it would hide`;
+  $('tip-run').hidden = !owner || !none || /Android|iPhone|iPad/i.test(navigator.userAgent);
+}
+$('tip-list').addEventListener('click', () => {
+  const list = newsLeft().filter(x => (tip(x) || {}).s === 'hide').slice(0, 100);
+  $('tip-box').innerHTML = `<p class="adm-small">Read through the headlines, untick any you want to look at, then hide the rest.</p>${list.map(x => `<label class="hrow"><input type="checkbox" data-tip="${esc(x.id)}" checked><span class="main">${esc(x.title)}<br><small>${esc(x.org || '')} · ${esc(tip(x).w)}</small></span></label>`).join('')}<button type="button" class="adm-btn" id="tip-hide"></button> <button type="button" class="adm-btn ghost" id="tip-close">Close</button>`;
+  const n = () => { $('tip-hide').textContent = `Hide the ${$('tip-box').querySelectorAll('[data-tip]:checked').length} ticked`; }; n(); $('tip-box').onchange = n;
+  $('tip-close').onclick = () => { $('tip-box').innerHTML = ''; };
+  $('tip-hide').onclick = async () => {
+    const ids = [...$('tip-box').querySelectorAll('[data-tip]:checked')].map(b => b.dataset.tip), up = {}; if (!ids.length) return;
+    ids.forEach(id => { const x = news.find(i => i.id === id); decisions[id] = up['items.' + id] = {k: 'news', s: 'hidden', t: x.title.slice(0, 140), at: serverTimestamp(), by: me.uid, bn: credit()}; });
+    $('tip-box').innerHTML = ''; $('stack').innerHTML = ''; draw();
+    try { await updateDoc(ref, up); $('tip-say').textContent = `${ids.length} hidden. You find them under Reviewed.`; }
+    catch (e) { ids.forEach(id => delete decisions[id]); draw(); msg('Could not save: ' + esc(e.code || e.message), true); }
+  };
+});
+async function runTips() {
+  const n = await LaptopAI.tips(newsLeft().filter(x => !tip(x)), b => NewsTips.prompt(b, extra.rules || rulesText), async (b, reply) => {
+    const got = NewsTips.read(reply, b); if (!Object.keys(got).length) return 0;
+    extra.tips = Object.assign({}, extra.tips, got); if (deck === 'news') { $('stack').innerHTML = ''; draw(); }
+    await updateDoc(addedRef, Object.fromEntries(Object.entries(got).map(([k, v]) => ['tips.' + k, v]))); return Object.keys(got).length;
+  }, t => { $('tip-say').textContent = t; });
+  if (n) LaptopAI.remember({on: true});
+}
+$('tip-run').addEventListener('click', runTips);
 function kwInfo(n) {
   const on = kwWords().length > 0;
-  $('kw-bar').hidden = deck === 'reports';
+  $('kw-bar').hidden = deck === 'reports'; $('label-bar').hidden = !['calls', 'events'].includes(deck); $('f-pay').hidden = deck === 'events'; $('area-bar').hidden = !CARDS.includes(deck);
   $('kw-n').textContent = on ? `${n} matching card${n === 1 ? '' : 's'}` : '';
   $('kw-hide').hidden = !on || !n; $('kw-hide').textContent = `Hide all ${n}`;
   $('kw-undo').hidden = !lastBulk;
 }
+$('f-for').innerHTML = '<option value="">For: everyone</option>' + AUD.concat(OppFields.GOVT, OppFields.NOT_STATED).map(a => `<option value="${esc(a)}">For: ${esc(a)}</option>`).join('');
+$('f-pay').innerHTML = '<option value="">Pays for: anything</option>' + SUP.concat(OppFields.NOT_STATED).map(a => `<option value="${esc(a)}">Pays for: ${esc(a)}</option>`).join('');
+$('f-dom').innerHTML = '<option value="">Domain: all</option>' + AREAS.filter(a => a !== 'All areas').concat(OppFields.GENERAL).map(a => `<option value="${esc(a)}">Domain: ${esc(a)}</option>`).join('');
+$('f-dom').addEventListener('change', () => { onlyArea = $('f-dom').value; $('stack').innerHTML = ''; draw(); });
+$('label-bar').addEventListener('change', () => { onlyFor = $('f-for').value; onlyPays = $('f-pay').value; $('stack').innerHTML = ''; draw(); });
 $('kw').addEventListener('input', () => draw());
 $('kw-hide').addEventListener('click', async () => {
-  const list = pending(pool()).filter(kwMatch);
+  const list = waiting().filter(kwMatch);
   if (!list.length || !confirm(`Hide all ${list.length} cards matching "${$('kw').value.trim()}"?\n\nOpen a few first if you are not sure. You can undo straight after.`)) return;
   const upd = {}, ids = [];
   list.forEach(item => { const d = {k: item.kind, s: 'hidden', t: item.title.slice(0, 140), at: serverTimestamp(), by: me.uid, bn: credit()};
@@ -847,26 +1297,32 @@ $('kw-undo').addEventListener('click', async () => {
 function draw() {
   counts();
   document.querySelectorAll('.adm-tabs [data-deck]').forEach(b => b.classList.toggle('active', b.dataset.deck === deck));
-  const isDeck = ['news', 'calls', 'events', 'reports', 'unsure'].includes(deck);
-  $('hint-items').hidden = deck === 'reports'; $('hint-reports').hidden = deck !== 'reports';
+  const isDeck = ['news', 'calls', 'events', 'jobs', 'same', 'reports', 'unsure'].includes(deck);
+  $('looks').hidden = deck !== 'looks'; $('stats').hidden = deck !== 'stats';
+  $('hint-same').hidden = $('same-list').hidden = deck !== 'same'; if (deck === 'same') drawSameList();
+  $('tip-bar').hidden = deck !== 'news'; if (deck === 'news') drawTipBar();
+  $('hint-items').hidden = deck === 'reports' || deck === 'same'; $('hint-reports').hidden = deck !== 'reports';
   $('deck-wrap').hidden = !isDeck; $('history').hidden = deck !== 'history'; $('status').hidden = deck !== 'status';
   $('me').hidden = deck !== 'me'; $('team').hidden = deck !== 'team'; $('add').hidden = deck !== 'add';
   if (deck === 'add') { $('add').hidden = false; return drawAddList(); }
+  if (deck === 'looks') return drawLooks();
+  if (deck === 'stats') return drawAnalytics();
   if (deck === 'me') return drawMe();
   if (deck === 'team') return drawTeam();
   if (deck === 'history') return drawHistory();
   if (deck === 'status') return drawStatus();
   $('pin-hint').hidden = deck !== 'news';
   $('hint-unsure').hidden = deck !== 'unsure'; if (deck === 'unsure') $('hint-items').hidden = true;
-  document.querySelector('.act.unsure').hidden = deck === 'unsure' || deck === 'reports';
+  document.querySelector('.act.unsure').hidden = ['unsure', 'reports', 'same'].includes(deck);
   document.querySelector('.act.pin').hidden = deck !== 'news';
-  const list = pending(pool()).filter(kwMatch);
+  const list = waiting().filter(kwMatch);
+  $('stack').classList.toggle('tall', ['calls', 'events', 'jobs'].includes(deck) || (deck === 'unsure' && !!list[0] && list[0].kind === 'opportunity'));
   kwInfo(list.length);
   const top = $('stack').querySelector('.card');
   // keep cards that are still pending so a half-typed date is not lost
   if (top && !top.style.opacity && list[0] && top.dataset.id === list[0].id && $('stack').children.length === Math.min(3, list.length)) return;
   $('stack').innerHTML = list.length ? list.slice(0, 3).map(cardHtml).join('')
-    : `<div class="empty"><div class="big">✓</div><p><strong>All reviewed.</strong><br>${deck === 'reports' ? 'No reader reports waiting.' : 'New items arrive every morning at 6 am.'}</p></div>`;
+    : `<div class="empty"><div class="big">✓</div><p><strong>${onlyArea && deck !== 'same' && deck !== 'reports' || (onlyFor || onlyPays) && ['calls', 'events'].includes(deck) ? 'No cards match this filter.' : 'All reviewed.'}</strong><br>${deck === 'reports' ? 'No reader reports waiting.' : 'New items arrive every morning.'}${owner && myLanes() && !showAll && !['reports', 'unsure', 'same'].includes(deck) ? '<br>Press <b>Show all</b> to see the other regions.' : ''}</p></div>`;
   wire();
 }
 function drawHistory() {
@@ -893,8 +1349,178 @@ $('h-list').addEventListener('click', async e => {
   }
 });
 
-let runsLoaded = false;
+let runsLoaded = false, aiWaiting = null;
+fetch('data/ai_waiting.json', {cache: 'no-cache'}).then(r => r.json()).then(d => { aiWaiting = d.pages || []; autoAI(); }).catch(() => {});
+const say = t => { $('ai-say').textContent = t; };
+const runAI = () => LaptopAI.run(aiWaiting || [], Object.keys(extra.ai || {}), (id, reply) => updateDoc(addedRef, {['ai.' + id]: {reply, at: serverTimestamp()}}), say).then(n => { if (n) LaptopAI.remember({on: true}); return n; });
+async function autoAI() { if (!owner || !addedReady || !aiWaiting || !LaptopAI.setting().on) return; if (aiWaiting.some(p => !(extra.ai || {})[p.id])) await runAI(); if (newsLeft().some(x => !tip(x))) await runTips(); }     // only on a computer where it was started once by hand
+$('ai-run').addEventListener('click', runAI);
+async function saveRules(text) {
+  try { await updateDoc(addedRef, {rules: text || deleteField()}); extra.rules = text; $('rules').value = text || rulesText; $('rules-ok').textContent = 'Saved ✓ Used for the next headlines.'; }
+  catch (err) { $('rules-ok').textContent = 'Could not save: ' + (err.code || err.message); }
+}
+$('rules-save').addEventListener('click', () => saveRules($('rules').value.trim()));
+$('rules-reset').addEventListener('click', () => saveRules(''));
+function drawSources() {
+  if (document.activeElement !== $('rules')) $('rules').value = extra.rules || rulesText;
+  $('src').hidden = !owner; if (!owner) return;
+  const mine = extra.sources || {}, list = (oppData.sources || []).slice();
+  Object.entries(mine).forEach(([id, x]) => { if (x.url && !list.some(s => s.id === id)) list.push({id, name: x.name, url: x.url, state: 'new', note: 'will be read tomorrow morning'}); });
+  const L = {ok: 'Read', failed: 'Failed', check: 'Look at it', waiting: 'Waiting for the AI', look: 'Look yourself', off: 'Off', new: 'New'}, order = ['failed', 'check', 'waiting', 'new', 'ok', 'look', 'off'];
+  const left = (aiWaiting || []).filter(p => !(extra.ai || {})[p.id]).length;
+  if (!$('ai-say').textContent) say(left ? `${left} page${left > 1 ? 's wait' : ' waits'} for the AI. Gemini tries again tomorrow, or this laptop can do it now.` : '');
+  $('ai-run').hidden = !left;
+  $('src-list').innerHTML = list.map(s => mine[s.id] && mine[s.id].on === false ? Object.assign({}, s, {state: 'off'}) : s).sort((a, b) => order.indexOf(a.state) - order.indexOf(b.state)).map(s => `<div class="hrow"><input type="checkbox" data-src="${esc(s.id)}" ${s.state === 'off' ? '' : 'checked'} ${s.state === 'look' ? 'disabled' : ''} aria-label="Read this page"><div class="main">
+    <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a><br><small><span class="dot ${['failed', 'check'].includes(s.state) ? 'bad' : ['waiting', 'new'].includes(s.state) ? 'run' : ''}"></span>${L[s.state] || esc(s.state)}${s.n != null && s.state === 'ok' ? `, ${s.n} open` : ''}${s.note ? ' · ' + esc(s.note) : ''}${s.last_ok && s.state === 'failed' ? ' · last read ' + esc(day(s.last_ok)) : ''}</small></div></div>`).join('') || '<p class="adm-small">The list appears after the first morning run.</p>';
+}
+$('src-list').addEventListener('change', async e => {
+  const id = e.target.dataset && e.target.dataset.src; if (!id) return;
+  const x = Object.assign({}, (extra.sources || {})[id], {on: e.target.checked});
+  try { await updateDoc(addedRef, {['sources.' + id]: x}); extra.sources = Object.assign({}, extra.sources, {[id]: x}); $('src-ok').textContent = 'Saved ✓ It takes effect tomorrow morning.'; }
+  catch (err) { e.target.checked = !e.target.checked; $('src-ok').textContent = 'Could not save: ' + (err.code || err.message); }
+});
+$('src-form').addEventListener('submit', async e => {
+  e.preventDefault(); const name = $('src-name').value.trim(), url = $('src-url').value.trim(), id = 'x' + name.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 30);
+  if (!/^https:\/\/[^\s/]+\.[^\s]+$/.test(url) || id.length < 3) { $('src-ok').textContent = 'Give a name and a full address starting with https://'; return; }
+  const x = {name, url, kind: $('src-kind').value, on: true};
+  try { await updateDoc(addedRef, {['sources.' + id]: x}); extra.sources = Object.assign({}, extra.sources, {[id]: x}); $('src-form').reset(); $('src-ok').textContent = 'Added ✓ The robot reads it tomorrow morning.'; drawSources(); }
+  catch (err) { $('src-ok').textContent = 'Could not add: ' + (err.code || err.message); }
+});
+// ---------- look-ups: pages a person checks ----------
+let lookBase = [], addFor = null, lookRes = {};
+fetch('data/look_results.json', {cache: 'no-cache'}).then(r => r.json()).then(r => { lookRes = r || {}; if (deck === 'looks') draw(); }).catch(() => {});
+fetch('data/lookups.json', {cache: 'no-cache'}).then(r => r.json()).then(l => { lookBase = l || []; if (me && !$('adm-main').hidden) { showTabs(); draw(); } }).catch(e => console.error('lookups', e));
+function today() { return new Date(Date.now() + 330 * 60e3).toISOString().slice(0, 10); }
+function looks() { return Lookups.merge(lookBase, extra.looks).filter(x => x.kind !== 'jobs' || jobsOn()); }
+// a look-up given to nobody, or to someone who has left, is the admin's
+function isMine(x) { return owner ? !volunteers().some(p => p.uid === x.who) : !!me && me.role === 'volunteer' && x.who === me.uid; }
+async function saveLook(id, f) {
+  const before = (extra.looks || {})[id];
+  extra.looks = Object.assign({}, extra.looks, {[id]: Object.assign({}, before, f)}); counts();
+  try { await updateDoc(addedRef, Object.fromEntries(Object.entries(f).map(([k, v]) => [`looks.${id}.${k}`, v]))); return true; }
+  catch (e) { extra.looks = Object.assign({}, extra.looks); if (before) extra.looks[id] = before; else delete extra.looks[id]; msg('Could not save: ' + esc(e.code || e.message), true); draw(); return false; }
+}
+const lookDone = async (x, r) => { const now = looks().find(y => y.id === x.id) || x; const ok = await saveLook(x.id, Lookups.finish(now, r, me.uid, undefined, credit())); if (deck === 'looks') drawLooks(); return ok; };
+const whoName = x => { const p = people.find(y => y.uid === x.who && y.role === 'volunteer'); return p ? p.publicName || p.name : 'You'; };
+const safeUrl = u => /^https?:\/\/[^\s/]+\.[^\s]+$/.test(u || '');
+// "Look up with AI": the request waits in Firebase; the robot (look-now.yml) reads the page and makes review cards
+const canAsk = x => /^https:\/\//.test(x.url || '');
+const askedToday = x => ((lookRes[x.id] || {}).at || '').slice(0, 10) === new Date().toISOString().slice(0, 10) && lookRes[x.id].s === 'ok';      // at most once a day
+const asking = x => x.ask && ((lookRes[x.id] || {}).ask !== x.ask || lookRes[x.id].s === 'later' && (lookRes[x.id].tries < 3 || !!(extra.ai || {})[lookRes[x.id].mark]));
+function aiNote(x) {
+  const r = lookRes[x.id];
+  if (asking(x)) return `<small class="ai-note">Asked the AI at ${esc(new Date(x.ask).toLocaleTimeString('en-IN', {hour: 'numeric', minute: '2-digit', timeZone: 'Asia/Kolkata'}))}. The answer comes later today; open this page again then.</small>`;
+  if (!r || !r.at || x.last && r.at.slice(0, 10) < x.last) return '';
+  const deckName = {calls: 'Funding calls', events: 'Conferences & workshops', jobs: 'Jobs & postdocs'}[x.kind];
+  return `<small class="ai-note"><b>AI looked on ${esc(day(r.at))}:</b> ${r.s === 'ok' ? r.n ? `found ${r.n}, waiting under ${esc(deckName)}: ${esc((r.titles || []).slice(0, 3).join('; '))}` : 'nothing open on the page.' : esc(r.note || '') + ' Please open it yourself.'}</small>`;
+}
+const todays = () => Lookups.suggest(looks().filter(isMine), today(), lookRes, 5);
+const isDue = x => Lookups.due(x, today(), lookRes[x.id]), nextOf = x => Lookups.nextLook(x, lookRes[x.id]);
+// who looked last: a person (you, a volunteer) or the AI, and when the call or event is expected
+function lastLook(x) {
+  const l = (x.log || []).slice(-1)[0], r = lookRes[x.id], rows = [];
+  const p = l && people.find(y => y.uid === l.by), who = l && (l.by === (me && me.uid) ? 'you' : p ? p.publicName || p.name : l.bn || 'a volunteer');
+  if (l) rows.push([l.at, `${esc(who)}, ${esc(day(l.at))} (${l.r === 'added' ? 'added something' : 'nothing new'})`]);
+  if (r && r.at) rows.push([r.at, `the AI, ${esc(day(r.at))} (${r.s === 'ok' ? r.n ? 'found ' + r.n : 'nothing open' : r.s === 'closed' ? "couldn't read it" : 'to be tried again'})`]);
+  rows.sort((a, b) => Date.parse(b[0]) - Date.parse(a[0]));
+  return `<b>Expected:</b> ${esc(Lookups.expected(x) || (/year/.test(x.every) ? 'month not known yet' : 'any time'))} · <b>Last look:</b> ${rows.map(y => y[1]).join('; before that ') || 'nobody yet'}`;
+}
+const askAI = x => saveLook(x.id, {ask: new Date().toISOString()});
+const known = x => x.known ? datesText(x.known).replace(/^ · /, '') : '';
+function lookHtml(x, now, why) {
+  const late = now && x.next && x.next < new Date(Date.parse(today()) - 7 * 864e5).toISOString().slice(0, 10);
+  return `<div class="lk" data-look="${esc(x.id)}"><b>${esc(x.name)}</b>${why ? `<small class="why">Why today: ${esc(why)}</small>` : ''}<small>${esc([x.org !== x.name ? x.org : '', Lookups.EVERY[x.every]].filter(Boolean).join(' · '))}${late ? ` · <span class="late">waiting since ${esc(day(x.next))}</span>` : ''}</small>
+    <small>${lastLook(x)}</small>${x.usual ? `<small>${esc(x.usual)}</small>` : ''}${known(x) ? `<small><b>Dates seen on the page:</b> ${esc(known(x))}</small>` : ''}
+    ${now ? `<div class="row">${safeUrl(x.url) ? `<a class="adm-btn ghost" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">Open the page ↗</a>` : '<input type="url" data-lurl placeholder="Paste the official page, https://…" aria-label="Official page">'}
+      <button type="button" class="adm-btn" data-l="add">Add what I found</button><button type="button" class="adm-btn ghost" data-l="none">Nothing new</button>${canAsk(x) ? `<button type="button" class="adm-btn ghost" data-l="ask" ${asking(x) || askedToday(x) ? 'disabled' : ''}>Look up with AI</button>` : ''}</div>${aiNote(x)}` : ''}</div>`;
+}
+function drawLooks() {
+  const mine = looks().filter(isMine), picks = todays(), now = picks.map(r => r.x), ids = new Set(now.map(x => x.id)), more = mine.filter(x => isDue(x) && !ids.has(x.id)), next = mine.filter(x => !isDue(x) && !ids.has(x.id)).sort((a, b) => nextOf(a).localeCompare(nextOf(b)));
+  $('l-due').innerHTML = picks.map(r => lookHtml(r.x, true, r.why)).join('') || '<p class="adm-small">Today\'s look-ups are done. ✓</p>';
+  $('l-more').hidden = !more.length; $('l-more').querySelector('summary').textContent = `${more.length} more can wait for another day`; $('l-more-list').innerHTML = more.map(x => lookHtml(x, true)).join('');
+  $('l-next').innerHTML = next.slice(0, 8).map(x => `<div class="hrow"><div class="main">${safeUrl(x.url) ? `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.name)}</a>` : esc(x.name)}<br><small>${esc(day(nextOf(x)))} · ${esc(Lookups.EVERY[x.every] || '')}${asking(x) ? ' · the AI is asked' : ''}</small><small>${lastLook(x)}</small></div><button type="button" data-l="now" data-look="${esc(x.id)}">Look now</button></div>`).join('') || '<p class="adm-small">Nothing planned.</p>';
+  const free = now.filter(x => canAsk(x) && !asking(x) && !askedToday(x));
+  $('l-ai').hidden = !free.length && !now.some(asking); $('l-ask-all').hidden = free.length < 2; $('l-ask-all').textContent = `Look up all ${free.length} with AI`; $('l-ask-all').onclick = async () => { for (const x of free) await askAI(x); drawLooks(); };
+  $('l-ai-say').innerHTML = owner && looks().some(asking) ? `The AI looks later today. <a href="${GH}/actions/workflows/look-now.yml" target="_blank" rel="noopener">Start it now on GitHub ↗</a>` : '';
+  $('l-own').hidden = !owner; if (!owner) return;
+  const vols = volunteers(), whoOpts = sel => `<option value="">You</option>` + vols.map(p => `<option value="${esc(p.uid)}" ${p.uid === sel ? 'selected' : ''}>${esc(p.publicName || p.name)}</option>`).join('');
+  const everyOpts = sel => Object.entries(Lookups.EVERY).map(([k, n]) => `<option value="${k}" ${k === sel ? 'selected' : ''}>${n}</option>`).join('');
+  if (!$('l-every').options.length) { $('l-every').innerHTML = everyOpts('quarter'); $('l-month').innerHTML = Lookups.NAMES.map((n, i) => `<option value="${i + 1}">${n}</option>`).join(''); }
+  const keep = $('l-who').value; $('l-who').innerHTML = whoOpts(keep); $('l-who').value = keep || '';
+  const q = $('l-search').value.trim().toLowerCase(), list = looks().filter(x => !q || [x.name, x.org, x.kind, whoName(x), {calls: 'funding', events: 'conference workshop', jobs: 'job postdoc'}[x.kind]].join(' ').toLowerCase().includes(q));
+  $('l-all').innerHTML = [['calls', 'Funding'], ['events', 'Conferences and workshops'], ['jobs', 'Jobs and postdocs']].map(([k, n]) => { const l = list.filter(x => x.kind === k).sort((a, b) => Lookups.ahead(a, today()) - Lookups.ahead(b, today()) || a.name.localeCompare(b.name)); return l.length ? `<details ${q ? 'open' : ''}><summary><b>${n}</b> (${l.length})</summary>${l.map(x => `<div class="lk" data-look="${esc(x.id)}"><b>${esc(x.name)}</b><small>${esc(x.org !== x.name ? x.org || '' : '')}</small><small>${lastLook(x)}</small><div class="row">
+      <label class="adm-small">Who <select data-lf="who">${whoOpts(x.who)}</select></label><label class="adm-small">How often <select data-lf="every">${everyOpts(x.every)}</select></label><label class="adm-small">Next look <input type="date" data-lf="next" value="${esc(nextOf(x))}"></label>${canAsk(x) ? `<button type="button" class="adm-btn ghost" data-l="ask" ${asking(x) || askedToday(x) ? 'disabled' : ''}>${asking(x) ? 'Asked the AI' : 'Look up with AI'}</button>` : ''}
+      <button type="button" class="adm-btn ghost" data-l="remove">Remove</button></div></div>`).join('')}</details>` : ''; }).join('') || '<p class="adm-small">No look-up matches.</p>';
+}
+$('l-search').addEventListener('input', drawLooks);
+$('l-every').addEventListener('change', () => { $('l-month-l').hidden = !Lookups.long({every: $('l-every').value}); });
+$('looks').addEventListener('change', async e => {
+  const f = e.target.dataset && e.target.dataset.lf, id = f && e.target.closest('[data-look]').dataset.look; if (!f) return;
+  if (f === 'next' && !e.target.value) return;
+  if (await saveLook(id, {[f]: e.target.value})) { if (f !== 'next') { $('l-due').innerHTML = ''; } const open = [...$('l-all').querySelectorAll('details')].map(d => d.open); drawLooks(); [...$('l-all').querySelectorAll('details')].forEach((d, i) => { d.open = open[i]; }); }
+});
+$('looks').addEventListener('click', async e => {
+  const b = e.target.closest('[data-l]'); if (!b) return;
+  const x = looks().find(y => y.id === b.closest('[data-look]').dataset.look); if (!x) return;
+  if (b.dataset.l === 'now') { await saveLook(x.id, {next: today()}); return drawLooks(); }
+  if (b.dataset.l === 'remove') { if (confirm(`Remove "${x.name}" from the look-ups?`)) { await saveLook(x.id, {gone: true}); drawLooks(); } return; }
+  const box = b.closest('.lk').querySelector('[data-lurl]');
+  if (box && box.value.trim()) { if (!safeUrl(box.value.trim())) return box.focus(); x.url = box.value.trim(); if (!await saveLook(x.id, {url: x.url})) return; }
+  if (b.dataset.l === 'ask') { b.disabled = true; await askAI(x); return drawLooks(); }
+  if (b.dataset.l === 'none') return lookDone(x, 'none');
+  startAdd(x);
+});
+$('l-form').addEventListener('submit', async e => {
+  e.preventDefault(); const name = $('l-name').value.trim(), url = $('l-url').value.trim(), every = $('l-every').value;
+  if (url && !safeUrl(url)) { $('l-ok').textContent = 'Please give a full address starting with https://'; return; }
+  const id = 'm' + (name + Date.now().toString(36)).toLowerCase().replace(/[^a-z0-9]/g, '').slice(-30), x = {name, org: name, url, kind: $('l-kind').value, every, who: $('l-who').value, next: today()};
+  if (Lookups.long(x)) { const e = +$('l-month').value; x.months = [e]; x.month = x.kind === 'events' ? (e + 5) % 12 + 1 : e; const y = today().slice(0, 4), first = `${y}-${String(x.month).padStart(2, '0')}-01`; x.next = first.slice(0, 7) >= today().slice(0, 7) ? first : `${+y + 1}${first.slice(4)}`; }
+  if ($('l-note').value.trim()) x.usual = $('l-note').value.trim();
+  if (await saveLook(id, x)) { $('l-form').reset(); $('l-month-l').hidden = true; drawLooks(); $('l-ok').textContent = `Added ✓ Next look: ${day(x.next)}.`; }
+});
+// "Add what I found": the usual Add form, with what is already known filled in
+function setAddFor(x) {
+  addFor = x; $('add-for').hidden = !x;
+  $('add-for').innerHTML = x ? `From the look-up <b>${esc(x.name)}</b>. ${x.known ? 'The dates seen on the page are filled in: check them there.' : 'Copy the name and dates from the page.'} <button type="button" class="adm-btn ghost" id="add-stop">Cancel</button>` : '';
+  if (x) $('add-stop').onclick = () => { setAddFor(null); $('add-form').reset(); addKindChanged(); deck = 'looks'; draw(); };
+}
+function startAdd(x) {
+  const k = x.known || {}, now = today(), fresh = k.es && k.es >= now ? k : {}, type = x.type || {calls: 'call', events: 'intconf', jobs: 'job'}[x.kind];
+  $('add-form').reset(); $('a-title').value = ''; fillAddKinds(); $('a-kind').value = type; addKindChanged(); $('a-msg').textContent = '';
+  $('a-title').value = fresh.title || ''; $('a-url').value = safeUrl(x.url) ? x.url : ''; $('a-org').value = x.org || x.name;
+  if (x.place) $('a-place').value = x.place; if (x.open_to) $('a-open').value = x.open_to;
+  [['a-areas', x.areas], ['a-aud', x.audience], ['a-sup', x.supports]].forEach(([box, v]) => $(box).querySelectorAll('input').forEach(b => { b.checked = (v || []).includes(b.value); }));
+  ['es', 'ee', 'ab', 'd'].forEach(f => { const i = $('a-dates').querySelector(`[data-a="${f}"]`); if (i && fresh[f] && fresh[f] >= now) i.value = fresh[f]; });
+  setAddFor(x); deck = 'add'; draw(); if (!$('a-title').value) $('a-title').placeholder = x.name + ' ' + (+now.slice(0, 4) + (now.slice(5) > '09' ? 1 : 0)); window.scrollTo(0, 0);
+}
+$('jobs-on').addEventListener('change', async e => {
+  const v = e.target.value; if (v === 'live' && !confirm('Readers will see the posts your team keeps. Switch it on?')) { e.target.value = extra.jobs || ''; return; }
+  try { await updateDoc(addedRef, {jobs: v}); extra.jobs = v; buildOpps(); showTabs(); fillAddKinds(); counts(); $('jobs-ok').textContent = v ? 'Saved ✓ The robot reads the job pages from tomorrow morning.' : 'Saved ✓'; }
+  catch (err) { e.target.value = extra.jobs || ''; $('jobs-ok').textContent = 'Could not save: ' + (err.code || err.message); }
+});
+// ---------- analytics (owner only) ----------
+let visits = {};
+const line = (name, text) => `<div class="hrow"><div class="main"><b>${name}</b><br><small>${text}</small></div></div>`, plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+async function drawAnalytics() {
+  const days = +$('s-days').value, L = looks(), W = Lookups.asWork(L), t = today();
+  $('s-people').innerHTML = volunteers().map(p => {
+    const s = ReviewStats.person(p.uid, decisions, W, days), a = myStats(p), wait = CARDS.reduce((n, d) => n + pending(deckItems(d)).filter(x => covers(p, x)).length, 0), mine = L.filter(x => x.who === p.uid), late = mine.filter(isDue).length;
+    return line(esc(p.publicName || p.name), `${plural(s.cards, 'card')}, ${s.kept}% kept${s.unsure ? `, ${s.unsure} not sure` : ''} · ${plural(s.looks, 'look-up')} done${s.found ? `, ${s.found} with something new` : ''}${s.late ? `, ${s.late} late` : ''}<br>Now waiting: ${plural(wait, 'card')}, ${late} of ${plural(mine.length, 'look-up')} due<br>${s.last ? 'Last active ' + esc(day(s.last)) : 'Not active yet'} · ${plural(a.active, 'active day')} · streak ${a.streak}`);
+  }).join('') || '<p class="adm-small">No volunteers yet. Their work appears here once you assign them cards under Team.</p>';
+  const r = ReviewStats.reviews(decisions, days);
+  $('s-review').innerHTML = line(plural(r.total, 'card') + ' reviewed', `News: ${r.news.n}, ${r.news.share}% kept · Calls, events and posts: ${r.calls.n}, ${r.calls.share}% kept`);
+  const v = ReviewStats.live(opps.filter(x => !x.job || extra.jobs === 'live'), decisions, t), top = l => l.slice(0, 5).map(([k, n]) => `${esc(k)} ${n}`).join(', ') || 'none';
+  $('s-live').innerHTML = line(`${v.n} reviewed calls, events and posts`, `By domain: ${top(v.areas)}<br>For: ${top(v.who)}${v.nodate ? `<br>${v.nodate} without a date` : ''}`) + (v.week.length ? line('Closing within 7 days', v.week.map(x => `${esc(x.title)} (${esc(day(x.deadline))})`).join('<br>')) : '');
+  if (!EpinavaVisits.on) { $('s-visits').innerHTML = '<p class="adm-small">Not connected yet. The counter is built in, without cookies, and needs a GoatCounter account in Epinava\'s name. Nothing is counted until then.</p>'; return; }
+  if (!visits[days]) {
+    const from = {7: 'week', 30: 'month'}[days] || new Date(Date.now() - 90 * 864e5).toISOString().slice(0, 10), P = [['TOTAL', 'All pages'], ['/', 'Home'], ['/public_health_news.html', 'News'], ['/opportunities.html', 'Funding and events'], ['/public_health_calendar.html', 'Health calendar'], ['/volunteer.html', 'Volunteer']];
+    try { visits[days] = await Promise.all(P.map(async ([p, n]) => [n, await EpinavaVisits.total(p, from)])); } catch (_) { $('s-visits').innerHTML = '<p class="adm-small">The visit counts could not be loaded just now.</p>'; return; }
+  }
+  if (+$('s-days').value === days) $('s-visits').innerHTML = line(`${visits[days][0][1].toLocaleString('en-IN')} visits`, visits[days].slice(1).map(([n, c]) => `${n} ${c.toLocaleString('en-IN')}`).join(' · ')) + `<p class="adm-small"><a href="${esc(EpinavaVisits.link)}" target="_blank" rel="noopener">See all pages ↗</a></p>`;
+}
+$('s-days').addEventListener('change', drawAnalytics);
 function drawStatus() {
+  drawSources();
   if (runsLoaded) return; runsLoaded = true;
   fetch(`https://api.github.com/repos/${REPO}/actions/runs?per_page=50`).then(r => r.json()).then(d => {
     const latest = {}; (d.workflow_runs || []).forEach(r => { if (!latest[r.name]) latest[r.name] = r; });
@@ -912,13 +1538,16 @@ function drawStatus() {
 }
 
 // ---------- swipe ----------
+const swipeOn = () => { try { return localStorage.getItem('epinava-swipe') !== 'off'; } catch (_) { return true; } };
 function wire() {
   const card = $('stack').querySelector('.card'); if (!card) return;
+  card.querySelectorAll('[data-yn]').forEach(b => b.onclick = () => fling(b.dataset.yn));
+  if (!swipeOn()) return;
   let sx = 0, sy = 0, dx = 0, dy = 0, drag = false;
-  const canUp = () => !['unsure', 'reports'].includes(deck);
+  const canUp = () => !['unsure', 'reports', 'same'].includes(deck);
   const stamps = s => { card.querySelector('.keep').style.opacity = Math.max(0, dx / 120); card.querySelector('.hide').style.opacity = Math.max(0, -dx / 120); const u = card.querySelector('.stamp.unsure'); if (u) u.style.opacity = canUp() && Math.abs(dy) > Math.abs(dx) ? Math.max(0, -dy / 120) : 0; };
   card.addEventListener('pointerdown', e => {
-    if (e.target.closest('a,input,label,button')) return;
+    if (e.target.closest('a,input,label,button,select,summary,.areas')) return;
     drag = true; sx = e.clientX; sy = e.clientY; dx = dy = 0; card.classList.add('dragging'); card.setPointerCapture(e.pointerId);
   });
   card.addEventListener('pointermove', e => {
@@ -936,7 +1565,7 @@ function fling(status) {
   const card = $('stack').querySelector('.card'); if (!card) return;
   const item = pool().find(x => x.id === card.dataset.id); if (!item) return;
   // keeping a funding call: ask for the closing date first, if it has none
-  if (status === 'approved' && item.kind === 'opportunity' && !card.dataset.force) {
+  if (status === 'approved' && item.kind === 'opportunity' && !item.roundup && !card.dataset.force) {
     const F = n => card.querySelector(`[data-f="${n}"]`);
     // calls need a closing date (or "open"); workshops and conferences need the event date
     const need = item.event ? [F('es')] : [F('d'), F('r')];
@@ -956,6 +1585,17 @@ function fling(status) {
       return;
     }
   }
+  if (status === 'approved' && item.unconfirmed && !card.dataset.link) {
+    const box = card.querySelector('.nolink'), ln = box.querySelector('[data-f=ln]');
+    if (!/^https:\/\/[^\s/]+\.[^\s]+$/.test(ln.value.trim())) {
+      card.style.transform = ''; card.querySelectorAll('.stamp').forEach(s => s.style.opacity = 0); box.classList.add('ask');
+      if (!box.querySelector('button')) box.insertAdjacentHTML('beforeend', '<button type="button" class="nodate">Keep with the news link</button>');
+      box.querySelector('button').onclick = () => { ln.value = ''; card.dataset.link = '1'; fling('approved'); };
+      ln.onchange = () => { if (/^https:\/\//.test(ln.value.trim())) fling('approved'); };
+      ln.focus(); return;
+    }
+    ln.value = ln.value.trim();
+  }
   const x = status === 'approved' ? 700 : status === 'hidden' ? -700 : 0, y = ['pinned', 'unsure'].includes(status) ? -700 : 40;
   card.style.transform = `translate(${x}px,${y}px) rotate(${x / 25}deg)`; card.style.opacity = 0;
   card.querySelector('.stamp.' + ({approved: 'keep', hidden: 'hide', pinned: 'pin', unsure: 'unsure'}[status])).style.opacity = 1;
@@ -967,7 +1607,7 @@ document.querySelector('.adm-tabs').addEventListener('click', e => { const b = e
 document.addEventListener('keydown', e => {
   if ($('adm-main').hidden || e.target.closest('input,textarea,select') || !allowed.includes(deck)) return;
   if (e.key === 'ArrowRight') fling('approved'); else if (e.key === 'ArrowLeft') fling('hidden');
-  else if (e.key === 'ArrowUp' && !['unsure', 'reports'].includes(deck)) { e.preventDefault(); fling('unsure'); }
+  else if (e.key === 'ArrowUp' && !['unsure', 'reports', 'same'].includes(deck)) { e.preventDefault(); fling('unsure'); }
   else if (e.key.toLowerCase() === 'p' && deck === 'news') fling('pinned'); else if (e.key.toLowerCase() === 'z') undo();
 });
 </script>
@@ -981,6 +1621,8 @@ document.addEventListener('keydown', e => {
   var s = document.createElement('script');
   s.src = (m ? m.content : './') + 'report.js'; s.defer = true;
   document.body.appendChild(s);
+  // anonymous visit counter, off until its account is set (visits.js)
+  if (!window.EpinavaVisits) { var v = document.createElement('script'); v.src = (m ? m.content : './') + 'visits.js'; v.defer = true; document.body.appendChild(v); }
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

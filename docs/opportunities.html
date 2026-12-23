@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Calls for proposals, research grants, fellowships, CSR and NGO grants, workshops, courses and conferences in public health, filtered by area of interest and refreshed every day.">
+<meta name="description" content="Calls for proposals, research grants, fellowships, CSR and NGO grants, workshops, courses and conferences in public health, filtered by who can apply, place and area of interest, and refreshed every day.">
 
 <title>Funding, Calls &amp; Workshops – Epinava</title>
 <style>
@@ -79,7 +79,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <meta property="og:title" content="Funding, Calls &amp; Workshops – Epinava">
-<meta property="og:description" content="Calls for proposals, research grants, fellowships, CSR and NGO grants, workshops, courses and conferences in public health, filtered by area of interest and refreshed every day.">
+<meta property="og:description" content="Calls for proposals, research grants, fellowships, CSR and NGO grants, workshops, courses and conferences in public health, filtered by who can apply, place and area of interest, and refreshed every day.">
 <meta property="og:site_name" content="Epinava">
 </head>
 
@@ -266,7 +266,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Calls for proposals, research grants, fellowships, CSR and NGO grants, workshops, courses and conferences in public health, filtered by area of interest and refreshed every day.
+    Calls for proposals, research grants, fellowships, CSR and NGO grants, workshops, courses and conferences in public health, filtered by who can apply, place and area of interest, and refreshed every day.
   </div>
 </div>
 
@@ -285,21 +285,27 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="funding-calls-workshops" class="level1">
 <h1>Funding, Calls &amp; Workshops</h1>
-<p>Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, courses and conferences for public health, in one place. <strong>Standing programmes</strong> are funders and training providers we have checked by hand; <strong>latest calls</strong> are new announcements gathered automatically every morning (06:00 IST). Calls are removed automatically after their closing date; where a headline does not state the date, the card says so and you can filter by how recently the call was announced. Always confirm eligibility and deadlines on the official page before applying. Epinava is not affiliated with these organisations. See also <a href="./public_health_news.html">Public health news</a> and the <a href="./public_health_calendar.html">Health calendar</a>.</p>
+<p>Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, courses and conferences for public health, in one place. <strong>Standing programmes</strong> are funders and training providers we have checked by hand; <strong>latest calls</strong> are new announcements gathered every morning from funders’ and organisers’ own pages and shown once a person on our team has checked them. Choose where you are applying from to see the calls you can use. Calls are removed automatically after their closing date; where a headline does not state the date, the card says so and you can filter by how recently the call was announced. Always confirm eligibility and deadlines on the official page before applying. Epinava is not affiliated with these organisations. See also <a href="./public_health_news.html">Public health news</a> and the <a href="./public_health_calendar.html">Health calendar</a>.</p>
 <script src="opp-share.js"></script>
+<script src="opp-fields.js"></script>
+<script src="opp-same.js"></script>
 <script src="site-decisions.js"></script>
 <script src="report.js"></script>
 <div class="op-wrap">
   <div class="op-filters" role="search" aria-label="Filters">
     <input id="op-search" type="search" placeholder="Search (e.g. TB, ICMR, fellowship)…" aria-label="Search opportunities">
-    <div class="op-group"><h4 class="anchored">Show</h4><div id="f-source"></div></div>
-    <div class="op-group"><h4 class="anchored">Time limit</h4><div id="f-limit"></div></div>
-    <div class="op-group"><h4 class="anchored">Announced</h4><div id="f-announced"></div></div>
-    <div class="op-group"><h4 class="anchored">Type</h4><div id="f-type"></div></div>
-    <div class="op-group"><h4 class="anchored">Area of interest</h4><div id="f-area"></div></div>
-    <div class="op-group"><h4 class="anchored">Region</h4><div id="f-region"></div></div>
-    <div class="op-group"><h4 class="anchored">For</h4><div id="f-audience"></div></div>
+    <details class="op-group" data-key=""><summary>I am applying from</summary><div id="f-open"></div></details>
+    <details class="op-group" data-key=""><summary>Area of interest</summary><div id="f-area"></div></details>
+    <details class="op-group" data-key=""><summary>Who can apply</summary><div id="f-audience"></div></details>
+    <details class="op-group" data-key=""><summary>What it pays for</summary><div id="f-pays"></div></details>
+    <details class="op-group" id="g-quals" hidden=""><summary>Jobs: degree asked for</summary><div id="f-quals"></div></details>
+    <details class="op-group"><summary>Where it is</summary><div id="f-place"></div></details>
+    <details class="op-group"><summary>Type</summary><div id="f-type"></div></details>
+    <details class="op-group"><summary>Time limit</summary><div id="f-limit"></div></details>
+    <details class="op-group"><summary>Announced</summary><div id="f-announced"></div></details>
+    <details class="op-group"><summary>Show</summary><div id="f-source"></div></details>
     <button id="op-reset" class="op-reset" type="button">Clear all filters</button>
+    <p id="op-saved" class="op-status" hidden="">Your filters are remembered on this device for your next visit.</p>
   </div>
   <section>
     <div class="op-top"><p id="op-status" class="op-status">Loading…</p>
@@ -313,7 +319,11 @@ ul.task-list li input[type="checkbox"] {
 .op-wrap > *{grid-column:auto !important}
 .op-filters{position:sticky;top:80px;background:#f6faf8;border:1px solid #d6e4de;border-radius:14px;padding:1rem 1.1rem}
 #op-search{width:100%;padding:.55rem .9rem;border:1px solid #b7c4bf;border-radius:999px;font:inherit;margin-bottom:.6rem}
-.op-group h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:#5f6f69;margin:.9rem 0 .4rem}
+.op-group{border-top:1px solid #e1ebe6;padding:.45rem 0}
+.op-group summary{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#5f6f69;cursor:pointer;padding:.15rem 0}
+.op-group summary b{background:#0e6b61;color:#fff;border-radius:999px;padding:0 .45rem;margin-left:.3rem}
+.op-group summary b:empty{display:none}
+.op-where{font-size:.84rem;color:#33413d}
 .op-group label{display:flex;gap:.45rem;align-items:flex-start;font-size:.9rem;margin:.18rem 0;cursor:pointer;line-height:1.3}
 .op-group label span.n{margin-left:auto;color:#8a9a94;font-size:.8rem}
 .op-reset{margin-top:1rem;border:1px solid #0e6b61;background:#fff;color:#0e6b61;border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer}
@@ -345,8 +355,11 @@ ul.task-list li input[type="checkbox"] {
     ['source', 'f-source', x => [x.source]],
     ['type', 'f-type', x => [x.type]],
     ['area', 'f-area', x => x.areas || []],
-    ['region', 'f-region', x => [x.region]],
-    ['audience', 'f-audience', x => x.audience || []],
+    ['open', 'f-open', x => OppFields.applicants(x)],
+    ['quals', 'f-quals', x => x.quals || []],
+    ['place', 'f-place', x => [x.place || OppFields.NOT_STATED]],
+    ['audience', 'f-audience', x => OppFields.forWhom(x)],
+    ['pays', 'f-pays', x => OppFields.paysFor(x)],
   ];
   const chosen = {}; FACETS.forEach(f => chosen[f[0]] = new Set());
   let all = [], updated = '';
@@ -358,6 +371,7 @@ ul.task-list li input[type="checkbox"] {
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const daysTo = iso => Math.round((new Date(iso + 'T00:00:00') - today) / 864e5);
   function derive(x) {
+    x.areas = OppFields.areas(x.areas);
     // the next deadline still ahead: abstracts or registration / closing date; else the event itself
     const ahead = [x.abstract_date, x.deadline_date].filter(Boolean).map(daysTo).filter(n => n >= 0);
     x._days = ahead.length ? Math.min(...ahead) : x.event_start && daysTo(x.event_start) >= 0 ? daysTo(x.event_start) : null;
@@ -391,20 +405,26 @@ ul.task-list li input[type="checkbox"] {
 
   function matches(x, skip) {
     const q = $('op-search').value.trim().toLowerCase();
-    if (q && ![x.title, x.org, x.note, (x.areas || []).join(' '), x.type].join(' ').toLowerCase().includes(q)) return false;
+    if (q && ![x.title, x.org, x.note, (x.areas || []).join(' '), x.type, x.place, x.open_to, x.open_countries, OppFields.forWhom(x).join(' '), (x.supports || []).join(' ')].join(' ').toLowerCase().includes(q)) return false;
     return FACETS.every(([k, , get]) => k === skip || !chosen[k].size || get(x).some(v => chosen[k].has(v)));
   }
   function drawFilters() {
+    $('g-quals').hidden = !all.some(x => (x.quals || []).length);
     FACETS.forEach(([k, el, get]) => {
       const counts = {};
       all.filter(x => matches(x, k)).forEach(x => get(x).forEach(v => counts[v] = (counts[v] || 0) + 1));
-      const ORDER = LIMITS.concat(ANNOUNCED);
+      const ORDER = LIMITS.concat(ANNOUNCED, OppFields.APPLICANTS, OppFields.AUDIENCES, [OppFields.GOVT], OppFields.SUPPORTS, OppFields.QUALS);
       const values = [...new Set(all.flatMap(get))].sort((a, b) => {
         const ia = ORDER.indexOf(a), ib = ORDER.indexOf(b);
         if (ia >= 0 || ib >= 0) return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
-        return a === 'All areas' ? 1 : b === 'All areas' ? -1 : a.localeCompare(b);
+        const last = v => v === 'All areas' || v === OppFields.NOT_STATED, first = v => v === 'India';
+        return last(a) - last(b) || first(b) - first(a) || a.localeCompare(b);
       });
-      $(el).innerHTML = values.map(v => `<label><input type="checkbox" data-k="${k}" value="${esc(v)}" ${chosen[k].has(v) ? 'checked' : ''}> ${esc(v)}<span class="n">${counts[v] || 0}</span></label>`).join('');
+      $(el).innerHTML = values.map(v => `<label><input type="checkbox" data-k="${k}" value="${esc(v)}" ${chosen[k].has(v) ? 'checked' : ''}> ${esc(v)}<span class="n">${counts[v] || 0}</span></label>`).join('') +
+        (k === 'open' ? '<p class="op-status">Includes calls open to any country. “Not stated”: check the announcement.</p>' : k === 'audience' ? '<p class="op-status">Tick Not stated too, to see calls that don\'t say who can apply.</p>' : '');
+      const sum = $(el).parentNode.querySelector('summary'); let b = sum.querySelector('b');
+      if (!b) { b = document.createElement('b'); sum.appendChild(b); }
+      b.textContent = chosen[k].size || '';
     });
   }
   function drawList() {
@@ -415,28 +435,48 @@ ul.task-list li input[type="checkbox"] {
     OppShare.wire(rows);
     $('op-list').innerHTML = rows.map((x, i) => `
       <article class="op-card ${x.source === 'Standing programme' ? 'standing' : 'latest'}">
-        <div class="op-tags"><span class="op-tag type">${esc(x.type)}</span><span class="op-tag region">${esc(x.region)}</span>${(x.areas || []).map(a => `<span class="op-tag">${esc(a)}</span>`).join('')}</div>
+        <div class="op-tags"><span class="op-tag type">${esc(x.type)}</span>${x.place ? `<span class="op-tag region">${esc(x.place)}</span>` : ''}${(x.areas || []).map(a => `<span class="op-tag">${esc(a)}</span>`).join('')}</div>
         ${dueBadge(x)}${x.checked ? `<span class="op-checked">✓ Added by ${esc(x.added_by || 'Epinava')}</span>` : ''}
         <a class="t" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>
         <div class="op-org">${esc(x.org)}</div>
+        <div class="op-where">Open to: ${esc(OppFields.openText(x))}</div>
+        ${x.quals && x.quals.length ? `<div class="op-where">Asks for: ${esc(x.quals.join('; '))}</div>` : ''}
+        ${x.amount ? `<div class="op-where">Amount: ${esc(x.amount)}</div>` : ''}
         ${x.note ? `<p class="op-note">${esc(x.note)}</p>` : ''}
-        <div class="op-meta">${x.source === 'Latest call' ? 'Announced ' + esc(fmt(x.date)) : 'Deadline: ' + esc(x.deadline)} · For: ${esc((x.audience || []).join(', '))}</div>
+        <div class="op-meta">${x.source === 'Latest call' ? (x.listed ? 'Listed ' : 'Announced ') + esc(fmt(x.date)) : 'Deadline: ' + esc(x.deadline)} ${OppFields.isJob(x) ? '' : ' · For: ' + esc(OppFields.forText(x))}${x.supports && x.supports.length ? ' · Pays for: ' + esc(x.supports.join('; ')) : ''}</div>
         <div style="display:flex;gap:.8rem;align-items:center">${OppShare.button(x, i)}${EpinavaReport.cardButton(x.title)}</div>
       </article>`).join('') || '<p>No opportunities match these filters.</p>';
   }
   function redraw() { drawFilters(); drawList(); }
-  document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (!k) return; e.target.checked ? chosen[k].add(e.target.value) : chosen[k].delete(e.target.value); redraw(); });
+  // a reader's own choice is kept in this browser only (nothing is sent anywhere)
+  const MINE = 'epinava-my-filters', KEEP = ['open', 'area', 'audience', 'pays', 'place', 'type'];
+  function remember() {
+    const o = {}; KEEP.forEach(k => { if (chosen[k].size) o[k] = [...chosen[k]]; });
+    try { Object.keys(o).length ? localStorage.setItem(MINE, JSON.stringify(o)) : localStorage.removeItem(MINE); $('op-saved').hidden = !Object.keys(o).length; } catch (_) { /* private window: not remembered */ }
+  }
+  function recall() {
+    try {
+      const o = JSON.parse(localStorage.getItem(MINE) || '{}'), known = k => new Set(all.flatMap(FACETS.find(f => f[0] === k)[2]));
+      KEEP.forEach(k => { const have = known(k); (Array.isArray(o[k]) ? o[k] : []).filter(v => have.has(v)).forEach(v => chosen[k].add(v)); });
+      $('op-saved').hidden = !KEEP.some(k => chosen[k].size);
+    } catch (_) { /* nothing saved */ }
+  }
+  document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (!k) return; e.target.checked ? chosen[k].add(e.target.value) : chosen[k].delete(e.target.value); remember(); redraw(); });
   $('op-search').addEventListener('input', redraw);
   $('op-sort').addEventListener('change', drawList);
-  $('op-reset').addEventListener('click', () => { FACETS.forEach(f => chosen[f[0]].clear()); $('op-search').value = ''; redraw(); });
+  $('op-reset').addEventListener('click', () => { FACETS.forEach(f => chosen[f[0]].clear()); $('op-search').value = ''; remember(); redraw(); });
 
   fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).then(async d => {
-    d.latest = await EpinavaDecisions.applyOpportunities(d.latest || []);
+    d.latest = (await EpinavaDecisions.applyOpportunities(d.latest || [])).filter(x => !OppFields.isRoundup(x.title));   // a list of calls is split by the team first
     updated = d.updated;
     // expired calls are removed every morning; this also hides any that closed since then
     all = (d.latest || []).concat(d.standing || []).map(derive).filter(x => !x._gone);
     // links from other pages: opportunities.html?type=Workshop / training / course&area=NCDs
-    [['type', 'type'], ['area', 'area'], ['region', 'region'], ['for', 'audience'], ['limit', 'limit']].forEach(([p, k]) => { if (params.get(p)) chosen[k].add(params.get(p)); });
+    [['type', 'type'], ['area', 'area'], ['from', 'open'], ['place', 'place'], ['for', 'audience'], ['pays', 'pays'], ['limit', 'limit']].forEach(([p, k]) => { if (params.get(p)) (k === 'area' ? OppFields.areas([params.get(p)]) : k === 'audience' && !OppFields.AUDIENCES.includes(params.get(p)) ? OppFields.audiences([params.get(p)]) : [params.get(p)]).forEach(v => chosen[k].add(v)); });
+    if (params.get('region') === 'India') chosen.place.add('India');   // older links
+    if (!location.search) recall();                                         // a shared link shows what it links to
+    // phones: only the two main filters start open, so the list is close to the top
+    document.querySelectorAll('.op-group').forEach(g => g.open = innerWidth > 900 || (g.hasAttribute('data-key') && innerWidth > 600));
     if (params.get('q')) $('op-search').value = params.get('q');
     redraw();
   }).catch(() => { $('op-status').textContent = 'Could not load the list. Please try again later.'; });
@@ -462,6 +502,8 @@ ul.task-list li input[type="checkbox"] {
   var s = document.createElement('script');
   s.src = (m ? m.content : './') + 'report.js'; s.defer = true;
   document.body.appendChild(s);
+  // anonymous visit counter, off until its account is set (visits.js)
+  if (!window.EpinavaVisits) { var v = document.createElement('script'); v.src = (m ? m.content : './') + 'visits.js'; v.defer = true; document.body.appendChild(v); }
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

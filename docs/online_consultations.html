@@ -633,6 +633,8 @@ ul.task-list li input[type="checkbox"] {
   var s = document.createElement('script');
   s.src = (m ? m.content : './') + 'report.js'; s.defer = true;
   document.body.appendChild(s);
+  // anonymous visit counter, off until its account is set (visits.js)
+  if (!window.EpinavaVisits) { var v = document.createElement('script'); v.src = (m ? m.content : './') + 'visits.js'; v.defer = true; document.body.appendChild(v); }
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
