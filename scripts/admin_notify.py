@@ -22,6 +22,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import decisions  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
+JOB_TYPES = ("Job / post", "Postdoctoral fellowship")
 EVENT_RX = re.compile(r"conference|webinar|workshop|training|course", re.I)
 
 
@@ -82,6 +83,26 @@ def mark_notified(token, name):
         {"fields": {"notified": {"booleanValue": True}}})
 
 
+def lookups_due():
+    """Pages that a person should look at today (data/lookups.json with the admin's changes)."""
+    from datetime import datetime, timedelta, timezone
+    today = (datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)).date().isoformat()
+    rows = {x["id"]: x for x in json.loads((ROOT / "data" / "lookups.json").read_text(encoding="utf-8"))}
+    for i, x in (decisions.load_extra("looks") or {}).items():
+        if isinstance(x, dict):
+            rows[i] = {**rows.get(i, {}), **x, "id": i}
+    jobs = decisions.load_extra("jobs") in ("team", "live")
+    try:
+        read = json.loads((ROOT / "data" / "look_results.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        read = {}
+
+    def by_ai(x):              # the AI could read the page after it became due (same rule as lookups.js)
+        r = read.get(x.get("id")) or {}
+        return r.get("s") == "ok" and not (x.get("known") and not x.get("last")) and str(r.get("at", ""))[:10] >= str(x.get("next") or "")
+    return sum(1 for x in rows.values() if x.get("name") and not by_ai(x) and not x.get("gone") and (jobs or x.get("kind") != "jobs") and str(x.get("next") or "") <= today)
+
+
 def pending_counts():
     D = decisions.load()
     news = json.loads((ROOT / "data" / "news.json").read_text(encoding="utf-8")).get("items", [])
@@ -93,8 +114,10 @@ def pending_counts():
     return {
         "Not sure (volunteers asked you to decide)": unsure,
         "News": len(todo("news", news)),
-        "Funding calls": len(todo("opportunity", [x for x in opp if not EVENT_RX.search(x.get("type", ""))])),
+        "Funding calls": len(todo("opportunity", [x for x in opp if not EVENT_RX.search(x.get("type", "")) and x.get("type") not in JOB_TYPES])),
         "Conferences & workshops": len(todo("opportunity", [x for x in opp if EVENT_RX.search(x.get("type", ""))])),
+        "Jobs & postdocs": len(todo("opportunity", [x for x in opp if x.get("type") in JOB_TYPES])),
+        "Pages to look up": lookups_due(),
     }, bool(D)
 
 

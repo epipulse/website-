@@ -59,10 +59,40 @@ def write(payload):
         out.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+POLICY_DAYS = 110        # a little less than the 120 days that review decisions are kept
+
+
+def is_policy(item, d):
+    return "policy" in item.get("category", "").lower() or "Policy" in ((d or {}).get("tg") or [])
+
+
+def keep_policy(items, D):
+    """Policy headlines a person kept stay available for about three and a half months (data/policy.json);
+    the news list itself holds only the last week."""
+    f = OUT_FILES[0].with_name("policy.json")
+    try:
+        old = json.loads(f.read_text(encoding="utf-8")).get("items", [])
+    except (OSError, ValueError):
+        old = []
+    rows = {decisions.key_id("news", x["title"]): x for x in old}
+    for it in items:
+        id_ = decisions.key_id("news", it["title"])
+        if it.get("checked") and is_policy(it, D.get(id_)):
+            rows[id_] = {**{k: it[k] for k in ("title", "link", "source", "date", "category") if it.get(k)}, "checked": True}
+    since = (datetime.now(timezone.utc) - timedelta(days=POLICY_DAYS)).isoformat()
+    # removed on the admin page since: gone here too (if the decisions could not be read, nothing is dropped)
+    keep = [x for i, x in rows.items() if x["date"] >= since and (not D or (D.get(i) or {}).get("s") in ("approved", "pinned"))]
+    keep.sort(key=lambda x: x["date"], reverse=True)
+    for out in OUT_FILES:
+        out.with_name("policy.json").write_text(json.dumps({"items": keep}, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def apply_only():
     """Re-apply admin settings to today's list without fetching the feeds again."""
     payload = json.loads(OUT_FILES[0].read_text(encoding="utf-8"))
-    payload["items"] = apply_decisions(payload.get("items", []), decisions.load())
+    D = decisions.load()
+    payload["items"] = apply_decisions(payload.get("items", []), D)
+    keep_policy(payload["items"], D)
     payload["count"] = len(payload["items"])
     write(payload)
     print(f"Applied admin settings; {payload['count']} items")
@@ -183,7 +213,9 @@ def main():
             taken += 1
 
     items.sort(key=lambda x: x["date"], reverse=True)
-    items = apply_decisions(items, decisions.load())
+    D = decisions.load()
+    items = apply_decisions(items, D)
+    keep_policy(items, D)
     payload = {
         "generated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
         "count": len(items[:MAX_ITEMS]),

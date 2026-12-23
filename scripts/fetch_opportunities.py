@@ -304,7 +304,7 @@ def carry_over(items, before, today):
     return items
 
 
-def main(apply_only=False):
+def main(apply_only=False, more=()):
     standing = json.loads(CURATED.read_text(encoding="utf-8"))
     previous = {}
     if OUT_FILES[0].exists():
@@ -319,6 +319,8 @@ def main(apply_only=False):
     old_news = [dict(x) for x in before if not x.get("direct") and dedupe.oid(x) not in added]
     if apply_only:                # re-apply what was saved on the admin page, without reading any page again
         calls, news = [dict(x) for x in before if x.get("direct")], old_news
+        have = {dedupe.oid(x) for x in calls}
+        calls += [x for x in more if dedupe.oid(x) not in have]           # found by a look-up a moment ago
         known = json.loads(originals.FILE.read_text(encoding="utf-8")) if originals.FILE.exists() else {}
         for x in news:
             refresh_fields(x)
@@ -329,7 +331,12 @@ def main(apply_only=False):
                 x.pop(k, None)
             originals.apply(x, known.get(dedupe.oid(x)) or {})
     else:
-        calls, status, waiting = fetch_sources.run(decisions.load_extra("sources"), decisions.load_extra("ai"))
+        try:                      # pages of look-ups that still wait for the laptop's AI stay on the list
+            looks = [p for p in json.loads(OUT_FILES[0].with_name("ai_waiting.json").read_text(encoding="utf-8")).get("pages", []) if p.get("look")]
+        except (OSError, ValueError):
+            looks = []
+        calls, status, waiting = fetch_sources.run(decisions.load_extra("sources"), decisions.load_extra("ai"), decisions.load_extra("jobs") in ("team", "live"))
+        waiting += looks
         news = collect()
         if not news:
             news = old_news       # keep yesterday's list if every search failed
@@ -348,7 +355,7 @@ def main(apply_only=False):
                       "areas": opp_fields.upgrade_areas(x.get("areas")), "region": x.get("region", "India"),
                       "place": x.get("place", ""), "open_to": x.get("open_to", ""), "open_countries": x.get("open_countries", ""),
                       "audience": opp_fields.upgrade_audience(x.get("audience")), "supports": x.get("supports") or [],
-                      "govt_college": x.get("govt_college", ""), "url": x.get("url", ""), "date": x.get("date", ""), "original": True,
+                      "govt_college": x.get("govt_college", ""), "quals": x.get("quals") or [], "url": x.get("url", ""), "date": x.get("date", ""), "original": True,
                       "note": x.get("summary", ""), "amount": x.get("amount", ""), "listed": bool(x.get("hold")), "deadline": "Not stated",
                       "deadline_date": x.get("d", ""), "source": "Latest call"})
     latest, ask = dedupe.run(typed + calls + news, decisions.load_extra("pairs"), D)

@@ -97,61 +97,6 @@
   "place": "United Kingdom"
  },
  {
-  "id": "dhr",
-  "name": "Department of Health Research (DHR), Government of India",
-  "url": "https://www.dhr.gov.in/",
-  "kind": "calls",
-  "check": "look",
-  "note": "The page is built by a script, so the robot cannot read it. Look here about once a week.",
-  "place": "India",
-  "open_to": "India"
- },
- {
-  "id": "indiaalliance",
-  "name": "DBT/Wellcome Trust India Alliance",
-  "url": "https://www.indiaalliance.org/",
-  "kind": "calls",
-  "check": "look",
-  "note": "Built by a script; competition dates are on the home page.",
-  "place": "India",
-  "open_to": "India"
- },
- {
-  "id": "tdr",
-  "name": "WHO Special Programme for Research and Training in Tropical Diseases (TDR)",
-  "url": "https://tdr.who.int/grants",
-  "kind": "calls",
-  "check": "look",
-  "note": "Calls are on a separate portal that a robot cannot read."
- },
- {
-  "id": "tata",
-  "name": "Tata Trusts",
-  "url": "https://www.tatatrusts.org/join-us/opportunities-for-grantees",
-  "kind": "calls",
-  "check": "look",
-  "note": "Standing invitation, no list of calls.",
-  "place": "India",
-  "open_to": "India"
- },
- {
-  "id": "phfi",
-  "name": "Public Health Foundation of India (PHFI)",
-  "url": "https://phfi.org/",
-  "kind": "events",
-  "check": "look",
-  "note": "No list of courses found.",
-  "place": "India"
- },
- {
-  "id": "grantsgov",
-  "name": "Grants.gov (United States)",
-  "url": "https://www.grants.gov/",
-  "kind": "calls",
-  "check": "look",
-  "note": "Has an official service for robots, but using it means accepting its terms, so it is not switched on."
- },
- {
   "id": "who",
   "name": "World Health Organization",
   "url": "https://www.who.int/news-room/events",
@@ -210,60 +155,141 @@
   "check": "auto"
  },
  {
-  "id": "ipha",
-  "name": "Indian Public Health Association (IPHA)",
-  "url": "https://iphaonline.org/",
-  "kind": "events",
-  "check": "look",
-  "note": "Events are shown as pictures.",
-  "place": "India"
- },
- {
-  "id": "ieaindia",
-  "name": "Indian Epidemiological Association (IEA)",
-  "url": "https://ieaindia.org/",
-  "kind": "events",
-  "check": "look",
-  "note": "The site refused our visit.",
-  "place": "India"
- },
- {
-  "id": "wfpha",
-  "name": "World Federation of Public Health Associations",
-  "url": "https://www.wfpha.org/",
-  "kind": "events",
-  "check": "look",
-  "note": "No list of events."
- },
- {
-  "id": "union",
-  "name": "The Union",
-  "url": "https://theunion.org/",
-  "kind": "events",
-  "check": "look",
-  "note": "No list of events."
- },
- {
-  "id": "hsg",
-  "name": "Health Systems Global",
-  "url": "https://healthsystemsglobal.org/",
-  "kind": "events",
-  "check": "look",
-  "note": "No list of events."
- },
- {
-  "id": "astmh",
-  "name": "American Society of Tropical Medicine and Hygiene",
-  "url": "https://www.astmh.org/",
-  "kind": "events",
-  "check": "look",
-  "note": "Probably built by a script."
- },
- {
   "id": "escmid",
   "name": "ESCMID",
   "url": "https://www.escmid.org/congress-events/",
   "kind": "events",
+  "check": "auto"
+ },
+ {
+  "id": "dhrportal",
+  "name": "Department of Health Research (DHR), schemes portal",
+  "url": "https://schemes.dhr.gov.in/",
+  "kind": "calls",
+  "check": "auto",
+  "place": "India",
+  "open_to": "India"
+ },
+ {
+  "id": "ahpsr",
+  "name": "Alliance for Health Policy and Systems Research (WHO)",
+  "url": "https://ahpsr.who.int/funding-opportunities",
+  "kind": "calls",
+  "check": "auto"
+ },
+ {
+  "id": "icgeb",
+  "name": "International Centre for Genetic Engineering and Biotechnology (ICGEB)",
+  "url": "https://www.icgeb.org/grants/",
+  "kind": "calls",
+  "check": "auto"
+ },
+ {
+  "id": "twas",
+  "name": "The World Academy of Sciences (TWAS)",
+  "url": "https://twas.org/opportunities/research-and-project-grants",
+  "kind": "calls",
+  "check": "auto"
+ },
+ {
+  "id": "ghit",
+  "name": "Global Health Innovative Technology Fund (GHIT)",
+  "url": "https://www.ghitfund.org/applyforfunding/htlp",
+  "kind": "calls",
+  "check": "auto",
+  "place": "Japan"
+ },
+ {
+  "id": "uicc",
+  "name": "Union for International Cancer Control (UICC)",
+  "url": "https://www.uicc.org/what-we-do/member-benefits/learning-and-development/fellowships",
+  "kind": "calls",
+  "check": "auto",
+  "areas": [
+   "NCDs"
+  ]
+ },
+ {
+  "id": "thrasher",
+  "name": "Thrasher Research Fund",
+  "url": "https://www.thrasherresearch.org/early-career-award?lang=eng",
+  "kind": "calls",
+  "check": "auto",
+  "areas": [
+   "Maternal & child health"
+  ],
+  "open_to": "Any country"
+ },
+ {
+  "id": "gdn",
+  "name": "Global Development Network (GDN)",
+  "url": "https://www.gdn.int/calls-and-grants",
+  "kind": "calls",
+  "check": "auto"
+ },
+ {
+  "id": "cfhf",
+  "name": "Conservation, Food and Health Foundation",
+  "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+  "kind": "calls",
+  "check": "auto",
+  "open_to": "Low- and middle-income countries"
+ },
+ {
+  "id": "belmont",
+  "name": "Belmont Forum",
+  "url": "https://belmontforum.org/cras/#craList",
+  "kind": "calls",
+  "check": "auto",
+  "areas": [
+   "Environmental health & climate"
+  ]
+ },
+ {
+  "id": "rstmh",
+  "name": "Royal Society of Tropical Medicine and Hygiene (RSTMH)",
+  "url": "https://www.rstmh.org/grants",
+  "kind": "calls",
+  "check": "auto"
+ },
+ {
+  "id": "akdn",
+  "name": "Aga Khan Foundation scholarships",
+  "url": "https://the.akdn/en/what-we-do/developing-human-capacity/education/international-scholarships",
+  "kind": "calls",
+  "check": "auto"
+ },
+ {
+  "id": "icmrjobs",
+  "name": "ICMR and its institutes: posts",
+  "url": "https://www.icmr.gov.in/employment-opportunities",
+  "kind": "jobs",
+  "check": "auto",
+  "place": "India",
+  "open_to": "India"
+ },
+ {
+  "id": "niejobs",
+  "name": "ICMR-National Institute of Epidemiology (NIE): posts",
+  "url": "https://nie.gov.in/pages/careers",
+  "kind": "jobs",
+  "check": "auto",
+  "place": "India",
+  "open_to": "India"
+ },
+ {
+  "id": "nihjobs",
+  "name": "NIH Office of Intramural Training and Education",
+  "url": "https://www.training.nih.gov/jobs/",
+  "kind": "jobs",
+  "check": "auto",
+  "place": "United States"
+ },
+ {
+  "id": "tephinetjobs",
+  "name": "TEPHINET",
+  "url": "https://www.tephinet.org/get-involved/careers",
+  "kind": "jobs",
   "check": "auto"
  }
 ]

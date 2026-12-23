@@ -9,6 +9,32 @@
   // labels used before December 2026, still present in older cards and links
   const OLD_AREAS = {'Research methods & epidemiology': ['Epidemiology', 'Research methods & biostatistics'],
     'Environmental & occupational health': ['Environmental health & climate', 'Occupational health']};
+  // the robot's rules for headlines (AREA_RULES in scripts/opp_fields.py), used for news domains
+  const AREA_RX = [
+    ['Epidemiology', String.raw`epidemiolog|disease surveillance|outbreak investigation|surveillance workshop|burden of`],
+    ['Research methods & biostatistics', String.raw`biostatist|research method|systematic review|meta-analys|data analys|statistic|implementation research|evidence synthesis|clinical trial`],
+    ['Infectious diseases', String.raw`tubercul|\bTB\b|malaria|dengue|\bHIV|hepatitis|vaccin|immuni[sz]|infectious|outbreak|neglected tropical|\bNTDs?\b|leprosy|cholera|influenza|schistosom|filaria|leishman|\bRSV\b|ebola|nipah|mpox`],
+    ['NCDs', String.raw`cancer|oncolog|diabet|hypertens|cardio|heart|stroke|non-?communicable|\bNCDs?\b|tobacco|obesity|kidney|chronic disease|\bEACR\b`],
+    ['Occupational health', String.raw`occupational|workplace|silicosis|pneumoconios|ergonomic|industrial hygien|miners\b|factory|workers['’] health|worker safety|cotton sector`],
+    ['Travel medicine', String.raw`travel(?:l?er['’]?s?)? (?:medicine|health)|travell?ers?\b|migrant health|port health|points of entry|expedition medicine|yellow fever`],
+    ['Environmental health & climate', String.raw`climate|environment|pollution|air quality|\bheat\b|\bWASH\b|water|sanitation|earth grant`],
+    ['Maternal & child health', String.raw`maternal|child|newborn|neonat|infant|adolescent|reproductive|women['’]s health|girls|anaemi|anemi|pregnan`],
+    ['Nutrition', String.raw`nutrition|malnutrition|stunting|food security|\bdiet|anaemi|anemi`],
+    ['Mental health', String.raw`mental health|depress|suicid|psychiatr|wellbeing|well-being|substance`],
+    ['Health systems & policy', String.raw`health system|policy|primary care|primary health|universal health|financing|governance|workforce|insurance|health services|health economics|\bCHE Research`],
+    ['Digital health & AI', String.raw`digital|\bAI\b|artificial intelligence|machine learning|data science|telemedicine|mHealth|technology|innovation`],
+    ['One Health & AMR', String.raw`one health|antimicrobial|\bAMR\b|zoono|animal health|veterinar`],
+    ['Equity & gender', String.raw`equity|gender|women|girls|disabilit|tribal|marginali|inclusion|human rights`],
+  ].map(([a, r]) => [a, new RegExp(r, 'i')]);
+  const areasOf = text => AREA_RX.filter(([, r]) => r.test(text || '')).map(([a]) => a);
+  const GENERAL = 'General public health';
+  // domains of a headline: the tags a reviewer left on it, otherwise what its words say
+  const newsAreas = x => { const t = (x.tags || []).filter(a => AREAS.includes(a)), w = t.length ? t : areasOf(x.title + ' ' + (x.summary || '')).slice(0, 3); return w.length ? w : [GENERAL]; };
+  const isPolicy = x => (x.tags || []).includes('Policy') || /policy/i.test(x.category || '');
+  // jobs and postdocs: a deck of its own, shown to readers only when the admin switches it on
+  const JOB_TYPES = ['Job / post', 'Postdoctoral fellowship'];
+  const QUALS = ['MD Community Medicine / PSM', 'MPH or public health degree', 'PhD / postdoctoral', 'MBBS or medical degree', 'Other degree'];
+  const isJob = x => JOB_TYPES.includes(x.type);
   const areas = list => [...new Set((list && list.length ? list : ['All areas']).flatMap(a => OLD_AREAS[a] || [a]))];
 
   // country -> part of the world
@@ -96,5 +122,5 @@
     Object.entries(REGION_COUNTRIES).filter(([r]) => r !== 'India').map(([r, cs]) => `<optgroup label="${r}">${cs.map(c => opt(c, sel)).join('')}</optgroup>`).join('');
   const openOptions = sel => opt('', sel || '', NOT_STATED) + OPEN_TO.map(o => opt(o, sel)).join('');
 
-  window.OppFields = {NOT_STATED, AUDIENCES, GOVT, SUPPORTS, audiences, isEvent, forWhom, paysFor, forText, matchesLabels, AREAS, OLD_AREAS, areas, REGION_OF, OTHER_PLACES, OPEN_TO, APPLICANTS, applicants, openText, LANES, lane, regionsNamed, isRoundup, newsLane, placeOptions, openOptions};
+  window.OppFields = {NOT_STATED, areasOf, GENERAL, newsAreas, isPolicy, JOB_TYPES, QUALS, isJob, AUDIENCES, GOVT, SUPPORTS, audiences, isEvent, forWhom, paysFor, forText, matchesLabels, AREAS, OLD_AREAS, areas, REGION_OF, OTHER_PLACES, OPEN_TO, APPLICANTS, applicants, openText, LANES, lane, regionsNamed, isRoundup, newsLane, placeOptions, openOptions};
 })();

@@ -38,8 +38,18 @@ for title, typ, who, pays in [
 if f.govt_college("Seed grants for government medical colleges") != "only" or f.upgrade_audience(["NGOs", "Students & early career"]) != f.AUDIENCES[:2] + ["NGOs & non-profits"]:
     bad.append("government medical college mark or old names")
 js = (Path(__file__).resolve().parent.parent / "opp-fields.js").read_text(encoding="utf-8")
-for label in [a for a, _ in f.AREA_RULES] + list(f.COUNTRIES) + f.OPEN_TO + f.OTHER_PLACES + f.AUDIENCES + f.SUPPORTS + [f.GOVT_COLLEGE] + list(f.OLD_AUDIENCES):
+for label in [a for a, _ in f.AREA_RULES] + list(f.COUNTRIES) + f.OPEN_TO + f.OTHER_PLACES + f.AUDIENCES + f.SUPPORTS + f.QUALS + f.JOB_TYPES + [f.GOVT_COLLEGE] + list(f.OLD_AUDIENCES):
     if not re.search(r"'" + re.escape(label) + r"'", js):
         bad.append(f"missing in opp-fields.js: {label}")
+for a, rx in f.AREA_RULES:
+    if f"String.raw`{rx.pattern}`" not in js:
+        bad.append(f"the domain rule differs in opp-fields.js: {a}")
+for text, quals in [
+    ("MD (Community Medicine) or MPH with two years' experience", f.QUALS[:2]), ("Essential: MD/DNB in Preventive and Social Medicine", f.QUALS[:1]),
+    ("Master's degree in public health or epidemiology", f.QUALS[1:2]), ("Ph.D. in microbiology", f.QUALS[2:3]), ("MBBS from a recognised institution", f.QUALS[3:4]),
+    ("Graduation in any discipline and typing", f.QUALS[4:]), ("Scientist B, 11 posts", []),
+]:
+    if f.quals_of(text) != quals:
+        bad.append((text, f.quals_of(text)))
 print("\n".join(map(str, bad)) or "all good")
 sys.exit(bool(bad))

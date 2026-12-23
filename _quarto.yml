@@ -12,6 +12,9 @@ project:
     - data/ai_waiting.json
     - data/tips.json
     - data/review_rules.txt
+    - data/lookups.json
+    - data/look_results.json
+    - data/policy.json
     - opp-share.js
     - opp-fields.js
     - opp-import.js
@@ -19,6 +22,9 @@ project:
     - laptop-ai.js
     - news-tips.js
     - review-awards.js
+    - lookups.js
+    - review-stats.js
+    - visits.js
     - site-decisions.js
     - report.js
     - firebase-config.json

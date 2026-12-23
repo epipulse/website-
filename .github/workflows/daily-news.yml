@@ -28,7 +28,11 @@ jobs:
 
       # Saved first: nothing that follows can hold back the morning's news.
       - name: Save the news cards
-        run: scripts/commit_data.sh "Update public health news feed" data/news.json docs/data/news.json
+        run: scripts/commit_data.sh "Update public health news feed" data/news.json docs/data/news.json data/policy.json docs/data/policy.json
+
+      - name: Install the PDF reader (job adverts)
+        run: python -m pip install --quiet pypdf
+        continue-on-error: true
 
       # Calls come from the funders' and organisers' own pages; Google News is only a hint.
       # If Gemini cannot be used, the pages wait (data/ai_waiting.json) and nothing is lost.

@@ -35,7 +35,7 @@
             const get = name => fetch(`https://firestore.googleapis.com/v1/projects/${cfg.projectId}/databases/(default)/documents/public/${name}?key=${cfg.apiKey}`)
               .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => val({mapValue: {fields: d.fields || {}}}) || {});
             const [d, a] = await Promise.all([get('decisions'), get('added').catch(() => ({}))]);
-            items = d.items || {}; added = a.items || {}; extra = {pairs: a.pairs || {}, awards: a.awards || {}, badges: a.badges || {}};
+            items = d.items || {}; added = a.items || {}; extra = {pairs: a.pairs || {}, awards: a.awards || {}, badges: a.badges || {}, jobs: a.jobs || ''};
           } else ok = false;
           if (ok) sessionStorage.setItem('epinava-decisions', JSON.stringify({at: Date.now(), items, added, extra}));
         } catch (_) { ok = false; /* offline: only cards already marked as reviewed in the daily file are shown */ }
@@ -71,11 +71,12 @@
     const D = await load();
     const have = new Set(items.map(x => keyId('opportunity', x.title)));
     D.manual('opportunity').filter(x => !have.has(x._id)).forEach(x => items.unshift({title: x.title, org: x.org, type: x.type, areas: x.areas || ['All areas'],
-      region: x.region || 'India', place: x.place || '', open_to: x.open_to || '', open_countries: x.open_countries || '', audience: x.audience || [], supports: x.supports || [], govt_college: x.govt_college || '', url: x.url, date: x.date, note: x.summary || '', amount: x.amount || '', listed: !!x.hold,
+      region: x.region || 'India', place: x.place || '', open_to: x.open_to || '', open_countries: x.open_countries || '', audience: x.audience || [], supports: x.supports || [], govt_college: x.govt_college || '', quals: x.quals || [], url: x.url, date: x.date, note: x.summary || '', amount: x.amount || '', listed: !!x.hold,
       deadline: 'Not stated', deadline_date: '', source: 'Latest call', original: true}));
     if (window.OppSame && D.ok) items = OppSame.apply(items, D.extra.pairs, keyId, id => kept(D.items[id]));
     return items.filter(x => {
       const d = D.get('opportunity', x.title);
+      if (/^(Job \/ post|Postdoctoral fellowship)$/.test(x.type || '') && D.extra.jobs !== 'live') return false;      // not released yet
       if (!D.ok) return !!x.checked;
       if (!kept(d)) return false;
       // changed on the funder's page after it was kept: readers see what was reviewed until someone looks again
@@ -89,6 +90,7 @@
       if (d.ar && d.ar.length) x.areas = d.ar;
       if (d.au) x.audience = d.au;
       if (d.su) x.supports = d.su;
+      if (d.qu) x.quals = d.qu;
       if (d.gm != null) x.govt_college = d.gm ? 'only' : '';
       if (d.r) { x.rolling = true; x.deadline_date = ''; x.deadline = 'Open (no fixed closing date)'; }
       else if (d.d) x.deadline_date = d.d;

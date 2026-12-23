@@ -10,12 +10,18 @@
    ],
    "region": "India",
    "audience": [
-    "Researchers"
+    "Medical college faculty",
+    "Researchers & scientists"
    ],
    "url": "https://epms.icmr.org.in/",
    "deadline": "Calls through the year",
    "note": "Ad-hoc projects and centrally planned task-force studies; apply through the ICMR e-PMS portal.",
    "source": "Standing programme",
+   "place": "India",
+   "open_to": "India",
+   "supports": [
+    "Research project"
+   ],
    "deadline_date": ""
   },
   {
@@ -27,13 +33,20 @@
    ],
    "region": "India",
    "audience": [
-    "Researchers",
-    "Students & early career"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Researchers & scientists"
    ],
    "url": "https://www.icmr.gov.in/",
    "deadline": "Check announcements",
    "note": "Fellowships, short-term studentships and capacity-building calls are announced on the ICMR website.",
    "source": "Standing programme",
+   "place": "India",
+   "open_to": "India",
+   "supports": [
+    "Fellowship or degree",
+    "Workshop & training"
+   ],
    "deadline_date": ""
   },
   {
@@ -42,17 +55,25 @@
    "type": "Funding / call for proposals",
    "areas": [
     "Health systems & policy",
-    "Research methods & epidemiology"
+    "Research methods & biostatistics"
    ],
    "region": "India",
    "audience": [
-    "Researchers",
-    "Health workers"
+    "Medical college faculty",
+    "Researchers & scientists",
+    "Health workers & clinicians",
+    "Government & institutions"
    ],
    "url": "https://dhr.gov.in/",
    "deadline": "Scheme-wise",
    "note": "Human resource development fellowships, grant-in-aid for health research and inter-sectoral convergence schemes.",
    "source": "Standing programme",
+   "place": "India",
+   "open_to": "India",
+   "supports": [
+    "Research project",
+    "Fellowship or degree"
+   ],
    "deadline_date": ""
   },
   {
@@ -64,13 +85,19 @@
    ],
    "region": "India",
    "audience": [
-    "Researchers",
-    "Students & early career"
+    "PhD & early career",
+    "Researchers & scientists"
    ],
    "url": "https://www.anrfonline.in/",
    "deadline": "Calls through the year",
    "note": "India's national research funder (successor to SERB): core research grants, early-career and fellowship schemes.",
    "source": "Standing programme",
+   "place": "India",
+   "open_to": "India",
+   "supports": [
+    "Research project",
+    "Fellowship or degree"
+   ],
    "deadline_date": ""
   },
   {
@@ -82,14 +109,19 @@
    ],
    "region": "India",
    "audience": [
-    "Researchers",
-    "Students & early career",
-    "Health workers"
+    "PhD & early career",
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://www.indiaalliance.org/fellowships",
    "deadline": "Annual rounds",
    "note": "Early-career, intermediate and senior fellowships, including clinical and public health research.",
    "source": "Standing programme",
+   "place": "India",
+   "open_to": "India",
+   "supports": [
+    "Fellowship or degree"
+   ],
    "deadline_date": ""
   },
   {
@@ -103,13 +135,18 @@
    ],
    "region": "India",
    "audience": [
-    "Researchers",
-    "NGOs"
+    "NGOs & non-profits",
+    "Start-ups & innovators"
    ],
    "url": "https://birac.nic.in/",
    "deadline": "Calls through the year",
    "note": "For health technology and innovation, including start-ups and not-for-profit innovators.",
    "source": "Standing programme",
+   "place": "India",
+   "open_to": "India",
+   "supports": [
+    "Innovation & product"
+   ],
    "deadline_date": ""
   },
   {
@@ -121,12 +158,17 @@
    ],
    "region": "Global",
    "audience": [
-    "Researchers"
+    "Researchers & scientists"
    ],
    "url": "https://wellcome.org/research-funding",
    "deadline": "Scheme-wise",
    "note": "Discovery research, Climate & Health, Infectious Disease and Mental Health programmes; open to researchers in India.",
    "source": "Standing programme",
+   "place": "United Kingdom",
+   "open_to": "",
+   "supports": [
+    "Research project"
+   ],
    "deadline_date": ""
   },
   {
@@ -136,17 +178,25 @@
    "areas": [
     "Infectious diseases",
     "Health systems & policy",
-    "Research methods & epidemiology"
+    "Epidemiology",
+    "Research methods & biostatistics"
    ],
    "region": "Global",
    "audience": [
-    "Researchers",
-    "Students & early career"
+    "PhD & early career",
+    "Researchers & scientists"
    ],
    "url": "https://tdr.who.int/grants",
    "deadline": "Call-wise",
    "note": "Implementation research, research training grants and small grants for low- and middle-income countries.",
    "source": "Standing programme",
+   "place": "",
+   "open_to": "Low- and middle-income countries",
+   "supports": [
+    "Research project",
+    "Implementation & programmes",
+    "Workshop & training"
+   ],
    "deadline_date": ""
   },
   {
@@ -154,19 +204,26 @@
    "org": "Fogarty International Center, US NIH",
    "type": "Funding / call for proposals",
    "areas": [
-    "Research methods & epidemiology",
+    "Epidemiology",
+    "Research methods & biostatistics",
     "Infectious diseases",
     "NCDs",
     "Mental health"
    ],
    "region": "Global",
    "audience": [
-    "Researchers"
+    "Researchers & scientists",
+    "Government & institutions"
    ],
    "url": "https://www.fic.nih.gov/Funding/Pages/default.aspx",
    "deadline": "Annual cycles",
    "note": "Research training and capacity programmes; many need a US partner institution.",
    "source": "Standing programme",
+   "place": "United States",
+   "open_to": "",
+   "supports": [
+    "Workshop & training"
+   ],
    "deadline_date": ""
   },
   {
@@ -178,13 +235,20 @@
    ],
    "region": "Global",
    "audience": [
-    "Researchers",
-    "NGOs"
+    "Researchers & scientists",
+    "NGOs & non-profits",
+    "Start-ups & innovators"
    ],
    "url": "https://gcgh.grandchallenges.org/",
    "deadline": "Call-wise",
    "note": "Seed grants for innovative global health and development ideas; short online applications.",
    "source": "Standing programme",
+   "place": "",
+   "open_to": "",
+   "supports": [
+    "Research project",
+    "Innovation & product"
+   ],
    "deadline_date": ""
   },
   {
@@ -198,13 +262,18 @@
    ],
    "region": "Global",
    "audience": [
-    "Researchers",
-    "NGOs"
+    "Researchers & scientists",
+    "NGOs & non-profits"
    ],
    "url": "https://idrc-crdi.ca/en/funding",
    "deadline": "Call-wise",
    "note": "Research for development in the Global South, including health systems, climate and gender.",
    "source": "Standing programme",
+   "place": "Canada",
+   "open_to": "",
+   "supports": [
+    "Research project"
+   ],
    "deadline_date": ""
   },
   {
@@ -217,13 +286,19 @@
    ],
    "region": "India",
    "audience": [
-    "NGOs",
-    "Researchers"
+    "Researchers & scientists",
+    "NGOs & non-profits",
+    "Start-ups & innovators"
    ],
    "url": "https://www.indiahealthfund.org/",
    "deadline": "Call-wise",
    "note": "Supports innovations against infectious diseases such as TB and malaria.",
    "source": "Standing programme",
+   "place": "India",
+   "open_to": "",
+   "supports": [
+    "Innovation & product"
+   ],
    "deadline_date": ""
   },
   {
@@ -238,12 +313,17 @@
    ],
    "region": "India",
    "audience": [
-    "NGOs"
+    "NGOs & non-profits"
    ],
    "url": "https://www.tatatrusts.org/",
    "deadline": "Programme-wise",
    "note": "Health, nutrition, water and sanitation, and livelihoods programmes with NGO partners.",
    "source": "Standing programme",
+   "place": "India",
+   "open_to": "",
+   "supports": [
+    "Implementation & programmes"
+   ],
    "deadline_date": ""
   },
   {
@@ -258,12 +338,15 @@
    ],
    "region": "India",
    "audience": [
-    "NGOs"
+    "NGOs & non-profits"
    ],
    "url": "https://azimpremjifoundation.org/",
    "deadline": "Programme-wise",
    "note": "Philanthropic grants to NGOs, including health and nutrition.",
    "source": "Standing programme",
+   "place": "India",
+   "open_to": "India",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -275,12 +358,15 @@
    ],
    "region": "India",
    "audience": [
-    "NGOs"
+    "NGOs & non-profits"
    ],
    "url": "https://www.csrbox.org/",
    "deadline": "Ongoing",
    "note": "Platform listing CSR calls and connecting NGOs with companies.",
    "source": "Standing programme",
+   "place": "India",
+   "open_to": "India",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -292,12 +378,15 @@
    ],
    "region": "India",
    "audience": [
-    "NGOs"
+    "NGOs & non-profits"
    ],
    "url": "https://ngodarpan.gov.in/",
    "deadline": "Any time",
    "note": "Free unique ID for registered NGOs; required by many ministries before funding.",
    "source": "Standing programme",
+   "place": "India",
+   "open_to": "India",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -309,12 +398,15 @@
    ],
    "region": "Global",
    "audience": [
-    "NGOs"
+    "NGOs & non-profits"
    ],
    "url": "https://www.google.com/nonprofits/",
    "deadline": "Any time",
    "note": "Free Google Workspace, Ad Grants (up to US$10,000 a month in search ads) and YouTube features for registered NGOs.",
    "source": "Standing programme",
+   "place": "Online",
+   "open_to": "",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -323,19 +415,24 @@
    "type": "Workshop / training / course",
    "areas": [
     "Infectious diseases",
-    "Research methods & epidemiology",
+    "Epidemiology",
+    "Research methods & biostatistics",
     "One Health & AMR",
     "Health systems & policy"
    ],
    "region": "Global",
    "audience": [
-    "Health workers",
-    "Students & early career"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Health workers & clinicians"
    ],
    "url": "https://openwho.org/",
    "deadline": "Self-paced",
    "note": "Free WHO courses on outbreaks, emergencies and public health topics, with certificates.",
    "source": "Standing programme",
+   "place": "Online",
+   "open_to": "Any country",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -343,17 +440,21 @@
    "org": "Cochrane Training",
    "type": "Workshop / training / course",
    "areas": [
-    "Research methods & epidemiology"
+    "Research methods & biostatistics"
    ],
    "region": "Global",
    "audience": [
-    "Researchers",
-    "Students & early career"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Researchers & scientists"
    ],
    "url": "https://training.cochrane.org/",
    "deadline": "Self-paced and live",
    "note": "Interactive learning, webinars and workshops on systematic reviews and meta-analysis.",
    "source": "Standing programme",
+   "place": "Online",
+   "open_to": "Any country",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -361,18 +462,22 @@
    "org": "NPTEL / SWAYAM",
    "type": "Workshop / training / course",
    "areas": [
-    "Research methods & epidemiology"
+    "Research methods & biostatistics"
    ],
    "region": "India",
    "audience": [
-    "Students & early career",
-    "Health workers",
-    "Researchers"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://nptel.ac.in/",
    "deadline": "Semester-wise",
    "note": "Free courses with optional certification exams; includes health research courses by ICMR institutes.",
    "source": "Standing programme",
+   "place": "Online",
+   "open_to": "Any country",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -380,19 +485,24 @@
    "org": "ICMR-National Institute of Epidemiology (NIE), Chennai",
    "type": "Workshop / training / course",
    "areas": [
-    "Research methods & epidemiology",
+    "Epidemiology",
+    "Research methods & biostatistics",
     "Infectious diseases"
    ],
    "region": "India",
    "audience": [
-    "Researchers",
-    "Health workers",
-    "Students & early career"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://www.nie.gov.in/",
    "deadline": "Announced through the year",
    "note": "Epidemiology and biostatistics training, field epidemiology and research methods courses.",
    "source": "Standing programme",
+   "place": "India",
+   "open_to": "",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -401,19 +511,24 @@
    "type": "Workshop / training / course",
    "areas": [
     "Health systems & policy",
-    "Research methods & epidemiology",
+    "Epidemiology",
+    "Research methods & biostatistics",
     "NCDs",
     "Maternal & child health"
    ],
    "region": "India",
    "audience": [
-    "Health workers",
-    "Students & early career"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Health workers & clinicians"
    ],
    "url": "https://phfi.org/",
    "deadline": "Announced through the year",
    "note": "Postgraduate, short and online courses through PHFI and the Indian Institutes of Public Health.",
    "source": "Standing programme",
+   "place": "India",
+   "open_to": "",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -421,18 +536,21 @@
    "org": "The Global Health Network",
    "type": "Workshop / training / course",
    "areas": [
-    "Research methods & epidemiology",
+    "Research methods & biostatistics",
     "Infectious diseases"
    ],
    "region": "Global",
    "audience": [
-    "Researchers",
-    "Health workers"
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://tghn.org/",
    "deadline": "Self-paced",
    "note": "Free e-learning on research methods, ethics and trial conduct, with certificates.",
    "source": "Standing programme",
+   "place": "Online",
+   "open_to": "Any country",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -440,18 +558,21 @@
    "org": "TEPHINET",
    "type": "Workshop / training / course",
    "areas": [
-    "Research methods & epidemiology",
+    "Epidemiology",
     "Infectious diseases",
     "One Health & AMR"
    ],
    "region": "Global",
    "audience": [
-    "Health workers"
+    "Health workers & clinicians"
    ],
    "url": "https://www.tephinet.org/",
    "deadline": "Ongoing",
    "note": "Network of field epidemiology training programmes; conferences and resources.",
    "source": "Standing programme",
+   "place": "",
+   "open_to": "",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -463,14 +584,18 @@
    ],
    "region": "Global",
    "audience": [
-    "Researchers",
-    "Health workers",
-    "Students & early career"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://www.who.int/news-room/events",
    "deadline": "Ongoing",
    "note": "Calendar of WHO meetings, launches and webinars.",
    "source": "Standing programme",
+   "place": "",
+   "open_to": "",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -482,14 +607,18 @@
    ],
    "region": "India",
    "audience": [
-    "Researchers",
-    "Health workers",
-    "Students & early career"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://iphaonline.org/",
    "deadline": "Annual; abstracts usually due 2–3 months before",
    "note": "Annual national public health conference with state chapter meetings; abstract and award paper sessions.",
    "source": "Standing programme",
+   "place": "India",
+   "open_to": "",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -501,14 +630,19 @@
    ],
    "region": "India",
    "audience": [
-    "Researchers",
-    "Students & early career",
-    "Health workers"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Medical college faculty",
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://iapsm.org/",
    "deadline": "Annual (usually Feb–Mar); abstracts due a few months earlier",
    "note": "The main national meeting for community medicine faculty and residents; also state and zonal IAPSM conferences, and young-researcher award sessions.",
    "source": "Standing programme",
+   "place": "India",
+   "open_to": "",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -516,18 +650,23 @@
    "org": "Indian Epidemiological Association (IEA)",
    "type": "National conference (India)",
    "areas": [
-    "Research methods & epidemiology"
+    "Epidemiology",
+    "Research methods & biostatistics"
    ],
    "region": "India",
    "audience": [
-    "Researchers",
-    "Students & early career",
-    "Health workers"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://ieaindia.org/",
    "deadline": "Annual; check the site for dates",
    "note": "Epidemiology conference with pre-conference workshops on study design and analysis.",
    "source": "Standing programme",
+   "place": "India",
+   "open_to": "",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -535,18 +674,24 @@
    "org": "International Epidemiological Association",
    "type": "International conference",
    "areas": [
-    "Research methods & epidemiology"
+    "Epidemiology"
    ],
    "region": "Global",
    "audience": [
-    "Researchers",
-    "Students & early career",
-    "Health workers"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://ieaweb.org/",
    "deadline": "Every 3 years, with regional (South-East Asia) meetings in between",
    "note": "Global epidemiology congress; early-career bursaries are often offered.",
    "source": "Standing programme",
+   "place": "",
+   "open_to": "",
+   "supports": [
+    "Travel & conference"
+   ],
    "deadline_date": ""
   },
   {
@@ -559,14 +704,18 @@
    ],
    "region": "Global",
    "audience": [
-    "Researchers",
-    "Students & early career",
-    "Health workers"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://www.wfpha.org/",
    "deadline": "Usually every 2 years; abstracts about 6 months before",
    "note": "Global meeting of national public health associations (IPHA is a member).",
    "source": "Standing programme",
+   "place": "",
+   "open_to": "",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -579,14 +728,20 @@
    ],
    "region": "Global",
    "audience": [
-    "Researchers",
-    "Students & early career",
-    "Health workers"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://theunion.org/",
    "deadline": "Annual (usually Nov); abstracts due around May",
    "note": "Largest TB and lung health conference; scholarships for low- and middle-income country participants.",
    "source": "Standing programme",
+   "place": "",
+   "open_to": "",
+   "supports": [
+    "Travel & conference"
+   ],
    "deadline_date": ""
   },
   {
@@ -598,14 +753,20 @@
    ],
    "region": "Global",
    "audience": [
-    "Researchers",
-    "Students & early career",
-    "Health workers"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://healthsystemsglobal.org/",
    "deadline": "Every 2 years; abstracts a year before",
    "note": "Key meeting for health policy and systems research; early-career and LMIC support.",
    "source": "Standing programme",
+   "place": "",
+   "open_to": "",
+   "supports": [
+    "Travel & conference"
+   ],
    "deadline_date": ""
   },
   {
@@ -617,14 +778,18 @@
    ],
    "region": "Global",
    "audience": [
-    "Researchers",
-    "Students & early career",
-    "Health workers"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://www.apha.org/events-and-meetings/annual",
    "deadline": "Annual (Oct–Nov); abstracts due about February",
    "note": "Large public health meeting; online participation options.",
    "source": "Standing programme",
+   "place": "United States",
+   "open_to": "",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -637,14 +802,18 @@
    ],
    "region": "Global",
    "audience": [
-    "Researchers",
-    "Students & early career",
-    "Health workers"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://ephconference.eu/",
    "deadline": "Annual (Nov); abstracts due about May",
    "note": "Strong on policy, environmental health and health services research.",
    "source": "Standing programme",
+   "place": "",
+   "open_to": "",
+   "supports": [],
    "deadline_date": ""
   },
   {
@@ -653,18 +822,25 @@
    "type": "International conference",
    "areas": [
     "Infectious diseases",
+    "Travel medicine",
     "One Health & AMR"
    ],
    "region": "Global",
    "audience": [
-    "Researchers",
-    "Students & early career",
-    "Health workers"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://www.astmh.org/",
    "deadline": "Annual (Oct–Nov); abstracts due about April",
    "note": "Tropical medicine, malaria, NTDs and global health; travel awards for young researchers.",
    "source": "Standing programme",
+   "place": "",
+   "open_to": "",
+   "supports": [
+    "Travel & conference"
+   ],
    "deadline_date": ""
   },
   {
@@ -677,14 +853,20 @@
    ],
    "region": "Global",
    "audience": [
-    "Researchers",
-    "Students & early career",
-    "Health workers"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://www.escmid.org/",
    "deadline": "Annual (Apr); abstracts due about November",
    "note": "Infectious diseases and antimicrobial resistance; grants for young scientists.",
    "source": "Standing programme",
+   "place": "",
+   "open_to": "",
+   "supports": [
+    "Travel & conference"
+   ],
    "deadline_date": ""
   },
   {
@@ -696,14 +878,20 @@
    ],
    "region": "Global",
    "audience": [
-    "Researchers",
-    "Students & early career",
-    "Health workers"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://www.iasociety.org/",
    "deadline": "Annual (July); abstracts due about January",
    "note": "HIV science and response; scholarships for participants from low- and middle-income countries.",
    "source": "Standing programme",
+   "place": "",
+   "open_to": "",
+   "supports": [
+    "Travel & conference"
+   ],
    "deadline_date": ""
   },
   {
@@ -716,94 +904,124 @@
    ],
    "region": "Global",
    "audience": [
-    "Researchers",
-    "Students & early career",
-    "Health workers"
+    "Students (UG, PG)",
+    "PhD & early career",
+    "Researchers & scientists",
+    "Health workers & clinicians"
    ],
    "url": "https://www.cugh.org/",
    "deadline": "Annual (Mar–Apr); abstracts due about October",
    "note": "Global health education and research; student poster competitions.",
    "source": "Standing programme",
+   "place": "",
+   "open_to": "",
+   "supports": [],
    "deadline_date": ""
   }
  ],
  "latest": [
   {
    "title": "Applications Open for LRI Flagship Grant for Leprosy Research",
-   "org": "fundsforNGOs",
+   "org": "Leprosy Research Initiative (LRI)",
    "type": "Funding / call for proposals",
    "areas": [
     "Infectious diseases"
    ],
    "region": "Global",
    "audience": [
-    "Researchers"
+    "Researchers & scientists"
    ],
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5",
+   "url": "https://leprosyresearch.org/lri-flagship-grant",
    "date": "2026-12-21T15:23:05+00:00",
    "deadline": "Closes 15 Jan 2027",
    "source": "Latest call",
    "deadline_date": "2027-01-15",
-   "checked": true,
-   "added_by": "epinava"
+   "place": "",
+   "open_to": "",
+   "supports": [
+    "Research project"
+   ],
+   "govt_college": "",
+   "news_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNEtCQy1HWkw3NFlLQnNzMmp4UmlYM1I0ZTBhWnowcW5iN1gtWFBJWmFrOFdoRTZBSi1VdXk5VkcwVXM0ZjFfcnRlZzFFclQ0R3BJb2lXS1ljYkhRbE9QZkE3WFZJaUxwTk55cG9BUk5ENHlCQ25DM251ZW1zbG5nMUtfR051XzlWZjRhNzltVHRXVDd1bmlpSm5idkFXTkZabXlDLWRkUdIBrAFBVV95cUxOVl9yQVFxRWx5a3pCanhhT0lreks1bVZhVGMzWXRIVk1zc0RUM2ItVFo0WXF2V0FydEVObVZBNnBIUVVQNW5wdFVxNHdObngza2tmWno1dGlXUVluYlMtRURaQXNlSlE2OVNDNi1hNGUtemV1eG1aTmc2QU9PcXBqTnN5WjVFR21jUEtIejNmZGxBMHA1NHF2NlpMVmtIRTlsYlBmZFY5TEVuZnhJ?oc=5",
+   "original": true,
+   "hold": true
   },
   {
    "title": "Apply for Research Grant – Clinical and Economic Burden of Laboratory-Confirmed RSV-ARI in India",
    "org": "fundsforNGOs",
    "type": "Funding / call for proposals",
    "areas": [
-    "All areas"
+    "Epidemiology",
+    "Infectious diseases"
    ],
    "region": "India",
    "audience": [
-    "Researchers"
+    "Researchers & scientists"
    ],
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZnRqZ3RVMHNjV2oteS13ejdVUFBraTd4bUJaU29LUUtrdUUxcGxlaDNhdjUtTmlmbEdMV1EyS0hEQXJzNF9hN1p6Q25CUU94NG1oWjJHOFRqMGNEcDJVLW0tUF9YeTZwMVBiYkkyazRqSDdOZE1fbHY3OVlnMXN0NE5UWkJLU3RXLU4waXg0b2lKM2xpYVpXOXFXRGsxN1psMGdNbXlTaC1xX1o4T2xXT2pvNFNidWd3ZG1zVHh3V0pzV3hFcXFsRWxETGY5a2JuTnNR0gHYAUFVX3lxTE5kMHl2dVNuUjlaZWR4V3NoVFRFOXdYRG9mQzBfX1N1SlgzZ2t6WGVpQTRpcEFRSk5qRGFrZWJUMUNVN0pwYUd1YVFfTFU1SS0xcUVJQm1uS3IzM193dzhmRkZadnFld0hNSU5NeEJNM2xvX1E5bjJ2Y2F1YnhuZVQ1MlNhZW1CaE5sWHVrLUliQXlvWVMtWmVYdEFWZUVxMGVKMTVvcUxVSUtrb295U3kyclVNRnJNeEZDN2h6RkIxeFZpY01DUjhVVmJzSm96YU5ETEFORXZaSw?oc=5",
    "date": "2026-12-21T12:22:04+00:00",
-   "deadline": "Closes 31 Jan 2027",
+   "deadline": "Not stated in the headline",
    "source": "Latest call",
-   "deadline_date": "2027-01-31",
-   "checked": true,
-   "added_by": "epinava"
+   "deadline_date": "",
+   "place": "India",
+   "open_to": "",
+   "supports": [
+    "Research project"
+   ],
+   "govt_college": "",
+   "unconfirmed": true,
+   "why": "The article's only official link is a PDF on Pfizer's own file server (cdn.pfizer.com/pfizercom/2026-12/GMG_2027VACINBurdenofRSVDiseaseinIndiaRES.pdf); not opened because it is a file download, so not",
+   "hold": true
   },
   {
    "title": "2027 World Malaria Day Symposium",
-   "org": "Johns Hopkins Bloomberg School of Public Health",
+   "org": "Johns Hopkins Malaria Research Institute",
    "type": "International conference",
    "areas": [
     "Infectious diseases"
    ],
    "region": "Global",
-   "audience": [
-    "Researchers"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeEJCa0xiaEUxS3lqc2pWbTNDSzBEZy1RbUItZEE5RGtSNEU3Y3EwaUJkUW5rZGZyNlhQWEx2dWw2Yl9Hc0tTZ1BWUGxQeXY2RkE3TDhwSWNQR0pyemFwVVVvQUFySnV6QTJ2cGw0STVMdUZnTndpOVZqMVlubmExQzZIcXFXNFQ0ejJTMTFBbjVGdw?oc=5",
+   "audience": [],
+   "url": "https://publichealth.jhu.edu/malaria-research-institute/2027-world-malaria-day-symposium",
    "date": "2026-12-17T12:21:15+00:00",
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
-   "checked": true,
-   "added_by": "epinava",
-   "event_start": "2027-04-23"
+   "place": "United States",
+   "open_to": "",
+   "supports": [],
+   "govt_college": "",
+   "news_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeEJCa0xiaEUxS3lqc2pWbTNDSzBEZy1RbUItZEE5RGtSNEU3Y3EwaUJkUW5rZGZyNlhQWEx2dWw2Yl9Hc0tTZ1BWUGxQeXY2RkE3TDhwSWNQR0pyemFwVVVvQUFySnV6QTJ2cGw0STVMdUZnTndpOVZqMVlubmExQzZIcXFXNFQ0ejJTMTFBbjVGdw?oc=5",
+   "original": true,
+   "event_start": "2027-04-23",
+   "event_end": "2027-04-23",
+   "hold": true
   },
   {
    "title": "CHE Research Fellowships: Call for applications",
-   "org": "University of York",
+   "org": "Centre for Health Economics, University of York",
    "type": "Fellowship / scholarship",
    "areas": [
-    "All areas"
+    "Health systems & policy"
    ],
    "region": "Global",
    "audience": [
-    "Researchers"
+    "Researchers & scientists"
    ],
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pVXBrdlR3M0FCZWREWTJMbEtTTTRuRUFkdG01dUdUT2NGejVqdHBWeFFRUFdEVlp2ZmFZN2F6RE82YWd3aDI3XzRsWnZ3djlRVnNva3FJMWZrWFNKWFRtSEdGOG9kZW9XU3RJcmc1dm1CczdnOUE?oc=5",
+   "url": "https://www.york.ac.uk/che/news/news-2026/research-fellowship-2027/",
    "date": "2026-12-16T08:00:00+00:00",
    "deadline": "Closes 26 Feb 2027",
    "source": "Latest call",
    "deadline_date": "2027-02-26",
-   "checked": true,
-   "added_by": "epinava"
+   "place": "United Kingdom",
+   "open_to": "",
+   "supports": [
+    "Fellowship or degree"
+   ],
+   "govt_college": "",
+   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pVXBrdlR3M0FCZWREWTJMbEtTTTRuRUFkdG01dUdUT2NGejVqdHBWeFFRUFdEVlp2ZmFZN2F6RE82YWd3aDI3XzRsWnZ3djlRVnNva3FJMWZrWFNKWFRtSEdGOG9kZW9XU3RJcmc1dm1CczdnOUE?oc=5",
+   "original": true,
+   "hold": true
   },
   {
    "title": "MoPH holds workshop on national clinical effectiveness programme",
@@ -813,14 +1031,19 @@
     "All areas"
    ],
    "region": "India",
-   "audience": [
-    "Researchers"
-   ],
+   "audience": [],
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ2J5MHlPWFpKUkdHV1pUZVpaMFo0b056aXh5TjB6bVlvZVpRQ3lrNnVyZjhsYW1QMVlNZWFyTG8yeG1DaTVaRUNDWS1JamM3N2ZoSUdJSm10akhreDFJYTJRaTFnSDU0ejEtaW1FMmtQbkV4T3NYMDNCTEEwQmdvN0NkWnowWm9uUDZsV3JRTGdYeUZWUXNjNENsUEZqWDVTaEJCYWlka3ozQTBud3NIYWNPSQ?oc=5",
    "date": "2026-12-13T08:00:00+00:00",
    "deadline": "Not stated in the headline",
    "source": "Latest call",
-   "deadline_date": ""
+   "deadline_date": "",
+   "place": "",
+   "open_to": "",
+   "supports": [],
+   "govt_college": "",
+   "unconfirmed": true,
+   "why": "not looked up yet",
+   "hold": true
   },
   {
    "title": "Open Call: Empanelment of NGO Implementing Partners in India",
@@ -831,55 +1054,74 @@
    ],
    "region": "India",
    "audience": [
-    "NGOs"
+    "NGOs & non-profits"
    ],
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZktlR05KdS1wRzJ5YXFVV2VId2xScmRZNVhPMDJsRzdBVF9fWW5MLV9ia0htVURPUDBTQVB6V3FwN3F6UG5wR2JUcldCWTJGUmYzQzhZekFPaWtta1dxYjV1UjcxaS1XZXVDODNRUkFIR3NxbTZtUGZxUXJ6QlVVUmVxeWNOQXpqMzJoT1BUWUpwR3liTkhhekFLeVJVMHlIT2lPWtIBqgFBVV95cUxPbWNzcDlyUnBvQTFFRnkxeFRzODM4UzFsRllib3V1MUtUbVpDa0R1dENuazc3YXM2X2QyakRNSGNkeTFsOVdCSk9LVEVnYkdFVWhuclQ4Ym1qOGp6dGpFN29HcEoxWHliMV9QbzB0aVAyVDhPSHZMT2hhQmR1bGJKaVFUY294S0ZUSlRodkZJZjVYcWdVR3U3Zm1mS1F2OHdpeDA4VGo1ZGdZQQ?oc=5",
    "date": "2026-12-08T06:12:15+00:00",
-   "deadline": "Closes 30 Dec 2026",
+   "deadline": "Not stated in the headline",
    "source": "Latest call",
-   "deadline_date": "2026-12-30",
-   "checked": true,
-   "added_by": "epinava"
+   "deadline_date": "",
+   "place": "India",
+   "open_to": "India",
+   "supports": [
+    "Implementation & programmes"
+   ],
+   "govt_college": "",
+   "unconfirmed": true,
+   "why": "The article's only official link is a PDF on the organiser's site (www.nasscomfoundation.org/pdf/Nasscom_Foundation_RFP_NGO_Empanelment.pdf); not opened because it is a file download, so not confirmed",
+   "hold": true
   },
   {
    "title": "Makerere University Opens Applications for 4 Master's Research Fellowships in Schistosomiasis, 4 PhD Fellowships and 4 Mentored Research Projects – Deadline 10 January 2027",
-   "org": "Global South Opportunities",
+   "org": "Makerere University",
    "type": "Fellowship / scholarship",
    "areas": [
-    "All areas"
+    "Infectious diseases"
    ],
    "region": "Global",
    "audience": [
-    "Researchers",
-    "Students & early career"
+    "Students (UG, PG)",
+    "PhD & early career"
    ],
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DQkt6RTVSOUNfUWUzRzRReTM3aVpzUWVoZ05Nc3ZyT2FKQWNfbE40VjIxSlIxYk4wWkNYaXc1cmxzQ1dwY3JZY29DTnp3Zml0QWVDLWI3WUdpSkpFRTBYblkwb19XZTVQelBIQmFmZFQ?oc=5",
+   "url": "https://som.mak.ac.ug/call-for-applications-4-masters-research-fellowships-in-schistosomiasis/",
    "date": "2026-11-27T08:00:00+00:00",
    "deadline": "Closes 10 Jan 2027",
    "source": "Latest call",
    "deadline_date": "2027-01-10",
-   "checked": true,
-   "added_by": "epinava"
+   "place": "Uganda",
+   "open_to": "",
+   "supports": [
+    "Research project",
+    "Fellowship or degree"
+   ],
+   "govt_college": "",
+   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DQkt6RTVSOUNfUWUzRzRReTM3aVpzUWVoZ05Nc3ZyT2FKQWNfbE40VjIxSlIxYk4wWkNYaXc1cmxzQ1dwY3JZY29DTnp3Zml0QWVDLWI3WUdpSkpFRTBYblkwb19XZTVQelBIQmFmZFQ?oc=5",
+   "original": true,
+   "hold": true
   },
   {
    "title": "Duke Global Mental Health Conference",
-   "org": "UNC Gillings School of Global Public Health",
+   "org": "Duke Global Mental Health",
    "type": "International conference",
    "areas": [
     "Mental health"
    ],
    "region": "Global",
-   "audience": [
-    "Researchers"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wMlpZdGZGLUczTURQa3dRVW1nbTNBcTA2M2ROUmIzMGtpVko2WkVrcFZVdEdERFh0bXJQWmF4U214SjNhN3JtMjNPYnpWMXc1Sng1emhtbzRGTzlSS0M1dGlGUllRS0gyeld1QVVLS0s?oc=5",
+   "audience": [],
+   "url": "https://duke-cgmh.github.io/dukegmhconference2027/",
    "date": "2026-11-25T19:05:53+00:00",
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
-   "checked": true,
-   "added_by": "epinava",
-   "event_start": "2027-02-19"
+   "place": "United States",
+   "open_to": "Any country",
+   "supports": [],
+   "govt_college": "",
+   "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wMlpZdGZGLUczTURQa3dRVW1nbTNBcTA2M2ROUmIzMGtpVko2WkVrcFZVdEdERFh0bXJQWmF4U214SjNhN3JtMjNPYnpWMXc1Sng1emhtbzRGTzlSS0M1dGlGUllRS0gyeld1QVVLS0s?oc=5",
+   "original": true,
+   "event_start": "2027-02-19",
+   "event_end": "2027-02-19",
+   "hold": true
   },
   {
    "title": "NUALS Announces Online Conference On Future Of Healthcare Regulation; Abstracts Invited By December 20",
@@ -889,36 +1131,46 @@
     "All areas"
    ],
    "region": "Global",
-   "audience": [
-    "Researchers"
-   ],
+   "audience": [],
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSGF3LUpaSmIxMXlJcXg3bGd4RTNHLVBSQWFBcFpUbVN1V3VoQmRBM19GNFVVajBRWVgxSHZNY0luV19lNEtCaHptbXdPQ3k1VzE4Tm01REZ4YXotWHVMOWtqLTIxVzdKU1lvVjJYZU4xLTN6X2FNUEtydnVWdWswZUlwcG52SFRzeVRndm44a0x3bWxIMjRrT1huemVOOXVOa2RXR3hRZUtucTlaa1Z6VFdWdnY4aHQwOVcxdlgxWGJzLXJ5UnhpYWVmRVZPeEhY0gHWAUFVX3lxTE55cTg2cXItUmtTdnQtZ2lZbGpfTzlsU2xaLUtmZnpGYmVmVFcxaEFlM1hVQUsyNXk1eG1wQWtSM1ZkcXBTMmlpRmttYkZRZGREb3NjekpmcGJSVUdWVFZEZlYwTUtJNWh0cEU2MnJEeF84M3FLSDA0YUVBa0V2LVZ6M2ZfOUcwVW5uUkJzU2EwNkhQZEh1TEdqb3RjTXBUVFBhVE84R3FvOFlzT0pSY0lxbjlic0gtcTAyM1hoeThCcFR1NERnM0JMaXpyRlJXU3dWZ2x0LVE?oc=5",
    "date": "2026-11-25T08:00:00+00:00",
    "deadline": "Not stated in the headline",
    "source": "Latest call",
-   "deadline_date": ""
+   "deadline_date": "",
+   "place": "Online",
+   "open_to": "",
+   "supports": [],
+   "govt_college": "",
+   "unconfirmed": true,
+   "why": "not looked up yet",
+   "hold": true
   },
   {
    "title": "Sreeja Sumangala Devi: EACR 2027 Releases Abstract Submission Guidelines and Research Topics",
-   "org": "Oncodaily",
+   "org": "European Association for Cancer Research (EACR)",
    "type": "International conference",
    "areas": [
-    "All areas"
+    "NCDs"
    ],
    "region": "Global",
    "audience": [
-    "Researchers"
+    "Researchers & scientists"
    ],
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6cUlTaGdnd3NpSTZBRGROS2loVkFCWFhiN0FoUWlRZjNNR0JNbjBRdUFGR09IZ1Y1M1VWR3haN3NDeEFkNjJYSDBGVDYxaFdTX1JpMDNVVWlxQ3R3UUZPQi1lcy1ZYU9v?oc=5",
+   "url": "https://2027.eacr.org/abstracts",
    "date": "2026-11-17T08:00:00+00:00",
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
-   "checked": true,
-   "added_by": "epinava",
+   "place": "",
+   "open_to": "",
+   "supports": [],
+   "govt_college": "",
+   "news_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6cUlTaGdnd3NpSTZBRGROS2loVkFCWFhiN0FoUWlRZjNNR0JNbjBRdUFGR09IZ1Y1M1VWR3haN3NDeEFkNjJYSDBGVDYxaFdTX1JpMDNVVWlxQ3R3UUZPQi1lcy1ZYU9v?oc=5",
+   "original": true,
    "event_start": "2027-06-14",
    "event_end": "2027-06-17",
-   "abstract_date": "2027-03-02"
+   "abstract_date": "2027-03-02",
+   "hold": true
   },
   {
    "title": "Dr Kasturirangan Trust introduces fellowship for young researchers; Rs 4 lakh for each fellow",
@@ -929,16 +1181,24 @@
    ],
    "region": "India",
    "audience": [
-    "Researchers",
-    "Students & early career"
+    "PhD & early career"
    ],
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnFuUlA4ekxjNTk3T1BzSDZhOG5lbnd0b3hlNExYeE52VkZVcjdjOFM2UHNzSFloQ0RrX1JOSG5XZE8xNWI4LVlVMTZhQng2WDhRRXlCLV9EaTM1Qk43SG02S3pKZFh3bV94eWRCdEIyb2E1Q1BKQ3lITFRtZWpKTC1ERGwwN2NJQVJhanZNX043Zm9oT3lUZ05XbnFjRS00ZW80WmRrVEtsMk1pNlHSAbMBQVVfeXFMUDlJLU5JSlFpVllaWDhrS3BuQWZoaUF1S2xiN3IydHJVZ3YxbWVtNXQyaUdRVm9kb0JFcDVJdWM2MVpHR1U1YWN2TUc1SExONFdjYkhEWl96SWJIT211VW5MZ1g5OGNXQzVyMU5rdVRROElibTUzMDZUa0RHOXlEdHBULXNBUEZXM1VvNHEySHdWQ2xrYUVvMnB2WVNqWEkxbW1nNUhrNi1BZXRlMkRwaUNKZ1E?oc=5",
    "date": "2026-10-26T07:00:00+00:00",
-   "deadline": "Closes 31 Dec 2026",
+   "deadline": "Not stated in the headline",
    "source": "Latest call",
-   "deadline_date": "2026-12-31",
-   "checked": true,
-   "added_by": "epinava"
+   "deadline_date": "",
+   "place": "India",
+   "open_to": "India",
+   "supports": [
+    "Fellowship or degree"
+   ],
+   "govt_college": "",
+   "unconfirmed": true,
+   "why": "The article has no link to the Trust's own site. According to the article only: nominations 27 Oct to 31 Dec 2026, nomination by leading universities or eminent people only (no direct applications thi",
+   "hold": true
   }
- ]
+ ],
+ "ask": [],
+ "sources": []
 }

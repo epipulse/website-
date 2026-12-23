@@ -72,6 +72,45 @@ def get(url):
         _last[h] = time.time()
 
 
+def rendered(url):
+    """The page after its scripts have run, for pages that are empty without them. Needs Playwright (installed only in
+    the workflow look-now.yml). robots.txt is respected; a page that refuses us or asks for a human stays closed."""
+    ok, pause = allowed(url)
+    if not ok:
+        raise NotAllowed("the site's robots.txt does not allow this page")
+    from playwright.sync_api import sync_playwright
+    time.sleep(pause)
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        try:
+            page = b.new_page(user_agent=UA)
+            r = page.goto(url, timeout=40000, wait_until="domcontentloaded")
+            if r and r.status >= 400:
+                raise ValueError(f"the site answered {r.status}")
+            page.wait_for_timeout(6000)
+            return page.content(), page.url
+        finally:
+            b.close()
+
+
+def advert(url, limit=12000):
+    """Text of a job advert: a web page, or a PDF (needs pypdf). '' when a PDF is only a scanned picture."""
+    if not re.search(r"\.pdf(?:$|[?#])", url, re.I):
+        page, final = get(url)
+        return readable(page, final, limit)[0]
+    import io
+    from pypdf import PdfReader
+    if not url.startswith("https://") or not allowed(url)[0]:
+        raise NotAllowed("not an https page, or the site does not allow robots")
+    time.sleep(2)
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=25) as r:
+        data = r.read(6_000_001)
+    if len(data) > 6_000_000 or not data.startswith(b"%PDF"):
+        raise ValueError("not a PDF, or too large")
+    text = " ".join((p.extract_text() or "") for p in PdfReader(io.BytesIO(data)).pages[:12])
+    return re.sub(r"\s+", " ", text)[:limit * 4]
+
+
 _DROP = re.compile(r"(?is)<(script|style|noscript|svg|template|nav|footer|iframe)\b.*?</\1\s*>|<!--.*?-->")
 
 

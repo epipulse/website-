@@ -74,6 +74,24 @@ AREA_RULES = [(a, re.compile(p, re.I)) for a, p in [
     ("One Health & AMR", r"one health|antimicrobial|\bAMR\b|zoono|animal health|veterinar"),
     ("Equity & gender", r"equity|gender|women|girls|disabilit|tribal|marginali|inclusion|human rights"),
 ]]
+# ---------- jobs and postdocs ----------
+JOB_TYPES = ["Job / post", "Postdoctoral fellowship"]
+# what an advert asks for; the same names are in opp-fields.js
+QUAL_RULES = [(a, re.compile(p, re.I)) for a, p in [
+    ("MD Community Medicine / PSM", r"community medicine|(?:preventive|social) (?:and|&) (?:social|preventive) medicine|\bP\.?S\.?M\.?(?=\W|$)|\bS\.?P\.?M\.?\)"),
+    ("MPH or public health degree", r"\bM\.?P\.?H\b|(?:master|degree|m\.? ?sc\.?|diploma|post[- ]?graduat\w+)[^.;\n]{0,40}(?:public health|epidemiology)|\bMAE\b"),
+    ("PhD / postdoctoral", r"\bph\.? ?d\b|post-?doc|doctoral|doctorate"),
+    ("MBBS or medical degree", r"\bM\.?B\.?B\.?S\b|medical (?:degree|graduate)|degree in medicine"),
+    ("Other degree", r"\b(?:B|M)\.? ?(?:Sc|A|Tech|Com|BA|SW)\b|graduat(?:e|ion)|bachelor|diploma|12th|10th|matric"),
+]]
+QUALS = [a for a, _ in QUAL_RULES]
+
+
+def quals_of(text):
+    found = [a for a, rx in QUAL_RULES if rx.search(text or "")]
+    return [a for a in found if a != "Other degree" or len(found) == 1]
+
+
 # ---------- who can apply, and what it pays for ----------
 # The standard names. opp-fields.js holds the same two lists for the website, the review page and the Team ticks;
 # test_opp_fields.py fails if they differ. Only what the headline says is ticked: nothing found = "Not stated".

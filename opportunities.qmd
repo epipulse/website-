@@ -22,6 +22,7 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
     <details class="op-group" data-key><summary>Area of interest</summary><div id="f-area"></div></details>
     <details class="op-group" data-key><summary>Who can apply</summary><div id="f-audience"></div></details>
     <details class="op-group" data-key><summary>What it pays for</summary><div id="f-pays"></div></details>
+    <details class="op-group" id="g-quals" hidden><summary>Jobs: degree asked for</summary><div id="f-quals"></div></details>
     <details class="op-group"><summary>Where it is</summary><div id="f-place"></div></details>
     <details class="op-group"><summary>Type</summary><div id="f-type"></div></details>
     <details class="op-group"><summary>Time limit</summary><div id="f-limit"></div></details>
@@ -79,6 +80,7 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
     ['type', 'f-type', x => [x.type]],
     ['area', 'f-area', x => x.areas || []],
     ['open', 'f-open', x => OppFields.applicants(x)],
+    ['quals', 'f-quals', x => x.quals || []],
     ['place', 'f-place', x => [x.place || OppFields.NOT_STATED]],
     ['audience', 'f-audience', x => OppFields.forWhom(x)],
     ['pays', 'f-pays', x => OppFields.paysFor(x)],
@@ -131,10 +133,11 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
     return FACETS.every(([k, , get]) => k === skip || !chosen[k].size || get(x).some(v => chosen[k].has(v)));
   }
   function drawFilters() {
+    $('g-quals').hidden = !all.some(x => (x.quals || []).length);
     FACETS.forEach(([k, el, get]) => {
       const counts = {};
       all.filter(x => matches(x, k)).forEach(x => get(x).forEach(v => counts[v] = (counts[v] || 0) + 1));
-      const ORDER = LIMITS.concat(ANNOUNCED, OppFields.APPLICANTS, OppFields.AUDIENCES, [OppFields.GOVT], OppFields.SUPPORTS);
+      const ORDER = LIMITS.concat(ANNOUNCED, OppFields.APPLICANTS, OppFields.AUDIENCES, [OppFields.GOVT], OppFields.SUPPORTS, OppFields.QUALS);
       const values = [...new Set(all.flatMap(get))].sort((a, b) => {
         const ia = ORDER.indexOf(a), ib = ORDER.indexOf(b);
         if (ia >= 0 || ib >= 0) return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
@@ -161,9 +164,10 @@ Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, course
         <a class="t" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a>
         <div class="op-org">${esc(x.org)}</div>
         <div class="op-where">Open to: ${esc(OppFields.openText(x))}</div>
+        ${x.quals && x.quals.length ? `<div class="op-where">Asks for: ${esc(x.quals.join('; '))}</div>` : ''}
         ${x.amount ? `<div class="op-where">Amount: ${esc(x.amount)}</div>` : ''}
         ${x.note ? `<p class="op-note">${esc(x.note)}</p>` : ''}
-        <div class="op-meta">${x.source === 'Latest call' ? (x.listed ? 'Listed ' : 'Announced ') + esc(fmt(x.date)) : 'Deadline: ' + esc(x.deadline)} · For: ${esc(OppFields.forText(x))}${x.supports && x.supports.length ? ' · Pays for: ' + esc(x.supports.join('; ')) : ''}</div>
+        <div class="op-meta">${x.source === 'Latest call' ? (x.listed ? 'Listed ' : 'Announced ') + esc(fmt(x.date)) : 'Deadline: ' + esc(x.deadline)} ${OppFields.isJob(x) ? '' : ' · For: ' + esc(OppFields.forText(x))}${x.supports && x.supports.length ? ' · Pays for: ' + esc(x.supports.join('; ')) : ''}</div>
         <div style="display:flex;gap:.8rem;align-items:center">${OppShare.button(x, i)}${EpinavaReport.cardButton(x.title)}</div>
       </article>`).join('') || '<p>No opportunities match these filters.</p>';
   }
