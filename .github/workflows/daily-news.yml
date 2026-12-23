@@ -2,7 +2,7 @@ name: Daily public health news
 
 on:
   schedule:
-    - cron: "30 0 * * *"   # 06:00 IST every day
+    - cron: "47 18 * * *"  # 00:17 IST; GitHub often starts scheduled jobs 5 to 7 hours late, so the cards are ready by morning
   workflow_dispatch:        # allow a manual run from the Actions tab
 
 permissions:
@@ -15,6 +15,7 @@ concurrency:
 jobs:
   update-news:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
@@ -25,20 +26,25 @@ jobs:
       - name: Fetch news feeds
         run: python scripts/fetch_news.py
 
-      - name: Summarise news cards with Gemini
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python scripts/summarise_news.py
-        continue-on-error: true
-
       - name: Fetch funding calls and workshops
         run: python scripts/fetch_opportunities.py
+        timeout-minutes: 10
         continue-on-error: true
 
-      - name: Commit updated news
-        run: |
-          git config user.name "epipulse-news-bot"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/news.json docs/data/news.json data/summary_cache.json data/opportunities.json docs/data/opportunities.json
-          git diff --cached --quiet || git commit -m "Update public health news feed"
-          git push
+      # The cards are saved before the summaries are written, so a slow or failing Gemini
+      # cannot hold back the morning's news.
+      - name: Save the new cards
+        run: scripts/commit_data.sh "Update public health news feed" data/news.json docs/data/news.json data/opportunities.json docs/data/opportunities.json
+
+      - name: Summarise news cards with Gemini
+        id: summaries
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SUMMARY_MINUTES: "15"     # stops reading new articles after this; the rest wait for tomorrow
+        run: python scripts/summarise_news.py
+        timeout-minutes: 25
+        continue-on-error: true
+
+      - name: Save the summaries
+        if: ${{ !cancelled() }}
+        run: scripts/commit_data.sh "Add summaries to news cards" data/news.json docs/data/news.json data/summary_cache.json
