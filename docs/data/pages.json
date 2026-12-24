@@ -271,6 +271,21 @@
    "edit": true
   },
   {
+   "f": "editors_reviewers.qmd",
+   "u": "editors_reviewers.html",
+   "t": "Editors and reviewers",
+   "d": "Journals find reviewers and editors for public health articles, and people offer to review or edit. Everyone is verified first, and nobody's name is public.",
+   "hid": false,
+   "kind": "page",
+   "n": 21,
+   "by": [
+    "Research hub"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
    "f": "education_capacity_service.qmd",
    "u": "education_capacity_service.html",
    "t": "Education & Capacity Building",
@@ -521,8 +536,9 @@
    "d": "Find a team for your study or start one: systematic reviews, surveys, cohort studies, trials, qualitative research, digital health platforms and AI, for early career researchers with a mentor.",
    "hid": false,
    "kind": "page",
-   "n": 58,
+   "n": 71,
    "by": [
+    "Editors and reviewers",
     "Research basics",
     "Research hub",
     "SRMA consortium for early career researchers"
@@ -538,7 +554,7 @@
    "d": "Learn to do a systematic review, find a team, plan with ready templates, and write and publish your study. For students and early career researchers.",
    "hid": false,
    "kind": "page",
-   "n": 30,
+   "n": 31,
    "by": [
     "Programs",
     "Resources"

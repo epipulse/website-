@@ -36,7 +36,7 @@
   {
    "k": "l",
    "lab": "List",
-   "t": "1. **Sign in with your email.** We send a code, so there is no password. Then tell us what you want to do and how much time you have.\n2. **Swipe through the projects.** Right saves one, left skips it. Ask to join the ones you like. Some topics come from us and still need a project lead, and that can be you.\n3. **Or post your own idea.** Say what help you need and what each person will do. We check it before others see it: is the question still open, can a small team do it, and is it safe for the people in it?\n4. **Share it.** Each open project has its own link for your groups. Once a day, the lead gets one email that lists the people who asked to join.\n5. **The lead chooses the team,** and can close the project to new people and open it again. Work starts only when there is a mentor and at least one more member, and everyone has confirmed the [team agreement](#the-team-agreement).\n6. **The team moves step by step.** The lead records the registration or ethics number before the project can go past those steps.\n7. **Results earn badges:** a published paper, a preprint, a conference presentation, shared data or code, or an award. We check the DOI or link before a badge shows."
+   "t": "1. **Sign in with your email or ORCID.** We send a code, so there is no password. One email is one account, so coming back is the same step. Then answer three questions once, or let ORCID fill them in, and confirm where you work or study.\n2. **Swipe through the projects.** Right saves one, left skips it. Ask to join the ones you like. Some topics come from us and still need a project lead, and that can be you.\n3. **Or post your own idea.** Say what help you need and what each person will do. We check it before others see it: is the question still open, can a small team do it, and is it safe for the people in it?\n4. **Share it.** Each open project has its own link for your groups. Once a day, the lead gets one email that lists the people who asked to join.\n5. **The lead chooses the team,** and can close the project to new people and open it again. Work starts only when there is a mentor and at least one more member, and everyone has signed the [team agreement](#the-team-agreement).\n6. **The team moves step by step.** The lead records the registration or ethics number before the project can go past those steps.\n7. **Results earn badges:** a published paper, a preprint, a conference presentation, shared data or code, or an award. We check the DOI or link before a badge shows."
   },
   {
    "k": "x",
@@ -71,22 +71,22 @@
   {
    "k": "x",
    "lab": "Short text",
-   "t": "Leads and mentors confirm it by email, a page or ORCID."
+   "t": "Everyone confirms it before they join a team."
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Everyone proves their email address when they sign in. Project leads and mentors also confirm their institution, in one of these ways:"
+   "t": "You can look around without this. Before you ask to join, lead a project or mentor, you confirm where you work or study in one of these ways:"
   },
   {
    "k": "l",
    "lab": "List",
-   "t": "- **An institution's email.** We send a code to it. Addresses that end in .edu.in, .ac.in, .gov.in and the like are confirmed at once. We check others ourselves.\n- **A page that names you,** such as a staff list. We look at it.\n- **ORCID.** Connecting it proves that the ORCID iD is yours. It confirms your workplace only if your institution added that to your ORCID record. Entries that people type in themselves don't count."
+   "t": "- **An institution's email.** If you sign in with it, you are done. Or we send a code to it. Addresses that end in .edu.in, .ac.in, .gov.in and the like are confirmed at once. We check others ourselves.\n- **A page that names you,** such as a staff list. We look at it.\n- **ORCID.** It counts only when you sign in at ORCID yourself, so nobody can use someone else's iD. It confirms your workplace only if your institution added that to your ORCID record. Entries that people type in themselves don't count."
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Other members can join without this. The project lead sees whether each person is confirmed."
+   "t": "A team lead can accept you only once this is confirmed."
   },
   {
    "k": "x",
@@ -101,7 +101,7 @@
   {
    "k": "i",
    "lab": "List line",
-   "t": "**We ask for** your name, email, country, institution, career stage, interests, experience and hours. An ORCID iD is optional. We don't ask for your phone number, address, ID numbers or CV."
+   "t": "**We ask for** your name, email, institution and career stage. If you connect ORCID, we also read your country and how many works your public record lists. We don't ask for your phone number, address, ID numbers or CV."
   },
   {
    "k": "i",
@@ -111,12 +111,12 @@
   {
    "k": "i",
    "lab": "List line",
-   "t": "**A project lead sees** your name, institution, ORCID iD, career stage, country, experience, hours and note when you ask to join. Your email is shown only to your team, after you are accepted."
+   "t": "**A project lead sees** your name, institution, ORCID iD, career stage and note when you ask to join, and what we read from ORCID. Your email is shown only to your team, after you are accepted."
   },
   {
    "k": "i",
    "lab": "List line",
-   "t": "**If you offer to mentor,** the organisers see your offer. A team sees your name, institution and email only after you say yes to it."
+   "t": "**If you offer to mentor, review or edit,** the organisers see your offer. An editor sees your topics, career stage and experience, without your name. A team or an editor sees your name, institution and email only after you say yes."
   },
   {
    "k": "i",
@@ -124,9 +124,19 @@
    "t": "**The public sees** the project, never your email. Your name and role appear on your team's page only if you choose that, and you can change it on My page."
   },
   {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Your team sees** what you write in the work record, and your answer to the author list. If you say no, only the lead and the mentor see why. A private report goes only to the organiser."
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**We keep** the team agreement you signed, with your name and the date."
+  },
+  {
    "k": "-",
    "lab": "List line",
-   "say": "- You can delete everything on My page, at any time. [If you haven't signed in for 12 mont"
+   "say": "- You can delete everything on My page, at any time, your signature and work record includ"
   },
   {
    "k": "p",
@@ -162,6 +172,31 @@
   {
    "k": "x",
    "lab": "Short text",
+   "t": "How we keep it fair"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Clear credit, a record of your work, and a private way to report."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Your work should never be used without credit. These steps are built into every project, so a lead can't skip them:"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. **Before you join,** each project shows what you get, the tasks, the hours and whether it is paid.\n2. **Before work starts,** the lead writes down who is expected to be an author and in which order. Everyone signs the team agreement with it.\n3. **While you work,** you write what you did in the work record. It has a date, and nobody can change it, the lead included.\n4. **If the hours or your tasks change,** you are told, and the team signs again. You can say no.\n5. **Before the paper is submitted,** everyone confirms the final author list, also people who have left. Nobody can be an author without work in the record.\n6. **If something is unfair,** press \"Report a problem privately\" on My page. Only the organiser reads it. We can pause the project, change its lead or end someone's place."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Each person works on one project during the pilot, and nobody pays to take part."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
    "t": "Authorship"
   },
   {
@@ -177,7 +212,7 @@
   {
    "k": "-",
    "lab": "List line",
-   "say": "- Expected authors and their order are written down before work begins. [The team looks at"
+   "say": "- Expected authors and their order are written down before work begins. Everyone confirms "
   },
   {
    "k": "i",
@@ -227,7 +262,7 @@
   {
    "k": "i",
    "lab": "List line",
-   "t": "Work already done still counts. If it was a substantial contribution, the person is still invited to revise and approve the paper, and is an author if they do."
+   "t": "Work already done still counts, and your lines in the work record stay. You still answer the final author list. If someone's part was a substantial contribution, they are still invited to revise and approve the paper, and are an author if they do."
   },
   {
    "k": "i",
@@ -337,7 +372,7 @@
   {
    "k": "-",
    "lab": "List line",
-   "say": "- If something goes wrong, tell your mentor or write to }. [If it concerns a mentor or an "
+   "say": "- If something goes wrong, tell your mentor, press \"Report a problem privately\" on My page"
   },
   {
    "k": "x",
@@ -350,14 +385,49 @@
    "t": "What each team settles in writing before it starts."
   },
   {
+   "k": "p",
+   "lab": "Text",
+   "t": "Every member signs the team agreement before the work starts, the lead and the mentor included."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **On screen:** read it on My page, type your full name, and sign with a code sent to your email. We keep the exact text, your name and the date. Once everyone has signed, each of you gets a copy.\n- **On paper:** print it, sign it and give it to your lead. Use paper if a college, a funder or a data owner has to sign as an institution. Some of them don't accept a signature made on this page, so ask first."
+  },
+  {
    "k": "-",
    "lab": "Text",
-   "say": "Each team fills in the [team agreement](research-templates/team-agreement.docx) before it "
+   "say": "My page writes the agreement from your project. The [longer Word form](research-templates/"
   },
   {
    "k": "l",
    "lab": "List",
    "t": "- tasks, hours, expected authors and their order, and who is thanked;\n- interests, and who settles a disagreement;\n- what happens when someone leaves, or the project stops;\n- AI tools, files, data about people, and who owns the code and data;\n- the journal, and who pays any charge."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Epinava's part, and yours"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "The rules of taking part. Teams are independent."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[This text is a draft, and may change before sign-ups open.]"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **What Epinava does:** it gives you a page to meet, templates, and a place to keep the record of your team. It checks where people work, but can't promise that a person, a project or a journal is good.\n- **What Epinava doesn't do:** it isn't a party to any team's agreement. It doesn't employ anyone, or run, sponsor or supervise a study.\n- **Who is responsible for a study:** the team and its members' institutions. That covers ethics approval, data, people's safety, results and money.\n- **If a team disagrees:** the mentor hears it first, then a person outside the team whom everyone accepts, then the members' institutions. Epinava doesn't decide who is an author.\n- **What Epinava can do:** pause or remove a project, a call or an account on this page when the rules are broken. The person is told why, and can answer.\n- **Liability:** as far as the law allows, Epinava and the people who run it are not liable for loss that comes from a team's work, from a journal, or from a dispute between members. This doesn't limit any duty that the law doesn't let anyone limit, or our duty to look after the details you give us."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "When you tick the box as you join, you accept these rules and the others on this page."
   },
   {
    "k": "x",
