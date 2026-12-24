@@ -108,10 +108,10 @@ toc: false
 
 <script>
 (async () => {
-  const data = await fetch('data/calendar-2027.json', {cache: 'no-cache'}).then(r => r.json());
+  const data = await fetch('data/calendar-2027.json?v=241224', {cache: 'no-cache'}).then(r => r.json());
   const health = data.events;
   // Festivals are a separate file: without it, the health calendar works as before
-  const fest = await fetch('data/festivals-2027.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null) || {events: [], sources: []};
+  const fest = await fetch('data/festivals-2027.json?v=241224', {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null) || {events: [], sources: []};
   fest.events.forEach(e => { e.fest = true; });
   const evs = [...health, ...fest.events].sort((a, b) => a.start < b.start ? -1 : a.start > b.start ? 1 : !!a.fest - !!b.fest);
   const $ = id => document.getElementById(id);
