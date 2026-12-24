@@ -10,6 +10,7 @@ project:
     - data/network.json
     - data/topics.json
     - gjph.js
+    - recognition.js
     - gjph.css
     - brand/*.svg
 

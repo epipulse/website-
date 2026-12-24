@@ -54,12 +54,28 @@ JEAPH is about moving from evidence to action, so please also check the Action M
 - If you would like a trainee to help, ask the editor first and name them.
 - Follow the [COPE ethical guidelines for peer reviewers](https://publicationethics.org/guidance/guideline/ethical-guidelines-peer-reviewers).
 
-## Recognition
+## Recognition {#recognition}
 
-- A **certificate** for each completed review.
+- A **certificate** for each completed review, emailed with our thank-you, and a combined certificate any time from the form below.
 - Recognition on your **ORCID** record.
 - An annual **list of reviewers** published on the website (if you agree).
 - Excellent reviewers may be invited to join the [editorial board](editorial-board.qmd).
+
+### Peer review at JEAPH in numbers
+
+```{=html}
+<div data-recognition="stats:reviewers"></div>
+```
+
+### Thank you to our reviewers
+
+These reviewers chose to be thanked by name, with their number of reviews and median days to return a review.
+
+```{=html}
+<div data-recognition="list:reviewers"></div>
+<div data-recognition="form:reviewers"></div>
+<script src="recognition.js?v=1"></script>
+```
 
 ## New reviewers
 
