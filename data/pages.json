@@ -61,10 +61,10 @@
    "f": "calculators.qmd",
    "u": "calculators.html",
    "t": "Calculators",
-   "d": "Two free calculators for clinics, field work and surveys: child growth and socioeconomic status.",
+   "d": "Free calculators for clinics, field work and surveys: growth, socioeconomic status, pregnancy dates, diet, vaccines, risk scores and study tools.",
    "hid": false,
    "kind": "page",
-   "n": 4,
+   "n": 3,
    "by": [],
    "foot": false,
    "keep": "",
@@ -307,11 +307,10 @@
    "d": "Check a child's growth, or a whole group from a CSV file, against the IAP 2015 charts and the WHO standards. Includes the double burden index, waist and blood pressure.",
    "hid": false,
    "kind": "tool",
-   "n": 25,
+   "n": 26,
    "by": [
     "Calculators",
-    "Clinico-Social Case Taking",
-    "Resources"
+    "Clinico-Social Case Taking"
    ],
    "foot": false,
    "keep": "",
@@ -552,10 +551,10 @@
    "f": "resources.qmd",
    "u": "resources.html",
    "t": "Resources",
-   "d": "Free tools from Epinava: growth and socioeconomic status calculators, case taking, the Viruvi review app, the CareGrid field app, and a short guide to R and maps.",
+   "d": "Free tools from Epinava: one app with all the calculators, case taking, the Viruvi review app, the CareGrid field app, and a short guide to R and maps.",
    "hid": false,
    "kind": "page",
-   "n": 13,
+   "n": 12,
    "by": [
     "Programs",
     "Research hub"
@@ -600,11 +599,10 @@
    "d": "B.G. Prasad and Kuppuswamy classes for any month since September 2020, plus Udai Pareek, Standard of Living Index, an urban asset scale and India's MPI. For one family or a CSV file.",
    "hid": false,
    "kind": "tool",
-   "n": 35,
+   "n": 36,
    "by": [
     "Calculators",
-    "Clinico-Social Case Taking",
-    "Resources"
+    "Clinico-Social Case Taking"
    ],
    "foot": false,
    "keep": "",
@@ -799,12 +797,8 @@
      "line": 1
     },
     {
-     "f": "growth_calculator.qmd",
-     "text": "Growth calculator"
-    },
-    {
-     "f": "ses_calculator.qmd",
-     "text": "Socioeconomic status calculator"
+     "f": "calc/index.html",
+     "text": "Calculators"
     },
     {
      "line": 1

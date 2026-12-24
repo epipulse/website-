@@ -18,6 +18,11 @@
   {
    "k": "p",
    "lab": "Text",
+   "t": "**On your phone,** [use it like an app](calc/index.html#growth). It works without internet."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
    "t": "The calculator needs JavaScript. If this line stays, turn JavaScript on and reload the page."
   },
   {
@@ -40,7 +45,7 @@
   {
    "k": "l",
    "lab": "List",
-   "t": "1. Stay on **One child**.\n2. Choose the sex, then enter the date of birth and the date measured. If you only know the age, change **Age from**.\n3. Enter the weight and the height. Head circumference, waist, blood pressure and swelling of both feet are under **More measurements**.\n4. Tap **Calculate**.\n5. Read each card. It shows the WHO z-score, the IAP percentile from 5 to 18 years, and what they mean in words. The chart below shows where the child stands."
+   "t": "1. Tap **Girl** or **Boy**, then type the date of birth: day, month, year. If you only know the age, tap **Age**.\n2. Type the weight and the height. **Next** on the keyboard moves to the next box. Head circumference, waist, blood pressure, swelling of both feet and how the height was measured are under **More measurements**.\n3. Read the answer in the bar at the bottom. It appears as soon as there is enough to work with. The chart and each result are below the form.\n4. **Show** fills the screen with large, plain words, to turn the phone round to the family. **Share** makes a picture and a message for WhatsApp or another app. No name is added unless you type one.\n5. If the child was measured on another day, tap **Change the date**."
   },
   {
    "k": "h",
