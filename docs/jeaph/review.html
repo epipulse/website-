@@ -348,7 +348,7 @@ main.content{max-width:none!important;padding:0 .6rem!important;margin:0!importa
       pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
       pdf = await pdfjsLib.getDocument({data: bytes}).promise;
       const first = await pdf.getPage(1), w = first.getViewport({scale: 1}).width;
-      scale = Math.max(.6, Math.min(1.6, (doc.clientWidth - 70) / w));
+      scale = Math.max(.5, Math.min(1.6, (doc.clientWidth - 100) / w));
       render();
     } catch (e) { doc.innerHTML = `<div class="rv-empty">${esc(e.message || 'The manuscript could not be opened.')} You can still write your review on the right using the copy in your email; give page and line numbers in your comments.</div>`; }
   }
