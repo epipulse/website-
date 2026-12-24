@@ -279,7 +279,8 @@
    "kind": "page",
    "n": 21,
    "by": [
-    "Research hub"
+    "Research hub",
+    "Reviewer training"
    ],
    "foot": false,
    "keep": "",
@@ -590,6 +591,21 @@
    "by": [
     "Research hub",
     "Systematic review training"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "reviewer_training.qmd",
+   "u": "reviewer_training.html",
+   "t": "Reviewer training",
+   "d": "A free, self-paced course in peer review for public health articles: what reviewers do, ethics and confidentiality, judging methods, the five research levels, writing a useful report, and a practice review.",
+   "hid": false,
+   "kind": "page",
+   "n": 135,
+   "by": [
+    "Editors and reviewers"
    ],
    "foot": false,
    "keep": "",

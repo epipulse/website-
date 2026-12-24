@@ -1,0 +1,680 @@
+{
+ "f": "reviewer_training.qmd",
+ "blocks": [
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "A free, self-paced course for anyone who wants to review public health articles, whether you are new or want a refresher. Eight short modules, a question at the end of each, and a practice review. About 60 minutes in all; your progress is kept on this device."
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "BMC"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Focus on Peer Review"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "0 of 8 done"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "What peer review is for"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "The editor decides; you advise."
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "A reviewer's job"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Judge whether the question matters and the methods can answer it."
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Check that the results support the conclusions, and nothing more."
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Point out what is missing or unclear, with specific, fixable suggestions."
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Flag possible ethical problems to the editor, privately."
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Not your job"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Rewriting the article in the way you would have done it."
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Copy-editing grammar line by line (one note that language needs work is enough)."
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Making the final decision, or contacting the authors directly."
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "You think the study is sound but would have used a different design. What do you write?"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Ethics, confidentiality and conflicts"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Confidential."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Conflicts of interest."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "No AI uploads."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Colleagues."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Timeliness."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Suspected misconduct"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "COPE Ethical Guidelines for Peer Reviewers"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "ICMJE, responsibilities of reviewers"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "The manuscript is long. May you paste it into a chatbot to get a summary?"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Blinding and staying anonymous"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "double-blind"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "You receive the anonymised manuscript only. The title page and the ethics letter stay with the editor."
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Do not try to find out who the authors are. If you recognise the work anyway, tell the editor; you may need to step back."
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Keep your report anonymous: no name, no \"as I showed in my 2021 paper\", no file properties with your name."
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Do not ask authors to cite your own work unless it is truly essential, and say why."
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Halfway through, you realise the study is from a former colleague's group. What do you do?"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Reading a manuscript: a method"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Pass 1: the big picture (15 minutes)"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Read the title, abstract, figures and conclusion. What is the question? Does it matter? Is it new for this setting?"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Pass 2: the methods and results (an hour)"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Is the design right for the question? Is the sample size justified?"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Who was included and excluded, and how were they selected? Could selection bias explain the result?"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Are exposures and outcomes defined and measured well? Are confounders handled?"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Are the numbers consistent between abstract, text and tables? Are effect sizes given with 95% confidence intervals?"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "EQUATOR Network"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Pass 3: the argument (30 minutes)"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Do the conclusions follow from the results? Are limitations stated honestly? Are policy claims supported, or do they go beyond the data?"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "A cross-sectional survey concludes that \"mobile phone reminders cause better adherence\". What is the main problem?"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Judging common public health designs"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Design"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Check especially"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Guideline"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Cross-sectional survey"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Sampling frame and method, response rate, design effect for cluster samples, weighting"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "STROBE"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Cohort / case-control"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Selection of controls, loss to follow-up, confounding, exposure measurement"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "STROBE"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Trial (individual or cluster)"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Registration before enrolment (CTRI), randomisation and concealment, intention-to-treat, clustering in the analysis"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "CONSORT"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Qualitative"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Sampling until saturation, who collected data, reflexivity, how themes were derived"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "COREQ / SRQR"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Systematic review"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Registered protocol, full search, two reviewers, risk-of-bias tool, heterogeneity"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "PRISMA 2020"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Implementation study"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Framework (RE-AIM, CFIR), fidelity, reach, cost, context"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "StaRI"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Case report"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Signed consent for publication, timeline, what is new or teaching"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "CARE"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "A cluster-randomised trial analyses each child as if randomised individually. Why does it matter?"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "The five levels and the Action Map"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Detection and diagnosis"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Descriptive"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Discovery"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Development"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Delivery"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Action Map"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Is the level right?"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Is the action claim supported?"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Does it build on earlier work?"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Where does my article fit?"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "JEAPH guidance for reviewers"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "A district prevalence survey's Action Map says \"a school-based programme will reduce anaemia by 30%\". What do you advise?"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Writing a useful report"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "A report in five parts"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Summary"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Overall view:"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Major points,"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Minor points,"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Confidential comments to the editor"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Tone"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Write about the work, never the authors. \"The sample size is not justified\" rather than \"The authors clearly do not understand power\"."
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Be specific and constructive: say what would fix the problem."
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Recommendations"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Accept"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Minor revision"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Major revision"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Reject"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Where should you say that you suspect duplicate publication?"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Practice review"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Effect of a WhatsApp health education group on hypertension control in a rural block: a cross-sectional study"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Background:"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Methods:"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Results:"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Conclusion:"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Level stated by authors:"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Ethics:"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Tick every problem you find, then check."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Correct. Self-selection can explain the difference. A comparison of baseline characteristics, adjustment for confounders, or a trial would be needed."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Correct. One reading misclassifies control, and knowing group membership can bias measurement. Ask for standard repeated measurement, ideally by a blinded assessor."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Correct. The design cannot show that the group caused better control, and the claim goes far beyond the data."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Correct. Under the ICMR National Ethical Guidelines this needs ethics committee review and informed consent. Flag it to the editor."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Correct. It does not study how a proven intervention is delivered at scale."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Correct. Report the difference with its 95% confidence interval, and justify why 60 per group is enough."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Not a problem. Digital health education is a legitimate public health topic; judge the methods, not the subject."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Not a problem with the study, but a common mistake by readers: a P value says nothing about the size or importance of an effect, or about bias."
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Well done: you have finished the course"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "You can now offer to review on this page. Say in your offer that you completed the Epinava reviewer training; editors can pair you with an experienced reviewer for your first reviews."
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Offer to review →"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "References and further training"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Publisher reviewer training"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "The BMC Series: information for reviewers"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "How to peer review"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Focus on Peer Review"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "BMC Medicine. 2015;13:269"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "BMC Medicine. 2015;13:248"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Trials"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Systematic Reviews"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Peer review training and resources"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Standards"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Ethical guidelines for peer reviewers"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Recommendations for the conduct, reporting, editing and publication of scholarly work in medical journals"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "EQUATOR Network reporting guidelines"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "National Ethical Guidelines for Biomedical and Health Research Involving Human Participants"
+  }
+ ]
+}
