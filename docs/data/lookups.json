@@ -661,5 +661,15 @@
   "months": [
    12
   ]
+ },
+ {
+  "id": "cpiiw",
+  "name": "CPI-IW for the SES calculator",
+  "org": "Labour Bureau",
+  "url": "https://labourbureau.gov.in/dashboard/cpi-iw",
+  "kind": "data",
+  "every": "month",
+  "next": "2027-01-01",
+  "usual": "All-India general index, base 2016 = 100. October 2026 came out on 30 November, so each month's number comes at the end of the next month."
  }
 ]
