@@ -377,6 +377,22 @@
    "edit": true
   },
   {
+   "f": "listen.qmd",
+   "u": "listen.html",
+   "t": "Listen and watch",
+   "d": "The Epinava daily public health brief: a short audio discussion of the stories our team kept, and video briefs on YouTube.",
+   "hid": false,
+   "kind": "page",
+   "n": 10,
+   "by": [
+    "Funding, Calls & Workshops",
+    "Public Health News & Updates"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
    "f": "mcah_support_service.qmd",
    "u": "mcah_support_service.html",
    "t": "Maternal, Child & Adolescent Health Support",
@@ -428,9 +444,10 @@
    "d": "Calls for proposals, research grants, fellowships, CSR and NGO grants, workshops, courses and conferences in public health, filtered by who can apply, place and area of interest, and refreshed every day.",
    "hid": false,
    "kind": "tool",
-   "n": 20,
+   "n": 21,
    "by": [
     "Epinava",
+    "Listen and watch",
     "My profile",
     "Public Health News & Updates",
     "Research hub",
@@ -491,9 +508,10 @@
    "d": "Public health headlines from WHO, CDC, ECDC, PIB/MoHFW and Indian news, gathered automatically every day.",
    "hid": false,
    "kind": "tool",
-   "n": 16,
+   "n": 15,
    "by": [
     "Epinava",
+    "Listen and watch",
     "Funding, Calls & Workshops",
     "My profile",
     "Volunteer with Epinava"
@@ -905,6 +923,10 @@
     {
      "f": "public_health_news.qmd",
      "text": "Public health news"
+    },
+    {
+     "f": "listen.qmd",
+     "text": "Listen and watch: daily brief"
     },
     {
      "f": "opportunities.qmd",
