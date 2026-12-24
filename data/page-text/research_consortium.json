@@ -31,12 +31,12 @@
   {
    "k": "x",
    "lab": "Short text",
-   "t": "Sign in, swipe, join. We check every project first."
+   "t": "From an idea to a team, and to a published paper."
   },
   {
    "k": "l",
    "lab": "List",
-   "t": "1. **Sign in with your email.** We send a code, so there is no password. Then tell us what you want to do and how much time you have.\n2. **Swipe through the projects.** Right saves one, left skips it. Ask to join the ones you like, or create your own.\n3. **We check every new project** before others see it: is the question still open, can a small team do it, and is it safe for the people in it?\n4. **The project lead chooses the team.** Work starts only when there is a mentor and at least one more member, and everyone has confirmed the [team agreement](#the-team-agreement).\n5. **The team moves step by step.** The lead records the registration or ethics number before the project can go past those steps."
+   "t": "1. **Sign in with your email.** We send a code, so there is no password. Then tell us what you want to do and how much time you have.\n2. **Swipe through the projects.** Right saves one, left skips it. Ask to join the ones you like.\n3. **Or post your own idea.** Say what help you need and what each person will do. We check it before others see it: is the question still open, can a small team do it, and is it safe for the people in it?\n4. **Share it.** Each open project has its own link for your groups. Once a day, the lead gets one email that lists the people who asked to join.\n5. **The lead chooses the team,** and can close the project to new people and open it again. Work starts only when there is a mentor and at least one more member, and everyone has confirmed the [team agreement](#the-team-agreement).\n6. **The team moves step by step.** The lead records the registration or ethics number before the project can go past those steps.\n7. **Results earn badges:** a published paper, a preprint, a conference presentation, shared data or code, or an award. We check the DOI or link before a badge shows."
   },
   {
    "k": "x",
@@ -56,7 +56,7 @@
   {
    "k": "-",
    "lab": "Text",
-   "say": "As a mentor: [an author of at least two published studies, or of two systematic reviews fo"
+   "say": "As a mentor: press Offer to mentor and tell us what you have done. We look at each offer, "
   },
   {
    "k": "-",
@@ -116,7 +116,12 @@
   {
    "k": "i",
    "lab": "List line",
-   "t": "**The public sees** the project, never your email. The lead's name appears only if the lead chooses that."
+   "t": "**If you offer to mentor,** the organisers see your offer. A team sees your name, institution and email only after you say yes to it."
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**The public sees** the project, never your email. Your name and role appear on your team's page only if you choose that, and you can change it on My page."
   },
   {
    "k": "-",
