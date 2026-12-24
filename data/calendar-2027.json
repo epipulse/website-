@@ -1,6 +1,6 @@
 {
  "year": 2027,
- "generated": "2026-12-21",
+ "generated": "2026-12-24",
  "note": "Dates set by a rule (for example 'second Thursday of March') are calculated. Check the organiser's announcement for theme and any change of date.",
  "events": [
   {
@@ -10,7 +10,12 @@
    "end": null,
    "scope": "India",
    "theme": "Youth and adolescent health",
-   "organiser": "Government of India"
+   "organiser": "Government of India",
+   "colour": {
+    "hex": "#E07A00",
+    "name": "saffron",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-01-24-national-girl-child-day",
@@ -19,7 +24,12 @@
    "end": null,
    "scope": "India",
    "theme": "Maternal and child health",
-   "organiser": "Ministry of Women and Child Development"
+   "organiser": "Ministry of Women and Child Development",
+   "colour": {
+    "hex": "#D6458B",
+    "name": "pink",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-01-30-anti-leprosy-day-sparsh-leprosy-awareness-campaign-begins",
@@ -28,7 +38,14 @@
    "end": null,
    "scope": "India",
    "theme": "Communicable diseases",
-   "organiser": "MoHFW, National Leprosy Eradication Programme"
+   "organiser": "MoHFW, National Leprosy Eradication Programme",
+   "colour": {
+    "hex": "#3F5E8C",
+    "name": "slate blue",
+    "basis": "epinava",
+    "quiet": true,
+    "first": true
+   }
   },
   {
    "id": "2027-01-30-world-neglected-tropical-diseases-day",
@@ -37,7 +54,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Communicable diseases",
-   "organiser": "WHO"
+   "organiser": "WHO",
+   "colour": {
+    "hex": "#E8730C",
+    "name": "orange",
+    "basis": "linked"
+   }
   },
   {
    "id": "2027-01-31-world-leprosy-day",
@@ -46,7 +68,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Communicable diseases",
-   "organiser": "Observed on the last Sunday of January"
+   "organiser": "Observed on the last Sunday of January",
+   "colour": {
+    "hex": "#2F6DB5",
+    "name": "blue",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-02-04-world-cancer-day",
@@ -55,7 +82,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Non-communicable diseases",
-   "organiser": "Union for International Cancer Control"
+   "organiser": "Union for International Cancer Control",
+   "colour": {
+    "hex": "#FF7342",
+    "name": "orange",
+    "basis": "campaign"
+   }
   },
   {
    "id": "2027-02-06-international-day-of-zero-tolerance-for-female-genital-mutil",
@@ -64,7 +96,13 @@
    "end": null,
    "scope": "Global",
    "theme": "Gender and health",
-   "organiser": "United Nations"
+   "organiser": "United Nations",
+   "colour": {
+    "hex": "#6B5B8C",
+    "name": "muted violet",
+    "basis": "epinava",
+    "quiet": true
+   }
   },
   {
    "id": "2027-02-08-international-epilepsy-day",
@@ -73,7 +111,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Non-communicable diseases",
-   "organiser": "Observed on the second Monday of February"
+   "organiser": "Observed on the second Monday of February",
+   "colour": {
+    "hex": "#7B3FA0",
+    "name": "purple",
+    "basis": "campaign"
+   }
   },
   {
    "id": "2027-02-10-national-deworming-day-round-1",
@@ -82,7 +125,12 @@
    "end": null,
    "scope": "India",
    "theme": "Maternal and child health",
-   "organiser": "MoHFW"
+   "organiser": "MoHFW",
+   "colour": {
+    "hex": "#4C8C2B",
+    "name": "leaf green",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-02-11-international-day-of-women-and-girls-in-science",
@@ -91,7 +139,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Gender and health",
-   "organiser": "United Nations"
+   "organiser": "United Nations",
+   "colour": {
+    "hex": "#5B4BB7",
+    "name": "indigo",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-02-28-rare-disease-day",
@@ -100,7 +153,13 @@
    "end": null,
    "scope": "Global",
    "theme": "Non-communicable diseases",
-   "organiser": "Observed on the last day of February"
+   "organiser": "Observed on the last day of February",
+   "colour": {
+    "hex": "#D6177A",
+    "name": "pink",
+    "basis": "campaign",
+    "first": true
+   }
   },
   {
    "id": "2027-02-28-national-science-day",
@@ -109,7 +168,12 @@
    "end": null,
    "scope": "India",
    "theme": "Science and research",
-   "organiser": "Government of India"
+   "organiser": "Government of India",
+   "colour": {
+    "hex": "#2563B8",
+    "name": "blue",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-03-03-world-hearing-day",
@@ -118,7 +182,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Non-communicable diseases",
-   "organiser": "WHO"
+   "organiser": "WHO",
+   "colour": {
+    "hex": "#0077B6",
+    "name": "blue",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-03-08-international-women-s-day",
@@ -127,7 +196,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Gender and health",
-   "organiser": "United Nations"
+   "organiser": "United Nations",
+   "colour": {
+    "hex": "#7B2D8E",
+    "name": "purple",
+    "basis": "campaign"
+   }
   },
   {
    "id": "2027-03-11-world-kidney-day",
@@ -136,7 +210,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Non-communicable diseases",
-   "organiser": "Observed on the second Thursday of March"
+   "organiser": "Observed on the second Thursday of March",
+   "colour": {
+    "hex": "#C8501E",
+    "name": "burnt orange",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-03-16-national-vaccination-day",
@@ -145,7 +224,12 @@
    "end": null,
    "scope": "India",
    "theme": "Immunisation",
-   "organiser": "MoHFW"
+   "organiser": "MoHFW",
+   "colour": {
+    "hex": "#1F6FB2",
+    "name": "blue",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-03-20-world-oral-health-day",
@@ -154,7 +238,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Non-communicable diseases",
-   "organiser": "FDI World Dental Federation"
+   "organiser": "FDI World Dental Federation",
+   "colour": {
+    "hex": "#0086A8",
+    "name": "aqua",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-03-21-world-down-syndrome-day",
@@ -163,7 +252,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Disability and inclusion",
-   "organiser": "United Nations"
+   "organiser": "United Nations",
+   "colour": {
+    "hex": "#1D5FBF",
+    "name": "blue",
+    "basis": "campaign"
+   }
   },
   {
    "id": "2027-03-22-world-water-day",
@@ -172,7 +266,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Environmental health",
-   "organiser": "United Nations"
+   "organiser": "United Nations",
+   "colour": {
+    "hex": "#0A7EC2",
+    "name": "water blue",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-03-24-world-tuberculosis-day",
@@ -181,7 +280,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Communicable diseases",
-   "organiser": "WHO"
+   "organiser": "WHO",
+   "colour": {
+    "hex": "#C8102E",
+    "name": "red",
+    "basis": "campaign"
+   }
   },
   {
    "id": "2027-04-02-world-autism-awareness-day",
@@ -190,7 +294,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Disability and inclusion",
-   "organiser": "United Nations"
+   "organiser": "United Nations",
+   "colour": {
+    "hex": "#C99700",
+    "name": "gold",
+    "basis": "linked"
+   }
   },
   {
    "id": "2027-04-07-world-health-day",
@@ -199,7 +308,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Health systems",
-   "organiser": "WHO"
+   "organiser": "WHO",
+   "colour": {
+    "hex": "#0093D5",
+    "name": "WHO blue",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-04-11-national-safe-motherhood-day",
@@ -208,7 +322,12 @@
    "end": null,
    "scope": "India",
    "theme": "Maternal and child health",
-   "organiser": "White Ribbon Alliance India"
+   "organiser": "White Ribbon Alliance India",
+   "colour": {
+    "hex": "#C2476F",
+    "name": "rose",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-04-14-world-chagas-disease-day",
@@ -217,7 +336,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Communicable diseases",
-   "organiser": "WHO"
+   "organiser": "WHO",
+   "colour": {
+    "hex": "#8A5A2B",
+    "name": "earth brown",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-04-17-world-haemophilia-day",
@@ -226,7 +350,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Non-communicable diseases",
-   "organiser": "World Federation of Hemophilia"
+   "organiser": "World Federation of Hemophilia",
+   "colour": {
+    "hex": "#C8102E",
+    "name": "red",
+    "basis": "campaign"
+   }
   },
   {
    "id": "2027-04-24-world-immunization-week",
@@ -235,7 +364,12 @@
    "end": "2027-04-30",
    "scope": "Global",
    "theme": "Immunisation",
-   "organiser": "WHO"
+   "organiser": "WHO",
+   "colour": {
+    "hex": "#1F6FB2",
+    "name": "blue",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-04-25-world-malaria-day",
@@ -244,7 +378,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Communicable diseases",
-   "organiser": "WHO"
+   "organiser": "WHO",
+   "colour": {
+    "hex": "#C65A11",
+    "name": "burnt orange",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-05-04-world-asthma-day",
@@ -253,7 +392,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Non-communicable diseases",
-   "organiser": "Observed on the first Tuesday of May (GINA)"
+   "organiser": "Observed on the first Tuesday of May (GINA)",
+   "colour": {
+    "hex": "#3C7DB0",
+    "name": "sky blue",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-05-05-world-hand-hygiene-day",
@@ -262,7 +406,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Infection prevention",
-   "organiser": "WHO"
+   "organiser": "WHO",
+   "colour": {
+    "hex": "#008C95",
+    "name": "turquoise",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-05-08-world-thalassaemia-day",
@@ -271,7 +420,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Non-communicable diseases",
-   "organiser": "Thalassaemia International Federation"
+   "organiser": "Thalassaemia International Federation",
+   "colour": {
+    "hex": "#C8102E",
+    "name": "red",
+    "basis": "campaign"
+   }
   },
   {
    "id": "2027-05-12-international-nurses-day",
@@ -280,7 +434,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Health workforce",
-   "organiser": "International Council of Nurses"
+   "organiser": "International Council of Nurses",
+   "colour": {
+    "hex": "#2B6CB0",
+    "name": "blue",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-05-16-national-dengue-day",
@@ -289,7 +448,12 @@
    "end": null,
    "scope": "India",
    "theme": "Communicable diseases",
-   "organiser": "MoHFW, NCVBDC"
+   "organiser": "MoHFW, NCVBDC",
+   "colour": {
+    "hex": "#8F3B1B",
+    "name": "rust",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-05-17-world-hypertension-day",
@@ -298,7 +462,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Non-communicable diseases",
-   "organiser": "World Hypertension League"
+   "organiser": "World Hypertension League",
+   "colour": {
+    "hex": "#B5273A",
+    "name": "red",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-05-28-menstrual-hygiene-day",
@@ -307,7 +476,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Gender and health",
-   "organiser": "Menstrual Hygiene Day initiative"
+   "organiser": "Menstrual Hygiene Day initiative",
+   "colour": {
+    "hex": "#C92A3B",
+    "name": "red",
+    "basis": "linked"
+   }
   },
   {
    "id": "2027-05-31-world-no-tobacco-day",
@@ -316,7 +490,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Non-communicable diseases",
-   "organiser": "WHO"
+   "organiser": "WHO",
+   "colour": {
+    "hex": "#6B675F",
+    "name": "ash grey",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-06-05-world-environment-day",
@@ -325,7 +504,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Environmental health",
-   "organiser": "UN Environment Programme"
+   "organiser": "UN Environment Programme",
+   "colour": {
+    "hex": "#2E8B2E",
+    "name": "leaf green",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-06-07-world-food-safety-day",
@@ -334,7 +518,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Nutrition and food safety",
-   "organiser": "WHO and FAO"
+   "organiser": "WHO and FAO",
+   "colour": {
+    "hex": "#B7791F",
+    "name": "amber",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-06-14-world-blood-donor-day",
@@ -343,7 +532,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Health systems",
-   "organiser": "WHO"
+   "organiser": "WHO",
+   "colour": {
+    "hex": "#C8102E",
+    "name": "red",
+    "basis": "linked"
+   }
   },
   {
    "id": "2027-06-15-world-elder-abuse-awareness-day",
@@ -352,7 +546,13 @@
    "end": null,
    "scope": "Global",
    "theme": "Healthy ageing",
-   "organiser": "United Nations"
+   "organiser": "United Nations",
+   "colour": {
+    "hex": "#7A4B9A",
+    "name": "purple",
+    "basis": "campaign",
+    "quiet": true
+   }
   },
   {
    "id": "2027-06-19-world-sickle-cell-day",
@@ -361,7 +561,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Non-communicable diseases",
-   "organiser": "United Nations"
+   "organiser": "United Nations",
+   "colour": {
+    "hex": "#8E1B3A",
+    "name": "burgundy",
+    "basis": "linked"
+   }
   },
   {
    "id": "2027-06-21-international-day-of-yoga",
@@ -370,7 +575,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Healthy lifestyles",
-   "organiser": "United Nations"
+   "organiser": "United Nations",
+   "colour": {
+    "hex": "#E2711D",
+    "name": "saffron",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-06-26-international-day-against-drug-abuse-and-illicit-trafficking",
@@ -379,7 +589,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Mental health and substance use",
-   "organiser": "UNODC"
+   "organiser": "UNODC",
+   "colour": {
+    "hex": "#34507A",
+    "name": "slate blue",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-07-01-national-doctors-day",
@@ -388,7 +603,12 @@
    "end": null,
    "scope": "India",
    "theme": "Health workforce",
-   "organiser": "India"
+   "organiser": "India",
+   "colour": {
+    "hex": "#1E6091",
+    "name": "blue",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-07-06-world-zoonoses-day",
@@ -397,7 +617,12 @@
    "end": null,
    "scope": "Global",
    "theme": "One Health",
-   "organiser": "Observed globally"
+   "organiser": "Observed globally",
+   "colour": {
+    "hex": "#6B7A1E",
+    "name": "olive",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-07-11-world-population-day",
@@ -406,7 +631,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Population and family planning",
-   "organiser": "UNFPA"
+   "organiser": "UNFPA",
+   "colour": {
+    "hex": "#E07B00",
+    "name": "orange",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-07-25-world-drowning-prevention-day",
@@ -415,7 +645,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Injury prevention",
-   "organiser": "WHO"
+   "organiser": "WHO",
+   "colour": {
+    "hex": "#0077C8",
+    "name": "blue",
+    "basis": "campaign"
+   }
   },
   {
    "id": "2027-07-28-world-hepatitis-day",
@@ -424,7 +659,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Communicable diseases",
-   "organiser": "WHO"
+   "organiser": "WHO",
+   "colour": {
+    "hex": "#3E9B35",
+    "name": "green",
+    "basis": "linked"
+   }
   },
   {
    "id": "2027-07-29-ors-day",
@@ -433,7 +673,12 @@
    "end": null,
    "scope": "India",
    "theme": "Maternal and child health",
-   "organiser": "India"
+   "organiser": "India",
+   "colour": {
+    "hex": "#E07B39",
+    "name": "orange",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-08-01-world-breastfeeding-week",
@@ -442,7 +687,12 @@
    "end": "2027-08-07",
    "scope": "Global",
    "theme": "Maternal and child health",
-   "organiser": "WABA, WHO and UNICEF"
+   "organiser": "WABA, WHO and UNICEF",
+   "colour": {
+    "hex": "#D4A017",
+    "name": "gold",
+    "basis": "campaign"
+   }
   },
   {
    "id": "2027-08-10-national-deworming-day-round-2",
@@ -451,7 +701,12 @@
    "end": null,
    "scope": "India",
    "theme": "Maternal and child health",
-   "organiser": "MoHFW"
+   "organiser": "MoHFW",
+   "colour": {
+    "hex": "#4C8C2B",
+    "name": "leaf green",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-08-25-national-eye-donation-fortnight",
@@ -460,7 +715,12 @@
    "end": "2027-09-08",
    "scope": "India",
    "theme": "Non-communicable diseases",
-   "organiser": "MoHFW, NPCBVI"
+   "organiser": "MoHFW, NPCBVI",
+   "colour": {
+    "hex": "#2A6F97",
+    "name": "deep blue",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-08-29-national-sports-day",
@@ -469,7 +729,12 @@
    "end": null,
    "scope": "India",
    "theme": "Healthy lifestyles",
-   "organiser": "Government of India"
+   "organiser": "Government of India",
+   "colour": {
+    "hex": "#1D4ED8",
+    "name": "blue",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-09-01-rashtriya-poshan-maah-national-nutrition-month",
@@ -478,7 +743,12 @@
    "end": "2027-09-30",
    "scope": "India",
    "theme": "Nutrition and food safety",
-   "organiser": "Ministry of Women and Child Development"
+   "organiser": "Ministry of Women and Child Development",
+   "colour": {
+    "hex": "#6A8F1B",
+    "name": "harvest green",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-09-01-national-nutrition-week",
@@ -487,7 +757,12 @@
    "end": "2027-09-07",
    "scope": "India",
    "theme": "Nutrition and food safety",
-   "organiser": "India"
+   "organiser": "India",
+   "colour": {
+    "hex": "#C05E14",
+    "name": "carrot orange",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-09-10-world-suicide-prevention-day",
@@ -496,7 +771,13 @@
    "end": null,
    "scope": "Global",
    "theme": "Mental health and substance use",
-   "organiser": "IASP and WHO"
+   "organiser": "IASP and WHO",
+   "colour": {
+    "hex": "#E8A317",
+    "name": "muted yellow",
+    "basis": "campaign",
+    "quiet": true
+   }
   },
   {
    "id": "2027-09-11-world-first-aid-day",
@@ -505,7 +786,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Injury prevention",
-   "organiser": "Observed on the second Saturday of September (IFRC)"
+   "organiser": "Observed on the second Saturday of September (IFRC)",
+   "colour": {
+    "hex": "#D12A2A",
+    "name": "red",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-09-17-world-patient-safety-day",
@@ -514,7 +800,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Health systems",
-   "organiser": "WHO"
+   "organiser": "WHO",
+   "colour": {
+    "hex": "#F28C00",
+    "name": "orange",
+    "basis": "campaign"
+   }
   },
   {
    "id": "2027-09-21-world-alzheimer-s-day",
@@ -523,7 +814,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Healthy ageing",
-   "organiser": "Alzheimer's Disease International"
+   "organiser": "Alzheimer's Disease International",
+   "colour": {
+    "hex": "#6F3FA0",
+    "name": "purple",
+    "basis": "campaign"
+   }
   },
   {
    "id": "2027-09-26-world-contraception-day",
@@ -532,7 +828,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Population and family planning",
-   "organiser": "Observed globally"
+   "organiser": "Observed globally",
+   "colour": {
+    "hex": "#C23B7A",
+    "name": "magenta",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-09-28-world-rabies-day",
@@ -541,7 +842,12 @@
    "end": null,
    "scope": "Global",
    "theme": "One Health",
-   "organiser": "Global Alliance for Rabies Control"
+   "organiser": "Global Alliance for Rabies Control",
+   "colour": {
+    "hex": "#B23A2E",
+    "name": "brick red",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-09-29-world-heart-day",
@@ -550,7 +856,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Non-communicable diseases",
-   "organiser": "World Heart Federation"
+   "organiser": "World Heart Federation",
+   "colour": {
+    "hex": "#D0021B",
+    "name": "red",
+    "basis": "campaign"
+   }
   },
   {
    "id": "2027-10-01-international-day-of-older-persons",
@@ -559,7 +870,26 @@
    "end": null,
    "scope": "Global",
    "theme": "Healthy ageing",
-   "organiser": "United Nations"
+   "organiser": "United Nations",
+   "colour": {
+    "hex": "#874B78",
+    "name": "plum",
+    "basis": "epinava"
+   }
+  },
+  {
+   "id": "2027-10-01-breast-cancer-awareness-month",
+   "title": "Breast Cancer Awareness Month",
+   "start": "2027-10-01",
+   "end": "2027-10-31",
+   "scope": "Global",
+   "theme": "Non-communicable diseases",
+   "organiser": "Observed globally in October",
+   "colour": {
+    "hex": "#E0559A",
+    "name": "pink",
+    "basis": "linked"
+   }
   },
   {
    "id": "2027-10-10-world-mental-health-day",
@@ -568,7 +898,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Mental health and substance use",
-   "organiser": "World Federation for Mental Health"
+   "organiser": "World Federation for Mental Health",
+   "colour": {
+    "hex": "#3A9D45",
+    "name": "green",
+    "basis": "linked"
+   }
   },
   {
    "id": "2027-10-14-world-sight-day",
@@ -577,7 +912,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Non-communicable diseases",
-   "organiser": "Observed on the second Thursday of October (IAPB)"
+   "organiser": "Observed on the second Thursday of October (IAPB)",
+   "colour": {
+    "hex": "#1E73BE",
+    "name": "blue",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-10-15-global-handwashing-day",
@@ -586,7 +926,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Infection prevention",
-   "organiser": "Global Handwashing Partnership"
+   "organiser": "Global Handwashing Partnership",
+   "colour": {
+    "hex": "#0096B4",
+    "name": "aqua",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-10-16-world-food-day",
@@ -595,7 +940,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Nutrition and food safety",
-   "organiser": "FAO"
+   "organiser": "FAO",
+   "colour": {
+    "hex": "#D08A12",
+    "name": "wheat gold",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-10-21-global-iodine-deficiency-disorders-prevention-day",
@@ -604,7 +954,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Nutrition and food safety",
-   "organiser": "Observed globally"
+   "organiser": "Observed globally",
+   "colour": {
+    "hex": "#5A4FA3",
+    "name": "iodine violet",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-10-24-world-polio-day",
@@ -613,7 +968,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Immunisation",
-   "organiser": "Rotary International"
+   "organiser": "Rotary International",
+   "colour": {
+    "hex": "#D32011",
+    "name": "red",
+    "basis": "linked"
+   }
   },
   {
    "id": "2027-10-29-world-stroke-day",
@@ -622,7 +982,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Non-communicable diseases",
-   "organiser": "World Stroke Organization"
+   "organiser": "World Stroke Organization",
+   "colour": {
+    "hex": "#A83262",
+    "name": "crimson",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-11-12-world-pneumonia-day",
@@ -631,7 +996,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Communicable diseases",
-   "organiser": "Stop Pneumonia"
+   "organiser": "Stop Pneumonia",
+   "colour": {
+    "hex": "#0072CE",
+    "name": "blue",
+    "basis": "campaign"
+   }
   },
   {
    "id": "2027-11-14-world-diabetes-day",
@@ -640,7 +1010,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Non-communicable diseases",
-   "organiser": "International Diabetes Federation and WHO"
+   "organiser": "International Diabetes Federation and WHO",
+   "colour": {
+    "hex": "#1F74C4",
+    "name": "blue",
+    "basis": "campaign"
+   }
   },
   {
    "id": "2027-11-15-national-newborn-week",
@@ -649,7 +1024,12 @@
    "end": "2027-11-21",
    "scope": "India",
    "theme": "Maternal and child health",
-   "organiser": "MoHFW"
+   "organiser": "MoHFW",
+   "colour": {
+    "hex": "#B85C8E",
+    "name": "soft pink",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-11-17-world-copd-day",
@@ -658,7 +1038,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Non-communicable diseases",
-   "organiser": "Observed on the third Wednesday of November (GOLD)"
+   "organiser": "Observed on the third Wednesday of November (GOLD)",
+   "colour": {
+    "hex": "#E77A12",
+    "name": "orange",
+    "basis": "linked"
+   }
   },
   {
    "id": "2027-11-18-world-amr-awareness-week",
@@ -667,7 +1052,12 @@
    "end": "2027-11-24",
    "scope": "Global",
    "theme": "Infection prevention",
-   "organiser": "WHO, FAO, UNEP and WOAH"
+   "organiser": "WHO, FAO, UNEP and WOAH",
+   "colour": {
+    "hex": "#2E9BD6",
+    "name": "light blue",
+    "basis": "campaign"
+   }
   },
   {
    "id": "2027-11-19-world-toilet-day",
@@ -676,7 +1066,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Environmental health",
-   "organiser": "United Nations"
+   "organiser": "United Nations",
+   "colour": {
+    "hex": "#1E88A8",
+    "name": "teal blue",
+    "basis": "epinava"
+   }
   },
   {
    "id": "2027-12-01-world-aids-day",
@@ -685,7 +1080,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Communicable diseases",
-   "organiser": "UNAIDS"
+   "organiser": "UNAIDS",
+   "colour": {
+    "hex": "#C8102E",
+    "name": "red",
+    "basis": "campaign"
+   }
   },
   {
    "id": "2027-12-03-international-day-of-persons-with-disabilities",
@@ -694,7 +1094,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Disability and inclusion",
-   "organiser": "United Nations"
+   "organiser": "United Nations",
+   "colour": {
+    "hex": "#6D3FA9",
+    "name": "purple",
+    "basis": "linked"
+   }
   },
   {
    "id": "2027-12-12-universal-health-coverage-day",
@@ -703,7 +1108,12 @@
    "end": null,
    "scope": "Global",
    "theme": "Health systems",
-   "organiser": "United Nations"
+   "organiser": "United Nations",
+   "colour": {
+    "hex": "#0E7FB8",
+    "name": "blue",
+    "basis": "epinava"
+   }
   }
  ]
 }

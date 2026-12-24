@@ -30,10 +30,13 @@ project:
     - health-tools/tools.css
     - report.js
     - card-feed.js
+    - day-colour.js
     - firebase-config.json
     - CNAME
     - data/calendar-2027.json
     - data/epinava-health-calendar-2027.ics
+    - data/festivals-2027.json
+    - data/epinava-festivals-2027.ics
     - gjph/*.html
     - journal/*.html
 
@@ -162,6 +165,7 @@ format:
       - publichealth.scss
       - epinava.scss
     toc: true
+    include-in-header: _day-colour-include.html
     include-after-body: _report-include.html
     number-sections: false
     smooth-scroll: true

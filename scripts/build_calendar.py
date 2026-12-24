@@ -1,8 +1,9 @@
 """Build the Epinava public health calendar for one year.
 
-Writes data/calendar-<year>.json (for the website) and
+Writes data/calendar-<year>.json (for the website),
 data/epinava-health-calendar-<year>.ics (to import or subscribe to in
-Google Calendar, Outlook or Apple Calendar). Days defined by a rule such as
+Google Calendar, Outlook or Apple Calendar) and the list of dates and colours
+inside day-colour.js, which gives the whole site the colour of the day. Days defined by a rule such as
 "second Thursday of March" are calculated for the year. Standard library only.
 
 Usage: python scripts/build_calendar.py 2027
@@ -95,6 +96,7 @@ EVENTS = [
     ("World Rabies Day", D(9, 28), None, G, "One Health", "Global Alliance for Rabies Control"),
     ("World Heart Day", D(9, 29), None, G, "Non-communicable diseases", "World Heart Federation"),
     ("International Day of Older Persons", D(10, 1), None, G, "Healthy ageing", "United Nations"),
+    ("Breast Cancer Awareness Month", D(10, 1), D(10, 31), G, "Non-communicable diseases", "Observed globally in October"),
     ("World Mental Health Day", D(10, 10), None, G, "Mental health and substance use", "World Federation for Mental Health"),
     ("World Sight Day", nth_weekday(10, THU, 2), None, G, "Non-communicable diseases", "Observed on the second Thursday of October (IAPB)"),
     ("Global Handwashing Day", D(10, 15), None, G, "Infection prevention", "Global Handwashing Partnership"),
@@ -113,6 +115,95 @@ EVENTS = [
     ("Universal Health Coverage Day", D(12, 12), None, G, "Health systems", "United Nations"),
 ]
 
+# The site's colour on each day: title -> (colour, its name, where it comes from[, how]).
+#   "campaign": the organiser, WHO or the UN uses this colour for the day
+#   "linked":   widely used for the topic, but not confirmed by the day's organiser
+#   "epinava":  no recognised colour was found, so Epinava picked one
+# "quiet" gives muted colours, for days of mourning or violence. "first" settles a tie:
+# when two events of the same length start on the same day, this one gives the colour.
+CAMPAIGN, LINKED, OWN = "campaign", "linked", "epinava"
+COLOURS = {
+    "National Youth Day": ("#E07A00", "saffron", OWN),
+    "National Girl Child Day": ("#D6458B", "pink", OWN),
+    "Anti-Leprosy Day (Sparsh Leprosy Awareness Campaign begins)": ("#3F5E8C", "slate blue", OWN, "quiet", "first"),
+    "World Neglected Tropical Diseases Day": ("#E8730C", "orange", LINKED),
+    "World Leprosy Day": ("#2F6DB5", "blue", OWN),
+    "World Cancer Day": ("#FF7342", "orange", CAMPAIGN),
+    "International Day of Zero Tolerance for Female Genital Mutilation": ("#6B5B8C", "muted violet", OWN, "quiet"),
+    "International Epilepsy Day": ("#7B3FA0", "purple", CAMPAIGN),
+    "National Deworming Day (round 1)": ("#4C8C2B", "leaf green", OWN),
+    "International Day of Women and Girls in Science": ("#5B4BB7", "indigo", OWN),
+    "Rare Disease Day": ("#D6177A", "pink", CAMPAIGN, "first"),
+    "National Science Day": ("#2563B8", "blue", OWN),
+    "World Hearing Day": ("#0077B6", "blue", OWN),
+    "International Women's Day": ("#7B2D8E", "purple", CAMPAIGN),
+    "World Kidney Day": ("#C8501E", "burnt orange", OWN),
+    "National Vaccination Day": ("#1F6FB2", "blue", OWN),
+    "World Oral Health Day": ("#0086A8", "aqua", OWN),
+    "World Down Syndrome Day": ("#1D5FBF", "blue", CAMPAIGN),
+    "World Water Day": ("#0A7EC2", "water blue", OWN),
+    "World Tuberculosis Day": ("#C8102E", "red", CAMPAIGN),
+    "World Autism Awareness Day": ("#C99700", "gold", LINKED),
+    "World Health Day": ("#0093D5", "WHO blue", OWN),
+    "National Safe Motherhood Day": ("#C2476F", "rose", OWN),
+    "World Chagas Disease Day": ("#8A5A2B", "earth brown", OWN),
+    "World Haemophilia Day": ("#C8102E", "red", CAMPAIGN),
+    "World Immunization Week": ("#1F6FB2", "blue", OWN),
+    "World Malaria Day": ("#C65A11", "burnt orange", OWN),
+    "World Asthma Day": ("#3C7DB0", "sky blue", OWN),
+    "World Hand Hygiene Day": ("#008C95", "turquoise", OWN),
+    "World Thalassaemia Day": ("#C8102E", "red", CAMPAIGN),
+    "International Nurses Day": ("#2B6CB0", "blue", OWN),
+    "National Dengue Day": ("#8F3B1B", "rust", OWN),
+    "World Hypertension Day": ("#B5273A", "red", OWN),
+    "Menstrual Hygiene Day": ("#C92A3B", "red", LINKED),
+    "World No Tobacco Day": ("#6B675F", "ash grey", OWN),
+    "World Environment Day": ("#2E8B2E", "leaf green", OWN),
+    "World Food Safety Day": ("#B7791F", "amber", OWN),
+    "World Blood Donor Day": ("#C8102E", "red", LINKED),
+    "World Elder Abuse Awareness Day": ("#7A4B9A", "purple", CAMPAIGN, "quiet"),
+    "World Sickle Cell Day": ("#8E1B3A", "burgundy", LINKED),
+    "International Day of Yoga": ("#E2711D", "saffron", OWN),
+    "International Day against Drug Abuse and Illicit Trafficking": ("#34507A", "slate blue", OWN),
+    "National Doctors' Day": ("#1E6091", "blue", OWN),
+    "World Zoonoses Day": ("#6B7A1E", "olive", OWN),
+    "World Population Day": ("#E07B00", "orange", OWN),
+    "World Drowning Prevention Day": ("#0077C8", "blue", CAMPAIGN),
+    "World Hepatitis Day": ("#3E9B35", "green", LINKED),
+    "ORS Day": ("#E07B39", "orange", OWN),
+    "World Breastfeeding Week": ("#D4A017", "gold", CAMPAIGN),
+    "National Deworming Day (round 2)": ("#4C8C2B", "leaf green", OWN),
+    "National Eye Donation Fortnight": ("#2A6F97", "deep blue", OWN),
+    "National Sports Day": ("#1D4ED8", "blue", OWN),
+    "Rashtriya Poshan Maah (National Nutrition Month)": ("#6A8F1B", "harvest green", OWN),
+    "National Nutrition Week": ("#C05E14", "carrot orange", OWN),
+    "World Suicide Prevention Day": ("#E8A317", "muted yellow", CAMPAIGN, "quiet"),
+    "World First Aid Day": ("#D12A2A", "red", OWN),
+    "World Patient Safety Day": ("#F28C00", "orange", CAMPAIGN),
+    "World Alzheimer's Day": ("#6F3FA0", "purple", CAMPAIGN),
+    "World Contraception Day": ("#C23B7A", "magenta", OWN),
+    "World Rabies Day": ("#B23A2E", "brick red", OWN),
+    "World Heart Day": ("#D0021B", "red", CAMPAIGN),
+    "International Day of Older Persons": ("#874B78", "plum", OWN),
+    "Breast Cancer Awareness Month": ("#E0559A", "pink", LINKED),
+    "World Mental Health Day": ("#3A9D45", "green", LINKED),
+    "World Sight Day": ("#1E73BE", "blue", OWN),
+    "Global Handwashing Day": ("#0096B4", "aqua", OWN),
+    "World Food Day": ("#D08A12", "wheat gold", OWN),
+    "Global Iodine Deficiency Disorders Prevention Day": ("#5A4FA3", "iodine violet", OWN),
+    "World Polio Day": ("#D32011", "red", LINKED),
+    "World Stroke Day": ("#A83262", "crimson", OWN),
+    "World Pneumonia Day": ("#0072CE", "blue", CAMPAIGN),
+    "World Diabetes Day": ("#1F74C4", "blue", CAMPAIGN),
+    "National Newborn Week": ("#B85C8E", "soft pink", OWN),
+    "World COPD Day": ("#E77A12", "orange", LINKED),
+    "World AMR Awareness Week": ("#2E9BD6", "light blue", CAMPAIGN),
+    "World Toilet Day": ("#1E88A8", "teal blue", OWN),
+    "World AIDS Day": ("#C8102E", "red", CAMPAIGN),
+    "International Day of Persons with Disabilities": ("#6D3FA9", "purple", LINKED),
+    "Universal Health Coverage Day": ("#0E7FB8", "blue", OWN),
+}
+
 
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:60]
@@ -122,6 +213,8 @@ events = []
 for title, start, end, scope, theme, org in sorted(EVENTS, key=lambda e: e[1]):
     events.append({"id": f"{start.isoformat()}-{slug(title)}", "title": title, "start": start.isoformat(),
                    "end": end.isoformat() if end else None, "scope": scope, "theme": theme, "organiser": org})
+    hexcode, name, basis, *how = COLOURS[title]        # a new event needs a colour too
+    events[-1]["colour"] = {"hex": hexcode, "name": name, "basis": basis, **{h: True for h in how}}
 
 out = {"year": YEAR, "generated": dt.date.today().isoformat(),
        "note": "Dates set by a rule (for example 'second Thursday of March') are calculated. Check the organiser's announcement for theme and any change of date.",
@@ -149,3 +242,15 @@ for e in events:
 lines.append("END:VCALENDAR")
 (ROOT / "data" / f"epinava-health-calendar-{YEAR}.ics").write_text("\r\n".join(lines) + "\r\n", encoding="utf-8", newline="")
 print(f"{len(events)} events for {YEAR}")
+
+# The dates and colours inside day-colour.js, from every year's calendar.
+days = []
+for f in sorted((ROOT / "data").glob("calendar-*.json")):
+    for e in json.loads(f.read_text(encoding="utf-8"))["events"]:
+        c = e.get("colour")
+        if c:
+            days.append([e["id"], e["title"], e["start"], e["end"] or e["start"], c["hex"], c["name"],
+                         ("q" if c.get("quiet") else "") + ("f" if c.get("first") else "")])
+js = ROOT / "day-colour.js"
+block = "/*DAYS*/[\n" + ",\n".join("    " + json.dumps(d, ensure_ascii=False) for d in days) + "\n  ]/*END*/"
+js.write_text(re.sub(r"/\*DAYS\*/.*?/\*END\*/", lambda m: block, js.read_text(encoding="utf-8"), flags=re.S), encoding="utf-8")
