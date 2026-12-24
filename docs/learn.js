@@ -104,7 +104,7 @@ const TRY = {
       act.replaceChildren(btns(['Exclude', 'Maybe', 'Include'], () => 0, i => vote('emi'[i])));
     };
     let x0 = null, dx = 0;
-    card.onpointerdown = e => { x0 = e.clientX; dx = 0; };
+    card.onpointerdown = e => { x0 = e.clientX; dx = 0; try { card.setPointerCapture(e.pointerId); } catch (err) { /* old browser */ } };
     card.onpointermove = e => { if (x0 == null || at >= C.length) return; dx = e.clientX - x0; if (Math.abs(dx) > 8) card.style.transform = `translateX(${dx}px) rotate(${dx / 30}deg)`; };
     card.onpointerup = card.onpointerleave = () => { if (x0 == null) return; x0 = null; if (Math.abs(dx) > 80) vote(dx > 0 ? 'i' : 'e'); else card.style.transform = ''; dx = 0; };
     card.onpointercancel = () => { x0 = null; dx = 0; card.style.transform = ''; };
@@ -164,8 +164,8 @@ const TRY = {
     draw(); return ['Build a forest plot from five made-up trials', hold];
   },
   spread(box) {
-    const dev = [-.62, .5, -.3, .74, -.1, .2], v = [.02, .03, .012, .04, .01, .025], hold = el('div', {}), X = l => 180 + l * 130;
-    const draw = q => { const y = dev.map(d => .25 + d * q * .9), p = pool(y, v, true), I = Math.round(Math.max(0, 100 * (p.Q - 5) / p.Q)) || 0, note = say();
+    const dev = [-.62, .5, -.3, .74, -.1, .2], v = [.02, .03, .012, .04, .01, .025], hold = el('div', {}), X = l => 180 + l * 105;
+    const draw = q => { const y = dev.map(d => .25 + d * q * 1.3), p = pool(y, v, true), I = Math.round(Math.max(0, 100 * (p.Q - 5) / p.Q)) || 0, note = say();
       tell(note, I <= 40 ? 'The studies tell nearly the same story. What is left may be chance.' : I < 75 ? 'They differ more than chance would explain. Look for a reason you planned to check, such as dose or setting.' : 'They tell different stories. One average could mislead, so describe the studies side by side instead.', I <= 40 ? '' : I < 75 ? 'mid' : 'no');
       hold.replaceChildren(pic(360, 168, `Six studies. I squared is ${I} percent`, sv('line', {x1: X(0), x2: X(0), y1: 8, y2: 128, stroke: '#4a5a55'}), y.map((m, i) => { const w = 1.96 * Math.sqrt(v[i]), yy = 18 + i * 19; return [sv('line', {x1: X(m - w), x2: X(m + w), y1: yy, y2: yy, stroke: D, 'stroke-width': 1.5}), sv('rect', {x: X(m) - 5, y: yy - 5, width: 10, height: 10, fill: G})]; }),
         sv('text', {x: 8, y: 152}, 'I\u00b2'), sv('rect', {x: 34, y: 140, width: 260, height: 14, rx: 7, fill: '#e3ebe8'}), sv('rect', {x: 34, y: 140, width: Math.max(14, 2.6 * I), height: 14, rx: 7, fill: I <= 40 ? G : I < 75 ? A : R}), sv('text', {x: 352, y: 153, 'text-anchor': 'end', 'font-weight': 800, 'font-size': 16}, I + '%')), note); };
