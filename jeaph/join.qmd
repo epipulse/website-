@@ -13,9 +13,15 @@ toc: false
 .jn-role { background:var(--gj-card); border:1px solid var(--gj-line); border-radius:1rem; padding:1rem 1.2rem; }
 .jn-role h3 { margin:.1rem 0 .4rem; }
 .jn-role ul { padding-left:1.1rem; font-size:.9rem; margin:.3rem 0; }
-.jn-tabs { display:flex; gap:.5rem; margin:1rem 0; }
-.jn-tabs button { border:1px solid #0e6b61; background:#fff; color:#0e6b61; border-radius:999px; padding:.45rem 1.1rem; font-weight:700; cursor:pointer; }
-.jn-tabs button.on { background:#0e6b61; color:#fff; }
+.jn-pick { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:.6rem; }
+.jn-opt { display:flex; gap:.55rem; align-items:flex-start; border:2px solid var(--gj-line); border-radius:.9rem; padding:.7rem .8rem; cursor:pointer; font-weight:400; margin:0; }
+.gj-form .jn-opt { display:flex; flex-direction:row; }
+.gj-form .jn-opt input { width:auto; flex:none; display:inline-block; margin:.25rem 0 0; accent-color:#0e6b61; }
+.jn-opt b { display:block; } .jn-opt small { color:#5b6b66; font-size:.82rem; }
+.jn-opt:has(input:checked) { border-color:#0e6b61; background:#eef6f2; }
+.jn-note { margin:.6rem 0 0; font-size:.88rem; color:#0e6b61; font-weight:600; }
+.jn-ed { border-left:4px solid #14532d !important; background:#f3f8f5; }
+.jn-badge { font-size:.72rem; font-weight:600; background:#14532d; color:#fff; border-radius:999px; padding:.1rem .5rem; margin-left:.3rem; vertical-align:middle; }
 .jn-row { display:grid; grid-template-columns:1fr 1fr; gap:0 1rem; }
 @media (max-width:700px) { .jn-row { grid-template-columns:1fr; } }
 .jn-err { color:#b91c1c; font-size:.82rem; font-weight:600; }
@@ -52,14 +58,18 @@ JEAPH is built by practitioners, programme officers, teachers and researchers. W
   </div>
 </div>
 
-<div class="jn-tabs">
-  <button type="button" id="t-rev" class="on">Apply as reviewer</button>
-  <button type="button" id="t-ed">Apply for the editorial board</button>
-</div>
-
 <form class="gj-form" id="jn-form" novalidate>
   <fieldset>
-    <legend>About you</legend>
+    <legend>1 · What would you like to do?</legend>
+    <div class="jn-pick">
+      <label class="jn-opt"><input type="radio" name="j-mode" value="reviewer" checked><span><b>Review manuscripts</b><small>Peer reviewer. The shortest form.</small></span></label>
+      <label class="jn-opt"><input type="radio" name="j-mode" value="editor"><span><b>Join the editorial board</b><small>Adds 3 questions: role, why, time.</small></span></label>
+      <label class="jn-opt"><input type="radio" name="j-mode" value="both"><span><b>Both</b><small>Review now, and be considered for the board.</small></span></label>
+    </div>
+    <p class="jn-note" id="j-mode-note"></p>
+  </fieldset>
+  <fieldset>
+    <legend>2 · About you</legend>
     <div class="jn-row">
       <div><label for="j-name">Full name *</label><input type="text" id="j-name" autocomplete="name"></div>
       <div><label for="j-email">Email *</label><input type="email" id="j-email" autocomplete="email"></div>
@@ -84,7 +94,7 @@ JEAPH is built by practitioners, programme officers, teachers and researchers. W
   </fieldset>
 
   <fieldset>
-    <legend>Your expertise</legend>
+    <legend>3 · Your expertise</legend>
     <label for="j-mesh">Subject areas <span class="hint">Start typing and pick MeSH terms, e.g. "tuberculosis", "hypertension", "occupational"</span></label>
     <input type="text" id="j-mesh" autocomplete="off">
     <div class="gj-suggest" id="j-mesh-s"></div>
@@ -108,8 +118,8 @@ JEAPH is built by practitioners, programme officers, teachers and researchers. W
     <textarea id="j-prev"></textarea>
   </fieldset>
 
-  <fieldset id="j-ed-only" style="display:none">
-    <legend>Editorial board</legend>
+  <fieldset id="j-ed-only" class="jn-ed" hidden>
+    <legend>4 · Editorial board <span class="jn-badge">only because you chose the board</span></legend>
     <label for="j-role">Role you are applying for *</label>
     <select id="j-role">
       <option value="">Choose…</option>
@@ -125,7 +135,7 @@ JEAPH is built by practitioners, programme officers, teachers and researchers. W
   </fieldset>
 
   <fieldset>
-    <legend>Declarations</legend>
+    <legend><span id="j-decl-n">4</span> · Declarations</legend>
     <label for="j-coi">Competing interests <span class="hint">industry funding, consultancies, or "None"</span></label>
     <input type="text" id="j-coi" value="None">
     <label class="chk"><input type="checkbox" id="j-cope"> I will follow the <a href="https://publicationethics.org/guidance/guideline/ethical-guidelines-peer-reviewers" target="_blank" rel="noopener">COPE ethical guidelines for peer reviewers</a>, keep manuscripts confidential, and will not upload them to AI tools. *</label>
@@ -134,7 +144,7 @@ JEAPH is built by practitioners, programme officers, teachers and researchers. W
 
   <div class="jn-err" id="j-err"></div>
   <p>
-    <button type="submit" class="gj-btn">Send application</button>
+    <button type="submit" class="gj-btn" id="j-send">Send reviewer application</button>
     <button type="button" class="gj-btn ghost" id="j-copy">Copy as text</button>
   </p>
   <div class="jn-ok" id="j-ok">Your email app should now open with the application ready to send to <b class="gj-email"></b>. If it does not, use <b>Copy as text</b> and paste it into an email. We reply to every application within 14 days.</div>
@@ -144,13 +154,21 @@ JEAPH is built by practitioners, programme officers, teachers and researchers. W
 (async function () {
   const $ = id => document.getElementById(id);
   let mode = 'reviewer', mesh = [];
+  const board = () => mode !== 'reviewer';
+  const NOTE = {reviewer: 'You are applying as a peer reviewer: 4 short sections.',
+    editor: 'You are applying for the editorial board: section 4 below asks your role, why you want to join and your time.',
+    both: 'You are applying to review and for the editorial board: section 4 below asks your role, why you want to join and your time.'};
+  const SEND = {reviewer: 'Send reviewer application', editor: 'Send editorial board application', both: 'Send application (reviewer and board)'};
   function setMode(m) {
     mode = m;
-    $('t-rev').classList.toggle('on', m === 'reviewer'); $('t-ed').classList.toggle('on', m === 'editor');
-    $('j-ed-only').style.display = m === 'editor' ? '' : 'none';
+    document.querySelectorAll('[name=j-mode]').forEach(r => { r.checked = r.value === m; });
+    $('j-ed-only').hidden = !board();
+    $('j-decl-n').textContent = board() ? '5' : '4';
+    $('j-mode-note').textContent = NOTE[m]; $('j-send').textContent = SEND[m];
   }
-  $('t-rev').onclick = () => setMode('reviewer'); $('t-ed').onclick = () => setMode('editor');
-  if (new URLSearchParams(location.search).get('role') === 'editor') setMode('editor');
+  document.querySelectorAll('[name=j-mode]').forEach(r => r.addEventListener('change', () => setMode(r.value)));
+  const want = new URLSearchParams(location.search).get('role');
+  setMode(want === 'editor' || want === 'both' ? want : 'reviewer');
 
   const data = await GJ.load();
   $('j-steps').replaceChildren(...data.stages.map(s => GJ.el('label', {class: 'chk'}, GJ.el('input', {type: 'checkbox', value: GJ.tagOf(data, s.id)}), GJ.tagOf(data, s.id))));
@@ -180,7 +198,7 @@ JEAPH is built by practitioners, programme officers, teachers and researchers. W
   function validate() {
     const errs = [];
     const req = [['j-name', 'name'], ['j-email', 'email'], ['j-aff', 'institution'], ['j-pos', 'position'], ['j-country', 'country'], ['j-deg', 'qualification']];
-    if (mode === 'editor') req.push(['j-role', 'role'], ['j-why', 'reason for joining']);
+    if (board()) req.push(['j-role', 'role'], ['j-why', 'reason for joining']);
     req.forEach(([id, l]) => { if (!$(id).value.trim()) errs.push(l); });
     if ($('j-email').value && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($('j-email').value)) errs.push('a valid email');
     const orcid = $('j-orcid').value.trim();
@@ -194,19 +212,19 @@ JEAPH is built by practitioners, programme officers, teachers and researchers. W
   function text() {
     const v = id => $(id).value.trim();
     const lines = [
-      `JEAPH ${mode === 'editor' ? 'EDITORIAL BOARD' : 'REVIEWER'} APPLICATION`, '',
+      `JEAPH ${{reviewer: 'REVIEWER', editor: 'EDITORIAL BOARD', both: 'REVIEWER AND EDITORIAL BOARD'}[mode]} APPLICATION`, '',
       `Name: ${v('j-name')}`, `Email: ${v('j-email')}`, `Institution: ${v('j-aff')}`, `Position: ${v('j-pos')}`,
       `Country: ${v('j-country')}`, `ORCID: ${v('j-orcid') || '-'}`, `Qualification: ${v('j-deg')}`, '',
       `Subject areas (MeSH): ${mesh.join('; ')}`, `Methods: ${checked('j-methods').join('; ') || '-'}`,
       `Steps on the path: ${checked('j-steps').join('; ') || '-'}`, '', 'Recent publications:', v('j-pubs') || '-', '',
       'Reviewing / editorial experience:', v('j-prev') || '-'];
-    if (mode === 'editor') lines.push('', `Role: ${v('j-role')}`, `Time available: ${v('j-hours')}`, '', 'Why I want to join:', v('j-why'));
+    if (board()) lines.push('', `Role: ${v('j-role')}`, `Time available: ${v('j-hours')}`, '', 'Why I want to join:', v('j-why'));
     lines.push('', `Competing interests: ${v('j-coi') || 'None'}`, 'Agrees to COPE reviewer guidelines and confidentiality: yes', 'Agrees to be listed if appointed: yes');
     return lines.join('\n');
   }
   $('jn-form').addEventListener('submit', e => {
     e.preventDefault(); if (!validate()) return;
-    const subject = `JEAPH ${mode === 'editor' ? 'editorial board' : 'reviewer'} application: ${$('j-name').value.trim()}`;
+    const subject = `JEAPH ${{reviewer: 'reviewer', editor: 'editorial board', both: 'reviewer and editorial board'}[mode]} application: ${$('j-name').value.trim()}`;
     if (!GJ.EMAIL) { alert('The journal email address is not set up yet. Use Copy as text and keep it until the address is published.'); return; }
     location.href = `mailto:${GJ.EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text())}`;
     $('j-ok').style.display = 'block';
