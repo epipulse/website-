@@ -45,9 +45,20 @@
    "t": "- [Data cleaning workflow](ai_with_r.qmd), with or without AI\n- [Community](community.qmd) discussion board"
   },
   {
-   "k": "-",
-   "lab": "Ready-made part",
-   "say": ":::"
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "[Research consortium](research_consortium.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Find people to work with, or start a project of your own. Sign-ups are not open yet."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Open project calls, for any type of study\n- [SRMA consortium](srma_consortium.qmd), for early career researchers"
   },
   {
    "k": "h",
@@ -58,7 +69,7 @@
   {
    "k": "-",
    "lab": "Table",
-   "say": "You are Start with --- --- New to systematic reviews [Review tutorial](srma_tutorial.qmd) "
+   "say": "You are Start with --- --- Looking for a team or a project [Research consortium](research_"
   },
   {
    "k": "h",

@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Small mentored teams of early career researchers doing systematic reviews and meta-analyses together: open projects, how a review runs, registering on PROSPERO, and templates.">
+
+<title>SRMA consortium for early career researchers – Epinava</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./images/epinava-mark.svg" rel="icon" type="image/svg+xml">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-294b02f5807812279e1b85b688049ef9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<!-- The colour of the health day (day-colour.js). Loaded before the page is drawn, so it never flashes green first. -->
+<script>
+document.write('<script src="' + ((document.querySelector('meta[name="quarto:offset"]') || {}).content || './') + 'day-colour.js?v=241224"><\/script>');
+</script>
+
+
+<meta property="og:title" content="SRMA consortium for early career researchers – Epinava">
+<meta property="og:description" content="Small mentored teams of early career researchers doing systematic reviews and meta-analyses together: open projects, how a review runs, registering on PROSPERO, and templates.">
+<meta property="og:site_name" content="Epinava">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-xl " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./images/epinava-logo.svg" alt="Epinava: Evidence, Equity, Action" class="navbar-logo light-content">
+    <img src="./images/epinava-logo.svg" alt="Epinava: Evidence, Equity, Action" class="navbar-logo dark-content">
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
+        <li>
+    <a class="dropdown-item" href="./about.html">
+ <span class="dropdown-text">About us</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./programs.html">
+ <span class="dropdown-text">Programmes</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./impact.html">
+ <span class="dropdown-text">Impact</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./transparency.html">
+ <span class="dropdown-text">Transparency</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-what-we-do" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">What we do</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-what-we-do">    
+        <li>
+    <a class="dropdown-item" href="./services.html">
+ <span class="dropdown-text">All services</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./health_data_analysis_service.html">
+ <span class="dropdown-text">Health data analysis and research</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./ncd_support_service.html">
+ <span class="dropdown-text">NCD prevention and management</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./mcah_support_service.html">
+ <span class="dropdown-text">Maternal, child and adolescent health</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./environmental_health_service.html">
+ <span class="dropdown-text">Environmental and occupational health</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./education_capacity_service.html">
+ <span class="dropdown-text">Education and capacity building</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./book_appointment.html">
+ <span class="dropdown-text">Book an appointment</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./online_consultations.html">
+ <span class="dropdown-text">Online consultations</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-resources" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Resources</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-resources">    
+        <li>
+    <a class="dropdown-item" href="./resources.html">
+ <span class="dropdown-text">All resources</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./calculators.html">
+ <span class="dropdown-text">Calculators</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./community_medicine/index.html">
+ <span class="dropdown-text">Case taking</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./caregrid.html">
+ <span class="dropdown-text">CareGrid app</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-research-hub" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Research hub</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-research-hub">    
+        <li>
+    <a class="dropdown-item" href="./research_hub.html">
+ <span class="dropdown-text">About the hub</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./systematic_reviews.html">
+ <span class="dropdown-text">Systematic reviews</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./viruvi.html">
+ <span class="dropdown-text">Viruvi review app</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./public_health_data_analysis.html">
+ <span class="dropdown-text">Data analysis with R</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./research_consortium.html">
+ <span class="dropdown-text">Research consortium</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./srma_consortium.html">
+ <span class="dropdown-text">SRMA consortium</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-news-and-opportunities" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">News and opportunities</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-news-and-opportunities">    
+        <li>
+    <a class="dropdown-item" href="./public_health_news.html">
+ <span class="dropdown-text">Public health news</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./opportunities.html">
+ <span class="dropdown-text">Funding, calls and workshops</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./public_health_calendar.html">
+ <span class="dropdown-text">Health calendar 2027</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./jeaph/index.html"> 
+<span class="menu-text">Journal (JEAPH)</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-get-involved" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Get involved</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-get-involved">    
+        <li>
+    <a class="dropdown-item" href="./volunteer.html">
+ <span class="dropdown-text">Volunteer</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./community.html">
+ <span class="dropdown-text">Community</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./contact.html">
+ <span class="dropdown-text">Contact</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./support_us.html"> 
+<span class="menu-text">Support us</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">SRMA consortium for early career researchers</h1>
+</div>
+
+<div>
+  <div class="description">
+    Small mentored teams of early career researchers doing systematic reviews and meta-analyses together: open projects, how a review runs, registering on PROSPERO, and templates.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<link rel="stylesheet" href="consortium.css">
+<style>
+.sc-steps{list-style:none;margin:1rem 0 1.4rem;padding:0}
+.sc-steps>li{display:grid;grid-template-columns:7.5rem 1fr;gap:0 1.2rem;padding:0 0 1.3rem}
+.sc-steps .when{font-size:.88rem;font-weight:600;color:#0e6b61;padding-top:.15rem;text-align:right}
+.sc-steps .what{border-left:2px solid #0e6b61;padding:0 0 .2rem 1.2rem;position:relative}
+.sc-steps .what::before{content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;background:#0e6b61}
+.sc-steps h3{font-size:1.1rem;margin:0 0 .25rem}
+.sc-steps p{margin:0 0 .35rem}
+.sc-roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:0 2rem;margin:1rem 0 1.2rem}
+.sc-roles div{border-top:1px solid #dde6e2;padding:.8rem 0}
+.sc-roles b{color:#0b2f2a}
+.sc-roles p{margin:.15rem 0 0;font-size:.96rem}
+@media (max-width:700px){
+ .sc-steps>li{grid-template-columns:1fr}
+ .sc-steps .when{text-align:left;padding:0 0 .1rem 1.35rem}
+ .sc-steps .what{padding-left:1.2rem}
+}
+</style>
+<section id="srma-consortium-for-early-career-researchers" class="level1">
+<h1>SRMA consortium for early career researchers</h1>
+<p><span class="rc-lead">Learn systematic reviews by doing one, in a small team with a mentor.</span></p>
+<div id="rc" class="rc" data-con="srma"></div>
+<noscript><p>Please turn on JavaScript to see the projects.</p></noscript>
+<script src="consortium.js"></script>
+<section id="how-a-review-works" class="level2">
+<h2 class="anchored" data-anchor-id="how-a-review-works">How a review works</h2>
+<details class="rc-f" id="expect"><summary><b>What to expect</b> <span>Five or six people, a few hours a week, about a year.</span></summary><div>
+<ul>
+<li><strong>Team:</strong> five or six people, with at least two reviewers and a mentor.</li>
+<li><strong>Time:</strong> <span class="sc-prop">3 to 5 hours a week, for about a year.</span></li>
+<li><strong>Cost:</strong> nothing to join, and nobody is paid.</li>
+<li><strong>Before you start:</strong> a short practice exercise. Our free <a href="./srma_tutorial.html">step-by-step tutorial</a> shows the whole path.</li>
+</ul>
+<p>A systematic review finds, judges and brings together all the studies on one question. A meta-analysis combines their results into one estimate, when the studies are alike enough. The <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-01">Cochrane Handbook</a> says reviews should be done by a team, and encourages first-time authors to work with experienced ones. Many early career researchers have no such team near them.</p>
+</div></details>
+<details class="rc-f" id="roles"><summary><b>Who does what in a team</b> <span>Lead, mentor, reviewers, search, analysis, adviser.</span></summary><div>
+<div class="sc-roles">
+<div><b>Project lead</b><p>An early career member. Runs the plan, the meetings and the writing.</p></div>
+<div><b>Mentor</b><p>Checks the question, protocol, analysis and draft. Guides, and does not take over.</p></div>
+<div><b>Reviewers, at least two</b><p>Screen studies, collect data and judge risk of bias, each working separately.</p></div>
+<div><b>Search lead</b><p>Builds and records the searches, with a librarian's advice where we can get it.</p></div>
+<div><b>Analysis lead</b><p>Plans and runs the statistics. A second person repeats the main result.</p></div>
+<div><b>Topic adviser</b><p>Knows the health problem and the setting. The mentor or a member can fill this role.</p></div>
+</div>
+<p>One person can hold two roles. The project lead and the mentor are always different people.</p>
+</div></details>
+<details class="rc-f" id="path"><summary><b>The path of one review</b> <span>Eight steps, from the question to the journal.</span></summary><div>
+<p>The months are our estimate for a small team working part-time. In a <a href="https://pubmed.ncbi.nlm.nih.gov/28242767/">study of 195 registered reviews</a>, finishing and publishing took 67 weeks on average, with about five authors.</p>
+<ol class="sc-steps">
+<li><div class="when">Month 1</div><div class="what"><h3 class="anchored">Question</h3><p>Write one clear question. Search PROSPERO, the Cochrane Library and PubMed for reviews that already answer it, and change or drop the question if one does.</p></div></li>
+<li><div class="when">Months 2 to 3</div><div class="what"><h3 class="anchored">Protocol</h3><p>Write down the methods before seeing the results, then register them on <a href="https://www.crd.york.ac.uk/prospero/">PROSPERO</a>, which is free. We register before screening starts. PROSPERO refuses reviews that have begun data extraction, and publishes a record only when every named author has approved it. It doesn't take scoping reviews, so those need another public registry.</p></div></li>
+<li><div class="when">Month 4</div><div class="what"><h3 class="anchored">Search</h3><p>Search at least two databases, because <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04">MEDLINE alone is not enough</a>. Add trial registers when the question is about treatments. Someone other than the search lead checks each strategy before it is run, a librarian if possible, and every search is saved with its date.</p></div></li>
+<li><div class="when">Months 4 to 6</div><div class="what"><h3 class="anchored">Screening by two people</h3><p>Two people decide on each study separately, without seeing each other's choice, first on titles and abstracts and then on full texts. A third person settles disagreements, in the way the protocol says.</p></div></li>
+<li><div class="when">Months 6 to 8</div><div class="what"><h3 class="anchored">Data and risk of bias</h3><p>Two people separately <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05">collect the outcome data</a> and judge the risk of bias, on forms tested with a few studies first.</p></div></li>
+<li><div class="when">Months 9 to 10</div><div class="what"><h3 class="anchored">Analysis</h3><p>Combine results only if the studies are similar enough. If they aren't, describe them in a structured way. That is still a full review.</p></div></li>
+<li><div class="when">Months 10 to 12</div><div class="what"><h3 class="anchored">Writing</h3><p>Report with the <a href="https://www.prisma-statement.org/prisma-2020">PRISMA 2020</a> checklist and flow diagram, and list every change from the protocol. All authors read, correct and approve the final text.</p></div></li>
+<li><div class="when">After month 12</div><div class="what"><h3 class="anchored">Submission</h3><p>The team chooses a journal and answers its reviewers. This often takes several more months.</p></div></li>
+</ol>
+</div></details>
+<details class="rc-f" id="prospero"><summary><b>Registering on PROSPERO</b> <span>Seven steps. It is free, and comes before screening.</span></summary><div>
+<p><a href="https://www.crd.york.ac.uk/prospero/">PROSPERO</a> is a free public registry of review protocols. Registering shows that you chose your methods before you saw the results, and tells others that the question is taken.</p>
+<ol type="1">
+<li><strong>Search PROSPERO first</strong> for reviews like yours, and write down what makes yours different.</li>
+<li><strong>Fill in our <a href="research-templates/prospero-worksheet.docx">worksheet</a> as a team.</strong> If your project is on this site, My page can copy one that is partly filled in.</li>
+<li><strong>Agree who registers.</strong> One member with a PROSPERO account fills in the form, and only that person sees the record in their account.</li>
+<li><strong>Tell every member</strong> that PROSPERO shows their name and email in public. Each member gives their interests, even if there are none.</li>
+<li><strong>Choose the guarantor,</strong> usually the mentor or another senior member, who approves the record.</li>
+<li><strong>Submit before screening starts.</strong> PROSPERO doesn’t accept a review once data extraction has begun. The record appears only when every named member has approved it.</li>
+<li><strong>Add the registration number</strong> on My page and in your paper. If the plan changes later, add an amendment that says why.</li>
+</ol>
+<p>PROSPERO doesn’t take scoping reviews. Register those on another public registry, such as the Open Science Framework. If you only want to practise, choose a training record, which can’t become a real registration later.</p>
+</div></details>
+<details class="rc-f" id="templates"><summary><b>Templates for a review</b> <span>Five Word files.</span></summary><div>
+<p><a href="research-templates/project-proposal.docx">Project proposal</a>, <a href="research-templates/collaborator-form.docx">collaborator form</a>, <a href="research-templates/team-agreement.docx">team agreement</a>, <a href="research-templates/prospero-worksheet.docx">PROSPERO worksheet</a> and <a href="research-templates/data-collection-form.docx">data collection form</a>. All are Word files.</p>
+</div></details>
+<details class="rc-f" id="good-to-know"><summary><b>Good to know</b> <span>What we can't promise, costs, ethics and AI.</span></summary><div>
+<p><strong>What we can’t promise:</strong> that a paper will be accepted, that every review will finish, or that joining makes you an author. A question may turn out to have too few studies, or another team may publish first.</p>
+<p><strong>What it can cost:</strong> some databases need a library subscription, so a team uses what its members can lawfully reach. Some journals charge authors. The consortium has no fund for this, so each team chooses a journal it can afford before it starts writing.</p>
+<p><strong>Ethics approval:</strong> a review of published studies uses no patients’ records. India’s national guidelines say that a review protocol which follows standard guidance, and is registered in advance in a standard registry, doesn’t need to go to an ethics committee (<a href="https://ethics.ncdirindia.org/ICMR_Ethical_Guidelines.aspx">ICMR, 2024 addendum</a>). Your institution or your country may ask for more, so check.</p>
+<p><strong>Using AI:</strong> it can suggest, but it never counts as one of the two people who decide on a study. Nobody uploads articles whose licence forbids it.</p>
+<p><strong>Your own studies:</strong> nobody screens, scores or collects data from a study they helped to write.</p>
+</div></details>
+<details class="rc-f" id="sources"><summary><b>Where this comes from</b> <span>Cochrane, PRISMA and PROSPERO, and what is our own choice.</span></summary><div>
+<p>The methods follow the Cochrane Handbook, PRISMA 2020 and PROSPERO, all linked above and last read on 24 December 2026. The rest is Epinava’s own choice for the pilot. This consortium is not part of, or endorsed by, any of those organisations.</p>
+</div></details>
+<p>This is one group within the <a href="./research_consortium.html">research consortium</a>. Who can join, authorship and your details follow <a href="./research_consortium.html#rules">the same rules</a> for everyone.</p>
+
+
+</section>
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script>
+(function () {  // "Report a mistake" button (report.js at the website root)
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  var s = document.createElement('script');
+  s.src = (m ? m.content : './') + 'report.js'; s.defer = true;
+  document.body.appendChild(s);
+  // anonymous visit counter, off until its account is set (visits.js)
+  if (!window.EpinavaVisits) { var v = document.createElement('script'); v.src = (m ? m.content : './') + 'visits.js'; v.defer = true; document.body.appendChild(v); }
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/epinava\.org");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p><strong>Epinava</strong> · Evidence · Equity · Action<br> Not-for-profit public health organisation, India (registration in progress)</p>
+</div>   
+    <div class="nav-footer-center">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="./transparency.html">
+<p>Transparency</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./contact.html">
+<p>Contact</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./jeaph/index.html">
+<p>JEAPH journal</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./railway_setup.html">
+<p>Technical documentation</p>
+</a>
+  </li>  
+</ul>
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/epipulse/website-">
+      <i class="bi bi-github" role="img" aria-label="Source on GitHub">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

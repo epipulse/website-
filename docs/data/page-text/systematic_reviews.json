@@ -75,8 +75,25 @@
    "say": "[How to use Viruvi](viruvi.qmd) [Try the demo](https://epipulse.github.io/viruvi/demo/)"
   },
   {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "SRMA consortium"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "A group for early career researchers who want to do a systematic review with others. Its page lists the open review projects, and has the review path, the PROSPERO steps and templates. **Sign-ups are not open yet,** but the steps and templates are ready to use. Once they open:"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. Open the page and look through the open projects.\n2. Join one that suits you, or create a project and call for people.\n3. Agree on roles and authorship before the work starts."
+  },
+  {
    "k": "-",
-   "lab": "Ready-made part"
+   "lab": "Text",
+   "say": "[Open the SRMA consortium](srma_consortium.qmd)"
   },
   {
    "k": "h",

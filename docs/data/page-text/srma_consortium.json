@@ -1,0 +1,397 @@
+{
+ "f": "srma_consortium.qmd",
+ "blocks": [
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "SRMA consortium for early career researchers"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Learn systematic reviews by doing one, in a small team with a mentor.]"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Please turn on JavaScript to see the projects."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "How a review works"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "What to expect"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Five or six people, a few hours a week, about a year."
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Team:** five or six people, with at least two reviewers and a mentor."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "- Time: [3 to 5 hours a week, for about a year.]"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Cost:** nothing to join, and nobody is paid."
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Before you start:** a short practice exercise. Our free [step-by-step tutorial](srma_tutorial.qmd) shows the whole path."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "A systematic review finds, judges and brings together all the studies on one question. A meta-analysis combines their results into one estimate, when the studies are alike enough. The [Cochrane Handbook](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-01) says reviews should be done by a team, and encourages first-time authors to work with experienced ones. Many early career researchers have no such team near them."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Who does what in a team"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Lead, mentor, reviewers, search, analysis, adviser."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Project lead"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "An early career member. Runs the plan, the meetings and the writing."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Mentor"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Checks the question, protocol, analysis and draft. Guides, and does not take over."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Reviewers, at least two"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Screen studies, collect data and judge risk of bias, each working separately."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Search lead"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Builds and records the searches, with a librarian's advice where we can get it."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Analysis lead"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Plans and runs the statistics. A second person repeats the main result."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Topic adviser"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Knows the health problem and the setting. The mentor or a member can fill this role."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "One person can hold two roles. The project lead and the mentor are always different people."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "The path of one review"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Eight steps, from the question to the journal."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "The months are our estimate for a small team working part-time. In a [study of 195 registered reviews](https://pubmed.ncbi.nlm.nih.gov/28242767/), finishing and publishing took 67 weeks on average, with about five authors."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Month 1"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Question"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Write one clear question. Search PROSPERO, the Cochrane Library and PubMed for reviews that already answer it, and change or drop the question if one does."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Months 2 to 3"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Protocol"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "PROSPERO"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Month 4"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Search"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "MEDLINE alone is not enough"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Months 4 to 6"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Screening by two people"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Two people decide on each study separately, without seeing each other's choice, first on titles and abstracts and then on full texts. A third person settles disagreements, in the way the protocol says."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Months 6 to 8"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Data and risk of bias"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "collect the outcome data"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Months 9 to 10"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Analysis"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Combine results only if the studies are similar enough. If they aren't, describe them in a structured way. That is still a full review."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Months 10 to 12"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Writing"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "PRISMA 2020"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "After month 12"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Submission"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "The team chooses a journal and answers its reviewers. This often takes several more months."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Registering on PROSPERO"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Seven steps. It is free, and comes before screening."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[PROSPERO](https://www.crd.york.ac.uk/prospero/) is a free public registry of review protocols. Registering shows that you chose your methods before you saw the results, and tells others that the question is taken."
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Search PROSPERO first** for reviews like yours, and write down what makes yours different."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "2. Fill in our [worksheet](research-templates/prospero-worksheet.docx) as a team. If your "
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Agree who registers.** One member with a PROSPERO account fills in the form, and only that person sees the record in their account."
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Tell every member** that PROSPERO shows their name and email in public. Each member gives their interests, even if there are none."
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Choose the guarantor,** usually the mentor or another senior member, who approves the record."
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Submit before screening starts.** PROSPERO doesn't accept a review once data extraction has begun. The record appears only when every named member has approved it."
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Add the registration number** on My page and in your paper. If the plan changes later, add an amendment that says why."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "PROSPERO doesn't take scoping reviews. Register those on another public registry, such as the Open Science Framework. If you only want to practise, choose a training record, which can't become a real registration later."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Templates for a review"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Five Word files."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Project proposal](research-templates/project-proposal.docx), [collaborator form](research"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Good to know"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "What we can't promise, costs, ethics and AI."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**What we can't promise:** that a paper will be accepted, that every review will finish, or that joining makes you an author. A question may turn out to have too few studies, or another team may publish first."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**What it can cost:** some databases need a library subscription, so a team uses what its members can lawfully reach. Some journals charge authors. The consortium has no fund for this, so each team chooses a journal it can afford before it starts writing."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Ethics approval:** a review of published studies uses no patients' records. India's national guidelines say that a review protocol which follows standard guidance, and is registered in advance in a standard registry, doesn't need to go to an ethics committee ([ICMR, 2024 addendum](https://ethics.ncdirindia.org/ICMR_Ethical_Guidelines.aspx)). Your institution or your country may ask for more, so check."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Using AI:** it can suggest, but it never counts as one of the two people who decide on a study. Nobody uploads articles whose licence forbids it."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Your own studies:** nobody screens, scores or collects data from a study they helped to write."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Where this comes from"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Cochrane, PRISMA and PROSPERO, and what is our own choice."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "The methods follow the Cochrane Handbook, PRISMA 2020 and PROSPERO, all linked above and last read on 24 December 2026. The rest is Epinava's own choice for the pilot. This consortium is not part of, or endorsed by, any of those organisations."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "This is one group within the [research consortium](research_consortium.qmd). Who can join, authorship and your details follow [the same rules](research_consortium.qmd#rules) for everyone."
+  }
+ ]
+}
