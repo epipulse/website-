@@ -60,6 +60,7 @@
       if (D.ok ? !kept(d) : !it.checked) return;
       if (d && d.s === 'pinned') it.pinned = true;
       if (d && d.bn) it.added_by = d.bn;
+      if (d && typeof d.sx === 'string') { it.summary = d.sx; it.ai_summary = !!d.sa && !!d.sx; it.edited = true; }      // the reviewer's own words
       if (d && Array.isArray(d.tg)) it.tags = d.tg.map(String).slice(0, 3);     // tags the reviewer left on the card
       out.push(it);
     });
@@ -82,6 +83,7 @@
       if (x.changed && Date.parse(x.changed.at) > Date.parse(d.at || 0)) Object.entries(x.changed.what || {}).forEach(([f, v]) => { x[f] = v[0]; });
       x.checked = true;
       if (d.bn) x.added_by = d.bn;
+      if (typeof d.sx === 'string') x.note = d.sx;      // the reviewer's own words
       if (/^https:\/\//.test(d.ln || '')) x.url = d.ln;
       if (d.pl) x.place = d.pl;                   // corrected by the reviewer
       if (d.op) x.open_to = d.op;

@@ -117,7 +117,7 @@ def main():
     cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
     for it in items:                                     # summaries made on earlier days
         c = cache.get(key_id("news", it["title"])) or {}
-        if c.get("summary") and not it.get("summary"):
+        if c.get("summary") and not it.get("summary") and not it.get("edited"):      # a reviewer may have left it out
             it["summary"], it["ai_summary"] = c["summary"], True
         if c.get("url"):
             it["link"] = c["url"]
@@ -127,7 +127,7 @@ def main():
         return 0
 
     stop = time.time() + 60 * float(os.environ.get("SUMMARY_MINUTES") or 15)
-    waiting = [it for it in items if not it.get("summary") and not (key_id("news", it["title"]) in cache and finished(cache[key_id("news", it["title"])]))]
+    waiting = [it for it in items if not it.get("summary") and not it.get("edited") and not (key_id("news", it["title"]) in cache and finished(cache[key_id("news", it["title"])]))]
     read = readable = made = failed = 0
     batch, by_key = [], {key_id("news", it["title"]): it for it in items}
 

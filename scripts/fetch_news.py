@@ -47,6 +47,12 @@ def apply_decisions(items, D):
         it.pop("checked", None)
         if d.get("s") in ("approved", "pinned"):
             it["checked"] = True              # a person kept it: the website may show it
+        it.pop("edited", None)
+        if d.get("s") in ("approved", "pinned") and isinstance(d.get("sx"), str):      # the reviewer's own summary ("" = left out)
+            it["summary"], it["edited"] = d["sx"][:400], True
+            it.pop("ai_summary", None)
+            if d.get("sa") and d["sx"]:
+                it["ai_summary"] = True       # first written by AI, then edited
         out.append(it)
     pinned = [x for x in out if x.get("pinned")]
     rest = sorted((x for x in out if not x.get("pinned")), key=lambda x: x["date"], reverse=True)
@@ -75,10 +81,20 @@ def keep_policy(items, D):
     except (OSError, ValueError):
         old = []
     rows = {decisions.key_id("news", x["title"]): x for x in old}
+    try:
+        made = json.loads((ROOT / "data" / "summary_cache.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        made = {}
     for it in items:
         id_ = decisions.key_id("news", it["title"])
         if it.get("checked") and is_policy(it, D.get(id_)):
-            rows[id_] = {**{k: it[k] for k in ("title", "link", "source", "date", "category") if it.get(k)}, "checked": True}
+            rows[id_] = {**{k: it[k] for k in ("title", "link", "source", "date", "category", "summary", "ai_summary", "edited") if it.get(k)}, "checked": True}
+    for id_, x in rows.items():              # their summaries stay with them
+        d = D.get(id_) or {}
+        if isinstance(d.get("sx"), str):
+            x["summary"], x["edited"], x["ai_summary"] = d["sx"][:400], True, bool(d.get("sa") and d["sx"])
+        elif not x.get("summary") and not x.get("edited") and (made.get(id_) or {}).get("summary"):
+            x["summary"], x["ai_summary"] = made[id_]["summary"], True
     since = (datetime.now(timezone.utc) - timedelta(days=POLICY_DAYS)).isoformat()
     # removed on the admin page since: gone here too (if the decisions could not be read, nothing is dropped)
     keep = [x for i, x in rows.items() if x["date"] >= since and (not D or (D.get(i) or {}).get("s") in ("approved", "pinned"))]

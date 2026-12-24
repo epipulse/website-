@@ -69,7 +69,7 @@
       const tags = (v.tags || []).filter(Boolean); if (tags.length) { const t = el('div', 'cf-tags'); tags.slice(0, 4).forEach(s => t.append(el('span', '', s))); a.append(t); }
       if (v.due) a.append(el('div', 'cf-due', v.due));
       a.append(el('h2', '', v.title)); if (v.org) a.append(el('p', 'cf-org', v.org));
-      if (v.text) { const t = el('p', 'cf-text'); if (v.ai) t.append(el('span', 'cf-ai', 'AI summary')); t.append(v.text); a.append(t); }
+      if (v.text) { const t = el('p', 'cf-text'); if (v.ai) t.append(el('span', 'cf-ai', v.ai)); t.append(v.text); a.append(t); }
       const lines = (v.lines || []).filter(l => l[1] && !/^see the announcement$/i.test(l[1])); if (lines.length) { const d = el('div', 'cf-lines'); lines.forEach(([k, s]) => { const r = el('div'); r.append(el('b', '', k + ': '), s); d.append(r); }); a.append(d); }
       const act = el('div', 'cf-do');
       if (web(v.url)) { const g = el('a', 'go', v.action + ' ↗'); g.href = v.url; g.target = '_blank'; g.rel = 'noopener noreferrer'; act.append(g); }

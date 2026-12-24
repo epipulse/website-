@@ -172,6 +172,8 @@ def apply_deadline(item, D, today):
         for key, field in (("au", "audience"), ("su", "supports")):      # may be empty: a wrong tick taken off
             if key in d:
                 item[field] = d[key]
+        if isinstance(d.get("sx"), str):         # the reviewer's own summary
+            item["note"], item["edited"] = d["sx"][:400], True
         if "gm" in d:
             item["govt_college"] = "only" if d["gm"] else ""
         if str(d.get("ln", "")).startswith("https://"):       # the reviewer pasted the organiser's link

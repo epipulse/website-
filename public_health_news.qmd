@@ -81,6 +81,7 @@ main.content > p{max-width:860px}
   const store = (k, v) => { try { return v === undefined ? localStorage.getItem(k) : localStorage.setItem(k, v); } catch (_) { return null; } };     // stays on the reader's device
   const before = store(LAST) || '';
 
+  const aiLabel = it => it.edited ? 'AI summary, edited by our team' : 'AI summary';
   function card(it) {
     const div = document.createElement('article');
     div.className = 'news-card';
@@ -107,7 +108,7 @@ main.content > p{max-width:860px}
       const p = document.createElement('p');
       p.className = 'news-summary';
       p.textContent = it.summary;
-      if (it.ai_summary) { const ai = document.createElement('span'); ai.className = 'news-ai'; ai.title = 'Summary written by AI (Gemini) from the article text; check the original'; ai.textContent = 'AI summary'; p.prepend(ai); }
+      if (it.ai_summary) { const ai = document.createElement('span'); ai.className = 'news-ai'; ai.title = it.edited ? 'Written by AI and edited by the Epinava team; check the original' : 'Summary written by AI (Gemini) from the article text; check the original'; ai.textContent = aiLabel(it); p.prepend(ai); }
       div.append(p);
     }
     const rb = document.createElement('div');
@@ -191,7 +192,7 @@ main.content > p{max-width:860px}
   CardFeed.wire({list: listEl, title: '.news-title', items: () => shown, audio: document.getElementById('brief-audio'),
     what: () => (active === POLICY ? 'policy updates' : 'news') + (chosen.size ? ' on ' + [...chosen].join(', ') : ''), more: {text: 'See funding, calls and workshops', href: 'opportunities.html'},
     view: it => ({area: it.domains[0], tags: [it.pinned ? 'Pinned' : '', it.category, ...it.domains.filter(d => d !== OppFields.GENERAL)], title: it.title,
-      org: it.source + ' · ' + new Date(it.date).toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata'}), text: it.summary || 'Open the full report to read more.', ai: it.summary && it.ai_summary, by: it.added_by,
+      org: it.source + ' · ' + new Date(it.date).toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata'}), text: it.summary || 'Open the full report to read more.', ai: it.summary && it.ai_summary ? aiLabel(it) : '', by: it.added_by,
       url: it.link, action: 'Read the full report', share: {title: it.title, text: it.title + ' (' + it.source + ')', url: it.link}})});
 })();
 </script>

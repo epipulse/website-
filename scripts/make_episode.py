@@ -54,7 +54,10 @@ def stories():
             continue
         if now - at > timedelta(hours=24) or id_ not in by_id:
             continue
-        picked.append((d.get("s") == "pinned", at, by_id[id_]))
+        story = dict(by_id[id_])
+        if isinstance(d.get("sx"), str):      # the reviewer's own summary
+            story["summary"] = d["sx"]
+        picked.append((d.get("s") == "pinned", at, story))
     picked.sort(key=lambda p: (not p[0], -p[1].timestamp()))     # pinned first, then newest
     return [p[2] for p in picked[:MAX_STORIES]]
 
