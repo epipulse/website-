@@ -28,7 +28,7 @@ toc: false
 
 # SRMA consortium for early career researchers
 
-[Learn systematic reviews by doing one, in a small team with a mentor.]{.rc-lead}
+[Learn to review research by doing it, in a small team with a mentor. Systematic, scoping and narrative reviews are all welcome.]{.rc-lead}
 
 ```{=html}
 <div id="rc" class="rc" data-con="srma"></div>
@@ -38,6 +38,20 @@ toc: false
 ```
 
 ## How a review works
+
+```{=html}
+<details class="rc-f" id="kinds"><summary><b>Which kind of review?</b> <span>Systematic, scoping or narrative, and what each needs.</span></summary><div>
+```
+
+- **Systematic review:** answers one focused question, with or without a meta-analysis. Register it on [PROSPERO](#prospero) and report it with [PRISMA 2020](https://www.prisma-statement.org/prisma-2020).
+- **Scoping review:** maps what has been studied, clarifies ideas and [finds gaps](https://pubmed.ncbi.nlm.nih.gov/30453902/). It often comes before a systematic review, and its methods must be just as open. PROSPERO doesn't take it, so register it elsewhere, such as the Open Science Framework. Report it with [PRISMA-ScR](https://www.prisma-statement.org/scoping).
+- **Narrative review:** explains a topic for readers. It needs no registration. [Say how you searched and how strong the evidence is, and check your draft with the six points of [SANRA](https://pubmed.ncbi.nlm.nih.gov/30962953/).]{.sc-prop}
+
+[If you want to know whether something works, or how common it is, choose a systematic review.]{.sc-prop} The parts below are written for systematic reviews. You choose the kind when you create a project, and its steps change to fit.
+
+```{=html}
+</div></details>
+```
 
 ```{=html}
 <details class="rc-f" id="expect"><summary><b>What to expect</b> <span>Five or six people, a few hours a week, about a year.</span></summary><div>
@@ -77,7 +91,7 @@ One person can hold two roles. The project lead and the mentor are always differ
 ```
 
 ```{=html}
-<details class="rc-f" id="path"><summary><b>The path of one review</b> <span>Eight steps, from the question to the journal.</span></summary><div>
+<details class="rc-f" id="path"><summary><b>The path of a systematic review</b> <span>Eight steps, from the question to the journal.</span></summary><div>
 ```
 
 The months are our estimate for a small team working part-time. In a [study of 195 registered reviews](https://pubmed.ncbi.nlm.nih.gov/28242767/), finishing and publishing took 67 weeks on average, with about five authors.
@@ -151,7 +165,7 @@ PROSPERO doesn't take scoping reviews. Register those on another public registry
 <details class="rc-f" id="sources"><summary><b>Where this comes from</b> <span>Cochrane, PRISMA and PROSPERO, and what is our own choice.</span></summary><div>
 ```
 
-The methods follow the Cochrane Handbook, PRISMA 2020 and PROSPERO, all linked above and last read on 24 December 2026. The rest is Epinava's own choice for the pilot. This consortium is not part of, or endorsed by, any of those organisations.
+The methods follow the Cochrane Handbook, PRISMA 2020, PRISMA-ScR and PROSPERO, all linked above and last read on 24 December 2026. The rest is Epinava's own choice for the pilot. This consortium is not part of, or endorsed by, any of those organisations.
 
 ```{=html}
 </div></details>
