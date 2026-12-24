@@ -1,6 +1,7 @@
 /* Research consortia: project calls, swiping, sign-in by emailed code, preferences, create, join and team pages.
    Nothing is saved in this website or its repository. The Google Apps Script at the address in consortium-api.js writes to a private Google Sheet.
-   While that address is empty, the page says that sign-ups are not open yet. */
+   While that address is empty, or CONSORTIUM_OPEN there is false, the page says that sign-ups are not open yet.
+   With an address and CONSORTIUM_OPEN false, the organiser, signed in on the Admin page, can already use everything here. */
 (() => {
 const API = typeof window === 'undefined' ? '' : window.CONSORTIUM_API || '';
 // The names, designs, places and steps are the same as in the Google script (consortium.gs). A test compares them.
@@ -57,7 +58,8 @@ const q = c => Object.assign({}, Q0, D[c].q), stages = (c, d) => ['Forming the t
 const unfold = () => { const t = location.hash.length > 1 && document.getElementById(location.hash.slice(1)), d = t && t.closest('details'); if (d) { d.open = true; t.scrollIntoView(); } };
 addEventListener('hashchange', unfold); addEventListener('click', e => { if (e.target.closest && e.target.closest('a[href*="#"]')) setTimeout(unfold); }); addEventListener('load', unfold);
 const root = document.getElementById('rc'); if (!root) return;
-const TEST = window.CONSORTIUM_TEST, ON = !!(API || TEST), fixed = root.dataset.con || '';
+const TEST = window.CONSORTIUM_TEST, SOON = window.CONSORTIUM_OPEN === false, fixed = root.dataset.con || '';
+let ON = !!(API || TEST) && !SOON;   // can people sign in and use the projects here?
 const el = (t, a, ...k) => { const e = document.createElement(t); for (const n in a || {}) { const v = a[n]; if (n.startsWith('on')) e[n] = v; else if (v === true) e.setAttribute(n, ''); else if (v !== false && v != null) e.setAttribute(n, v); } e.append(...k.flat(9).filter(x => x != null && x !== false && x !== '')); return e; };
 const mem = {get(k) { try { return JSON.parse(localStorage.getItem('epinava-rc-' + k)); } catch (e) { return null; } }, set(k, v) { try { v == null ? localStorage.removeItem('epinava-rc-' + k) : localStorage.setItem('epinava-rc-' + k, JSON.stringify(v)); } catch (e) {} }};
 let token = mem.get('token'), me = null, all = [], later = [], con = fixed, view = 'swipe', topic = '', loaded = false, failed = false, again = false, orcidId = '';
@@ -72,7 +74,7 @@ async function call(a, o) {
   if (!r.ok) { if (r.signIn && token) out(); throw new Error(r.error); }
   return r.data;
 }
-function out() { token = null; me = null; mem.set('token', null); draw(); }
+function out() { token = null; me = null; mem.set('token', null); if (SOON) ON = false; draw(); }
 function setMe(m) { me = m; const mine = Object.entries(sw).filter(([i, v]) => !(i in m.swipes)); draw(); if (mine.length) call('swipe', {list: mine}).then(x => { sw = {}; mem.set('swipes', null); me = x; draw(); }).catch(() => {}); }
 const choice = i => me && i in me.swipes ? me.swipes[i] === 'Interested' ? 1 : 0 : sw[i];
 function swipe(p, v) {
@@ -91,6 +93,7 @@ const shown = () => all.filter(p => (!con || p.con === con) && (!topic || p.topi
 function draw() {
   const had = document.activeElement && document.activeElement.id;
   root.replaceChildren(...[
+    ON && SOON && el('div', {class: 'soon'}, el('p', {}, el('b', {}, 'Only you can use this page now. '), 'Sign-ups are still closed for everyone else.')),
     !ON && el('div', {class: 'soon'}, el('p', {}, el('b', {}, 'Sign-ups are not open yet. '), 'When they open, you will create and join projects here.')),
     ON && el('div', {class: 'row'}, el('button', {id: 'rc-new', class: 'main', onclick: () => start(() => create(con))}, 'Create a project'),
       el('button', {id: 'rc-me', onclick: () => me ? mine() : signIn(mine)}, me ? 'My page' + (todo() ? ' (' + todo() + ' new)' : '') : 'Sign in'), el('button', {id: 'rc-mentor', class: 'plain', onclick: () => start(offer)}, me && me.mentor ? 'My mentoring' : 'Offer to mentor')),
@@ -369,5 +372,6 @@ addEventListener('hashchange', route);
 if (window.CONSORTIUM_PREVIEW) window.CONSORTIUM_PREVIEW({as: async t => { shut(); token = t; me = null; sw = {}; mem.set('token', t); mem.set('swipes', null); if (t) try { setMe(await call('me')); } catch (e) {} await load(); if (t) mine(); }});
 if (!fixed && CON[location.hash.slice(1)]) con = location.hash.slice(1);
 draw(); load();
-if (ON && token) call('me').then(setMe).catch(() => {}).then(fromOrcid);
+if (SOON && token && (API || TEST)) call('me').then(m => { if (!m.owner) return; ON = true; setMe(m); return load().then(fromOrcid); }).catch(() => {});
+else if (ON && token) call('me').then(setMe).catch(() => {}).then(fromOrcid);
 })();
