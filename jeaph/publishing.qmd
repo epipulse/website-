@@ -1,0 +1,91 @@
+---
+title-block-banner: true
+title: "How publishing works"
+description: "Continuous publication at JEAPH: when an article goes online, how its DOI is assigned, what happens before publication (preprints, accepted manuscripts, proofs) and after it (corrections, comments, retractions, versions)."
+toc: true
+toc-title: "On this page"
+---
+
+JEAPH uses **continuous publication**. Each article goes online, in its final form, as soon as the author approves the proofs. Nobody waits for an issue to fill up. Every three months the articles published in that quarter are collected into an issue.
+
+## The path from acceptance to publication
+
+| Step | What happens | Who | Typical time |
+|---|---|---|---|
+| Acceptance | The editor accepts the manuscript. The article number and **DOI are reserved** and sent to the author in the acceptance letter. The DOI does not work yet. | Handling editor, editorial office | Day 0 |
+| Publication fee or waiver | The fee is paid or a waiver is confirmed. | Author, editorial office | Up to 7 days |
+| Typesetting | The accepted files become a JEAPH article (web page and PDF), with the DOI printed on it. | Typesetter | Up to 7 days |
+| Proofs | The author checks the proofs once and corrects errors only. New results or text need the editor's approval. | Corresponding author | 3 days |
+| **Publication** | The article goes online. The DOI is **registered** the same day, so it starts working. This is the article's date of publication and its version of record. | Production editor | On proof approval |
+| Issue | At the end of the quarter, the article is listed in that quarter's issue. Nothing about the article changes. | Managing editor | March, June, September, December |
+
+## How an article is cited
+
+Continuous publication has no page numbers. Each article has a fixed **article number** instead, given at acceptance:
+
+> Author A, Author B. Title of the article. J Evid Action Public Health. 2027;1:e0001. doi:10.XXXXX/jeaph.2027.0001
+
+- **Volume** = the year (Volume 1 = 2027).
+- **Issue** = the quarter in which the article was published (Issue 1 = January to March).
+- **e-number** = the article number. It never changes, even when the article is later listed in an issue.
+
+The citation is final on the day of publication. Readers and indexes never see the citation change.
+
+## How DOIs work at JEAPH
+
+A DOI (digital object identifier) is a permanent link to an article. Readers, indexes and reference managers use it, and it keeps working even if the website moves.
+
+**Where JEAPH's DOIs come from.** JEAPH registers its DOIs with **[Crossref](https://www.crossref.org/)**, the DOI agency for scholarly journals. Crossref gives the journal a prefix (`10.XXXXX`), and JEAPH adds a suffix for each article.
+
+**The pattern.** The suffix follows the manuscript number, so it is easy to trace:
+
+| Item | DOI | Web address |
+|---|---|---|
+| Article | `10.XXXXX/jeaph.2027.0001` | epinava.org/jeaph/articles/jeaph-2027-0001.html |
+| Correction to that article | `10.XXXXX/jeaph.2027.0001.c1` | the correction notice |
+| Retraction notice | `10.XXXXX/jeaph.2027.0001.r` | the retraction notice |
+
+**When it happens.**
+
+1. **Reserved at acceptance.** The editorial office writes the DOI into the tracker and the acceptance letter, so the author can quote it in grant reports straight away, marked "in press".
+2. **Printed on the proofs.** The typesetter puts it in the article header and the citation.
+3. **Registered on publication day.** The production editor sends the article's metadata (title, authors with ORCID iDs, abstract, references, licence, funding) to Crossref. The DOI starts working within minutes.
+4. **Never reused, never deleted.** If an article is retracted, its DOI stays and leads to the article marked as retracted.
+
+**What registration also does.** Crossref passes the metadata on to indexes (OpenAlex, Google Scholar, Dimensions and others). If authors connected their ORCID records to Crossref, the article is added to their ORCID records automatically.
+
+**Archive copy.** After publication the PDF is also deposited in [Zenodo](https://zenodo.org/) for long-term preservation. The Zenodo record links back to the JEAPH DOI as the version of record, so the article has only one DOI to cite.
+
+## Before publication
+
+**Preprints are welcome.** Authors may post the submitted manuscript on a preprint server such as medRxiv, Research Square, SSRN or Zenodo, before or during review. Please tell us the link on the submission form. After publication, add a link from the preprint to the JEAPH article.
+
+**Accepted manuscripts.** Once accepted, authors may share their accepted manuscript anywhere, at any time: there is no embargo. Please mark it as accepted by JEAPH and link to the DOI.
+
+**Confidentiality.** Before publication, editors and reviewers keep the manuscript confidential. Authors may talk about their work at conferences and with the media at any time.
+
+**What we do not do.** JEAPH does not post unedited "just accepted" versions. The article appears once, in its final form, so there is only one version to cite.
+
+## After publication
+
+The published article is the **version of record**. It is not edited quietly. Any change after publication is visible, dated and linked.
+
+| Situation | What JEAPH does | Standard |
+|---|---|---|
+| A small error (a typo, an affiliation, a figure label) that does not change the findings | A **correction** notice with its own DOI. The article is corrected and shows a dated note linking to it. | [COPE](https://publicationethics.org/), ICMJE |
+| An error that changes the findings, but the work is still sound | A **correction**. The authors explain what changed and why. | ICMJE |
+| Serious doubt about the work while an inquiry is under way | An **expression of concern**, linked to the article | COPE |
+| Findings that cannot be relied on (major error, fabrication, plagiarism, duplicate publication) | A **retraction**. The article stays online, clearly marked "Retracted", with a retraction notice that has its own DOI. | [COPE retraction guidelines](https://publicationethics.org/retraction-guidelines) |
+| Readers want to discuss or question the work | A **letter to the editor**. The authors are invited to reply, and both are published, linked to the article. | ICMJE |
+| New data extend the work | A **new article** that cites the first. The evidence network links the two, so the article's thread moves along the path. | |
+| Legal reasons (for example a court order, or a risk to someone's privacy or safety) | Rare **removal** of the content. The page and DOI stay, with a notice explaining why. | COPE |
+
+**Version history.** Each article's "Article history" line lists the dates of submission, acceptance, publication and any correction, so readers can see what changed and when.
+
+**Who to contact.** Readers who spot a problem in a published article can write to {{< var contact.email >}} or use the "Report a mistake" button on the article. The editors acknowledge every report within 7 days.
+
+## What JEAPH must have in place before the first article
+
+- **Crossref membership.** Apply at [crossref.org](https://www.crossref.org/membership/) in the name of the publisher (Epinava). There is an annual fee plus a small fee for each DOI registered, so check the current fees on Crossref's website. Applying takes a few weeks, so start before the first article is accepted.
+- **The DOI prefix** in the article template and the tracker's settings.
+- **Crossmark** (optional, from Crossref): a button on each article that tells readers whether it has been corrected or retracted.
