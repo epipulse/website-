@@ -32,7 +32,7 @@ section.srt>h2,section.srt>h2.anchored{border:0;font-size:1.65rem;margin-top:0;p
 .js-steps #quarto-back-to-top{display:none!important}
 section.srt p,section.srt li,#srt-intro p{font-family:"Inter","Segoe UI",system-ui,sans-serif;line-height:1.6}
 section.srt .lead1{font-size:1.08rem;color:#26433c}
-section.srt .ref{display:block;font-size:.88rem;color:#4a5a55;border-top:1px solid #dde6e2;padding-top:.6rem;margin-top:1.2rem}
+.ref{display:block;font-family:"Inter","Segoe UI",system-ui,sans-serif;font-size:.88rem;color:#4a5a55;border-top:1px solid #dde6e2;padding-top:.6rem;margin-top:1.2rem}
 section.srt ul{margin-bottom:.9rem}
 
 /* the practice box */
@@ -76,6 +76,15 @@ section.srt ul{margin-bottom:.9rem}
 .lamp.l0{background:#2e7d4f}.lamp.l1{background:#F2B632;color:#1c2624!important}.lamp.l2{background:#b3261e}
 .dom em{margin-left:auto;font-style:normal;font-size:.86rem;font-weight:600;text-align:right}
 .big{font-size:1.5rem;font-weight:800;color:#0b2f2a;line-height:1.2}
+
+.kind{background:#fff;border:2px solid;border-radius:.8rem;padding:.8rem 1rem .3rem;margin:.3rem 0 .6rem}
+/* three kinds of review side by side */
+.cmp table{width:100%;border-collapse:collapse;font:500 .92rem/1.35 "Inter","Segoe UI",system-ui,sans-serif;background:#fff;border-radius:.8rem;overflow:hidden;margin:.6rem 0 1rem}
+.cmp th,.cmp td{padding:.55rem .5rem;border:1px solid #dde6e2!important;text-align:left;vertical-align:top;width:33.3%;background:#fff}
+.cmp thead th{color:#fff;font-weight:700;border:0!important}
+.cmp thead th:nth-child(1){background:#0e6b61}.cmp thead th:nth-child(2){background:#1d5f9e}.cmp thead th:nth-child(3){background:#8a4b08}
+.cmp .q td{background:#eef6f2;font-weight:700;color:#0b2f2a;padding:.35rem .5rem}
+@media (max-width:420px){.cmp table{font-size:.86rem}}
 
 /* how it is done in Viruvi */
 .srt-v{border:1.5px solid #9cc9b8;border-radius:1rem;padding:.9rem 1rem .4rem;margin:1.2rem 0;overflow:hidden}

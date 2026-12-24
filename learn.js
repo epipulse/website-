@@ -31,22 +31,61 @@ const TRIALS = [['Study A', 120, 200, 92, 198], ['Study B', 45, 90, 38, 92], ['S
   .map(([n, a, n1, c, n2]) => ({n, a, n1, c, n2, y: Math.log(a / n1 / (c / n2)), v: 1 / a - 1 / n1 + 1 / c - 1 / n2}));
 const rr = x => Math.exp(x).toFixed(2);
 
+/* choose a clear wording for each part of a question */
+function builder(P, line, done) {
+  const got = {}, top = el('div', {class: 'pico'}), q = el('div', {class: 'pico-q'}), opts = el('div', {}), note = say(); let at = 0;
+  const draw = () => {
+    top.replaceChildren(...P.map((p, i) => el('button', {type: 'button', class: i === at ? 'on' : '', style: 'background:' + p[2], 'aria-pressed': String(i === at), onclick: () => { at = i; tell(note, ''); draw(); }}, el('span', {}, p[0]), p[1])));
+    const m = i => el('mark', {class: got[i] == null ? 'gap' : '', style: 'background:' + P[i][2]}, got[i] == null ? P[i][1].toLowerCase() : low(P[i][3 + got[i]][0]));
+    q.replaceChildren(...line(m));
+    opts.replaceChildren(btns([3, 4].map(j => P[at][j][0]), i => got[at] === i, i => { got[at] = i; tell(note, P[at][3 + i][1], i ? '' : 'no'); const left = P.map((_, x) => x).filter(x => got[x] !== 1); if (i && !left.length) tell(note, done); draw(); if (i && left.length) top.children[left[0]].style.outline = '3px solid ' + A; }));
+  };
+  const low = s => s[0].toLowerCase() + s.slice(1);
+  draw(); return ['Build the question: tap a letter, then choose', top, opts, note, q];
+}
+
 /* ---------- the practice boxes ---------- */
 const TRY = {
-  pico(box) {
+  pico() {
     const P = [['P', 'People', '#0e6b61', ['Everyone', 'Too wide. Studies of children, pregnant women and older adults can\'t be combined.'], ['Adults with high blood pressure', 'Clear: you can tell from an abstract who is in and who is out.']],
       ['I', 'What is done', '#1d5f9e', ['Health education', 'Too vague. A poster and a year of visits would both count.'], ['Monthly home visits by a community health worker', 'Clear: who does it, where and how often.']],
       ['C', 'Compared with', '#8a4b08', ['Not stated', 'A reader can\'t tell what the visits were better than.'], ['Usual care at the health centre', 'Clear: the visits are judged against what people get today.']],
       ['O', 'Result', '#7a2e6d', ['Better health', 'Can\'t be measured or combined.'], ['Blood pressure under 140/90 at 12 months', 'Clear: what is measured, and when.']]];
-    const got = {}, top = el('div', {class: 'pico'}), q = el('div', {class: 'pico-q'}), opts = el('div', {}), note = say(); let at = 0;
+    return builder(P, m => ['In ', m(0), ', do ', m(1), ', compared with ', m(2), ', lead to ', m(3), '?'], 'That is a question a review can answer. Every later step uses these four parts.');
+  },
+  pcc() {
+    return builder([['P', 'Population', '#0e6b61', ['Patients', 'Too vague. Which patients?'], ['Adults with high blood pressure', 'Clear: you can tell who is in and who is out.']],
+      ['C', 'Concept', '#1d5f9e', ['Healthcare', 'Too wide. You would map everything.'], ['Support from community health workers', 'Clear, and still broad: visits, calls and training all count.']],
+      ['C', 'Context', '#8a4b08', ['Everywhere', 'Allowed, but a team of three can\'t read it all.'], ['Primary care in South Asia', 'Clear: a place and a level of care.']]],
+    m => ['What is known about ', m(1), ' for ', m(0), ' in ', m(2), '?'], 'A scoping question: broad, with clear limits. It asks what is known, not what works best.');
+  },
+  kind(box) {
+    const K = {sys: ['Systematic review', G, 'Every study on one focused question, judged and summed up. Its answer can guide practice.', 'Systematic'], sco: ['Scoping review', '#1d5f9e', 'A map of what has been studied, how, and where the gaps are.', 'Scoping'], nar: ['Narrative review', '#8a4b08', 'An expert overview that explains a topic. It isn\'t proof that something works.', 'Narrative']};
+    const Q = {start: ['What do you want at the end?', [['An answer that can guide practice', 'a1'], ['A map of what has been studied', 'b1'], ['An overview that explains a topic', 'c1']]],
+      a1: ['Are there studies on that exact question?', [['Yes, several alike', '=sys'], ['I don\'t know, or they are very mixed', '=sco']]],
+      b1: ['Why a map, and not one answer?', [['To see the range and the gaps', '=sco'], ['It looks quicker than a systematic review', '!sco']]],
+      c1: ['Will readers use it to choose a treatment?', [['Yes', '=sys'], ['No, to understand the topic', '=nar']]]};
+    const WHY = {'a1=sco': 'Map the field first. If you find enough similar studies, a systematic review can follow.', 'c1=sys': 'A choice of treatment needs every study, found and judged. An overview can miss the ones that disagree.'};
+    let at = 'start', from = ''; const hold = el('div', {});
+    const again = () => btns(['Start again'], () => 0, () => { at = 'start'; draw(); });
     const draw = () => {
-      top.replaceChildren(...P.map((p, i) => el('button', {type: 'button', class: i === at ? 'on' : '', style: 'background:' + p[2], 'aria-pressed': String(i === at), onclick: () => { at = i; tell(note, ''); draw(); }}, el('span', {}, p[0]), p[1])));
-      const m = i => el('mark', {class: got[i] == null ? 'gap' : '', style: 'background:' + P[i][2]}, got[i] == null ? P[i][1].toLowerCase() : low(P[i][3 + got[i]][0]));
-      q.replaceChildren('In ', m(0), ', do ', m(1), ', compared with ', m(2), ', lead to ', m(3), '?');
-      opts.replaceChildren(btns([3, 4].map(j => P[at][j][0]), i => got[at] === i, i => { got[at] = i; tell(note, P[at][3 + i][1], i ? '' : 'no'); const left = [0, 1, 2, 3].filter(x => got[x] !== 1); if (i && !left.length) tell(note, 'That is a question a review can answer. Every later step uses these four parts.'); draw(); if (i && left.length) top.children[left[0]].style.outline = '3px solid ' + A; }));
+      if (Q[at]) return hold.replaceChildren(el('p', {}, el('b', {}, Q[at][0])), btns(Q[at][1].map(o => o[0]), () => 0, i => { from = at; at = Q[at][1][i][1]; draw(); }), at === 'start' ? '' : again());
+      if (at[0] === '!') return hold.replaceChildren(el('p', {class: 'say no'}, 'That isn\'t a good reason. A scoping review also needs a protocol, a wide search and two people who choose the studies. Pick it for the question, not for the time.'), again());
+      const k = K[at.slice(1)]; hold.replaceChildren(el('div', {class: 'kind', style: 'border-color:' + k[1]}, el('p', {class: 'big'}, k[0]), el('p', {}, WHY[from + at] || k[2])), el('div', {class: 'row'}, el('button', {type: 'button', class: 'main', onclick: () => { const t = [...document.querySelectorAll('.pick .names button')].find(b => b.textContent === k[3]); if (t) { t.click(); t.closest('.pick').scrollIntoView({block: 'start'}); } }}, 'Show me the steps')), again());
     };
-    const low = s => s[0].toLowerCase() + s.slice(1);
-    draw(); return ['Build the question: tap a letter, then choose', top, opts, note, q];
+    draw(); return ['Answer two questions', hold];
+  },
+  gapmap(box) {
+    const R1 = ['Home visits', 'Phone calls', 'Training'], C1 = ['Trials', 'Surveys', 'Interviews'], N = [[9, 4, 2], [3, 5, 0], [1, 2, 6]], hold = el('div', {}), note = say(); let at = null;
+    const draw = () => hold.replaceChildren(pic(360, 236, 'Map of 32 sources by kind of support and kind of study. The empty cell is phone calls with interviews', C1.map((c, i) => sv('text', {x: 140 + i * 88, y: 18, 'text-anchor': 'middle', 'font-weight': 600}, c)), R1.map((t, y) => [sv('text', {x: 6, y: 66 + y * 68, 'font-weight': 600}, t), N[y].map((n, x) => { const on = at && at[0] === y && at[1] === x, press = () => { at = [y, x]; tell(note, n ? `${n} source${n > 1 ? 's' : ''}: ${R1[y].toLowerCase()}, studied with ${C1[x].toLowerCase()}. ${n < 3 ? 'Thin, but not empty.' : 'Well covered.'}` : 'Yes, a gap. Nobody has asked people what they think of phone calls. That could be the next study.', n ? 'mid' : ''); draw(); };
+      return sv('g', {role: 'button', tabindex: 0, 'aria-label': `${R1[y]}, ${C1[x]}: ${n}`, style: 'cursor:pointer', onclick: press, onkeydown: e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); press(); } }}, sv('rect', {x: 98 + x * 88, y: 28 + y * 68, width: 84, height: 64, rx: 6, fill: on ? '#fff6dc' : '#f3f8f6', stroke: on ? A : L}), n ? sv('circle', {cx: 140 + x * 88, cy: 60 + y * 68, r: 7 + Math.sqrt(n) * 7, fill: '#1d5f9e'}) : null, sv('text', {x: 140 + x * 88, y: 65 + y * 68, 'text-anchor': 'middle', 'font-weight': 700, fill: n ? '#fff' : '#4a5a55'}, n)); })])));
+    draw(); return ['Read the map: tap the biggest gap', hold, note, el('p', {class: 'made'}, 'A made-up map of 32 sources. Each number counts sources, and says nothing about what works.')];
+  },
+  sanra(box) {
+    const T = [['Why it matters', 'You say why readers need this review.'], ['Aims', 'You state what it will and won\'t cover.'], ['Search', 'You name the databases and the words.'], ['References', 'Every key statement has one.'], ['Reasoning', 'You say how strong the evidence is.'], ['Numbers', 'You give the results, not only "improved".']], v = [2, 1, 0, 1, 1, 0], W = ['Missing', 'Partly', 'Fully'], hold = el('div', {});
+    const draw = () => { const n = sum(v), low = T[v.indexOf(Math.min(...v))], note = say(); tell(note, n === 12 ? 'All six are there. Ask a colleague to score it too, without seeing your marks.' : `Fix this first: ${low[0].toLowerCase()}. ${low[1]}`, n <= 4 ? 'no' : n < 12 ? 'mid' : '');
+      hold.replaceChildren(el('div', {class: 'dom'}, T.map((t, i) => el('button', {type: 'button', 'aria-label': `${t[0]}: ${W[v[i]]}. Tap to change`, onclick: () => { v[i] = (v[i] + 1) % 3; draw(); }}, el('span', {class: 'lamp l' + (2 - v[i])}, v[i]), el('span', {}, el('b', {}, t[0]), el('br'), el('small', {}, t[1])), el('em', {}, W[v[i]])))), el('p', {class: 'big', style: 'margin-top:.8rem'}, `${n} of 12`), note); };
+    draw(); return ['Score a draft: tap a line to change it', hold, el('p', {class: 'made'}, 'Our short version of the six SANRA topics. SANRA sets no pass mark, but its authors say that 4 or less suggests very poor quality.')];
   },
   protocol(box) {
     const S = ['Question', 'Protocol', 'Search', 'Screen', 'Collect data', 'Analyse'], note = say(), hold = el('div', {});

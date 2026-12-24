@@ -64,6 +64,8 @@ website:
           - href: research_hub.qmd
             text: "All of the hub"
           - text: "---"
+          - href: review_types.qmd
+            text: "Which review do I need?"
           - href: srma_tutorial.qmd
             text: "Systematic review training"
           - text: "---"

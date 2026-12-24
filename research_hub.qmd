@@ -5,7 +5,7 @@ toc: false
 ---
 
 ```{=html}
-<link rel="stylesheet" href="learn.css?v=2">
+<link rel="stylesheet" href="learn.css?v=3">
 ```
 
 # Research hub
@@ -21,6 +21,8 @@ From a question to a published paper, one step at a time.
 ```
 
 ::: {.rs-tools}
+[**Which review do I need?** Systematic, scoping or narrative, with the steps](review_types.qmd)
+
 [**Systematic review training** Twelve short steps with pictures and practice](srma_tutorial.qmd)
 :::
 
@@ -79,6 +81,14 @@ Word files to fill in with your team.
 **[PRISMA 2020](https://equator-network.org/reporting-guidelines/prisma/)**
 :::
 
+::: {.opt data-name="Scoping review"}
+**[PRISMA-ScR](https://equator-network.org/reporting-guidelines/prisma-scr/)**
+:::
+
+::: {.opt data-name="Narrative review"}
+No checklist is agreed. Check your draft with **[SANRA](https://pmc.ncbi.nlm.nih.gov/articles/PMC6434870/)**, a scale to judge narrative reviews.
+:::
+
 ::: {.opt data-name="Review protocol"}
 **[PRISMA-P](https://equator-network.org/reporting-guidelines/prisma-protocols/)**
 :::
@@ -124,5 +134,5 @@ Word files to fill in with your team.
 Looking for calculators, the Viruvi app or R? They are in [Resources](resources.qmd).
 
 ```{=html}
-<script src="learn.js?v=2"></script>
+<script src="learn.js?v=3"></script>
 ```

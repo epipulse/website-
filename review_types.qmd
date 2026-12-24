@@ -1,0 +1,110 @@
+---
+title: "Which review do I need?"
+description: "Pick between a systematic, a scoping and a narrative review with two questions, then follow the steps for each, with standard references."
+toc: false
+---
+
+```{=html}
+<link rel="stylesheet" href="learn.css?v=3">
+```
+
+# Which review do I need?
+
+Systematic, scoping and narrative reviews do different jobs. The question decides which one fits, not the time you have.
+
+```{=html}
+<div class="try" data-try="kind"></div>
+```
+
+## The three side by side
+
+```{=html}
+<div class="cmp"><table>
+<thead><tr><th scope="col">Systematic</th><th scope="col">Scoping</th><th scope="col">Narrative</th></tr></thead>
+<tbody>
+<tr class="q"><td colspan="3">What it gives</td></tr>
+<tr><td>One answer</td><td>A map and the gaps</td><td>An explained overview</td></tr>
+<tr class="q"><td colspan="3">Written plan first</td></tr>
+<tr><td>Yes, registered</td><td>Yes, on a site such as OSF</td><td>Not required, but helps</td></tr>
+<tr class="q"><td colspan="3">Search</td></tr>
+<tr><td>Every study</td><td>Wide, many kinds of source</td><td>Need not be complete, but say where you looked</td></tr>
+<tr class="q"><td colspan="3">Judges each study's quality</td></tr>
+<tr><td>Always</td><td>Usually not</td><td>Say how you weighed them</td></tr>
+<tr class="q"><td colspan="3">Can guide treatment</td></tr>
+<tr><td>Yes</td><td>No</td><td>No</td></tr>
+</tbody></table></div>
+```
+
+## How to do it
+
+::: {.pick}
+::: {.opt data-name="Scoping"}
+Use it to see the range of evidence, to clear up what a word means, or to check whether a systematic review is worth doing.
+
+::: {.steps4}
+1. **Ask a broad question** with three parts: population, concept and context.
+2. **Write the plan first** and post it on a site such as OSF. PROSPERO doesn't accept scoping reviews at present.
+3. **Search widely.** Add reports, theses and guidelines to the journals.
+4. **Two people choose the sources,** each on their own.
+5. **Chart the same facts from each source:** who, where, what was done and how it was studied.
+6. **Show the map** in a table or chart, and name the gaps.
+7. **Report with PRISMA-ScR:** 20 essential items and 2 optional ones.
+:::
+
+```{=html}
+<div class="try" data-try="pcc"></div>
+<div class="try" data-try="gapmap"></div>
+```
+
+**Stop here:** a scoping review doesn't pool results or tell doctors what to do. It can say what to study next.
+
+::: {.srt-v}
+**In Viruvi**
+
+1. Use **Search**, **Import**, **Duplicates**, **Screen** and **Conflicts** as in the [systematic review training](srma_tutorial.qmd#search).
+2. In **Extract**, make your own form for charting.
+3. **PRISMA** draws the flow diagram. Leave out risk of bias, **Analysis** and **Certainty**.
+:::
+
+[Standard: [JBI Manual, scoping reviews, 2026](https://jbi-global-wiki.refined.site/space/MANUAL/355862497/10.+Scoping+reviews). [PRISMA-ScR checklist](https://www.prisma-statement.org/scoping). [Munn 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6245623/), on when to choose one.]{.ref}
+:::
+
+::: {.opt data-name="Narrative"}
+Use it to introduce a broad topic, to teach, or to bring a new idea together. Its weak point is choosing only the papers you like, so show how you chose.
+
+::: {.steps4}
+1. **Say why, and for whom.** One clear aim, and what you leave out.
+2. **Say where you looked:** the databases, the words and the years.
+3. **Say how you chose papers,** and include the ones that disagree.
+4. **Explain, don't list.** Group papers by idea, not one paragraph for each paper.
+5. **Say how strong the evidence is,** and give the numbers.
+6. **End with care.** State the limits, and don't recommend a treatment.
+:::
+
+```{=html}
+<div class="try" data-try="sanra"></div>
+```
+
+::: {.srt-v}
+**In Viruvi**
+
+You don't need it for a narrative review. **Search** and **Import** can still keep a record of where you looked.
+:::
+
+[Standard: [SANRA, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6434870/), a scale to judge narrative reviews. [Sukhera 2022](https://jgme.kglmeridian.com/view/journals/jgme/14/4/article-p418.xml), key steps for writing one. No reporting checklist is agreed for them.]{.ref}
+:::
+
+::: {.opt data-name="Systematic"}
+Use it to answer one focused question with every study you can find, judged for quality.
+
+::: {.rs-tools}
+[**Systematic review training** Twelve short steps with pictures and practice](srma_tutorial.qmd)
+:::
+
+[Standard: [Cochrane Handbook, chapter 1](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-01), and [PRISMA 2020](https://doi.org/10.1136/bmj.n71).]{.ref}
+:::
+:::
+
+```{=html}
+<script src="learn.js?v=3"></script>
+```

@@ -5,13 +5,15 @@ toc: false
 ---
 
 ```{=html}
-<link rel="stylesheet" href="learn.css?v=2">
+<link rel="stylesheet" href="learn.css?v=3">
 ```
 
 # Systematic review training {#start}
 
 ::: {#srt-intro}
 From a question to a finished review in twelve short steps. Each step has a picture to try and shows how to do it in [Viruvi](viruvi.qmd), our free review app.
+
+Not sure that it should be systematic? [Pick the right kind of review](review_types.qmd) first.
 
 One example runs through all of it: do home visits by community health workers help adults control their blood pressure? The studies in it are made up.
 :::
@@ -51,7 +53,7 @@ One example runs through all of it: do home visits by community health workers h
 ```
 
 - **Follow PRISMA-P,** the checklist for a review protocol.
-- **Register it** in PROSPERO, or in another register such as OSF. PROSPERO doesn't take scoping reviews.
+- **Register it** in PROSPERO, or in another register such as OSF. PROSPERO doesn't take [scoping reviews](review_types.qmd).
 - **In India:** ICMR says that a review that follows standard guidelines and is registered before it starts doesn't need to go to the ethics committee.
 - **If the plan changes later,** note the date and the reason.
 
@@ -326,5 +328,5 @@ To go further, read [Doing Meta-Analysis in R](https://doing-meta.guide/), a fre
 :::
 
 ```{=html}
-<script src="learn.js?v=2"></script>
+<script src="learn.js?v=3"></script>
 ```
