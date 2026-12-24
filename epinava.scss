@@ -28,6 +28,7 @@ h1, h2, h3 { letter-spacing: -0.01em; }
 .navbar .dropdown-item:hover { background: #eef6f2; color: #0e6b61; }
 .nav-footer { font-size: .86rem; color: #cfe3dc; }
 .nav-footer a { color: #F2B632 !important; }
+.nav-footer p { color: inherit; }      // the theme's dark paragraph colour can't be read on the dark footer
 .nav-footer .nav-footer-left { line-height: 1.5; }
 #quarto-content { max-width: 1440px; margin-left: auto; margin-right: auto; }
 main.content { line-height: 1.7; }
