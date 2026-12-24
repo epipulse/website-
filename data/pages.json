@@ -1,0 +1,767 @@
+{
+ "pages": [
+  {
+   "f": "about.qmd",
+   "u": "about.html",
+   "t": "About Epinava",
+   "d": "",
+   "hid": false,
+   "kind": "page",
+   "n": 19,
+   "by": [],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "admin.qmd",
+   "u": "admin.html",
+   "t": "Epinava admin",
+   "d": "Office app: review news, funding calls, conferences and workshops.",
+   "hid": false,
+   "kind": "tool",
+   "n": 0,
+   "by": [
+    "Volunteer with Epinava"
+   ],
+   "foot": false,
+   "keep": "this admin page",
+   "edit": false
+  },
+  {
+   "f": "ai_with_r.qmd",
+   "u": "ai_with_r.html",
+   "t": "AI-assisted Data Cleaning Workflow",
+   "d": "",
+   "hid": false,
+   "kind": "page",
+   "n": 0,
+   "by": [
+    "Resource Hub",
+    "Resources & Learning Materials"
+   ],
+   "foot": false,
+   "keep": "a page the robot can't rebuild",
+   "edit": false
+  },
+  {
+   "f": "appointments.qmd",
+   "u": "appointments.html",
+   "t": "Manage Appointments",
+   "d": "",
+   "hid": false,
+   "kind": "tool",
+   "n": 11,
+   "by": [],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "book_appointment.qmd",
+   "u": "book_appointment.html",
+   "t": "Appointments & Consultations",
+   "d": "Book healthcare appointments and online consultations with Epinava professionals.",
+   "hid": false,
+   "kind": "tool",
+   "n": 46,
+   "by": [
+    "Manage Appointments",
+    "Online Consultations"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "caregrid.qmd",
+   "u": "caregrid.html",
+   "t": "CareGrid",
+   "d": "CareGrid v2 is Epinava's free, open-source, offline-first app for grid-based community health and environmental surveillance: houses, families, places, visit plans and alerts.",
+   "hid": false,
+   "kind": "page",
+   "n": 92,
+   "by": [],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "community.qmd",
+   "u": "community.html",
+   "t": "Community",
+   "d": "",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Contact and Get Involved",
+    "Resource Hub",
+    "Support Us"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "community_medicine/anc_pnc.qmd",
+   "u": "community_medicine/anc_pnc.html",
+   "t": "ANC / PNC Clinico-Social Proforma",
+   "d": "Antenatal and postnatal case taking in community medicine: each question with its rationale, viva questions and answers, public health relevance and programme updates.",
+   "hid": false,
+   "kind": "guide",
+   "n": 96,
+   "by": [
+    "General Clinico-Social Proforma",
+    "Geriatric Case Proforma",
+    "Clinico-Social Case Taking",
+    "NCD (Hypertension & Diabetes) Proforma",
+    "Tuberculosis Case Proforma",
+    "Under-Five Child / Malnutrition Proforma"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "community_medicine/general_proforma.qmd",
+   "u": "community_medicine/general_proforma.html",
+   "t": "General Clinico-Social Proforma",
+   "d": "Each question of the general community medicine case proforma, with its rationale, viva questions and answers, public health relevance and recent updates.",
+   "hid": false,
+   "kind": "guide",
+   "n": 196,
+   "by": [
+    "ANC / PNC Clinico-Social Proforma",
+    "Geriatric Case Proforma",
+    "Clinico-Social Case Taking",
+    "NCD (Hypertension & Diabetes) Proforma",
+    "Tuberculosis Case Proforma",
+    "Under-Five Child / Malnutrition Proforma"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "community_medicine/geriatric.qmd",
+   "u": "community_medicine/geriatric.html",
+   "t": "Geriatric Case Proforma",
+   "d": "Clinico-social case taking for an elderly person: system-wise complaints, disability, GDS-15, Katz ADL and Lawton IADL, NPHCE and schemes, with viva questions and answers and updates.",
+   "hid": false,
+   "kind": "guide",
+   "n": 44,
+   "by": [
+    "ANC / PNC Clinico-Social Proforma",
+    "General Clinico-Social Proforma",
+    "Clinico-Social Case Taking",
+    "NCD (Hypertension & Diabetes) Proforma",
+    "Tuberculosis Case Proforma",
+    "Under-Five Child / Malnutrition Proforma"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "community_medicine/index.qmd",
+   "u": "community_medicine/index.html",
+   "t": "Clinico-Social Case Taking",
+   "d": "A wiki-style guide to community medicine case taking: every proforma question linked to why it is asked, probable viva questions with answers, public health relevance and current programme updates.",
+   "hid": false,
+   "kind": "guide",
+   "n": 19,
+   "by": [
+    "ANC / PNC Clinico-Social Proforma",
+    "General Clinico-Social Proforma",
+    "Geriatric Case Proforma",
+    "NCD (Hypertension & Diabetes) Proforma",
+    "Tuberculosis Case Proforma",
+    "Under-Five Child / Malnutrition Proforma",
+    "Epinava",
+    "Public Health News & Updates",
+    "Resources & Learning Materials"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "community_medicine/ncd.qmd",
+   "u": "community_medicine/ncd.html",
+   "t": "NCD (Hypertension & Diabetes) Proforma",
+   "d": "Clinico-social case taking for hypertension and diabetes: WHO STEPS risk factors, CVD risk charts, NP-NCD, with viva questions and answers and updates.",
+   "hid": false,
+   "kind": "guide",
+   "n": 60,
+   "by": [
+    "ANC / PNC Clinico-Social Proforma",
+    "General Clinico-Social Proforma",
+    "Geriatric Case Proforma",
+    "Clinico-Social Case Taking",
+    "Tuberculosis Case Proforma",
+    "Under-Five Child / Malnutrition Proforma"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "community_medicine/tuberculosis.qmd",
+   "u": "community_medicine/tuberculosis.html",
+   "t": "Tuberculosis Case Proforma",
+   "d": "Clinico-social case taking for tuberculosis under NTEP: case definitions, treatment, Ni-kshay schemes, TB preventive treatment, with viva questions and answers and updates.",
+   "hid": false,
+   "kind": "guide",
+   "n": 54,
+   "by": [
+    "ANC / PNC Clinico-Social Proforma",
+    "General Clinico-Social Proforma",
+    "Geriatric Case Proforma",
+    "Clinico-Social Case Taking",
+    "NCD (Hypertension & Diabetes) Proforma",
+    "Under-Five Child / Malnutrition Proforma"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "community_medicine/under5_pem.qmd",
+   "u": "community_medicine/under5_pem.html",
+   "t": "Under-Five Child / Malnutrition Proforma",
+   "d": "Clinico-social case taking for an under-five child: growth, malnutrition, immunisation, IMNCI, with viva questions and answers and programme updates.",
+   "hid": false,
+   "kind": "guide",
+   "n": 78,
+   "by": [
+    "ANC / PNC Clinico-Social Proforma",
+    "General Clinico-Social Proforma",
+    "Geriatric Case Proforma",
+    "Clinico-Social Case Taking",
+    "NCD (Hypertension & Diabetes) Proforma",
+    "Tuberculosis Case Proforma"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "contact.qmd",
+   "u": "contact.html",
+   "t": "Contact and Get Involved",
+   "d": "",
+   "hid": false,
+   "kind": "page",
+   "n": 18,
+   "by": [
+    "CareGrid",
+    "Education & Capacity Building",
+    "Environmental & Occupational Health Support",
+    "Health Data Analysis & Research Support",
+    "Epinava",
+    "Maternal, Child & Adolescent Health Support",
+    "NCD Prevention & Management Support",
+    "Online Consultations",
+    "Programs",
+    "Health Calendar 2027",
+    "Resources & Learning Materials",
+    "Support Us",
+    "Transparency"
+   ],
+   "foot": true,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "education_capacity_service.qmd",
+   "u": "education_capacity_service.html",
+   "t": "Education & Capacity Building",
+   "d": "Workforce development through training, mentorship, and practical implementation support for public health professionals.",
+   "hid": false,
+   "kind": "page",
+   "n": 36,
+   "by": [
+    "Epinava",
+    "Resources & Learning Materials"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "environmental_health_service.qmd",
+   "u": "environmental_health_service.html",
+   "t": "Environmental & Occupational Health Support",
+   "d": "Evidence-based support for environmental and occupational health programs, protecting communities and workers from health hazards.",
+   "hid": false,
+   "kind": "page",
+   "n": 34,
+   "by": [
+    "Epinava"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "growth_calculator.qmd",
+   "u": "growth_calculator.html",
+   "t": "Growth calculator",
+   "d": "Check a child's growth, or a whole group from a CSV file, against the IAP 2015 charts and the WHO standards. Includes the double burden index, waist and blood pressure.",
+   "hid": false,
+   "kind": "tool",
+   "n": 20,
+   "by": [
+    "Resources & Learning Materials"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "health_data_analysis_service.qmd",
+   "u": "health_data_analysis_service.html",
+   "t": "Health Data Analysis & Research Support",
+   "d": "Leverage high-quality health data analysis and research methodologies for evidence-based decision-making in public health programs.",
+   "hid": false,
+   "kind": "page",
+   "n": 26,
+   "by": [
+    "Epinava"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "impact.qmd",
+   "u": "impact.html",
+   "t": "Impact",
+   "d": "",
+   "hid": false,
+   "kind": "page",
+   "n": 17,
+   "by": [],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "index.qmd",
+   "u": "index.html",
+   "t": "Epinava",
+   "d": "Epinava is a not-for-profit public health organisation in India that turns evidence into action: research, programmes, education and the JEAPH journal.",
+   "hid": false,
+   "kind": "page",
+   "n": 65,
+   "by": [
+    "Services"
+   ],
+   "foot": false,
+   "keep": "the home page",
+   "edit": true
+  },
+  {
+   "f": "mcah_support_service.qmd",
+   "u": "mcah_support_service.html",
+   "t": "Maternal, Child & Adolescent Health Support",
+   "d": "Support for maternal, child, and adolescent health programs through evidence-based interventions and health systems strengthening.",
+   "hid": false,
+   "kind": "page",
+   "n": 32,
+   "by": [
+    "Epinava"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "ncd_support_service.qmd",
+   "u": "ncd_support_service.html",
+   "t": "NCD Prevention & Management Support",
+   "d": "Evidence-based non-communicable disease prevention and chronic disease management support for health systems and communities.",
+   "hid": false,
+   "kind": "page",
+   "n": 26,
+   "by": [
+    "Epinava"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "online_consultations.qmd",
+   "u": "online_consultations.html",
+   "t": "Online Consultations",
+   "d": "",
+   "hid": false,
+   "kind": "page",
+   "n": 131,
+   "by": [
+    "Manage Appointments"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "opportunities.qmd",
+   "u": "opportunities.html",
+   "t": "Funding, Calls & Workshops",
+   "d": "Calls for proposals, research grants, fellowships, CSR and NGO grants, workshops, courses and conferences in public health, filtered by who can apply, place and area of interest, and refreshed every day.",
+   "hid": false,
+   "kind": "tool",
+   "n": 14,
+   "by": [
+    "Epinava",
+    "Public Health News & Updates",
+    "Resources & Learning Materials",
+    "Volunteer with Epinava"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "programs.qmd",
+   "u": "programs.html",
+   "t": "Programs",
+   "d": "",
+   "hid": false,
+   "kind": "page",
+   "n": 22,
+   "by": [
+    "Epinava"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "public_health_calendar.qmd",
+   "u": "public_health_calendar.html",
+   "t": "Health Calendar 2027",
+   "d": "Global and Indian public health days and campaigns for 2027, with one-click links to add any day, or the whole calendar, to Google Calendar, Outlook or Apple Calendar. Indian festivals and national holidays can be shown or hidden.",
+   "hid": false,
+   "kind": "tool",
+   "n": 11,
+   "by": [
+    "Epinava",
+    "Funding, Calls & Workshops"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "public_health_data_analysis.qmd",
+   "u": "public_health_data_analysis.html",
+   "t": "Resource Hub",
+   "d": "",
+   "hid": false,
+   "kind": "page",
+   "n": 27,
+   "by": [
+    "Programs",
+    "Resources & Learning Materials"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "public_health_news.qmd",
+   "u": "public_health_news.html",
+   "t": "Public Health News & Updates",
+   "d": "Public health headlines from WHO, CDC, ECDC, PIB/MoHFW and Indian news, gathered automatically every day.",
+   "hid": false,
+   "kind": "tool",
+   "n": 9,
+   "by": [
+    "Epinava",
+    "Funding, Calls & Workshops",
+    "Resources & Learning Materials",
+    "Volunteer with Epinava"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "railway_setup.qmd",
+   "u": "railway_setup.html",
+   "t": "Railway Deployment Guide",
+   "d": "Step-by-step guide to deploy Epinava's appointment booking system on Railway. Free hosting for your appointment platform.",
+   "hid": false,
+   "kind": "page",
+   "n": 177,
+   "by": [
+    "Resources & Learning Materials"
+   ],
+   "foot": true,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "resources.qmd",
+   "u": "resources.html",
+   "t": "Resources & Learning Materials",
+   "d": "Evidence-based health resources, learning materials, and research support tools for health professionals and communities.",
+   "hid": false,
+   "kind": "page",
+   "n": 63,
+   "by": [],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "services.qmd",
+   "u": "services.html",
+   "t": "Services",
+   "d": "",
+   "hid": false,
+   "kind": "page",
+   "n": 24,
+   "by": [],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "ses_calculator.qmd",
+   "u": "ses_calculator.html",
+   "t": "Socioeconomic status calculator",
+   "d": "B.G. Prasad and Kuppuswamy classes for any month since September 2020, plus Udai Pareek, Standard of Living Index, an urban asset scale and India's MPI. For one family or a CSV file.",
+   "hid": false,
+   "kind": "tool",
+   "n": 30,
+   "by": [
+    "Resources & Learning Materials"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "srma_tutorial.qmd",
+   "u": "srma_tutorial.html",
+   "t": "Systematic Review and Meta-Analysis (SRMA) Tutorial",
+   "d": "A step-by-step guide to conducting systematic reviews and meta-analyses in public health, with R code examples.",
+   "hid": false,
+   "kind": "page",
+   "n": 73,
+   "by": [
+    "Resources & Learning Materials"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "support_us.qmd",
+   "u": "support_us.html",
+   "t": "Support Us",
+   "d": "",
+   "hid": false,
+   "kind": "page",
+   "n": 18,
+   "by": [],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "transparency.qmd",
+   "u": "transparency.html",
+   "t": "Transparency",
+   "d": "",
+   "hid": false,
+   "kind": "page",
+   "n": 28,
+   "by": [
+    "About Epinava",
+    "Contact and Get Involved",
+    "Impact",
+    "Epinava",
+    "Resource Hub",
+    "Support Us"
+   ],
+   "foot": true,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "volunteer.qmd",
+   "u": "volunteer.html",
+   "t": "Volunteer with Epinava",
+   "d": "Join our team of dedicated volunteers making a difference in public health. Learn about volunteer opportunities, roles, and how to get involved.",
+   "hid": false,
+   "kind": "page",
+   "n": 83,
+   "by": [
+    "Epinava",
+    "Support Us"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  }
+ ],
+ "menu": [
+  {
+   "text": "About",
+   "items": [
+    {
+     "f": "about.qmd",
+     "text": "About us"
+    },
+    {
+     "f": "programs.qmd",
+     "text": "Programmes"
+    },
+    {
+     "f": "impact.qmd",
+     "text": "Impact"
+    },
+    {
+     "f": "transparency.qmd",
+     "text": "Transparency"
+    }
+   ]
+  },
+  {
+   "text": "What we do",
+   "items": [
+    {
+     "f": "services.qmd",
+     "text": "All services"
+    },
+    {
+     "line": 1
+    },
+    {
+     "f": "health_data_analysis_service.qmd",
+     "text": "Health data analysis and research"
+    },
+    {
+     "f": "ncd_support_service.qmd",
+     "text": "NCD prevention and management"
+    },
+    {
+     "f": "mcah_support_service.qmd",
+     "text": "Maternal, child and adolescent health"
+    },
+    {
+     "f": "environmental_health_service.qmd",
+     "text": "Environmental and occupational health"
+    },
+    {
+     "f": "education_capacity_service.qmd",
+     "text": "Education and capacity building"
+    },
+    {
+     "line": 1
+    },
+    {
+     "f": "book_appointment.qmd",
+     "text": "Book an appointment"
+    },
+    {
+     "f": "online_consultations.qmd",
+     "text": "Online consultations"
+    }
+   ]
+  },
+  {
+   "text": "Learn",
+   "items": [
+    {
+     "f": "community_medicine/index.qmd",
+     "text": "Clinico-social case taking"
+    },
+    {
+     "f": "public_health_data_analysis.qmd",
+     "text": "Data analysis resource hub"
+    },
+    {
+     "f": "srma_tutorial.qmd",
+     "text": "Systematic review and meta-analysis"
+    },
+    {
+     "f": "ai_with_r.qmd",
+     "text": "AI workflow for data cleaning"
+    },
+    {
+     "f": "resources.qmd",
+     "text": "Health reference materials"
+    },
+    {
+     "f": "growth_calculator.qmd",
+     "text": "Growth calculator (IAP and WHO)"
+    },
+    {
+     "f": "ses_calculator.qmd",
+     "text": "Socioeconomic status calculator"
+    },
+    {
+     "f": "caregrid.qmd",
+     "text": "CareGrid app"
+    }
+   ]
+  },
+  {
+   "text": "News and opportunities",
+   "items": [
+    {
+     "f": "public_health_news.qmd",
+     "text": "Public health news"
+    },
+    {
+     "f": "opportunities.qmd",
+     "text": "Funding, calls and workshops"
+    },
+    {
+     "f": "public_health_calendar.qmd",
+     "text": "Health calendar 2027"
+    }
+   ]
+  },
+  {
+   "f": "jeaph/index.html",
+   "text": "Journal (JEAPH)"
+  },
+  {
+   "text": "Get involved",
+   "items": [
+    {
+     "f": "volunteer.qmd",
+     "text": "Volunteer"
+    },
+    {
+     "f": "community.qmd",
+     "text": "Community"
+    },
+    {
+     "f": "contact.qmd",
+     "text": "Contact"
+    }
+   ]
+  }
+ ],
+ "right": [
+  {
+   "f": "support_us.qmd",
+   "text": "Support us"
+  }
+ ],
+ "vars": {
+  "contact.email": "contact@epinava.org"
+ },
+ "other": {
+  "jeaph/index.html": "Journal (JEAPH)"
+ }
+}

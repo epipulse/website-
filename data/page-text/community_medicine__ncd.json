@@ -1,0 +1,346 @@
+{
+ "f": "community_medicine/ncd.qmd",
+ "blocks": [
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "Non-Communicable Disease: Hypertension & Diabetes"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[← Back to Clinico-Social Case Taking](index.qmd) · Uses the [general proforma](general_proforma.qmd) for socio-economic, environmental and family history."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**How to read each box:** 🔎 *Why we ask & public health relevance* · 🎓 *Viva* · 🆕 *Updates*"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "1. Identification, migration and family"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Record:** name, age, sex, religion, caste, address; **migration** (from where, how long ago, why); a family table; occupation (nature of work, sector, social security), education, income, per capita income, APL/BPL status, ration or BPL card, old-age pension."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Record expenditure** on food, rent, electricity and **drugs and hospital fees**, and comment on the **proportion of income spent on treatment**."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🔎 Why we ask & public health relevance"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Rural-to-urban migration** is linked to the \"nutrition transition\": less physical activity, more processed food, more stress. This drives the NCD epidemic.\n- NCD treatment is lifelong, so **recurring drug costs** are a major cause of poverty and non-adherence.\n- Note: the BPL cut-off of \"₹612\" printed in older proformas is out of date. Use the current Tendulkar/Rangarajan lines, state BPL lists and NFSA card status (see [SES](general_proforma.qmd#ses))."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "2. Chief complaints: complications"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Ask specifically about complications: chest pain (angina or MI), weakness of limbs or facial deviation (stroke), foot ulcer (diabetic foot), blurred vision (retinopathy), frothy urine or swelling (nephropathy), and tingling or numbness (neuropathy)."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. Classify the complications of diabetes.** A. **Microvascular:** retinopathy, nephropathy, neuropathy. **Macrovascular:** coronary artery disease, stroke, peripheral arterial disease. **Others:** diabetic foot (neuropathy + ischaemia + infection), infections (TB, UTI), periodontitis."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is target-organ damage in hypertension?** A. Damage to the **heart** (LVH, CAD, heart failure), **brain** (stroke, TIA, vascular dementia), **kidneys** (CKD), **eyes** (hypertensive retinopathy) and **arteries** (PAD, aortic aneurysm)."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "3. History of present illness: diagnosis and treatment"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Diagnosis:** was it found by chance (screening) or because of symptoms? Where was it diagnosed, by which tests, and was the patient referred?"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Treatment and self-care:** physician's advice (diet, exercise), how often check-ups happen (sugar, eye, kidney, foot and lipid tests), the trend in BP or sugar and what the patient was told, drug changes, missed doses, self-monitoring, compliance with diet and exercise advice, foot care, regular follow-up, other illnesses, use of AYUSH or alternative medicine."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva: Diagnostic criteria"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. Define hypertension.** A. Systolic ≥140 and/or diastolic ≥90 mmHg on two or more occasions, or being on antihypertensive treatment. This is the cut-off for the Indian programme and WHO. ACC/AHA (2017) uses ≥130/80."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What are the diagnostic criteria for diabetes (WHO/ADA)?** A. Fasting plasma glucose **≥126 mg/dL**, 2-hour plasma glucose after a 75 g OGTT **≥200 mg/dL**, **HbA1c ≥6.5%**, or random plasma glucose ≥200 mg/dL with classical symptoms. **Prediabetes:** FPG 100–125 (impaired fasting glucose), 2-hour glucose 140–199 (impaired glucose tolerance), or HbA1c 5.7–6.4%."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is the \"rule of halves\" in hypertension?** A. About half of hypertensives are aware of their condition, half of those aware are treated, and half of those treated are controlled. Only about one in eight is controlled."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What follow-up should a diabetic get?** A. BP and weight at every visit; HbA1c every 3–6 months; annual dilated fundus examination, urine albumin-creatinine ratio with serum creatinine/eGFR, lipid profile, and a comprehensive foot examination (monofilament test, pulses), plus foot inspection at every visit."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🆕 Updates"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **NP-NCD** (the National Programme for Prevention and Control of NCDs, renamed from NPCDCS in 2023) runs **population-based screening of everyone aged 30+** for hypertension, diabetes, and oral, breast and cervical cancer at Ayushman Arogya Mandirs. ASHAs use the **CBAC** (Community Based Assessment Checklist); a score above 4 means priority screening.\n- The **\"75/25\" initiative** (May 2023) aimed to put 75 million people with hypertension or diabetes on standard care by 2025. **Intensified NCD screening campaigns** were held in 2025.\n- **India Hypertension Control Initiative (IHCI):** simple standard treatment protocols (for example, amlodipine first-line, with telmisartan added), free drugs, and digital tracking of patients."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "4. Risk factor evaluation: WHO STEPS"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Assess four behavioural risk factors with the WHO STEPS questions: **diet** (days per week eating fruit and vegetables), **physical activity** (work, travel and recreation, by intensity and duration), **alcohol** (ever drunk, age at first drink, drinking in the last 30 days, heavy episodes of 5 or more drinks, usual number of drinks) and **tobacco** (ever used, age at start, daily use, amount, duration, other forms)."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is the WHO STEPwise approach?** A. A standardised method for surveillance of NCD risk factors. **Step 1:** questionnaire (demographics, tobacco, alcohol, diet, physical activity). **Step 2:** physical measurements (height, weight, waist, BP). **Step 3:** biochemical measurements (fasting glucose, lipids). India's **National NCD Monitoring Survey (NNMS, 2017–18)** used this approach."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What are the WHO recommendations for physical activity (2020)?** A. Adults: **150–300 minutes of moderate** or 75–150 minutes of vigorous aerobic activity per week, plus muscle-strengthening on 2 or more days, and less sedentary time. \"Every move counts.\""
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What are the main modifiable NCD risk factors?** A. **Behavioural:** tobacco, harmful alcohol use, unhealthy diet (high salt, sugar and fat; low fruit and vegetables), physical inactivity. **Metabolic:** raised BP, raised blood glucose, raised lipids, overweight and obesity. **Environmental:** air pollution."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is metabolic syndrome (IDF definition)?** A. Central obesity (waist ≥90 cm in men, ≥80 cm in women, for South Asians) **plus any 2** of: triglycerides ≥150 mg/dL; HDL <40 (men) or <50 (women); BP ≥130/85; fasting glucose ≥100 mg/dL (or treatment for any of these)."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🔎 Public health relevance: burden"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **ICMR-INDIAB (2023)** found diabetes in **11.4%**, prediabetes in **15.3%**, hypertension in **35.5%**, generalised obesity in 28.6% and abdominal obesity in 39.5% of Indian adults.\n- NCDs cause about **two-thirds of all deaths** in India.\n- **SDG 3.4:** reduce premature NCD mortality (ages 30–70) by one-third by 2030.\n- The WHO **\"25 by 25\"** voluntary global targets include a 25% relative reduction in raised BP and a 30% reduction in salt intake."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "5. Diet, family and environment"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Take a [24-hour recall](general_proforma.qmd#diet), with required vs consumed calories and the excess or deficit. Ask about fibre, fruit and leafy vegetables, and salt and oil per head.\n- **Family history:** diabetes and hypertension in the family. **Family support:** preparing the right diet, reminders to take drugs, going with the patient to follow-up.\n- **Environment:** flooring or structures that could injure a diabetic foot; whether the person wears footwear at home; parks or walking spaces nearby."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What dietary advice would you give a hypertensive patient?** A. Salt **<5 g/day** (WHO), avoiding pickles, papad and processed food; the **DASH diet** (rich in fruit, vegetables and low-fat dairy, low in saturated fat); potassium-rich foods; limit alcohol; reach a healthy weight. Each 1 g/day fall in salt lowers systolic BP by about 1 mmHg."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What dietary advice would you give a diabetic patient?** A. Regular meals; complex carbohydrates with a low glycaemic index (whole grains, millets); fibre 25–40 g/day; avoid sugar and sweetened drinks; the plate method (½ vegetables, ¼ protein, ¼ cereal); restrict calories if overweight."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "6. Examination"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Record height, weight, **BMI**, **waist circumference**, **waist-hip ratio**, pulse and **BP** (correct technique), and general examination including personal cleanliness. Check visual acuity, ENT, teeth and gums, and signs of deficiency. In the systemic examination, include a **foot examination** for loss of sensation (monofilament), ulcers, pulses and deformity. See [anthropometry cut-offs](general_proforma.qmd#anthropometry)."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. How do you measure BP correctly?** A. Rest for 5 minutes, sitting with the back supported, feet flat, arm supported at heart level, using a cuff of the right size (bladder covering 80% of arm circumference). No caffeine, smoking or exercise for 30 minutes beforehand. Take 2–3 readings 1–2 minutes apart and average them. At the first visit, measure both arms."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "7. Investigations and scales"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Hb, urine albumin, sugar and microscopy, FBS and PPBS or HbA1c, serum urea and creatinine, lipid profile, ECG. Where relevant, add ADL, MMSE (in the elderly) and GHQ-12 / SF-12 (quality of life)."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "8. Cardiovascular risk prediction"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What are WHO CVD risk charts?** A. Charts that estimate the **10-year risk of a fatal or non-fatal heart attack or stroke** from age, sex, smoking, systolic BP, diabetes and total cholesterol. A non-laboratory version uses BMI instead of cholesterol. Risk bands: <5%, 5–<10%, 10–<20%, 20–<30%, ≥30%."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. Which charts should you use now?** A. Older proformas reproduce the **2007 WHO/ISH charts (SEAR D region)**. WHO published **revised, recalibrated charts in 2019** for 21 global regions, including South Asia, and these are used in the **HEARTS technical package**. Use the 2019 charts in new case write-ups."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. How do you manage according to risk?** A. Lifestyle advice for everyone. Statins should be considered for people at ≥20% risk (and for all diabetics over 40). Drug treatment for BP ≥140/90 depends on risk, following programme protocols."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "9. Impact of the condition"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Self:** economic loss, self-confidence, mental state, attitude to life, the \"why me?\" reaction\n- **Family:** debt, social isolation, less participation in social functions\n- **Community:** patient support groups, social security problems"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "10. Family diagnosis and interventions"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Family diagnosis:** type of family, SES, APL/BPL status, disease with or without complications, social problems, mental health problems."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Interventions:** see the [levels-of-prevention grid](general_proforma.qmd#management)."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Primordial:** healthy school food policies, salt and trans-fat regulation, urban planning that encourages walking\n- **Primary:** lifestyle modification, tobacco cessation\n- **Secondary:** screening at 30+ through the AAM/CBAC, treatment to target, adherence support, free drugs (NP-NCD, Jan Aushadhi)\n- **Tertiary:** cardiac rehabilitation, stroke rehabilitation, foot care clinics, dialysis (PM National Dialysis Programme)\n- **Family:** support with diet and drugs, screening of first-degree relatives\n- **Community:** awareness camps, peer support groups, Fit India and Eat Right India campaigns"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[← Back to Clinico-Social Case Taking](index.qmd) · [General proforma](general_proforma.qmd) · [ANC/PNC](anc_pnc.qmd) · [Under-five](under5_pem.qmd) · [TB](tuberculosis.qmd) · [Geriatric](geriatric.qmd)"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "References"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Park K. *Park's Textbook of Preventive and Social Medicine*. 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Chapter: Epidemiology of Chronic Non-communicable Diseases and Conditions."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "2. Ministry of Health and Family Welfare. National Programme for Prevention and Control of"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Anjana RM, Unnikrishnan R, Deepa M, et al. Metabolic non-communicable disease health report of India: the ICMR-INDIAB national cross-sectional study (ICMR-INDIAB-17). *Lancet Diabetes Endocrinol*. 2023;11(7):474–89."
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "WHO CVD Risk Chart Working Group. World Health Organization cardiovascular disease risk charts: revised models to estimate risk in 21 global regions. *Lancet Glob Health*. 2019;7(10):e1332–45."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "5. World Health Organization. HEARTS technical package for cardiovascular disease manageme"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "6. World Health Organization. WHO STEPS surveillance manual . Geneva: WHO. Available from:"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "World Health Organization. *WHO guidelines on physical activity and sedentary behaviour*. Geneva: WHO; 2020."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "8. India Hypertension Control Initiative. ICMR / MoHFW / WHO. Available from:"
+  }
+ ]
+}

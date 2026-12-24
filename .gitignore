@@ -8,3 +8,5 @@ jeaph/.quarto/
 # Private editorial and registration files: never publish
 _admin/
 .kokoro/
+
+__pycache__/

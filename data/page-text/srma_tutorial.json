@@ -1,0 +1,480 @@
+{
+ "f": "srma_tutorial.qmd",
+ "blocks": [
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "Systematic Review and Meta-Analysis (SRMA) Tutorial"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "This tutorial provides a comprehensive, step-by-step guide to conducting systematic reviews and meta-analyses (SRMA) in public health research. It follows the methodology outlined in the [Cochrane Handbook for Systematic Reviews of Interventions](https://training.cochrane.org/handbook)."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Systematic reviews involve a rigorous, transparent process to identify, evaluate, and synthesize all relevant studies on a particular topic. Meta-analysis is the statistical combination of results from multiple studies to provide a more precise estimate of effect."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Prerequisites"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Before starting, ensure you have R and RStudio installed. You'll need the following packages:"
+  },
+  {
+   "k": "-",
+   "lab": "Code",
+   "say": "r install.packages(c(\"revtools\", \"dplyr\", \"stringr\", \"metagear\", \"meta\", \"metafor\", \"PRISM"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "1. Define Research Question and Protocol"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "The first step is to clearly define your research question using the PICO framework:"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **P**: Population\n- **I**: Intervention\n- **C**: Comparison\n- **O**: Outcome"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Develop a protocol that outlines your methods in advance to minimize bias."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**R Code Example:**"
+  },
+  {
+   "k": "-",
+   "lab": "Code",
+   "say": "r Define PICO elements pico <- list( population = \"Adults with type 2 diabetes\", intervent"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "2. Develop Search Strategy"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Create a comprehensive search strategy for multiple databases (PubMed, Cochrane, Web of Science, etc.). Use Boolean operators and controlled vocabulary."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**R Code Example:**"
+  },
+  {
+   "k": "-",
+   "lab": "Code",
+   "say": "r library(dplyr) Define search terms search_terms <- list( population = c(\"diabetes mellit"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "3. Import and Deduplicate References"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Import references from multiple sources and remove duplicates."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**R Code Example:**"
+  },
+  {
+   "k": "-",
+   "lab": "Code",
+   "say": "r library(revtools) library(dplyr) Import RIS files from different databases pubmed_refs %"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "4. Screen Titles and Abstracts"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Use screening tools to assess eligibility based on titles and abstracts."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**R Code Example:**"
+  },
+  {
+   "k": "-",
+   "lab": "Code",
+   "say": "r library(metagear) Create screening dataset screening_data % filter(include) cat(\"Studies"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "5. Full-Text Review"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Retrieve and review full texts of potentially eligible studies."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**R Code Example:**"
+  },
+  {
+   "k": "-",
+   "lab": "Code",
+   "say": "r Assuming you have full-text PDFs in a directory full_text_dir % filter(full_text_include"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "6. Data Extraction"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Extract relevant data from included studies using standardized forms."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**R Code Example:**"
+  },
+  {
+   "k": "-",
+   "lab": "Code",
+   "say": "r Create data extraction template extraction_template <- data.frame( study_id = character("
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "7. Risk of Bias Assessment"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Assess the risk of bias in included studies using tools like Cochrane's RoB 2.0."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**R Code Example:**"
+  },
+  {
+   "k": "-",
+   "lab": "Code",
+   "say": "r Simulate risk of bias assessment bias_domains <- c(\"randomization\", \"allocation_concealm"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "8. Meta-Analysis"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Perform statistical synthesis of the results."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**R Code Example:**"
+  },
+  {
+   "k": "-",
+   "lab": "Code",
+   "say": "r library(meta) library(metafor) Calculate effect sizes (mean difference) es_data <- escal"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "9. Assess Heterogeneity and Subgroup Analyses"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Investigate sources of heterogeneity and perform subgroup analyses."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**R Code Example:**"
+  },
+  {
+   "k": "-",
+   "lab": "Code",
+   "say": "r Test for heterogeneity cat(\"Heterogeneity test:\\n\") cat(\"Q =\", meta_model$QE, \", p =\", m"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "10. Assess Publication Bias"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Check for publication bias using funnel plots and statistical tests."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**R Code Example:**"
+  },
+  {
+   "k": "-",
+   "lab": "Code",
+   "say": "r Funnel plot funnel(meta_model, main = \"Funnel Plot\") Egger's test for asymmetry regtest("
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "11. Generate PRISMA Flow Diagram"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Create a PRISMA flow diagram to document the review process."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**R Code Example:**"
+  },
+  {
+   "k": "-",
+   "lab": "Code",
+   "say": "r library(PRISMAstatement) Define PRISMA data prisma_data <- data.frame( identification = "
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "12. Report Results and Conclusions"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "================================"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Compile all findings into a comprehensive report following PRISMA guidelines."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**R Code Example:**"
+  },
+  {
+   "k": "-",
+   "lab": "Code",
+   "say": "r Generate summary statistics summary_stats <- data.frame( total_studies = nrow(included_s"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Additional Resources"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "[Cochrane Handbook for Systematic Reviews of Interventions](https://training.cochrane.org/handbook)"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "[PRISMA Statement](http://prisma-statement.org/)"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "[ROBIS Tool for assessing risk of bias in systematic reviews](https://www.bristol.ac.uk/population-health-sciences/centres/cresyda/centres-of-excellence/robis/)"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "- R packages: meta , metafor , revtools , metagear , PRISMAstatement"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Notes"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "This tutorial provides a simplified overview. In practice, each step requires careful consideration and expertise. Always consult with methodologists and follow the latest guidelines. The R code examples are illustrative and may need adaptation for your specific research question and data."
+  }
+ ]
+}

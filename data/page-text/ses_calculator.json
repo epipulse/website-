@@ -1,0 +1,244 @@
+{
+ "f": "ses_calculator.qmd",
+ "blocks": [
+  {
+   "k": "-",
+   "lab": "Ready-made part"
+  },
+  {
+   "k": "-",
+   "lab": "Ready-made part",
+   "say": "Socioeconomic status calculator"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Find the socioeconomic class of one family, or of every family in a survey file. All the working happens in your browser, so nothing you enter leaves your device."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "The calculator needs JavaScript. If this line stays, turn JavaScript on and reload the page."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Which scale to use"
+  },
+  {
+   "k": "-",
+   "lab": "Table",
+   "say": "Your study Scale You need --- --- --- Rural or urban, income known B.G. Prasad Family inco"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "How the limits are calculated"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Each scale was published with rupee limits for one past year. Prices have risen since, so the limits have to rise by the same proportion. The Consumer Price Index for Industrial Workers (CPI-IW) measures that rise."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "The CPI-IW has been restarted at 100 several times (1960, 1982, 2001, 2016). A joining number, called a linking factor, connects one series to the next:"
+  },
+  {
+   "k": "-",
+   "lab": "Table",
+   "say": "Joining number Connects What it means --- --- --- 4.93 1960 to 1982 series 100 on the 1982"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Multiplied together they give 65.74, the rise from the 1960 series to 2016."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**B.G. Prasad** (income per family member per month)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "limit = 1961 limit × CPI-IW ÷ 100 × 4.93 × 4.63 × 2.88"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Kuppuswamy** (total family income per month)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "limit = 1976 limit × CPI-IW ÷ 100 × 4.93 × 4.63 × 2.88 ÷ 2.96"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Kuppuswamy's limits are in 1976 rupees. The index had already reached 296 by then (1960 = 100), so that part of the rise is taken out by dividing by 2.96."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**The base limits stay fixed. Only the CPI-IW value changes each month.** At 2016 prices (CPI-IW = 100):"
+  },
+  {
+   "k": "-",
+   "lab": "Table",
+   "say": "B.G. Prasad class 1961 limit 2016 limit January 2025 (143.2) --- --- --- --- I Upper 100 a"
+  },
+  {
+   "k": "-",
+   "lab": "Table",
+   "say": "Kuppuswamy income score 1976 limit 2016 limit January 2025 (143.2) --- --- --- --- 12 2,00"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Example: a family of 5 earns ₹30,000 a month in January 2025. B.G. Prasad uses 30,000 ÷ 5 = ₹6,000 per person, which is Class II. Kuppuswamy uses the full ₹30,000, which scores 6."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Which month to use.** Use the month in which the family reported its income, not the month you analyse the data. If the survey ran over several months, give each family its own month. In January 2026, ₹5,000 per person was Class II. In October 2026 the same ₹5,000 is Class III, because prices rose 5.5%. Only families near a limit move."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Use only CPI-IW values marked \"Base 2016 = 100\". A future base year will need another joining number."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "The other scales"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Udai Pareek (rural families).** Nine questions on caste, occupation, education, social participation, land, house, farm power, possessions and family size, with fixed scores [6, 9]. It has no rupee limits, so it needs no price update."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Standard of Living Index (NFHS-2).** Points for the house, water, toilet, fuel, land, animals and household goods, 67 at most: 0 to 14 low, 15 to 24 medium, 25 and above high [10]."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Urban asset scale (Puducherry).** Ten possessions, 20 points at most, in five classes [11]."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**MPI (India).** Twelve indicators in three equal parts: health, education and standard of living. A household is poor when its deprivations add up to one third or more. For a population, MPI = H × A, where H is the share of people who are poor and A is how deprived the poor are on average. India's figure for 2019-21 is 14.96% × 44.39% = 0.066 [12]. NITI Aayog's own worked example gives the same H and A here."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Not included.** The ISEC grid used in market research belongs to the [Market Research Society of India](https://mrsi.co.in), so use it from there. The scales of Aggarwal and Gururaj, and the DHS wealth index, are left out because a complete scoring table could not be opened."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Where each number comes from"
+  },
+  {
+   "k": "-",
+   "lab": "Table",
+   "say": "Number Source How it is used --- --- --- Prasad limits 100, 50, 30, 15 and the per-person "
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Checks:** this calculator gives the same limits as three published tables: Prasad for April 2023 [8], Prasad for January 2024 [5], and Kuppuswamy 2026 [2]. The Kuppuswamy table matches CPI-IW 148.6 (January 2026), although its text says 148.2 (December 2025)."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Methods differ between papers.** Jabeen 2025 [7] multiplies its own 2016 limits (₹6,000 and ₹41,986) by CPI-IW ÷ 100, without the joining numbers. Its January 2025 limits are 9% lower for B.G. Prasad and 5% lower for Kuppuswamy. Saraswathy 2025 [1] rounds to the nearest ₹10. Report the CPI-IW month and the method you used."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Not opened:** the original papers by B.G. Prasad (1961) and Kuppuswamy (1976), and the official letters for 4.93 and 4.63. Those numbers are taken from the papers above."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "References"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "1. Saraswathy SYI, Padmanandan A, Lakshmanan RS. A Seven-step Process to Update Dr. B.G. P"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "2. Gupta K, Mishra A, Borle AL. Updated Kuppuswamy Socioeconomic Status Scale for the Year"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Labour Bureau, Government of India. Letter No. 23/15/2020-FLS on the linking factor for CPI-IW 2016 = 100, 22 October 2020."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "4. Labour Bureau, Government of India. CPI-IW dashboard."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "5. Pathak HN, Jahnavi G, Biswas B. B.G. Prasad Socioeconomic Scale 2024: An Update Using C"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "6. Wani RT. Socioeconomic status scales-modified Kuppuswamy and Udai Pareekh's scale updat"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "7. Jabeen R, Karthika P. Updated socioeconomic classification: revised modified B. G. Pras"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "8. Ghodke M. Updated BG Prasad's Socioeconomic Status Classification for the Year 2023. In"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "9. Majumder S. Socioeconomic status scales: Revised Kuppuswamy, BG Prasad, and Udai Pareek"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "10. Agrawal P, Agrawal S. Health care expenditure associated with overweight/obesity: a st"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "11. Venugopal V, Dongre AR, Ponnusamy P. Constructing practical and realistic asset-based "
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "NITI Aayog. National Multidimensional Poverty Index: A Progress Review 2023. New Delhi: Government of India; 2023."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "The CPI-IW values up to October 2026 were read from the Labour Bureau on 24 December 2026. This page is a JavaScript version of the R package [sesIndia](https://github.com/pk041199/sesIndia), with corrected limits and classes."
+  }
+ ]
+}

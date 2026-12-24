@@ -1,0 +1,78 @@
+# The menu at the top of every page. Changed by hand or from the admin page (Website > Menu); scripts/site_pages.py keeps this layout.
+website:
+  navbar:
+    logo: images/epinava-logo.svg
+    logo-alt: "Epinava: Evidence, Equity, Action"
+    title: false
+    background: light
+    collapse-below: lg
+    left:
+      - text: "About"
+        menu:
+          - href: about.qmd
+            text: "About us"
+          - href: programs.qmd
+            text: "Programmes"
+          - href: impact.qmd
+            text: "Impact"
+          - href: transparency.qmd
+            text: "Transparency"
+      - text: "What we do"
+        menu:
+          - href: services.qmd
+            text: "All services"
+          - text: "---"
+          - href: health_data_analysis_service.qmd
+            text: "Health data analysis and research"
+          - href: ncd_support_service.qmd
+            text: "NCD prevention and management"
+          - href: mcah_support_service.qmd
+            text: "Maternal, child and adolescent health"
+          - href: environmental_health_service.qmd
+            text: "Environmental and occupational health"
+          - href: education_capacity_service.qmd
+            text: "Education and capacity building"
+          - text: "---"
+          - href: book_appointment.qmd
+            text: "Book an appointment"
+          - href: online_consultations.qmd
+            text: "Online consultations"
+      - text: "Learn"
+        menu:
+          - href: community_medicine/index.qmd
+            text: "Clinico-social case taking"
+          - href: public_health_data_analysis.qmd
+            text: "Data analysis resource hub"
+          - href: srma_tutorial.qmd
+            text: "Systematic review and meta-analysis"
+          - href: ai_with_r.qmd
+            text: "AI workflow for data cleaning"
+          - href: resources.qmd
+            text: "Health reference materials"
+          - href: growth_calculator.qmd
+            text: "Growth calculator (IAP and WHO)"
+          - href: ses_calculator.qmd
+            text: "Socioeconomic status calculator"
+          - href: caregrid.qmd
+            text: "CareGrid app"
+      - text: "News and opportunities"
+        menu:
+          - href: public_health_news.qmd
+            text: "Public health news"
+          - href: opportunities.qmd
+            text: "Funding, calls and workshops"
+          - href: public_health_calendar.qmd
+            text: "Health calendar 2027"
+      - href: jeaph/index.html
+        text: "Journal (JEAPH)"
+      - text: "Get involved"
+        menu:
+          - href: volunteer.qmd
+            text: "Volunteer"
+          - href: community.qmd
+            text: "Community"
+          - href: contact.qmd
+            text: "Contact"
+    right:
+      - href: support_us.qmd
+        text: "Support us"

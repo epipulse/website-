@@ -1,0 +1,113 @@
+{
+ "f": "community_medicine/index.qmd",
+ "blocks": [
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "Clinico-Social Case Taking: A Community Medicine Wiki"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "A clinico-social case asks more than *what disease does this person have?* It also asks **why this person, in this family, in this place, got this disease, and what it is doing to their life**. This guide takes the standard community medicine proforma one question at a time. For each question it gives:"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Why we ask**: the epidemiological or social reasoning behind the question\n- **Viva**: questions examiners commonly ask, with model answers\n- **Public health relevance**: how the question links to programmes, indicators and policy\n- **Updates**: recent changes to national programmes and guidelines"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Educational resource"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "This page is for MBBS and postgraduate learning. Programme figures and guidelines change often. Check against the latest MoHFW, WHO and ICMR documents before you quote them in an exam or use them in practice. *Content last reviewed: December 2026.*"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Proformas"
+  },
+  {
+   "k": "-",
+   "lab": "Table",
+   "say": "Proforma Use it for Key tools --- --- --- [General clinico-social proforma](general_profor"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "How a clinico-social case is presented"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. **Introduction (one line):** \"I am presenting the case of Mr X, a 52-year-old male from a nuclear Hindu family of upper-lower socio-economic status, residing in an urban slum for 10 years, migrated from Bihar for work...\"\n2. **Clinical history:** presenting complaints, history of present illness *including health-seeking behaviour and expenditure*, past, personal, family, and treatment history.\n3. **Social history:** family, socio-economic status, environment, diet, psychosocial factors, and knowledge, attitude and practice (KAP).\n4. **Examination:** general, anthropometry, systemic examination.\n5. **Clinico-social diagnosis:** clinical diagnosis plus the family, social and environmental factors that affect cause, course, consequence and treatment.\n6. **Management:** a grid of *levels of prevention × individual / family / community*."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Viva: What is a clinico-social case, and how is it different from a clinical case?"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**A:** A clinical case aims at a diagnosis and its treatment. A clinico-social case studies the patient **as a member of a family and a community**. It looks at the social, economic, cultural and environmental factors that contributed to the disease, the disease's effect on the family, the use of health services, and the gaps in the health system (\"levels of failure\"). It then plans management across all levels of prevention, for the individual, family and community. It applies the **biopsychosocial model** (Engel, 1977) and the **epidemiological triad** (agent–host–environment)."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Viva: What are \"levels of failure\" in a clinico-social case?"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**A:** These are points where the system failed to prevent the disease or its progression. Analyse them at each level:"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Individual / family:** lack of awareness, delayed care-seeking, poor adherence, addictions\n- **Community:** stigma, unsafe water and sanitation, no peer support\n- **Health system:** missed screening, no follow-up by ASHA or ANM, drug stock-outs, referral delay\n- **Policy / intersectoral:** scheme not reached the person (no ration card, no PM-JAY card), poverty, poor housing"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "The *three-delays model* (delay in deciding, reaching and receiving care) is a useful way to frame this, especially for maternal cases."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Core concepts used throughout"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Levels of prevention:** see [Management grid](general_proforma.qmd#management)\n- **Socio-economic scales:** see [Socio-economic status](general_proforma.qmd#ses)\n- **Overcrowding and housing standards:** see [Environment](general_proforma.qmd#environment)\n- **Calorie and protein requirements (ICMR-NIN 2020):** see [Diet history](general_proforma.qmd#diet)\n- **Family types and family cycle:** see [Family history](general_proforma.qmd#family)"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Sources"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Park K. *Park's Textbook of Preventive and Social Medicine* (latest edition)\n- ICMR-NIN. *Nutrient Requirements for Indians*, 2020\n- MoHFW / NHM operational guidelines: NTEP, NP-NCD, RMNCAH+N, UIP, NPHCE\n- WHO: HEARTS technical package, child growth standards, STEPS manual\n- Structure informed by departmental clinico-social case formats used at AIIMS New Delhi and JIPMER, Puducherry"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "*Spotted an error or have an update? Write to [[contact.email]].*"
+  }
+ ]
+}

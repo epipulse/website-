@@ -143,7 +143,7 @@ def main(mode):
             else:
                 lines.append("- Reader reports: not checked (add the FIREBASE_SERVICE_ACCOUNT secret)")
             if requests:
-                lines.append(f"- New volunteers waiting for you to assign work: **{requests}** (Team tab)")
+                lines.append(f"- New volunteers waiting for you to assign work: **{requests}** (under People)")
     else:
         if not token:
             print("no service account: reader reports are not checked")

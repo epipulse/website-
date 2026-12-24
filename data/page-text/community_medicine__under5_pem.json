@@ -1,0 +1,492 @@
+{
+ "f": "community_medicine/under5_pem.qmd",
+ "blocks": [
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "Under-Five Child & Protein-Energy Malnutrition (PEM)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[← Back to Clinico-Social Case Taking](index.qmd) · Uses the [general proforma](general_proforma.qmd) for socio-economic, environmental and family history."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**How to read each box:** 🔎 *Why we ask & public health relevance* · 🎓 *Viva* · 🆕 *Updates*"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "1. Family details and socio-economic status"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Record:** a family table (name, age, relation to head of household, education, occupation), the head of family's occupation and sector, social security, income, per capita income, APL/BPL status, ration card, and [SES class](general_proforma.qmd#ses). Name the **informant** and judge their **reliability**."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🔎 Why we ask & public health relevance"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Child malnutrition is rooted in **poverty, maternal education, birth spacing and food insecurity**. The informant matters because the history is given by a caregiver, usually the mother. A grandmother or older sibling may not know about feeding or immunisation."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "2. Chief complaints and history of present illness"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Ask about:** failure to gain weight; fever, cough, fast or difficult breathing, diarrhoea, measles-like rash; **danger signs** (convulsions, lethargy or unconsciousness, unable to drink or feed, vomiting everything); recurrent respiratory and skin infections, worms, poor appetite, chronic illness (especially TB), ear discharge."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva: IMNCI"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is IMNCI?** A. Integrated Management of Neonatal and Childhood Illness: India's adaptation of WHO's IMCI. It adds the **neonatal period (0–7 days)** and covers two age groups: 0–2 months and 2 months–5 years. Each illness is assessed, classified with a colour code, and treated:"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Pink:** urgent referral\n- **Yellow:** specific treatment at the outpatient facility\n- **Green:** home management"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What are the general danger signs (2 months–5 years)?** A. Not able to drink or breastfeed, vomits everything, has had convulsions, lethargic or unconscious, convulsing now. Any one of these means **urgent referral**."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What are the fast-breathing cut-offs?** A. Under 2 months: ≥60/min; 2–12 months: ≥50/min; 12 months–5 years: ≥40/min. Count for a full minute while the child is calm."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva: Diarrhoea"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is the composition of low-osmolarity ORS?** A. Total osmolarity **245 mOsm/L**: sodium 75, chloride 65, potassium 20, citrate 10 and glucose 75 mmol/L. Dissolve 1 packet in **1 litre** of clean drinking water and discard after 24 hours."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is the zinc dose?** A. **20 mg/day for 14 days** (10 mg/day under 6 months). It reduces the duration and severity of the episode and recurrence over the next 2–3 months."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What are Plans A, B and C?** A. **A (no dehydration):** home fluids, ORS after each loose stool, zinc, continued feeding. **B (some dehydration):** ORS **75 mL/kg over 4 hours** under supervision. **C (severe dehydration):** IV Ringer's lactate, 100 mL/kg (30 mL/kg then 70 mL/kg; over 6 hours in infants, 3 hours in older children), or ORS by nasogastric tube if IV is not possible."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🆕 Updates"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **STOP Diarrhoea Campaign** (2024 onwards, replacing IDCF): pre-positioning ORS and zinc co-packs with ASHAs, and WASH promotion during the monsoon.\n- **SAANS** (2019): pneumonia awareness, with oral amoxicillin and pulse oximetry at primary level.\n- Rotavirus and PCV vaccines in UIP have reduced severe diarrhoea and pneumonia."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "3. Past and treatment history"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Record hospital admissions, measles, chickenpox, previous ARI or diarrhoea episodes, current treatment for chronic conditions, and treatment in the past."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🔎 Why we ask & public health relevance"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Infection and malnutrition form a vicious cycle.** Measles is known to precipitate kwashiorkor and vitamin A deficiency. Repeated diarrhoea causes growth faltering. TB presents as failure to thrive."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "4. Birth, antenatal and feeding history"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Record:** term or preterm; normal, assisted or C-section; birth weight; NICU or incubator care; antenatal complications and investigations. **Feeding:** prelacteal feeds, time of breastfeeding initiation, duration of exclusive breastfeeding, age at starting complementary food and the foods used, bottle feeding."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What are the IYCF recommendations?** A. Initiate breastfeeding within 1 hour; breastfeed exclusively for 6 months (no water); start complementary feeding at **6 months**; continue breastfeeding to 2 years or beyond."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What frequency of complementary feeding is recommended?** A. **6–8 months:** 2–3 meals a day. **9–11 months:** 3–4 meals plus 1–2 snacks. **12–24 months:** 3–4 meals plus 1–2 snacks. Use thick, energy-dense food (not watery dal water) with family foods mashed. Feed responsively, add a teaspoon of oil or ghee, and include animal-source foods where acceptable."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. Why is bottle feeding discouraged?** A. It carries a high risk of diarrhoea from contamination, over-dilution leads to malnutrition, and it interferes with breastfeeding. The **IMS Act (1992, amended 2003)** regulates the marketing of infant milk substitutes and feeding bottles."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What are prelacteal feeds? Why are they harmful?** A. Anything given before breastfeeding starts (honey, ghutti, sugar water, animal milk). They carry a risk of infection, delay breastfeeding initiation, and deny the child colostrum."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "5. Developmental history"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Assess the gross motor, fine motor, language and personal-social domains."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. List key milestones (approximate ages).**"
+  },
+  {
+   "k": "-",
+   "lab": "Table",
+   "say": "Milestone Age --- --- Social smile 2 months Head holding 3 months Sits without support 6–8"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is RBSK?** A. Rashtriya Bal Swasthya Karyakram (2013): screening children aged 0–18 for the **4 Ds**: Defects at birth, Deficiencies, Diseases, and Developmental delays including disability. It covers 32 conditions, through mobile health teams and **District Early Intervention Centres (DEIC)**."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "6. Immunisation history"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Verify from the MCP card (record \"as per card\" vs \"by recall\"), check for a BCG scar, and ask about MR, vitamin A, any delays (and why), and optional vaccines."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva: Universal Immunisation Programme schedule"
+  },
+  {
+   "k": "-",
+   "lab": "Table",
+   "say": "Age Vaccines --- --- Birth BCG, OPV-0, Hepatitis B birth dose (within 24 hours) 6 weeks OP"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is the vitamin A schedule?** A. 1 lakh IU at 9 months with MR-1, then **2 lakh IU every 6 months up to 5 years**: 9 doses in all."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What are the pentavalent vaccine's components?** A. DPT + Hepatitis B + Hib (*Haemophilus influenzae* type b)."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is a \"zero-dose\" child?** A. A child who has not received even the first dose of DPT-containing vaccine (Penta-1). Such children are the target of **Mission Indradhanush / Intensified MI**."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🆕 Updates"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**U-WIN** (rolled out nationally in 2024): digital registry of every vaccination, for pregnant women and children up to 16 years, with digital certificates."
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "India's goal is **measles and rubella elimination** (target 2026)."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "- HPV vaccination: a nationwide free campaign for 14-year-old girls was launched on 28 Feb"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "The third **fIPV** dose at 9 months was added in 2023."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "7. Nutrition history"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Take a [24-hour diet recall](general_proforma.qmd#diet) and calculate required vs consumed calories and protein and the deficit. Record Anganwadi supplementary nutrition (take-home ration, hot cooked meal) and how much of it the child actually eats."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What are the energy and protein requirements of young children (ICMR-NIN 2020)?** A. 1–3 years: about **1110 kcal and 12.5 g protein per day**. 4–6 years: about **1360 kcal and 16 g protein per day**."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What are the ICDS supplementary nutrition norms?** A. Children 6 months–6 years: **500 kcal and 12–15 g protein**. Severely underweight children: **800 kcal and 20–25 g protein**. Pregnant and lactating women: **600 kcal and 18–20 g protein** per day."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. Why is take-home ration often not eaten by the child?** A. It is shared with the family, children dislike its taste, it is used as cattle feed, or caregivers are unaware of its purpose. These are classic \"levels of failure\"."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "8. Family and environmental history"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Record chronic illness in the family (**especially TB**), other children, the couple's contraceptive use, and housing (ventilation, indoor air pollution, cleanliness, **baby-proofing** for burns, falls, drowning and poisoning). See [environment standards](general_proforma.qmd#environment)."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "9. Examination and anthropometry"
+  },
+  {
+   "k": "-",
+   "lab": "Table",
+   "say": "Parameter Observed Expected Deficit --- --- --- --- Weight Height or length MUAC Head circ"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Look head to toe for signs of PEM and micronutrient deficiency: hair changes (flag sign), skin (flaky-paint dermatosis), eyes (Bitot's spots, xerosis), angular stomatitis, pallor, oedema, and **rickets** (wide anterior fontanelle, frontal bossing, rachitic rosary, Harrison's sulcus, wrist widening, bow legs or knock knees, pot belly). Check dentition."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva: Classifying malnutrition"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. Define stunting, wasting and underweight (WHO 2006 standards).** A. **Stunting:** length or height-for-age < −2 SD. **Wasting:** weight-for-height < −2 SD. **Underweight:** weight-for-age < −2 SD. Below −3 SD = severe."
+  },
+  {
+   "k": "-",
+   "lab": "Table",
+   "say": "Indicator (under-fives) NFHS-5 (2019–21) NFHS-6 (2023–24) --- --- --- Stunting 35.5% 29.3%"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "Source: NFHS-6 India fact sheet (IIPS/MoHFW, released 2026)[^nfhs6]. Quote the official fa"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What are the criteria for SAM (6–59 months)?** A. Any one of: **weight-for-height < −3 SD**, **MUAC <11.5 cm**, or **bilateral pitting oedema**. **MAM:** WHZ between −3 and −2 SD, or MUAC 11.5–12.5 cm."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is the IAP classification?** A. Weight-for-age as a % of the reference median: >80% normal; Grade I 71–80; Grade II 61–70; Grade III 51–60; Grade IV ≤50%. Add \"K\" if oedema is present."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. Distinguish marasmus and kwashiorkor.** A. **Marasmus:** severe wasting, \"old-man\" face, no oedema, alert and hungry. **Kwashiorkor:** **oedema**, skin and hair changes, fatty liver, apathy and irritability, with some muscle mass preserved. **Wellcome classification:** weight-for-age 60–80% with oedema = kwashiorkor; <60% without oedema = marasmus; <60% with oedema = marasmic kwashiorkor."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. Why is MUAC useful in the field?** A. Between 6 and 59 months it changes little with age. It is quick, cheap and needs no weighing scale, and it predicts mortality well."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🆕 Updates"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Protocol for Management of Malnutrition in Children (MoWCD–MoHFW, 2023):** community-based management of uncomplicated SAM and MAM at Anganwadis. **Nutrition Rehabilitation Centres (NRCs)** are for SAM with medical complications or a failed appetite test.\n- **POSHAN Abhiyaan (2018) → Saksham Anganwadi & Poshan 2.0.** Real-time growth monitoring on the **Poshan Tracker**.\n- **NFHS-6 fact sheets (2026):** stunting fell to 29.3%; wasting was almost unchanged at 19.0%. **NFHS-6 did not measure haemoglobin.** Anaemia estimates will come from the ICMR Diet and Biomarkers Survey, so quote NFHS-5 anaemia figures until then (see the NFHS-6 reference below)."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "10. KAP assessment"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Assess knowledge, attitude and practice on: visits by health workers; the importance of weight gain and growth monitoring; vaccination and supplementation; deworming; Anganwadi services; **how to prepare ORS**; home-available foods for complementary feeding; health-seeking behaviour; and recognition of danger signs."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is the deworming schedule?** A. **National Deworming Day** is held on 10 February and 10 August, with a mop-up round. Albendazole **200 mg (half a tablet) for 1–2 years**, **400 mg for 2–19 years**, chewed under supervision."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What are the Anaemia Mukt Bharat doses for children?** A. **6–59 months:** IFA syrup 1 mL (20 mg iron + 100 µg folic acid) **twice a week**. **5–9 years:** pink tablet (45 mg iron + 400 µg FA) weekly. **10–19 years:** blue tablet (60 mg iron + 500 µg FA) weekly. NFHS-5: 67.1% of children aged 6–59 months were anaemic."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "11. Family diagnosis and interventions"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Family diagnosis:** type of family, SES, APL/BPL status, grade of malnutrition, immunisation status, disease if any, eligible couple, social problems."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Interventions:** use the [levels of prevention grid](general_proforma.qmd#management)."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Immediate:** clinical management of the current illness, deworming, dietary advice, referral to an NRC if indicated.\n- **Long term:** personal hygiene, completing vaccination, vitamin A, IFA, regular weight monitoring, Anganwadi enrolment, family planning and birth spacing."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "Q. What is the under-five mortality rate in India? A. SRS 2021: U5MR 31, IMR 27, NMR 19 pe"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What are the leading causes of under-five deaths?** A. Prematurity and low birth weight, birth asphyxia and birth trauma, neonatal sepsis, pneumonia, diarrhoea, and congenital anomalies. Malnutrition underlies about 45% of child deaths globally."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[← Back to Clinico-Social Case Taking](index.qmd) · [General proforma](general_proforma.qmd) · [ANC/PNC](anc_pnc.qmd) · [NCD](ncd.qmd) · [TB](tuberculosis.qmd) · [Geriatric](geriatric.qmd)"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "References"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Park K. *Park's Textbook of Preventive and Social Medicine*. 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Chapters: Preventive Medicine in Obstetrics, Paediatrics and Geriatrics; Nutrition and Health."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "2. Ministry of Health and Family Welfare. Integrated Management of Neonatal and Childhood "
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "3. Ministry of Health and Family Welfare. Universal Immunisation Programme . Available fro"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "4. World Health Organization. WHO Child Growth Standards . Geneva: WHO; 2006. Available fr"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "5. Ministry of Women and Child Development, MoHFW. Protocol for Management of Malnutrition"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "6. ICMR–National Institute of Nutrition. Nutrient Requirements for Indians: RDA and EAR . "
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "7. Anaemia Mukt Bharat. Operational guidelines . MoHFW. Available from:"
+  },
+  {
+   "k": "-",
+   "lab": "Text with extra formatting",
+   "say": "[^nfhs6]: International Institute for Population Sciences, MoHFW. National Family Health S"
+  }
+ ]
+}

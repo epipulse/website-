@@ -1,0 +1,695 @@
+{
+ "f": "online_consultations.qmd",
+ "blocks": [
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "Online Consultations"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "For booking online consultations, please visit our appointments page."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**[Book Online Consultation](book_appointment.qmd)**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Works on Windows, Mac, iOS, and Android"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Support"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Having trouble joining your consultation?**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Email**: [[contact.email]]\n- **Contact**: [Reach Out](contact.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**[Book Your Online Consultation](book_appointment.qmd)**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Internet**: Broadband connection (2 Mbps minimum, 4 Mbps recommended)\n- **Device**: Computer, tablet, or smartphone\n- **Browser**: Chrome, Firefox, Safari, or Edge (latest versions)\n- **Camera**: Built-in or external webcam\n- **Microphone**: Built-in or external microphone\n- **Audio**: Speakers or headphones"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Supported Devices"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "✅ **Desktop/Laptop**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Windows, Mac, Linux\n- Any modern browser"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "✅ **Tablets**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- iPad, Android tablets\n- Google Meet app recommended"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "✅ **Smartphones**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- iPhone/iOS\n- Android phones\n- Google Meet app recommended"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Bandwidth Requirements"
+  },
+  {
+   "k": "-",
+   "lab": "Table",
+   "say": "Activity Required Speed ---------- --- Video call 2.5 - 4 Mbps Screen sharing 3 - 4 Mbps M"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Google Meet Features We Use"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "For Better Consultation"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Video & Audio**"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Crystal clear HD video"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Noise cancellation"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Multiple microphone options"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Screen Sharing**"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Doctor can share medical documents"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Patient can share reports"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Easy reference during consultation"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Recording** (Optional)"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Patient can request recording for reference"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Consent required from both parties"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Stored securely for future reference"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Chat**"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Backup communication if audio fails"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Share follow-up information"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Exchange contact details if needed"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Hand Raise**"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Patient can signal questions"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Use for getting doctor's attention"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Before Your Consultation"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Checklist"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- [ ] Confirm appointment date and time in your email/SMS\n- [ ] Test internet connection on the device you'll use\n- [ ] Install Google Meet app (recommended for mobile)\n- [ ] Find a quiet, private space\n- [ ] Gather any medical documents or reports\n- [ ] Charge your device or keep it plugged in\n- [ ] Plan 5 minutes buffer before appointment time\n- [ ] Review your health symptoms/concerns\n- [ ] Have pen and paper ready for notes\n- [ ] Prepare list of medications you're currently taking"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Internet Speed Test"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Before your appointment, test your connection:"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Visit [speedtest.net](https://www.speedtest.net)"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Run the test"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Check if download speed is at least 2.5 Mbps"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "If slower, try:"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Moving closer to WiFi router"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Closing other apps using internet"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Using wired connection if possible"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Restarting your router"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Troubleshooting"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Common Issues & Solutions"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**I Can't Hear the Doctor**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Check microphone is not muted (unmute button at bottom)\n- Check speaker volume\n- Try wearing headphones\n- Restart the meeting"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Doctor Can't Hear Me**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Check microphone is working in Meet settings\n- Test microphone before appointment\n- Ensure no apps are blocking microphone\n- Try different microphone if available"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Video Not Working**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Allow camera permissions in browser\n- Check if webcam is blocked by other app\n- Try different browser\n- Restart computer"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Poor Video Quality**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Move closer to WiFi router\n- Close other apps using internet\n- Reduce video quality in Meet settings\n- Check for WiFi interference (move away from microwave, etc.)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Can't Find Meeting Link**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Check email spam/junk folder\n- Request link to be resent\n- Call us: [Phone number]\n- Check your booking confirmation page"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Wrong Device Name Showing**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Disconnect other devices\n- Update browser/app\n- Restart Google Meet\n- Log out and log back in"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Lag/Delay in Video**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Check internet speed\n- Close unnecessary browser tabs\n- Restart WiFi router\n- Move to stronger WiFi signal area"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Contact Support"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "If issues persist:"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Email**: [[contact.email]]\n- **Phone**: [Your phone number]\n- **WhatsApp**: [Your WhatsApp number]\n- **Hours**: 9 AM - 6 PM, Monday to Saturday"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Privacy & Security"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Your Data is Protected"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Encryption**: Google Meet uses end-to-end encryption\n- **Privacy**: Only you and the doctor can see/hear\n- **Recording**: Only with explicit consent\n- **Data Storage**: Secure servers with backup\n- **HIPAA Compliant**: Follows healthcare privacy standards\n- **No Third-Party Access**: Your data is not shared"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "What You Should Do"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- ✅ Join from a private location\n- ✅ Use a strong password (if set)\n- ✅ Report any security concerns immediately\n- ❌ Don't share your meeting link with others\n- ❌ Don't record without permission\n- ❌ Don't join from shared/public devices without caution"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Meeting Etiquette"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Professional Behavior"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Please Do:**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- ✅ Arrive 5-10 minutes early\n- ✅ Dress appropriately\n- ✅ Maintain eye contact (look at camera)\n- ✅ Speak clearly and directly\n- ✅ Be respectful and honest about symptoms\n- ✅ Ask for clarifications\n- ✅ Take notes on advice"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Please Don't:**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- ❌ Multitask during consultation\n- ❌ Have distracting backgrounds\n- ❌ Use offensive language\n- ❌ Interrupt the doctor\n- ❌ Share personal information unnecessarily\n- ❌ Involve too many people in the consultation\n- ❌ Record without consent"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Meeting Schedule & Availability"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "General OPD"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Days**: Monday to Saturday\n- **Hours**: 9 AM - 6 PM\n- **Duration**: 30 minutes\n- **Fee**: ₹200"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Deaddiction Consultation"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Days**: Tuesday, Thursday, Saturday\n- **Hours**: 10 AM - 4 PM\n- **Duration**: 45 minutes\n- **Fee**: ₹300"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "NCD Care"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Days**: Monday to Friday\n- **Hours**: 9 AM - 5 PM\n- **Duration**: 30 minutes\n- **Fee**: ₹250"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Pediatric Care"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Days**: Monday to Saturday\n- **Hours**: 9 AM - 2 PM\n- **Duration**: 30 minutes\n- **Fee**: ₹250"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Cancellation & Rescheduling"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Policy"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Cancel/Reschedule**: Up to 24 hours before appointment\n- **No Show**: 2 consecutive no-shows may result in booking suspension\n- **Emergency Cancellation**: Call us immediately"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "How to Cancel/Reschedule"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. **Email**: [[contact.email]]\n2. **Phone**: [Your phone number]\n3. **WhatsApp**: [Your WhatsApp number]\n4. Mention your appointment ID"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "After Your Consultation"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Follow-up Steps"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Review Prescription**"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Read digital prescription carefully"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Follow medication instructions"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Note any precautions"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Follow Medical Advice**"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Implement lifestyle changes suggested"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Take medications as prescribed"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Complete any recommended tests"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Book Follow-up**"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "If doctor recommended follow-up, book next appointment"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Usually within 2-4 weeks"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Seek Emergency Help If:**"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Symptoms worsen significantly"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "New severe symptoms develop"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Allergic reaction to medication"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Call 108 or go to nearest hospital"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Share Feedback**"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Help us improve the service"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Email feedback to: [[contact.email]]"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Your input is valuable!"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "FAQ"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q: Is Google Meet secure for medical consultations?** A: Yes. Google Meet uses industry-standard encryption and is HIPAA-compliant."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q: Can someone else be present during my consultation?** A: Family members can be present with your knowledge, but the consultation is confidential."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q: What if I miss my appointment?** A: Notify us within 24 hours to reschedule. Repeated no-shows may result in restrictions."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q: Can I get a recorded copy of the consultation?** A: Only if you request recording before the appointment. Both parties must consent."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q: What payment methods do you accept?** A: Currently cash/bank transfer. Contact us for payment options."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q: Is the prescription valid legally?** A: Yes, digital prescriptions from our licensed doctors are legally valid in India."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q: Can I consult with a specific doctor?** A: Request during booking. Subject to availability."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q: What happens during technical failure?** A: Doctor will attempt to reconnect. If unable, a callback will be arranged."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Ready to Book Your Consultation?"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Book Your Appointment Now**](book_appointment.qmd)"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Need Help?"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Email**: [[contact.email]]\n- **Phone**: [Your phone number]\n- **WhatsApp**: [Your WhatsApp number]\n- **Hours**: 9 AM - 6 PM, Monday to Saturday"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Your health, our priority. Consult with confidence!**"
+  }
+ ]
+}

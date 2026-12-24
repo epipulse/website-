@@ -1,0 +1,47 @@
+name: Website pages from the admin app
+
+# The owner's page changes (admin.html > Website): hide or show a page, change its text, title or place in the
+# menu, add a page, undo. They wait in Firebase (site/pages, owner only) until this robot checks them, changes
+# the .qmd files and rebuilds the pages: scripts/site_pages.py.
+# It makes no change unless the live Firestore rules let nobody but the owner save one: scripts/site_rules.py. "Run workflow" starts it at once.
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-pages
+  cancel-in-progress: false
+
+jobs:
+  pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: python -m pip install --quiet pyyaml google-auth requests
+
+      - name: Can only the owner save changes, and is one waiting?
+        id: ask
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: python scripts/site_pages.py fetch "${{ runner.temp }}/changes.json"
+
+      - uses: quarto-dev/quarto-actions/setup@v2
+        if: steps.ask.outputs.state == 'run'
+
+      - name: Make the changes and rebuild the pages
+        if: steps.ask.outputs.state == 'run'
+        run: python scripts/site_pages.py run "${{ runner.temp }}/changes.json"
+
+      - name: Save
+        if: steps.ask.outputs.state == 'run' || steps.ask.outputs.state == 'note'
+        run: bash scripts/commit_data.sh "Page changes from the admin app" .

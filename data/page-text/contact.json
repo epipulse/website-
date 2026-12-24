@@ -1,0 +1,100 @@
+{
+ "f": "contact.qmd",
+ "blocks": [
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Contact"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- General inquiries: [[contact.email]]\n- Programs: [[contact.email]]\n- Media: [[contact.email]]"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Volunteer"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "We welcome students, public health professionals, and technical contributors."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Send:"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Short profile\n- Area of interest\n- Availability"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Email: [[contact.email]]"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Partner With Us"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "For collaborations with institutions, local governments, and implementation partners:"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Email: [[contact.email]]"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Include:"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Organization profile\n- Project geography\n- Proposed collaboration scope"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Donate"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Donation channels are currently being finalized and are not live yet."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Official activation and payment details will be announced on the [Transparency](transparency.qmd) page under \"Donation and Payment Status\"."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Volunteer onboarding and donor support are handled through separate processes and separate contact channels."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Community Discussion"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Join our open discussion space on the [Community](community.qmd) page."
+  }
+ ]
+}

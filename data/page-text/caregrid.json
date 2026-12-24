@@ -1,0 +1,465 @@
+{
+ "f": "caregrid.qmd",
+ "blocks": [
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "An Epinava app · Version 2"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "CareGrid: One Health surveillance, house by house"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "A free, open-source app that divides a field area into small grids of 50 to 100 houses, maps the houses, families, people and public-health places in each grid, and turns that data into a daily visit plan and alerts for action."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Works offline"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Android, browser, laptop"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Built for older phones"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Open source (MIT)"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "No Aadhaar, no biometrics"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Visit the CareGrid website"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Code on GitHub"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Try the demo"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Pilot it with us"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "What CareGrid maps in each grid"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Each grid has a GPS centre, one field staff member and a volunteer. Everything recorded is linked to a place, so problems can be seen on the map and acted on."
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Houses and families"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Every house with its living environment, every family and person, with a permanent HDSS-style ID. Marriages, moves, family splits, deaths and returns are recorded without losing history."
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Public-health places"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Breeding sites, drains, water sources, eateries, markets, garbage points, animals, schools, Anganwadis, workplaces and health facilities at every level, with your own site types."
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Visit plan"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Antenatal and postnatal visits, vaccines, child growth, NCD and TB follow-up, referrals and rechecks, arranged in walking order, with urgent items first."
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Surveillance and alerts"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Aedes larval indices, illness reports by IDSP syndrome, cluster detection, mosquito flight-range rings and the nearest facility with the service needed."
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Child health"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "WHO growth z-scores calculated automatically, the Universal Immunisation Programme schedule, zero-dose children, and reasons for missed vaccines."
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "One Health"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Household and free-roaming animals, animal bite follow-up, bird and livestock death alerts, food sellers with FSSAI hygiene checklists, and environment readings (noise, PM2.5, heat)."
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "A field visit in four steps"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Forms ask only the vital questions, use skip logic by age and sex, and fill in what the app already knows, so each visit stays short."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Open the visit plan"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Today's stops in walking order. \"Order from where I am\" uses the phone's GPS."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Visit the house"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "At a revisit, tap \"No change\" or edit only what changed. A container check takes about 10 seconds."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Record changes"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "New members, moves and exits. The person's ID never changes and every change is kept."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Report and act"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Illness reports feed the Alerts tab, which finds clusters and suggests interventions with reasons and references."
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Who uses it"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Field staff and volunteers"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "House-to-house enumeration and follow-up"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Container checks and illness reports"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Medicine and supply kits"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Supervisors and programme managers"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Grid risk profiles and screening plans"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Team-days and supplies from what is due"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Government data import and request letters"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Families, shops and departments"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Families report problems and request services"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Shops keep price lists and hygiene grades"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Municipal, veterinary and water staff close reported problems with a photo"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Guides on the CareGrid website"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "The CareGrid website explains the One Health idea with an interactive system map, and has a guide for each role in the field."
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "The idea and system map"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "How grids, houses, places and alerts fit together."
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Open →"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Guide for each role"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "For each role: the device it uses, what it sends and receives, and what it does."
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Open →"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Install"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Android phones and tablets, and Windows PCs through Chrome or Edge. Practise first in training mode, whose data is never sent."
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Open →"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Devices, network and logistics"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Which device for whom, the office NAS and PC, connectivity, and indicative costs for planning."
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Open →"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Drone and camera capture"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Cameras flag possible risks such as water, tyres and blocked drains; a field worker confirms each one on foot."
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Open →"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "About CareGrid"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "How CareGrid grew from community medicine field work, and its principles: offline first, your own server, least data."
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Open →"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Where the project stands"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Ready in version 2"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Offline app for Android (via Capacitor), any browser and laptops"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Encrypted backups locked with a recovery code; optional sync server"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Forms library: house environment, diet (HDDS, 24-hour recall, IYCF), CBAC, AUDIT-C, PHQ-2, RBSK school screening, workplace OSH checklists"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "QR health cards with no personal data in the code"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Admin page for a local server (NAS), with local AI for photos"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Automated tests for the core logic"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Next steps"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "User accounts and roles on the server, each user seeing only their grids"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Supervisor dashboard across grids"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Telugu labels"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Android app package for installation"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Grid boundaries and offline map tiles"
+  },
+  {
+   "k": "x",
+   "lab": "List line",
+   "t": "Full ANC, PNC, CBAC and RBSK clinical checklists"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Not a medical device."
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Try it on a computer (2 minutes)"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Node.js"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Settings → Turn on training mode → Load demo grid"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Get the code on GitHub"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Read the literature review of similar tools →"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Partner with us"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Contact us →"
+  }
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "f": "book_appointment.qmd",
+ "blocks": [
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "Appointments & Consultations"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Schedule healthcare appointments and online consultations with Epinava professionals through our secure booking system."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Book Your Appointment"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Access our comprehensive appointment booking system for all healthcare services."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**[📅 Open Appointment Booking System](https://epipulse-appointments-production.up.railway.app/)**"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "What We Offer"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "General Healthcare Services"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Primary Care Consultations** - General health check-ups and common illness management\n- **Specialist Consultations** - NCD care, maternal health, pediatric care, and more\n- **Preventive Care** - Health screenings and wellness consultations\n- **Online Consultations** - Secure video consultations via Google Meet"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Service Categories"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- General OPD consultations\n- NCD (Non-Communicable Diseases) management\n- Maternal and child health services\n- Mental health and deaddiction support\n- Health education and counseling"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "How Appointments Work"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Step 1: Book Online"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Visit our booking system\n- Select your preferred service and time slot\n- Provide your contact and health information\n- Receive instant confirmation"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Step 2: Prepare for Your Visit"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Get appointment details via email/SMS\n- For online consultations: Receive Google Meet link\n- Prepare any relevant medical documents\n- Ensure stable internet connection (for online visits)"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Step 3: Consultation"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Join at scheduled time\n- Discuss health concerns with healthcare professional\n- Receive personalized advice and recommendations\n- Ask questions and get clarifications"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Step 4: Follow-up"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Receive digital prescription via email\n- Get follow-up instructions and referrals\n- Access consultation summary and notes"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Online Consultation Details"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Technology Requirements"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Device**: Computer, tablet, or smartphone\n- **Internet**: Minimum 2 Mbps stable connection\n- **Browser**: Chrome, Safari, Firefox, or Edge (latest version)\n- **Permissions**: Camera and microphone access"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Before Your Online Consultation"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Test your internet connection and device\n- Find a quiet, private space\n- Ensure adequate lighting\n- Have medical documents ready\n- Join 5-10 minutes early"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "During Your Consultation"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Connect via secure Google Meet link\n- Professional video consultation\n- Confidential and secure communication\n- Real-time health guidance"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Appointment Policies"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Scheduling"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Advance Booking**: Book up to 30 days in advance\n- **Same-day**: Limited slots available\n- **Emergency**: Contact directly for urgent needs"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Rescheduling & Cancellation"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Free Cancellation**: Up to 24 hours before appointment\n- **Rescheduling**: Contact us or use booking system\n- **No-show Policy**: Late cancellation fees may apply"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Fees & Payment"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Consultation Fees**: ₹200 - ₹500 (varies by service)\n- **Payment Methods**: UPI, cards, bank transfer, cash\n- **Insurance**: Check with your provider for coverage"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Contact & Support"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "For Appointment Help"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Email**: [[contact.email]]\n- **Phone**: [Your contact number]\n- **WhatsApp**: [Your WhatsApp number]\n- **Hours**: Monday-Saturday, 9 AM - 6 PM"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Technical Support"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Online Consultation Issues**: Check browser compatibility\n- **Booking System Problems**: Refresh page or clear cache\n- **Connectivity Issues**: Ensure stable internet connection"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Frequently Asked Questions"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**How do I book an appointment?**\nClick the booking link above and follow the online process."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**What if I need to reschedule?**\nContact us up to 24 hours before your appointment."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Are online consultations secure?**\nYes, we use encrypted Google Meet for all online consultations."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Do I need to prepare anything?**\nHave your medical history and current symptoms ready."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**What languages are supported?**\nEnglish, Hindi, and regional languages as available."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**[Start Booking Your Appointment Now](https://epipulse-appointments-production.up.railway.app/)**"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "*All consultations are confidential and follow medical privacy standards.*"
+  }
+ ]
+}

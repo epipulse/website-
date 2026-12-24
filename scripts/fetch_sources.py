@@ -1,6 +1,6 @@
 """Read calls and events from the funders' and organisers' own pages.
 
-data/sources.json lists the pages (the admin can switch one off, or add one, in admin.html > Status).
+data/sources.json lists the pages (the admin can switch one off, or add one, in admin.html > Set-up).
 For each page, once a day:
   1. robots.txt is respected; the page is read once and turned into text with numbered links;
   2. if the text has not changed since the last run, yesterday's calls are used again (no AI needed);

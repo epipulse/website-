@@ -1,0 +1,139 @@
+{
+ "f": "services.qmd",
+ "blocks": [
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "Epinava Services"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Our services are organized to support public health institutions and communities with evidence-based solutions aligned with our mission."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Service Categories"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**[Visit Services in Navigation Menu](index.qmd)**"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Services menu includes:"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Health Data Analysis & Research Support\n- NCD Prevention & Management Support\n- Maternal, Child & Adolescent Health Support\n- Environmental & Occupational Health Support\n- Education & Capacity Building"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "For more information, navigate to **Services** in the top menu."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. Create a shared calendar for appointments\n2. Set up different calendars for each specialty\n3. Enable notifications and reminders\n4. Share calendar with team members"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 4,
+   "t": "Google Meet Integration:"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. Use a dedicated Google account for consultations\n2. Create recurring Meet links for each time slot\n3. Embed Meet links in confirmation emails"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Technical Implementation"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Embedding Google Meet on Website"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "For direct access, we can embed Google Meet on specific consultation pages:"
+  },
+  {
+   "k": "-",
+   "lab": "Code",
+   "say": "html"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "Appointment Management System"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "For a more robust solution, consider:"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. **Calendly Integration**: Free tier allows basic scheduling\n2. **Google Workspace**: Upgrade when NGO registration is complete\n3. **Open-source Alternatives**: BookStack or similar for appointment management"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Privacy and Security"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- All consultations are confidential\n- Data is stored securely and compliantly\n- Google Meet provides end-to-end encryption\n- Patient information is protected under privacy policies"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Emergency Services"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Important**: Our online OPD is for non-emergency consultations. In case of medical emergencies, please contact your nearest hospital or call emergency services (108 in India)."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Contact Us"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "For service inquiries or support:"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Email: [[contact.email]]\n- Phone: [Contact number]\n- WhatsApp: [WhatsApp number]"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "*We're committed to providing quality healthcare services and continuously improving our platform based on user feedback.*"
+  }
+ ]
+}

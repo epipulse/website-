@@ -1,0 +1,71 @@
+{
+ "f": "appointments.qmd",
+ "blocks": [
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "Appointment Management"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "For managing your appointments, please visit our main appointments page."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**[Go to Appointments](book_appointment.qmd)**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Appointment ID: [From your confirmation]\n- Date: [Current date]\n- Time: [Current time]\n- Doctor: [Doctor name]"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Preferred New Date: [Your preference] Preferred New Time: [Your preference] Reason (Optional): [Why you're rescheduling]"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Contact Details:"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Name: [Your name]\n- Phone: [Your phone]\n- Email: [Your email]"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Thank you, [Your Name]"
+  },
+  {
+   "k": "-",
+   "lab": "Code",
+   "say": "Option B: Phone/WhatsApp - Call: [Your phone number] - WhatsApp: [Your WhatsApp number] - "
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "To: [[contact.email]] Subject: Cancel Appointment - [Your Appointment ID]"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "I would like to cancel my appointment. Appointment ID: [Your ID] Date: [Appointment date] Reason (Optional): [Your reason]"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Thank you, [Your Name] [Your Phone]"
+  },
+  {
+   "k": "-",
+   "lab": "Code",
+   "say": "Phone/WhatsApp: - Call or message: [Your phone number] - Say: \"I want to cancel my appoint"
+  }
+ ]
+}
