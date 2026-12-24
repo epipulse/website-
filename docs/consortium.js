@@ -96,7 +96,7 @@ function draw() {
   const had = document.activeElement && document.activeElement.id;
   root.replaceChildren(...[
     ON && SOON && el('div', {class: 'soon'}, el('p', {}, el('b', {}, 'Only you can use this page now. '), 'Sign-ups are still closed for everyone else.')),
-    !ON && el('div', {class: 'soon'}, el('p', {}, el('b', {}, 'Sign-ups are not open yet. '), 'When they open, you will create and join projects here.')),
+    !ON && el('div', {class: 'soon'}, el('p', {}, el('b', {}, 'Sign-ups are not open yet. '), con === 'edit' ? 'When they open, you will post and answer calls here.' : 'When they open, you will create and join projects here.')),
     ON && el('div', {class: 'row'}, el('button', {id: 'rc-new', class: 'main', onclick: () => start(() => con === 'edit' ? post() : create(con))}, con === 'edit' ? 'Post a call' : 'Create a project'),
       el('button', {id: 'rc-me', onclick: () => me ? mine() : signIn(mine)}, me ? 'My page' + (todo() ? ' (' + todo() + ' new)' : '') : 'Sign in'), el('button', {id: 'rc-mentor', class: 'plain', onclick: () => start(offer)}, me && me.mentor ? 'My offer' : con === 'edit' ? 'Offer to review or edit' : 'Offer to mentor')),
     con && !fixed && el('div', {}, el('p', {}, el('a', {href: '#consortia'}, 'All types')), el('h2', {}, CON[con].name), el('p', {}, D[con].say)),
