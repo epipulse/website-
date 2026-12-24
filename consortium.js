@@ -98,7 +98,7 @@ function draw() {
     ON && calls(), con ? !fixed && about(con) : hub()].filter(Boolean));
   if (had && document.getElementById(had)) document.getElementById(had).focus({preventScroll: true});
 }
-const todo = () => (me.waiting || []).length + (me.check || []).length + (me.offers || 0) + me.projects.filter(p => p.mine && p.mine.status === 'Invited').length + me.projects.reduce((n, p) => n + (p.asks || []).length, 0);
+const todo = () => (me.waiting || []).length + (me.check || []).length + (me.offers || 0) + me.projects.filter(p => p.toLead || p.mine && p.mine.status === 'Invited').length + me.projects.reduce((n, p) => n + (p.asks || []).length, 0);
 function hub() {
   return el('div', {}, el('h2', {id: 'consortia'}, 'Types of research'), el('div', {class: 'groups'}, GROUPS.map(([g, l]) => el('div', {}, el('h3', {}, g), l.map(c => {
     const n = all.filter(p => p.con === c && p.open).length;
@@ -300,6 +300,9 @@ function offer() {
   box(me.mentor ? 'My mentoring' : 'Offer to mentor', form);
 }
 function invited(p, re) {
+  const L = p.toLead || (p.mine.status === 'Invited' && p.mine.role === 'Project lead' && p.mine.id);
+  if (L) return el('div', {class: 'box'}, el('h3', {}, p.title), el('p', {}, 'The organiser asks you to lead this project. The lead runs it, chooses the team and is usually first author.'), labels(p), facts(p), F.text('i-' + L, 'Your interests to declare', 'Money, jobs, patents, or close links to the topic. Write "None" if there are none.', 201, ''), F.tick('n-' + L, 'Show my name on the project\'s public page.'), el('p', {}, 'If you say yes, the team sees your name, institution and email.'),
+    el('div', {class: 'row'}, act('Yes, I will lead it', 'main', () => re('answer', {request: L, yes: true, interests: val('i-' + L), show: val('n-' + L)})), act('No, thank you', '', () => re('answer', {request: L, yes: false}))));
   return el('div', {class: 'box'}, el('h3', {}, p.title), el('p', {}, 'The organiser asks you to mentor this team.'), labels(p), facts(p), F.text('i-' + p.mine.id, 'Your interests to declare', 'Money, jobs, patents, or close links to the topic. Write "None" if there are none.', 201, ''), F.tick('n-' + p.mine.id, 'Show my name on the project\'s public page.'), el('p', {}, 'If you say yes, the team sees your name, institution and email.'),
     el('div', {class: 'row'}, act('Yes, I will mentor it', 'main', () => re('answer', {request: p.mine.id, yes: true, interests: val('i-' + p.mine.id), show: val('n-' + p.mine.id)})), act('Not this one', '', () => re('answer', {request: p.mine.id, yes: false}))));
 }
@@ -309,15 +312,16 @@ function act(label, cls, f) { const e = errBox(), b = el('button', {class: cls},
 function mine() {
   if (!me) return signIn(mine); if (!me.profile && !me.owner) return prefs(mine);
   const re = async (a, o) => { setMe(await call(a, o)); await load(); mine(); };
-  const lead = me.projects.filter(p => p.lead), asked = me.projects.filter(p => !p.lead && p.mine.status !== 'Invited'), inv = me.projects.filter(p => p.mine && p.mine.status === 'Invited');
+  const lead = me.projects.filter(p => p.lead), asked = me.projects.filter(p => !p.lead && p.mine.status !== 'Invited'), ask1 = p => !p.lead && (p.toLead || p.mine.status === 'Invited'), toLead = p => p.toLead || p.mine.role === 'Project lead', inv = me.projects.filter(p => ask1(p) && !toLead(p)), run = me.projects.filter(p => ask1(p) && toLead(p));
   box('My page', el('p', {}, 'Signed in as ' + me.email),
+    run.length > 0 && [el('h2', {}, run.length === 1 ? 'Can you lead this project?' : 'Can you lead one of these projects?'), run.map(p => invited(p, re))],
     inv.length > 0 && [el('h2', {}, 'Can you mentor these teams?'), inv.map(p => invited(p, re))],
     me.owner && el('p', {}, el('a', {href: 'admin.html#mentors'}, 'Mentors on the Admin page'), me.offers > 0 && ': ' + me.offers + (me.offers === 1 ? ' new offer' : ' new offers')),
     me.owner && me.check.length > 0 && [el('h2', {}, 'Affiliations to check'), me.check.map(a => el('div', {class: 'box'}, el('p', {}, el('b', {}, a.name)), el('dl', {}, row('Says they are at', a.inst), row('Email there, confirmed by code', a.work), row('Their page', a.page && el('a', {href: a.page, target: '_blank', rel: 'noopener noreferrer nofollow'}, a.page)), row('ORCID iD', orcidLink(a.orcid, a.linked))),
       el('p', {}, 'Open links only if they look right. Search for the institution yourself if you are not sure.'), el('div', {class: 'row'}, act('Confirm', 'main', () => re('affiliation', {email: a.email, yes: true})), act('Can\'t confirm', '', () => re('affiliation', {email: a.email, yes: false})))))],
     me.owner && [el('h2', {}, 'New projects to check'), me.waiting.length ? el('div', {class: 'rc', style: 'margin:0'}, deck(me.waiting, {yes: 'Open it', no: 'Not now', hint: 'Swipe right to open the project to everyone, left to turn it down. The lead gets an email either way.', act: (p, v) => re('review', {project: p.id, yes: !!v}).catch(x => box('That did not work', el('p', {}, x.message))), open: p => box(p.title, labels(p), facts(p), el('dl', {}, row('Lead', p.leadName), row('Career stage', p.leadCareer), row('Institution', p.leadInst && p.leadInst + '. ' + (p.leadAff === 'Confirmed' ? 'Confirmed.' : 'Not confirmed yet.'))), el('button', {class: 'main', onclick: mine}, 'Back'))})) : el('p', {}, 'Nothing is waiting.')],
     lead.length > 0 && [el('h2', {}, 'Projects you lead'), lead.map(p => leadBox(p, re))],
-    asked.length > 0 && [el('h2', {}, 'Projects you asked to join'), asked.map(p => el('div', {class: 'box'}, el('h3', {}, p.title), el('p', {}, {Asked: 'Waiting for an answer, as ', Accepted: 'You are on the team, as ', Declined: 'Not this time, as ', Left: 'You left this team, as '}[p.mine.status] + p.mine.role.toLowerCase() + '.'),
+    asked.length > 0 && [el('h2', {}, 'Projects you asked to join'), asked.map(p => el('div', {class: 'box'}, el('h3', {}, p.title), el('p', {}, p.mine.status === 'Left' && p.mine.role === 'Project lead' ? 'You led this project before. Another person leads it now.' : {Asked: 'Waiting for an answer, as ', Accepted: 'You are on the team, as ', Declined: 'Not this time, as ', Left: 'You left this team, as ', 'Now leads': 'You led this project after joining as '}[p.mine.status] + p.mine.role.toLowerCase() + '.'),
       p.crew && [team(p), nameBtn(p, re), wins({badges: p.allBadges}), el('p', {}, el('b', {}, 'Now: '), p.stage, p.reg && ' (' + p.reg + ')')], p.mine.status === 'Accepted' && !p.mine.agreed && [el('p', {}, 'Read the ', el('a', {href: 'research_consortium.html#the-team-agreement', target: '_blank'}, 'team agreement'), ' and fill it in with your team first.'), act('I have read the agreement and I agree', 'main', () => re('agree', {request: p.mine.id}))],
       ['Asked', 'Accepted'].includes(p.mine.status) && act(p.mine.status === 'Asked' ? 'Withdraw my request' : 'Leave this team', 'plain', () => re('leave', {request: p.mine.id}))))],
     !me.projects.length && me.profile && el('p', {}, 'You are not in any project yet. Swipe through the projects, or create one.'),

@@ -1,5 +1,5 @@
 /* The Teams tab of the admin app (admin.html, People): who has offered to mentor in the research consortia, which
-   mentor each project has, and the badges that projects ask for. Nothing is kept here or in Firebase: every name comes from the private Google Sheet,
+   mentor and which lead each project has, and the badges that projects ask for. Nothing is kept here or in Firebase: every name comes from the private Google Sheet,
    through the script at the address in consortium-api.js. That script gives it only to the account that runs the Sheet,
    which signs in with a code sent to its email. Hiding this tab from others is only tidiness, not the lock. */
 window.AdminMentors = (function () {
@@ -41,9 +41,20 @@ window.AdminMentors = (function () {
   }
   async function fix(m, yes) { await call('affiliation', {email: m.email, yes}); await re('mentors', {}, yes ? 'Affiliation confirmed.' : 'Not confirmed. They get an email.'); }
   const fits = p => data.mentors.filter(m => !['Not now', 'Paused'].includes(m.status) && m.approved.includes(p.con) && m.now < m.teams && m.aff === 'Confirmed').sort((a, b) => b.topics.includes(p.topic) - a.topics.includes(p.topic));
+  // the lead, at any step: ask someone else, who then says yes or no, or take it over yourself
+  const could = p => (data.people || []).filter(x => x.email !== p.leadEmail && x.ok && !x.mentors.includes(p.id) && (x.you || !x.on.some(i => i !== p.id))).sort((a, b) => b.on.includes(p.id) - a.on.includes(p.id) || b.wants - a.wants || b.you - a.you);
+  function leader(p) {
+    if (!p.leadEmail) return null;   // an older script
+    const me = (data.people.find(x => x.email === p.leadEmail) || {}).you, row = (...k) => el('div', {class: 'mt-row'}, el('span', {}, 'Lead: ', el('b', {}, p.lead + (me ? ' (you)' : ''))), ...k);
+    if (p.next) return [row(), el('div', {class: 'mt-row'}, el('span', {}, 'Asked to lead, no answer yet: ', el('b', {}, p.next.name)), btn('Take back', 'light', () => re('unsetlead', {request: p.next.request}, 'Taken back. The lead stays the same.')))];
+    if (!open.has('l' + p.id)) return row(btn('Change lead', 'light', () => { open.add('l' + p.id); draw(); }));
+    const c = could(p), s = el('select', {'aria-label': 'New lead for ' + p.title}, el('option', {value: ''}, 'Choose the new lead'), c.map(x => el('option', {value: x.email}, x.name + (x.you ? ' (you)' : x.inst ? ', ' + x.inst : '') + (x.on.includes(p.id) ? ', in this team' : x.wants && !x.you ? ', would like to lead' : '')))), shut = btn('Cancel', 'light', () => { open.delete('l' + p.id); draw(); });
+    if (!c.length) return [row(shut), el('p', {class: 'mt-no'}, 'Nobody else can lead it yet. A lead needs a confirmed affiliation and no other team.')];
+    return [row(), el('div', {class: 'mt-row'}, s, btn('Change', '', async () => { const x = c.find(y => y.email === s.value); if (!x) throw new Error('Choose a person first.'); open.delete('l' + p.id); try { await re('setlead', {project: p.id, email: x.email}, x.you ? 'You now lead it. The earlier lead and the team get an email.' : 'Asked. ' + x.name + ' gets an email, and leads it after saying yes.'); } catch (e) { open.add('l' + p.id); throw e; } }), shut), el('p', {class: 'mt-no'}, 'If you choose yourself, it changes at once. Anyone else is asked first.')];
+  }
   function project(p) {
     const f = p.mentor ? [] : fits(p), s = f.length > 0 && el('select', {'aria-label': 'Mentor for ' + p.title, onchange: e => { picks[p.id] = e.target.value; }}, el('option', {value: ''}, 'Choose a mentor'), f.map(m => el('option', {value: m.email, selected: picks[p.id] === m.email}, m.name + (m.topics.includes(p.topic) ? ', knows this topic' : ''))));
-    return el('div', {class: 'tm mt-p'}, el('b', {}, p.title), el('small', {}, TYPES[p.con] + '. Led by ' + p.lead + '.' + (p.status === 'Waiting' ? ' Not open yet: you have not checked it.' : '')),
+    return el('div', {class: 'tm mt-p'}, el('b', {}, p.title), el('small', {}, TYPES[p.con] + '. ' + p.stage + '.' + (p.status === 'Waiting' ? ' Not open yet: you have not checked it.' : '')), leader(p),
       p.mentor ? el('div', {class: 'mt-row'}, el('span', {}, p.mentor.said ? 'Mentor: ' : 'Asked, no answer yet: ', el('b', {}, p.mentor.name)), btn(p.mentor.said ? 'Change' : 'Take back', 'light', () => re('unassign', {request: p.mentor.request}, 'Done. Now choose another mentor.')))
         : s ? el('div', {class: 'mt-row'}, s, btn('Set mentor', '', async () => { if (!s.value) throw new Error('Choose a mentor first.'); await re('assign', {project: p.id, email: s.value}, 'Asked. The mentor gets an email, and joins the team when they say yes.'); })) : el('span', {class: 'mt-no'}, 'No approved mentor is free for this type yet.'));
   }
