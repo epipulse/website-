@@ -64,7 +64,7 @@ const TEST = window.CONSORTIUM_TEST, SOON = window.CONSORTIUM_OPEN === false, fi
 let ON = !!(API || TEST) && !SOON;   // can people sign in and use the projects here?
 const el = (t, a, ...k) => { const e = document.createElement(t); for (const n in a || {}) { const v = a[n]; if (n.startsWith('on')) e[n] = v; else if (v === true) e.setAttribute(n, ''); else if (v !== false && v != null) e.setAttribute(n, v); } e.append(...k.flat(9).filter(x => x != null && x !== false && x !== '')); return e; };
 const mem = {get(k) { try { return JSON.parse(localStorage.getItem('epinava-rc-' + k)); } catch (e) { return null; } }, set(k, v) { try { v == null ? localStorage.removeItem('epinava-rc-' + k) : localStorage.setItem('epinava-rc-' + k, JSON.stringify(v)); } catch (e) {} }};
-let token = mem.get('token'), me = null, all = [], later = [], con = fixed, view = 'swipe', topic = '', loaded = false, failed = false, again = false, orcidId = '';
+let token = mem.get('token'), me = null, all = [], later = [], con = fixed, view = 'swipe', topic = '', loaded = false, failed = false, again = false, orcidId = '', loadP = null;
 let sw = mem.get('swipes') || {};       // swipes made before signing in stay on this phone
 
 async function call(a, o) {
@@ -177,7 +177,9 @@ const F = {
 const val = id => { const e = document.getElementById(id); return !e ? '' : e.type === 'checkbox' ? e.checked : e.tagName === 'FIELDSET' ? [...e.querySelectorAll('input:checked')].map(i => i.value) : e.value; };
 
 function signIn(then, ticket) {
-  const err = errBox(), send = el('button', {class: 'main'}, 'Email me a code'), form = el('form', {novalidate: true}, ticket ? el('p', {class: 'good'}, 'ORCID confirmed that the iD is yours. ORCID doesn\'t give us your email, so please add it once. Next time, ORCID alone signs you in.') : orcidId && [el('div', {class: 'row'}, el('button', {type: 'button', onclick: () => goOrcid(then)}, 'Sign in with ORCID')), el('p', {}, 'Or with your email:')], el('p', {}, 'We send a 6-digit code, so there is no password. New here or coming back, it works the same way: one email is one account. ', 'Your college or work email confirms where you are at once.'), el('label', {class: 'f', for: 'rc-email'}, 'Your email'), el('input', {id: 'rc-email', type: 'email', autocomplete: 'email', inputmode: 'email'}), err, el('div', {class: 'row'}, send));
+  // the ORCID button needs the page's settings: wait for them once (coming from "Sign in" elsewhere opens this at once)
+  if (!ticket && !orcidId && loadP && !signIn.waited) { signIn.waited = true; box('Sign in or sign up', el('p', {role: 'status'}, 'One moment…')); return loadP.then(() => signIn(then, ticket)); }
+  const err = errBox(), send = el('button', {class: orcidId && !ticket ? '' : 'main'}, 'Email me a code'), form = el('form', {novalidate: true}, ticket ? el('p', {class: 'good'}, 'ORCID confirmed that the iD is yours. ORCID doesn\'t give us your email, so please add it once. Next time, ORCID alone signs you in.') : [el('p', {class: 'good'}, el('b', {}, 'New here? '), 'There is no separate sign-up form: the same steps create your account, then you add your details once. They are used for every Epinava and JEAPH form.'), orcidId && [el('div', {class: 'row'}, el('button', {type: 'button', class: 'main', onclick: () => goOrcid(then)}, 'Continue with ORCID')), el('p', {class: 'help'}, 'Quickest: no email, no code. The first time only, we ask your email once.'), el('p', {}, el('b', {}, 'Or with your email:'))]], el('p', {}, 'We send a 6-digit code, so there is no password. You stay signed in on this device for 14 days. ', 'Your college or work email confirms where you are at once.'), el('label', {class: 'f', for: 'rc-email'}, 'Your email'), el('input', {id: 'rc-email', type: 'email', autocomplete: 'email', inputmode: 'email'}), err, el('div', {class: 'row'}, send));
   form.onsubmit = doing(send, err, async () => {
     const email = val('rc-email').trim(); await call('code', {email});
     const err2 = errBox(), go = el('button', {class: 'main'}, 'Sign in'), f2 = el('form', {novalidate: true}, el('p', {}, 'We sent a code to ', el('b', {}, email), '. It works for 10 minutes. If it doesn\'t come, look in your spam folder.'), el('label', {class: 'f', for: 'rc-code'}, 'The code'), el('input', {id: 'rc-code', class: 'code', inputmode: 'numeric', autocomplete: 'one-time-code', maxlength: 9}), err2, el('div', {class: 'row'}, go, el('button', {type: 'button', class: 'plain', onclick: () => signIn(then, ticket)}, 'Use another email or send again')));
@@ -185,7 +187,7 @@ function signIn(then, ticket) {
     box('Enter your code', f2); document.getElementById('rc-code').focus();
     if (window.CONSORTIUM_CODE) f2.prepend(el('p', {class: 'good'}, 'Preview only: no email is sent. Your code is ' + window.CONSORTIUM_CODE() + '.'));
   });
-  box(ticket ? 'Add your email' : 'Sign in', form); document.getElementById('rc-email').focus();
+  box(ticket ? 'Add your email' : 'Sign in or sign up', form); document.getElementById('rc-email').focus();
 }
 const start = f => !me ? signIn(f) : !me.profile ? prefs(f) : f();
 
@@ -491,7 +493,7 @@ function route() { asked = ''; toProject(); const h = location.hash.slice(1); if
 addEventListener('hashchange', route);
 if (window.CONSORTIUM_PREVIEW) window.CONSORTIUM_PREVIEW({as: async t => { shut(); token = t; me = null; sw = {}; mem.set('token', t); mem.set('swipes', null); if (t) try { setMe(await call('me')); } catch (e) {} await load(); if (t) mine(); }});
 if (!fixed && CON[location.hash.slice(1)]) { const h = location.hash.slice(1); if (PAGE[h]) location.replace(PAGE[h]); else con = h; }
-draw(); load();
+draw(); loadP = load();
 if (SOON && token && (API || TEST)) call('me').then(m => { if (!m.owner) return; ON = true; setMe(m); return load().then(fromOrcid); }).catch(() => {});
 else if (ON) (token ? call('me').then(setMe).catch(() => {}) : Promise.resolve()).then(fromOrcid);
 // the Sign in button in the top bar links here with ?signin=1
