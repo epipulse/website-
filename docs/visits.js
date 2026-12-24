@@ -3,7 +3,7 @@
    epinava.goatcounter.com. While CODE is empty nothing is counted and nothing is sent.
    The admin's Analytics tab reads the totals back; for that, switch on "Allow adding visitor counts on your website" in GoatCounter. */
 (function () {
-  const CODE = '';
+  const CODE = 'epinava';
   const base = CODE && `https://${CODE}.goatcounter.com`;
   async function total(path, start) {        // e.g. total('TOTAL', 'week')
     const r = await fetch(`${base}/counter/${encodeURIComponent(path)}.json${start ? '?start=' + start : ''}`);
