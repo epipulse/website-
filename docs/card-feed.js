@@ -63,7 +63,7 @@
     o.list.classList.add('cf-list');
 
     function card(x, i, n) {
-      const v = o.view(x), [c, pic] = LOOK[v.area] || OTHER, a = el('article', 'cf-card' + ((v.title + (v.text || '')).length > 260 || v.title.length > 120 ? ' long' : ''));
+      const v = o.view(x), [c, pic] = CardFeed.look(v.area), a = el('article', 'cf-card' + ((v.title + (v.text || '')).length > 260 || v.title.length > 120 ? ' long' : ''));
       a.style.setProperty('--c', c); a.tabIndex = -1; a.setAttribute('aria-label', `${i + 1} of ${n}: ${v.title}`);
       const p = el('div', 'cf-pic', pic); p.setAttribute('aria-hidden', 'true'); a.append(p);
       const tags = (v.tags || []).filter(Boolean); if (tags.length) { const t = el('div', 'cf-tags'); tags.slice(0, 4).forEach(s => t.append(el('span', '', s))); a.append(t); }
@@ -151,5 +151,5 @@
     });
     return {open, close};
   }
-  window.CardFeed = {wire, LOOK};
+  window.CardFeed = {wire, look: area => LOOK[area] || OTHER};
 })();

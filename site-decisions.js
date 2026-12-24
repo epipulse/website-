@@ -61,7 +61,6 @@
       if (d && d.s === 'pinned') it.pinned = true;
       if (d && d.bn) it.added_by = d.bn;
       if (d && Array.isArray(d.tg)) it.tags = d.tg.map(String).slice(0, 3);     // tags the reviewer left on the card
-      if (it.ai_summary && !(d && d.sm)) it.summary = '';     // an AI summary that came after the review was not seen by anyone
       out.push(it);
     });
     return out.filter(x => x.pinned).concat(out.filter(x => !x.pinned));

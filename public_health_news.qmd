@@ -7,7 +7,7 @@ page-layout: full
 
 # Public Health News & Updates
 
-Headlines from **WHO, CDC, ECDC, PIB / Ministry of Health and leading Indian news outlets**, refreshed automatically every morning (06:00 IST). Each headline links to the original source. Choose a **domain**, such as NCDs or environmental health, and **Policy updates** for government and WHO decisions of the last three months. Your choice stays on this device. Looking for grants, fellowships or workshops? See [Funding, calls and workshops](opportunities.qmd). For how these updates connect to exam topics, see the [Clinico-Social Case Taking wiki](community_medicine/index.qmd).
+Headlines from **WHO, CDC, ECDC, PIB / Ministry of Health and leading Indian news outlets**, refreshed automatically every morning (06:00 IST). Tap a card to read it full screen, then swipe for the next one; each card links to the original source. Choose a **domain**, such as NCDs or environmental health, and **Policy updates** for government and WHO decisions of the last three months. Your choice stays on this device. Looking for grants, fellowships or workshops? See [Funding, calls and workshops](opportunities.qmd). For how these updates connect to exam topics, see the [Clinico-Social Case Taking wiki](community_medicine/index.qmd).
 
 ```{=html}
 <section id="brief" class="brief" hidden>
@@ -43,11 +43,15 @@ main.content > p{max-width:860px}
 .news-status{color:var(--ep-muted,#5f6f69);font-size:.9rem}
 .news-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem;margin-top:1rem}
 .news-card{background:var(--ep-surface,#fffaf3);border:1px solid var(--ep-border,#dde);border-radius:1rem;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.4rem}
+.news-card{overflow:hidden;padding-top:0}
+.news-head{display:flex;gap:.7rem;align-items:center;background:var(--c,#0f3d3a);color:#fff;margin:0 -1.1rem .35rem;padding:.6rem 1.1rem}
+.news-pic{font-size:1.7rem;line-height:1}.news-dn{font-weight:700;font-size:.95rem;line-height:1.25}.news-src{font-size:.82rem;line-height:1.3}
+.news-card .news-title{font-size:1.08rem}
 .news-card a{font-weight:700;color:#113f47;text-decoration:none;line-height:1.35}
 .news-card a:hover{text-decoration:underline}
 .news-meta{font-size:.8rem;color:var(--ep-muted,#5f6f69);display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
 .news-tag{background:#e3efe9;color:#0e6b61;border-radius:999px;padding:.05rem .55rem;font-weight:600}
-.news-summary{font-size:.9rem;margin:0;color:#33413d}
+.news-summary{font-size:.95rem;line-height:1.5;margin:0;color:#33413d}
 .news-ai{font-size:.72rem;color:#6b5a1e;background:#fbf1cf;border-radius:4px;padding:0 .35rem;margin-right:.3rem;font-weight:600}
 .brief{background:#f1f7f4;border:1px solid #cfe2da;border-radius:1rem;padding:1rem 1.2rem;margin:1.2rem 0}
 .brief-head{display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;align-items:center}
@@ -82,18 +86,23 @@ main.content > p{max-width:860px}
     div.className = 'news-card';
     const meta = document.createElement('div');
     meta.className = 'news-meta';
+    // coloured top with the picture of its domain, the same as in the full-screen view
+    const el = (cls, text) => { const e = document.createElement('div'); e.className = cls; if (text) e.textContent = text; return e; };
+    const [colour, picture] = CardFeed.look(it.domains[0]), head = el('news-head'), pic = el('news-pic', picture), words = el(''), special = it.domains[0] !== OppFields.GENERAL;
+    head.style.setProperty('--c', colour); pic.setAttribute('aria-hidden', 'true');
     const tag = document.createElement('span');
     tag.className = 'news-tag';
     tag.textContent = it.category;
-    const info = document.createElement('span');
+    const info = el('news-src');
     info.textContent = it.source + ' · ' + new Date(it.date).toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata'});
     if (before && it.date > before) { const n = document.createElement('span'); n.className = 'news-tag new'; n.textContent = 'New'; meta.append(n); }
-    meta.append(tag, ...it.domains.filter(d => d !== OppFields.GENERAL).concat((it.tags || []).filter(t => !it.domains.includes(t))).map(t => { const s = document.createElement('span'); s.className = 'news-tag'; s.textContent = t; return s; }), info);
+    words.append(el('news-dn', special ? it.domains[0] : it.category), info); head.append(pic, words);
+    meta.append(...(special ? [tag] : []), ...it.domains.slice(1).filter(d => d !== OppFields.GENERAL).concat((it.tags || []).filter(t => !it.domains.includes(t))).map(t => { const s = document.createElement('span'); s.className = 'news-tag'; s.textContent = t; return s; }));
     if (it.pinned) { const pin = document.createElement('span'); pin.className = 'news-tag'; pin.textContent = 'Pinned'; meta.prepend(pin); }
     const a = document.createElement('a');
     a.className = 'news-title'; a.href = it.link; a.target = '_blank'; a.rel = 'noopener noreferrer';
     a.textContent = it.title;
-    div.append(meta, a);
+    div.append(head, ...(meta.childNodes.length ? [meta] : []), a);
     if (it.summary) {
       const p = document.createElement('p');
       p.className = 'news-summary';
@@ -182,7 +191,7 @@ main.content > p{max-width:860px}
   CardFeed.wire({list: listEl, title: '.news-title', items: () => shown, audio: document.getElementById('brief-audio'),
     what: () => (active === POLICY ? 'policy updates' : 'news') + (chosen.size ? ' on ' + [...chosen].join(', ') : ''), more: {text: 'See funding, calls and workshops', href: 'opportunities.html'},
     view: it => ({area: it.domains[0], tags: [it.pinned ? 'Pinned' : '', it.category, ...it.domains.filter(d => d !== OppFields.GENERAL)], title: it.title,
-      org: it.source + ' · ' + new Date(it.date).toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata'}), text: it.summary, ai: it.ai_summary, by: it.added_by,
+      org: it.source + ' · ' + new Date(it.date).toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata'}), text: it.summary || 'Open the full report to read more.', ai: it.summary && it.ai_summary, by: it.added_by,
       url: it.link, action: 'Read the full report', share: {title: it.title, text: it.title + ' (' + it.source + ')', url: it.link}})});
 })();
 </script>
