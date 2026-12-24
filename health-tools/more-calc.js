@@ -83,7 +83,7 @@
   const HELP = [[1, 'Does it without help'], [0, 'Needs help']];
   const FORMS = {
     // Mohan 2005, as reprinted in Sharma 2022, J Family Med Prim Care 11:7077
-    idrs: { max: 100, items: (o) => [
+    idrs: { max: 100, sexItem: 1, items: (o) => [
       ['Age', [[0, 'Below 35 years'], [20, '35 to 49 years'], [30, '50 years or more']]],
       ['Waist', o.sex === 'm' ? [[0, 'Below 90 cm'], [10, '90 to 99 cm'], [20, '100 cm or more']] : [[0, 'Below 80 cm'], [10, '80 to 89 cm'], [20, '90 cm or more']]],
       ['Physical activity', [[0, 'Vigorous exercise or strenuous work'], [10, 'Moderate exercise or work'], [20, 'Mild exercise or work'], [30, 'No exercise and sedentary work']]],
@@ -98,6 +98,28 @@
       ['Smokes more in the first hours after waking than in the rest of the day?', YN],
       ['Smokes even when ill in bed most of the day?', YN]],
       bands: [[0, 2, 'Very low dependence', 'ok'], [3, 4, 'Low dependence', 'ok'], [5, 5, 'Medium dependence', 'watch'], [6, 7, 'High dependence', 'bad'], [8, 10, 'Very high dependence', 'bad']] },
+    // Smokeless tobacco. Points: Kokatnur 2026, Int J Prev Med 17:18, Table 1. Limit of 5: the same paper and Patel 2019, Indian J Psychiatry 61:472
+    ftndst: { max: 10, items: () => [
+      ['How soon after waking is the first chew?', [[3, 'Within 5 minutes'], [2, '6 to 30 minutes'], [1, '31 to 60 minutes'], [0, 'After 60 minutes']]],
+      ['How often is the tobacco juice swallowed on purpose?', [[2, 'Always'], [1, 'Sometimes'], [0, 'Never']]],
+      ['Which chew would be hardest to give up?', [[1, 'The first in the morning'], [0, 'Any other']]],
+      ['How many packets or tins a week?', [[2, 'More than 3'], [1, '2 to 3'], [0, '1 or less']]],
+      ['Chews more often in the first hours after waking than in the rest of the day?', YN],
+      ['Chews even when ill in bed most of the day?', YN]],
+      bands: [[0, 4, 'Low to moderate dependence', 'watch'], [5, 10, 'Significant dependence', 'bad']] },
+    // CBAC Part A, as in CareGrid (www/js/assess.js) and Kar 2026, Indian J Med Res 164:227, Table I. More than 4 is high.
+    cbac: { max: 10, sexItem: 3, items: (o) => [
+      ['Age', [[0, '30 to 39 years'], [1, '40 to 49 years'], [2, '50 years or more']]],
+      ['Tobacco, smoked or chewed', [[0, 'Never'], [1, 'Used to, or sometimes now'], [2, 'Daily']]],
+      ['Drinks alcohol daily', [[0, 'No'], [1, 'Yes']]],
+      ['Waist', o.sex === 'm' ? [[0, '90 cm or less'], [1, '91 to 100 cm'], [2, 'More than 100 cm']] : [[0, '80 cm or less'], [1, '81 to 90 cm'], [2, 'More than 90 cm']]],
+      ['Physical activity in a week', [[0, '150 minutes or more'], [1, 'Less than 150 minutes']]],
+      ['Parent, brother or sister with high blood pressure, diabetes or heart disease', [[0, 'No'], [2, 'Yes']]]],
+      bands: [[0, 4, 'Screening is due', 'watch'], [5, 10, 'High risk: screen first', 'bad']] },
+    // Questions and points: Feulner 2024, Ochsner J 24:96. 2 or more is positive (Malet 2005, cited there)
+    cage: { max: 4, items: () => ['Have you ever felt you should cut down on your drinking?', 'Have people annoyed you by criticizing your drinking?', 'Have you ever felt bad or guilty about your drinking?',
+      'Have you ever had a drink first thing in the morning to steady your nerves or to get rid of a hangover?'].map((q) => [q, YN]),
+      bands: [[0, 1, 'Below the cut-off', 'ok'], [2, 4, 'Positive: assess the drinking', 'bad']] },
     // Questions: auditscreen.org. Zones: Babor 2001 (WHO), as printed in Lv 2025, World J Psychiatry 15:108165
     audit: { max: 40, items: () => [
       ['How often do you have a drink containing alcohol?', [[0, 'Never'], [1, 'Monthly or less'], [2, '2 to 4 times a month'], [3, '2 to 3 times a week'], [4, '4 or more times a week']]],

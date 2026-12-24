@@ -47,10 +47,8 @@ website:
           - href: community_medicine/index.qmd
             text: "Case taking"
           - text: "---"
-          - href: growth_calculator.qmd
-            text: "Growth calculator"
-          - href: ses_calculator.qmd
-            text: "Socioeconomic status calculator"
+          - href: calc/index.html
+            text: "Calculators"
           - text: "---"
           - href: viruvi.qmd
             text: "Viruvi review app"

@@ -1,6 +1,6 @@
 ---
 title: "Resources"
-description: "Free tools from Epinava: growth and socioeconomic status calculators, case taking, the Viruvi review app, the CareGrid field app, and a short guide to R and maps."
+description: "Free tools from Epinava: one app with all the calculators, case taking, the Viruvi review app, the CareGrid field app, and a short guide to R and maps."
 toc: false
 ---
 
@@ -25,12 +25,8 @@ toc: false
 ```
 
 ::: {.rs-tools}
-[**Growth calculator** One child or a whole class, IAP and WHO](growth_calculator.qmd)
-
-[**Socioeconomic status calculator** Prasad, Kuppuswamy and four other scales](ses_calculator.qmd)
+[**Calculators** Growth, socioeconomic status, pregnancy dates, 24-hour diet, vaccines, risk scores and study tools in one app](calc/index.html)
 :::
-
-<!-- calculators-phone -->
 
 ```{=html}
 <div class="block" id="apps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2.500h10v19H7zM11 18.500h2"/></svg><h2>Apps</h2></div>

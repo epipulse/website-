@@ -125,8 +125,9 @@
   } });
 
   // ---- questionnaires ----
-  function formTool(o) {
-    tool({ id: o.id, name: o.name, hint: o.hint, group: o.group, words: o.words, icon: o.icon, make() {
+  // One questionnaire, or two in tabs (o.tabs)
+  const formTool = (o) => tool({ id: o.id, name: o.name, hint: o.hint, group: o.group, words: o.words, icon: o.icon, make: () => o.tabs ? T.tabs(o.tabs.map((x) => ({ name: x.tab, body: formScreen(x) })), o.name) : formScreen(o) });
+  function formScreen(o) {
       const F = M.FORMS[o.id], out = h('div', { class: 'ht-out' }), bar = T.answerBar(go(out)), ans = {}, holder = h('div');
       let sex = 'f', items, qs;
       const dry = () => ans[o.id + 0] === 0;
@@ -136,7 +137,7 @@
         qs.classList.add('ht-long'); fill(holder, qs);
       }
       const list = () => items.map((it, i) => (it[2] === 'drinks' && dry() ? 0 : ans[o.id + i]));
-      const pick = o.sex ? seg('Sex', [['f', 'Woman'], ['m', 'Man']], 'f', (v) => { sex = v; const keep = Object.assign({}, ans); build(); Object.assign(ans, keep, { [o.id + 1]: null }); qs.redraw(items.findIndex((_, i) => ans[o.id + i] === null)); draw(); }) : null;
+      const pick = o.sex ? seg('Sex', [['f', 'Woman'], ['m', 'Man']], 'f', (v) => { sex = v; const keep = Object.assign({}, ans); build(); Object.assign(ans, keep, { [o.id + F.sexItem]: null }); qs.redraw(items.findIndex((_, i) => ans[o.id + i] === null)); draw(); }) : null;
       function draw() {
         const a = list(), r = M.score(o.id, a), left = a.filter((x) => x === null || x === undefined).length, extra = o.extra && o.extra(a);
         if (!r) { fill(out, extra ? h('div', { class: 'ht-card bad' }, extra.map((t) => h('p', {}, t))) : null); bar.set(null, left === a.length ? '' : left + ' of ' + a.length + ' questions left.'); return; }
@@ -148,22 +149,28 @@
       const tail = o.tail ? o.tail() : null;
       build(); draw();
       return h('div', {}, h('p', {}, o.intro), pick ? h('div', { class: 'ht-form' }, pick) : null, holder, out, tail, note(o.note + ' Source: ' + o.ref + '.'), again('Clear, next person', () => { qs.reset(); if (tail && tail.reset) tail.reset(); draw(); }), bar);
-    } });
   }
   const SCREEN = 'This is a screening score and not a diagnosis.';
   formTool({ id: 'idrs', name: 'Diabetes risk', hint: 'Indian Diabetes Risk Score', group: 'Adult health', words: 'idrs mdrf sugar ncd', icon: 'M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11zM9 14a3 3 0 0 0 3 3', sex: true, short: 'IDRS', who: 'Adult not known to have diabetes', intro: 'Four questions, for adults not known to have diabetes and not pregnant.',
     means: (r) => [r.total >= 60 ? 'High risk: test the blood sugar now.' : r.total >= 30 ? 'Moderate risk: test the blood sugar, and work on waist and activity.' : 'Low risk now. Check again as age and waist change.'], ref: 'Mohan 2005, Madras Diabetes Research Foundation, as printed in Sharma 2022', note: SCREEN });
-  formTool({ id: 'ftnd', name: 'Tobacco', hint: 'Nicotine dependence, pack-years', group: 'Adult health', words: 'fagerstrom smoking cigarette bidi pack years nicotine', icon: 'M3 14h13v4H3zM19 14v4M16 10c0-3 3-2 3-5', short: 'Fagerstr\u00F6m test', title: 'Nicotine dependence', who: 'Person who smokes cigarettes', intro: 'For people who smoke cigarettes. Chewed tobacco needs a different version of this test.',
+  formTool({ id: 'cbac', name: 'NCD risk', hint: 'CBAC, 30 years and over', group: 'Adult health', words: 'cbac asha npncd community based assessment checklist hypertension cancer screening', icon: 'M12 20C6 16 4 12 4 9a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 3-2 7-8 11zM7 11h3l1-2 2 4 1-2h3', sex: true, short: 'CBAC', title: 'NCD risk score', who: 'Adult aged 30 or over', intro: 'The Community Based Assessment Checklist, Part A, that ASHAs fill. Measure the waist at the navel.',
+    means: (r) => [r.total > 4 ? 'The score is above 4: check blood pressure and blood sugar, and screen for the common cancers, as a priority.' : 'The score is 4 or below. Screening is still needed.', 'Everyone aged 30 or over is to be screened, whatever the score.'], ref: 'CBAC Part A, NP-NCD, as printed in Kar 2026', note: SCREEN + ' It covers Part A only. Ask the symptom questions of Part B from the form.' });
+  formTool({ id: 'ftnd', name: 'Tobacco', hint: 'Smoked or chewed, pack-years', group: 'Adult health', words: 'fagerstrom ftnd smoking cigarette bidi pack years nicotine smokeless chewing gutkha khaini zarda pan masala hans', icon: 'M3 14h13v4H3zM19 14v4M16 10c0-3 3-2 3-5', tabs: [{ id: 'ftnd', tab: 'Smokes', short: 'Fagerstr\u00F6m test', title: 'Nicotine dependence', who: 'Person who smokes cigarettes', intro: 'For people who smoke cigarettes. For gutkha, khaini or zarda, use the other tab.',
     means: (r) => [r.total >= 5 ? 'Offer counselling and medicine to stop, and fix a date to stop.' : 'Offer counselling and fix a date to stop. Every attempt counts.'], ref: 'Fagerstr\u00F6m test, as printed in Gutenkunst 2022', note: 'It measures dependence, not harm: no amount of tobacco is safe.',
     tail() {
       const n = number({}), y = number({}), o = h('p', { 'aria-live': 'polite' }), d = () => { const v = M.packYears(num(n.value), num(y.value)); o.textContent = v === null ? '' : v + ' pack-years: ' + num(n.value) + ' \u00F7 20 \u00D7 ' + num(y.value) + '.'; };
       [n, y].forEach((b) => b.addEventListener('input', d)); T.chain([n, y]);
       const el = more('Pack-years', form(h('div', { class: 'ht-pair' }, field('Cigarettes a day', n), field('Years of smoking', y))), o, note('One pack-year is 20 cigarettes a day for one year. For bidis, write the number and the years: studies convert them in different ways.'));
       el.reset = () => { n.value = y.value = ''; d(); }; return el;
-    } });
-  formTool({ id: 'audit', name: 'Alcohol', hint: 'AUDIT, 10 questions', group: 'Adult health', words: 'audit drinking dependence', icon: 'M6 4h12l-1 8a5 5 0 0 1-10 0zM12 17v4M8 21h8', short: 'AUDIT', title: 'Alcohol use', who: 'Questions about the past year', intro: 'Ask in private. One standard drink is 10 g of alcohol: about 30 ml of spirits, or 250 ml of beer at 5%.',
+    } },
+  { id: 'ftndst', tab: 'Chews', short: 'Fagerstr\u00F6m test, chewed tobacco', title: 'Nicotine dependence', who: 'Person who chews tobacco', intro: 'For people who chew gutkha, khaini, zarda, or paan with tobacco. For a person who smokes as well, fill both tabs.',
+    means: (r) => [r.total >= 5 ? 'Offer counselling and medicine to stop, and fix a date to stop.' : 'Offer counselling and fix a date to stop. Every attempt counts.', 'Look inside the mouth for white or red patches and sores that do not heal.'], ref: 'Fagerstr\u00F6m test for smokeless tobacco, as printed in Kokatnur 2026; limit as in Patel 2019', note: 'It measures dependence, not harm: no amount of tobacco is safe.' }] });
+  formTool({ id: 'audit', name: 'Alcohol', hint: 'AUDIT or CAGE', group: 'Adult health', words: 'audit cage drinking dependence', icon: 'M6 4h12l-1 8a5 5 0 0 1-10 0zM12 17v4M8 21h8', tabs: [{ id: 'audit', tab: 'AUDIT, 10 questions', short: 'AUDIT', title: 'Alcohol use', who: 'Questions about the past year', intro: 'Ask in private. One standard drink is 10 g of alcohol: about 30 ml of spirits, or 250 ml of beer at 5%.',
     means: (r) => [r.total >= 20 ? 'Refer to a specialist for assessment. Stopping suddenly after heavy daily drinking can be dangerous without medical care.' : r.total >= 16 ? 'Give brief counselling, follow up closely, and refer if there is no change.' : r.total >= 8 ? 'Give simple advice to cut down, and ask again at the next visit.' : 'Share the facts about alcohol. Drinking less is better for health.'],
-    ref: 'AUDIT, World Health Organization; zones from Babor 2001, as printed in Lv 2025', note: SCREEN + ' From 15, specialist care can already be an option.' });
+    ref: 'AUDIT, World Health Organization; zones from Babor 2001, as printed in Lv 2025', note: SCREEN + ' From 15, specialist care can already be an option.'},
+  { id: 'cage', tab: 'CAGE, 4 questions', short: 'CAGE', title: 'Alcohol use', who: 'Questions about the whole life', intro: 'Quick, for a busy clinic. Ask in private.',
+    means: (r) => r.total >= 2 ? ['Two or more yes answers: ask about the drinking in detail, and use AUDIT to see how severe it is.', 'Stopping suddenly after heavy daily drinking can be dangerous without medical care.'] : ['Fewer than two yes answers. If drinking still seems a concern, use AUDIT.'],
+    ref: 'CAGE questionnaire, as printed in Feulner 2024', note: SCREEN + ' CAGE asks about any time in life, so it can be positive in a person who no longer drinks. AUDIT asks about the past year.' }] });
   formTool({ id: 'phq9', name: 'Depression', hint: 'PHQ-9, any adult', group: 'Mind and ageing', words: 'phq mental health mood low sad', icon: 'M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18zM8.500 16c2-2 5-2 7 0M9 10v.1M15 10v.1', short: 'PHQ-9', title: 'Mood questionnaire', who: 'Questions about the last 2 weeks', intro: 'Ask: over the last 2 weeks, how often have you been bothered by any of these? Sit where nobody else can hear.',
     extra: (a) => a[8] > 0 ? ['The last answer needs a conversation today, whatever the total. Ask gently and directly about thoughts of suicide, about any plan, and about what is within reach.', 'Stay with the person until a doctor or a mental health professional has taken over. Tele-MANAS: 14416. Emergency: 112.'] : null,
     kind: 'You do not have to face this alone. Please talk with the doctor or health worker today. Tele-MANAS, the mental health helpline, is on 14416. In an emergency call 112.',
