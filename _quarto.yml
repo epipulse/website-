@@ -32,6 +32,8 @@ project:
     - learn.css
     - feeds.css
     - account.js
+    - consortium.js
+    - consortium-api.js
     - site.webmanifest
     - site-sw.js
     - offline.html

@@ -24,7 +24,7 @@
 .gj-thread { background:var(--gj-card); border:1px solid var(--gj-line); border-radius:1rem; padding:1rem 1.2rem; }
 .gj-thread h4 { margin:0 0 .3rem; font-size:1.15rem; }
 .gj-cover { display:grid; grid-template-columns:repeat(7,1fr); gap:3px; margin:.7rem 0 .3rem; }
-.gj-cell { height:30px; border-radius:6px; display:flex; align-items:center; justify-content:center; font-size:.7rem; font-weight:700; color:#fff; text-decoration:none; }
+.gj-cell { height:30px; border-radius:6px; display:flex; align-items:center; justify-content:center; font-size:.76rem; font-weight:700; color:#fff; text-decoration:none; }
 .gj-cell.gap { background:repeating-linear-gradient(45deg,#f3eee4,#f3eee4 5px,#e8e0d1 5px,#e8e0d1 10px); color:#8a7d66; border:1px dashed #c9bda6; }
 .gj-cell.gap:hover { background:#fff; color:var(--gj-ink); }
 .gj-legend { font-size:.8rem; color:var(--gj-muted); }
@@ -132,3 +132,5 @@ main.content select { min-width:0; }
 .gj-controls label { max-width:100%; min-width:0; }
 .gj-controls select { max-width:100%; width:auto; }
 @media (max-width:600px) { .gj-controls label:has(select) { display:flex; flex-direction:column; width:100%; } .gj-controls select { width:100%; } }
+
+@media (max-width: 480px) { .gj-chip { white-space: normal; max-width: 100%; } }

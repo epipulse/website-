@@ -52,15 +52,22 @@
   async function fetchMe() {
     const t = token(); if (!t) { put('epinava-acct', null); return null; }
     const c = get('epinava-acct');
-    if (c && c.t === t && c.me && c.me.v === 2 && Date.now() - c.at < 6 * 3600e3) return c.me;
+    if (c && c.t === t && c.me && c.me.v === 3 && Date.now() - c.at < 6 * 3600e3) return c.me;
     try {
       const url = await api(); if (!url) return c && c.me;
       const r = await fetch(url, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify({a: 'me', t})}).then(x => x.json());
       if (!r.ok) { if (r.signIn) { put('epinava-rc-token', null); put('epinava-acct', null); } return null; }
       const m = r.data || r, p = m.profile || {};
-      const me = {email: m.email || '', name: p['Your name'] || p.Name || p.name || '', orcid: (m.from || {}).orcid || p['ORCID iD'] || '', institution: p.Institution || p['Institution'] || '', stage: p['Career stage'] || '', country: p.Country || '', topics: p.Topics || '', experience: p.Experience || '', owner: !!m.owner, v: 2};
+      const me = {email: m.email || '', name: p['Your name'] || p.Name || p.name || '', orcid: (m.from || {}).orcid || p['ORCID iD'] || '', institution: p.Institution || p['Institution'] || '', stage: p['Career stage'] || '', country: p.Country || '', topics: p.Topics || '', experience: p.Experience || '', others: String(p['Other emails'] || '').split(/[\s,;]+/).filter(x => x.indexOf('@') > 0), owner: !!m.owner, v: 3};
       put('epinava-acct', {t, at: Date.now(), me}); return me;
     } catch (e) { return c && c.me; }
+  }
+  // a signed-in call to the account server (used by My profile for extra email addresses)
+  async function call(a, o) {
+    const url = await api(), t = token(); if (!url || !t) throw new Error('Please sign in first.');
+    const r = await fetch(url, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify(Object.assign({a, t}, o || {}))}).then(x => x.json());
+    if (!r.ok) throw new Error(r.error || r.message || 'That did not work.');
+    put('epinava-acct', null); return r.data;
   }
   function signOut() { put('epinava-rc-token', null); put('epinava-acct', null); location.reload(); }
 
@@ -135,7 +142,7 @@
     });
   }
   new MutationObserver(() => fill()).observe(document.documentElement, {childList: true, subtree: true});
-  window.EpinavaAccount = {saved, saveButton, fill, me: () => me, fetchMe, signOut, ROOT, get synced() { return !!saved.synced; }};
+  window.EpinavaAccount = {saved, saveButton, fill, me: () => me, fetchMe, call, signOut, ROOT, get synced() { return !!saved.synced; }};
 
   function start() {
     document.head.append(el('style', {}, css));

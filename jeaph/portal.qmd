@@ -21,6 +21,7 @@ main.content{max-width:1180px;margin-left:auto!important;margin-right:auto!impor
 .pt-tabs b{background:#f2b632;color:#0b2f2a;border-radius:999px;font-size:.75rem;padding:0 .45rem;min-width:1.3rem;text-align:center}
 .pt-card{background:#fff;border:1px solid #dbe6e1;border-radius:16px;padding:1rem 1.1rem;margin:0 0 .8rem}
 .pt-card h3{margin:.1rem 0 .3rem;font-size:1.05rem;line-height:1.35}.pt-meta{color:#4a5a55;font-size:.86rem}
+.pt-app{border-top:1px solid #e6eeea;padding:.55rem 0}.pt-app summary{cursor:pointer;line-height:1.4}.pt-app p{margin:.35rem 0;font-size:.92rem;overflow-wrap:anywhere}
 .pt-pill{display:inline-block;border-radius:999px;padding:.1rem .6rem;font-size:.8rem;font-weight:700;background:#eef5f2;color:#0e6b61}
 .pt-pill.warn{background:#fff3d6;color:#7a5200}.pt-pill.done{background:#e6efe9;color:#365a4c}
 .pt-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem}
@@ -36,7 +37,7 @@ main.content{max-width:1180px;margin-left:auto!important;margin-right:auto!impor
 .pt-form label{display:grid;gap:.25rem;font-weight:600;font-size:.9rem}.pt-form input,.pt-form textarea,.pt-form select{min-width:0;font:inherit;font-weight:400;padding:.5rem .65rem;border:1px solid #b9cfc7;border-radius:10px;background:#fff}
 .pt-hint{font-weight:400;color:#4a5a55;font-size:.84rem}.pt-msg{margin:.5rem 0 0;font-size:.92rem}.pt-msg.bad{color:#a33}.pt-msg.ok{color:#0b5a50}
 .pt-note{color:#4a5a55}.pt-empty{background:#f6faf8;border:1px dashed #cfe0d9;border-radius:14px;padding:1rem;color:#4a5a55}
-.pt-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:.6rem;margin:.4rem 0 1rem}
+.pt-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(46%,150px),1fr));gap:.6rem;margin:.4rem 0 1rem}
 .pt-stat{background:#fff;border:1px solid #dbe6e1;border-radius:14px;padding:.7rem .85rem}.pt-stat b{display:block;font-size:1.5rem;color:#0e6b61}.pt-stat small{color:#4a5a55}
 .pt-table{width:100%;border-collapse:collapse;font-size:.88rem}.pt-table th,.pt-table td{text-align:left;padding:.45rem .5rem;border-bottom:1px solid #e5ece9;vertical-align:top}
 .pt-tw{overflow-x:auto;contain:inline-size}
@@ -162,17 +163,23 @@ details.pt-rep{border:1px solid #e1eae6;border-radius:12px;padding:.5rem .8rem;m
   }
 
   // ---------------- journal office (owner)
-  async function owner(body, set) {
-    const d = await call('owner', set ? {set} : {}), j = d.metrics || {}, st = (v, l) => v == null ? '' : `<div class="pt-stat"><b>${esc(v)}</b><small>${esc(l)}</small></div>`;
+  async function owner(body, set, app) {
+    const d = await call('owner', Object.assign({}, set ? {set} : {}, app ? {app} : {})), j = d.metrics || {}, st = (v, l) => v == null ? '' : `<div class="pt-stat"><b>${esc(v)}</b><small>${esc(l)}</small></div>`;
     body.innerHTML = `<div class="pt-stats">${st(j.submissions, 'manuscripts received')}${st(j.decided, 'final decisions')}${st(j.acceptanceRate != null ? j.acceptanceRate + '%' : null, 'acceptance rate')}${st(j.medianDaysToFirstDecision != null ? j.medianDaysToFirstDecision + ' d' : null, 'median to first decision')}${st(j.reviewsCompleted, 'reviews completed')}${st(j.medianDaysToReview != null ? j.medianDaysToReview + ' d' : null, 'median review time')}${st(j.onTimeReviews != null ? j.onTimeReviews + '%' : null, 'reviews on time')}${st(d.authors, 'authors')}</div>
+      ${(d.apps || []).length ? `<div class="pt-card"><h3>New applications (${d.apps.length})</h3>${d.apps.map(a => `<details class="pt-app"><summary><b>${esc(a.name)}</b> · ${esc(a.wants)} <small>${esc(a.received)}${a.signedIn ? ' · Epinava account' : ''}</small></summary>
+        <p><small>${esc(a.email)}${a.orcid ? ' · ORCID ' + esc(a.orcid) : ''}<br>${esc([a.position, a.institution, a.country].filter(Boolean).join(', '))}</small></p>
+        ${a.subjects ? `<p><b>Subjects:</b> ${esc(a.subjects)}</p>` : ''}${a.methods ? `<p><b>Methods:</b> ${esc(a.methods)}</p>` : ''}${a.prev ? `<p><b>Experience:</b> ${esc(a.prev)}</p>` : ''}${a.pubs ? `<p><b>Publications:</b> ${esc(a.pubs)}</p>` : ''}${a.why ? `<p><b>Why:</b> ${esc(a.why)}${a.hours ? ' (' + esc(a.hours) + ')' : ''}</p>` : ''}
+        <div class="pt-row"><button class="pt-btn" data-app="${a.row}" data-do="approve">Approve: add to Pool</button><button class="pt-btn l" data-app="${a.row}" data-do="decline">Decline</button></div></details>`).join('')}
+        <p class="pt-meta">Approving adds them to the Pool with the role they asked for. Write to them yourself; nothing is emailed automatically.</p></div>` : ''}
       ${d.pipeline.length ? `<div class="pt-card"><h3>Manuscripts by stage</h3><div class="pt-row">${d.pipeline.map(p => `<span class="pt-pill">${esc(p.status)}: ${p.n}</span>`).join('')}</div></div>` : ''}
       <div class="pt-card"><h3>Editors and reviewers (${d.people.length})</h3><div class="pt-tw"><table class="pt-table"><tr><th>Name</th><th>Role</th><th>Reviews</th><th>Median days</th><th>Reviewing now</th><th>Edited</th><th></th></tr>
-      ${d.people.map(p => `<tr><td><b>${esc(p.name || p.email)}</b><br><small>${esc(p.email)}${p.institution ? ' · ' + esc(p.institution) : ''}</small>${p.subjects ? `<br><small>${esc(p.subjects)}</small>` : ''}</td><td>${esc(p.role)}${p.active ? '' : ' (inactive)'}</td><td>${p.reviews}${p.reviewsYear ? ` (${p.reviewsYear} this year)` : ''}</td><td>${p.medianDays ?? ''}</td><td>${p.reviewing}</td><td>${p.decided}/${p.handled}</td>
+      ${d.people.map(p => `<tr><td><b>${esc(p.name || p.email)}</b>${p.linked ? ' <small title="Name and institution come from their Epinava profile">✓ profile</small>' : ''}<br><small>${esc(p.email)}${p.orcid ? ' · ORCID ' + esc(p.orcid) : ''}${p.institution ? ' · ' + esc(p.institution) : ''}</small>${p.subjects ? `<br><small>${esc(p.subjects)}</small>` : ''}</td><td>${esc(p.role)}${p.active ? '' : ' (inactive)'}</td><td>${p.reviews}${p.reviewsYear ? ` (${p.reviewsYear} this year)` : ''}</td><td>${p.medianDays ?? ''}</td><td>${p.reviewing}</td><td>${p.decided}/${p.handled}</td>
         <td><select data-role="${esc(p.email)}" aria-label="Role of ${esc(p.name || p.email)}">${['Reviewer', 'Editor', 'Editor and reviewer'].map(r => `<option${r === p.role ? ' selected' : ''}>${r}</option>`).join('')}<option value="off">Make inactive</option></select></td></tr>`).join('')}</table></div>
       <form class="pt-form" id="pt-add" novalidate><b>Add an editor or reviewer</b><div class="pt-tw" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:.5rem">
         <label>Name<input name="name"></label><label>Email<input name="email" type="email" required></label><label>Role<select name="role"><option>Reviewer</option><option>Editor</option><option>Editor and reviewer</option></select></label><label>Subjects<input name="subjects" placeholder="e.g. NCDs, TB"></label></div>
         <div class="pt-row"><button class="pt-btn" type="submit">Add</button></div><p class="pt-msg"></p></form></div>
-      <p class="pt-meta">Only you can see this tab. Roles are kept on the Pool tab of the tracker; reviewers invited to one manuscript see only that manuscript.</p>`;
+      <p class="pt-meta">Only you can see this tab. Names and institutions come from people's Epinava profiles (one place for everyone's details); roles are kept on the Pool tab of the tracker; reviewers invited to one manuscript see only that manuscript.</p>`;
+    body.querySelectorAll('[data-app]').forEach(x => x.addEventListener('click', () => { if (x.dataset.do === 'decline' && !confirm('Decline this application?')) return; x.disabled = true; owner(body, null, {row: +x.dataset.app, decide: x.dataset.do}).catch(err => alert(err.message)); }));
     body.querySelectorAll('[data-role]').forEach(s => s.addEventListener('change', () => owner(body, s.value === 'off' ? {email: s.dataset.role, active: false} : {email: s.dataset.role, role: s.value})));
     const f = body.querySelector('#pt-add'); f.addEventListener('submit', e => { e.preventDefault(); if (!f.email.value.trim()) return; owner(body, {name: f.name.value.trim(), email: f.email.value.trim(), role: f.role.value, subjects: f.subjects.value.trim()}).catch(err => { f.querySelector('.pt-msg').className = 'pt-msg bad'; f.querySelector('.pt-msg').textContent = err.message; }); });
   }

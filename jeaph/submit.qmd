@@ -316,7 +316,7 @@ GJ.load().then(data => {
       const m = current(), st = GJ.stageOf(data, m.stage);
       const payload = {salutation: val('f-sal'), name: val('f-name'), email: val('f-email'), institutions: val('f-inst'),
         country: val('f-country'), website: val('f-website'), title: m.title, authors: val('f-authors'), abstract: val('f-abstract'),
-        article_type: m.article_type, cover_note: val('f-note'), orcid: val('f-orcid'), coauthors,
+        article_type: m.article_type, cover_note: val('f-note'), orcid: val('f-orcid'), coauthors, t: (() => { try { return JSON.parse(localStorage.getItem('epinava-rc-token')); } catch (x) { return null; } })(),
         waiver: wv() !== 'no', waiver_type: wv(), waiver_reason: [val('f-wv-why'), val('f-wv-note')].filter(Boolean).join(': '),
         apc_payer: pay(), apc_funder: val('f-funder'), apc_grant: val('f-grant'), apc_institution: val('f-payinst'),
         guideline: val('f-guide'), ethics: val('f-ethics'), trial: val('f-trial'), funding: val('f-fund'), coi: val('f-coi'),

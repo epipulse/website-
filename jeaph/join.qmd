@@ -160,7 +160,8 @@ JEAPH is built by practitioners, programme officers, teachers and researchers. W
     <button type="submit" class="gj-btn" id="j-send">Send reviewer application</button>
     <button type="button" class="gj-btn ghost" id="j-copy">Copy as text</button>
   </p>
-  <div class="jn-ok" id="j-ok">Your email app should now open with the application ready to send to <b class="gj-email"></b>. If it does not, use <b>Copy as text</b> and paste it into an email. We reply to every application within 14 days.</div>
+  <input type="text" id="j-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-5000px;height:1px;width:1px">
+  <div class="jn-ok" id="j-ok" role="status"></div>
 </form>
 
 <script>
@@ -248,12 +249,32 @@ JEAPH is built by practitioners, programme officers, teachers and researchers. W
     lines.push('', `Competing interests: ${v('j-coi') || 'None'}`, 'Agrees to COPE reviewer guidelines and confidentiality: yes', 'Agrees to be listed if appointed: yes');
     return lines.join('\n');
   }
-  $('jn-form').addEventListener('submit', e => {
-    e.preventDefault(); if (!validate()) return;
+  // sent straight to the journal office (Applications tab); email only if that is not possible
+  const byMail = () => {
     const subject = `JEAPH ${{reviewer: 'reviewer', editor: 'editorial board', both: 'reviewer and editorial board'}[mode]} application: ${$('j-name').value.trim()}`;
-    if (!GJ.EMAIL) { alert('The journal email address is not set up yet. Use Copy as text and keep it until the address is published.'); return; }
+    if (!GJ.EMAIL) { $('j-err').textContent = 'We could not send it just now. Use Copy as text and email it to us.'; return; }
     location.href = `mailto:${GJ.EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text())}`;
-    $('j-ok').style.display = 'block';
+    $('j-ok').innerHTML = 'Your email app should now open with the application ready to send. If it does not, use <b>Copy as text</b> and paste it into an email.'; $('j-ok').style.display = 'block';
+  };
+  $('jn-form').addEventListener('submit', async e => {
+    e.preventDefault(); if (!validate()) return;
+    const v = id => $(id).value.trim(), btn = $('j-send'), was = btn.textContent;
+    let t = null; try { t = JSON.parse(localStorage.getItem('epinava-rc-token')); } catch (x) {}
+    const f = {wants: {reviewer: 'Reviewer', editor: 'Editorial board', both: 'Reviewer and editorial board'}[mode], name: v('j-name'), email: v('j-email'), institution: v('j-aff'), position: v('j-pos'),
+      country: v('j-country'), orcid: v('j-orcid'), degree: v('j-deg'), mesh: mesh.join('; '), methods: checked('j-methods').join('; '), steps: checked('j-steps').join('; '), pubs: v('j-pubs'),
+      prev: v('j-prev'), role: board() ? v('j-role') : '', why: board() ? v('j-why') : '', hours: board() ? v('j-hours') : '', coi: v('j-coi') || 'None', cope: $('j-cope').checked, list: $('j-list').checked};
+    btn.disabled = true; btn.textContent = 'Sending…'; $('j-err').textContent = '';
+    try {
+      const r = await fetch(GJ.SUBMIT_URL, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify({a: 'apply', t, f, website: $('j-website').value})}).then(x => x.json());
+      if (r.ok) {
+        $('jn-form').querySelectorAll('fieldset').forEach(x => x.hidden = true); btn.hidden = true; $('j-copy').hidden = true;
+        $('j-ok').innerHTML = `<b>Thank you, your application has reached the journal office.</b> We reply to every application within 14 days, at ${v('j-email').replace(/[<>&"]/g, '')}.` + (t ? ' Once you are added, your reviews and certificates appear on <a href="portal.html">My journal</a>.' : ' Sign in to Epinava with the same email (or ORCID) to see your reviews on <a href="portal.html">My journal</a> once you are added.');
+        $('j-ok').style.display = 'block'; $('j-ok').scrollIntoView({block: 'center', behavior: 'smooth'}); return;
+      }
+      if (r.signIn || /unknown request/i.test(r.message || '')) return byMail();   // the office script is older
+      $('j-err').textContent = r.message || 'That did not work. Please try again.';
+    } catch (x) { byMail(); }
+    finally { btn.disabled = false; btn.textContent = was; }
   });
   $('j-copy').onclick = async () => {
     if (!validate()) return;

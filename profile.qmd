@@ -26,6 +26,7 @@ toc: false
 .pf-saved .due.soon{background:#fde2e2;color:#9f1239}
 .pf-saved button{flex:none;min-height:36px;border:1px solid #d5e0dc;border-radius:999px;background:#fff;padding:.2rem .7rem;font:inherit;font-size:.82rem;cursor:pointer}
 .pf-note{color:#52665f;font-size:.88rem}
+.pf-in{min-height:44px;border:1px solid #b9cbc4;border-radius:10px;padding:.4rem .7rem;font:inherit;flex:1 1 200px;min-width:0}
 </style>
 <script>
 (() => {
@@ -48,6 +49,27 @@ toc: false
       el('div', {class: 'pf-row'}, el('a', {class: 'pf-btn', href: 'public_health_news.html'}, 'Public health news'), el('a', {class: 'pf-btn', href: 'opportunities.html'}, 'Calls and events')),
       el('p', {class: 'pf-note'}, A.synced ? 'Your saved posts are kept with your account, so they appear on any device where you sign in.' : 'Saved posts are kept in this browser. Sign in to keep them with your account.'));
   }
+  // one account, several addresses: the journal then finds your manuscripts and reviews whichever address was used
+  function emailsCard(A, me) {
+    const msg = el('p', {class: 'pf-note', role: 'status'}), inp = el('input', {type: 'email', id: 'pf-add', autocomplete: 'email', placeholder: 'another address', 'aria-label': 'Another email address', class: 'pf-in'});
+    const fail = e => { msg.textContent = /reload the page/i.test(e.message) ? 'Adding addresses is being switched on. Please try again later.' : e.message; };
+    const add = el('form', {class: 'pf-row', novalidate: true, onsubmit: async e => {
+      e.preventDefault(); const v = inp.value.trim(); if (!v) return; msg.textContent = 'Sending a code…';
+      try {
+        await A.call('addemail', {email: v});
+        const code = el('input', {inputmode: 'numeric', maxlength: 9, autocomplete: 'one-time-code', 'aria-label': 'The code', placeholder: '6-digit code', class: 'pf-in'});
+        add.replaceChildren(el('span', {class: 'pf-note'}, 'We sent a code to ' + v + '.'), code, el('button', {class: 'pf-btn main', type: 'button', onclick: async () => {
+          msg.textContent = 'Checking…'; try { await A.call('confirmemail', {email: v, code: code.value.trim()}); draw(); } catch (x) { fail(x); } }}, 'Confirm'));
+        msg.textContent = ''; code.focus();
+      } catch (x) { fail(x); }
+    }}, inp, el('button', {class: 'pf-btn', type: 'submit'}, 'Add an address'));
+    return el('section', {class: 'pf-card'}, el('h2', {}, 'Your email addresses'),
+      el('ul', {class: 'pf-saved'}, el('li', {}, el('div', {}, el('b', {}, me.email), el('small', {}, 'Main address: you sign in with it'))),
+        (me.others || []).map(x => el('li', {}, el('div', {}, el('b', {}, x), el('small', {}, 'Also yours: signs in to this same account')),
+          el('button', {type: 'button', onclick: async () => { try { await A.call('dropemail', {email: x}); draw(); } catch (e) { fail(e); } }}, 'Remove')))),
+      (me.others || []).length < 4 && add, msg,
+      el('p', {class: 'pf-note'}, 'Add your work and personal addresses here, each confirmed once with a code. JEAPH then shows you every manuscript and review sent to any of them, and you never end up with two accounts.'));
+  }
   async function draw() {
     const A = window.EpinavaAccount; if (!A) return setTimeout(draw, 150);
     const me = await A.fetchMe();
@@ -58,12 +80,12 @@ toc: false
             me.institution && [el('dt', {}, 'Institution'), el('dd', {}, me.institution)],
             me.stage && [el('dt', {}, 'Career stage'), el('dd', {}, me.stage)],
             [el('dt', {}, 'ORCID iD'), el('dd', {}, me.orcid ? el('a', {href: 'https://orcid.org/' + me.orcid, target: '_blank', rel: 'noopener'}, me.orcid) : 'Not connected')]),
-          el('div', {class: 'pf-row'}, el('a', {class: 'pf-btn main', href: 'research_consortium.html?signin=1'}, 'Edit my details'), el('button', {class: 'pf-btn out', type: 'button', onclick: A.signOut}, 'Sign out')),
+          el('div', {class: 'pf-row'}, el('a', {class: 'pf-btn main', href: 'research_consortium.html?signin=1&back=/profile.html'}, 'Edit my details'), el('button', {class: 'pf-btn out', type: 'button', onclick: A.signOut}, 'Sign out')),
           el('p', {class: 'pf-note'}, 'Your details are kept in Epinava\'s private Google Sheet, which only the organisers can open. You can ask us to delete them at any time.'))
       : el('section', {class: 'pf-card'}, el('h2', {}, 'You are not signed in'),
-          el('p', {}, 'Sign in with your email (we send a one-time code, there is no password) or with ORCID. The same account works for the research consortium, editors and reviewers, and saved posts.'),
-          el('div', {class: 'pf-row'}, el('a', {class: 'pf-btn main', href: 'research_consortium.html?signin=1'}, 'Sign in')));
-    box.replaceChildren(who, savedCard(A));
+          el('p', {}, 'One account for the website, the JEAPH journal and the research consortium. Continue with ORCID (no email, no code) or with your email (a one-time code, no password). New here? The same button creates your account.'),
+          el('div', {class: 'pf-row'}, el('a', {class: 'pf-btn main', href: 'research_consortium.html?signin=1&back=/profile.html'}, 'Sign in or sign up')));
+    box.replaceChildren(...[who, me && emailsCard(A, me), savedCard(A)].filter(Boolean));
     if (location.hash === '#saved') document.getElementById('saved').scrollIntoView();
   }
   document.addEventListener('epinava-saved', draw);
