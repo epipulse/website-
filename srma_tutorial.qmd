@@ -1,351 +1,330 @@
 ---
-title: "Systematic Review and Meta-Analysis (SRMA) Tutorial"
-description: "A step-by-step guide to conducting systematic reviews and meta-analyses in public health, with R code examples."
+title: "Systematic review training"
+description: "Learn to do a systematic review and meta-analysis in twelve short steps, with pictures, practice and Viruvi, Epinava's review app. Based on the Cochrane Handbook and PRISMA 2020."
+toc: false
 ---
 
-# Systematic Review and Meta-Analysis (SRMA) Tutorial
-
-This tutorial provides a comprehensive, step-by-step guide to conducting systematic reviews and meta-analyses (SRMA) in public health research. It follows the methodology outlined in the [Cochrane Handbook for Systematic Reviews of Interventions](https://training.cochrane.org/handbook).
-
-Systematic reviews involve a rigorous, transparent process to identify, evaluate, and synthesize all relevant studies on a particular topic. Meta-analysis is the statistical combination of results from multiple studies to provide a more precise estimate of effect.
-
-## How to use this tutorial
-
-1. Read a step, then write down your own answer to it (your question, your search, your criteria) before you move on.
-2. To practise the code, copy the blocks into one R script and run them in order. Each block uses results from the ones before it.
-3. Step 3 needs two files from you: search results saved from PubMed (.nbib) and from Cochrane (.ris).
-4. **Steps 4 to 7 make up their numbers**, and the later steps use them, so the code runs before you have real data. Replace every `sample()`, `rnorm()` and `runif()` line with your team's real decisions and extracted data before you report anything.
-
-If you would rather not write code, [Viruvi](viruvi.qmd), Epinava's review app, covers the same steps with buttons.
-
-## Prerequisites
-
-Install R and RStudio first. Then install these packages once:
-
-```r
-install.packages(c("revtools", "dplyr", "metafor", "PRISMA2020"))
+```{=html}
+<link rel="stylesheet" href="learn.css">
 ```
 
-## 1. Define Research Question and Protocol
+# Systematic review training {#start}
 
-The first step is to clearly define your research question using the PICO framework:
-- **P**: Population
-- **I**: Intervention
-- **C**: Comparison
-- **O**: Outcome
+::: {#srt-intro}
+From a question to a finished review in twelve short steps. Each step has a picture to try and shows how to do it in [Viruvi](viruvi.qmd), our free review app.
 
-Develop a protocol that outlines your methods in advance to minimize bias.
+One example runs through all of it: do home visits by community health workers help adults control their blood pressure? The studies in it are made up.
+:::
 
-**R Code Example:**
-
-```r
-# Define PICO elements
-pico <- list(
-  population = "Adults with type 2 diabetes",
-  intervention = "Metformin therapy",
-  comparison = "Placebo or no treatment",
-  outcome = "HbA1c reduction"
-)
-
-# Print protocol summary
-cat("Research Question:\n")
-cat("In", pico$population, ", does", pico$intervention, "compared to", pico$comparison, "result in", pico$outcome, "?\n")
+```{=html}
+<div id="srt-map" class="srt-map"></div>
+<div id="srt-nav" class="srt-nav" role="navigation" aria-label="Steps of the training" hidden></div>
 ```
 
-## 2. Develop Search Strategy
+## 1. Ask a clear question {#question .srt}
 
-Create a comprehensive search strategy for multiple databases (PubMed, Cochrane, Web of Science, etc.). Use Boolean operators and controlled vocabulary.
+[A review answers one question. Four parts make it clear: who, what, compared with what, and which result.]{.lead1}
 
-**R Code Example:**
-
-```r
-library(dplyr)
-
-# Define search terms
-search_terms <- list(
-  population = c("type 2 diabetes", "type 2 diabetic", "T2DM"),
-  intervention = c("metformin", "glucophage")
-)
-# Outcome words such as HbA1c are left out on purpose. Many abstracts do not
-# name every outcome, so searching for them can miss studies.
-
-# Create search string
-create_search_string <- function(terms) {
-  quoted <- function(x) paste0('"', x, '"[tiab]', collapse = " OR ")   # [tiab] = title or abstract in PubMed
-  paste(sapply(terms, function(x) paste0("(", quoted(x), ")")), collapse = " AND ")
-}
-
-search_string <- create_search_string(search_terms)
-cat("PubMed Search String:\n", search_string, "\n")
+```{=html}
+<div class="try" data-try="pico"></div>
 ```
 
-Add the matching MeSH headings as well, such as `"Diabetes Mellitus, Type 2"[Mesh]`. Each database has its own search rules, so rewrite the search for each one and save the exact text you ran.
+- **Look for an existing review first,** in the Cochrane Library and PROSPERO.
+- **Decide which kinds of study can answer it.** For a treatment, that is usually randomised trials.
+- **Choose studies by people, treatment, comparison and design.** Don't drop a study only because it doesn't report your result.
 
-## 3. Import and Deduplicate References
+::: {.srt-v}
+**In Viruvi**
 
-Import references from multiple sources and remove duplicates.
+1. Tap **New review** and write the question.
+2. In **Setup**, list what you include, what you exclude and the reasons for excluding.
+:::
 
-**R Code Example:**
+[Standard: Cochrane Handbook, [chapter 2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-02) (the question) and [chapter 3](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-03) (which studies to include).]{.ref}
 
-```r
-library(revtools)
-library(dplyr)
+## 2. Write and register the plan {#protocol .srt}
 
-# PubMed: Send to > Citation manager saves a .nbib file. Cochrane exports RIS.
-pubmed_refs <- read_bibliography("pubmed_results.nbib") %>% as.data.frame()
-cochrane_refs <- read_bibliography("cochrane_results.ris") %>% as.data.frame()
+[Decide how you will do the review before you see any results, and make the plan public.]{.lead1}
 
-# Combine all references
-all_refs <- bind_rows(pubmed_refs, cochrane_refs)
-
-# Find records with nearly the same title, then keep one of each
-matches <- find_duplicates(all_refs, match_variable = "title", to_lower = TRUE)
-deduped_refs <- extract_unique_references(all_refs, matches)
-
-cat("Original references:", nrow(all_refs), "\n")
-cat("After deduplication:", nrow(deduped_refs), "\n")
+```{=html}
+<div class="try" data-try="protocol"></div>
 ```
 
-Title matching can join two different papers, so look at the matched records before you trust the count.
+- **Follow PRISMA-P,** the checklist for a review protocol.
+- **Register it** in PROSPERO, or in another register such as OSF. PROSPERO doesn't take scoping reviews.
+- **In India:** ICMR says that a review that follows standard guidelines and is registered before it starts doesn't need to go to the ethics committee.
+- **If the plan changes later,** note the date and the reason.
 
-## 4. Screen Titles and Abstracts
+::: {.srt-v}
+**In Viruvi**
 
-Two people should read each title and abstract independently. When unsure, keep the article for the full-text step.
+1. Fill in each part under **Protocol**.
+2. Copy it into PROSPERO or OSF yourself, then save the registration number.
+:::
 
-**R Code Example:**
+[Standard: Cochrane Handbook, [chapter 1](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-01). [PRISMA-P](https://doi.org/10.1186/2046-4053-4-1). [What PROSPERO accepts](https://www.crd.york.ac.uk/PROSPERO/help/eligibility). [ICMR on ethics for reviews, 2024](https://www.icmr.gov.in/icmrobject/uploads/Guidelines/1724842157_ethical_requirements_for_systematic_review_metaanalysis_proposals_an_addendum.pdf).]{.ref}
 
-```r
-# Create screening dataset
-screening_data <- data.frame(
-  title = deduped_refs$title,
-  abstract = deduped_refs$abstract,
-  stringsAsFactors = FALSE
-)
+## 3. Search widely {#search .srt}
 
-# To screen for real, open an interactive screener in your browser:
-# screen_abstracts(deduped_refs)      # from the revtools package
+[Authors use different words for the same thing. Join words for one idea with OR, and join the ideas with AND.]{.lead1}
 
-# For demonstration only: made-up decisions
-set.seed(123)
-screening_data$include <- sample(c(TRUE, FALSE), nrow(screening_data), prob = c(0.2, 0.8), replace = TRUE)
-
-included_abstracts <- screening_data %>% filter(include)
-cat("Studies included after abstract screening:", nrow(included_abstracts), "\n")
+```{=html}
+<div class="try" data-try="search"></div>
 ```
 
-## 5. Full-Text Review
+- **Search more than one database:** at least MEDLINE (free in PubMed), CENTRAL and, if you have access, Embase. Look in trial registers too.
+- **Add each database's subject headings,** such as MeSH in PubMed.
+- **Don't limit by language.** Limit by date only if your question needs it.
+- **Save the exact search and the date** for every database. Ask a librarian to check it.
 
-Retrieve and review full texts of potentially eligible studies. Record one reason for each report you exclude.
+::: {.srt-v}
+**In Viruvi**
 
-**R Code Example:**
+1. In **Search**, tap **Add an idea** and list its words. Viruvi joins them for you.
+2. Copy the version for each database: PubMed, Ovid MEDLINE, Embase, CENTRAL, Scopus or Web of Science.
+3. In **Import**, add one file for each database, with the date and the search text.
+:::
 
-```r
-# Assuming you have full-text PDFs in a directory
-full_text_dir <- "full_texts/"
+[Standard: Cochrane Handbook, [chapter 4](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04) (sections 4.3 and 4.4). [PRISMA-S](https://doi.org/10.1186/s13643-020-01542-z), for reporting a search.]{.ref}
 
-# List available PDFs
-pdf_files <- list.files(full_text_dir, pattern = "\\.pdf$", full.names = TRUE)
+## 4. Remove duplicates {#duplicates .srt}
 
-# For demonstration only: made-up full-text decisions
-set.seed(456)
-full_text_data <- included_abstracts
-full_text_data$full_text_include <- sample(c(TRUE, FALSE), nrow(full_text_data), prob = c(0.8, 0.2), replace = TRUE)
+[Databases overlap, so the same paper turns up more than once. One study can also have several papers.]{.lead1}
 
-included_studies <- full_text_data %>% filter(full_text_include)
-cat("Studies included after full-text review:", nrow(included_studies), "\n")
+```{=html}
+<div class="try" data-try="duplicates"></div>
 ```
 
-## 6. Data Extraction
+- **Same paper twice:** keep one record and count the other as a duplicate.
+- **Several papers from one study:** keep them all, link them, and count the study once.
 
-Extract relevant data from included studies using standardized forms.
+::: {.srt-v}
+**In Viruvi**
 
-**R Code Example:**
+1. In **Duplicates**, tap **Merge all** for the certain matches.
+2. Compare the others side by side. You can undo a merge.
 
-```r
-# Create data extraction template
-extraction_template <- data.frame(
-  study_id = character(),
-  author_year = character(),
-  study_design = character(),
-  sample_size = numeric(),
-  intervention_mean = numeric(),
-  intervention_sd = numeric(),
-  control_mean = numeric(),
-  control_sd = numeric(),
-  stringsAsFactors = FALSE
-)
+![Two records side by side, in Viruvi's sample review](images/viruvi/duplicates.webp){fig-alt="Viruvi's Duplicates page: 8 certain matches with a Merge all button, then two similar records to compare" loading="lazy"}
+:::
 
-# For demonstration only: made-up data for the included studies
-set.seed(789)
-extracted_data <- data.frame(
-  study_id = 1:nrow(included_studies),
-  author_year = paste("Author", 1:nrow(included_studies), "2020"),
-  study_design = "RCT",
-  follow_up = sample(c("under 6 months", "6 months or more"), nrow(included_studies), replace = TRUE),
-  sample_size = 2 * sample(25:100, nrow(included_studies), replace = TRUE),   # both groups together
-  intervention_mean = rnorm(nrow(included_studies), mean = -1.5, sd = 0.5),
-  intervention_sd = runif(nrow(included_studies), 0.5, 1.5),
-  control_mean = rnorm(nrow(included_studies), mean = -0.5, sd = 0.3),
-  control_sd = runif(nrow(included_studies), 0.3, 1.0)
-)
+[Standard: Cochrane Handbook, [chapter 4](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04), section 4.6.]{.ref}
 
-print(head(extracted_data))
+## 5. Screen titles and abstracts {#screen .srt}
+
+[Drop what is clearly off the question. Keep everything you are unsure about.]{.lead1}
+
+```{=html}
+<div class="try" data-try="screen"></div>
 ```
 
-## 7. Risk of Bias Assessment
+- **Two people read each abstract** without seeing each other's votes. Cochrane advises this here and requires it for full texts.
+- **Try the first 20 or so together,** then make the criteria clearer.
 
-Choose the tool that fits the study design: RoB 2 for randomised trials, ROBINS-I for non-randomised studies of interventions, the Newcastle-Ottawa Scale for cohort and case-control studies, and QUADAS-2 for diagnostic accuracy. RoB 2 has five domains, each judged low risk, some concerns or high risk.
+::: {.srt-v}
+**In Viruvi**
 
-**R Code Example:**
+1. Add your team in **Authors**, and share the articles in **Assign**.
+2. In **Screen**, swipe right to include or left to exclude. On a computer, press I, E or M.
+3. Votes stay hidden until everyone has voted.
 
-```r
-# For demonstration only: made-up judgements for the five RoB 2 domains
-bias_domains <- c("randomisation_process", "deviations_from_intervention", "missing_outcome_data",
-                  "outcome_measurement", "selective_reporting")
+![A made-up abstract to screen](images/viruvi/screen.webp){fig-alt="Viruvi's Screen page: an abstract with the words randomised and trial highlighted, and buttons for Exclude, Maybe and Include" loading="lazy"}
+:::
 
-set.seed(101)
-bias_assessment <- data.frame(
-  study_id = extracted_data$study_id,
-  matrix(sample(c("Low", "Some concerns", "High"),
-                nrow(extracted_data) * length(bias_domains),
-                replace = TRUE, prob = c(0.8, 0.15, 0.05)),
-         nrow = nrow(extracted_data), 
-         dimnames = list(NULL, bias_domains))
-)
+[Standard: Cochrane Handbook, [chapter 4](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04), section 4.6.]{.ref}
 
-# Overall: at least as bad as the worst domain. Several domains with
-# some concerns can also make the overall judgement High, so check each study.
-bias_assessment$overall_bias <- apply(bias_assessment[, bias_domains], 1, 
-                                      function(x) ifelse(any(x == "High"), "High", 
-                                                         ifelse(any(x == "Some concerns"), "Some concerns", "Low")))
+## 6. Read full texts and agree {#full-text .srt}
 
-print(table(bias_assessment$overall_bias))
+[Read what is left in full. Two people decide on their own, then settle the differences.]{.lead1}
+
+```{=html}
+<div class="try" data-try="kappa"></div>
 ```
 
-## 8. Meta-Analysis
+- **Give one reason for each full text you exclude.** The final report needs it.
+- **Disagree? Talk first,** then ask a third person.
+- **Kappa is agreement beyond chance.** It shows whether your criteria are clear. It doesn't replace settling each article.
 
-Pool results only when the studies are similar enough in their participants, interventions and outcomes. Keep randomised trials and observational studies in separate analyses.
+::: {.srt-v}
+**In Viruvi**
 
-**R Code Example:**
+1. **Conflicts** lists the articles where you disagree.
+2. **Agreement** shows kappa. It marks a value under 0.5, the level that Viruvi takes from ICMR's guide for beginners.
+
+![Three articles to settle in the sample review](images/viruvi/conflicts.webp){fig-alt="Viruvi's Conflicts page: three articles with one vote to include and one to exclude" loading="lazy"}
+:::
+
+[Standard: Cochrane Handbook, [chapter 4](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04), section 4.6. [ICMR beginner's guide to systematic reviews, 2022](https://india.cochrane.org/sites/india.cochrane.org/files/uploads/BEGINNERS_GUIDE_FINAL_BOOK.pdf).]{.ref}
+
+## 7. Collect the data {#extract .srt}
+
+[Copy the numbers you planned to collect from each study into one form.]{.lead1}
+
+```{=html}
+<div class="try" data-try="extract"></div>
+```
+
+- **Test the form on two or three studies** before you use it on all of them.
+- **Two people copy the results separately,** then compare.
+- **Something missing? Write to the authors.** Don't guess a number.
+
+::: {.srt-v}
+**In Viruvi**
+
+1. Add your outcomes in **Analysis**.
+2. In **Extract**, two people fill in the form for each study and then settle the differences.
+:::
+
+[Standard: Cochrane Handbook, [chapter 5](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05), sections 5.4 and 5.5.]{.ref}
+
+## 8. Judge the risk of bias {#bias .srt}
+
+[Ask of each result: could the way the study was done have pushed it one way?]{.lead1}
+
+```{=html}
+<div class="try" data-try="tool"></div>
+<div class="try" data-try="bias"></div>
+```
+
+- **Judge each result,** not the whole paper. One trial can be sound for deaths and weak for pain.
+- **Don't add up points.** A total score hides which problem matters.
+- **Two people judge,** and write down why.
+
+::: {.srt-v}
+**In Viruvi**
+
+1. In **Extract**, choose RoB 2, ROBINS-I, Newcastle-Ottawa or QUADAS-2.
+2. **Certainty** shows the summary for all studies.
+:::
+
+[Standard: Cochrane Handbook, [chapter 8](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08) (RoB 2) and [chapter 25](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-25) (ROBINS-I). Get the full tools at [riskofbias.info](https://www.riskofbias.info/). The questions above are our short version for practice.]{.ref}
+
+## 9. Combine the results {#meta-analysis .srt}
+
+[A meta-analysis is a weighted average. Studies that tell us more, usually the larger ones, count for more.]{.lead1}
+
+```{=html}
+<div class="try" data-try="forest"></div>
+```
+
+- **How to read it:** a square is one study, and a bigger square has more weight. The line through it is its 95% interval. The diamond is the average.
+- **Combine only studies that are alike enough** in people, treatment and result. A good review may have no meta-analysis.
+- **Choose fixed or random by thinking,** not by a test: could every study have the same true effect? In health, that is rare.
+
+::: {.srt-v}
+**In Viruvi**
+
+1. In **Analysis**, choose the measure and the model. The forest plot draws itself.
+2. Tap **R script to check this** and run it in R before you publish.
+
+![The sample review's forest plot](images/viruvi/analysis.webp){fig-alt="Viruvi's Analysis page: pooled risk ratio 0.66 from 11 made-up studies, with a forest plot" loading="lazy"}
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## The same analysis in R
+This gives the numbers in the forest plot above. Install the package once with `install.packages("metafor")`.
 
 ```r
 library(metafor)
 
-# Calculate effect sizes (mean difference)
-es_data <- escalc(measure = "MD", 
-                  m1i = extracted_data$intervention_mean, 
-                  sd1i = extracted_data$intervention_sd, 
-                  n1i = extracted_data$sample_size / 2,  # Assuming equal groups
-                  m2i = extracted_data$control_mean, 
-                  sd2i = extracted_data$control_sd, 
-                  n2i = extracted_data$sample_size / 2)
-
-# Fit random-effects model
-meta_model <- rma(yi = es_data$yi, vi = es_data$vi, method = "REML")
-
-# Print results
-summary(meta_model)
-
-# Create forest plot
-forest(meta_model, 
-       xlab = "Mean Difference in HbA1c", 
-       main = "Meta-Analysis of Metformin vs Control")
-```
-
-## 9. Assess Heterogeneity and Subgroup Analyses
-
-Investigate sources of heterogeneity and perform subgroup analyses.
-
-**R Code Example:**
-
-```r
-# Test for heterogeneity
-cat("Heterogeneity test:\n")
-cat("Q =", meta_model$QE, ", p =", meta_model$QEp, "\n")
-cat("I² =", meta_model$I2, "%\n")
-
-# Subgroup analysis by length of follow-up (choose subgroups in your protocol)
-subgroup_model <- rma(yi = es_data$yi, vi = es_data$vi,
-                      mods = ~ extracted_data$follow_up, method = "REML")
-
-summary(subgroup_model)
-```
-
-## 10. Assess Publication Bias
-
-Check for small-study effects with a funnel plot and Egger's test. With fewer than 10 studies, neither is reliable. An uneven funnel can have causes other than publication bias.
-
-**R Code Example:**
-
-```r
-# Funnel plot
-funnel(meta_model, main = "Funnel Plot")
-
-# Egger's test for asymmetry
-regtest(meta_model)
-```
-
-## 11. Generate PRISMA Flow Diagram
-
-Show how many records you found, removed, screened and included. PRISMA 2020 is the current version of the diagram.
-
-**R Code Example:**
-
-```r
-library(PRISMA2020)
-
-# Start from the package's blank table of boxes, then fill in your own counts
-counts <- read.csv(system.file("extdata", "PRISMA.csv", package = "PRISMA2020"))
-fill <- function(box, n) counts$n[which(counts$data == box)] <<- as.character(n)
-
-fill("database_results", nrow(all_refs))
-fill("database_specific_results", paste0("PubMed, ", nrow(pubmed_refs), "; Cochrane, ", nrow(cochrane_refs)))
-fill("duplicates", nrow(all_refs) - nrow(deduped_refs))
-fill("records_screened", nrow(deduped_refs))
-fill("records_excluded", nrow(deduped_refs) - nrow(included_abstracts))
-fill("dbr_sought_reports", nrow(included_abstracts))
-fill("dbr_assessed", nrow(included_abstracts))
-fill("dbr_excluded", paste0("Did not meet the criteria, ", nrow(included_abstracts) - nrow(included_studies)))
-fill("new_studies", nrow(included_studies))
-
-# previous = FALSE and other = FALSE: a new review that searched databases only
-PRISMA_flowdiagram(PRISMA_data(counts), previous = FALSE, other = FALSE, detail_databases = TRUE)
-```
-
-## 12. Report Results and Conclusions
-
-Compile all findings into a comprehensive report following PRISMA guidelines.
-
-**R Code Example:**
-
-```r
-# Generate summary statistics
-summary_stats <- data.frame(
-  total_studies = nrow(included_studies),
-  total_participants = sum(extracted_data$sample_size),
-  pooled_effect = meta_model$beta[,1],
-  ci_lower = meta_model$ci.lb,
-  ci_upper = meta_model$ci.ub,
-  heterogeneity_i2 = meta_model$I2,
-  publication_bias_p = regtest(meta_model)$pval
+trials <- data.frame(
+  study     = c("Study A", "Study B", "Study C", "Study D", "Study E"),
+  visits_ok = c(120, 45, 210, 33, 150),   # controlled, home visits
+  visits_n  = c(200, 90, 400, 60, 310),
+  usual_ok  = c(92, 38, 188, 20, 149),    # controlled, usual care
+  usual_n   = c(198, 92, 402, 58, 305)
 )
 
-print(summary_stats)
+es <- escalc(measure = "RR", ai = visits_ok, n1i = visits_n,
+             ci = usual_ok, n2i = usual_n, data = trials, slab = study)
 
-# Save results
-write.csv(extracted_data, "extracted_data.csv", row.names = FALSE)
-write.csv(bias_assessment, "bias_assessment.csv", row.names = FALSE)
-save(meta_model, file = "meta_analysis_model.RData")
+result <- rma(yi, vi, data = es, method = "REML", test = "knha")
+predict(result, transf = exp)          # average risk ratio and its interval
+forest(result, atransf = exp)          # forest plot
+funnel(result)                         # funnel plot, for step 10
 ```
 
-## Additional Resources
+To go further, read [Doing Meta-Analysis in R](https://doing-meta.guide/), a free book.
+:::
 
-- [Cochrane Handbook for Systematic Reviews of Interventions](https://training.cochrane.org/handbook)
-- [PRISMA 2020 statement](https://doi.org/10.1136/bmj.n71)
-- [ROBIS, for judging the risk of bias in a finished systematic review](https://doi.org/10.1016/j.jclinepi.2015.06.005)
-- [RoB 2, the risk of bias tool for randomised trials](https://doi.org/10.1136/bmj.l4898)
-- R packages: `metafor`, `revtools`, `PRISMA2020`
+[Standard: Cochrane Handbook, [chapter 10](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10), sections 10.2 to 10.4 and 10.10. Random effects here use REML with a Hartung-Knapp interval.]{.ref}
 
-## Notes
+## 10. Look for differences and gaps {#differences .srt}
 
-This tutorial provides a simplified overview. In practice, each step requires careful consideration and expertise. Always consult with methodologists and follow the latest guidelines. The R code examples are illustrative and may need adaptation for your specific research question and data.
+[An average can hide two things: studies that disagree, and studies that were never published.]{.lead1}
+
+```{=html}
+<div class="try" data-try="spread"></div>
+<div class="try" data-try="funnel"></div>
+```
+
+- **I² is the share of the difference between studies that chance doesn't explain.** As a rough guide, up to 40% may not matter, and 75% or more is a lot.
+- **Plan your subgroups in the protocol.** Looking for them afterwards finds patterns that are only chance.
+- **Test a funnel plot only with 10 studies or more.** An uneven funnel doesn't prove that studies are missing.
+
+::: {.srt-v}
+**In Viruvi**
+
+1. **Analysis** shows I² and the range where a new study would probably fall.
+2. Tap **Funnel plot**. Viruvi warns you when there are fewer than 10 studies.
+3. Tap **Leave one study out** to see whether one study drives the result.
+:::
+
+[Standard: Cochrane Handbook, [chapter 10](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10), section 10.10, and [chapter 13](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13), section 13.3.]{.ref}
+
+## 11. Say how sure you are {#certainty .srt}
+
+[GRADE rates how much to trust the evidence for each result, from high to very low.]{.lead1}
+
+```{=html}
+<div class="try" data-try="grade"></div>
+```
+
+- **Rate each outcome by itself,** and write a reason for every step down.
+- **Trials start high.** Other studies usually start low. A very large effect can raise them.
+- **Use the words in your conclusion:** "home visits probably improve control" is right for moderate certainty.
+
+::: {.srt-v}
+**In Viruvi**
+
+1. In **Certainty**, open an outcome and rate it.
+2. Save the **Summary of findings** table for your paper.
+:::
+
+[Standard: Cochrane Handbook, [chapter 14](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14), section 14.2. [GRADE Book](https://book.gradepro.org/guideline/overview-of-the-grade-approach). The practice above lowers one step for each problem. A serious problem can take two.]{.ref}
+
+## 12. Report it {#report .srt}
+
+[Show every number from the first search to the last study, so that a reader can check your work.]{.lead1}
+
+```{=html}
+<div class="try" data-try="flow"></div>
+```
+
+- **Fill in the PRISMA 2020 checklist** of 27 items as you write, not at the end.
+- **Share your search, your data and your code** with the paper.
+- **Keep the paper up to date with the plan:** say what you changed, and why.
+
+::: {.srt-v}
+**In Viruvi**
+
+1. **PRISMA** counts your decisions and draws the diagram.
+2. **Report** holds the checklist and the full report to save.
+
+![The flow diagram fills itself in as you screen](images/viruvi/prisma.webp){fig-alt="Viruvi's PRISMA page: a flow diagram that starts with 80 made-up records" loading="lazy"}
+:::
+
+[Standard: [PRISMA 2020 statement](https://doi.org/10.1136/bmj.n71) and its [flow diagram](https://www.prisma-statement.org/prisma-2020-flow-diagram), both CC BY 4.0. Our diagram uses its boxes.]{.ref}
+
+::: {#srt-end}
+**Ready for your own review?**
+
+::: {.rs-tools}
+[**Open Viruvi** Practise the whole review with made-up articles](viruvi.qmd)
+
+[**SRMA consortium** Find a team for a review. Sign-ups are not open yet](srma_consortium.qmd)
+:::
+:::
+
+```{=html}
+<script src="learn.js"></script>
+```

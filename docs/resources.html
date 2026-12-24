@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Free tools from Epinava: growth calculator, socioeconomic status calculator, community medicine case taking and the CareGrid field app.">
+<meta name="description" content="Free tools from Epinava: growth and socioeconomic status calculators, case taking, the Viruvi review app, the CareGrid field app, and a short guide to R and maps.">
 
 <title>Resources – Epinava</title>
 <style>
@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-25d43d9f8eb28bce55bf2a437f64d447.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-749cd19e366c284e460c78f2a68110b6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -83,7 +83,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 
 <meta property="og:title" content="Resources – Epinava">
-<meta property="og:description" content="Free tools from Epinava: growth calculator, socioeconomic status calculator, community medicine case taking and the CareGrid field app.">
+<meta property="og:description" content="Free tools from Epinava: growth and socioeconomic status calculators, case taking, the Viruvi review app, the CareGrid field app, and a short guide to R and maps.">
 <meta property="og:site_name" content="Epinava">
 </head>
 
@@ -179,6 +179,15 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
+    <a class="dropdown-item" href="./research_basics.html">
+ <span class="dropdown-text">Research basics</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./community_medicine/index.html">
+ <span class="dropdown-text">Case taking</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
     <a class="dropdown-item" href="./growth_calculator.html">
  <span class="dropdown-text">Growth calculator</span></a>
   </li>  
@@ -186,13 +195,19 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
     <a class="dropdown-item" href="./ses_calculator.html">
  <span class="dropdown-text">Socioeconomic status calculator</span></a>
   </li>  
+        <li><hr class="dropdown-divider"></li>
         <li>
-    <a class="dropdown-item" href="./community_medicine/index.html">
- <span class="dropdown-text">Case taking</span></a>
+    <a class="dropdown-item" href="./viruvi.html">
+ <span class="dropdown-text">Viruvi review app</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./caregrid.html">
  <span class="dropdown-text">CareGrid app</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./r_guide.html">
+ <span class="dropdown-text">R and maps</span></a>
   </li>  
     </ul>
   </li>
@@ -207,34 +222,17 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
-    <a class="dropdown-item" href="./viruvi.html">
- <span class="dropdown-text">Viruvi review app</span></a>
-  </li>  
-        <li>
     <a class="dropdown-item" href="./srma_tutorial.html">
- <span class="dropdown-text">Review tutorial</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./ai_with_r.html">
- <span class="dropdown-text">Data cleaning in R</span></a>
+ <span class="dropdown-text">Systematic review training</span></a>
   </li>  
         <li><hr class="dropdown-divider"></li>
-        <li>
-    <a class="dropdown-item" href="./research_consortium.html">
- <span class="dropdown-text">Research consortium</span></a>
-  </li>  
         <li>
     <a class="dropdown-item" href="./srma_consortium.html">
  <span class="dropdown-text">SRMA consortium</span></a>
   </li>  
-        <li><hr class="dropdown-divider"></li>
         <li>
-    <a class="dropdown-item" href="./systematic_reviews.html">
- <span class="dropdown-text">Systematic reviews</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./public_health_data_analysis.html">
- <span class="dropdown-text">Data analysis with R</span></a>
+    <a class="dropdown-item" href="./research_consortium.html">
+ <span class="dropdown-text">Research consortium</span></a>
   </li>  
     </ul>
   </li>
@@ -309,7 +307,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 <div>
   <div class="description">
-    Free tools from Epinava: growth calculator, socioeconomic status calculator, community medicine case taking and the CareGrid field app.
+    Free tools from Epinava: growth and socioeconomic status calculators, case taking, the Viruvi review app, the CareGrid field app, and a short guide to R and maps.
   </div>
 </div>
 
@@ -326,17 +324,30 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 </header>
 
 
+<link rel="stylesheet" href="learn.css">
 <section id="resources" class="level1">
 <h1>Resources</h1>
+<div class="block" id="learn"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13C17 4 14 4.400 12 6zM12 6v13"></path></svg><h2 class="anchored" data-anchor-id="resources">Learn</h2></div>
+<div class="rs-tools">
+<p><a href="./research_basics.html"><strong>Research basics</strong> From a question to a paper in ten short stops to tap and try</a></p>
+<p><a href="./community_medicine/index.html"><strong>Case taking</strong> Six proformas, with viva answers</a></p>
+</div>
+<div class="block" id="calculate"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"></path></svg><h2 class="anchored">Calculate</h2></div>
 <div class="rs-tools">
 <p><a href="./growth_calculator.html"><strong>Growth calculator</strong> One child or a whole class, IAP and WHO</a></p>
 <p><a href="./ses_calculator.html"><strong>Socioeconomic status calculator</strong> Prasad, Kuppuswamy and four other scales</a></p>
-<p><a href="./community_medicine/index.html"><strong>Case taking</strong> Six proformas, with viva answers</a></p>
-<p><a href="./caregrid.html"><strong>CareGrid app</strong> House-by-house surveillance for field teams</a></p>
-<p><a href="./research_hub.html"><strong>Research hub</strong> Viruvi, the review tutorial and data cleaning in R</a></p>
 </div>
-<p><strong>Official sources:</strong> <a href="https://www.mohfw.gov.in/">Health Ministry (MoHFW)</a>, <a href="https://www.icmr.gov.in/">ICMR</a>, <a href="https://www.who.int/">WHO</a>, <a href="https://www.cdc.gov/">CDC</a>. Check the year on a guideline before you quote it.</p>
-<p>Missing something? Write to contact@epinava.org.</p>
+<!-- calculators-phone -->
+<div class="block" id="apps"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2.500h10v19H7zM11 18.500h2"></path></svg><h2 class="anchored">Apps</h2></div>
+<div class="rs-tools">
+<p><a href="./viruvi.html"><strong>Viruvi</strong> Do a systematic review with your team</a></p>
+<p><a href="./caregrid.html"><strong>CareGrid</strong> House-by-house surveillance for field teams</a></p>
+</div>
+<div class="block" id="data"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6.500v14L9 18l6 2.500 6-2.500V4l-6 2.500zM9 4v14M15 6.500v14"></path></svg><h2 class="anchored">Data and maps</h2></div>
+<div class="rs-tools">
+<p><a href="./r_guide.html"><strong>R and maps</strong> Which free tool, where to start, and using AI safely</a></p>
+</div>
+<p>Learning to do a review, or looking for a team? Go to the <a href="./research_hub.html">Research hub</a>. Missing something? Write to contact@epinava.org.</p>
 
 
 </section>

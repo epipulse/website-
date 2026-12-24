@@ -42,35 +42,35 @@ website:
           - href: resources.qmd
             text: "All resources"
           - text: "---"
+          - href: research_basics.qmd
+            text: "Research basics"
+          - href: community_medicine/index.qmd
+            text: "Case taking"
+          - text: "---"
           - href: growth_calculator.qmd
             text: "Growth calculator"
           - href: ses_calculator.qmd
             text: "Socioeconomic status calculator"
-          - href: community_medicine/index.qmd
-            text: "Case taking"
+          - text: "---"
+          - href: viruvi.qmd
+            text: "Viruvi review app"
           - href: caregrid.qmd
             text: "CareGrid app"
+          - text: "---"
+          - href: r_guide.qmd
+            text: "R and maps"
       - text: "Research hub"
         menu:
           - href: research_hub.qmd
             text: "All of the hub"
           - text: "---"
-          - href: viruvi.qmd
-            text: "Viruvi review app"
           - href: srma_tutorial.qmd
-            text: "Review tutorial"
-          - href: ai_with_r.qmd
-            text: "Data cleaning in R"
+            text: "Systematic review training"
           - text: "---"
-          - href: research_consortium.qmd
-            text: "Research consortium"
           - href: srma_consortium.qmd
             text: "SRMA consortium"
-          - text: "---"
-          - href: systematic_reviews.qmd
-            text: "Systematic reviews"
-          - href: public_health_data_analysis.qmd
-            text: "Data analysis with R"
+          - href: research_consortium.qmd
+            text: "Research consortium"
       - text: "News and opportunities"
         menu:
           - href: public_health_news.qmd

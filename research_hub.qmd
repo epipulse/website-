@@ -1,33 +1,128 @@
 ---
 title: "Research hub"
-description: "Epinava's tools for researchers: the Viruvi review app, a systematic review tutorial with R code, and a data cleaning workflow."
+description: "Learn to do a systematic review, find a team, plan with ready templates, and write and publish your study. For students and early career researchers."
 toc: false
 ---
 
+```{=html}
+<link rel="stylesheet" href="learn.css">
+```
+
 # Research hub
 
+From a question to a published paper, one step at a time.
+
+```{=html}
+<div class="path"><svg viewBox="0 0 360 74" role="img" aria-label="The way through the hub: learn, find a team, plan with templates, write and publish" font-family="Inter, Segoe UI, sans-serif" font-size="13" fill="#0b2f2a"><path d="M45 26H315" stroke="#9cc9b8" stroke-width="3" stroke-dasharray="1 7" stroke-linecap="round"/><g fill="#0e6b61"><circle cx="45" cy="26" r="17"/><circle cx="135" cy="26" r="17"/><circle cx="225" cy="26" r="17"/><circle cx="315" cy="26" r="17"/></g><g fill="#fff" font-weight="700" text-anchor="middle" font-size="16"><text x="45" y="32">1</text><text x="135" y="32">2</text><text x="225" y="32">3</text><text x="315" y="32">4</text></g><g text-anchor="middle" font-weight="600"><text x="45" y="64">Learn</text><text x="135" y="64">Team</text><text x="225" y="64">Plan</text><text x="315" y="64">Publish</text></g></svg></div>
+```
+
+```{=html}
+<div class="block" id="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13C17 4 14 4.400 12 6zM12 6v13"/></svg><h2>Learn</h2></div>
+```
+
 ::: {.rs-tools}
-[**Viruvi review app** Screen and analyse a review with your team](viruvi.qmd)
-
-[**Review tutorial** A systematic review in twelve steps, with R code](srma_tutorial.qmd)
-
-[**Data cleaning in R** Clean and label a survey file, with or without AI](ai_with_r.qmd)
-
-[**Research consortium** Find people or start a project. Sign-ups are not open yet](research_consortium.qmd)
-
-[**SRMA consortium** For early career researchers. Steps and templates are ready, sign-ups are not open yet](srma_consortium.qmd)
-
-[**Community board** Ask about methods, code or study design](community.qmd)
+[**Systematic review training** Twelve short steps with pictures and practice](srma_tutorial.qmd)
 :::
 
-**By topic:** [Systematic reviews](systematic_reviews.qmd), [Data analysis with R](public_health_data_analysis.qmd).
+```{=html}
+<div class="block" id="team"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM2.500 20c.3-4 3-6 6.500-6s6.200 2 6.500 6M16 4.500a3.500 3.500 0 0 1 0 6.200M18 14.500c2 .8 3.300 2.600 3.500 5.500"/></svg><h2>Find a team</h2></div>
+```
 
-::: {.callout-note collapse="true" appearance="simple" icon="false"}
-## Before you start a study
-1. **Write the question first.** One clear question decides the design, the data and the analysis.
-2. **Practise with made-up data.** The tutorial and Viruvi both come with examples.
-3. **Register or get approval before you begin.** A review protocol is registered before screening. A study with people needs approval from your ethics committee before you collect data.
-4. **Keep a record of every decision,** so someone else can repeat your work.
+::: {.rs-tools}
+[**SRMA consortium** Systematic reviews, for early career researchers](srma_consortium.qmd)
+
+[**Research consortium** Surveys, trials, cohorts, digital health and more](research_consortium.qmd)
 :::
 
-**Also useful:** [funding and calls](opportunities.qmd), [our journal, JEAPH](https://epinava.org/jeaph/index.html), and [help with your study](health_data_analysis_service.qmd).
+Sign-ups are not open yet. You can already read how it works.
+
+```{=html}
+<div class="block" id="templates"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l4 4v10H8zM4 7v14h12M11 9h6M11 13h6"/></svg><h2>Plan with a template</h2></div>
+```
+
+Word files to fill in with your team.
+
+::: {.files}
+[Project proposal](research-templates/project-proposal.docx)
+
+[PROSPERO worksheet](research-templates/prospero-worksheet.docx)
+
+[Data collection form](research-templates/data-collection-form.docx)
+
+[Team agreement](research-templates/team-agreement.docx)
+
+[Call for people](research-templates/call-for-people.docx)
+
+[Collaborator form](research-templates/collaborator-form.docx)
+
+[Digital platform brief](research-templates/digital-platform-brief.docx)
+
+[AI data and model plan](research-templates/ai-data-and-model-plan.docx)
+:::
+
+```{=html}
+<div class="block" id="publish"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-5L16.500 3.500l4 4L9 19zM14 6l4 4"/></svg><h2>Write and publish</h2></div>
+```
+
+**Which checklist does my paper need?** Journals ask for one. Pick your study.
+
+::: {.pick}
+::: {.opt data-name="Randomised trial"}
+**[CONSORT 2025](https://equator-network.org/reporting-guidelines/consort/)**
+:::
+
+::: {.opt data-name="Cohort, case-control or survey"}
+**[STROBE](https://equator-network.org/reporting-guidelines/strobe/)**
+:::
+
+::: {.opt data-name="Systematic review"}
+**[PRISMA 2020](https://equator-network.org/reporting-guidelines/prisma/)**
+:::
+
+::: {.opt data-name="Review protocol"}
+**[PRISMA-P](https://equator-network.org/reporting-guidelines/prisma-protocols/)**
+:::
+
+::: {.opt data-name="Trial protocol"}
+**[SPIRIT 2025](https://equator-network.org/reporting-guidelines/spirit/)**
+:::
+
+::: {.opt data-name="Test accuracy"}
+**[STARD 2015](https://equator-network.org/reporting-guidelines/stard/)**
+:::
+
+::: {.opt data-name="Case report"}
+**[CARE](https://equator-network.org/reporting-guidelines/care/)**
+:::
+
+::: {.opt data-name="Qualitative study"}
+**[SRQR](https://equator-network.org/reporting-guidelines/srqr/)** for any qualitative study, or **[COREQ](https://equator-network.org/reporting-guidelines/coreq/)** for interviews and focus groups.
+:::
+
+::: {.opt data-name="Quality improvement"}
+**[SQUIRE 2.0](https://equator-network.org/reporting-guidelines/squire/)**
+:::
+
+::: {.opt data-name="Prediction model"}
+**[TRIPOD+AI](https://equator-network.org/reporting-guidelines/tripod/)**
+:::
+
+::: {.opt data-name="Economic study"}
+**[CHEERS 2022](https://equator-network.org/reporting-guidelines/cheers/)**
+:::
+
+:::
+
+::: {.rs-tools}
+[**Our journal, JEAPH** Send us your paper](https://epinava.org/jeaph/index.html)
+
+[**Funding and calls** Grants, workshops and calls for papers](opportunities.qmd)
+
+[**Help with your study** Design, analysis and writing](health_data_analysis_service.qmd)
+:::
+
+Looking for calculators, the Viruvi app or R? They are in [Resources](resources.qmd).
+
+```{=html}
+<script src="learn.js"></script>
+```

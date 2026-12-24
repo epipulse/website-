@@ -38,7 +38,7 @@ ROOT = Path(os.environ.get("SITE_ROOT") or Path(__file__).resolve().parent.paren
 MENU = ROOT / "_menu.yml"
 LOG = ROOT / "data" / "site_changes.json"
 NEVER_HIDE = {"index.qmd": "the home page", "admin.qmd": "this admin page"}
-NOT_LISTED = {"public_health_data_analaysis.qmd"}             # an old address that only points to the new one
+NOT_LISTED = {"public_health_data_analaysis.qmd", "public_health_data_analysis.qmd", "ai_with_r.qmd", "systematic_reviews.qmd"}   # old addresses that only point to the new page
 NOT_BUILT_HERE = {"ai_with_r.qmd"}                            # needs R, which the robot doesn't have
 TOOLS = {"public_health_news.qmd", "opportunities.qmd", "public_health_calendar.qmd", "growth_calculator.qmd",
          "ses_calculator.qmd", "book_appointment.qmd", "appointments.qmd", "admin.qmd"}

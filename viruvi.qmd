@@ -1,6 +1,6 @@
 ---
 title: "Viruvi"
-description: "Viruvi is Epinava's app for systematic reviews: protocol, search, screening, extraction, meta-analysis and the PRISMA report. What it does, how to use it, and its limits."
+description: "Viruvi is Epinava's app for systematic reviews: protocol, search, screening, extraction, meta-analysis and the PRISMA report. What it does, teamwork and its limits."
 toc: false
 ---
 
@@ -9,6 +9,10 @@ toc: false
 Epinava's app for doing a systematic review with your team.
 
 [Try the demo](https://epipulse.github.io/viruvi/demo/){.btn .btn-primary} [Code on GitHub](https://github.com/epipulse/viruvi){.btn .btn-outline-primary}
+
+::: {.rs-tools}
+[**Learn to use it** Our review training shows Viruvi at every step](srma_tutorial.qmd)
+:::
 
 **The demo saves nothing after you close it,** so do not start a real review there. The Windows and Android apps are not released yet.
 
@@ -36,24 +40,6 @@ Epinava's app for doing a systematic review with your team.
 :::
 
 ::: {.callout-note collapse="true" appearance="simple" icon="false"}
-## How to run a review with it
-1. **Set up:** tap **New review**. In **Setup**, write the question, the criteria and the reasons for excluding full texts.
-2. **Register:** fill in **Protocol**, copy it into PROSPERO or OSF, and record the number. Do this before screening.
-3. **Search:** list the words for each idea in **Search**, count the results in PubMed, and copy the search for each database.
-4. **Add your team:** in **Authors**, say who is an admin, a reviewer or a conflict resolver.
-5. **Import:** add one file for each database, with the search date and the exact search text.
-6. **Remove duplicates:** merge the certain matches, then compare the rest side by side.
-7. **Assign and screen:** share the articles in **Assign**. Begin with a small pilot, then compare how you each applied the criteria.
-8. **Settle conflicts:** discuss first, then ask someone who did not vote. Check **Agreement** for kappa.
-9. **Screen full texts:** every exclusion needs one reason.
-10. **Extract:** add your outcomes in **Analysis**, then have two people fill in **Extract** separately and settle the differences.
-11. **Analyse:** choose the effect measure and model. Save the R script and run it in R to check the numbers.
-12. **Report:** rate the certainty with GRADE, complete the checklist and save the report.
-
-Each step in the app has a **Guide** entry that says why it matters and which PRISMA item it supports. You can also start at full-text screening, extraction or meta-analysis.
-:::
-
-::: {.callout-note collapse="true" appearance="simple" icon="false"}
 ## Working as a team
 These need the Windows or Android app, except the share file.
 
@@ -71,4 +57,4 @@ These need the Windows or Android app, except the share file.
 - **Registries need you.** Viruvi cannot submit to PROSPERO or OSF.
 :::
 
-New to reviews? Start with the [tutorial](srma_tutorial.qmd). Viruvi's [privacy page](https://epipulse.github.io/viruvi/privacy.html) says what is stored and where. Questions? Write to {{< var contact.email >}}.
+Viruvi's [privacy page](https://epipulse.github.io/viruvi/privacy.html) says what is stored and where. Questions? Write to {{< var contact.email >}}.

@@ -1,42 +1,14 @@
 ---
 title: "Data analysis with R"
-description: "Clean, label and export health data in R, with or without help from AI, and get answers to your questions."
+description: "This page has moved to R and maps."
 toc: false
+search: false
+include-in-header:
+  text: |
+    <meta http-equiv="refresh" content="0; url=r_guide.html">
+    <meta name="robots" content="noindex">
 ---
 
-# Data analysis with R
+# This page has moved
 
-::: {.rs-tools}
-[**Data cleaning in R** Clean, label and export a survey file, with or without AI](ai_with_r.qmd)
-
-[**Meta-analysis code** Forest plot, heterogeneity and funnel plot](srma_tutorial.qmd#meta-analysis)
-
-[**Calculators** Growth and socioeconomic scores for a CSV file, no R needed](calculators.qmd)
-
-[**Community board** Ask about methods, code or study design](community.qmd)
-:::
-
-**Before any AI sees your data,** remove names, phone numbers, addresses, ID numbers and free-text columns.
-
-::: {.callout-note collapse="true" appearance="simple" icon="false"}
-## How to use the data cleaning workflow
-You need R, RStudio and your data as a CSV file. For AI that runs on your own computer, you also need Ollama.
-
-1. **Remove what identifies people first:** names, phone numbers, addresses, ID numbers and free-text columns. The summary made for the AI lists every different value in each text column, so nothing private should be left in them.
-2. Install R, RStudio and the packages listed under **Setting Up**.
-3. **Without AI:** go to **Sample Code Output** and change the column names to yours.
-4. **With AI:** prefer the **local model** for health data, because nothing leaves your computer. The OpenAI option sends the summary to OpenAI.
-5. Read every line the AI writes. It should not delete rows, fill in missing values or change your outcome.
-6. Run the code on a copy of the data, and compare the number of rows before and after.
-7. Export the clean file with its data dictionary, and say in your methods that AI helped to write the code.
-:::
-
-::: {.callout-note collapse="true" appearance="simple" icon="false"}
-## How to ask on the community board
-1. Open the board and look for an earlier answer.
-2. Sign in with a GitHub account to write.
-3. Say what you are trying to do, paste the shortest code that shows the problem, and add the exact error message.
-4. Never post real patient or survey data. Make up a few rows instead.
-:::
-
-Need someone to work with you? See the [data analysis and research service](health_data_analysis_service.qmd).
+Go to [R and maps](r_guide.qmd).

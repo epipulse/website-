@@ -1,23 +1,53 @@
 ---
 title: "Resources"
-description: "Free tools from Epinava: growth calculator, socioeconomic status calculator, community medicine case taking and the CareGrid field app."
+description: "Free tools from Epinava: growth and socioeconomic status calculators, case taking, the Viruvi review app, the CareGrid field app, and a short guide to R and maps."
 toc: false
 ---
 
+```{=html}
+<link rel="stylesheet" href="learn.css">
+```
+
 # Resources
+
+```{=html}
+<div class="block" id="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13C17 4 14 4.400 12 6zM12 6v13"/></svg><h2>Learn</h2></div>
+```
+
+::: {.rs-tools}
+[**Research basics** From a question to a paper in ten short stops to tap and try](research_basics.qmd)
+
+[**Case taking** Six proformas, with viva answers](community_medicine/index.qmd)
+:::
+
+```{=html}
+<div class="block" id="calculate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18H6zM9 7h6M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg><h2>Calculate</h2></div>
+```
 
 ::: {.rs-tools}
 [**Growth calculator** One child or a whole class, IAP and WHO](growth_calculator.qmd)
 
 [**Socioeconomic status calculator** Prasad, Kuppuswamy and four other scales](ses_calculator.qmd)
-
-[**Case taking** Six proformas, with viva answers](community_medicine/index.qmd)
-
-[**CareGrid app** House-by-house surveillance for field teams](caregrid.qmd)
-
-[**Research hub** Viruvi, the review tutorial and data cleaning in R](research_hub.qmd)
 :::
 
-**Official sources:** [Health Ministry (MoHFW)](https://www.mohfw.gov.in/), [ICMR](https://www.icmr.gov.in/), [WHO](https://www.who.int/), [CDC](https://www.cdc.gov/). Check the year on a guideline before you quote it.
+<!-- calculators-phone -->
 
-Missing something? Write to {{< var contact.email >}}.
+```{=html}
+<div class="block" id="apps"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2.500h10v19H7zM11 18.500h2"/></svg><h2>Apps</h2></div>
+```
+
+::: {.rs-tools}
+[**Viruvi** Do a systematic review with your team](viruvi.qmd)
+
+[**CareGrid** House-by-house surveillance for field teams](caregrid.qmd)
+:::
+
+```{=html}
+<div class="block" id="data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6.500v14L9 18l6 2.500 6-2.500V4l-6 2.500zM9 4v14M15 6.500v14"/></svg><h2>Data and maps</h2></div>
+```
+
+::: {.rs-tools}
+[**R and maps** Which free tool, where to start, and using AI safely](r_guide.qmd)
+:::
+
+Learning to do a review, or looking for a team? Go to the [Research hub](research_hub.qmd). Missing something? Write to {{< var contact.email >}}.

@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Epinava’s tools for researchers: the Viruvi review app, a systematic review tutorial with R code, and a data cleaning workflow.">
+<meta name="description" content="Learn to do a systematic review, find a team, plan with ready templates, and write and publish your study. For students and early career researchers.">
 
 <title>Research hub – Epinava</title>
 <style>
@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-25d43d9f8eb28bce55bf2a437f64d447.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-749cd19e366c284e460c78f2a68110b6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -83,7 +83,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 
 <meta property="og:title" content="Research hub – Epinava">
-<meta property="og:description" content="Epinava’s tools for researchers: the Viruvi review app, a systematic review tutorial with R code, and a data cleaning workflow.">
+<meta property="og:description" content="Learn to do a systematic review, find a team, plan with ready templates, and write and publish your study. For students and early career researchers.">
 <meta property="og:site_name" content="Epinava">
 </head>
 
@@ -179,6 +179,15 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
+    <a class="dropdown-item" href="./research_basics.html">
+ <span class="dropdown-text">Research basics</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./community_medicine/index.html">
+ <span class="dropdown-text">Case taking</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
     <a class="dropdown-item" href="./growth_calculator.html">
  <span class="dropdown-text">Growth calculator</span></a>
   </li>  
@@ -186,13 +195,19 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
     <a class="dropdown-item" href="./ses_calculator.html">
  <span class="dropdown-text">Socioeconomic status calculator</span></a>
   </li>  
+        <li><hr class="dropdown-divider"></li>
         <li>
-    <a class="dropdown-item" href="./community_medicine/index.html">
- <span class="dropdown-text">Case taking</span></a>
+    <a class="dropdown-item" href="./viruvi.html">
+ <span class="dropdown-text">Viruvi review app</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./caregrid.html">
  <span class="dropdown-text">CareGrid app</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./r_guide.html">
+ <span class="dropdown-text">R and maps</span></a>
   </li>  
     </ul>
   </li>
@@ -207,34 +222,17 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
-    <a class="dropdown-item" href="./viruvi.html">
- <span class="dropdown-text">Viruvi review app</span></a>
-  </li>  
-        <li>
     <a class="dropdown-item" href="./srma_tutorial.html">
- <span class="dropdown-text">Review tutorial</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./ai_with_r.html">
- <span class="dropdown-text">Data cleaning in R</span></a>
+ <span class="dropdown-text">Systematic review training</span></a>
   </li>  
         <li><hr class="dropdown-divider"></li>
-        <li>
-    <a class="dropdown-item" href="./research_consortium.html">
- <span class="dropdown-text">Research consortium</span></a>
-  </li>  
         <li>
     <a class="dropdown-item" href="./srma_consortium.html">
  <span class="dropdown-text">SRMA consortium</span></a>
   </li>  
-        <li><hr class="dropdown-divider"></li>
         <li>
-    <a class="dropdown-item" href="./systematic_reviews.html">
- <span class="dropdown-text">Systematic reviews</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./public_health_data_analysis.html">
- <span class="dropdown-text">Data analysis with R</span></a>
+    <a class="dropdown-item" href="./research_consortium.html">
+ <span class="dropdown-text">Research consortium</span></a>
   </li>  
     </ul>
   </li>
@@ -309,7 +307,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 <div>
   <div class="description">
-    Epinava’s tools for researchers: the Viruvi review app, a systematic review tutorial with R code, and a data cleaning workflow.
+    Learn to do a systematic review, find a team, plan with ready templates, and write and publish your study. For students and early career researchers.
   </div>
 </div>
 
@@ -326,39 +324,77 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 </header>
 
 
+<link rel="stylesheet" href="learn.css">
 <section id="research-hub" class="level1">
 <h1>Research hub</h1>
+<p>From a question to a published paper, one step at a time.</p>
+<div class="path"><svg viewbox="0 0 360 74" role="img" aria-label="The way through the hub: learn, find a team, plan with templates, write and publish" font-family="Inter, Segoe UI, sans-serif" font-size="13" fill="#0b2f2a"><path d="M45 26H315" stroke="#9cc9b8" stroke-width="3" stroke-dasharray="1 7" stroke-linecap="round"></path><g fill="#0e6b61"><circle cx="45" cy="26" r="17"></circle><circle cx="135" cy="26" r="17"></circle><circle cx="225" cy="26" r="17"></circle><circle cx="315" cy="26" r="17"></circle></g><g fill="#fff" font-weight="700" text-anchor="middle" font-size="16"><text x="45" y="32">1</text><text x="135" y="32">2</text><text x="225" y="32">3</text><text x="315" y="32">4</text></g><g text-anchor="middle" font-weight="600"><text x="45" y="64">Learn</text><text x="135" y="64">Team</text><text x="225" y="64">Plan</text><text x="315" y="64">Publish</text></g></svg></div>
+<div class="block" id="learn"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13C17 4 14 4.400 12 6zM12 6v13"></path></svg><h2 class="anchored" data-anchor-id="research-hub">Learn</h2></div>
 <div class="rs-tools">
-<p><a href="./viruvi.html"><strong>Viruvi review app</strong> Screen and analyse a review with your team</a></p>
-<p><a href="./srma_tutorial.html"><strong>Review tutorial</strong> A systematic review in twelve steps, with R code</a></p>
-<p><a href="./ai_with_r.html"><strong>Data cleaning in R</strong> Clean and label a survey file, with or without AI</a></p>
-<p><a href="./research_consortium.html"><strong>Research consortium</strong> Find people or start a project. Sign-ups are not open yet</a></p>
-<p><a href="./srma_consortium.html"><strong>SRMA consortium</strong> For early career researchers. Steps and templates are ready, sign-ups are not open yet</a></p>
-<p><a href="./community.html"><strong>Community board</strong> Ask about methods, code or study design</a></p>
+<p><a href="./srma_tutorial.html"><strong>Systematic review training</strong> Twelve short steps with pictures and practice</a></p>
 </div>
-<p><strong>By topic:</strong> <a href="./systematic_reviews.html">Systematic reviews</a>, <a href="./public_health_data_analysis.html">Data analysis with R</a>.</p>
-<div class="callout callout-style-simple callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
+<div class="block" id="team"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7zM2.500 20c.3-4 3-6 6.500-6s6.200 2 6.500 6M16 4.500a3.500 3.500 0 0 1 0 6.200M18 14.500c2 .8 3.300 2.600 3.500 5.500"></path></svg><h2 class="anchored">Find a team</h2></div>
+<div class="rs-tools">
+<p><a href="./srma_consortium.html"><strong>SRMA consortium</strong> Systematic reviews, for early career researchers</a></p>
+<p><a href="./research_consortium.html"><strong>Research consortium</strong> Surveys, trials, cohorts, digital health and more</a></p>
 </div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Before you start a study
+<p>Sign-ups are not open yet. You can already read how it works.</p>
+<div class="block" id="templates"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l4 4v10H8zM4 7v14h12M11 9h6M11 13h6"></path></svg><h2 class="anchored">Plan with a template</h2></div>
+<p>Word files to fill in with your team.</p>
+<div class="files">
+<p><a href="research-templates/project-proposal.docx">Project proposal</a></p>
+<p><a href="research-templates/prospero-worksheet.docx">PROSPERO worksheet</a></p>
+<p><a href="research-templates/data-collection-form.docx">Data collection form</a></p>
+<p><a href="research-templates/team-agreement.docx">Team agreement</a></p>
+<p><a href="research-templates/call-for-people.docx">Call for people</a></p>
+<p><a href="research-templates/collaborator-form.docx">Collaborator form</a></p>
+<p><a href="research-templates/digital-platform-brief.docx">Digital platform brief</a></p>
+<p><a href="research-templates/ai-data-and-model-plan.docx">AI data and model plan</a></p>
 </div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+<div class="block" id="publish"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-5L16.500 3.500l4 4L9 19zM14 6l4 4"></path></svg><h2 class="anchored">Write and publish</h2></div>
+<p><strong>Which checklist does my paper need?</strong> Journals ask for one. Pick your study.</p>
+<div class="pick">
+<div class="opt" data-name="Randomised trial">
+<p><strong><a href="https://equator-network.org/reporting-guidelines/consort/">CONSORT 2025</a></strong></p>
 </div>
-<div id="callout-1" class="callout-1-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<ol type="1">
-<li><strong>Write the question first.</strong> One clear question decides the design, the data and the analysis.</li>
-<li><strong>Practise with made-up data.</strong> The tutorial and Viruvi both come with examples.</li>
-<li><strong>Register or get approval before you begin.</strong> A review protocol is registered before screening. A study with people needs approval from your ethics committee before you collect data.</li>
-<li><strong>Keep a record of every decision,</strong> so someone else can repeat your work.</li>
-</ol>
+<div class="opt" data-name="Cohort, case-control or survey">
+<p><strong><a href="https://equator-network.org/reporting-guidelines/strobe/">STROBE</a></strong></p>
+</div>
+<div class="opt" data-name="Systematic review">
+<p><strong><a href="https://equator-network.org/reporting-guidelines/prisma/">PRISMA 2020</a></strong></p>
+</div>
+<div class="opt" data-name="Review protocol">
+<p><strong><a href="https://equator-network.org/reporting-guidelines/prisma-protocols/">PRISMA-P</a></strong></p>
+</div>
+<div class="opt" data-name="Trial protocol">
+<p><strong><a href="https://equator-network.org/reporting-guidelines/spirit/">SPIRIT 2025</a></strong></p>
+</div>
+<div class="opt" data-name="Test accuracy">
+<p><strong><a href="https://equator-network.org/reporting-guidelines/stard/">STARD 2015</a></strong></p>
+</div>
+<div class="opt" data-name="Case report">
+<p><strong><a href="https://equator-network.org/reporting-guidelines/care/">CARE</a></strong></p>
+</div>
+<div class="opt" data-name="Qualitative study">
+<p><strong><a href="https://equator-network.org/reporting-guidelines/srqr/">SRQR</a></strong> for any qualitative study, or <strong><a href="https://equator-network.org/reporting-guidelines/coreq/">COREQ</a></strong> for interviews and focus groups.</p>
+</div>
+<div class="opt" data-name="Quality improvement">
+<p><strong><a href="https://equator-network.org/reporting-guidelines/squire/">SQUIRE 2.0</a></strong></p>
+</div>
+<div class="opt" data-name="Prediction model">
+<p><strong><a href="https://equator-network.org/reporting-guidelines/tripod/">TRIPOD+AI</a></strong></p>
+</div>
+<div class="opt" data-name="Economic study">
+<p><strong><a href="https://equator-network.org/reporting-guidelines/cheers/">CHEERS 2022</a></strong></p>
 </div>
 </div>
+<div class="rs-tools">
+<p><a href="https://epinava.org/jeaph/index.html"><strong>Our journal, JEAPH</strong> Send us your paper</a></p>
+<p><a href="./opportunities.html"><strong>Funding and calls</strong> Grants, workshops and calls for papers</a></p>
+<p><a href="./health_data_analysis_service.html"><strong>Help with your study</strong> Design, analysis and writing</a></p>
 </div>
-<p><strong>Also useful:</strong> <a href="./opportunities.html">funding and calls</a>, <a href="https://epinava.org/jeaph/index.html">our journal, JEAPH</a>, and <a href="./health_data_analysis_service.html">help with your study</a>.</p>
+<p>Looking for calculators, the Viruvi app or R? They are in <a href="./resources.html">Resources</a>.</p>
+<script src="learn.js"></script>
 
 
 </section>

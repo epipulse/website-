@@ -1055,69 +1055,6 @@
     "text": "Organizational Stage\n\nLegal and operational milestones will be published after incorporation and commencement are formally completed.\nCountry Focus: India\n\nFor legal framework and status, visit Transparency."
   },
   {
-    "objectID": "ai_with_r.html",
-    "href": "ai_with_r.html",
-    "title": "AI-assisted Data Cleaning Workflow",
-    "section": "",
-    "text": "This site documents a reproducible, AI-assisted workflow for public health data analysis with R.\n\n\n\nAI-assisted code generation\nData cleaning and validation, variable labeling and reference categories\nExporting data for R, SPSS, and Stata\n\n\n⚠️ This is a template document.\n\n\n\n\n\n\n\nR is the core statistical computing environment used for data cleaning and analysis.\nVisit the Comprehensive R Archive Network (CRAN): https://cran.r-project.org\nDownload and install R for your operating system:\n\nWindows\nmacOS\nLinux\n\nAccept default installation settings.\nAfter installation, verify R by opening it and running:\n\nversion\n\n\n\n\nRStudio is an integrated development environment (IDE) that makes working with R scripts, projects, and Quarto documents easier.\nDownload RStudio Desktop (Free version): https://posit.co/download/rstudio-desktop/\nInstall RStudio after R is installed.\nOpen RStudio and confirm it detects your R installation.\n\n\n\nRun the following once inside RStudio:\n\ninstall.packages(c(\n  \"dplyr\",\n  \"janitor\",\n  \"skimr\",\n  \"jsonlite\",\n  \"ellmer\",\n  \"haven\",\n  \"labelled\",\n  \"rio\",\n  \"ollamar\"\n))\n\n\n\n\nFor environments where cloud-based AI tools are restricted (for example hospitals and government institutions), a local large language model (LLM) can be used. This workflow supports Ollama, which runs entirely offline.\n\n\n\nDownload Ollama from: https://ollama.com\nInstall Ollama for your operating system (Windows/macOS/Linux).\nAfter installation, verify Ollama is running by opening a terminal and typing:\nollama --version\n\n\n\nGemma is a lightweight, open-source model suitable for structured code generation tasks.\nIn your system terminal, run:\n\nollama run codegemma\n\n(You may also use larger variants if system resources permit.)\n\n\n\nOnce Ollama is running in the background, test the connection from R:\n\nlibrary(ellmer)\n\nmodel &lt;- chat_ollama(\n  model = \"codegemma\"\n)\n\nchat(model, \"Respond with: Ollama is working\")\n\nIf successful, the model will return a short confirmation message.\n\n\n\n\n\n© Epinava\nThis work is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence.\nYou are free to share and adapt this material with appropriate attribution.\n\n\n\nCC BY 4.0"
-  },
-  {
-    "objectID": "ai_with_r.html#welcome",
-    "href": "ai_with_r.html#welcome",
-    "title": "AI-assisted Data Cleaning Workflow",
-    "section": "",
-    "text": "This site documents a reproducible, AI-assisted workflow for public health data analysis with R.\n\n\n\nAI-assisted code generation\nData cleaning and validation, variable labeling and reference categories\nExporting data for R, SPSS, and Stata\n\n\n⚠️ This is a template document."
-  },
-  {
-    "objectID": "ai_with_r.html#setting-up",
-    "href": "ai_with_r.html#setting-up",
-    "title": "AI-assisted Data Cleaning Workflow",
-    "section": "",
-    "text": "R is the core statistical computing environment used for data cleaning and analysis.\nVisit the Comprehensive R Archive Network (CRAN): https://cran.r-project.org\nDownload and install R for your operating system:\n\nWindows\nmacOS\nLinux\n\nAccept default installation settings.\nAfter installation, verify R by opening it and running:\n\nversion\n\n\n\n\nRStudio is an integrated development environment (IDE) that makes working with R scripts, projects, and Quarto documents easier.\nDownload RStudio Desktop (Free version): https://posit.co/download/rstudio-desktop/\nInstall RStudio after R is installed.\nOpen RStudio and confirm it detects your R installation.\n\n\n\nRun the following once inside RStudio:\n\ninstall.packages(c(\n  \"dplyr\",\n  \"janitor\",\n  \"skimr\",\n  \"jsonlite\",\n  \"ellmer\",\n  \"haven\",\n  \"labelled\",\n  \"rio\",\n  \"ollamar\"\n))\n\n\n\n\nFor environments where cloud-based AI tools are restricted (for example hospitals and government institutions), a local large language model (LLM) can be used. This workflow supports Ollama, which runs entirely offline.\n\n\n\nDownload Ollama from: https://ollama.com\nInstall Ollama for your operating system (Windows/macOS/Linux).\nAfter installation, verify Ollama is running by opening a terminal and typing:\nollama --version\n\n\n\nGemma is a lightweight, open-source model suitable for structured code generation tasks.\nIn your system terminal, run:\n\nollama run codegemma\n\n(You may also use larger variants if system resources permit.)\n\n\n\nOnce Ollama is running in the background, test the connection from R:\n\nlibrary(ellmer)\n\nmodel &lt;- chat_ollama(\n  model = \"codegemma\"\n)\n\nchat(model, \"Respond with: Ollama is working\")\n\nIf successful, the model will return a short confirmation message."
-  },
-  {
-    "objectID": "ai_with_r.html#licence",
-    "href": "ai_with_r.html#licence",
-    "title": "AI-assisted Data Cleaning Workflow",
-    "section": "",
-    "text": "© Epinava\nThis work is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence.\nYou are free to share and adapt this material with appropriate attribution.\n\n\n\nCC BY 4.0"
-  },
-  {
-    "objectID": "ai_with_r.html#ai-data-cleaning",
-    "href": "ai_with_r.html#ai-data-cleaning",
-    "title": "AI-assisted Data Cleaning Workflow",
-    "section": "2.1 AI Data Cleaning",
-    "text": "2.1 AI Data Cleaning\n\n2.1.1 Statement to add in methodology\n“AI-assisted code generation was used for data cleaning, with all scripts reviewed and executed by the investigators.”\nAlways de-identify data before sending anything to AI.\n\n\n2.1.2 Load and summary for AI\n\nlibrary(dplyr)\nlibrary(janitor)\nlibrary(skimr)\nlibrary(jsonlite)\n\ndf &lt;- read.csv(\"data.csv\", stringsAsFactors = FALSE)\ndf &lt;- clean_names(df)\n\ndata_summary &lt;- list(\n  structure = str(df),\n  missing_pct = round(colMeans(is.na(df)) * 100, 2),\n  unique_character_values = df |&gt;\n    select(where(is.character)) |&gt;\n    summarise(across(everything(), ~ paste(unique(.), collapse = \", \"))),\n  numeric_ranges = df |&gt;\n    select(where(is.numeric)) |&gt;\n    summarise(across(everything(), ~ paste(range(., na.rm = TRUE), collapse = \" - \")))\n)\n\nsummary_text &lt;- toJSON(data_summary, pretty = TRUE)"
-  },
-  {
-    "objectID": "ai_with_r.html#setup-model-and-api-key",
-    "href": "ai_with_r.html#setup-model-and-api-key",
-    "title": "AI-assisted Data Cleaning Workflow",
-    "section": "2.2 Setup model and API key",
-    "text": "2.2 Setup model and API key\n\n2.2.1 OpenAI\n\nSys.setenv(OPENAI_API_KEY = \"paste_api_key\")\n\nlibrary(ellmer)\n\nai_generate_cleaning_code &lt;- function(summary_text, model) {\n  prompt &lt;- paste0(\n    \"You are a public health data analyst.\\n\\n\",\n    \"INSTRUCTIONS:\\n\",\n    \"- Generate ONLY executable R code\\n\",\n    \"- No explanations outside code\\n\",\n    \"- Do NOT load libraries\\n\",\n    \"- Do NOT delete rows\\n\",\n    \"- Do NOT impute values\\n\",\n    \"- Do NOT change outcome definitions\\n\",\n    \"- Include comments in the R code\\n\\n\",\n    \"TASKS:\\n\",\n    \"- Trim whitespace in character variables\\n\",\n    \"- Standardize categorical labels\\n\",\n    \"- Convert variables to appropriate types\\n\",\n    \"- Flag impossible numeric values\\n\",\n    \"- Create missingness flags (not imputation)\\n\\n\",\n    \"DATA SUMMARY:\\n\",\n    summary_text\n  )\n\n  response &lt;- model$chat(prompt)\n  response$content\n}\n\nprompt &lt;- paste(\"Use the specified cleaning instructions and return R code only.\")\n\nresponse &lt;- chat_openai(\n  model = \"gpt-4.1-mini\",\n  params = list(temperature = 0.1)\n)$chat(prompt)\n\ncleaning_code &lt;- response$content\ncat(cleaning_code)\n\n\n\n2.2.2 Local LLM (offline, hospital-safe)\nNo API key required for local LLM.\n\nlibrary(ollamar)\nlibrary(jsonlite)\n\nai_generate_cleaning_code &lt;- function(summary_text,\n                                      model_name = \"codegemma\") {\n\n  messages &lt;- list(\n    list(\n      role = \"user\",\n      content = paste0(\n        \"INSTRUCTIONS:\\n\",\n        \"- Generate ONLY executable R code\\n\",\n        \"- No explanations outside code\\n\",\n        \"- Do NOT load libraries\\n\",\n        \"- Do NOT delete rows\\n\",\n        \"- Do NOT impute values\\n\",\n        \"- Do NOT change outcome definitions\\n\",\n        \"- Include comments in the R code\\n\",\n        \"TASKS:\\n\",\n        \"- Trim whitespace in character variables\\n\",\n        \"- Standardize categorical labels\\n\",\n        \"- Convert variables to appropriate types\\n\",\n        \"- Flag impossible numeric values\\n\",\n        \"- Create missingness flags (not imputation)\\n\",\n        \"DATA SUMMARY:\\n\",\n        summary_text\n      )\n    )\n  )\n\n  resp &lt;- ollamar::chat(\n    model = model_name,\n    messages = messages\n  )\n\n  json &lt;- jsonlite::fromJSON(rawToChar(resp$body))\n  code &lt;- json$message$content\n\n  if (is.null(code) || code == \"\") {\n    stop(\"Model returned empty content\")\n  }\n\n  code &lt;- gsub(\"^```[rR]?\\\\s*|```$\", \"\", code)\n  code\n}\n\ncleaning_code &lt;- ai_generate_cleaning_code(summary_text)\ncat(cleaning_code)\n\n\n\n2.2.3 Execute after review\n\neval(parse(text = cleaning_code))"
-  },
-  {
-    "objectID": "ai_with_r.html#ai-data-typing-labels-reference-categories",
-    "href": "ai_with_r.html#ai-data-typing-labels-reference-categories",
-    "title": "AI-assisted Data Cleaning Workflow",
-    "section": "2.3 AI Data Typing + Labels + Reference Categories",
-    "text": "2.3 AI Data Typing + Labels + Reference Categories\nMention this in methods (recommended):\n“AI-assisted code generation was used to standardize variable types, labels, and reference categories. All code was reviewed and executed by the investigators.”\n\n2.3.1 Load function\n\nlibrary(ollamar)\nlibrary(jsonlite)\n\nai_generate_typing_and_labels_code &lt;- function(summary_text,\n                                               model_name = \"codegemma\") {\n\n  prompt &lt;- paste0(\n\"You are a senior public health biostatistician and R instructor.\n\nTASK:\nGenerate ONLY executable R code (no explanations outside code).\n\nAUDIENCE:\nPublic health beginners (MBBS / MPH / MD Community Medicine).\n\nREQUIREMENTS:\n1. Ensure correct data types:\n   - numeric -&gt; as.numeric\n   - categorical -&gt; factor\n2. Add VARIABLE LABELS (column descriptions)\n3. Add VALUE LABELS for categorical variables\n4. Explicitly set REFERENCE CATEGORIES using relevel()\n5. Comment clearly why each reference category is chosen\n6. Do NOT delete rows\n7. Do NOT impute missing values\n8. Do NOT load libraries\n9. Assume dataframe name is `df`\n\nREFERENCE CATEGORY RULES:\n- Sex -&gt; reference = \\\"Male\\\"\n- Binary exposure -&gt; reference = \\\"No\\\" / \\\"Unexposed\\\"\n- Education -&gt; lowest level\n- Socioeconomic status -&gt; lowest class\n- Outcome variables -&gt; DO NOT relevel\n\nOUTPUT:\nReturn ONLY R code with clear comments.\n\nDATA SUMMARY:\n\", summary_text\n  )\n\n  messages &lt;- list(\n    list(role = \"user\", content = prompt)\n  )\n\n  resp &lt;- ollamar::chat(\n    model = model_name,\n    messages = messages\n  )\n\n  json &lt;- jsonlite::fromJSON(rawToChar(resp$body))\n  code &lt;- json$message$content\n\n  if (is.null(code) || code == \"\") {\n    stop(\"Model returned empty content\")\n  }\n\n  code &lt;- gsub(\"^```[rR]?\\\\s*|```$\", \"\", code)\n  code\n}\n\n\n\n2.3.2 Generate the code\n\ntyping_label_code &lt;- ai_generate_typing_and_labels_code(summary_text)\ncat(typing_label_code)\n\n\n\n2.3.3 Execute code after review\n\neval(parse(text = typing_label_code))"
-  },
-  {
-    "objectID": "ai_with_r.html#data-inspection",
-    "href": "ai_with_r.html#data-inspection",
-    "title": "AI-assisted Data Cleaning Workflow",
-    "section": "3.1 Data inspection",
-    "text": "3.1 Data inspection\n\n3.1.1 Load libraries\n\nlibrary(dplyr)\nlibrary(janitor)\nlibrary(skimr)\n\n\n\n3.1.2 Load data\n\ndf &lt;- read.csv(\"data.csv\", stringsAsFactors = FALSE)\n\n\n\n3.1.3 Inspect\n\ndim(df); names(df); str(df); summary(df)\n\n\n\n3.1.4 Clean names\n\ndf &lt;- clean_names(df)\n\n\n\n3.1.5 Explore\n\nskim(df)\n\n\n\n3.1.6 Unique values\n\ndf |&gt; select(where(is.character)) |&gt; lapply(unique)\n\n\n\n3.1.7 Missingness\n\ncolMeans(is.na(df)) * 100\n\n\n\n3.1.8 Validate\n\ntable(df$sex)\nrange(df$age, na.rm = TRUE)"
-  },
-  {
-    "objectID": "ai_with_r.html#data-typing-labels-reference-categories-sample",
-    "href": "ai_with_r.html#data-typing-labels-reference-categories-sample",
-    "title": "AI-assisted Data Cleaning Workflow",
-    "section": "3.2 Data typing + labels + reference categories (sample)",
-    "text": "3.2 Data typing + labels + reference categories (sample)\n\n# Ensure age is numeric\ndf &lt;- df |&gt;\n  mutate(age = as.numeric(age))\n\n# Convert sex to factor and set reference category\n# Reference = Male (standard epidemiologic practice)\ndf &lt;- df |&gt;\n  mutate(\n    sex = factor(sex, levels = c(\"Male\", \"Female\")),\n    sex = relevel(sex, ref = \"Male\")\n  )\n\n# Convert smoking status to factor\n# Reference = No (unexposed group)\ndf &lt;- df |&gt;\n  mutate(\n    smoking = factor(smoking, levels = c(\"No\", \"Yes\")),\n    smoking = relevel(smoking, ref = \"No\")\n  )\n\n# Education level (reference = lowest education)\ndf &lt;- df |&gt;\n  mutate(\n    education = factor(\n      education,\n      levels = c(\"No formal education\", \"Primary\", \"Secondary\", \"Higher\")\n    ),\n    education = relevel(education, ref = \"No formal education\")\n  )\n\n# Add variable labels (for tables and reports)\nattr(df$age, \"label\") &lt;- \"Age in completed years\"\nattr(df$sex, \"label\") &lt;- \"Sex of the participant\"\nattr(df$smoking, \"label\") &lt;- \"Current smoking status\"\nattr(df$education, \"label\") &lt;- \"Highest educational attainment\""
-  },
-  {
     "objectID": "book_appointment.html",
     "href": "book_appointment.html",
     "title": "Appointments & Consultations",
@@ -1838,7 +1775,7 @@
     "href": "resources.html",
     "title": "Resources",
     "section": "",
-    "text": "Resources\n\nGrowth calculator One child or a whole class, IAP and WHO\nSocioeconomic status calculator Prasad, Kuppuswamy and four other scales\nCase taking Six proformas, with viva answers\nCareGrid app House-by-house surveillance for field teams\nResearch hub Viruvi, the review tutorial and data cleaning in R\n\nOfficial sources: Health Ministry (MoHFW), ICMR, WHO, CDC. Check the year on a guideline before you quote it.\nMissing something? Write to contact@epinava.org.\n\n\n\n\n Back to top"
+    "text": "Resources\nLearn\n\nResearch basics From a question to a paper in ten short stops to tap and try\nCase taking Six proformas, with viva answers\n\nCalculate\n\nGrowth calculator One child or a whole class, IAP and WHO\nSocioeconomic status calculator Prasad, Kuppuswamy and four other scales\n\n\nApps\n\nViruvi Do a systematic review with your team\nCareGrid House-by-house surveillance for field teams\n\nData and maps\n\nR and maps Which free tool, where to start, and using AI safely\n\nLearning to do a review, or looking for a team? Go to the Research hub. Missing something? Write to contact@epinava.org.\n\n\n\n\n Back to top"
   },
   {
     "objectID": "resources.html#health-data-analysis-tools",
@@ -2156,7 +2093,7 @@
     "href": "research_hub.html",
     "title": "Research hub",
     "section": "",
-    "text": "Research hub\n\nViruvi review app Screen and analyse a review with your team\nReview tutorial A systematic review in twelve steps, with R code\nData cleaning in R Clean and label a survey file, with or without AI\nResearch consortium Find people or start a project. Sign-ups are not open yet\nSRMA consortium For early career researchers. Steps and templates are ready, sign-ups are not open yet\nCommunity board Ask about methods, code or study design\n\nBy topic: Systematic reviews, Data analysis with R.\n\n\n\n\n\n\nNoteBefore you start a study\n\n\n\n\n\n\nWrite the question first. One clear question decides the design, the data and the analysis.\nPractise with made-up data. The tutorial and Viruvi both come with examples.\nRegister or get approval before you begin. A review protocol is registered before screening. A study with people needs approval from your ethics committee before you collect data.\nKeep a record of every decision, so someone else can repeat your work.\n\n\n\n\nAlso useful: funding and calls, our journal, JEAPH, and help with your study.\n\n\n\n\n Back to top"
+    "text": "Research hub\nFrom a question to a published paper, one step at a time.\n1234LearnTeamPlanPublish\nLearn\n\nSystematic review training Twelve short steps with pictures and practice\n\nFind a team\n\nSRMA consortium Systematic reviews, for early career researchers\nResearch consortium Surveys, trials, cohorts, digital health and more\n\nSign-ups are not open yet. You can already read how it works.\nPlan with a template\nWord files to fill in with your team.\n\nProject proposal\nPROSPERO worksheet\nData collection form\nTeam agreement\nCall for people\nCollaborator form\nDigital platform brief\nAI data and model plan\n\nWrite and publish\nWhich checklist does my paper need? Journals ask for one. Pick your study.\n\n\nCONSORT 2025\n\n\nSTROBE\n\n\nPRISMA 2020\n\n\nPRISMA-P\n\n\nSPIRIT 2025\n\n\nSTARD 2015\n\n\nCARE\n\n\nSRQR for any qualitative study, or COREQ for interviews and focus groups.\n\n\nSQUIRE 2.0\n\n\nTRIPOD+AI\n\n\nCHEERS 2022\n\n\n\nOur journal, JEAPH Send us your paper\nFunding and calls Grants, workshops and calls for papers\nHelp with your study Design, analysis and writing\n\nLooking for calculators, the Viruvi app or R? They are in Resources.\n\n\n\n\n\n Back to top"
   },
   {
     "objectID": "research_hub.html#where-to-start",
@@ -2252,9 +2189,9 @@
   {
     "objectID": "srma_tutorial.html#meta-analysis",
     "href": "srma_tutorial.html#meta-analysis",
-    "title": "Systematic Review and Meta-Analysis (SRMA) Tutorial",
-    "section": "",
-    "text": "Pool results only when the studies are similar enough in their participants, interventions and outcomes. Keep randomised trials and observational studies in separate analyses.\nR Code Example:\nlibrary(metafor)\n\n# Calculate effect sizes (mean difference)\nes_data &lt;- escalc(measure = \"MD\", \n                  m1i = extracted_data$intervention_mean, \n                  sd1i = extracted_data$intervention_sd, \n                  n1i = extracted_data$sample_size / 2,  # Assuming equal groups\n                  m2i = extracted_data$control_mean, \n                  sd2i = extracted_data$control_sd, \n                  n2i = extracted_data$sample_size / 2)\n\n# Fit random-effects model\nmeta_model &lt;- rma(yi = es_data$yi, vi = es_data$vi, method = \"REML\")\n\n# Print results\nsummary(meta_model)\n\n# Create forest plot\nforest(meta_model, \n       xlab = \"Mean Difference in HbA1c\", \n       main = \"Meta-Analysis of Metformin vs Control\")"
+    "title": "Systematic review training",
+    "section": "9. Combine the results",
+    "text": "9. Combine the results\nA meta-analysis is a weighted average. Studies that tell us more, usually the larger ones, count for more.\n\n\nHow to read it: a square is one study, and a bigger square has more weight. The line through it is its 95% interval. The diamond is the average.\nCombine only studies that are alike enough in people, treatment and result. A good review may have no meta-analysis.\nChoose fixed or random by thinking, not by a test: could every study have the same true effect? In health, that is rare.\n\n\nIn Viruvi\n\nIn Analysis, choose the measure and the model. The forest plot draws itself.\nTap R script to check this and run it in R before you publish.\n\n\n\n\nThe sample review’s forest plot\n\n\n\n\n\n\n\n\n\nNoteThe same analysis in R\n\n\n\n\n\nThis gives the numbers in the forest plot above. Install the package once with install.packages(\"metafor\").\nlibrary(metafor)\n\ntrials &lt;- data.frame(\n  study     = c(\"Study A\", \"Study B\", \"Study C\", \"Study D\", \"Study E\"),\n  visits_ok = c(120, 45, 210, 33, 150),   # controlled, home visits\n  visits_n  = c(200, 90, 400, 60, 310),\n  usual_ok  = c(92, 38, 188, 20, 149),    # controlled, usual care\n  usual_n   = c(198, 92, 402, 58, 305)\n)\n\nes &lt;- escalc(measure = \"RR\", ai = visits_ok, n1i = visits_n,\n             ci = usual_ok, n2i = usual_n, data = trials, slab = study)\n\nresult &lt;- rma(yi, vi, data = es, method = \"REML\", test = \"knha\")\npredict(result, transf = exp)          # average risk ratio and its interval\nforest(result, atransf = exp)          # forest plot\nfunnel(result)                         # funnel plot, for step 10\nTo go further, read Doing Meta-Analysis in R, a free book.\n\n\n\nStandard: Cochrane Handbook, chapter 10, sections 10.2 to 10.4 and 10.10. Random effects here use REML with a Hartung-Knapp interval."
   },
   {
     "objectID": "srma_tutorial.html#assess-heterogeneity-and-subgroup-analyses",
@@ -2479,5 +2416,96 @@
     "title": "Research basics",
     "section": "Go further",
     "text": "Go further\n\nSystematic review training Step by step, with practice data\nData analysis with R Tools and where to start\nResearch consortium Join or start a study\n\n\n\n\n\n\n\nNoteAll references\n\n\n\n\n\n\nFarrugia P, Petrisor BA, Farrokhyar F, Bhandari M. Research questions, hypotheses and objectives. Can J Surg 2010;53(4):278-281. https://pmc.ncbi.nlm.nih.gov/articles/PMC2912019/\nCenters for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, 3rd ed. Lesson 1 Section 7 and Lesson 3 Section 5. Archived copy. https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section7.html\nVandenbroucke JP, von Elm E, Altman DG, et al. Strengthening the Reporting of Observational Studies in Epidemiology (STROBE): explanation and elaboration. PLoS Med 2007;4(10):e297. https://doi.org/10.1371/journal.pmed.0040297\nUnited Nations Statistics Division. Designing Household Survey Samples: Practical Guidelines. Series F No. 98. New York: United Nations; 2005. https://unstats.un.org/unsd/demographic/sources/surveys/Handbook23June05.pdf\nCharan J, Biswas T. How to calculate sample size for different study designs in medical research? Indian J Psychol Med 2013;35(2):121-126. https://doi.org/10.4103/0253-7176.116232\nIndian Council of Medical Research. National Ethical Guidelines for Biomedical and Health Research Involving Human Participants. New Delhi: ICMR; 2017. https://ethics.ncdirindia.org/asset/pdf/ICMR_National_Ethical_Guidelines.pdf\nIndian Council of Medical Research. Ethical requirements for systematic review and meta-analysis proposals: an addendum. 2024. https://ethics.ncdirindia.org/asset/pdf/Ethical_Requirements_for_Systematic_Review_Metaanalysis_proposals_An_addendum.pdf\nClinical Trials Registry - India. Frequently asked questions. https://ctri.nic.in/Clinicaltrials/faq.php\nMorris JA, Gardner MJ. Calculating confidence intervals for relative risks (odds ratios) and standardised ratios and rates. BMJ 1988;296:1313-1316. https://doi.org/10.1136/bmj.296.6632.1313\nBland JM, Altman DG. The odds ratio. BMJ 2000;320:1468. https://doi.org/10.1136/bmj.320.7247.1468\nCochrane Handbook for Systematic Reviews of Interventions. Chapter 15, section 15.3. https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15\nAmerican Statistical Association. Statement on statistical significance and P-values. 7 March 2016. https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf\nAltman DG, Bland JM. Diagnostic tests 2: predictive values. BMJ 1994;309:102. https://doi.org/10.1136/bmj.309.6947.102\nEQUATOR Network. Reporting guidelines by study type. https://equator-network.org/\nInternational Committee of Medical Journal Editors. Recommendations, section II.A: Defining the role of authors and contributors. https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html\n\nEach was read on 24 December 2026. The drawings are Epinava’s own. Numbers marked as made up are for practice only."
+  },
+  {
+    "objectID": "srma_tutorial.html#question",
+    "href": "srma_tutorial.html#question",
+    "title": "Systematic review training",
+    "section": "1. Ask a clear question",
+    "text": "1. Ask a clear question\nA review answers one question. Four parts make it clear: who, what, compared with what, and which result.\n\n\nLook for an existing review first, in the Cochrane Library and PROSPERO.\nDecide which kinds of study can answer it. For a treatment, that is usually randomised trials.\nChoose studies by people, treatment, comparison and design. Don’t drop a study only because it doesn’t report your result.\n\n\nIn Viruvi\n\nTap New review and write the question.\nIn Setup, list what you include, what you exclude and the reasons for excluding.\n\n\nStandard: Cochrane Handbook, chapter 2 (the question) and chapter 3 (which studies to include)."
+  },
+  {
+    "objectID": "srma_tutorial.html#protocol",
+    "href": "srma_tutorial.html#protocol",
+    "title": "Systematic review training",
+    "section": "2. Write and register the plan",
+    "text": "2. Write and register the plan\nDecide how you will do the review before you see any results, and make the plan public.\n\n\nFollow PRISMA-P, the checklist for a review protocol.\nRegister it in PROSPERO, or in another register such as OSF. PROSPERO doesn’t take scoping reviews.\nIn India: ICMR says that a review that follows standard guidelines and is registered before it starts doesn’t need to go to the ethics committee.\nIf the plan changes later, note the date and the reason.\n\n\nIn Viruvi\n\nFill in each part under Protocol.\nCopy it into PROSPERO or OSF yourself, then save the registration number.\n\n\nStandard: Cochrane Handbook, chapter 1. PRISMA-P. What PROSPERO accepts. ICMR on ethics for reviews, 2024."
+  },
+  {
+    "objectID": "srma_tutorial.html#search",
+    "href": "srma_tutorial.html#search",
+    "title": "Systematic review training",
+    "section": "3. Search widely",
+    "text": "3. Search widely\nAuthors use different words for the same thing. Join words for one idea with OR, and join the ideas with AND.\n\n\nSearch more than one database: at least MEDLINE (free in PubMed), CENTRAL and, if you have access, Embase. Look in trial registers too.\nAdd each database’s subject headings, such as MeSH in PubMed.\nDon’t limit by language. Limit by date only if your question needs it.\nSave the exact search and the date for every database. Ask a librarian to check it.\n\n\nIn Viruvi\n\nIn Search, tap Add an idea and list its words. Viruvi joins them for you.\nCopy the version for each database: PubMed, Ovid MEDLINE, Embase, CENTRAL, Scopus or Web of Science.\nIn Import, add one file for each database, with the date and the search text.\n\n\nStandard: Cochrane Handbook, chapter 4 (sections 4.3 and 4.4). PRISMA-S, for reporting a search."
+  },
+  {
+    "objectID": "srma_tutorial.html#duplicates",
+    "href": "srma_tutorial.html#duplicates",
+    "title": "Systematic review training",
+    "section": "4. Remove duplicates",
+    "text": "4. Remove duplicates\nDatabases overlap, so the same paper turns up more than once. One study can also have several papers.\n\n\nSame paper twice: keep one record and count the other as a duplicate.\nSeveral papers from one study: keep them all, link them, and count the study once.\n\n\nIn Viruvi\n\nIn Duplicates, tap Merge all for the certain matches.\nCompare the others side by side. You can undo a merge.\n\n\n\n\nTwo records side by side, in Viruvi’s sample review\n\n\n\nStandard: Cochrane Handbook, chapter 4, section 4.6."
+  },
+  {
+    "objectID": "srma_tutorial.html#screen",
+    "href": "srma_tutorial.html#screen",
+    "title": "Systematic review training",
+    "section": "5. Screen titles and abstracts",
+    "text": "5. Screen titles and abstracts\nDrop what is clearly off the question. Keep everything you are unsure about.\n\n\nTwo people read each abstract without seeing each other’s votes. Cochrane advises this here and requires it for full texts.\nTry the first 20 or so together, then make the criteria clearer.\n\n\nIn Viruvi\n\nAdd your team in Authors, and share the articles in Assign.\nIn Screen, swipe right to include or left to exclude. On a computer, press I, E or M.\nVotes stay hidden until everyone has voted.\n\n\n\n\nA made-up abstract to screen\n\n\n\nStandard: Cochrane Handbook, chapter 4, section 4.6."
+  },
+  {
+    "objectID": "srma_tutorial.html#full-text",
+    "href": "srma_tutorial.html#full-text",
+    "title": "Systematic review training",
+    "section": "6. Read full texts and agree",
+    "text": "6. Read full texts and agree\nRead what is left in full. Two people decide on their own, then settle the differences.\n\n\nGive one reason for each full text you exclude. The final report needs it.\nDisagree? Talk first, then ask a third person.\nKappa is agreement beyond chance. It shows whether your criteria are clear. It doesn’t replace settling each article.\n\n\nIn Viruvi\n\nConflicts lists the articles where you disagree.\nAgreement shows kappa. It marks a value under 0.5, the level that Viruvi takes from ICMR’s guide for beginners.\n\n\n\n\nThree articles to settle in the sample review\n\n\n\nStandard: Cochrane Handbook, chapter 4, section 4.6. ICMR beginner’s guide to systematic reviews, 2022."
+  },
+  {
+    "objectID": "srma_tutorial.html#extract",
+    "href": "srma_tutorial.html#extract",
+    "title": "Systematic review training",
+    "section": "7. Collect the data",
+    "text": "7. Collect the data\nCopy the numbers you planned to collect from each study into one form.\n\n\nTest the form on two or three studies before you use it on all of them.\nTwo people copy the results separately, then compare.\nSomething missing? Write to the authors. Don’t guess a number.\n\n\nIn Viruvi\n\nAdd your outcomes in Analysis.\nIn Extract, two people fill in the form for each study and then settle the differences.\n\n\nStandard: Cochrane Handbook, chapter 5, sections 5.4 and 5.5."
+  },
+  {
+    "objectID": "srma_tutorial.html#bias",
+    "href": "srma_tutorial.html#bias",
+    "title": "Systematic review training",
+    "section": "8. Judge the risk of bias",
+    "text": "8. Judge the risk of bias\nAsk of each result: could the way the study was done have pushed it one way?\n\n\n\nJudge each result, not the whole paper. One trial can be sound for deaths and weak for pain.\nDon’t add up points. A total score hides which problem matters.\nTwo people judge, and write down why.\n\n\nIn Viruvi\n\nIn Extract, choose RoB 2, ROBINS-I, Newcastle-Ottawa or QUADAS-2.\nCertainty shows the summary for all studies.\n\n\nStandard: Cochrane Handbook, chapter 8 (RoB 2) and chapter 25 (ROBINS-I). Get the full tools at riskofbias.info. The questions above are our short version for practice."
+  },
+  {
+    "objectID": "srma_tutorial.html#differences",
+    "href": "srma_tutorial.html#differences",
+    "title": "Systematic review training",
+    "section": "10. Look for differences and gaps",
+    "text": "10. Look for differences and gaps\nAn average can hide two things: studies that disagree, and studies that were never published.\n\n\n\nI² is the share of the difference between studies that chance doesn’t explain. As a rough guide, up to 40% may not matter, and 75% or more is a lot.\nPlan your subgroups in the protocol. Looking for them afterwards finds patterns that are only chance.\nTest a funnel plot only with 10 studies or more. An uneven funnel doesn’t prove that studies are missing.\n\n\nIn Viruvi\n\nAnalysis shows I² and the range where a new study would probably fall.\nTap Funnel plot. Viruvi warns you when there are fewer than 10 studies.\nTap Leave one study out to see whether one study drives the result.\n\n\nStandard: Cochrane Handbook, chapter 10, section 10.10, and chapter 13, section 13.3."
+  },
+  {
+    "objectID": "srma_tutorial.html#certainty",
+    "href": "srma_tutorial.html#certainty",
+    "title": "Systematic review training",
+    "section": "11. Say how sure you are",
+    "text": "11. Say how sure you are\nGRADE rates how much to trust the evidence for each result, from high to very low.\n\n\nRate each outcome by itself, and write a reason for every step down.\nTrials start high. Other studies usually start low. A very large effect can raise them.\nUse the words in your conclusion: “home visits probably improve control” is right for moderate certainty.\n\n\nIn Viruvi\n\nIn Certainty, open an outcome and rate it.\nSave the Summary of findings table for your paper.\n\n\nStandard: Cochrane Handbook, chapter 14, section 14.2. GRADE Book. The practice above lowers one step for each problem. A serious problem can take two."
+  },
+  {
+    "objectID": "srma_tutorial.html#report",
+    "href": "srma_tutorial.html#report",
+    "title": "Systematic review training",
+    "section": "12. Report it",
+    "text": "12. Report it\nShow every number from the first search to the last study, so that a reader can check your work.\n\n\nFill in the PRISMA 2020 checklist of 27 items as you write, not at the end.\nShare your search, your data and your code with the paper.\nKeep the paper up to date with the plan: say what you changed, and why.\n\n\nIn Viruvi\n\nPRISMA counts your decisions and draws the diagram.\nReport holds the checklist and the full report to save.\n\n\n\n\nThe flow diagram fills itself in as you screen\n\n\n\nStandard: PRISMA 2020 statement and its flow diagram, both CC BY 4.0. Our diagram uses its boxes.\n\nReady for your own review?\n\nOpen Viruvi Practise the whole review with made-up articles\nSRMA consortium Find a team for a review. Sign-ups are not open yet"
+  },
+  {
+    "objectID": "r_guide.html#new-to-r-four-steps",
+    "href": "r_guide.html#new-to-r-four-steps",
+    "title": "R and maps",
+    "section": "New to R? Four steps",
+    "text": "New to R? Four steps\n\n\nLearn the basics. Install R and RStudio, then follow R basics.\nClean a practice file. Use the handbook’s example data, not your patients’.\nMake one table with gtsummary.\nPut it in a report with Quarto. Now do the same with your own data."
+  },
+  {
+    "objectID": "r_guide.html#use-ai-for-code-safely",
+    "href": "r_guide.html#use-ai-for-code-safely",
+    "title": "R and maps",
+    "section": "Use AI for code, safely",
+    "text": "Use AI for code, safely\n\n\nKeep patients out of it. Describe your columns, or make up five rows. Never paste real rows, names or numbers.\nAsk for one small step, with a reason for each line and a check that it worked.\nTest it on something you know: made-up data, a count by hand, or a published example. Compare two versions of a table with comparedf.\nSay so in the paper. You answer for the code, and the AI can’t be an author.\n\n\n\n\n\n\n\n\nNoteA question you can copy\n\n\n\n\n\nI use R with dplyr. My data frame \"bp\" has these columns:\nage (years, number), sex (\"M\"/\"F\"), sbp (mmHg, number), visit (date).\nHere are five made-up rows: ...\n\nWrite code that adds a column \"controlled\", TRUE when sbp is under 140.\nKeep missing values as missing. Don't delete rows.\nExplain each line, then add a check that counts rows before and after.\n\n\n\n\n\n\n\n\n\nNoteWhere to run the AI\n\n\n\n\n\n\nIn a chat window: fine for made-up rows. Whatever you paste goes to that company.\nInside RStudio or Positron: Posit Assistant can see your loaded data and plots. GitHub Copilot may send whole files to GitHub. Don’t use either with patient data open unless your institution agrees.\nOn your own computer: Ollama runs a model there, and ellmer lets R talk to it. With a local model, nothing leaves your computer. Ollama also sells cloud models, so check which one you picked.\n\n\n\n\n\n\n\n\n\n\nNoteThe rules behind this\n\n\n\n\n\n\nICMR, AI in health research, 2023: make patient data anonymous before you share it, and keep people in charge of decisions.\nICMJE, January 2026: say in the cover letter and the paper how you used AI. An AI tool can’t be an author.\nWHO, large AI models in health, 2025: the wider guidance on ethics.\n\n\n\n\n\n\n\n\n\n\nNoteThe shelf: all the books, and who they suit\n\n\n\n\n\nR for health\n\nThe Epidemiologist R Handbook: field and public health work, by task. In eight languages.\nR for Health Data Science: clinicians who want tables, regression and survival.\nR for Data Science: the standard book on the tidyverse.\n\nMeta-analysis\n\nDoing Meta-Analysis in R: from the first forest plot to network meta-analysis.\n\nMaps and place\n\nGeocomputation with R: maps and spatial data from the start.\nSpatial Statistics for Data Science: clusters and disease mapping.\nGeospatial Health Data: advanced disease models, once you know the other two.\nQGIS training manual: maps without code.\n\nAll are free to read online, and each book’s own page says how you may reuse it. We opened every one on 24 December 2026."
   }
 ]

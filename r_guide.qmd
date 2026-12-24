@@ -1,0 +1,122 @@
+---
+title: "R and maps"
+description: "Which free tool to use for health data in R and for maps, where to start, and how to use AI for code without sharing patient data."
+toc: false
+---
+
+```{=html}
+<link rel="stylesheet" href="learn.css">
+```
+
+# R and maps: which tool, and where to start
+
+Every tool and book here is free. Pick your job, and start with one page.
+
+::: {.pick}
+::: {.opt data-name="Clean data"}
+**Use dplyr and janitor.** Rename, filter, recode and find odd values, with every change written down.
+
+**Start here:** [Cleaning data](https://epirhandbook.com/en/new_pages/cleaning.html), in the Epidemiologist R Handbook.
+:::
+
+::: {.opt data-name="Tables and models"}
+**Use gtsummary.** It makes the first table of a paper and a table of regression results, ready for Word.
+
+**Start here:** [Your first table](https://www.danieldsjoberg.com/gtsummary/articles/tbl_summary.html). For regression and survival, read [R for Health Data Science](https://argoshare.is.ed.ac.uk/healthyr_book/).
+:::
+
+::: {.opt data-name="Meta-analysis"}
+**Use metafor,** or [Viruvi](viruvi.qmd) if you don't want to write code.
+
+**Start here:** [step 9 of our review training](srma_tutorial.qmd#meta-analysis), then the book [Doing Meta-Analysis in R](https://doing-meta.guide/).
+:::
+
+::: {.opt data-name="Make a map"}
+**Use QGIS** to draw maps by hand, or **sf and tmap** to make them in R, so that you can repeat them.
+
+**Start here:** [the QGIS training manual](https://docs.qgis.org/3.44/en/docs/training_manual/basic_map/index.html), or [making maps](https://r.geocompx.org/adv-map) in Geocomputation with R.
+:::
+
+::: {.opt data-name="Clusters and rates"}
+**Use GeoDa** to look for clusters without code, or **spdep** in R.
+
+**Start here:** [rate maps in GeoDa](https://lanselin.github.io/introbook_vol1/CHratemaps.html), or [clusters in R](https://www.paulamoraga.com/book-spatial/spatial-autocorrelation.html) in Paula Moraga's book. Read about [common mistakes with maps](https://mgimond.github.io/Spatial/06_pitfalls_to_avoid.html) first.
+:::
+
+::: {.opt data-name="Write the report"}
+**Use Quarto.** Text and code sit in one file, so the Word or PDF report updates when the data change.
+
+**Start here:** [Quarto in RStudio](https://quarto.org/docs/get-started/hello/rstudio.html).
+:::
+:::
+
+## New to R? Four steps
+
+::: {.steps4}
+1. **Learn the basics.** Install R and RStudio, then follow [R basics](https://epirhandbook.com/en/new_pages/basics.html).
+2. **Clean a practice file.** Use the handbook's example data, not your patients'.
+3. **Make one table** with gtsummary.
+4. **Put it in a report** with Quarto. Now do the same with your own data.
+:::
+
+## Use AI for code, safely
+
+::: {.steps4}
+1. **Keep patients out of it.** Describe your columns, or make up five rows. Never paste real rows, names or numbers.
+2. **Ask for one small step,** with a reason for each line and a check that it worked.
+3. **Test it on something you know:** made-up data, a count by hand, or a [published example](https://www.metafor-project.org/doku.php/analyses). Compare two versions of a table with [comparedf](https://mayoverse.github.io/arsenal/articles/comparedf.html).
+4. **Say so in the paper.** You answer for the code, and the AI can't be an author.
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## A question you can copy
+```text
+I use R with dplyr. My data frame "bp" has these columns:
+age (years, number), sex ("M"/"F"), sbp (mmHg, number), visit (date).
+Here are five made-up rows: ...
+
+Write code that adds a column "controlled", TRUE when sbp is under 140.
+Keep missing values as missing. Don't delete rows.
+Explain each line, then add a check that counts rows before and after.
+```
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## Where to run the AI
+- **In a chat window:** fine for made-up rows. Whatever you paste goes to that company.
+- **Inside RStudio or Positron:** [Posit Assistant](https://docs.posit.co/ide/user/ide/guide/tools/posit-ai.html) can see your loaded data and plots. [GitHub Copilot](https://docs.posit.co/ide/user/ide/guide/tools/copilot.html) may send whole files to GitHub. Don't use either with patient data open unless your institution agrees.
+- **On your own computer:** [Ollama](https://ollama.com/) runs a model there, and [ellmer](https://ellmer.tidyverse.org/) lets R talk to it. With a local model, nothing leaves your computer. Ollama also sells cloud models, so check which one you picked.
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## The rules behind this
+- **[ICMR, AI in health research, 2023](https://www.icmr.gov.in/ethical-guidelines-for-application-of-artificial-intelligence-in-biomedical-research-and-healthcare):** make patient data anonymous before you share it, and keep people in charge of decisions.
+- **[ICMJE, January 2026](https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html):** say in the cover letter and the paper how you used AI. An AI tool can't be an author.
+- **[WHO, large AI models in health, 2025](https://www.who.int/publications/i/item/9789240084759):** the wider guidance on ethics.
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## The shelf: all the books, and who they suit
+**R for health**
+
+- **[The Epidemiologist R Handbook](https://epirhandbook.com/en/):** field and public health work, by task. In eight languages.
+- **[R for Health Data Science](https://argoshare.is.ed.ac.uk/healthyr_book/):** clinicians who want tables, regression and survival.
+- **[R for Data Science](https://r4ds.hadley.nz/):** the standard book on the tidyverse.
+
+**Meta-analysis**
+
+- **[Doing Meta-Analysis in R](https://doing-meta.guide/):** from the first forest plot to network meta-analysis.
+
+**Maps and place**
+
+- **[Geocomputation with R](https://r.geocompx.org/):** maps and spatial data from the start.
+- **[Spatial Statistics for Data Science](https://www.paulamoraga.com/book-spatial/):** clusters and disease mapping.
+- **[Geospatial Health Data](https://www.paulamoraga.com/book-geospatial/):** advanced disease models, once you know the other two.
+- **[QGIS training manual](https://docs.qgis.org/3.44/en/docs/training_manual/):** maps without code.
+
+All are free to read online, and each book's own page says how you may reuse it. We opened every one on 24 December 2026.
+:::
+
+```{=html}
+<script src="learn.js"></script>
+```

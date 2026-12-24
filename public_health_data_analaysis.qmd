@@ -1,9 +1,14 @@
 ---
-title: "Legacy Technical Draft (Archived)"
-format:
-  html:
-    toc: false
+title: "Data analysis with R"
+description: "This page has moved to R and maps."
+toc: false
+search: false
+include-in-header:
+  text: |
+    <meta http-equiv="refresh" content="0; url=r_guide.html">
+    <meta name="robots" content="noindex">
 ---
 
-This page has been archived and replaced by the updated resource page:
-[Data analysis with R](public_health_data_analysis.qmd)
+# This page has moved
+
+Go to [R and maps](r_guide.qmd).

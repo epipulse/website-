@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="A step-by-step guide to conducting systematic reviews and meta-analyses in public health, with R code examples.">
+<meta name="description" content="Learn to do a systematic review and meta-analysis in twelve short steps, with pictures, practice and Viruvi, Epinava’s review app. Based on the Cochrane Handbook and PRISMA 2020.">
 
-<title>Systematic Review and Meta-Analysis (SRMA) Tutorial – Epinava</title>
+<title>Systematic review training – Epinava</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -83,7 +83,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-25d43d9f8eb28bce55bf2a437f64d447.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-749cd19e366c284e460c78f2a68110b6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -117,12 +117,14 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 </script>
 
 
-<meta property="og:title" content="Systematic Review and Meta-Analysis (SRMA) Tutorial – Epinava">
-<meta property="og:description" content="A step-by-step guide to conducting systematic reviews and meta-analyses in public health, with R code examples.">
+<meta property="og:title" content="Systematic review training – Epinava">
+<meta property="og:description" content="Learn to do a systematic review and meta-analysis in twelve short steps, with pictures, practice and Viruvi, Epinava’s review app. Based on the Cochrane Handbook and PRISMA 2020.">
+<meta property="og:image" content="https://epinava.org/images/viruvi/duplicates.webp">
 <meta property="og:site_name" content="Epinava">
+<meta property="og:image:alt" content="Viruvi's Duplicates page: 8 certain matches with a Merge all button, then two similar records to compare">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -214,6 +216,15 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
+    <a class="dropdown-item" href="./research_basics.html">
+ <span class="dropdown-text">Research basics</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./community_medicine/index.html">
+ <span class="dropdown-text">Case taking</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
     <a class="dropdown-item" href="./growth_calculator.html">
  <span class="dropdown-text">Growth calculator</span></a>
   </li>  
@@ -221,13 +232,19 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
     <a class="dropdown-item" href="./ses_calculator.html">
  <span class="dropdown-text">Socioeconomic status calculator</span></a>
   </li>  
+        <li><hr class="dropdown-divider"></li>
         <li>
-    <a class="dropdown-item" href="./community_medicine/index.html">
- <span class="dropdown-text">Case taking</span></a>
+    <a class="dropdown-item" href="./viruvi.html">
+ <span class="dropdown-text">Viruvi review app</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./caregrid.html">
  <span class="dropdown-text">CareGrid app</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./r_guide.html">
+ <span class="dropdown-text">R and maps</span></a>
   </li>  
     </ul>
   </li>
@@ -242,34 +259,17 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
-    <a class="dropdown-item" href="./viruvi.html">
- <span class="dropdown-text">Viruvi review app</span></a>
-  </li>  
-        <li>
     <a class="dropdown-item" href="./srma_tutorial.html">
- <span class="dropdown-text">Review tutorial</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./ai_with_r.html">
- <span class="dropdown-text">Data cleaning in R</span></a>
+ <span class="dropdown-text">Systematic review training</span></a>
   </li>  
         <li><hr class="dropdown-divider"></li>
-        <li>
-    <a class="dropdown-item" href="./research_consortium.html">
- <span class="dropdown-text">Research consortium</span></a>
-  </li>  
         <li>
     <a class="dropdown-item" href="./srma_consortium.html">
  <span class="dropdown-text">SRMA consortium</span></a>
   </li>  
-        <li><hr class="dropdown-divider"></li>
         <li>
-    <a class="dropdown-item" href="./systematic_reviews.html">
- <span class="dropdown-text">Systematic reviews</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./public_health_data_analysis.html">
- <span class="dropdown-text">Data analysis with R</span></a>
+    <a class="dropdown-item" href="./research_consortium.html">
+ <span class="dropdown-text">Research consortium</span></a>
   </li>  
     </ul>
   </li>
@@ -333,44 +333,18 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#systematic-review-and-meta-analysis-srma-tutorial" id="toc-systematic-review-and-meta-analysis-srma-tutorial" class="nav-link active" data-scroll-target="#systematic-review-and-meta-analysis-srma-tutorial">Systematic Review and Meta-Analysis (SRMA) Tutorial</a>
-  <ul class="collapse">
-  <li><a href="#how-to-use-this-tutorial" id="toc-how-to-use-this-tutorial" class="nav-link" data-scroll-target="#how-to-use-this-tutorial">How to use this tutorial</a></li>
-  <li><a href="#prerequisites" id="toc-prerequisites" class="nav-link" data-scroll-target="#prerequisites">Prerequisites</a></li>
-  <li><a href="#define-research-question-and-protocol" id="toc-define-research-question-and-protocol" class="nav-link" data-scroll-target="#define-research-question-and-protocol">1. Define Research Question and Protocol</a></li>
-  <li><a href="#develop-search-strategy" id="toc-develop-search-strategy" class="nav-link" data-scroll-target="#develop-search-strategy">2. Develop Search Strategy</a></li>
-  <li><a href="#import-and-deduplicate-references" id="toc-import-and-deduplicate-references" class="nav-link" data-scroll-target="#import-and-deduplicate-references">3. Import and Deduplicate References</a></li>
-  <li><a href="#screen-titles-and-abstracts" id="toc-screen-titles-and-abstracts" class="nav-link" data-scroll-target="#screen-titles-and-abstracts">4. Screen Titles and Abstracts</a></li>
-  <li><a href="#full-text-review" id="toc-full-text-review" class="nav-link" data-scroll-target="#full-text-review">5. Full-Text Review</a></li>
-  <li><a href="#data-extraction" id="toc-data-extraction" class="nav-link" data-scroll-target="#data-extraction">6. Data Extraction</a></li>
-  <li><a href="#risk-of-bias-assessment" id="toc-risk-of-bias-assessment" class="nav-link" data-scroll-target="#risk-of-bias-assessment">7. Risk of Bias Assessment</a></li>
-  <li><a href="#meta-analysis" id="toc-meta-analysis" class="nav-link" data-scroll-target="#meta-analysis">8. Meta-Analysis</a></li>
-  <li><a href="#assess-heterogeneity-and-subgroup-analyses" id="toc-assess-heterogeneity-and-subgroup-analyses" class="nav-link" data-scroll-target="#assess-heterogeneity-and-subgroup-analyses">9. Assess Heterogeneity and Subgroup Analyses</a></li>
-  <li><a href="#assess-publication-bias" id="toc-assess-publication-bias" class="nav-link" data-scroll-target="#assess-publication-bias">10. Assess Publication Bias</a></li>
-  <li><a href="#generate-prisma-flow-diagram" id="toc-generate-prisma-flow-diagram" class="nav-link" data-scroll-target="#generate-prisma-flow-diagram">11. Generate PRISMA Flow Diagram</a></li>
-  <li><a href="#report-results-and-conclusions" id="toc-report-results-and-conclusions" class="nav-link" data-scroll-target="#report-results-and-conclusions">12. Report Results and Conclusions</a></li>
-  <li><a href="#additional-resources" id="toc-additional-resources" class="nav-link" data-scroll-target="#additional-resources">Additional Resources</a></li>
-  <li><a href="#notes" id="toc-notes" class="nav-link" data-scroll-target="#notes">Notes</a></li>
-  </ul></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Systematic Review and Meta-Analysis (SRMA) Tutorial</h1>
+<h1 class="title">Systematic review training</h1>
 </div>
 
 <div>
   <div class="description">
-    A step-by-step guide to conducting systematic reviews and meta-analyses in public health, with R code examples.
+    Learn to do a systematic review and meta-analysis in twelve short steps, with pictures, practice and Viruvi, Epinava’s review app. Based on the Cochrane Handbook and PRISMA 2020.
   </div>
 </div>
 
@@ -387,295 +361,307 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 </header>
 
 
-<section id="systematic-review-and-meta-analysis-srma-tutorial" class="level1">
-<h1>Systematic Review and Meta-Analysis (SRMA) Tutorial</h1>
-<p>This tutorial provides a comprehensive, step-by-step guide to conducting systematic reviews and meta-analyses (SRMA) in public health research. It follows the methodology outlined in the <a href="https://training.cochrane.org/handbook">Cochrane Handbook for Systematic Reviews of Interventions</a>.</p>
-<p>Systematic reviews involve a rigorous, transparent process to identify, evaluate, and synthesize all relevant studies on a particular topic. Meta-analysis is the statistical combination of results from multiple studies to provide a more precise estimate of effect.</p>
-<section id="how-to-use-this-tutorial" class="level2">
-<h2 class="anchored" data-anchor-id="how-to-use-this-tutorial">How to use this tutorial</h2>
-<ol type="1">
-<li>Read a step, then write down your own answer to it (your question, your search, your criteria) before you move on.</li>
-<li>To practise the code, copy the blocks into one R script and run them in order. Each block uses results from the ones before it.</li>
-<li>Step 3 needs two files from you: search results saved from PubMed (.nbib) and from Cochrane (.ris).</li>
-<li><strong>Steps 4 to 7 make up their numbers</strong>, and the later steps use them, so the code runs before you have real data. Replace every <code>sample()</code>, <code>rnorm()</code> and <code>runif()</code> line with your team’s real decisions and extracted data before you report anything.</li>
-</ol>
-<p>If you would rather not write code, <a href="./viruvi.html">Viruvi</a>, Epinava’s review app, covers the same steps with buttons.</p>
-</section>
-<section id="prerequisites" class="level2">
-<h2 class="anchored" data-anchor-id="prerequisites">Prerequisites</h2>
-<p>Install R and RStudio first. Then install these packages once:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">"revtools"</span>, <span class="st">"dplyr"</span>, <span class="st">"metafor"</span>, <span class="st">"PRISMA2020"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
-<section id="define-research-question-and-protocol" class="level2">
-<h2 class="anchored" data-anchor-id="define-research-question-and-protocol">1. Define Research Question and Protocol</h2>
-<p>The first step is to clearly define your research question using the PICO framework: - <strong>P</strong>: Population - <strong>I</strong>: Intervention - <strong>C</strong>: Comparison - <strong>O</strong>: Outcome</p>
-<p>Develop a protocol that outlines your methods in advance to minimize bias.</p>
-<p><strong>R Code Example:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Define PICO elements</span></span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>pico <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">population =</span> <span class="st">"Adults with type 2 diabetes"</span>,</span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">intervention =</span> <span class="st">"Metformin therapy"</span>,</span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">comparison =</span> <span class="st">"Placebo or no treatment"</span>,</span>
-<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">outcome =</span> <span class="st">"HbA1c reduction"</span></span>
-<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="co"># Print protocol summary</span></span>
-<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="fu">cat</span>(<span class="st">"Research Question:</span><span class="sc">\n</span><span class="st">"</span>)</span>
-<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="fu">cat</span>(<span class="st">"In"</span>, pico<span class="sc">$</span>population, <span class="st">", does"</span>, pico<span class="sc">$</span>intervention, <span class="st">"compared to"</span>, pico<span class="sc">$</span>comparison, <span class="st">"result in"</span>, pico<span class="sc">$</span>outcome, <span class="st">"?</span><span class="sc">\n</span><span class="st">"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
-<section id="develop-search-strategy" class="level2">
-<h2 class="anchored" data-anchor-id="develop-search-strategy">2. Develop Search Strategy</h2>
-<p>Create a comprehensive search strategy for multiple databases (PubMed, Cochrane, Web of Science, etc.). Use Boolean operators and controlled vocabulary.</p>
-<p><strong>R Code Example:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Define search terms</span></span>
-<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>search_terms <span class="ot">&lt;-</span> <span class="fu">list</span>(</span>
-<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">population =</span> <span class="fu">c</span>(<span class="st">"type 2 diabetes"</span>, <span class="st">"type 2 diabetic"</span>, <span class="st">"T2DM"</span>),</span>
-<span id="cb3-6"><a href="#cb3-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">intervention =</span> <span class="fu">c</span>(<span class="st">"metformin"</span>, <span class="st">"glucophage"</span>)</span>
-<span id="cb3-7"><a href="#cb3-7" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb3-8"><a href="#cb3-8" aria-hidden="true" tabindex="-1"></a><span class="co"># Outcome words such as HbA1c are left out on purpose. Many abstracts do not</span></span>
-<span id="cb3-9"><a href="#cb3-9" aria-hidden="true" tabindex="-1"></a><span class="co"># name every outcome, so searching for them can miss studies.</span></span>
-<span id="cb3-10"><a href="#cb3-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-11"><a href="#cb3-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Create search string</span></span>
-<span id="cb3-12"><a href="#cb3-12" aria-hidden="true" tabindex="-1"></a>create_search_string <span class="ot">&lt;-</span> <span class="cf">function</span>(terms) {</span>
-<span id="cb3-13"><a href="#cb3-13" aria-hidden="true" tabindex="-1"></a>  quoted <span class="ot">&lt;-</span> <span class="cf">function</span>(x) <span class="fu">paste0</span>(<span class="st">'"'</span>, x, <span class="st">'"[tiab]'</span>, <span class="at">collapse =</span> <span class="st">" OR "</span>)   <span class="co"># [tiab] = title or abstract in PubMed</span></span>
-<span id="cb3-14"><a href="#cb3-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">paste</span>(<span class="fu">sapply</span>(terms, <span class="cf">function</span>(x) <span class="fu">paste0</span>(<span class="st">"("</span>, <span class="fu">quoted</span>(x), <span class="st">")"</span>)), <span class="at">collapse =</span> <span class="st">" AND "</span>)</span>
-<span id="cb3-15"><a href="#cb3-15" aria-hidden="true" tabindex="-1"></a>}</span>
-<span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb3-17"><a href="#cb3-17" aria-hidden="true" tabindex="-1"></a>search_string <span class="ot">&lt;-</span> <span class="fu">create_search_string</span>(search_terms)</span>
-<span id="cb3-18"><a href="#cb3-18" aria-hidden="true" tabindex="-1"></a><span class="fu">cat</span>(<span class="st">"PubMed Search String:</span><span class="sc">\n</span><span class="st">"</span>, search_string, <span class="st">"</span><span class="sc">\n</span><span class="st">"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Add the matching MeSH headings as well, such as <code>"Diabetes Mellitus, Type 2"[Mesh]</code>. Each database has its own search rules, so rewrite the search for each one and save the exact text you ran.</p>
-</section>
-<section id="import-and-deduplicate-references" class="level2">
-<h2 class="anchored" data-anchor-id="import-and-deduplicate-references">3. Import and Deduplicate References</h2>
-<p>Import references from multiple sources and remove duplicates.</p>
-<p><strong>R Code Example:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(revtools)</span>
-<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="co"># PubMed: Send to &gt; Citation manager saves a .nbib file. Cochrane exports RIS.</span></span>
-<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>pubmed_refs <span class="ot">&lt;-</span> <span class="fu">read_bibliography</span>(<span class="st">"pubmed_results.nbib"</span>) <span class="sc">%&gt;%</span> <span class="fu">as.data.frame</span>()</span>
-<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>cochrane_refs <span class="ot">&lt;-</span> <span class="fu">read_bibliography</span>(<span class="st">"cochrane_results.ris"</span>) <span class="sc">%&gt;%</span> <span class="fu">as.data.frame</span>()</span>
-<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="co"># Combine all references</span></span>
-<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>all_refs <span class="ot">&lt;-</span> <span class="fu">bind_rows</span>(pubmed_refs, cochrane_refs)</span>
-<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Find records with nearly the same title, then keep one of each</span></span>
-<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>matches <span class="ot">&lt;-</span> <span class="fu">find_duplicates</span>(all_refs, <span class="at">match_variable =</span> <span class="st">"title"</span>, <span class="at">to_lower =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a>deduped_refs <span class="ot">&lt;-</span> <span class="fu">extract_unique_references</span>(all_refs, matches)</span>
-<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a><span class="fu">cat</span>(<span class="st">"Original references:"</span>, <span class="fu">nrow</span>(all_refs), <span class="st">"</span><span class="sc">\n</span><span class="st">"</span>)</span>
-<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a><span class="fu">cat</span>(<span class="st">"After deduplication:"</span>, <span class="fu">nrow</span>(deduped_refs), <span class="st">"</span><span class="sc">\n</span><span class="st">"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>Title matching can join two different papers, so look at the matched records before you trust the count.</p>
-</section>
-<section id="screen-titles-and-abstracts" class="level2">
-<h2 class="anchored" data-anchor-id="screen-titles-and-abstracts">4. Screen Titles and Abstracts</h2>
-<p>Two people should read each title and abstract independently. When unsure, keep the article for the full-text step.</p>
-<p><strong>R Code Example:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Create screening dataset</span></span>
-<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>screening_data <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
-<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">title =</span> deduped_refs<span class="sc">$</span>title,</span>
-<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">abstract =</span> deduped_refs<span class="sc">$</span>abstract,</span>
-<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">stringsAsFactors =</span> <span class="cn">FALSE</span></span>
-<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a><span class="co"># To screen for real, open an interactive screener in your browser:</span></span>
-<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a><span class="co"># screen_abstracts(deduped_refs)      # from the revtools package</span></span>
-<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a><span class="co"># For demonstration only: made-up decisions</span></span>
-<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">123</span>)</span>
-<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>screening_data<span class="sc">$</span>include <span class="ot">&lt;-</span> <span class="fu">sample</span>(<span class="fu">c</span>(<span class="cn">TRUE</span>, <span class="cn">FALSE</span>), <span class="fu">nrow</span>(screening_data), <span class="at">prob =</span> <span class="fu">c</span>(<span class="fl">0.2</span>, <span class="fl">0.8</span>), <span class="at">replace =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a>included_abstracts <span class="ot">&lt;-</span> screening_data <span class="sc">%&gt;%</span> <span class="fu">filter</span>(include)</span>
-<span id="cb5-16"><a href="#cb5-16" aria-hidden="true" tabindex="-1"></a><span class="fu">cat</span>(<span class="st">"Studies included after abstract screening:"</span>, <span class="fu">nrow</span>(included_abstracts), <span class="st">"</span><span class="sc">\n</span><span class="st">"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
-<section id="full-text-review" class="level2">
-<h2 class="anchored" data-anchor-id="full-text-review">5. Full-Text Review</h2>
-<p>Retrieve and review full texts of potentially eligible studies. Record one reason for each report you exclude.</p>
-<p><strong>R Code Example:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Assuming you have full-text PDFs in a directory</span></span>
-<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>full_text_dir <span class="ot">&lt;-</span> <span class="st">"full_texts/"</span></span>
-<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="co"># List available PDFs</span></span>
-<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>pdf_files <span class="ot">&lt;-</span> <span class="fu">list.files</span>(full_text_dir, <span class="at">pattern =</span> <span class="st">"</span><span class="sc">\\</span><span class="st">.pdf$"</span>, <span class="at">full.names =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="co"># For demonstration only: made-up full-text decisions</span></span>
-<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">456</span>)</span>
-<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>full_text_data <span class="ot">&lt;-</span> included_abstracts</span>
-<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>full_text_data<span class="sc">$</span>full_text_include <span class="ot">&lt;-</span> <span class="fu">sample</span>(<span class="fu">c</span>(<span class="cn">TRUE</span>, <span class="cn">FALSE</span>), <span class="fu">nrow</span>(full_text_data), <span class="at">prob =</span> <span class="fu">c</span>(<span class="fl">0.8</span>, <span class="fl">0.2</span>), <span class="at">replace =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb6-12"><a href="#cb6-12" aria-hidden="true" tabindex="-1"></a>included_studies <span class="ot">&lt;-</span> full_text_data <span class="sc">%&gt;%</span> <span class="fu">filter</span>(full_text_include)</span>
-<span id="cb6-13"><a href="#cb6-13" aria-hidden="true" tabindex="-1"></a><span class="fu">cat</span>(<span class="st">"Studies included after full-text review:"</span>, <span class="fu">nrow</span>(included_studies), <span class="st">"</span><span class="sc">\n</span><span class="st">"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
-<section id="data-extraction" class="level2">
-<h2 class="anchored" data-anchor-id="data-extraction">6. Data Extraction</h2>
-<p>Extract relevant data from included studies using standardized forms.</p>
-<p><strong>R Code Example:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Create data extraction template</span></span>
-<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>extraction_template <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
-<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">study_id =</span> <span class="fu">character</span>(),</span>
-<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">author_year =</span> <span class="fu">character</span>(),</span>
-<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">study_design =</span> <span class="fu">character</span>(),</span>
-<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">sample_size =</span> <span class="fu">numeric</span>(),</span>
-<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">intervention_mean =</span> <span class="fu">numeric</span>(),</span>
-<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>  <span class="at">intervention_sd =</span> <span class="fu">numeric</span>(),</span>
-<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a>  <span class="at">control_mean =</span> <span class="fu">numeric</span>(),</span>
-<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>  <span class="at">control_sd =</span> <span class="fu">numeric</span>(),</span>
-<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a>  <span class="at">stringsAsFactors =</span> <span class="cn">FALSE</span></span>
-<span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-14"><a href="#cb7-14" aria-hidden="true" tabindex="-1"></a><span class="co"># For demonstration only: made-up data for the included studies</span></span>
-<span id="cb7-15"><a href="#cb7-15" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">789</span>)</span>
-<span id="cb7-16"><a href="#cb7-16" aria-hidden="true" tabindex="-1"></a>extracted_data <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
-<span id="cb7-17"><a href="#cb7-17" aria-hidden="true" tabindex="-1"></a>  <span class="at">study_id =</span> <span class="dv">1</span><span class="sc">:</span><span class="fu">nrow</span>(included_studies),</span>
-<span id="cb7-18"><a href="#cb7-18" aria-hidden="true" tabindex="-1"></a>  <span class="at">author_year =</span> <span class="fu">paste</span>(<span class="st">"Author"</span>, <span class="dv">1</span><span class="sc">:</span><span class="fu">nrow</span>(included_studies), <span class="st">"2020"</span>),</span>
-<span id="cb7-19"><a href="#cb7-19" aria-hidden="true" tabindex="-1"></a>  <span class="at">study_design =</span> <span class="st">"RCT"</span>,</span>
-<span id="cb7-20"><a href="#cb7-20" aria-hidden="true" tabindex="-1"></a>  <span class="at">follow_up =</span> <span class="fu">sample</span>(<span class="fu">c</span>(<span class="st">"under 6 months"</span>, <span class="st">"6 months or more"</span>), <span class="fu">nrow</span>(included_studies), <span class="at">replace =</span> <span class="cn">TRUE</span>),</span>
-<span id="cb7-21"><a href="#cb7-21" aria-hidden="true" tabindex="-1"></a>  <span class="at">sample_size =</span> <span class="dv">2</span> <span class="sc">*</span> <span class="fu">sample</span>(<span class="dv">25</span><span class="sc">:</span><span class="dv">100</span>, <span class="fu">nrow</span>(included_studies), <span class="at">replace =</span> <span class="cn">TRUE</span>),   <span class="co"># both groups together</span></span>
-<span id="cb7-22"><a href="#cb7-22" aria-hidden="true" tabindex="-1"></a>  <span class="at">intervention_mean =</span> <span class="fu">rnorm</span>(<span class="fu">nrow</span>(included_studies), <span class="at">mean =</span> <span class="sc">-</span><span class="fl">1.5</span>, <span class="at">sd =</span> <span class="fl">0.5</span>),</span>
-<span id="cb7-23"><a href="#cb7-23" aria-hidden="true" tabindex="-1"></a>  <span class="at">intervention_sd =</span> <span class="fu">runif</span>(<span class="fu">nrow</span>(included_studies), <span class="fl">0.5</span>, <span class="fl">1.5</span>),</span>
-<span id="cb7-24"><a href="#cb7-24" aria-hidden="true" tabindex="-1"></a>  <span class="at">control_mean =</span> <span class="fu">rnorm</span>(<span class="fu">nrow</span>(included_studies), <span class="at">mean =</span> <span class="sc">-</span><span class="fl">0.5</span>, <span class="at">sd =</span> <span class="fl">0.3</span>),</span>
-<span id="cb7-25"><a href="#cb7-25" aria-hidden="true" tabindex="-1"></a>  <span class="at">control_sd =</span> <span class="fu">runif</span>(<span class="fu">nrow</span>(included_studies), <span class="fl">0.3</span>, <span class="fl">1.0</span>)</span>
-<span id="cb7-26"><a href="#cb7-26" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb7-27"><a href="#cb7-27" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-28"><a href="#cb7-28" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(<span class="fu">head</span>(extracted_data))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
-<section id="risk-of-bias-assessment" class="level2">
-<h2 class="anchored" data-anchor-id="risk-of-bias-assessment">7. Risk of Bias Assessment</h2>
-<p>Choose the tool that fits the study design: RoB 2 for randomised trials, ROBINS-I for non-randomised studies of interventions, the Newcastle-Ottawa Scale for cohort and case-control studies, and QUADAS-2 for diagnostic accuracy. RoB 2 has five domains, each judged low risk, some concerns or high risk.</p>
-<p><strong>R Code Example:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="co"># For demonstration only: made-up judgements for the five RoB 2 domains</span></span>
-<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>bias_domains <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"randomisation_process"</span>, <span class="st">"deviations_from_intervention"</span>, <span class="st">"missing_outcome_data"</span>,</span>
-<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>                  <span class="st">"outcome_measurement"</span>, <span class="st">"selective_reporting"</span>)</span>
-<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">101</span>)</span>
-<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a>bias_assessment <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
-<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">study_id =</span> extracted_data<span class="sc">$</span>study_id,</span>
-<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">matrix</span>(<span class="fu">sample</span>(<span class="fu">c</span>(<span class="st">"Low"</span>, <span class="st">"Some concerns"</span>, <span class="st">"High"</span>),</span>
-<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>                <span class="fu">nrow</span>(extracted_data) <span class="sc">*</span> <span class="fu">length</span>(bias_domains),</span>
-<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>                <span class="at">replace =</span> <span class="cn">TRUE</span>, <span class="at">prob =</span> <span class="fu">c</span>(<span class="fl">0.8</span>, <span class="fl">0.15</span>, <span class="fl">0.05</span>)),</span>
-<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>         <span class="at">nrow =</span> <span class="fu">nrow</span>(extracted_data), </span>
-<span id="cb8-12"><a href="#cb8-12" aria-hidden="true" tabindex="-1"></a>         <span class="at">dimnames =</span> <span class="fu">list</span>(<span class="cn">NULL</span>, bias_domains))</span>
-<span id="cb8-13"><a href="#cb8-13" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb8-14"><a href="#cb8-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-15"><a href="#cb8-15" aria-hidden="true" tabindex="-1"></a><span class="co"># Overall: at least as bad as the worst domain. Several domains with</span></span>
-<span id="cb8-16"><a href="#cb8-16" aria-hidden="true" tabindex="-1"></a><span class="co"># some concerns can also make the overall judgement High, so check each study.</span></span>
-<span id="cb8-17"><a href="#cb8-17" aria-hidden="true" tabindex="-1"></a>bias_assessment<span class="sc">$</span>overall_bias <span class="ot">&lt;-</span> <span class="fu">apply</span>(bias_assessment[, bias_domains], <span class="dv">1</span>, </span>
-<span id="cb8-18"><a href="#cb8-18" aria-hidden="true" tabindex="-1"></a>                                      <span class="cf">function</span>(x) <span class="fu">ifelse</span>(<span class="fu">any</span>(x <span class="sc">==</span> <span class="st">"High"</span>), <span class="st">"High"</span>, </span>
-<span id="cb8-19"><a href="#cb8-19" aria-hidden="true" tabindex="-1"></a>                                                         <span class="fu">ifelse</span>(<span class="fu">any</span>(x <span class="sc">==</span> <span class="st">"Some concerns"</span>), <span class="st">"Some concerns"</span>, <span class="st">"Low"</span>)))</span>
-<span id="cb8-20"><a href="#cb8-20" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb8-21"><a href="#cb8-21" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(<span class="fu">table</span>(bias_assessment<span class="sc">$</span>overall_bias))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
-<section id="meta-analysis" class="level2">
-<h2 class="anchored" data-anchor-id="meta-analysis">8. Meta-Analysis</h2>
-<p>Pool results only when the studies are similar enough in their participants, interventions and outcomes. Keep randomised trials and observational studies in separate analyses.</p>
-<p><strong>R Code Example:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(metafor)</span>
-<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Calculate effect sizes (mean difference)</span></span>
-<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>es_data <span class="ot">&lt;-</span> <span class="fu">escalc</span>(<span class="at">measure =</span> <span class="st">"MD"</span>, </span>
-<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>                  <span class="at">m1i =</span> extracted_data<span class="sc">$</span>intervention_mean, </span>
-<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>                  <span class="at">sd1i =</span> extracted_data<span class="sc">$</span>intervention_sd, </span>
-<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>                  <span class="at">n1i =</span> extracted_data<span class="sc">$</span>sample_size <span class="sc">/</span> <span class="dv">2</span>,  <span class="co"># Assuming equal groups</span></span>
-<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>                  <span class="at">m2i =</span> extracted_data<span class="sc">$</span>control_mean, </span>
-<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>                  <span class="at">sd2i =</span> extracted_data<span class="sc">$</span>control_sd, </span>
-<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>                  <span class="at">n2i =</span> extracted_data<span class="sc">$</span>sample_size <span class="sc">/</span> <span class="dv">2</span>)</span>
-<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a><span class="co"># Fit random-effects model</span></span>
-<span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a>meta_model <span class="ot">&lt;-</span> <span class="fu">rma</span>(<span class="at">yi =</span> es_data<span class="sc">$</span>yi, <span class="at">vi =</span> es_data<span class="sc">$</span>vi, <span class="at">method =</span> <span class="st">"REML"</span>)</span>
-<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a><span class="co"># Print results</span></span>
-<span id="cb9-16"><a href="#cb9-16" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(meta_model)</span>
-<span id="cb9-17"><a href="#cb9-17" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-18"><a href="#cb9-18" aria-hidden="true" tabindex="-1"></a><span class="co"># Create forest plot</span></span>
-<span id="cb9-19"><a href="#cb9-19" aria-hidden="true" tabindex="-1"></a><span class="fu">forest</span>(meta_model, </span>
-<span id="cb9-20"><a href="#cb9-20" aria-hidden="true" tabindex="-1"></a>       <span class="at">xlab =</span> <span class="st">"Mean Difference in HbA1c"</span>, </span>
-<span id="cb9-21"><a href="#cb9-21" aria-hidden="true" tabindex="-1"></a>       <span class="at">main =</span> <span class="st">"Meta-Analysis of Metformin vs Control"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
-<section id="assess-heterogeneity-and-subgroup-analyses" class="level2">
-<h2 class="anchored" data-anchor-id="assess-heterogeneity-and-subgroup-analyses">9. Assess Heterogeneity and Subgroup Analyses</h2>
-<p>Investigate sources of heterogeneity and perform subgroup analyses.</p>
-<p><strong>R Code Example:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Test for heterogeneity</span></span>
-<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a><span class="fu">cat</span>(<span class="st">"Heterogeneity test:</span><span class="sc">\n</span><span class="st">"</span>)</span>
-<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="fu">cat</span>(<span class="st">"Q ="</span>, meta_model<span class="sc">$</span>QE, <span class="st">", p ="</span>, meta_model<span class="sc">$</span>QEp, <span class="st">"</span><span class="sc">\n</span><span class="st">"</span>)</span>
-<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a><span class="fu">cat</span>(<span class="st">"I² ="</span>, meta_model<span class="sc">$</span>I2, <span class="st">"%</span><span class="sc">\n</span><span class="st">"</span>)</span>
-<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a><span class="co"># Subgroup analysis by length of follow-up (choose subgroups in your protocol)</span></span>
-<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>subgroup_model <span class="ot">&lt;-</span> <span class="fu">rma</span>(<span class="at">yi =</span> es_data<span class="sc">$</span>yi, <span class="at">vi =</span> es_data<span class="sc">$</span>vi,</span>
-<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>                      <span class="at">mods =</span> <span class="sc">~</span> extracted_data<span class="sc">$</span>follow_up, <span class="at">method =</span> <span class="st">"REML"</span>)</span>
-<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(subgroup_model)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
-<section id="assess-publication-bias" class="level2">
-<h2 class="anchored" data-anchor-id="assess-publication-bias">10. Assess Publication Bias</h2>
-<p>Check for small-study effects with a funnel plot and Egger’s test. With fewer than 10 studies, neither is reliable. An uneven funnel can have causes other than publication bias.</p>
-<p><strong>R Code Example:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Funnel plot</span></span>
-<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="fu">funnel</span>(meta_model, <span class="at">main =</span> <span class="st">"Funnel Plot"</span>)</span>
-<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Egger's test for asymmetry</span></span>
-<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a><span class="fu">regtest</span>(meta_model)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
-<section id="generate-prisma-flow-diagram" class="level2">
-<h2 class="anchored" data-anchor-id="generate-prisma-flow-diagram">11. Generate PRISMA Flow Diagram</h2>
-<p>Show how many records you found, removed, screened and included. PRISMA 2020 is the current version of the diagram.</p>
-<p><strong>R Code Example:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(PRISMA2020)</span>
-<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="co"># Start from the package's blank table of boxes, then fill in your own counts</span></span>
-<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>counts <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="fu">system.file</span>(<span class="st">"extdata"</span>, <span class="st">"PRISMA.csv"</span>, <span class="at">package =</span> <span class="st">"PRISMA2020"</span>))</span>
-<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>fill <span class="ot">&lt;-</span> <span class="cf">function</span>(box, n) counts<span class="sc">$</span>n[<span class="fu">which</span>(counts<span class="sc">$</span>data <span class="sc">==</span> box)] <span class="ot">&lt;&lt;-</span> <span class="fu">as.character</span>(n)</span>
-<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a><span class="fu">fill</span>(<span class="st">"database_results"</span>, <span class="fu">nrow</span>(all_refs))</span>
-<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a><span class="fu">fill</span>(<span class="st">"database_specific_results"</span>, <span class="fu">paste0</span>(<span class="st">"PubMed, "</span>, <span class="fu">nrow</span>(pubmed_refs), <span class="st">"; Cochrane, "</span>, <span class="fu">nrow</span>(cochrane_refs)))</span>
-<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a><span class="fu">fill</span>(<span class="st">"duplicates"</span>, <span class="fu">nrow</span>(all_refs) <span class="sc">-</span> <span class="fu">nrow</span>(deduped_refs))</span>
-<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a><span class="fu">fill</span>(<span class="st">"records_screened"</span>, <span class="fu">nrow</span>(deduped_refs))</span>
-<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a><span class="fu">fill</span>(<span class="st">"records_excluded"</span>, <span class="fu">nrow</span>(deduped_refs) <span class="sc">-</span> <span class="fu">nrow</span>(included_abstracts))</span>
-<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a><span class="fu">fill</span>(<span class="st">"dbr_sought_reports"</span>, <span class="fu">nrow</span>(included_abstracts))</span>
-<span id="cb12-13"><a href="#cb12-13" aria-hidden="true" tabindex="-1"></a><span class="fu">fill</span>(<span class="st">"dbr_assessed"</span>, <span class="fu">nrow</span>(included_abstracts))</span>
-<span id="cb12-14"><a href="#cb12-14" aria-hidden="true" tabindex="-1"></a><span class="fu">fill</span>(<span class="st">"dbr_excluded"</span>, <span class="fu">paste0</span>(<span class="st">"Did not meet the criteria, "</span>, <span class="fu">nrow</span>(included_abstracts) <span class="sc">-</span> <span class="fu">nrow</span>(included_studies)))</span>
-<span id="cb12-15"><a href="#cb12-15" aria-hidden="true" tabindex="-1"></a><span class="fu">fill</span>(<span class="st">"new_studies"</span>, <span class="fu">nrow</span>(included_studies))</span>
-<span id="cb12-16"><a href="#cb12-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb12-17"><a href="#cb12-17" aria-hidden="true" tabindex="-1"></a><span class="co"># previous = FALSE and other = FALSE: a new review that searched databases only</span></span>
-<span id="cb12-18"><a href="#cb12-18" aria-hidden="true" tabindex="-1"></a><span class="fu">PRISMA_flowdiagram</span>(<span class="fu">PRISMA_data</span>(counts), <span class="at">previous =</span> <span class="cn">FALSE</span>, <span class="at">other =</span> <span class="cn">FALSE</span>, <span class="at">detail_databases =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
-<section id="report-results-and-conclusions" class="level2">
-<h2 class="anchored" data-anchor-id="report-results-and-conclusions">12. Report Results and Conclusions</h2>
-<p>Compile all findings into a comprehensive report following PRISMA guidelines.</p>
-<p><strong>R Code Example:</strong></p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Generate summary statistics</span></span>
-<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>summary_stats <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
-<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">total_studies =</span> <span class="fu">nrow</span>(included_studies),</span>
-<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">total_participants =</span> <span class="fu">sum</span>(extracted_data<span class="sc">$</span>sample_size),</span>
-<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">pooled_effect =</span> meta_model<span class="sc">$</span>beta[,<span class="dv">1</span>],</span>
-<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">ci_lower =</span> meta_model<span class="sc">$</span>ci.lb,</span>
-<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">ci_upper =</span> meta_model<span class="sc">$</span>ci.ub,</span>
-<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>  <span class="at">heterogeneity_i2 =</span> meta_model<span class="sc">$</span>I2,</span>
-<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>  <span class="at">publication_bias_p =</span> <span class="fu">regtest</span>(meta_model)<span class="sc">$</span>pval</span>
-<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-12"><a href="#cb13-12" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(summary_stats)</span>
-<span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb13-14"><a href="#cb13-14" aria-hidden="true" tabindex="-1"></a><span class="co"># Save results</span></span>
-<span id="cb13-15"><a href="#cb13-15" aria-hidden="true" tabindex="-1"></a><span class="fu">write.csv</span>(extracted_data, <span class="st">"extracted_data.csv"</span>, <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span>
-<span id="cb13-16"><a href="#cb13-16" aria-hidden="true" tabindex="-1"></a><span class="fu">write.csv</span>(bias_assessment, <span class="st">"bias_assessment.csv"</span>, <span class="at">row.names =</span> <span class="cn">FALSE</span>)</span>
-<span id="cb13-17"><a href="#cb13-17" aria-hidden="true" tabindex="-1"></a><span class="fu">save</span>(meta_model, <span class="at">file =</span> <span class="st">"meta_analysis_model.RData"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</section>
-<section id="additional-resources" class="level2">
-<h2 class="anchored" data-anchor-id="additional-resources">Additional Resources</h2>
+<link rel="stylesheet" href="learn.css">
+<section id="start" class="level1">
+<h1>Systematic review training</h1>
+<div id="srt-intro">
+<p>From a question to a finished review in twelve short steps. Each step has a picture to try and shows how to do it in <a href="./viruvi.html">Viruvi</a>, our free review app.</p>
+<p>One example runs through all of it: do home visits by community health workers help adults control their blood pressure? The studies in it are made up.</p>
+</div>
+<div id="srt-map" class="srt-map"></div>
+<div id="srt-nav" class="srt-nav" role="navigation" aria-label="Steps of the training" hidden=""></div>
+<section id="question" class="level2 srt">
+<h2 class="srt anchored" data-anchor-id="question">1. Ask a clear question</h2>
+<p><span class="lead1">A review answers one question. Four parts make it clear: who, what, compared with what, and which result.</span></p>
+<div class="try" data-try="pico"></div>
 <ul>
-<li><a href="https://training.cochrane.org/handbook">Cochrane Handbook for Systematic Reviews of Interventions</a></li>
-<li><a href="https://doi.org/10.1136/bmj.n71">PRISMA 2020 statement</a></li>
-<li><a href="https://doi.org/10.1016/j.jclinepi.2015.06.005">ROBIS, for judging the risk of bias in a finished systematic review</a></li>
-<li><a href="https://doi.org/10.1136/bmj.l4898">RoB 2, the risk of bias tool for randomised trials</a></li>
-<li>R packages: <code>metafor</code>, <code>revtools</code>, <code>PRISMA2020</code></li>
+<li><strong>Look for an existing review first,</strong> in the Cochrane Library and PROSPERO.</li>
+<li><strong>Decide which kinds of study can answer it.</strong> For a treatment, that is usually randomised trials.</li>
+<li><strong>Choose studies by people, treatment, comparison and design.</strong> Don’t drop a study only because it doesn’t report your result.</li>
 </ul>
+<div class="srt-v">
+<p><strong>In Viruvi</strong></p>
+<ol type="1">
+<li>Tap <strong>New review</strong> and write the question.</li>
+<li>In <strong>Setup</strong>, list what you include, what you exclude and the reasons for excluding.</li>
+</ol>
+</div>
+<p><span class="ref">Standard: Cochrane Handbook, <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-02">chapter 2</a> (the question) and <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-03">chapter 3</a> (which studies to include).</span></p>
 </section>
-<section id="notes" class="level2">
-<h2 class="anchored" data-anchor-id="notes">Notes</h2>
-<p>This tutorial provides a simplified overview. In practice, each step requires careful consideration and expertise. Always consult with methodologists and follow the latest guidelines. The R code examples are illustrative and may need adaptation for your specific research question and data.</p>
+<section id="protocol" class="level2 srt">
+<h2 class="srt anchored" data-anchor-id="protocol">2. Write and register the plan</h2>
+<p><span class="lead1">Decide how you will do the review before you see any results, and make the plan public.</span></p>
+<div class="try" data-try="protocol"></div>
+<ul>
+<li><strong>Follow PRISMA-P,</strong> the checklist for a review protocol.</li>
+<li><strong>Register it</strong> in PROSPERO, or in another register such as OSF. PROSPERO doesn’t take scoping reviews.</li>
+<li><strong>In India:</strong> ICMR says that a review that follows standard guidelines and is registered before it starts doesn’t need to go to the ethics committee.</li>
+<li><strong>If the plan changes later,</strong> note the date and the reason.</li>
+</ul>
+<div class="srt-v">
+<p><strong>In Viruvi</strong></p>
+<ol type="1">
+<li>Fill in each part under <strong>Protocol</strong>.</li>
+<li>Copy it into PROSPERO or OSF yourself, then save the registration number.</li>
+</ol>
+</div>
+<p><span class="ref">Standard: Cochrane Handbook, <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-01">chapter 1</a>. <a href="https://doi.org/10.1186/2046-4053-4-1">PRISMA-P</a>. <a href="https://www.crd.york.ac.uk/PROSPERO/help/eligibility">What PROSPERO accepts</a>. <a href="https://www.icmr.gov.in/icmrobject/uploads/Guidelines/1724842157_ethical_requirements_for_systematic_review_metaanalysis_proposals_an_addendum.pdf">ICMR on ethics for reviews, 2024</a>.</span></p>
+</section>
+<section id="search" class="level2 srt">
+<h2 class="srt anchored" data-anchor-id="search">3. Search widely</h2>
+<p><span class="lead1">Authors use different words for the same thing. Join words for one idea with OR, and join the ideas with AND.</span></p>
+<div class="try" data-try="search"></div>
+<ul>
+<li><strong>Search more than one database:</strong> at least MEDLINE (free in PubMed), CENTRAL and, if you have access, Embase. Look in trial registers too.</li>
+<li><strong>Add each database’s subject headings,</strong> such as MeSH in PubMed.</li>
+<li><strong>Don’t limit by language.</strong> Limit by date only if your question needs it.</li>
+<li><strong>Save the exact search and the date</strong> for every database. Ask a librarian to check it.</li>
+</ul>
+<div class="srt-v">
+<p><strong>In Viruvi</strong></p>
+<ol type="1">
+<li>In <strong>Search</strong>, tap <strong>Add an idea</strong> and list its words. Viruvi joins them for you.</li>
+<li>Copy the version for each database: PubMed, Ovid MEDLINE, Embase, CENTRAL, Scopus or Web of Science.</li>
+<li>In <strong>Import</strong>, add one file for each database, with the date and the search text.</li>
+</ol>
+</div>
+<p><span class="ref">Standard: Cochrane Handbook, <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04">chapter 4</a> (sections 4.3 and 4.4). <a href="https://doi.org/10.1186/s13643-020-01542-z">PRISMA-S</a>, for reporting a search.</span></p>
+</section>
+<section id="duplicates" class="level2 srt">
+<h2 class="srt anchored" data-anchor-id="duplicates">4. Remove duplicates</h2>
+<p><span class="lead1">Databases overlap, so the same paper turns up more than once. One study can also have several papers.</span></p>
+<div class="try" data-try="duplicates"></div>
+<ul>
+<li><strong>Same paper twice:</strong> keep one record and count the other as a duplicate.</li>
+<li><strong>Several papers from one study:</strong> keep them all, link them, and count the study once.</li>
+</ul>
+<div class="srt-v">
+<p><strong>In Viruvi</strong></p>
+<ol type="1">
+<li>In <strong>Duplicates</strong>, tap <strong>Merge all</strong> for the certain matches.</li>
+<li>Compare the others side by side. You can undo a merge.</li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/viruvi/duplicates.webp" class="img-fluid figure-img" loading="lazy" alt="Viruvi's Duplicates page: 8 certain matches with a Merge all button, then two similar records to compare"></p>
+<figcaption>Two records side by side, in Viruvi’s sample review</figcaption>
+</figure>
+</div>
+</div>
+<p><span class="ref">Standard: Cochrane Handbook, <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04">chapter 4</a>, section 4.6.</span></p>
+</section>
+<section id="screen" class="level2 srt">
+<h2 class="srt anchored" data-anchor-id="screen">5. Screen titles and abstracts</h2>
+<p><span class="lead1">Drop what is clearly off the question. Keep everything you are unsure about.</span></p>
+<div class="try" data-try="screen"></div>
+<ul>
+<li><strong>Two people read each abstract</strong> without seeing each other’s votes. Cochrane advises this here and requires it for full texts.</li>
+<li><strong>Try the first 20 or so together,</strong> then make the criteria clearer.</li>
+</ul>
+<div class="srt-v">
+<p><strong>In Viruvi</strong></p>
+<ol type="1">
+<li>Add your team in <strong>Authors</strong>, and share the articles in <strong>Assign</strong>.</li>
+<li>In <strong>Screen</strong>, swipe right to include or left to exclude. On a computer, press I, E or M.</li>
+<li>Votes stay hidden until everyone has voted.</li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/viruvi/screen.webp" class="img-fluid figure-img" loading="lazy" alt="Viruvi's Screen page: an abstract with the words randomised and trial highlighted, and buttons for Exclude, Maybe and Include"></p>
+<figcaption>A made-up abstract to screen</figcaption>
+</figure>
+</div>
+</div>
+<p><span class="ref">Standard: Cochrane Handbook, <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04">chapter 4</a>, section 4.6.</span></p>
+</section>
+<section id="full-text" class="level2 srt">
+<h2 class="srt anchored" data-anchor-id="full-text">6. Read full texts and agree</h2>
+<p><span class="lead1">Read what is left in full. Two people decide on their own, then settle the differences.</span></p>
+<div class="try" data-try="kappa"></div>
+<ul>
+<li><strong>Give one reason for each full text you exclude.</strong> The final report needs it.</li>
+<li><strong>Disagree? Talk first,</strong> then ask a third person.</li>
+<li><strong>Kappa is agreement beyond chance.</strong> It shows whether your criteria are clear. It doesn’t replace settling each article.</li>
+</ul>
+<div class="srt-v">
+<p><strong>In Viruvi</strong></p>
+<ol type="1">
+<li><strong>Conflicts</strong> lists the articles where you disagree.</li>
+<li><strong>Agreement</strong> shows kappa. It marks a value under 0.5, the level that Viruvi takes from ICMR’s guide for beginners.</li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/viruvi/conflicts.webp" class="img-fluid figure-img" loading="lazy" alt="Viruvi's Conflicts page: three articles with one vote to include and one to exclude"></p>
+<figcaption>Three articles to settle in the sample review</figcaption>
+</figure>
+</div>
+</div>
+<p><span class="ref">Standard: Cochrane Handbook, <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04">chapter 4</a>, section 4.6. <a href="https://india.cochrane.org/sites/india.cochrane.org/files/uploads/BEGINNERS_GUIDE_FINAL_BOOK.pdf">ICMR beginner’s guide to systematic reviews, 2022</a>.</span></p>
+</section>
+<section id="extract" class="level2 srt">
+<h2 class="srt anchored" data-anchor-id="extract">7. Collect the data</h2>
+<p><span class="lead1">Copy the numbers you planned to collect from each study into one form.</span></p>
+<div class="try" data-try="extract"></div>
+<ul>
+<li><strong>Test the form on two or three studies</strong> before you use it on all of them.</li>
+<li><strong>Two people copy the results separately,</strong> then compare.</li>
+<li><strong>Something missing? Write to the authors.</strong> Don’t guess a number.</li>
+</ul>
+<div class="srt-v">
+<p><strong>In Viruvi</strong></p>
+<ol type="1">
+<li>Add your outcomes in <strong>Analysis</strong>.</li>
+<li>In <strong>Extract</strong>, two people fill in the form for each study and then settle the differences.</li>
+</ol>
+</div>
+<p><span class="ref">Standard: Cochrane Handbook, <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05">chapter 5</a>, sections 5.4 and 5.5.</span></p>
+</section>
+<section id="bias" class="level2 srt">
+<h2 class="srt anchored" data-anchor-id="bias">8. Judge the risk of bias</h2>
+<p><span class="lead1">Ask of each result: could the way the study was done have pushed it one way?</span></p>
+<div class="try" data-try="tool"></div>
+<div class="try" data-try="bias"></div>
+<ul>
+<li><strong>Judge each result,</strong> not the whole paper. One trial can be sound for deaths and weak for pain.</li>
+<li><strong>Don’t add up points.</strong> A total score hides which problem matters.</li>
+<li><strong>Two people judge,</strong> and write down why.</li>
+</ul>
+<div class="srt-v">
+<p><strong>In Viruvi</strong></p>
+<ol type="1">
+<li>In <strong>Extract</strong>, choose RoB 2, ROBINS-I, Newcastle-Ottawa or QUADAS-2.</li>
+<li><strong>Certainty</strong> shows the summary for all studies.</li>
+</ol>
+</div>
+<p><span class="ref">Standard: Cochrane Handbook, <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08">chapter 8</a> (RoB 2) and <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-25">chapter 25</a> (ROBINS-I). Get the full tools at <a href="https://www.riskofbias.info/">riskofbias.info</a>. The questions above are our short version for practice.</span></p>
+</section>
+<section id="meta-analysis" class="level2 srt">
+<h2 class="srt anchored" data-anchor-id="meta-analysis">9. Combine the results</h2>
+<p><span class="lead1">A meta-analysis is a weighted average. Studies that tell us more, usually the larger ones, count for more.</span></p>
+<div class="try" data-try="forest"></div>
+<ul>
+<li><strong>How to read it:</strong> a square is one study, and a bigger square has more weight. The line through it is its 95% interval. The diamond is the average.</li>
+<li><strong>Combine only studies that are alike enough</strong> in people, treatment and result. A good review may have no meta-analysis.</li>
+<li><strong>Choose fixed or random by thinking,</strong> not by a test: could every study have the same true effect? In health, that is rare.</li>
+</ul>
+<div class="srt-v">
+<p><strong>In Viruvi</strong></p>
+<ol type="1">
+<li>In <strong>Analysis</strong>, choose the measure and the model. The forest plot draws itself.</li>
+<li>Tap <strong>R script to check this</strong> and run it in R before you publish.</li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/viruvi/analysis.webp" class="img-fluid figure-img" loading="lazy" alt="Viruvi's Analysis page: pooled risk ratio 0.66 from 11 made-up studies, with a forest plot"></p>
+<figcaption>The sample review’s forest plot</figcaption>
+</figure>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>The same analysis in R
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>This gives the numbers in the forest plot above. Install the package once with <code>install.packages("metafor")</code>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(metafor)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>trials <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">study     =</span> <span class="fu">c</span>(<span class="st">"Study A"</span>, <span class="st">"Study B"</span>, <span class="st">"Study C"</span>, <span class="st">"Study D"</span>, <span class="st">"Study E"</span>),</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">visits_ok =</span> <span class="fu">c</span>(<span class="dv">120</span>, <span class="dv">45</span>, <span class="dv">210</span>, <span class="dv">33</span>, <span class="dv">150</span>),   <span class="co"># controlled, home visits</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">visits_n  =</span> <span class="fu">c</span>(<span class="dv">200</span>, <span class="dv">90</span>, <span class="dv">400</span>, <span class="dv">60</span>, <span class="dv">310</span>),</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">usual_ok  =</span> <span class="fu">c</span>(<span class="dv">92</span>, <span class="dv">38</span>, <span class="dv">188</span>, <span class="dv">20</span>, <span class="dv">149</span>),    <span class="co"># controlled, usual care</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>  <span class="at">usual_n   =</span> <span class="fu">c</span>(<span class="dv">198</span>, <span class="dv">92</span>, <span class="dv">402</span>, <span class="dv">58</span>, <span class="dv">305</span>)</span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>es <span class="ot">&lt;-</span> <span class="fu">escalc</span>(<span class="at">measure =</span> <span class="st">"RR"</span>, <span class="at">ai =</span> visits_ok, <span class="at">n1i =</span> visits_n,</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>             <span class="at">ci =</span> usual_ok, <span class="at">n2i =</span> usual_n, <span class="at">data =</span> trials, <span class="at">slab =</span> study)</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>result <span class="ot">&lt;-</span> <span class="fu">rma</span>(yi, vi, <span class="at">data =</span> es, <span class="at">method =</span> <span class="st">"REML"</span>, <span class="at">test =</span> <span class="st">"knha"</span>)</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="fu">predict</span>(result, <span class="at">transf =</span> exp)          <span class="co"># average risk ratio and its interval</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="fu">forest</span>(result, <span class="at">atransf =</span> exp)          <span class="co"># forest plot</span></span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="fu">funnel</span>(result)                         <span class="co"># funnel plot, for step 10</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>To go further, read <a href="https://doing-meta.guide/">Doing Meta-Analysis in R</a>, a free book.</p>
+</div>
+</div>
+</div>
+<p><span class="ref">Standard: Cochrane Handbook, <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10">chapter 10</a>, sections 10.2 to 10.4 and 10.10. Random effects here use REML with a Hartung-Knapp interval.</span></p>
+</section>
+<section id="differences" class="level2 srt">
+<h2 class="srt anchored" data-anchor-id="differences">10. Look for differences and gaps</h2>
+<p><span class="lead1">An average can hide two things: studies that disagree, and studies that were never published.</span></p>
+<div class="try" data-try="spread"></div>
+<div class="try" data-try="funnel"></div>
+<ul>
+<li><strong>I² is the share of the difference between studies that chance doesn’t explain.</strong> As a rough guide, up to 40% may not matter, and 75% or more is a lot.</li>
+<li><strong>Plan your subgroups in the protocol.</strong> Looking for them afterwards finds patterns that are only chance.</li>
+<li><strong>Test a funnel plot only with 10 studies or more.</strong> An uneven funnel doesn’t prove that studies are missing.</li>
+</ul>
+<div class="srt-v">
+<p><strong>In Viruvi</strong></p>
+<ol type="1">
+<li><strong>Analysis</strong> shows I² and the range where a new study would probably fall.</li>
+<li>Tap <strong>Funnel plot</strong>. Viruvi warns you when there are fewer than 10 studies.</li>
+<li>Tap <strong>Leave one study out</strong> to see whether one study drives the result.</li>
+</ol>
+</div>
+<p><span class="ref">Standard: Cochrane Handbook, <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-10">chapter 10</a>, section 10.10, and <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13">chapter 13</a>, section 13.3.</span></p>
+</section>
+<section id="certainty" class="level2 srt">
+<h2 class="srt anchored" data-anchor-id="certainty">11. Say how sure you are</h2>
+<p><span class="lead1">GRADE rates how much to trust the evidence for each result, from high to very low.</span></p>
+<div class="try" data-try="grade"></div>
+<ul>
+<li><strong>Rate each outcome by itself,</strong> and write a reason for every step down.</li>
+<li><strong>Trials start high.</strong> Other studies usually start low. A very large effect can raise them.</li>
+<li><strong>Use the words in your conclusion:</strong> “home visits probably improve control” is right for moderate certainty.</li>
+</ul>
+<div class="srt-v">
+<p><strong>In Viruvi</strong></p>
+<ol type="1">
+<li>In <strong>Certainty</strong>, open an outcome and rate it.</li>
+<li>Save the <strong>Summary of findings</strong> table for your paper.</li>
+</ol>
+</div>
+<p><span class="ref">Standard: Cochrane Handbook, <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14">chapter 14</a>, section 14.2. <a href="https://book.gradepro.org/guideline/overview-of-the-grade-approach">GRADE Book</a>. The practice above lowers one step for each problem. A serious problem can take two.</span></p>
+</section>
+<section id="report" class="level2 srt">
+<h2 class="srt anchored" data-anchor-id="report">12. Report it</h2>
+<p><span class="lead1">Show every number from the first search to the last study, so that a reader can check your work.</span></p>
+<div class="try" data-try="flow"></div>
+<ul>
+<li><strong>Fill in the PRISMA 2020 checklist</strong> of 27 items as you write, not at the end.</li>
+<li><strong>Share your search, your data and your code</strong> with the paper.</li>
+<li><strong>Keep the paper up to date with the plan:</strong> say what you changed, and why.</li>
+</ul>
+<div class="srt-v">
+<p><strong>In Viruvi</strong></p>
+<ol type="1">
+<li><strong>PRISMA</strong> counts your decisions and draws the diagram.</li>
+<li><strong>Report</strong> holds the checklist and the full report to save.</li>
+</ol>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/viruvi/prisma.webp" class="img-fluid figure-img" loading="lazy" alt="Viruvi's PRISMA page: a flow diagram that starts with 80 made-up records"></p>
+<figcaption>The flow diagram fills itself in as you screen</figcaption>
+</figure>
+</div>
+</div>
+<p><span class="ref">Standard: <a href="https://doi.org/10.1136/bmj.n71">PRISMA 2020 statement</a> and its <a href="https://www.prisma-statement.org/prisma-2020-flow-diagram">flow diagram</a>, both CC BY 4.0. Our diagram uses its boxes.</span></p>
+<div id="srt-end">
+<p><strong>Ready for your own review?</strong></p>
+<div class="rs-tools">
+<p><a href="./viruvi.html"><strong>Open Viruvi</strong> Practise the whole review with made-up articles</a></p>
+<p><a href="./srma_consortium.html"><strong>SRMA consortium</strong> Find a team for a review. Sign-ups are not open yet</a></p>
+</div>
+</div>
+<script src="learn.js"></script>
 
 
 </section>

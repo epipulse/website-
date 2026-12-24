@@ -1,37 +1,14 @@
 ---
 title: "Systematic reviews"
-description: "Learn to do a systematic review and meta-analysis, and do it with your team in Viruvi."
+description: "This page has moved to Systematic review training."
 toc: false
+search: false
+include-in-header:
+  text: |
+    <meta http-equiv="refresh" content="0; url=srma_tutorial.html">
+    <meta name="robots" content="noindex">
 ---
 
-# Systematic reviews
+# This page has moved
 
-::: {.rs-tools}
-[**Try Viruvi in your browser** Screen a sample review by swiping. The demo saves nothing](https://epipulse.github.io/viruvi/demo/)
-
-[**How Viruvi works** Every step, teamwork and its limits](viruvi.qmd)
-
-[**Review tutorial** Twelve steps from question to report, with R code](srma_tutorial.qmd)
-
-[**SRMA consortium** Steps and templates for early career researchers. Sign-ups are not open yet](srma_consortium.qmd)
-:::
-
-**Register your protocol before you screen anything.** Ask a librarian to check your search and a statistician to check your analysis if you can.
-
-::: {.callout-note collapse="true" appearance="simple" icon="false"}
-## How to use the tutorial
-You need R and RStudio to run the code. You can read it without them. The example numbers are made up, and are not evidence about metformin.
-
-1. Read all twelve steps once, so you know what is coming.
-2. Write your question in PICO form, and write your protocol.
-3. Run the code blocks in order with the example numbers.
-4. Replace the made-up numbers with your own data, one step at a time.
-:::
-
-::: {.callout-note collapse="true" appearance="simple" icon="false"}
-## Guidance to follow: Cochrane, PRISMA, PROSPERO
-- **[Cochrane Handbook](https://training.cochrane.org/handbook):** how to do each step. Chapters 4, 5, 8 and 10 cover searching, collecting data, risk of bias and meta-analysis.
-- **[PRISMA 2020](https://doi.org/10.1136/bmj.n71):** what to report. Fill in its checklist as you work, not at the end.
-- **[PRISMA-P](https://doi.org/10.1186/2046-4053-4-1):** what a protocol should contain.
-- **[PROSPERO](https://www.crd.york.ac.uk/prospero/) and [OSF](https://osf.io/registries):** where to register the protocol before screening.
-:::
+Go to [Systematic review training](srma_tutorial.qmd).
