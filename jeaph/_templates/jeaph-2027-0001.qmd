@@ -32,7 +32,10 @@ categories:
   # 1st: article type, exactly one of: Original research | Implementation study |
   #      Systematic review | Narrative review | Policy analysis | Study protocol |
   #      Short report | Letter | Editorial
+  # 2nd: level, exactly one of: Level 1: Detection and diagnosis | Level 2: Descriptive |
+  #      Level 3: Discovery | Level 4: Development | Level 5: Delivery
   - "[Original research]"
+  - "[Level 3: Discovery]"
 
 abstract: |
   **Background:** [text]

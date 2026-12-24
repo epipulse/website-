@@ -27,7 +27,7 @@ Each **coloured circle** is a JEAPH article, coloured by its step on the [eviden
     </select>
   </label>
   <label>Step
-    <select id="gj-stage"><option value="">All steps</option></select>
+    <select id="gj-stage"><option value="">All levels</option></select>
   </label>
   <label><input type="checkbox" id="gj-refs" checked> Cited papers</label>
   <label><input type="checkbox" id="gj-mesh" checked> MeSH links</label>
@@ -41,7 +41,7 @@ Each **coloured circle** is a JEAPH article, coloured by its step on the [eviden
   <svg id="gj-net" role="img" aria-label="Network of JEAPH articles, cited papers and MeSH terms"></svg>
   <aside class="gj-panel" id="gj-panel">
     <h4>How to read this</h4>
-    <p>Arrows point from an article to the work it builds on. Articles in the same problem thread form a chain from <b>Problem identification</b> to <b>Policy translation</b>.</p>
+    <p>Arrows point from an article to the work it builds on. Articles in the same problem thread form a chain from <b>Detection and diagnosis</b> (Level 1) to <b>Delivery</b> (Level 5).</p>
     <p>Click a node to see its details. Click an article to open its mind map.</p>
   </aside>
 </div>
@@ -52,7 +52,7 @@ GJ.load().then(data => {
   const params = new URLSearchParams(location.search);
   const focusThread = params.get('thread');
   const $ = id => document.getElementById(id);
-  data.stages.forEach(s => $('gj-stage').append(el('option', {value: s.id}, `${s.n}. ${s.label}`)));
+  data.stages.forEach(s => $('gj-stage').append(el('option', {value: s.id}, GJ.tagOf(data, s.id))));
 
   // Key
   $('gj-key').replaceChildren(

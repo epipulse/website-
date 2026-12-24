@@ -1,14 +1,14 @@
 ---
 title-block-banner: true
 title: "Where does my article fit?"
-description: "The seven steps of the JEAPH evidence-to-action path, what kind of work falls under each, and how online submission works."
+description: "The five levels of the JEAPH evidence-to-action path (detection and diagnosis, descriptive, discovery, development, delivery), what kind of work falls under each, and how online submission works."
 toc: true
 toc-title: "On this page"
 ---
 
-Every JEAPH article is placed on one step of an **evidence-to-action path**. The path follows how a public health problem moves from first being noticed to changing policy. It draws on the classic public health approach (define the problem, identify risk factors, develop and test interventions, implement at scale) and the knowledge-to-action cycle used in implementation science.
+Every JEAPH article is tagged with one of five **levels** on an **evidence-to-action path**: detection and diagnosis (gap identification), descriptive, discovery, development and delivery. The path follows how a public health problem moves from first being noticed to changing policy. It draws on the classic public health approach (define the problem, identify risk factors, develop and test interventions, implement at scale) and the knowledge-to-action cycle used in implementation science.
 
-**Any article type can sit at any step.** A letter can raise a new problem (step 1) or comment on a policy (step 7); a systematic review can summarise determinants (step 3) or effectiveness (step 5). Choose the step where your article makes its **main contribution**. Editors confirm or adjust it during the technical check, so you cannot choose wrongly in a way that harms your submission.
+**Any article type can sit at any level.** A letter can raise a new problem (Level 1) or comment on a policy (Level 5); a systematic review can summarise determinants (Level 3) or effectiveness (Level 4). Choose the level, and the step within it, where your article makes its **main contribution**. Editors confirm or adjust it during the technical check, so you cannot choose wrongly in a way that harms your submission.
 
 ```{=html}
 <div id="gj-path-diagram"></div>
@@ -16,18 +16,28 @@ Every JEAPH article is placed on one step of an **evidence-to-action path**. The
 <script>GJ.load().then(d => document.getElementById('gj-path-diagram').replaceChildren(GJ.pathway(d)));</script>
 ```
 
-## The seven steps
+## The five levels
+
+JEAPH tags every article with one of five levels, modelled on how ICMR groups its research calls (discovery, development, delivery, plus descriptive research), with **detection and diagnosis (gap identification)** first. The seven finer steps below sit under these levels and help you choose.
+
+## Level 1 · Detection and diagnosis (gap identification)
+
+**Study designs:** case reports and case series; outbreak and cluster investigations; rapid assessments; community diagnosis and needs assessments; evidence gap maps; scoping reviews; priority-setting exercises (for example CHNRI or James Lind Alliance methods); letters, commentaries and field reports.
 
 ::: {.gj-path-stage style="--c:#c2410c"}
-### 1. Problem identification
-[Is there a public health problem that needs attention?]{.q}
+### 1. Gap identification
+[What public health problem or evidence gap needs attention?]{.q}
 
-**What falls here:** a new or neglected health problem; an unusual cluster, outbreak signal or emerging risk; a gap noticed in routine practice or surveillance data; a problem invisible in official statistics.
+**What falls here:** a new or neglected health problem; an unusual cluster, outbreak signal or emerging risk; a gap noticed in routine practice or surveillance data; a problem invisible in official statistics; an evidence map or scoping review that shows what is not yet known; a priority-setting exercise.
 
 **Typical designs:** letters, field reports, case series, short reports, outbreak investigations, commentaries, rapid assessments.
 
 **Example:** *Breathlessness among stone-crusher workers: a signal from a rural health camp.*
 :::
+
+## Level 2 · Descriptive
+
+**Study designs:** cross-sectional (prevalence) surveys; ecological studies; descriptive analyses of surveillance, HMIS, NFHS or registry data; trend and time-series descriptions; burden-of-disease estimates; diagnostic and screening accuracy studies; validation of tools and case definitions; surveillance system evaluations.
 
 ::: {.gj-path-stage style="--c:#d97706"}
 ### 2. Burden and distribution
@@ -40,6 +50,10 @@ Every JEAPH article is placed on one step of an **evidence-to-action path**. The
 **Example:** *Prevalence of hypertension and its control among adults in a rural block: a community survey.*
 :::
 
+## Level 3 · Discovery
+
+**Study designs:** cohort studies (prospective and retrospective); case-control studies; analytical cross-sectional studies; qualitative studies (in-depth interviews, focus groups, ethnography); mixed-methods studies; systematic reviews and meta-analyses of risk factors and determinants.
+
 ::: {.gj-path-stage style="--c:#a16207"}
 ### 3. Determinants
 [What causes it, and which factors change the risk?]{.q}
@@ -50,6 +64,10 @@ Every JEAPH article is placed on one step of an **evidence-to-action path**. The
 
 **Example:** *Why do patients with diabetes stop treatment? A qualitative study in urban primary care.*
 :::
+
+## Level 4 · Development
+
+**Study designs:** formative and co-design research; Delphi and nominal group consensus studies; modelling studies; pilot and feasibility studies; randomised controlled trials (individual and cluster); quasi-experimental designs (controlled before-after, interrupted time series, difference-in-differences); economic evaluations; study protocols; systematic reviews and meta-analyses of interventions.
 
 ::: {.gj-path-stage style="--c:#0891b2"}
 ### 4. Intervention development
@@ -72,6 +90,10 @@ Every JEAPH article is placed on one step of an **evidence-to-action path**. The
 
 **Example:** *Effect of SMS reminders on tuberculosis treatment completion: a cluster-randomised trial.*
 :::
+
+## Level 5 · Delivery
+
+**Study designs:** implementation research using frameworks such as RE-AIM or CFIR; hybrid effectiveness-implementation designs (types 1 to 3); stepped-wedge trials of scale-up; process evaluations; operational research; health systems and quality-improvement studies; policy analyses (for example the Walt and Gilson triangle); policy briefs and guideline papers; evaluations of policy change.
 
 ::: {.gj-path-stage style="--c:#0f766e"}
 ### 6. Implementation research

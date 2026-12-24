@@ -6,6 +6,8 @@ from pathlib import Path
 
 import yaml
 
+LEVEL_TAG = {"signal": ["Level 1: Detection and diagnosis"], "measure": ["Level 2: Descriptive"], "understand": ["Level 3: Discovery"], "solution": ["Level 4: Development"], "test": ["Level 4: Development"], "implement": ["Level 5: Delivery"], "policy": ["Level 5: Delivery"]}
+
 ROOT = Path(__file__).resolve().parents[1]
 i = json.loads(os.environ["INPUTS"])
 aid = i["article_id"].strip().lower()
@@ -30,7 +32,7 @@ fm = {
     "title": i["title"].strip(),
     "author": authors,
     "date": i["published"].strip(),
-    "categories": [i["article_type"]],
+    "categories": [i["article_type"]] + LEVEL_TAG.get(i["stage"], []),
     "abstract": "PASTE THE ABSTRACT HERE.",
     "keywords": mesh,
     "bibliography": f"{aid}.bib",

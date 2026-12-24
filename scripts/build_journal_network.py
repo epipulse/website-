@@ -294,6 +294,7 @@ def main():
 
     payload = {
         "journal": "Journal of Evidence and Action in Public Health (JEAPH)",
+        "levels": src.get("levels", []),
         "stages": src["stages"],
         "threads": src["threads"],
         "articles": src["articles"],

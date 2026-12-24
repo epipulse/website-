@@ -37,10 +37,13 @@ window.GJ = (function () {
 
   const stageOf = (data, id) => data.stages.find(s => s.id === id);
   const threadOf = (data, id) => data.threads.find(t => t.id === id);
+  const levelOf = (data, id) => { const s = stageOf(data, id); return s && (data.levels || []).find(l => l.n === s.level); };
+  /* "Level 4 · Development: Effectiveness evaluation"; the gap level has one stage, so its name alone */
+  const tagOf = (data, id) => { const s = stageOf(data, id), l = levelOf(data, id); return !l ? `${s.n}. ${s.label}` : l.name === s.label ? `Level ${l.n} · ${l.name}` : `Level ${l.n} · ${l.name}: ${s.label}`; };
 
   function chip(data, stageId) {
     const s = stageOf(data, stageId);
-    return el('span', {class: 'gj-chip', style: `background:${STAGE_COLOR[stageId]}`}, `${s.n}. ${s.label}`);
+    return el('span', {class: 'gj-chip', style: `background:${STAGE_COLOR[stageId]}`, title: s.question}, tagOf(data, stageId));
   }
 
   function badges(a) {
@@ -65,7 +68,7 @@ window.GJ = (function () {
   function pathway(data, activeStage) {
     return el('div', {class: 'gj-path'}, data.stages.map(s =>
       el('div', {class: 'gj-step' + (activeStage ? (s.id === activeStage ? ' on' : ' off') : ''), style: `--c:${STAGE_COLOR[s.id]}`},
-        el('b', {}, `${s.n}. ${s.label}`), s.question)));
+        (data.levels ? el('small', {class: 'gj-lv'}, `Level ${s.level} · ${data.levels[s.level - 1].name}`) : null), el('b', {}, s.label), s.question)));
   }
 
   /* Mind map: problem side on the left, action side on the right, joined to the centre. */
@@ -113,5 +116,5 @@ window.GJ = (function () {
     return wrap;
   }
 
-  return {EMAIL, STATUS_URL, SUBMIT_URL, base, articleUrl, STAGE_COLOR, load, el, chip, badges, card, pathway, mindMap, fmtDate, stageOf, threadOf};
+  return {EMAIL, STATUS_URL, SUBMIT_URL, base, articleUrl, STAGE_COLOR, load, el, chip, badges, card, pathway, mindMap, fmtDate, stageOf, threadOf, levelOf, tagOf};
 })();

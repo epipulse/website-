@@ -100,7 +100,7 @@ JEAPH is built by practitioners, programme officers, teachers and researchers. W
       <label class="chk"><input type="checkbox" value="Biostatistics">Biostatistics</label>
       <label class="chk"><input type="checkbox" value="Health policy">Health policy</label>
     </div>
-    <label for="j-steps">Steps on the evidence-to-action path you know best</label>
+    <label for="j-steps">Levels of the evidence-to-action path you know best</label>
     <div id="j-steps" class="gj-tags" style="gap:.3rem .9rem"></div>
     <label for="j-pubs">Up to three recent publications <span class="hint">DOI or citation, one per line</span></label>
     <textarea id="j-pubs"></textarea>
@@ -153,7 +153,7 @@ JEAPH is built by practitioners, programme officers, teachers and researchers. W
   if (new URLSearchParams(location.search).get('role') === 'editor') setMode('editor');
 
   const data = await GJ.load();
-  $('j-steps').replaceChildren(...data.stages.map(s => GJ.el('label', {class: 'chk'}, GJ.el('input', {type: 'checkbox', value: `${s.n}. ${s.label}`}), `${s.n}. ${s.label}`)));
+  $('j-steps').replaceChildren(...data.stages.map(s => GJ.el('label', {class: 'chk'}, GJ.el('input', {type: 'checkbox', value: GJ.tagOf(data, s.id)}), GJ.tagOf(data, s.id))));
 
   // MeSH autocomplete (NLM lookup API)
   function drawTags() {

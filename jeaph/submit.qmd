@@ -55,7 +55,7 @@ Fields marked * are required. The live preview of your Action Map is shown below
     <label for="f-co">Co-authors' emails <span class="hint">(one per line: Name, email. Each co-author is emailed to confirm their authorship, as the ICMJE recommends)</span></label>
     <textarea id="f-co" rows="3" placeholder="Priya Rao, priya.rao@example.org&#10;Arun Kumar, arun.k@example.org"></textarea>
     <label for="f-abstract">Abstract</label><textarea id="f-abstract" rows="6"></textarea>
-    <label for="f-type">Article type <span class="hint">(any type can sit at any step)</span></label>
+    <label for="f-type">Article type <span class="hint">(any type can sit at any level)</span></label>
     <select id="f-type">
       <option>Letter</option><option>Editorial / commentary</option><option>Narrative review</option><option>Systematic review / meta-analysis</option>
       <option>Original research</option><option>Qualitative / mixed-methods study</option><option>Trial / intervention study</option>
@@ -68,7 +68,7 @@ Fields marked * are required. The live preview of your Action Map is shown below
     <label for="f-thread">Problem thread</label>
     <select id="f-thread"></select>
     <div id="f-newthread-wrap" style="display:none"><label for="f-newthread">Name the new problem</label><input type="text" id="f-newthread" placeholder="e.g. Snakebite deaths in rural farmers"></div>
-    <label for="f-stage">Main step your article contributes to</label>
+    <label for="f-stage">Level your article contributes to</label>
     <select id="f-stage"></select>
     <div id="f-stage-q" class="hint"></div>
   </fieldset>
@@ -151,7 +151,7 @@ GJ.load().then(data => {
   const params = new URLSearchParams(location.search);
   data.threads.forEach(t => $('f-thread').append(el('option', {value: t.id}, t.title)));
   $('f-thread').append(el('option', {value: '__new'}, '+ A new problem'));
-  data.stages.forEach(s => $('f-stage').append(el('option', {value: s.id}, `${s.n}. ${s.label}: ${s.question}`)));
+  data.stages.forEach(s => $('f-stage').append(el('option', {value: s.id}, `${GJ.tagOf(data, s.id)}: ${s.question}`)));
   data.articles.forEach(a => $('f-gjph').append(el('option', {value: a.id}, a.title)));
   if (params.get('thread')) $('f-thread').value = params.get('thread');
   if (params.get('stage')) $('f-stage').value = params.get('stage');

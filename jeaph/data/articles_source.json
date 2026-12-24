@@ -1,47 +1,86 @@
 {
- "_note": "Stages and problem threads of the evidence-to-action path. Articles live in jeaph/articles/*.qmd (front matter `jeaph:` block); scripts/build_journal_network.py combines them into network.json.",
+ "_note": "Levels (ICMR-style: detection and diagnosis (gap identification), descriptive, discovery, development, delivery), the stages under them, and problem threads of the evidence-to-action path. Articles live in jeaph/articles/*.qmd (front matter `jeaph:` block); scripts/build_journal_network.py combines them into network.json.",
+ "levels": [
+  {
+   "n": 1,
+   "id": "gap",
+   "name": "Detection and diagnosis",
+   "question": "What public health problem or evidence gap needs attention?"
+  },
+  {
+   "n": 2,
+   "id": "descriptive",
+   "name": "Descriptive",
+   "question": "How big is it, who is affected, where and when?"
+  },
+  {
+   "n": 3,
+   "id": "discovery",
+   "name": "Discovery",
+   "question": "Why does it happen?"
+  },
+  {
+   "n": 4,
+   "id": "development",
+   "name": "Development",
+   "question": "What could work, and does it work?"
+  },
+  {
+   "n": 5,
+   "id": "delivery",
+   "name": "Delivery",
+   "question": "How do we make it work at scale and in policy?"
+  }
+ ],
  "stages": [
   {
    "id": "signal",
    "n": 1,
-   "label": "Problem identification",
-   "question": "Is there a public health problem that needs attention?"
+   "label": "Gap identification",
+   "question": "What public health problem or evidence gap needs attention?",
+   "level": 1
   },
   {
    "id": "measure",
    "n": 2,
    "label": "Burden and distribution",
-   "question": "How large is the problem, and whom does it affect?"
+   "question": "How large is the problem, and whom does it affect?",
+   "level": 2
   },
   {
    "id": "understand",
    "n": 3,
    "label": "Determinants",
-   "question": "What causes it, and which factors change the risk?"
+   "question": "What causes it, and which factors change the risk?",
+   "level": 3
   },
   {
    "id": "solution",
    "n": 4,
    "label": "Intervention development",
-   "question": "What intervention could address it?"
+   "question": "What intervention could address it?",
+   "level": 4
   },
   {
    "id": "test",
    "n": 5,
    "label": "Effectiveness evaluation",
-   "question": "Does the intervention work, and at what cost?"
+   "question": "Does the intervention work, and at what cost?",
+   "level": 4
   },
   {
    "id": "implement",
    "n": 6,
    "label": "Implementation research",
-   "question": "How can the health system deliver it at scale?"
+   "question": "How can the health system deliver it at scale?",
+   "level": 5
   },
   {
    "id": "policy",
    "n": 7,
    "label": "Policy translation",
-   "question": "Has the evidence changed practice, guidelines or policy?"
+   "question": "Has the evidence changed practice, guidelines or policy?",
+   "level": 5
   }
  ],
  "threads": [
