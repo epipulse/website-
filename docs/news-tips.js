@@ -1,5 +1,5 @@
 /* AI suggestions for the reviewer: keep or hide, a few words why, and tags from a fixed list.
-   It follows the ground rules in data/review_rules.txt, or the admin's own version of them (Status tab).
+   It follows the ground rules in data/review_rules.txt, or the admin's own version of them (Set-up, AI rules).
    They only speed up reviewing: nothing is kept, hidden or shown to readers without a person.
    The robot asks Gemini every morning (scripts/suggest.py -> data/tips.json); cards it did not cover can be done by
    Ollama on the admin's laptop (laptop-ai.js) and are then shared with the team through Firebase. */

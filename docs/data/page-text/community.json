@@ -1,0 +1,53 @@
+{
+ "f": "community.qmd",
+ "blocks": [
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "Epinava Community"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "This space supports discussion on public health research, data analysis, and capacity building."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Start Here"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Welcome and community guidelines\n- Public health data analysis discussions\n- AI-assisted epidemiology workflows\n- Student and early-career questions"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Community Norms"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Be respectful and evidence-focused\n- Avoid sharing identifiable or sensitive data\n- Cite sources where possible\n- Keep discussions practical and reproducible"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Discussion Board"
+  },
+  {
+   "k": "-",
+   "lab": "Ready-made part"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[Join Epinava Community Discussions](https://github.com/pk041199/epipulse_public_health_data_analysis/discussions)"
+  }
+ ]
+}

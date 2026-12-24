@@ -1,0 +1,554 @@
+{
+ "f": "community_medicine/anc_pnc.qmd",
+ "blocks": [
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "Antenatal & Postnatal Case (ANC / PNC)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[← Back to Clinico-Social Case Taking](index.qmd) · Uses the [general proforma](general_proforma.qmd) for demographic, socio-economic, environmental and diet history."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**How to read each box:** 🔎 *Why we ask & public health relevance* · 🎓 *Viva* · 🆕 *Updates*"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "1. Identification of the mother"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Record:** name, age, husband's name, education, **age at marriage**, blood group and Rh type, the [obstetric formula](general_proforma.qmd#obstetric-formula) (G P L A, MTP), family folder number, MCP card / RCH ID, and a family tree."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🔎 Why we ask & public health relevance"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Age <18 or >35 years is a high-risk factor.\n- Age at marriage reveals **child marriage** and adolescent pregnancy.\n- Rh-negative mothers need anti-D prophylaxis.\n- The **RCH portal ID / MCP card** tracks the mother–child pair from pregnancy through immunisation."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is the Mother and Child Protection (MCP) card?** A. A joint MoHFW and MoWCD card that records ANC, delivery, PNC, the child's growth chart, immunisation and feeding counselling. It is held by the mother and filled in by the ANM and AWW."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. When is anti-D given?** A. To Rh-negative unsensitised mothers: 300 µg IM at 28 weeks (antenatal prophylaxis, where available), and within 72 hours of delivery of an Rh-positive baby, after abortion, MTP, ectopic pregnancy or any sensitising event."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "2. Present pregnancy: antenatal care"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "2.1 Time of registration and confirmation"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Record:** month of registration; how pregnancy was confirmed (urine pregnancy test at home with the Nischay kit, or at a facility); source of ANC (government or private); number of home visits by the ASHA or ANM."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is early registration? Why does it matter?** A. Registration **within 12 weeks**. It allows folic acid supplementation, dating of the pregnancy, early detection of anaemia, hypertension, GDM and infections, and planning for high-risk cases. NFHS-5: 70% of mothers had their first ANC visit in the first trimester."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is the recommended number of ANC visits?** A. India sets a **minimum of 4**: first by 12 weeks, second at 14–26 weeks, third at 28–34 weeks, fourth at 36 weeks to term. **WHO (2016) recommends 8 contacts.** NFHS-5: 58.1% of mothers had 4 or more ANC visits."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "2.2 Trimester-wise history and services"
+  },
+  {
+   "k": "-",
+   "lab": "Table",
+   "say": "Trimester Ask about Services expected --- --- --- First Excessive vomiting, bleeding PV, f"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva: Supplements"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is the IFA schedule in pregnancy (Anaemia Mukt Bharat)?** A. 1 tablet daily (**60 mg elemental iron + 500 µg folic acid**) from the 2nd trimester (week 14–16) for **180 days**, and again for 180 days postpartum. Anaemic mothers get therapeutic doses. Moderate–severe anaemia is treated with IV iron (iron sucrose or ferric carboxymaltose)."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What about calcium and deworming?** A. Calcium 500 mg elemental twice daily (with vitamin D) from 14 weeks, for 180 days in pregnancy and 180 days in lactation. Albendazole 400 mg single dose **after the first trimester**."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. Classify anaemia in pregnancy.** A. Hb <11 g/dL = anaemia. Mild 10–10.9; moderate 7–9.9; severe <7 g/dL. NFHS-5: 52.2% of pregnant women were anaemic."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. Name common side effects of IFA and how to counsel about them.** A. Nausea, epigastric discomfort, constipation, and black stools, which are harmless. Take it after meals or at bedtime, avoid tea and coffee within an hour, and take it with vitamin C-rich foods."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva: Td, weight gain, GDM"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is the tetanus schedule in pregnancy?** A. **Td** (tetanus–diphtheria) replaced TT in 2018. Td-1 early in pregnancy, Td-2 four weeks later. A single **Td booster** if the mother received 2 doses in a pregnancy within the last 3 years."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is the expected weight gain?** A. About **10–12 kg** for a woman of normal BMI, roughly 2 kg per month (about 0.5 kg per week) in the 2nd and 3rd trimesters. Low gain suggests undernutrition or IUGR. Sudden gain suggests pre-eclampsia."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. How is GDM screened in India?** A. A single-step **75 g OGTT** regardless of fasting state (DIPSI method). A 2-hour plasma glucose **≥140 mg/dL = GDM**. Test at the first visit and again at 24–28 weeks if negative (MoHFW 2018 guidelines)."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. When is quickening felt?** A. At 18–20 weeks in a primigravida and 16–18 weeks in a multigravida."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "2.3 Utilisation of schemes and Anganwadi services"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Record:** eligibility for and receipt of JSY, PMMVY and JSSK entitlements; Anganwadi services used (take-home ration, health education) and how often. If not used, why?"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is Janani Suraksha Yojana (2005)?** A. Conditional cash transfer for institutional delivery. Low-performing states: rural mother ₹1400 (ASHA ₹600); urban ₹1000 (ASHA ₹400). High-performing states: ₹700 rural and ₹600 urban, for BPL, SC and ST mothers."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What does JSSK (2011) entitle a mother to?** A. **Free and cashless** delivery including C-section, drugs, consumables, diagnostics, blood, diet (3 days after normal delivery, 7 days after C-section), and transport home → facility → referral → home. The same entitlements apply to sick infants up to 1 year."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is PMMVY?** A. Pradhan Mantri Matru Vandana Yojana: maternity benefit through direct benefit transfer. **₹5000 for the first child**, in instalments linked to registration, ANC and the child's immunisation. Since PMMVY 2.0 (Mission Shakti), **₹6000 for a second child if it is a girl**. The mother also gets the JSY benefit."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is PMSMA?** A. Pradhan Mantri Surakshit Matritva Abhiyan (2016): a fixed-day, free, quality ANC check-up by obstetricians or medical officers on the **9th of every month** in the 2nd and 3rd trimesters. High-risk mothers are flagged and followed up (extended PMSMA)."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. List the six ICDS services.** A. Supplementary nutrition, immunisation, health check-up, referral services, pre-school non-formal education, and nutrition and health education."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🆕 Updates"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **SUMAN (2019):** assured, dignified, respectful and free maternity and newborn care, with zero tolerance for denial of services.\n- **LaQshya (2017):** quality improvement in labour rooms and maternity OTs.\n- **Saksham Anganwadi & Poshan 2.0:** take-home ration and hot-cooked meals, tracked on the **Poshan Tracker**.\n- **Maternal mortality:** MMR **93 per 1,00,000 live births (SRS 2019–21)**, down from 130 (2014–16). The SDG target is <70. Check the latest SRS special bulletin."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "2.4 High-risk status"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. List high-risk factors in pregnancy.** A. **Maternal:** age <18 or >35 (elderly primi), height <145 cm, weight <38 kg (or BMI <18.5), grand multipara (≥4 deliveries), Rh-negative. **Past obstetric:** previous C-section, stillbirth, IUD, recurrent abortion, PPH, preterm birth, infertility treatment. **Present pregnancy:** severe anaemia (Hb <7), pre-eclampsia or eclampsia, APH, malpresentation, multiple pregnancy, hydramnios, GDM, post-dated pregnancy. **Medical:** heart disease, kidney disease, diabetes, TB, HIV, hepatitis, malaria, epilepsy, asthma, thyroid disorder, RTI/STI."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. Why give low-dose aspirin?** A. Aspirin 75–150 mg daily from 12 weeks until about 36 weeks reduces the risk of pre-eclampsia in high-risk women (WHO recommendation)."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "2.5 Follow-up of important events"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Record each visit: date, facility, advice and treatment given, BP, pallor/Hb, oedema, weight and fundal height. This shows **continuity of care** and any missed opportunities."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "3. Intranatal care"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Record:** date and place of delivery (home, SC, PHC, CHC, private); type (vaginal, instrumental, C-section); who attended; complications; days of hospital stay; outcome (live birth, stillbirth, abortion, MTP); baby's sex, weight and length, whether the baby cried at birth, birth injury, congenital defects."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is a skilled birth attendant? What do institutional delivery figures show?** A. An accredited health professional (doctor, nurse or midwife, or an ANM trained in SBA) skilled in normal delivery and in identifying and referring complications. Institutional births rose from 78.9% (NFHS-4) to 88.6% (NFHS-5) and **90.6% (NFHS-6, 2023–24)**."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. Name the \"six cleans\" of a clean delivery.** A. Clean hands, clean surface, clean blade, clean cord tie, clean cord stump care, and a clean towel to wrap the baby (some lists add clean perineum)."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is the partograph used for?** A. Plotting labour progress (cervical dilatation against time, with alert and action lines) and maternal and fetal condition, so that prolonged or obstructed labour is detected early. WHO's 2020 **Labour Care Guide** updates it."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. Define low birth weight.** A. Birth weight <2500 g, whatever the gestation. Very LBW <1500 g; extremely LBW <1000 g. NFHS-5: 18.2% of births (among those weighed)."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "4. Postnatal care"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Record mother:** temperature, lochia, fundal height, lactation, general condition. **Record baby:** cord, feeding, bowels, weight, immunisation (birth doses). Record home visits in the postnatal period."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. Describe normal lochia.** A. **Rubra** (red), days 1–4; **serosa** (pinkish), days 5–9; **alba** (white), days 10–15. Foul-smelling lochia suggests puerperal sepsis."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. How does the uterus involute?** A. The fundus is at the umbilicus on day 1 and comes down by about 1 cm (one finger-breadth) a day. It is not palpable above the symphysis pubis by about day 10–14."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is the HBNC schedule?** A. Home-Based Newborn Care visits by the ASHA: **days 3, 7, 14, 21, 28 and 42** after an institutional delivery (6 visits), plus **day 1** after a home delivery (7 visits). **HBYC** (Home-Based Young Child care) adds visits at 3, 6, 9, 12 and 15 months."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is the minimum stay after delivery?** A. At least **48 hours** after a normal delivery in a facility, to catch PPH, sepsis, eclampsia and newborn complications."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What are the recommendations for breastfeeding?** A. Initiate within **1 hour** of birth, give colostrum, give **no prelacteal feeds**, breastfeed exclusively for 6 months, start complementary feeding at 6 months, and continue breastfeeding to 2 years or beyond. The **MAA programme** (2016) promotes this. NFHS-5: early initiation 41.8%; exclusive breastfeeding under 6 months 63.7%."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is Kangaroo Mother Care?** A. Skin-to-skin contact plus exclusive breastfeeding for LBW and preterm babies. WHO (2022) recommends **immediate KMC** from birth for babies under 2000 g."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "5. Past obstetric history"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "For each previous pregnancy, record the date, place, ANC, maturity, duration of labour, type of delivery, puerperium, and the infant's outcome (live or stillborn), weight, sex and present health."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🔎 Why we ask & public health relevance"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Bad obstetric history predicts risk in the present pregnancy. A pattern of child deaths in the family points to poverty, birth spacing problems or genetic disease. The interval between births is a key determinant of child survival."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "6. Family planning"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Record:** do husband and wife know pregnancy can be prevented or postponed? Which methods do they know? What is their attitude? What do they use now or in the past, how was it chosen, and are they satisfied? If no method is used, why?"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is in the \"basket of choices\" under the national programme?** A. **Spacing:** condoms (Nirodh); combined OCP (Mala-N); **Chhaya** (centchroman, 30 mg twice weekly for 3 months, then weekly); **Antara** (injectable DMPA 150 mg IM every 3 months); IUCD (**Cu-T 380A**, 10 years; Cu-375, 5 years), including **PPIUCD** within 48 hours of delivery and post-abortion IUCD; emergency contraception. **Limiting:** female sterilisation (minilap, laparoscopic), male sterilisation (NSV)."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is the recommended birth spacing?** A. WHO: at least **24 months** from a live birth before attempting the next pregnancy. After a miscarriage or abortion, at least 6 months."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is unmet need for family planning?** A. The proportion of fecund, sexually active women who do not want a child soon (spacing) or at all (limiting) but are not using contraception. NFHS-5: 9.4%. India's TFR is **2.0** (NFHS-5), below replacement level (2.1)."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What does the MTP (Amendment) Act, 2021 provide?** A. Termination up to **20 weeks** on the opinion of one registered medical practitioner; **20–24 weeks** for special categories (survivors of rape or incest, minors, change in marital status, fetal anomalies, and others) on the opinion of two RMPs; beyond 24 weeks only for substantial fetal abnormalities, decided by a Medical Board. Contraceptive failure is a valid ground for **any woman**, married or not."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🆕 Updates"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Mission Parivar Vikas** (2016, expanded) covers high-fertility districts.\n- The **FP-LMIS** tracks contraceptive supplies.\n- Subdermal implants and the subcutaneous self-injectable DMPA (DMPA-SC) have been introduced in some states. Check the current state rollout."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "7. Sexually transmitted infections"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Record:** any RTI/STI symptoms, treatment received, place of treatment, and whether the husband was treated."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is syndromic management?** A. Treating RTIs and STIs according to the **syndrome** (for example, vaginal discharge or genital ulcer) using pre-packed, colour-coded drug kits (Kits 1–7) at **Suraksha clinics**, without waiting for lab confirmation. **Partner treatment** is essential to prevent reinfection."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is EMTCT?** A. Elimination of Mother-To-Child Transmission of HIV and syphilis. It involves universal antenatal screening for HIV and syphilis, lifelong ART for HIV-positive mothers, infant prophylaxis (nevirapine), and benzathine penicillin for syphilis."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "8. Personal, occupational and social history"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Record addiction, hygiene, appetite and sleep, emotional support, type and nature of work, whether work continued during pregnancy, and wages. Also record PDS use, Anganwadi and SHG membership."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What does the Maternity Benefit (Amendment) Act, 2017 provide?** A. **26 weeks** of paid maternity leave for the first two children (12 weeks from the third child); 12 weeks for adopting and commissioning mothers; a crèche in establishments with 50 or more employees; and a work-from-home option. These provisions continue under the Social Security Code."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "9. Customs and cultural practices"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Record ceremonies (such as *Valaikaapu* or *Godh bharai*), food taboos in pregnancy and the puerperium (avoiding papaya, \"hot\" foods, eating less to have a small baby), and knowledge, attitude and practice about nutrition, child care and contraception."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🔎 Why we ask & public health relevance"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Cultural practices can be **harmful** (restricting food in pregnancy, prelacteal feeds, discarding colostrum, applying cow-dung to the cord), **neutral**, or **beneficial** (rest, family support, extra food during ceremonies). Behaviour change communication should build on the beneficial ones and correct the harmful ones respectfully."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "10. Summary, diagnosis and management"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "Summary template: \"Mrs X, aged __, married for __ years, in her __ pregnancy at __ months "
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Then list **positive and negative factors**, **levels of failure**, and the **comprehensive diagnosis**, covering physical, mental and social dimensions. Plan management for the [individual, family and community](general_proforma.qmd#management): for example, birth preparedness and complication readiness, IFA adherence, PMSMA follow-up, scheme enrolment, family planning counselling, and ASHA home visits."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "🎓 Viva"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What is Birth Preparedness and Complication Readiness (BPCR)?** A. Planning in advance: identify a skilled attendant and facility, arrange transport (dial 102 or 108), save money, arrange a blood donor, know the danger signs, and choose who will look after the home and children."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Q. What are the danger signs in pregnancy?** A. Bleeding PV, severe headache or blurred vision, convulsions, high fever, severe abdominal pain, swelling of the face and hands, reduced fetal movements, leaking of fluid, and breathlessness."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[← Back to Clinico-Social Case Taking](index.qmd) · [General proforma](general_proforma.qmd) · [Under-five](under5_pem.qmd) · [NCD](ncd.qmd) · [TB](tuberculosis.qmd) · [Geriatric](geriatric.qmd)"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "References"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Park K. *Park's Textbook of Preventive and Social Medicine*. 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Chapters: Preventive Medicine in Obstetrics, Paediatrics and Geriatrics; Demography and Family Planning."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "2. Ministry of Health and Family Welfare. Guidelines for Antenatal Care and Skilled Attend"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Ministry of Health and Family Welfare. *Diagnosis and Management of Gestational Diabetes Mellitus: Technical and Operational Guidelines*. New Delhi; 2018."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "4. Ministry of Health and Family Welfare. Anaemia Mukt Bharat: Intensified National Iron P"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "World Health Organization. *WHO recommendations on antenatal care for a positive pregnancy experience*. Geneva: WHO; 2016."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "6. Ministry of Women and Child Development. Pradhan Mantri Matru Vandana Yojana (PMMVY) gu"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "The Medical Termination of Pregnancy (Amendment) Act, 2021. Gazette of India; 2021."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "8. Office of the Registrar General of India. Special Bulletin on Maternal Mortality in Ind"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "9. International Institute for Population Sciences. NFHS-5 (2019–21) India Report and NFHS"
+  }
+ ]
+}

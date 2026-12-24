@@ -1,0 +1,169 @@
+{
+ "f": "public_health_data_analysis.qmd",
+ "blocks": [
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Purpose"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "This page is the central academic and technical resource index for Epinava. It is designed to support research quality, reproducibility, ethics, and implementation readiness across all internal divisions."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Academic Objective"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Epinava resources are developed to:"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Strengthen protocol-to-publication research workflows\n- Improve evidence quality in public health decision-making\n- Build practical skills in epidemiology, analytics, and implementation\n- Standardize documentation, data governance, and reproducibility\n- Support collaborative work across research, program, and systems teams"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Core Resource Collection"
+  },
+  {
+   "k": "-",
+   "lab": "List with extra formatting",
+   "say": "- [AI-assisted Data Cleaning Workflow](ai_with_r.qmd) Practical R workflow for de-identifi"
+  },
+  {
+   "k": "-",
+   "lab": "List with extra formatting",
+   "say": "- [Community](community.qmd) Discussion space for technical questions, peer support, and m"
+  },
+  {
+   "k": "-",
+   "lab": "List with extra formatting",
+   "say": "- [Transparency](transparency.qmd) Legal structure, governance framework, and pre-launch o"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Resource Architecture by Internal Division"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "1) Research and Evidence Division"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Protocol templates\n- Study design and methods notes\n- Evidence synthesis and review workflows\n- Manuscript and reporting guides"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "2) Public Health Implementation Division"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Program design templates\n- Field implementation SOPs\n- Community intervention documentation tools\n- Operational learning notes"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "3) Collaboration and Partnerships Division"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Collaboration framework notes\n- Partner onboarding documents\n- CSR-alignment concept notes\n- Joint implementation documentation standards"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "4) Accounts and Legal Compliance Division"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Compliance checklist templates\n- Statutory reporting tracker formats\n- Donation policy and governance documentation\n- Basic audit-preparedness templates"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "5) Software and Systems Division"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Data pipeline setup guides\n- Reproducible coding conventions\n- Version control and release notes templates\n- Data interoperability and export standards"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "6) Education and Fellowship Division"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Learning modules for students and professionals\n- Workshop and mentorship materials\n- Fellowship and internship learning pathways\n- Competency tracking templates"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "7) Monitoring, Evaluation, Impact, and Ethics Division"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Indicator frameworks\n- M&E toolkits\n- Ethics and data responsibility checklists\n- Impact reporting templates (to be activated post-launch)"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "8) Grants, Funding, and Resource Mobilization Division"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Concept note templates\n- Grant narrative and budget drafting guides\n- Funding opportunity tracker formats\n- Donor communication structure templates"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Recommended Path for New Users"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. Start with the [AI-assisted Data Cleaning Workflow](ai_with_r.qmd)\n2. Review legal and operational status on [Transparency](transparency.qmd)\n3. Use division-specific templates relevant to your workstream\n4. Discuss practical challenges in [Community](community.qmd)\n5. Archive outputs with clear versioning and data dictionaries"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Archive"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "The earlier long-form draft remains available: [Legacy technical page](public_health_data_analaysis.qmd)"
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 /* Turns a prepared list of funding calls (from a newsletter, for example) into separate review cards.
-   Used by admin.html, Add new > "Import a list of calls". Nothing here is shown to readers: every imported
+   Used by admin.html, Add > "A list of calls". Nothing here is shown to readers: every imported
    call is saved with hold = true, and the public page leaves it out until a reviewer keeps it.
    OppImport.parse(text) -> rows; OppImport.check(rows, known, today) -> the same rows with .state:
    'new', 'same' (already listed), 'closed', 'fix' (title or the funder's own link is missing). */

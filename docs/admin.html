@@ -306,49 +306,78 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <script src="health-tools/ses-calc.js"></script>
 <script src="review-stats.js?v=241224"></script>
 <script src="visits.js?v=241224"></script>
+<script src="admin-pages.js?v=241224"></script>
 <div id="adm" class="adm">
   <header class="adm-head">
-    <h1>Epinava review</h1>
+    <h1>Epinava admin</h1>
     <div id="adm-user" class="adm-user"></div>
   </header>
 
   <div id="adm-msg" class="adm-msg">Loading…</div>
 
   <div id="adm-main" hidden="">
-    <nav class="adm-tabs" role="tablist">
-      <button type="button" data-deck="news">News <b id="c-news"></b></button>
-      <button type="button" data-deck="calls">Funding calls <b id="c-calls"></b></button>
-      <button type="button" data-deck="events">Conferences &amp; workshops <b id="c-events"></b></button>
-      <button type="button" data-deck="jobs" hidden="">Jobs &amp; postdocs <b id="c-jobs"></b></button>
-      <button type="button" data-deck="looks" hidden="">Look-ups <b id="c-looks"></b></button>
-      <button type="button" data-deck="sums" hidden="">Check summaries <b id="c-sums"></b></button>
-      <button type="button" data-deck="reports">Reader reports <b id="c-reports"></b></button>
-      <button type="button" data-deck="same" hidden="">Same call? <b id="c-same"></b></button>
-      <button type="button" data-deck="unsure" hidden="">Not sure <b id="c-unsure"></b></button>
-      <button type="button" data-deck="history">Reviewed</button>
-      <button type="button" data-deck="add">＋ Add new</button>
-      <button type="button" data-deck="me">Me</button>
-      <button type="button" data-deck="team" hidden="">Team <b id="c-team"></b></button>
-      <button type="button" data-deck="stats" hidden="">Analytics</button>
-      <button type="button" data-deck="status">Status</button>
+    <!-- The page has a few areas (bar at the bottom of a phone), and each area has its own row of tabs. A tab opens a
+         deck of cards or a section; data-part names the piece of the section. Who sees which tab: showTabs(). -->
+    <nav class="adm-areas" id="areas" aria-label="Parts of the admin page">
+      <button type="button" data-area="review"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M4 5h12v14H4zM19 8v12H8M7 12l2.5 2.5L13.5 10"></path></svg><span>Review</span><b id="n-review"></b></button>
+      <button type="button" data-area="add"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg><span>Add</span><b id="n-add"></b></button>
+      <button type="button" data-area="site"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 9h16M7 13h5M7 16h8"></path></svg><span>Website</span><b id="n-site"></b></button>
+      <button type="button" data-area="people"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.5a3.5 3.5 0 0 1 0 6.3M18 14.6c2.2.8 3.5 2.7 3.5 5.4"></path></svg><span>People</span><b id="n-people"></b></button>
+      <button type="button" data-area="me"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.5 20.5c0-4 3.3-6.5 7.5-6.5s7.5 2.5 7.5 6.5"></path></svg><span>Me</span><b id="n-me"></b></button>
+      <button type="button" data-area="setup"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M15 4.5v5M9 14.5v5"></path></svg><span>Set-up</span><b id="n-setup"></b></button>
+    </nav>
+    <nav class="adm-tabs" aria-label="In this part">
+      <button type="button" data-in="review" data-deck="news">News <b id="c-news"></b></button>
+      <button type="button" data-in="review" data-deck="calls">Funding calls <b id="c-calls"></b></button>
+      <button type="button" data-in="review" data-deck="events">Conferences &amp; workshops <b id="c-events"></b></button>
+      <button type="button" data-in="review" data-deck="jobs" hidden="">Jobs &amp; postdocs <b id="c-jobs"></b></button>
+      <button type="button" data-in="review" data-deck="looks" data-part="today" hidden="">Look-ups <b id="c-looks"></b></button>
+      <button type="button" data-in="review" data-deck="sums" hidden="">Check summaries <b id="c-sums"></b></button>
+      <button type="button" data-in="review" data-deck="reports">Reader reports <b id="c-reports"></b></button>
+      <button type="button" data-in="review" data-deck="same" hidden="">Same call? <b id="c-same"></b></button>
+      <button type="button" data-in="review" data-deck="unsure" hidden="">Not sure <b id="c-unsure"></b></button>
+      <button type="button" data-in="review" data-deck="history">Reviewed</button>
+      <button type="button" data-in="add" data-deck="add" data-part="one">One item</button>
+      <button type="button" data-in="add" data-deck="add" data-part="import" hidden="">A list of calls</button>
+      <button type="button" data-in="add" data-deck="add" data-part="list">Added so far</button>
+      <button type="button" data-in="site" data-deck="pages" hidden="">Pages</button>
+      <button type="button" data-in="site" data-deck="menu" hidden="">Menu</button>
+      <button type="button" data-in="site" data-deck="changes" hidden="">Changes <b id="c-changes"></b></button>
+      <button type="button" data-in="site" data-deck="stats" data-part="site" hidden="">Visits</button>
+      <button type="button" data-in="people" data-deck="team" data-part="assign" hidden="">Who reviews what <b id="c-team"></b></button>
+      <button type="button" data-in="people" data-deck="team" data-part="invite" hidden="">Invite</button>
+      <button type="button" data-in="people" data-deck="team" data-part="awards" hidden="">Awards</button>
+      <button type="button" data-in="people" data-deck="stats" data-part="work" hidden="">Work done</button>
+      <button type="button" data-in="setup" data-deck="status" data-part="src" hidden="">Pages the robot reads</button>
+      <button type="button" data-in="setup" data-deck="looks" data-part="all" hidden="">Pages people check</button>
+      <button type="button" data-in="setup" data-deck="status" data-part="jobs" hidden="">Jobs and postdocs</button>
+      <button type="button" data-in="setup" data-deck="status" data-part="rules" hidden="">AI rules</button>
+      <button type="button" data-in="setup" data-deck="status" data-part="runs">Robots</button>
+      <button type="button" data-in="setup" data-deck="status" data-part="links">Links</button>
+      <button type="button" data-in="me" data-deck="me" data-part="profile">My profile</button>
+      <button type="button" data-in="me" data-deck="me" data-part="awards">My awards</button>
+      <button type="button" data-in="me" data-deck="me" data-part="done">My reviews</button>
+      <button type="button" id="tabs-more" hidden=""></button>
     </nav>
 
     <section id="deck-wrap">
       <div class="rv-top"><button type="button" id="rv-menu">☰ Menu</button><span id="rv-say"></span></div>
       <p class="rv-open"><button type="button" class="adm-btn" id="rv-go">Review full screen</button></p>
       <div class="share" id="share-bar" hidden=""><span id="share-txt"></span> <button type="button" id="share-all" class="adm-btn ghost" hidden=""></button></div>
+      <details id="rv-find"><summary>Find or filter cards</summary>
       <div class="kw" id="kw-bar">
         <input id="kw" type="search" placeholder="Find cards by word, e.g. inaugur, webinar, ranking" aria-label="Find cards by word">
         <span id="kw-n" class="adm-small"></span>
         <button type="button" id="kw-hide" class="adm-btn" hidden="">Hide all</button>
         <button type="button" id="kw-undo" class="adm-btn ghost" hidden="">Undo</button>
       </div>
-      <div id="tip-bar" hidden=""><span id="tip-say" class="adm-small"></span> <button type="button" class="adm-btn ghost" id="tip-list" hidden=""></button> <button type="button" class="adm-btn ghost" id="tip-run" hidden="">Ask this laptop's AI</button><div id="tip-box"></div></div>
       <div class="kw" id="label-bar" hidden="">
         <select id="f-for" aria-label="Show cards for"></select>
         <select id="f-pay" aria-label="Show cards that pay for"></select>
       </div>
       <div class="kw" id="area-bar" hidden=""><select id="f-dom" aria-label="Show cards of one domain"></select></div>
+      </details>
+      <div id="tip-bar" hidden=""><span id="tip-say" class="adm-small"></span> <button type="button" class="adm-btn ghost" id="tip-list" hidden=""></button> <button type="button" class="adm-btn ghost" id="tip-run" hidden="">Ask this laptop's AI</button><div id="tip-box"></div></div>
       <div id="stack" class="stack" aria-live="polite"></div>
       <p class="rv-tip" id="rv-tip"></p>
       <div class="adm-actions" id="acts">
@@ -358,13 +387,15 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
         <button type="button" class="act pin" data-act="pinned" title="Pin to the top (P key)" aria-label="Pin">★</button>
         <button type="button" class="act yes" data-act="approved" title="Keep (→ key)" aria-label="Keep">✓</button>
       </div>
+      <details class="how"><summary>How this works</summary>
       <p class="adm-hint" id="hint-sums" hidden="">The AI wrote these summaries after the card was kept, so nobody has checked them. Swipe <b>right</b> if it is right (edit it first if you like), <b>left</b> to leave the summary out. The card itself stays on the website.</p>
       <p class="adm-hint" id="hint-items">Swipe <b>right</b> to keep (for a funding call or event you will be asked for missing dates), <b>left</b> to hide, <b>up</b> if you are <b>not sure</b> (the admin decides)<span id="pin-hint">; ★ pins a headline to the top</span>. To scroll the page, touch outside the card. Keys: ← → ↑, P to pin, Z to undo.</p>
-      <p class="brief-count" id="brief-count" hidden=""></p>
       <p class="adm-hint" id="hint-same" hidden="">Are these two the same call? <b>Yes</b> (swipe right) makes one card with the funder's own link. <b>No</b> (swipe left) keeps both. You are asked only once.</p>
-      <div id="same-list"></div>
       <p class="adm-hint" id="hint-unsure" hidden="">Cards volunteers were not sure about. Swipe <b>right</b> to keep, <b>left</b> to hide.</p>
       <p class="adm-hint" id="hint-reports" hidden="">Open the page, correct it if the reader is right, then swipe <b>right</b> for <b>fixed</b>; swipe <b>left</b> to <b>dismiss</b>. To take a card down, use <b>Remove this card from the website</b> on the report, or find it under <b>Reviewed</b>.</p>
+      </details>
+      <p class="brief-count" id="brief-count" hidden=""></p>
+      <div id="same-list"></div>
     </section>
 
     <section id="history" hidden="">
@@ -374,6 +405,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
     </section>
 
     <section id="looks" hidden="">
+      <div data-part="today">
       <h2 class="anchored">Look-ups</h2>
       <p class="adm-small">Official pages that a person checks: sites the robot can't read, funding that opens once a year, and yearly conferences. Up to five a day are suggested, by the months a call or event is expected. Open the page yourself, or press Look up with AI: the AI looks only when you ask, the same day, and what it finds comes as review cards.</p>
       <h3 class="anchored">Suggested for today</h3>
@@ -382,8 +414,11 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
       <details id="l-more" hidden=""><summary></summary><div id="l-more-list"></div></details>
       <h3 class="anchored">Coming up</h3>
       <div id="l-next"></div>
+      </div>
+      <div data-part="all">
       <div id="l-own" hidden="">
-        <h3 class="anchored">All look-ups: who checks them, and how often</h3>
+        <h2 class="anchored">Pages people check</h2>
+        <p class="adm-small">Who checks each page, and how often. What is due today is under Review, Look-ups.</p>
         <input id="l-search" type="search" class="adm-search" placeholder="Find a look-up, e.g. DHR, conference" aria-label="Find a look-up">
         <div id="l-all"></div>
         <h3 class="anchored">Add a look-up</h3>
@@ -398,23 +433,29 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
           <div><button type="submit" class="adm-btn">Add the look-up</button> <span id="l-ok" class="adm-small" aria-live="polite"></span></div>
         </form>
       </div>
+      </div>
     </section>
 
     <section id="stats" hidden="">
-      <h2 class="anchored">Analytics</h2>
-      <div class="kw"><label class="adm-small">Period <select id="s-days"><option value="7">Last 7 days</option><option value="30" selected="">Last 30 days</option><option value="90">Last 90 days</option></select></label></div>
+      <h2 id="s-title" class="anchored">Visits</h2>
+      <div class="kw left"><label class="adm-small">Period <select id="s-days"><option value="7">Last 7 days</option><option value="30" selected="">Last 30 days</option><option value="90">Last 90 days</option></select></label></div>
+      <div data-part="site">
       <h3 class="anchored">Visits to the website</h3>
       <div id="s-visits"></div>
-      <h3 class="anchored">Volunteers' work</h3>
+      <h3 class="anchored">What readers see now</h3>
+      <div id="s-live"></div>
+      </div>
+      <div data-part="work">
+      <h3 class="anchored">Volunteers</h3>
       <p class="adm-small">To see who needs fewer or more cards, and to thank people. It is not a ranking: some regions simply have more cards.</p>
       <div id="s-people"></div>
       <h3 class="anchored">Reviewing</h3>
       <div id="s-review"></div>
-      <h3 class="anchored">What readers see now</h3>
-      <div id="s-live"></div>
+      </div>
     </section>
 
     <section id="add" hidden="">
+      <div data-part="one">
       <p class="share" id="add-for" hidden=""></p>
       <h2 class="anchored">Add something the robot missed</h2>
       <p class="adm-small">It appears on the website within a few minutes, with <em>Added by</em> and your name. Please copy facts from the official announcement and link to it.</p>
@@ -438,6 +479,8 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
         </div>
         <button type="submit" class="adm-btn">Add to the website</button> <span id="a-msg" class="adm-small"></span>
       </form>
+      </div>
+      <div data-part="import">
       <div id="imp" hidden="">
         <h2 class="anchored">Import a list of calls</h2>
         <p class="adm-small">For a newsletter or web page that lists many calls. Paste a prepared table, one call to a line, and each becomes its own review card. Readers see a call only after someone keeps it.</p>
@@ -451,67 +494,95 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
         <div id="i-list"></div>
         <button type="button" class="adm-btn" id="i-save" hidden=""></button>
       </div>
+      </div>
+      <div data-part="list">
       <h2 class="anchored">Added by the team <small id="a-count"></small></h2>
       <div id="a-list"></div>
+      </div>
     </section>
 
     <section id="me" hidden="">
+      <div data-part="profile">
       <h2 class="anchored">My profile</h2>
       <p class="adm-small">This name appears on the website as <em>Added by …</em> on the items you keep, and on the Volunteer page with your contributions.</p>
-      <label class="row adm-small"><input type="checkbox" id="me-swipe"> Swipe cards with a finger (untick to use only the buttons)</label>
-      <h2 class="anchored">My awards</h2>
-      <div id="me-awards"></div>
       <form id="me-form" class="adm-form">
         <label>Name shown on the website <input id="me-name" maxlength="60" required=""></label>
         <label class="row"><input type="checkbox" id="me-show"> Show my name publicly (otherwise “Epinava volunteer”)</label>
         <button type="submit" class="adm-btn">Save</button> <span id="me-saved" class="adm-small"></span>
       </form>
-      <h2 class="anchored">My contributions <small id="me-count"></small></h2>
+      <h3 class="anchored">Reviewing</h3>
+      <label class="row adm-small"><input type="checkbox" id="me-swipe"> Swipe cards with a finger (untick to use only the buttons)</label>
+      </div>
+      <div data-part="awards">
+      <h2 class="anchored">My awards</h2>
+      <div id="me-awards"></div>
+      </div>
+      <div data-part="done">
+      <h2 class="anchored">My reviews <small id="me-count"></small></h2>
       <div id="me-list"></div>
+      </div>
     </section>
 
     <section id="team" hidden="">
-      <h2 class="anchored">Team</h2>
-      <h3 class="anchored">1. What I review myself</h3>
+      <div data-part="assign">
+      <h2 class="anchored">Who reviews what</h2>
+      <h3 class="anchored">Volunteers</h3>
+      <p class="adm-small">Tap a person to open them. Change <b>Waiting</b> to <b>Volunteer</b>, then tick what they review. Under regions, who it is for and what it pays for, nothing ticked means all. Calls whose labels are not stated, or match nobody, come to you. <b>Removed</b> people can no longer save anything.</p>
+      <div id="team-list"></div>
+      <h3 class="anchored">What I review myself</h3>
       <p class="adm-small">Tick the regions you want to see each day. Everything else waits for the volunteers below, and you can always press <b>Show all</b> above the cards.</p>
       <div id="my-lanes" class="tm"></div>
-      <h3 class="anchored">2. Invite a volunteer</h3>
-      <p class="adm-small">Send this message. After they sign in, they appear in step 3 as <b>Waiting</b>.</p>
+      <h3 class="anchored">Is everything covered?</h3>
+      <div id="coverage"></div>
+      </div>
+      <div data-part="invite">
+      <h2 class="anchored">Invite a volunteer</h2>
+      <p class="adm-small">Send this message. After they sign in, they appear under Who reviews what as <b>Waiting</b>.</p>
       <textarea id="invite" class="invite" rows="6" readonly=""></textarea>
       <button type="button" class="adm-btn" id="invite-copy">Copy message</button> <span id="invite-ok" class="adm-small"></span>
-      <h3 class="anchored">3. Assign the work</h3>
-      <p class="adm-small">Change <b>Waiting</b> to <b>Volunteer</b>, then tick what they review. Under regions, who it is for and what it pays for, nothing ticked means all. Calls whose labels are not stated, or match nobody, come to you. <b>Removed</b> people can no longer save anything.</p>
-      <div id="team-list"></div>
-      <h3 class="anchored">4. Active days and awards</h3>
+      </div>
+      <div data-part="awards">
+      <h2 class="anchored">Active days and awards</h2>
       <p class="adm-small">Benefits follow total active days; streaks are for recognition. Times are in India time.</p>
       <form id="aw-form" class="kw"><label>Cards for an active day <input type="number" id="aw-min" min="1" max="50"></label><label>Bronze, Silver, Gold (days) <input id="aw-days" pattern="\s*\d+\s*,\s*\d+\s*,\s*\d+\s*"></label><label>Streak badges (days) <input id="aw-streaks" pattern="\s*\d+\s*,\s*\d+\s*,\s*\d+\s*"></label><button type="submit" class="adm-btn ghost">Save</button> <span id="aw-ok" class="adm-small"></span></form>
       <button type="button" class="adm-btn" id="aw-csv">Download volunteers (CSV)</button>
-      <h3 class="anchored">5. Jobs and postdocs</h3>
-      <p class="adm-small">For people with an MD in Community Medicine, an MPH or a PhD. Start with <b>Team only</b> to review the first cards, then choose <b>On the website</b>.</p>
-      <select id="jobs-on" class="kwsel"><option value="">Off: nothing is collected</option><option value="team">Team only: collected and reviewed, readers don't see them</option><option value="live">On the website: readers see the posts you keep</option></select> <span id="jobs-ok" class="adm-small"></span>
-      <h3 class="anchored">6. Is everything covered?</h3>
-      <div id="coverage"></div>
+      </div>
     </section>
+
+    <section id="site" hidden=""></section>
 
     <section id="status" hidden="">
       <div id="src" hidden="">
-        <h2 class="anchored">Funders and organisers we check</h2>
+        <div data-part="src">
+        <h2 class="anchored">Pages the robot reads</h2>
         <p class="adm-small">The robot reads these pages every morning. Untick one to stop reading it. Red means it failed or changed, so look at the page yourself.</p>
         <p id="ai-say" class="adm-small"></p>
         <button type="button" class="adm-btn ghost" id="ai-run" hidden="">Use this laptop's AI</button>
         <div id="src-list"></div>
         <form id="src-form" class="kw"><input id="src-name" maxlength="100" placeholder="Name, e.g. Wellcome" required=""><input id="src-url" type="url" placeholder="https:// page that lists the calls" required=""><select id="src-kind"><option value="calls">Funding calls</option><option value="events">Conferences, workshops</option><option value="jobs">Jobs, postdocs</option></select><button type="submit" class="adm-btn">Add</button></form>
         <p id="src-ok" class="adm-small"></p>
+        </div>
+        <div data-part="rules">
         <h2 class="anchored">Rules the AI follows for news</h2>
         <p class="adm-small">It suggests keep or hide by these rules. You still decide on every card.</p>
         <textarea id="rules" class="invite" rows="12" maxlength="3000"></textarea>
         <button type="button" class="adm-btn" id="rules-save">Save the rules</button> <button type="button" class="adm-btn ghost" id="rules-reset">Use the starting rules</button> <span id="rules-ok" class="adm-small"></span>
+        </div>
       </div>
+      <div data-part="jobs">
+      <h2 class="anchored">Jobs and postdocs</h2>
+      <p class="adm-small">For people with an MD in Community Medicine, an MPH or a PhD. Start with <b>Team only</b> to review the first cards, then choose <b>On the website</b>.</p>
+      <select id="jobs-on" class="kwsel"><option value="">Off: nothing is collected</option><option value="team">Team only: collected and reviewed, readers don't see them</option><option value="live">On the website: readers see the posts you keep</option></select> <span id="jobs-ok" class="adm-small"></span>
+      </div>
+      <div data-part="runs">
       <h2 class="anchored">Robots</h2>
       <p class="adm-small">Automatic jobs that keep the website up to date. Red means the last run failed: open it on GitHub to see why (often a temporary feed problem that fixes itself the next day).</p>
       <div id="runs">Loading…</div>
+      </div>
+      <div data-part="links">
       <h2 class="anchored">Links</h2>
       <ul id="links" class="adm-links"></ul>
+      </div>
     </section>
   </div>
 </div>
@@ -672,6 +743,51 @@ body.rv-full{overflow:hidden}body.rv-full #quarto-header{visibility:hidden}
 .adm-links li{border:1px solid #dde6e2;border-radius:10px;padding:.5rem .8rem}
 .adm-links small{display:block;color:#5f6f69}
 @media(max-width:600px){.stack{height:520px}.stack.tall{height:740px}.card h3{font-size:1.08rem}}
+/* ---- layout: areas, tabs, tidy boxes ---- */
+.adm [hidden]{display:none !important}
+.adm-areas{display:flex;gap:.4rem;margin:.9rem 0 .2rem;border-bottom:1px solid #dde6e2}
+.adm-areas button{position:relative;display:flex;align-items:center;gap:.5rem;border:0;background:none;color:#3d4f49;font-weight:600;padding:.6rem .9rem;min-height:48px;border-bottom:3px solid transparent}
+.adm-areas svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.adm-areas button.active{color:#0e6b61;border-bottom-color:#0e6b61}
+.adm-areas b{background:#9f1239;color:#fff;border-radius:999px;padding:0 .4rem;font-size:.72rem;line-height:1.35rem;min-width:1.35rem;text-align:center}.adm-areas b:empty{display:none}
+.adm-tabs{margin:.7rem 0}.adm-tabs button{min-height:40px}
+#tabs-more{border-style:dashed;color:#4b5a55;background:none}
+.adm button:focus-visible,.adm summary:focus-visible,.adm a:focus-visible{outline:3px solid #f2b632;outline-offset:2px}
+.adm-who{display:flex;align-items:center;gap:.5rem;border:0;background:none;color:#475569;padding:.2rem;min-height:44px;min-width:44px;justify-content:center}.adm-who i{font-style:normal;font-size:1.5rem;color:#0e6b61}
+#rv-find,.how{max-width:520px;margin:.5rem auto}#rv-find summary,.how summary{cursor:pointer;color:#0e6b61;font-weight:600;font-size:.92rem;padding:.45rem 0;min-height:40px}.how .adm-hint{text-align:left}
+.kw.left{margin-left:0}.adm section h2{margin-top:.6rem;border:0}.empty .adm-btn{margin-top:.6rem}
+details.tm{display:block;padding:0}details.tm summary{cursor:pointer;padding:.75rem 1rem;min-height:48px}details.tm summary small{display:block;color:#5f6f69;margin-left:1.1rem}
+.tm-in{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;padding:.2rem 1rem .9rem}
+.st{display:inline-block;font-size:.75rem;font-weight:700;border-radius:6px;padding:.05rem .45rem;margin-left:.3rem;background:#e8eefc;color:#1e3a8a;white-space:nowrap}.st.pending,.st.wait{background:#fef3c7;color:#854d0e}.st.volunteer,.st.ok{background:#dcfce7;color:#166534}.st.removed,.st.hid{background:#e7e5e4;color:#44403c}.st.bad{background:#fde2e2;color:#9f1239}
+/* ---- the website's pages ---- */
+.adm #site{max-width:860px;margin:0 auto}
+#site .top{display:flex;justify-content:space-between;align-items:center;gap:.6rem;flex-wrap:wrap}#site .top h2{margin:.4rem 0}
+.sp-wait{background:#fff7e0;border:1px solid #f0d98c;border-radius:12px;padding:.7rem .9rem;margin:.6rem 0}.sp-wait p{margin:0 0 .5rem}.sp-wait .adm-btn{display:inline-block;text-decoration:none}
+.sp-rule{background:#fff7f7;border:1px solid #f3b4b4;border-radius:12px;padding:.8rem 1rem;margin:.6rem 0}.sp-rule pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;border:1px solid #e3c9c9;border-radius:8px;padding:.6rem;font-size:.82rem;user-select:all}
+.sp-row{display:flex;width:100%;text-align:left;align-items:center;gap:.6rem;border:0;border-bottom:1px solid #e6ecea;background:none;padding:.7rem .2rem;min-height:56px;color:inherit}.sp-row span.m{flex:1;min-width:0}.sp-row strong{color:#113f47}.sp-row small{display:block;color:#5f6f69}.sp-row::after{content:"›";font-size:1.4rem;color:#8a9a94}
+.sp-back{border:0;background:none;color:#0e6b61;font-weight:600;padding:.5rem 0;min-height:44px}
+.sp-acts{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0}.sp-acts .adm-btn{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.adm-btn.warn{background:#fff;color:#9f1239;border-color:#e0a3a3}#site .ghost,.sp-ed .ghost{background:#fff;color:#0e6b61;border:1px solid #0e6b61}
+#site .adm-form{max-width:none}#site .adm-form textarea{min-height:9rem;line-height:1.5}
+.sp-b{display:block;width:100%;text-align:left;border:1px solid transparent;border-left:3px solid #cfe2da;background:none;border-radius:4px 10px 10px 4px;padding:.5rem .7rem;margin:.3rem 0;min-height:44px;color:#1f2d29;overflow-wrap:anywhere;white-space:pre-line;line-height:1.5}
+.sp-b:hover,.sp-b:focus-visible{background:#f1f7f4;border-color:#0e6b61}.sp-b.h{font-weight:700;color:#113f47;font-size:1.08rem;margin-top:.9rem}.sp-b.wait{background:#fff7e0;border-left-color:#d9a514}.sp-b small{display:block;color:#5f6f69;font-weight:400;font-size:.78rem}
+.sp-b.fixed{color:#5f6f69;border-left-style:dashed;font-size:.88rem;min-height:0}
+.sp-g{border:1px solid #dde6e2;border-radius:12px;padding:.6rem .8rem;margin:.7rem 0}.sp-gh{display:flex;align-items:center;gap:.3rem;font-weight:700}.sp-gh span,.sp-i span{flex:1;min-width:0;overflow-wrap:anywhere}
+.sp-i{display:flex;align-items:center;gap:.3rem;border-top:1px solid #eef2f0;min-height:48px}.sp-i.line span{color:#5f6f69;font-size:.85rem}
+.sp-k{border:1px solid #b7c4bf;background:#fff;border-radius:10px;width:44px;height:44px;flex:none;color:#0e6b61;font-size:1.05rem;padding:0}.sp-k:disabled{opacity:.3}
+.sp-e{background:#f6faf8;border-radius:10px;padding:.7rem;margin:.2rem 0 .7rem;display:grid;gap:.6rem}.sp-e label{display:grid;gap:.2rem;font-size:.88rem;font-weight:600}.sp-e input,.sp-e select,.sp-add{width:100%;min-height:44px;border:1px solid #b7c4bf;border-radius:8px;padding:.4rem .6rem;font:inherit;background:#fff}.sp-add{margin-top:.5rem;color:#0e6b61}
+.sp-save{position:sticky;bottom:0;background:#fff;border-top:1px solid #dde6e2;padding:.7rem 0;display:flex;gap:.6rem;flex-wrap:wrap;z-index:5}
+.sp-ed .tools{display:flex;gap:.4rem;flex-wrap:wrap;padding:.5rem .9rem 0}.sp-ed .tools button{min-height:40px;border:1px solid #b7c4bf;background:#fff;border-radius:8px;padding:.2rem .8rem;font:inherit}
+.sp-ed textarea{max-height:none}.sp-see{margin:.6rem .9rem;border-top:1px dashed #cfdad6;padding-top:.5rem;max-height:34%;overflow:auto;flex:none}.sp-see>small{color:#5f6f69}.sp-see p,.sp-see ul,.sp-see ol{margin:.3rem 0}
+.sp-old{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.85rem;background:#f6faf8;border-radius:8px;padding:.5rem .6rem;margin:.3rem 0}
+@media(max-width:700px){
+  .adm{padding-bottom:6rem}.adm-head h1{font-size:1.35rem}.adm-head{flex-wrap:nowrap}.adm-who span{display:none}.adm-user .adm-btn{padding:.35rem .8rem;white-space:nowrap}
+  .adm-areas{position:fixed;left:0;right:0;bottom:0;z-index:900;margin:0;gap:0;background:#fff;border:0;border-top:1px solid #cfdad6;padding:0 0 env(safe-area-inset-bottom);box-shadow:0 -4px 16px rgba(11,47,42,.08)}
+  .adm-areas button{flex:1 1 0;min-width:0;flex-direction:column;gap:.1rem;padding:.45rem .1rem .4rem;min-height:58px;font-size:.78rem;border-bottom:0;border-top:3px solid transparent}.adm-areas button.active{border-top-color:#0e6b61}
+  .adm-areas b{position:absolute;top:.15rem;left:calc(50% + .45rem)}
+  .sp-save{bottom:58px}
+  #quarto-back-to-top{bottom:76px !important}
+}
 </style>
 
 <script type="module">
@@ -700,8 +816,8 @@ const ref = doc(db, 'public', 'decisions');
 
 // ---------- data ----------
 let me = null, owner = false, allowed = [], people = [], added = {};
-const addedRef = doc(db, 'public', 'added');
-let decisions = {}, news = [], opps = [], reports = [], deck = 'news', unsub = null, unsubR = null, lastAction = null;
+const addedRef = doc(db, 'public', 'added'), siteRef = doc(db, 'site', 'pages');       // site/pages: page changes, only the owner may read or write it
+let decisions = {}, news = [], opps = [], reports = [], deck = 'news', part = '', partOf = '', unsub = null, unsubR = null, lastAction = null;
 const done = {};   // reports handled in this session (instant feedback)
 const [newsData, oppData] = await Promise.all([
   fetch('data/news.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({items: []})),
@@ -775,7 +891,8 @@ onAuthStateChanged(auth, async user => {
     $('signin').onclick = () => signInWithPopup(auth, new GoogleAuthProvider()).catch(e => msg('Sign-in did not complete: ' + esc(e.code || e.message), true));
     return;
   }
-  $('adm-user').innerHTML = `${user.photoURL ? `<img src="${esc(user.photoURL)}" alt="">` : ''}<span>${esc(user.email)}</span><button type="button" class="adm-btn light" id="signout">Sign out</button>`;
+  $('adm-user').innerHTML = `<button type="button" class="adm-who" id="who" title="My profile">${user.photoURL ? `<img src="${esc(user.photoURL)}" alt="">` : '<i aria-hidden="true">☺</i>'}<span>${esc(user.email)}</span></button><button type="button" class="adm-btn light" id="signout">Sign out</button>`;
+  $('who').onclick = () => { if (!$('adm-main').hidden) go('me'); };
   $('signout').onclick = () => signOut(auth);
   // my profile: created as "pending" on first sign-in; the owner turns it into a volunteer
   const myRef = doc(db, 'people', user.uid);
@@ -795,10 +912,10 @@ onAuthStateChanged(auth, async user => {
     $('adm-main').hidden = false; deck = 'me'; showTabs(); draw();
     return;
   }
-  if (!owner && !allowed.length) msg('You are a volunteer, but no review decks are assigned to you yet. The admin will assign them soon. Pages to look up, if you have any, are under Look-ups.');
+  if (!owner && !allowed.length) msg('You are a volunteer, but no review decks are assigned to you yet. The admin will assign them soon. Pages to look up, if you have any, are under Review, Look-ups.');
   else msg('');
   $('adm-main').hidden = false;
-  deck = (owner || allowed.includes(wantDeck) || ['history', 'me', 'status', 'looks', 'stats'].includes(wantDeck)) && wantDeck ? wantDeck : (allowed[0] || 'me');
+  deck = (allowed.concat('history', 'me', 'status', 'looks', 'add', owner ? ['stats', 'team', 'pages', 'menu', 'changes'] : [])).includes(wantDeck) ? wantDeck : (allowed[0] || 'me');
   showTabs();
   if (allowed.includes('reports')) unsubR = onSnapshot(query(collection(db, 'reports'), where('status', '==', 'new')), snap => {
     reports = snap.docs.map(d => { const r = d.data(); return {kind: 'report', id: d.id, title: r.reason, item: r.item, page: r.page, details: r.details, email: r.email, date: r.at && r.at.toDate ? r.at.toDate() : ''}; })
@@ -806,21 +923,63 @@ onAuthStateChanged(auth, async user => {
     if (!document.querySelector('.card[style*="opacity: 0"]')) draw();
   }, () => {});
   if (owner && me.role !== 'owner') { me.role = 'owner'; updateDoc(doc(db, 'people', me.uid), {role: 'owner'}).catch(() => {}); }   // the admin is not a waiting volunteer
+  if (owner) AdminPages.start({email: user.email, project: cfg.projectId, gh: GH, repo: REPO, msg, counts, go,
+    watch: (got, no) => onSnapshot(siteRef, s => got((s.data() || {}).changes || {}), no),
+    check: got => onSnapshot(doc(db, 'site', 'check'), s => got(s.data() || {}), () => got(null)),       // written by the robot after it has looked at the database rules
+    save: (id, c) => setDoc(siteRef, {changes: {[id]: c}}, {merge: true}),
+    drop: ids => updateDoc(siteRef, Object.fromEntries(ids.map(id => ['changes.' + id, deleteField()])))});
   if (owner) { loadTeam(); setDoc(ref, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); setDoc(addedRef, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); }   // creates the shared documents on first use
   onSnapshot(addedRef, snap => { extra = snap.data() || {}; added = extra.items || {}; pairs = extra.pairs || {}; addedReady = true; buildOpps(); showTabs(); fillAddKinds(); if (owner) { prune(); if (!autoAI.done) { autoAI.done = true; autoAI(); } } if (deck === 'add') drawAddList(); else if (deck === 'looks') { if (!$('looks').contains(document.activeElement) || !/INPUT|SELECT/.test(document.activeElement.tagName)) draw(); } else if (!document.querySelector('.card')) draw(); else counts(); }, () => {});
   fillAddKinds();
   unsub = onSnapshot(ref, snap => { decisions = (snap.data() || {}).items || {}; if (owner) prune(); if (!document.querySelector('.card[style*="opacity: 0"]')) draw(); });
 });
 
-function showTabs() {
-  document.querySelectorAll('.adm-tabs [data-deck]').forEach(b => {
-    const d = b.dataset.deck;
-    b.hidden = ['team', 'stats'].includes(d) ? !owner : d === 'jobs' ? !jobsOn() || !allowed.includes('jobs') : d === 'looks' ? !looks().some(isMine) : d === 'sums' ? !(allowed.includes('news') && (deck === 'sums' || unseen().length))
-      : ['news', 'calls', 'events', 'same', 'reports', 'unsure'].includes(d) ? !allowed.includes(d)
-      : d === 'add' ? !CARDS.some(k => allowed.includes(k)) && !looks().some(isMine)
-      : d === 'history' ? !allowed.length : d === 'status' ? !(owner || (me && me.role === 'volunteer')) : false;
-  });
+const tabs = () => [...document.querySelectorAll('.adm-tabs [data-deck]')];
+const AREA = {team: 'people', me: 'me', add: 'add', pages: 'site', menu: 'site', changes: 'site', status: 'setup'};
+const areaNow = () => (tabs().find(b => b.dataset.deck === deck && (b.dataset.part || '') === part) || {dataset: {in: AREA[deck] || 'review'}}).dataset.in;
+const OWNER_PARTS = ['import', 'src', 'rules', 'jobs', 'all'];
+function mayOpen(d, p) {
+  return OWNER_PARTS.includes(p) || ['team', 'stats', 'pages', 'menu', 'changes'].includes(d) ? owner : d === 'jobs' ? jobsOn() && allowed.includes('jobs') : d === 'looks' ? looks().some(isMine) : d === 'sums' ? allowed.includes('news') && (deck === 'sums' || !!unseen().length)
+    : ['news', 'calls', 'events', 'same', 'reports', 'unsure'].includes(d) ? allowed.includes(d)
+    : d === 'add' ? CARDS.some(k => allowed.includes(k)) || looks().some(isMine)
+    : d === 'history' ? !!allowed.length : d === 'status' ? owner || !!me && me.role === 'volunteer' : true;
 }
+let allTabs = false;
+// the tabs of the open area; in Review, those with nothing waiting stay behind one button
+function showTabs() {
+  const parts = tabs().filter(b => b.dataset.deck === deck).map(b => b.dataset.part || '');
+  if (partOf !== deck || !parts.includes(part)) { partOf = deck; part = tabs().filter(b => b.dataset.deck === deck && mayOpen(deck, b.dataset.part)).map(b => b.dataset.part || '')[0] || ''; }
+  const area = areaNow(), open = {}, idle = [];
+  tabs().forEach(b => {
+    const {deck: d, part: p, in: a} = b.dataset, may = mayOpen(d, p), on = d === deck && (p || '') === part;
+    if (may) (open[a] = open[a] || []).push(b);
+    b.classList.toggle('active', on); on ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current');
+    const quiet = may && a === 'review' && a === area && !on && d !== 'history' && !b.querySelector('b').textContent;
+    if (quiet) idle.push(b);
+    b.hidden = !may || a !== area || quiet && !allTabs;
+  });
+  $('tabs-more').hidden = !idle.length; $('tabs-more').textContent = allTabs ? 'Show fewer' : `${idle.length} more, nothing waiting`;
+  document.querySelector('.adm-tabs').hidden = (open[area] || []).length < 2;
+  document.querySelectorAll('#areas [data-area]').forEach(b => {
+    const a = b.dataset.area; b.hidden = !open[a] || a === 'me' && owner;       // the owner opens their profile from their picture at the top
+    b.classList.toggle('active', a === area); a === area ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current');
+  });
+  document.querySelector('[data-area=setup] span').textContent = owner ? 'Set-up' : 'More';
+  document.querySelectorAll('#adm-main section > [data-part], #src > [data-part]').forEach(x => { x.hidden = x.dataset.part !== part; });
+}
+function go(d, p) {
+  deck = d; part = p || ''; partOf = p ? d : ''; allTabs = false; wantFull = small(); $('stack').innerHTML = ''; draw(); window.scrollTo(0, 0);
+}
+$('areas').addEventListener('click', e => {
+  const b = e.target.closest('[data-area]'); if (!b) return; const a = b.dataset.area;
+  const mine = tabs().filter(t => t.dataset.in === a && mayOpen(t.dataset.deck, t.dataset.part));
+  // Review opens on the first tab with cards; an area that is open already goes back to its first tab
+  const t = a === 'review' && mine.find(x => x.querySelector('b') && x.querySelector('b').textContent) || mine[0]; if (t) go(t.dataset.deck, t.dataset.part);
+});
+document.querySelector('.adm-tabs').addEventListener('click', e => {
+  if (e.target.id === 'tabs-more') { allTabs = !allTabs; return showTabs(); }
+  const b = e.target.closest('[data-deck]'); if (b && !b.hidden) go(b.dataset.deck, b.dataset.part);
+});
 
 // ---------- me ----------
 function fillMe() {
@@ -983,20 +1142,23 @@ async function loadTeam() {
     if (deck === 'team') drawTeam(); else if (deck !== 'looks' || !$('looks').contains(document.activeElement)) draw();
   }, () => {});
 }
+const openTeam = new Set();
+$('team-list').addEventListener('toggle', e => { const d = e.target.closest('.tm'); if (d) d.open ? openTeam.add(d.dataset.uid) : openTeam.delete(d.dataset.uid); }, true);
 function drawTeam() {
   const st = Object.fromEntries(people.map(p => [p.uid, myStats(p)]));
   const aw = Awards.settings(extra.awards); if (!$('aw-form').contains(document.activeElement)) { $('aw-min').value = aw.min; $('aw-days').value = aw.days.join(', '); $('aw-streaks').value = aw.streaks.join(', '); }
   const order = {pending: 0, volunteer: 1, removed: 2};
   drawTeamHelp();
   $('team-list').innerHTML = people.filter(p => p.uid !== (me && me.uid)).sort((a, b) => (order[a.role] ?? 3) - (order[b.role] ?? 3) || String(a.name).localeCompare(b.name)).map(p => `
-    <div class="tm ${p.role === 'pending' ? 'pending' : ''}" data-uid="${esc(p.uid)}">
-      <div class="who"><strong>${esc(p.name)}</strong><small>${esc(p.email)} · shown as “${esc(p.showName === false ? 'Epinava volunteer' : p.publicName)}” · ${st[p.uid].active} active days · streak ${st[p.uid].streak} (longest ${st[p.uid].longest}) · ${st[p.uid].cards} cards${Awards.badges(st[p.uid], extra.awards).filter(b => b.got).map(b => ` <span class="mini" style="--tone:${b.tone}">${esc(b.name)}</span>`).join('')}</small></div>
+    <details class="tm ${p.role === 'pending' ? 'pending' : ''}" data-uid="${esc(p.uid)}" ${openTeam.has(p.uid) || p.role === 'pending' ? 'open' : ''}>
+      <summary><strong>${esc(p.name)}</strong> <span class="st ${esc(p.role)}">${{pending: 'Waiting', volunteer: 'Volunteer', removed: 'Removed'}[p.role] || ''}</span><small>${p.role === 'volunteer' ? esc([DECKS.filter(d => (p.decks || []).includes(d[0])).map(d => d[1]).join(', ') || 'no cards ticked yet', (p.lanes || []).join(', ') || 'all regions'].join(' · ')) : p.role === 'pending' ? 'signed in, waiting for you to assign work' : 'can no longer save anything'}</small></summary>
+      <div class="tm-in"><div class="who"><strong>${esc(p.name)}</strong><small>${esc(p.email)} · shown as “${esc(p.showName === false ? 'Epinava volunteer' : p.publicName)}” · ${st[p.uid].active} active days · streak ${st[p.uid].streak} (longest ${st[p.uid].longest}) · ${st[p.uid].cards} cards${Awards.badges(st[p.uid], extra.awards).filter(b => b.got).map(b => ` <span class="mini" style="--tone:${b.tone}">${esc(b.name)}</span>`).join('')}</small></div>
       <select data-role aria-label="Role">${['pending', 'volunteer', 'removed'].map(r => `<option value="${r}" ${p.role === r ? 'selected' : ''}>${{pending: 'Waiting', volunteer: 'Volunteer', removed: 'Removed'}[r]}</option>`).join('')}</select>
       <div class="decks">${DECKS.map(([k, n]) => `<label><input type="checkbox" data-deckbox="${k}" ${(p.decks || []).includes(k) ? 'checked' : ''}> ${n}</label>`).join('')}</div>
       <div class="grp"><b>Regions</b><div class="decks">${laneBoxes(p.lanes, 'data-lanebox')}</div></div>
       <div class="grp"><b>Who can apply</b><div class="decks">${labelBoxes(AUD, p.audience, 'data-audbox')}</div></div>
       <div class="grp"><b>What it pays for</b><div class="decks">${labelBoxes(SUP, p.supports, 'data-supbox')}</div></div>
-    </div>`).join('') || '<p class="adm-small">Nobody has signed in to help yet. Send the message in step 2.</p>';
+    </div></details>`).join('') || '<p class="adm-small">Nobody has signed in to help yet. Send the message in step 2.</p>';
 }
 const laneBoxes = (chosen, attr) => labelBoxes(OppFields.LANES, chosen, attr);
 const labelBoxes = (all, chosen, attr) => all.map(l => `<label><input type="checkbox" ${attr}="${esc(l)}" ${(chosen || []).includes(l) ? 'checked' : ''}> ${esc(l)}</label>`).join('');
@@ -1028,7 +1190,7 @@ async function saveStats() {
 function drawTeamHelp() {
   $('my-lanes').innerHTML = `<div class="decks">${laneBoxes(me.lanes, 'data-mylane')}</div><span class="adm-small">${me.lanes && me.lanes.length ? '' : 'Nothing ticked: you see every region.'}</span>`;
   $('invite').value = `Thank you for offering to help Epinava! You will check public health calls and news from your phone, a few minutes a day.\n\n1. Open ${location.origin}${location.pathname}\n2. Sign in with your Google account.\n3. Under "Me", set the name to show on the website.\n4. Tell me when you have done this and which region or topic you prefer. I will then switch on your cards.\n\nEach day: open the same link, open the announcement on the card, check who may apply and the closing date, then swipe right to keep, left to hide, or up if you are not sure.`;
-  const vols = volunteers(), D3 = DECKS.slice(0, jobsOn() ? 4 : 3); $('jobs-on').value = extra.jobs || '';
+  const vols = volunteers(), D3 = DECKS.slice(0, jobsOn() ? 4 : 3); 
   $('coverage').innerHTML = `<table class="cov"><tr><th>Region</th>${D3.map(d => `<th>${esc(d[1])}</th>`).join('')}</tr>${OppFields.LANES.map(l => `<tr><td><b>${esc(l)}</b></td>${D3.map(([k]) => {
     const here = pending(deckItems(k).filter(x => x.lane === l)), n = here.length, left = here.filter(leftOver).length;
     const who = vols.filter(p => (p.decks || []).includes(k) && (!(p.lanes || []).length || p.lanes.includes(l))).map(p => p.publicName || p.name);
@@ -1219,7 +1381,7 @@ function shareBar(left) {
   $('share-txt').innerHTML = `<b>${owner && showAll ? 'All regions' : lanes ? esc(lanes.join(', ')) : 'All regions'}:</b> ${n} card${n === 1 ? '' : 's'} left in all, about ${min} minute${min === 1 ? '' : 's'}.` +
     (min > 30 ? ' Calls that close soonest come first, so you can stop when your time is up.' : '') +
     (owner && lanes && !showAll && extra ? ` This includes ${extra} from other regions that no volunteer's labels match.` : '') +
-    (owner && lanes && !showAll && alone ? ` <b>${alone} more ${alone === 1 ? 'has' : 'have'} no reviewer yet</b> (see Team).` : '');
+    (owner && lanes && !showAll && alone ? ` <b>${alone} more ${alone === 1 ? 'has' : 'have'} no reviewer yet</b> (see People).` : '');
   $('share-all').hidden = !owner || !lanes;
   $('share-all').textContent = showAll ? 'Show only mine' : 'Show all';
 }
@@ -1228,6 +1390,7 @@ function counts() {
   briefCount();
   const left = {}; CARDS.forEach(d => { left[d] = pending(deckItems(d).filter(inShare)).length; $('c-' + d).textContent = left[d] || ''; });
   shareBar(left);
+  if (owner) $('c-changes').textContent = AdminPages.waiting() || '';
   $('c-reports').textContent = pending(reports).length || '';
   $('c-sums').textContent = unseen().length || '';
   const sameN = owner ? asks().length : 0; $('c-same').textContent = sameN || '';
@@ -1235,6 +1398,8 @@ function counts() {
   const lookN = todays().length; $('c-looks').textContent = lookN || '';
   const n = left.news + left.calls + left.events + left.jobs + pending(reports).length + (owner ? unsureN : 0);
   document.title = (n ? `(${n}) ` : '') + 'Epinava admin';
+  $('n-review').textContent = n + lookN + (owner ? sameN : 0) || ''; $('n-people').textContent = owner ? $('c-team').textContent : ''; $('n-site').textContent = owner ? AdminPages.waiting() || '' : '';
+  showTabs();
 }
 // the news item or call a reader report is about (reports carry the card's title)
 const normT = t => String(t || '').toLowerCase().replace(/\s+/g, ' ').trim();
@@ -1319,7 +1484,7 @@ function cardHtml(x) {
     <span class="stamp keep">DONE</span><span class="stamp hide">SKIP</span><span class="stamp unsure">NOT SURE</span><span class="stamp pin"></span>
     <div class="tags"><span class="tag t">List to split</span></div>
     <h3>${esc(x.title)}</h3><div class="meta">${esc(x.org || '')} · ${esc(day(x.date))}</div>
-    <p class="sum">This is a list of many calls, so readers don't see it. To use it, make a table of its calls and bring it in under Add new, Import a list of calls. Swipe right when that is done, or left to skip it.</p>
+    <p class="sum">This is a list of many calls, so readers don't see it. To use it, make a table of its calls and bring it in under Add, A list of calls. Swipe right when that is done, or left to skip it.</p>
     <a class="open" href="${esc(x.url)}" target="_blank" rel="noopener">Open the list ↗</a></article>`;
   if (x.kind === 'sum') return `<article class="card" data-id="${esc(x.id)}"><span class="stamp keep">RIGHT</span><span class="stamp hide">LEAVE OUT</span><span class="stamp pin"></span>
     <div class="tags"><span class="tag t">Check the summary</span><span class="tag r">Card is on the website</span></div>
@@ -1433,9 +1598,7 @@ function fit() { const c = $('stack').querySelector('.card'); if (c) c.classList
 $('stack').addEventListener('toggle', fit, true); window.addEventListener('resize', fit);
 function draw() {
   counts();
-  document.querySelectorAll('.adm-tabs [data-deck]').forEach(b => b.classList.toggle('active', b.dataset.deck === deck));
   const isDeck = ['news', 'calls', 'events', 'jobs', 'same', 'reports', 'unsure', 'sums'].includes(deck);
-  if (deck !== 'sums') document.querySelector('.adm-tabs [data-deck=sums]').hidden = !allowed.includes('sums') || !unseen().length;
   full(isDeck);
   $('looks').hidden = deck !== 'looks'; $('stats').hidden = deck !== 'stats';
   $('hint-same').hidden = $('same-list').hidden = deck !== 'same'; if (deck === 'same') drawSameList();
@@ -1443,6 +1606,8 @@ function draw() {
   $('hint-sums').hidden = deck !== 'sums'; $('hint-items').hidden = ['reports', 'same', 'sums'].includes(deck); $('hint-reports').hidden = deck !== 'reports';
   $('deck-wrap').hidden = !isDeck; $('history').hidden = deck !== 'history'; $('status').hidden = deck !== 'status';
   $('me').hidden = deck !== 'me'; $('team').hidden = deck !== 'team'; $('add').hidden = deck !== 'add';
+  $('site').hidden = !['pages', 'menu', 'changes'].includes(deck);
+  if (!$('site').hidden) return AdminPages.show(deck);
   if (deck === 'add') { $('add').hidden = false; return drawAddList(); }
   if (deck === 'looks') return drawLooks();
   if (deck === 'stats') return drawAnalytics();
@@ -1461,9 +1626,15 @@ function draw() {
   // keep cards that are still pending so a half-typed date is not lost
   if (top && !top.style.opacity && list[0] && top.dataset.id === list[0].id && $('stack').children.length === Math.min(3, list.length)) return wire();      // the last two cards come up without a redraw
   $('stack').innerHTML = list.length ? list.slice(0, 3).map(cardHtml).join('')
-    : `<div class="empty"><div class="big">✓</div><p><strong>${onlyArea && deck !== 'same' && deck !== 'reports' || (onlyFor || onlyPays) && ['calls', 'events'].includes(deck) ? 'No cards match this filter.' : 'All reviewed.'}</strong><br>${deck === 'reports' ? 'No reader reports waiting.' : 'New items arrive every morning.'}${owner && myLanes() && !showAll && !['reports', 'unsure', 'same'].includes(deck) ? '<br>Press <b>Show all</b> to see the other regions.' : ''}</p></div>`;
+    : `<div class="empty"><div class="big">✓</div><p><strong>${onlyArea && deck !== 'same' && deck !== 'reports' || (onlyFor || onlyPays) && ['calls', 'events'].includes(deck) ? 'No cards match this filter.' : 'All reviewed.'}</strong><br>${deck === 'reports' ? 'No reader reports waiting.' : 'New items arrive every morning.'}${owner && myLanes() && !showAll && !['reports', 'unsure', 'same'].includes(deck) ? '<br>Press <b>Show all</b> to see the other regions.' : ''}</p>${nextTab()}</div>`;
   wire();
 }
+// nothing left here: offer the next tab that has something waiting
+function nextTab() {
+  const b = tabs().find(x => x.dataset.in === 'review' && x.dataset.deck !== deck && mayOpen(x.dataset.deck, x.dataset.part) && x.querySelector('b') && x.querySelector('b').textContent);
+  return b ? `<button type="button" class="adm-btn" data-next="${esc(b.dataset.deck)}">Next: ${esc(b.firstChild.textContent.trim())} (${esc(b.querySelector('b').textContent)})</button>` : '';
+}
+$('stack').addEventListener('click', e => { const b = e.target.closest('[data-next]'); if (b) go(b.dataset.next); });
 function drawHistory() {
   const q = $('h-search').value.trim().toLowerCase();
   const all = news.concat(opps);
@@ -1653,7 +1824,7 @@ function startAdd(x) {
   if (x.place) $('a-place').value = x.place; if (x.open_to) $('a-open').value = x.open_to;
   [['a-areas', x.areas], ['a-aud', x.audience], ['a-sup', x.supports]].forEach(([box, v]) => $(box).querySelectorAll('input').forEach(b => { b.checked = (v || []).includes(b.value); }));
   ['es', 'ee', 'ab', 'd'].forEach(f => { const i = $('a-dates').querySelector(`[data-a="${f}"]`); if (i && fresh[f] && fresh[f] >= now) i.value = fresh[f]; });
-  setAddFor(x); deck = 'add'; draw(); if (!$('a-title').value) $('a-title').placeholder = x.name + ' ' + (+now.slice(0, 4) + (now.slice(5) > '09' ? 1 : 0)); window.scrollTo(0, 0);
+  setAddFor(x); deck = 'add'; partOf = ''; draw(); if (!$('a-title').value) $('a-title').placeholder = x.name + ' ' + (+now.slice(0, 4) + (now.slice(5) > '09' ? 1 : 0)); window.scrollTo(0, 0);
 }
 $('jobs-on').addEventListener('change', async e => {
   const v = e.target.value; if (v === 'live' && !confirm('Readers will see the posts your team keeps. Switch it on?')) { e.target.value = extra.jobs || ''; return; }
@@ -1664,11 +1835,12 @@ $('jobs-on').addEventListener('change', async e => {
 let visits = {};
 const line = (name, text) => `<div class="hrow"><div class="main"><b>${name}</b><br><small>${text}</small></div></div>`, plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 async function drawAnalytics() {
+  $('s-title').textContent = part === 'work' ? 'Work done' : 'Visits';
   const days = +$('s-days').value, L = looks(), W = Lookups.asWork(L), t = today();
   $('s-people').innerHTML = volunteers().map(p => {
     const s = ReviewStats.person(p.uid, decisions, W, days), a = myStats(p), wait = CARDS.reduce((n, d) => n + pending(deckItems(d)).filter(x => covers(p, x)).length, 0), mine = L.filter(x => x.who === p.uid), late = mine.filter(isDue).length;
     return line(esc(p.publicName || p.name), `${plural(s.cards, 'card')}, ${s.kept}% kept${s.unsure ? `, ${s.unsure} not sure` : ''} · ${plural(s.looks, 'look-up')} done${s.found ? `, ${s.found} with something new` : ''}${s.late ? `, ${s.late} late` : ''}<br>Now waiting: ${plural(wait, 'card')}, ${late} of ${plural(mine.length, 'look-up')} due<br>${s.last ? 'Last active ' + esc(day(s.last)) : 'Not active yet'} · ${plural(a.active, 'active day')} · streak ${a.streak}`);
-  }).join('') || '<p class="adm-small">No volunteers yet. Their work appears here once you assign them cards under Team.</p>';
+  }).join('') || '<p class="adm-small">No volunteers yet. Their work appears here once you assign them cards under People.</p>';
   const r = ReviewStats.reviews(decisions, days);
   $('s-review').innerHTML = line(plural(r.total, 'card') + ' reviewed', `News: ${r.news.n}, ${r.news.share}% kept · Calls, events and posts: ${r.calls.n}, ${r.calls.share}% kept`);
   const v = ReviewStats.live(opps.filter(x => !x.job || extra.jobs === 'live'), decisions, t), top = l => l.slice(0, 5).map(([k, n]) => `${esc(k)} ${n}`).join(', ') || 'none';
@@ -1682,9 +1854,9 @@ async function drawAnalytics() {
 }
 $('s-days').addEventListener('change', drawAnalytics);
 function drawStatus() {
-  drawSources();
+  drawSources(); $('jobs-on').value = extra.jobs || '';
   if (runsLoaded) return; runsLoaded = true;
-  fetch(`https://api.github.com/repos/${REPO}/actions/runs?per_page=50`).then(r => r.json()).then(d => {
+  fetch(`https://api.github.com/repos/${REPO}/actions/runs?per_page=100`).then(r => r.json()).then(d => {
     const latest = {}; (d.workflow_runs || []).forEach(r => { if (!latest[r.name]) latest[r.name] = r; });
     $('runs').innerHTML = `<table><tr><th>Robot</th><th>Last run</th><th>Result</th></tr>${Object.values(latest).sort((a, b) => a.name.localeCompare(b.name)).map(r => {
       const bad = r.conclusion && !['success', 'skipped'].includes(r.conclusion);
@@ -1767,9 +1939,8 @@ function fling(status) {
   setTimeout(() => { card.remove(); draw(); }, 230);
 }
 $('acts').addEventListener('click', e => { const a = (e.target.closest('[data-act]') || {}).dataset; if (!a) return; a.act === 'undo' ? undo() : fling(a.act); });
-document.querySelector('.adm-tabs').addEventListener('click', e => { const b = e.target.closest('[data-deck]'); if (b && !b.hidden) { deck = b.dataset.deck; wantFull = small(); $('stack').innerHTML = ''; draw(); } });
 document.addEventListener('keydown', e => {
-  if ($('adm-main').hidden || $('ed').open || e.target.closest('input,textarea,select') || !allowed.includes(deck)) return;
+  if ($('adm-main').hidden || document.querySelector('dialog[open]') || e.target.closest('input,textarea,select') || !allowed.includes(deck)) return;
   if (e.key === 'ArrowRight') fling('approved'); else if (e.key === 'ArrowLeft') fling('hidden');
   else if (e.key === 'ArrowUp' && !['unsure', 'reports', 'same', 'sums'].includes(deck)) { e.preventDefault(); fling('unsure'); }
   else if (e.key.toLowerCase() === 'p' && deck === 'news') fling('pinned'); else if (e.key.toLowerCase() === 'z') undo();
