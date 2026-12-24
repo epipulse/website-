@@ -341,10 +341,10 @@ main.content > p{max-width:860px}
 #brief-day{padding:.25rem .5rem;border-radius:8px;border:1px solid #b7c4bf;font:inherit;font-size:.85rem}
 </style>
 
-<script src="opp-fields.js"></script>
-<script src="site-decisions.js"></script>
-<script src="report.js"></script>
-<script src="card-feed.js"></script>
+<script src="opp-fields.js?v=241224"></script>
+<script src="site-decisions.js?v=241224"></script>
+<script src="report.js?v=241224"></script>
+<script src="card-feed.js?v=241224"></script>
 <script>
 (function () {
   const listEl = document.getElementById('news-list');
@@ -353,6 +353,7 @@ main.content > p{max-width:860px}
   const searchEl = document.getElementById('news-search');
   const domEl = document.getElementById('news-domains');
   let shown = [], items = [], updated = '', active = 'All', chosen = new Set();
+  const asked = new URLSearchParams(location.search);      // read at once: the site search clears ?q= from the address a moment later
   const POLICY = 'Policy updates', MINE = 'epinava-news-domains', LAST = 'epinava-news-last';
   const store = (k, v) => { try { return v === undefined ? localStorage.getItem(k) : localStorage.setItem(k, v); } catch (_) { return null; } };     // stays on the reader's device
   const before = store(LAST) || '';
@@ -454,7 +455,7 @@ main.content > p{max-width:860px}
       items = await EpinavaDecisions.applyNews((data.items || []).concat((old.items || []).filter(it => !have.has(it.title)).map(it => Object.assign({older: true}, it))));
       items.forEach(it => { it.domains = OppFields.newsAreas(it); });
       updated = new Date(data.generated).toLocaleString('en-IN', {dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Kolkata'});
-      const p = new URLSearchParams(location.search), all = OppFields.AREAS.concat(OppFields.GENERAL);
+      const p = asked, all = OppFields.AREAS.concat(OppFields.GENERAL);
       if (p.get('q')) searchEl.value = p.get('q');
       if (p.get('show') === 'policy') active = POLICY;                          // e.g. public_health_news.html?show=policy&domain=NCDs
       let mine = []; try { mine = JSON.parse(store(MINE) || '[]'); } catch (_) { /* nothing saved */ }
