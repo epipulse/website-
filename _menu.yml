@@ -75,6 +75,8 @@ website:
         menu:
           - href: public_health_news.qmd
             text: "Public health news"
+          - href: listen.qmd
+            text: "Listen and watch: daily brief"
           - href: opportunities.qmd
             text: "Funding, calls and workshops"
           - href: public_health_calendar.qmd

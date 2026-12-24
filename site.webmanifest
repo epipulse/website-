@@ -17,6 +17,7 @@
   ],
   "shortcuts": [
     { "name": "Public health news", "url": "/public_health_news.html", "icons": [{ "src": "/calc/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Listen: daily brief", "url": "/listen.html", "icons": [{ "src": "/calc/icon-192.png", "sizes": "192x192" }] },
     { "name": "Calls and events", "url": "/opportunities.html", "icons": [{ "src": "/calc/icon-192.png", "sizes": "192x192" }] },
     { "name": "Calculators", "url": "/calc/", "icons": [{ "src": "/calc/icon-192.png", "sizes": "192x192" }] },
     { "name": "JEAPH journal", "url": "/jeaph/", "icons": [{ "src": "/calc/icon-192.png", "sizes": "192x192" }] }

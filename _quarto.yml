@@ -38,6 +38,8 @@ project:
     - lookups.js
     - review-stats.js
     - admin-pages.js
+    - admin-videos.js
+    - data/videos.json
     - visits.js
     - site-decisions.js
     - health-tools/*.js

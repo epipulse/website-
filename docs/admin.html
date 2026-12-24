@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.10">
+<meta name="generator" content="quarto-1.8.27">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,16 +10,10 @@
 
 <title>Epinava admin – Epinava</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -40,15 +34,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="./images/epinava-mark.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-cc287c8b7d8ab97f3337189ae99e163e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-eeecd62ab6273b3f8a72a4317a03faec.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,9 +71,13 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <!-- The colour of the health day (day-colour.js). Loaded before the page is drawn, so it never flashes green first. -->
+
 <script>
+
 document.write('<script src="' + ((document.querySelector('meta[name="quarto:offset"]') || {}).content || './') + 'day-colour.js?v=241224"><\/script>');
+
 </script>
+
 <meta name="robots" content="noindex, nofollow">
 
 
@@ -88,11 +86,11 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <meta property="og:site_name" content="Epinava">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-xl " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-xl " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -100,7 +98,8 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
     <img src="./images/epinava-logo.svg" alt="Epinava: Evidence, Equity, Action" class="navbar-logo dark-content">
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -247,6 +246,10 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
  <span class="dropdown-text">Public health news</span></a>
   </li>  
         <li>
+    <a class="dropdown-item" href="./listen.html">
+ <span class="dropdown-text">Listen and watch: daily brief</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="./opportunities.html">
  <span class="dropdown-text">Funding, calls and workshops</span></a>
   </li>  
@@ -289,7 +292,6 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
-            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -299,7 +301,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content" tabindex="-1">
+<main class="content column-page" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -338,6 +340,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <script src="admin-pages.js?v=241224"></script>
 <script src="consortium-api.js"></script>
 <script src="admin-mentors.js"></script>
+<script src="admin-videos.js?v=3"></script>
 <div id="adm" class="adm">
   <header class="adm-head">
     <h1>Epinava admin</h1>
@@ -375,6 +378,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
       <button type="button" data-in="site" data-deck="menu" hidden="">Menu</button>
       <button type="button" data-in="site" data-deck="changes" hidden="">Changes <b id="c-changes"></b></button>
       <button type="button" data-in="site" data-deck="stats" data-part="site" hidden="">Visits</button>
+      <button type="button" data-in="site" data-deck="videos" hidden="">Listen</button>
       <button type="button" data-in="people" data-deck="team" data-part="assign" hidden="">Who reviews what <b id="c-team"></b></button>
       <button type="button" data-in="people" data-deck="mentors" hidden="">Teams <b id="c-mentors"></b></button>
       <button type="button" data-in="people" data-deck="team" data-part="invite" hidden="">Invite</button>
@@ -584,6 +588,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
     <section id="site" hidden=""></section>
 
     <section id="mentors" hidden=""></section>
+    <section id="videos" hidden=""></section>
 
     <section id="status" hidden="">
       <div id="src" hidden="">
@@ -825,6 +830,17 @@ details.tm{display:block;padding:0}details.tm summary{cursor:pointer;padding:.75
   .adm-areas b{position:absolute;top:.15rem;left:calc(50% + .45rem)}
   .sp-save{bottom:58px}
   #quarto-back-to-top{bottom:76px !important}
+  /* phone: one tidy row of tabs that slides sideways, a small title, short notes, so the cards start near the top */
+  .adm-head{gap:.5rem;margin-top:.2rem}.adm-head h1{font-size:1.1rem;white-space:nowrap}
+  .adm-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:.3rem;margin:.5rem -1rem .3rem;padding:0 1rem .2rem;contain:inline-size;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+  .adm-tabs::-webkit-scrollbar{display:none}
+  .adm-tabs button{flex:none;white-space:nowrap;min-height:36px;padding:.25rem .8rem;font-size:.86rem}
+  #tabs-more{font-size:.8rem}
+  .rv-open{margin:.3rem 0 0}.rv-open .adm-btn{width:100%;min-height:48px;font-weight:700}
+  .share,.brief-count{font-size:.82rem;padding:.35rem .6rem;margin:.35rem auto}
+  #rv-find,.how{margin:.2rem auto}
+  .adm-msg{padding:.7rem .9rem;margin:.6rem 0}
+  .rp-fab{display:none !important}
 }
 </style>
 
@@ -953,7 +969,7 @@ onAuthStateChanged(auth, async user => {
   if (!owner && !allowed.length) msg('You are a volunteer, but no review decks are assigned to you yet. The admin will assign them soon. Pages to look up, if you have any, are under Review, Look-ups.');
   else msg('');
   $('adm-main').hidden = false;
-  deck = (allowed.concat('history', 'me', 'status', 'looks', 'add', owner ? ['stats', 'team', 'pages', 'menu', 'changes', 'mentors'] : [])).includes(wantDeck) ? wantDeck : (allowed[0] || 'me');
+  deck = (allowed.concat('history', 'me', 'status', 'looks', 'add', owner ? ['stats', 'team', 'pages', 'menu', 'changes', 'mentors', 'videos'] : [])).includes(wantDeck) ? wantDeck : (allowed[0] || 'me');
   showTabs();
   if (allowed.includes('reports')) unsubR = onSnapshot(query(collection(db, 'reports'), where('status', '==', 'new')), snap => {
     reports = snap.docs.map(d => { const r = d.data(); return {kind: 'report', id: d.id, title: r.reason, item: r.item, page: r.page, details: r.details, email: r.email, date: r.at && r.at.toDate ? r.at.toDate() : ''}; })
@@ -967,6 +983,7 @@ onAuthStateChanged(auth, async user => {
     save: (id, c) => setDoc(siteRef, {changes: {[id]: c}}, {merge: true}),
     drop: ids => updateDoc(siteRef, Object.fromEntries(ids.map(id => ['changes.' + id, deleteField()])))});
   if (owner) AdminMentors.start({counts});
+  if (owner) AdminVideos.start({db, doc, setDoc, onSnapshot, serverTimestamp});
   if (owner) { loadTeam(); setDoc(ref, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); setDoc(addedRef, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); }   // creates the shared documents on first use
   onSnapshot(addedRef, snap => { extra = snap.data() || {}; added = extra.items || {}; pairs = extra.pairs || {}; addedReady = true; buildOpps(); showTabs(); fillAddKinds(); if (owner) { prune(); if (!autoAI.done) { autoAI.done = true; autoAI(); } } if (deck === 'add') drawAddList(); else if (deck === 'looks') { if (!$('looks').contains(document.activeElement) || !/INPUT|SELECT/.test(document.activeElement.tagName)) draw(); } else if (!document.querySelector('.card')) draw(); else counts(); }, () => {});
   fillAddKinds();
@@ -974,11 +991,11 @@ onAuthStateChanged(auth, async user => {
 });
 
 const tabs = () => [...document.querySelectorAll('.adm-tabs [data-deck]')];
-const AREA = {team: 'people', mentors: 'people', me: 'me', add: 'add', pages: 'site', menu: 'site', changes: 'site', status: 'setup'};
+const AREA = {team: 'people', mentors: 'people', me: 'me', add: 'add', pages: 'site', menu: 'site', changes: 'site', videos: 'site', status: 'setup'};
 const areaNow = () => (tabs().find(b => b.dataset.deck === deck && (b.dataset.part || '') === part) || {dataset: {in: AREA[deck] || 'review'}}).dataset.in;
 const OWNER_PARTS = ['import', 'src', 'rules', 'jobs', 'all'];
 function mayOpen(d, p) {
-  return OWNER_PARTS.includes(p) || ['team', 'stats', 'pages', 'menu', 'changes', 'mentors'].includes(d) ? owner : d === 'jobs' ? jobsOn() && allowed.includes('jobs') : d === 'looks' ? looks().some(isMine) : d === 'sums' ? allowed.includes('news') && (deck === 'sums' || !!unseen().length)
+  return OWNER_PARTS.includes(p) || ['team', 'stats', 'pages', 'menu', 'changes', 'mentors', 'videos'].includes(d) ? owner : d === 'jobs' ? jobsOn() && allowed.includes('jobs') : d === 'looks' ? looks().some(isMine) : d === 'sums' ? allowed.includes('news') && (deck === 'sums' || !!unseen().length)
     : ['news', 'calls', 'events', 'same', 'reports', 'unsure'].includes(d) ? allowed.includes(d)
     : d === 'add' ? CARDS.some(k => allowed.includes(k)) || looks().some(isMine)
     : d === 'history' ? !!allowed.length : d === 'status' ? owner || !!me && me.role === 'volunteer' : true;
@@ -997,7 +1014,7 @@ function showTabs() {
     if (quiet) idle.push(b);
     b.hidden = !may || a !== area || quiet && !allTabs;
   });
-  $('tabs-more').hidden = !idle.length; $('tabs-more').textContent = allTabs ? 'Show fewer' : `${idle.length} more, nothing waiting`;
+  $('tabs-more').hidden = !idle.length; $('tabs-more').textContent = allTabs ? 'Show fewer' : small() ? `+${idle.length} more` : `${idle.length} more, nothing waiting`;
   document.querySelector('.adm-tabs').hidden = (open[area] || []).length < 2;
   document.querySelectorAll('#areas [data-area]').forEach(b => {
     const a = b.dataset.area; b.hidden = !open[a] || a === 'me' && owner;       // the owner opens their profile from their picture at the top
@@ -1648,6 +1665,7 @@ function draw() {
   $('site').hidden = !['pages', 'menu', 'changes'].includes(deck); $('mentors').hidden = deck !== 'mentors';
   if (!$('site').hidden) return AdminPages.show(deck);
   if (!$('mentors').hidden) return AdminMentors.show();
+  $('videos').hidden = deck !== 'videos'; if (deck === 'videos') return AdminVideos.show();
   if (deck === 'add') { $('add').hidden = false; return drawAddList(); }
   if (deck === 'looks') return drawLooks();
   if (deck === 'stats') return drawAnalytics();
@@ -1991,23 +2009,41 @@ document.addEventListener('keydown', e => {
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script>
+
 (function () {  // "Report a mistake" button (report.js at the website root)
+
   var m = document.querySelector('meta[name="quarto:offset"]');
+
   var s = document.createElement('script');
+
   s.src = (m ? m.content : './') + 'report.js'; s.defer = true;
+
   document.body.appendChild(s);
+
   // anonymous visit counter, off until its account is set (visits.js)
+
   // account button in the top bar (account.js)
+
   var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=3'; ac.defer = true; document.body.appendChild(ac);
+
   if (!window.EpinavaVisits) { var v = document.createElement('script'); v.src = (m ? m.content : './') + 'visits.js'; v.defer = true; document.body.appendChild(v); }
+
   // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
+
   if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {
+
     if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = '/site.webmanifest'; document.head.appendChild(mf); }
+
     if (!document.querySelector('meta[name=theme-color]')) { var tc = document.createElement('meta'); tc.name = 'theme-color'; tc.content = '#0b2f2a'; document.head.appendChild(tc); }
+
     if ('serviceWorker' in navigator && !location.pathname.startsWith('/calc/')) navigator.serviceWorker.register('/site-sw.js', {scope: '/'}).catch(function () {});
+
   }
+
 })();
+
 </script>
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -2082,30 +2118,11 @@ document.addEventListener('keydown', e => {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/epinava\.org");
-      const newWindowLabel = "(opens in a new tab)";
-      const newWindowNoteId = "quarto-ext-newwindow-label";
-      // Links reference one hidden label through aria-describedby, so the
-      // announcement never changes their accessible name.
-      var describeNewWindow = (link) => {
-        if (!window.document.getElementById(newWindowNoteId)) {
-          var newWindowNote = window.document.createElement("span");
-          newWindowNote.id = newWindowNoteId;
-          newWindowNote.hidden = true;
-          newWindowNote.textContent = newWindowLabel;
-          window.document.body.appendChild(newWindowNote);
-        }
-        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
-        if (!describedBy.includes(newWindowNoteId)) {
-          describedBy.push(newWindowNoteId);
-          link.setAttribute("aria-describedby", describedBy.join(" "));
-        }
-      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-      window.quartoDecorateExternalLinks = function (root) {
-     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -2119,70 +2136,8 @@ document.addEventListener('keydown', e => {
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
-            describeNewWindow(link);
-          if (!link.classList.contains('no-external-icon')) {
-          }
         }
       }
-      };
-      window.quartoDecorateExternalLinks(window.document);
-    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
-    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
-    const hideOnEscAndFocusOut = {
-      name: 'hideOnEscAndFocusOut',
-      defaultValue: true,
-      fn(instance) {
-        const dismiss = () => {
-          // A show scheduled by the trigger delay would otherwise reopen it
-          instance.clearDelayTimeouts();
-          instance.hide();
-        };
-        const onKeyDown = (event) => {
-          if (event.key !== 'Escape') {
-            return;
-          }
-          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
-          // except an open reveal.js slide menu, which Esc should close too.
-          // The menu handles keys only when its keyboard option is on.
-          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
-            window.Reveal.getConfig().menu?.keyboard !== false;
-          if (!menuHandlesEsc) {
-            event.stopPropagation();
-          }
-          if (instance.popper.contains(window.document.activeElement)) {
-            // Disabled while refocusing so the focus trigger does not reopen it
-            instance.disable();
-            instance.reference.focus();
-            instance.enable();
-          }
-          dismiss();
-        };
-        const onFocusOut = (event) => {
-          const target = event.relatedTarget;
-          if (target && !instance.reference.contains(target) &&
-              !instance.popper.contains(target)) {
-            dismiss();
-          }
-        };
-        // On the trigger too: a click trigger (code-annotations: select) has no
-        // blur handling. Attached for the instance's lifetime so leaving the
-        // trigger also cancels a show still pending on the trigger delay.
-        instance.reference.addEventListener('focusout', onFocusOut);
-        return {
-          onShow() {
-            window.document.addEventListener('keydown', onKeyDown, true);
-            instance.popper.addEventListener('focusout', onFocusOut);
-          },
-          onHide() {
-            window.document.removeEventListener('keydown', onKeyDown, true);
-            instance.popper.removeEventListener('focusout', onFocusOut);
-          },
-          onDestroy() {
-            instance.reference.removeEventListener('focusout', onFocusOut);
-          },
-        };
-      },
-    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -2196,7 +2151,6 @@ document.addEventListener('keydown', e => {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
-        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -2359,54 +2313,44 @@ document.addEventListener('keydown', e => {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          // Each band is positioned against its own containing block, which is
-          // not the offsetParent of the lines, so place it from client rects.
-          const placeBand = (band, firstEl, lastEl, codeBlock) => {
-            const container = band.offsetParent;
-            if (container === null) {
-              return;
-            }
-            const containerRect = container.getBoundingClientRect();
-            // Reveal.js scales slides with a transform, so convert client
-            // pixels back to the CSS pixels of the container.
-            const scale = containerRect.height / container.offsetHeight || 1;
-            const firstRect = firstEl.getBoundingClientRect();
-            const lastRect = lastEl.getBoundingClientRect();
-            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
-            const height = (lastRect.bottom - firstRect.top) / scale;
-            band.style.top = top - 2 + "px";
-            band.style.height = height + 4 + "px";
-            if (codeBlock) {
-              // Without the copy button wrapper, the containing block is wider
-              // than the code block, so span the code block explicitly.
-              const blockRect = codeBlock.getBoundingClientRect();
-              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
-              band.style.width = blockRect.width / scale + "px";
-            }
-          };
+          let top = null;
+          let height = null;
+          let parent = null;
           if (lineIds.length > 0) {
-            const el = window.document.getElementById(lineIds[0]);
-            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const parent = el.parentElement.parentElement;
-            // cook up a div (if necessary) and position it
-            let div = window.document.getElementById("code-annotation-line-highlight");
-            if (div === null) {
-              div = window.document.createElement("div");
-              div.setAttribute("id", "code-annotation-line-highlight");
-              div.style.position = 'absolute';
-              parent.appendChild(div);
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
             }
-            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
-            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-            if (gutterDiv === null) {
-              gutterDiv = window.document.createElement("div");
-              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-              gutterDiv.style.position = 'absolute';
-              const codeCell = window.document.getElementById(targetCell);
-              const gutter = codeCell.querySelector('.code-annotation-gutter');
-              gutter.appendChild(gutterDiv);
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
             }
-            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -2504,9 +2448,6 @@ document.addEventListener('keydown', e => {
       }
     }
   });
-  </script>
-  <script type="application/javascript">
-  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

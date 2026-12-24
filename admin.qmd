@@ -22,6 +22,7 @@ include-in-header:
 <script src="admin-pages.js?v=241224"></script>
 <script src="consortium-api.js"></script>
 <script src="admin-mentors.js"></script>
+<script src="admin-videos.js?v=3"></script>
 <div id="adm" class="adm">
   <header class="adm-head">
     <h1>Epinava admin</h1>
@@ -59,6 +60,7 @@ include-in-header:
       <button type="button" data-in="site" data-deck="menu" hidden>Menu</button>
       <button type="button" data-in="site" data-deck="changes" hidden>Changes <b id="c-changes"></b></button>
       <button type="button" data-in="site" data-deck="stats" data-part="site" hidden>Visits</button>
+      <button type="button" data-in="site" data-deck="videos" hidden>Listen</button>
       <button type="button" data-in="people" data-deck="team" data-part="assign" hidden>Who reviews what <b id="c-team"></b></button>
       <button type="button" data-in="people" data-deck="mentors" hidden>Teams <b id="c-mentors"></b></button>
       <button type="button" data-in="people" data-deck="team" data-part="invite" hidden>Invite</button>
@@ -268,6 +270,7 @@ include-in-header:
     <section id="site" hidden></section>
 
     <section id="mentors" hidden></section>
+    <section id="videos" hidden></section>
 
     <section id="status" hidden>
       <div id="src" hidden>
@@ -509,6 +512,17 @@ details.tm{display:block;padding:0}details.tm summary{cursor:pointer;padding:.75
   .adm-areas b{position:absolute;top:.15rem;left:calc(50% + .45rem)}
   .sp-save{bottom:58px}
   #quarto-back-to-top{bottom:76px !important}
+  /* phone: one tidy row of tabs that slides sideways, a small title, short notes, so the cards start near the top */
+  .adm-head{gap:.5rem;margin-top:.2rem}.adm-head h1{font-size:1.1rem;white-space:nowrap}
+  .adm-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:.3rem;margin:.5rem -1rem .3rem;padding:0 1rem .2rem;contain:inline-size;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+  .adm-tabs::-webkit-scrollbar{display:none}
+  .adm-tabs button{flex:none;white-space:nowrap;min-height:36px;padding:.25rem .8rem;font-size:.86rem}
+  #tabs-more{font-size:.8rem}
+  .rv-open{margin:.3rem 0 0}.rv-open .adm-btn{width:100%;min-height:48px;font-weight:700}
+  .share,.brief-count{font-size:.82rem;padding:.35rem .6rem;margin:.35rem auto}
+  #rv-find,.how{margin:.2rem auto}
+  .adm-msg{padding:.7rem .9rem;margin:.6rem 0}
+  .rp-fab{display:none !important}
 }
 </style>
 
@@ -637,7 +651,7 @@ onAuthStateChanged(auth, async user => {
   if (!owner && !allowed.length) msg('You are a volunteer, but no review decks are assigned to you yet. The admin will assign them soon. Pages to look up, if you have any, are under Review, Look-ups.');
   else msg('');
   $('adm-main').hidden = false;
-  deck = (allowed.concat('history', 'me', 'status', 'looks', 'add', owner ? ['stats', 'team', 'pages', 'menu', 'changes', 'mentors'] : [])).includes(wantDeck) ? wantDeck : (allowed[0] || 'me');
+  deck = (allowed.concat('history', 'me', 'status', 'looks', 'add', owner ? ['stats', 'team', 'pages', 'menu', 'changes', 'mentors', 'videos'] : [])).includes(wantDeck) ? wantDeck : (allowed[0] || 'me');
   showTabs();
   if (allowed.includes('reports')) unsubR = onSnapshot(query(collection(db, 'reports'), where('status', '==', 'new')), snap => {
     reports = snap.docs.map(d => { const r = d.data(); return {kind: 'report', id: d.id, title: r.reason, item: r.item, page: r.page, details: r.details, email: r.email, date: r.at && r.at.toDate ? r.at.toDate() : ''}; })
@@ -651,6 +665,7 @@ onAuthStateChanged(auth, async user => {
     save: (id, c) => setDoc(siteRef, {changes: {[id]: c}}, {merge: true}),
     drop: ids => updateDoc(siteRef, Object.fromEntries(ids.map(id => ['changes.' + id, deleteField()])))});
   if (owner) AdminMentors.start({counts});
+  if (owner) AdminVideos.start({db, doc, setDoc, onSnapshot, serverTimestamp});
   if (owner) { loadTeam(); setDoc(ref, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); setDoc(addedRef, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); }   // creates the shared documents on first use
   onSnapshot(addedRef, snap => { extra = snap.data() || {}; added = extra.items || {}; pairs = extra.pairs || {}; addedReady = true; buildOpps(); showTabs(); fillAddKinds(); if (owner) { prune(); if (!autoAI.done) { autoAI.done = true; autoAI(); } } if (deck === 'add') drawAddList(); else if (deck === 'looks') { if (!$('looks').contains(document.activeElement) || !/INPUT|SELECT/.test(document.activeElement.tagName)) draw(); } else if (!document.querySelector('.card')) draw(); else counts(); }, () => {});
   fillAddKinds();
@@ -658,11 +673,11 @@ onAuthStateChanged(auth, async user => {
 });
 
 const tabs = () => [...document.querySelectorAll('.adm-tabs [data-deck]')];
-const AREA = {team: 'people', mentors: 'people', me: 'me', add: 'add', pages: 'site', menu: 'site', changes: 'site', status: 'setup'};
+const AREA = {team: 'people', mentors: 'people', me: 'me', add: 'add', pages: 'site', menu: 'site', changes: 'site', videos: 'site', status: 'setup'};
 const areaNow = () => (tabs().find(b => b.dataset.deck === deck && (b.dataset.part || '') === part) || {dataset: {in: AREA[deck] || 'review'}}).dataset.in;
 const OWNER_PARTS = ['import', 'src', 'rules', 'jobs', 'all'];
 function mayOpen(d, p) {
-  return OWNER_PARTS.includes(p) || ['team', 'stats', 'pages', 'menu', 'changes', 'mentors'].includes(d) ? owner : d === 'jobs' ? jobsOn() && allowed.includes('jobs') : d === 'looks' ? looks().some(isMine) : d === 'sums' ? allowed.includes('news') && (deck === 'sums' || !!unseen().length)
+  return OWNER_PARTS.includes(p) || ['team', 'stats', 'pages', 'menu', 'changes', 'mentors', 'videos'].includes(d) ? owner : d === 'jobs' ? jobsOn() && allowed.includes('jobs') : d === 'looks' ? looks().some(isMine) : d === 'sums' ? allowed.includes('news') && (deck === 'sums' || !!unseen().length)
     : ['news', 'calls', 'events', 'same', 'reports', 'unsure'].includes(d) ? allowed.includes(d)
     : d === 'add' ? CARDS.some(k => allowed.includes(k)) || looks().some(isMine)
     : d === 'history' ? !!allowed.length : d === 'status' ? owner || !!me && me.role === 'volunteer' : true;
@@ -681,7 +696,7 @@ function showTabs() {
     if (quiet) idle.push(b);
     b.hidden = !may || a !== area || quiet && !allTabs;
   });
-  $('tabs-more').hidden = !idle.length; $('tabs-more').textContent = allTabs ? 'Show fewer' : `${idle.length} more, nothing waiting`;
+  $('tabs-more').hidden = !idle.length; $('tabs-more').textContent = allTabs ? 'Show fewer' : small() ? `+${idle.length} more` : `${idle.length} more, nothing waiting`;
   document.querySelector('.adm-tabs').hidden = (open[area] || []).length < 2;
   document.querySelectorAll('#areas [data-area]').forEach(b => {
     const a = b.dataset.area; b.hidden = !open[a] || a === 'me' && owner;       // the owner opens their profile from their picture at the top
@@ -1332,6 +1347,7 @@ function draw() {
   $('site').hidden = !['pages', 'menu', 'changes'].includes(deck); $('mentors').hidden = deck !== 'mentors';
   if (!$('site').hidden) return AdminPages.show(deck);
   if (!$('mentors').hidden) return AdminMentors.show();
+  $('videos').hidden = deck !== 'videos'; if (deck === 'videos') return AdminVideos.show();
   if (deck === 'add') { $('add').hidden = false; return drawAddList(); }
   if (deck === 'looks') return drawLooks();
   if (deck === 'stats') return drawAnalytics();

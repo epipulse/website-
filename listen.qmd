@@ -1,0 +1,181 @@
+---
+title: "Listen and watch"
+description: "The Epinava daily public health brief: a short audio discussion of the stories our team kept, and video briefs on YouTube."
+toc: false
+page-layout: full
+---
+
+```{=html}
+<link rel="stylesheet" href="feeds.css?v=3">
+<div class="fd-hero"><h1>Listen and watch</h1><p>A short daily discussion of the public health stories our team kept, to play while you travel, plus video briefs on YouTube.</p></div>
+<nav class="fd-tabs" aria-label="News and opportunities"><a href="public_health_news.html" data-tab="news" title="Public health news" aria-label="Public health news"><span class="fd-ic"><svg viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 13h7M7 17h4"/></svg></span><span class="fd-lb">News</span></a><a href="listen.html" data-tab="listen" aria-current="page" title="Listen and watch" aria-label="Listen and watch"><span class="fd-ic"><svg viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="5" height="7" rx="2"/><rect x="16" y="14" width="5" height="7" rx="2"/></svg></span><span class="fd-lb">Listen</span></a><a href="opportunities.html?tab=calls" data-tab="calls" title="Calls and funding" aria-label="Calls and funding"><span class="fd-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v10M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.6-.6-3-1.6"/></svg></span><span class="fd-lb">Funding</span></a><a href="opportunities.html?tab=workshops" data-tab="workshops" title="Workshops and courses" aria-label="Workshops and courses"><span class="fd-ic"><svg viewBox="0 0 24 24"><path d="M3 9l9-4 9 4-9 4z"/><path d="M7 11v4c0 1.5 2.2 3 5 3s5-1.5 5-3v-4"/></svg></span><span class="fd-lb">Courses</span></a><a href="opportunities.html?tab=conferences" data-tab="conferences" title="Conferences" aria-label="Conferences"><span class="fd-ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span class="fd-lb">Events</span></a></nav>
+
+<div class="ls-seg" role="group" aria-label="Show">
+  <button type="button" data-show="all" aria-pressed="true">All</button>
+  <button type="button" data-show="audio" aria-pressed="false">🎧 Audio</button>
+  <button type="button" data-show="video" aria-pressed="false">▶ Video</button>
+</div>
+
+<section id="ls-now" class="ls-now" hidden aria-live="polite">
+  <div class="ls-kicker"><span id="ls-badge">Latest</span> · <span id="ls-date"></span></div>
+  <h2 id="ls-title"></h2>
+  <div id="ls-video" class="ls-video" hidden></div>
+  <audio id="ls-audio" controls preload="none" hidden></audio>
+  <p id="ls-summary" class="ls-summary" hidden></p>
+  <div id="ls-tags" class="ls-tags"></div>
+  <p class="ls-note" id="ls-note"></p>
+  <div class="ls-actions"><a id="ls-dl" href="#" download hidden>⬇ Download MP3</a><a id="ls-yt" href="#" target="_blank" rel="noopener" hidden>Open on YouTube ↗</a><button type="button" id="ls-share">Share</button></div>
+  <details id="ls-stories-box"><summary>Stories discussed</summary><ol id="ls-stories"></ol></details>
+  <details id="ls-text-box"><summary>Read the transcript</summary><div id="ls-text" class="ls-text"></div></details>
+</section>
+
+<h2 class="ls-h" id="ls-more-h" hidden>This week</h2>
+<div id="ls-list" class="ls-list"><p class="ls-empty">Loading…</p></div>
+
+<style>
+.ls-seg{display:inline-flex;background:#eef5f2;border-radius:999px;padding:4px;gap:2px;margin:.2rem 0 .8rem}
+.ls-seg button{border:0;background:none;border-radius:999px;padding:.45rem 1rem;min-height:40px;font:600 .92rem/1 inherit;font-family:inherit;color:#33413d;cursor:pointer}
+.ls-seg button[aria-pressed=true]{background:#0e6b61;color:#fff;box-shadow:0 2px 8px rgba(14,107,97,.25)}
+.ls-now{background:#fff;border:1px solid #d6e4de;border-radius:18px;padding:1rem 1.1rem;margin:0 0 1.2rem;box-shadow:0 6px 18px rgba(11,47,42,.06);max-width:760px}
+.ls-kicker{font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#0e6b61}
+.ls-now h2{margin:.3rem 0 .7rem;font-size:1.25rem;line-height:1.3;border:0}
+.ls-video{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#0b2f2a;margin:0 0 .7rem}
+.ls-video iframe,.ls-video img{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.ls-video button{position:absolute;inset:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.ls-video button span{width:68px;height:68px;border-radius:50%;background:rgba(14,107,97,.92);color:#fff;font-size:1.7rem;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.ls-now audio{width:100%;margin:.1rem 0 .4rem}
+.ls-summary{margin:.3rem 0 .5rem;font-size:.95rem}
+.ls-tags{display:flex;flex-wrap:wrap;gap:.3rem;margin:.2rem 0}.ls-tags span{background:#eef5f2;border-radius:999px;padding:.15rem .6rem;font-size:.8rem;color:#0b2f2a}
+.ls-note{font-size:.8rem;color:#5f6f69;margin:.5rem 0}
+.ls-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.3rem 0 .4rem}
+.ls-actions a,.ls-actions button{display:inline-flex;align-items:center;min-height:38px;padding:.3rem .9rem;border-radius:999px;border:1px solid #0e6b61;background:#fff;color:#0e6b61;font:600 .88rem/1 inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.ls-now details{margin-top:.4rem;border-top:1px solid #e3ece8;padding-top:.4rem}.ls-now summary{cursor:pointer;font-weight:600;font-size:.92rem;min-height:36px;display:flex;align-items:center}
+.ls-text{max-height:420px;overflow:auto;font-size:.92rem;padding:.3rem .1rem}.ls-text p{margin:.35rem 0}.ls-text b{color:#0e6b61}
+.ls-h{font-size:1.1rem;margin:.4rem 0 .5rem;border:0}
+.ls-list{display:grid;gap:.6rem;max-width:760px}
+.ls-item{display:flex;gap:.8rem;align-items:center;width:100%;text-align:left;background:#fff;border:1px solid #d6e4de;border-radius:14px;padding:.6rem .7rem;cursor:pointer;font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+.ls-item:hover{border-color:#0e6b61}.ls-item:active{transform:scale(.99)}
+.ls-item[aria-current=true]{border-color:#0e6b61;background:#f1f7f4}
+.ls-thumb{flex:none;width:96px;aspect-ratio:16/9;border-radius:10px;background:#0b2f2a center/cover no-repeat;display:grid;place-items:center;color:#fff;font-size:1.3rem}
+.ls-thumb.audio{width:52px;aspect-ratio:1;border-radius:50%;background:#eef5f2;color:#0e6b61}
+.ls-item b{display:block;font-size:.95rem;line-height:1.3;color:#0b2f2a}
+.ls-item small{display:block;color:#5f6f69;font-size:.8rem;margin-top:.15rem}
+.ls-empty{color:#5f6f69}
+@media(max-width:600px){.ls-now{border-radius:14px;padding:.9rem}.ls-seg{display:flex}.ls-seg button{flex:1}.ls-thumb{width:84px}}
+</style>
+
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const fmt = iso => { const d = new Date(String(iso).slice(0, 10) + 'T00:00:00'); return isNaN(d) ? String(iso || '') : d.toLocaleDateString('en-IN', {weekday: 'short', day: 'numeric', month: 'short', year: 'numeric'}); };
+  const mins = s => s ? Math.max(1, Math.round(+s / 60)) + ' min' : '';
+  // a YouTube link in any common form -> the 11-character video id
+  const ytId = u => { const m = String(u || '').match(/(?:youtu\.be\/|v=|\/shorts\/|\/live\/|\/embed\/)([A-Za-z0-9_-]{11})/); return m ? m[1] : /^[A-Za-z0-9_-]{11}$/.test(u || '') ? u : ''; };
+  let items = [], show = 'all', current = null;
+  // what the admin chose (admin page > Website > Listen): Firebase public/listen, read with the REST API (no library)
+  async function fromAdmin() {
+    try {
+      const cfg = await fetch('firebase-config.json', {cache: 'no-cache'}).then(r => r.json());
+      if (!cfg.projectId || !cfg.apiKey) return {};
+      const d = await fetch(`https://firestore.googleapis.com/v1/projects/${cfg.projectId}/databases/(default)/documents/public/listen?key=${cfg.apiKey}`).then(r => r.ok ? r.json() : {});
+      const val = v => 'stringValue' in v ? v.stringValue : 'booleanValue' in v ? v.booleanValue : 'integerValue' in v ? +v.integerValue : 'arrayValue' in v ? (v.arrayValue.values || []).map(val)
+        : 'mapValue' in v ? Object.fromEntries(Object.entries(v.mapValue.fields || {}).map(([k, x]) => [k, val(x)])) : null;
+      return Object.fromEntries(Object.entries(d.fields || {}).map(([k, x]) => [k, val(x)]));
+    } catch (e) { return {}; }
+  }
+
+  Promise.all([
+    fetch('data/episodes.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+    fetch('data/videos.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+    fromAdmin(),
+  ]).then(([ep, file, a]) => {
+    const hideAudio = new Set(a.hideAudio || []), keepAudio = new Set(a.keepAudio || []), audioOn = !a.audioOff, videoOn = !a.videoOff;
+    // older than 7 days: hidden on its own, unless switched on in the admin page; the newest audio and the newest video always stay
+    const cutoff = new Date(Date.now() + 5.5 * 36e5 - 7 * 864e5).toISOString().slice(0, 10), fresh = d => String(d) >= cutoff;
+    const newestAudio = [...(ep.episodes || []).filter(e => e.audio && !hideAudio.has(e.date)).map(e => e.date), ...(a.audio || []).filter(x => !x.hide).map(x => x.date)].sort().pop();
+    const newestVideo = (a.videos || []).concat(file.videos || []).filter(v => !v.hide && ytId(v.youtube || v.url || v.id)).map(v => v.date).sort().pop();
+    const byDate = {};
+    if (audioOn) {
+      (ep.episodes || []).filter(e => e.audio && !hideAudio.has(e.date) && (fresh(e.date) || keepAudio.has(e.date) || e.date === newestAudio)).forEach(e => {
+        byDate[e.date] = {date: e.date, title: e.title, audio: e.audio, seconds: e.seconds, stories: e.stories || [], turns: e.turns || []};
+      });
+      (a.audio || []).filter(x => !x.hide && /^https:\/\//.test(x.url || '') && (fresh(x.date) || x.keep || x.date === newestAudio)).forEach(x => {
+        if (!byDate[x.date]) byDate[x.date] = {date: x.date, title: x.title, audio: x.url, len: x.duration, stories: [], turns: []};
+        else byDate[x.date + '#' + x.url] = {date: x.date, title: x.title, audio: x.url, len: x.duration, stories: [], turns: []};
+      });
+    }
+    const loose = [];
+    if (videoOn) (a.videos || []).concat(file.videos || []).forEach(v => {
+      const id = ytId(v.youtube || v.url || v.id); if (!id || v.hide || !(fresh(v.date) || v.keep || v.date === newestVideo)) return;
+      const vid = {id, title: v.title, summary: v.summary, topics: v.topics || [], duration: v.duration};
+      const day = byDate[v.date];
+      if (day && !day.video && v.episode !== false) { day.video = vid; if (v.title) day.vtitle = v.title; }
+      else loose.push({date: v.date || '', title: v.title || 'Video brief', video: vid, stories: [], turns: []});
+    });
+    items = Object.values(byDate).concat(loose).sort((x, y) => String(y.date).localeCompare(String(x.date)));
+    // only one kind left: no need for the All / Audio / Video switch
+    if (!audioOn || !videoOn || !items.some(x => x.video) || !items.some(x => x.audio)) document.querySelector('.ls-seg').hidden = true;
+    const want = new URLSearchParams(location.search).get('day');
+    draw(items.find(x => x.date === want));
+  });
+
+  const visible = () => items.filter(x => show === 'all' || (show === 'audio' ? x.audio : x.video));
+  function draw(pick) {
+    const list = visible();
+    if (!list.length) { $('ls-now').hidden = true; $('ls-more-h').hidden = true; $('ls-list').innerHTML = `<p class="ls-empty">${show === 'video' ? 'No video briefs yet. They will appear here when we start posting them on YouTube.' : 'No briefs yet.'}</p>`; return; }
+    if (!pick || !list.includes(pick)) pick = list.includes(current) ? current : list[0];
+    play(pick, false);
+    $('ls-more-h').hidden = list.length < 2;
+    $('ls-list').innerHTML = list.map((x, i) => {
+      const v = x.video, th = v && (show !== 'audio' || !x.audio)
+        ? `<span class="ls-thumb" style="background-image:url('https://i.ytimg.com/vi/${v.id}/mqdefault.jpg')">▶</span>`
+        : `<span class="ls-thumb audio">🎧</span>`;
+      const kind = [x.audio ? 'Audio ' + (x.len || mins(x.seconds)) : '', v ? 'Video' + (v.duration ? ' ' + v.duration : '') : ''].filter(Boolean).join(' · ');
+      return `<button type="button" class="ls-item" data-i="${i}" aria-current="${x === pick}">${th}<span><b>${esc(x.vtitle || x.title)}</b><small>${esc(fmt(x.date))}${kind ? ' · ' + esc(kind) : ''}</small></span></button>`;
+    }).join('');
+    $('ls-list').querySelectorAll('.ls-item').forEach(b => b.onclick = () => {
+      play(list[+b.dataset.i], true);
+      $('ls-list').querySelectorAll('.ls-item').forEach(k => k.setAttribute('aria-current', String(k === b)));
+      $('ls-now').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+    });
+  }
+
+  function play(x, start) {
+    current = x; $('ls-now').hidden = false;
+    $('ls-badge').textContent = x === visible()[0] ? 'Latest' : 'Earlier';
+    $('ls-date').textContent = fmt(x.date);
+    $('ls-title').textContent = x.vtitle || x.title;
+    const v = x.video, useVideo = v && show !== 'audio';
+    const box = $('ls-video'); box.hidden = !useVideo; box.innerHTML = '';
+    if (useVideo) {
+      // the YouTube player loads only when tapped: lighter page, and no YouTube cookies until then
+      box.innerHTML = `<img alt="" src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg"><button type="button" aria-label="Play the video"><span>▶</span></button>`;
+      box.querySelector('button').onclick = () => { box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0" title="${esc(x.vtitle || x.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`; };
+    }
+    const au = $('ls-audio'), wantAudio = x.audio && show !== 'video';
+    if (!au.paused) au.pause();
+    au.hidden = !wantAudio; $('ls-dl').hidden = !wantAudio;
+    if (wantAudio && au.getAttribute('src') !== x.audio) { au.src = x.audio; $('ls-dl').href = x.audio; }
+    if (start && wantAudio && !useVideo) au.play().catch(() => {});
+    $('ls-yt').hidden = !v; if (v) $('ls-yt').href = 'https://www.youtube.com/watch?v=' + v.id;
+    $('ls-summary').hidden = !(v && v.summary); $('ls-summary').textContent = v && v.summary || '';
+    $('ls-tags').innerHTML = (v && v.topics || []).map(t => `<span>${esc(t)}</span>`).join('');
+    $('ls-note').textContent = x.turns.length ? 'Two AI voices (Meera and Arjun) discuss the stories the Epinava team kept that day. It is written by Gemini from the original reports, so it can make mistakes: check the reports before using any fact.' : '';
+    $('ls-stories-box').hidden = !x.stories.length; $('ls-stories').innerHTML = x.stories.map(s => `<li><a href="${esc(s.link)}" target="_blank" rel="noopener noreferrer">${esc(s.title)}</a> (${esc(s.source || '')})</li>`).join('');
+    $('ls-text-box').hidden = !x.turns.length; $('ls-text').innerHTML = x.turns.map(t => `<p><b>${esc(t.speaker)}:</b> ${esc(t.text)}</p>`).join('');
+  }
+
+  document.querySelectorAll('.ls-seg button').forEach(b => b.onclick = () => {
+    show = b.dataset.show;
+    document.querySelectorAll('.ls-seg button').forEach(k => k.setAttribute('aria-pressed', String(k === b)));
+    draw();
+  });
+  $('ls-share').onclick = async () => {
+    if (!current) return;
+    const url = location.origin + location.pathname + '?day=' + encodeURIComponent(current.date), title = current.vtitle || current.title;
+    try { if (navigator.share) await navigator.share({title, url}); else { await navigator.clipboard.writeText(url); $('ls-share').textContent = 'Link copied'; setTimeout(() => $('ls-share').textContent = 'Share', 1800); } } catch (e) {}
+  };
+})();
+</script>
+```
