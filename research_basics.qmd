@@ -1,0 +1,203 @@
+---
+title: "Research basics"
+description: "The basics of health research in ten one-minute stops to tap and try: question, design, sample, bias, ethics in India, risk, chance, tests, reporting and authorship, each with its standard reference."
+toc: false
+---
+
+<link rel="stylesheet" href="research-basics/basics.css?v=241224">
+
+<h1 class="rb-title">Research basics</h1>
+
+Ten one-minute stops, from a question to a paper. Tap and try.
+
+::: {#rb .rb}
+
+## Ask one clear question {#question}
+
+A good question names who, what, compared with what, and which result. Tap the words that answer each one.
+
+::: {#rb-question .rb-try}
+- **P**opulation: who you study
+- **I**ntervention or exposure: what happens to them
+- **C**omparison: what you compare it with
+- **O**utcome: what you measure
+- **T**ime: when you measure it
+
+FINER is the check before you start: Feasible, Interesting, Novel, Ethical, Relevant.
+:::
+
+::: {.rb-src}
+Source: [Farrugia 2010, Can J Surg 53:278](https://pmc.ncbi.nlm.nih.gov/articles/PMC2912019/), FINER and PICOT boxes
+:::
+
+## Choose the design {#design}
+
+The question picks the design. Answer one or two taps and see it.
+
+::: {#rb-design .rb-try}
+- **Cross-sectional:** measure exposure and disease at the same time. Gives prevalence.
+- **Case-control:** start with people with and without the disease, look back. Gives an odds ratio.
+- **Cohort:** start with exposed and unexposed people, count who falls ill. Gives a risk ratio.
+- **Randomised trial:** chance decides who gets the treatment.
+:::
+
+::: {.rb-src}
+Sources: [CDC Principles of Epidemiology, Lesson 1 Section 7](https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section7.html) and [STROBE explanation 2007, Box 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC2020496/)
+:::
+
+## Pick a fair sample {#sample}
+
+This village has 96 houses and you can visit 24. Try each way of choosing them.
+
+::: {#rb-sample .rb-try}
+- **Simple random:** every house has the same chance.
+- **Systematic:** a random start, then every 4th house.
+- **Stratified:** draw separately from each kind of hamlet, so each is represented.
+- **Cluster:** pick whole hamlets. Less travel, but you need more people.
+
+For a prevalence survey, n = 1.96² × p × (1 − p) ÷ d², times the design effect, divided by the share who will take part.
+:::
+
+::: {.rb-src}
+Sources: [UN Designing Household Survey Samples 2005](https://unstats.un.org/unsd/demographic/sources/surveys/Handbook23June05.pdf), pages 30, 42, 44 and 51, and [Charan and Biswas 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3775042/) for the formula
+:::
+
+## Spot bias and confounding {#bias}
+
+Does reading a newspaper raise blood pressure? Look at everyone, then split them by age.
+
+::: {#rb-bias .rb-try}
+- **Confounding:** a third factor, linked to the exposure, that also affects the disease. Restrict, match, split into groups or adjust for it.
+- **Bias:** an error in who you studied or how you measured. A bigger sample does not remove it, and it usually can't be repaired later.
+:::
+
+::: {.rb-src}
+Source: [STROBE explanation 2007, Box 3 (bias) and Box 5 (confounding)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2020496/)
+:::
+
+## Get ethics approval and register {#ethics}
+
+Does the ethics committee need to see it? Should it be registered? Tap the study closest to yours.
+
+::: {#rb-ethics .rb-try}
+- Send every proposal to the ethics committee. It decides whether the review is exempt, expedited or full.
+- Consent is written and voluntary, taken before any study procedure. For a child, a parent consents and the child assents.
+- Register trials with CTRI before the first participant joins. It is free, and other studies can register too.
+:::
+
+::: {.rb-src}
+Sources: [ICMR National Ethical Guidelines 2017](https://ethics.ncdirindia.org/asset/pdf/ICMR_National_Ethical_Guidelines.pdf), Table 4.2 and sections 3.7 and 5, [ICMR addendum on systematic reviews 2024](https://ethics.ncdirindia.org/asset/pdf/Ethical_Requirements_for_Systematic_Review_Metaanalysis_proposals_An_addendum.pdf), page 1, and [CTRI questions and answers](https://ctri.nic.in/Clinicaltrials/faq.php)
+:::
+
+## Compare two risks {#risk}
+
+Put in how many fell ill in each group. The picture shows each risk as people out of 100.
+
+::: {#rb-risk .rb-try}
+- **Risk ratio** = risk in the exposed ÷ risk in the unexposed. 1 means no difference.
+- **Odds ratio** = (a × d) ÷ (b × c). Use it for a case-control study. It is close to the risk ratio when the disease is uncommon.
+:::
+
+::: {.rb-src}
+Sources: [CDC Principles of Epidemiology, Lesson 3 Section 5](https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section5.html) for the ratios and both examples, and [Morris and Gardner 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC2545775/), pages 1313 and 1314, for the intervals
+:::
+
+## See what chance does {#chance}
+
+In this made-up town, 30% of adults have high blood pressure. Survey it again and again, and watch the 95% intervals.
+
+::: {#rb-chance .rb-try}
+- If you repeated a study many times, about 95 in 100 of its 95% confidence intervals would contain the true value.
+- Bigger studies give narrower intervals.
+- A P value does not tell you how likely it is that the finding is due to chance, or how large or important it is.
+:::
+
+::: {.rb-src}
+Sources: [Cochrane Handbook, section 15.3](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15) and [American Statistical Association statement on P values 2016](https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf), page 2
+:::
+
+## Read a test result {#tests}
+
+A test is positive. How likely is the disease? Move the sliders. Each square is one of 1,000 people.
+
+::: {#rb-tests .rb-try}
+- **Sensitivity:** the share of ill people the test finds.
+- **Specificity:** the share of well people the test clears.
+- **Positive predictive value:** the share of positive people who are ill. When a disease is rare, most positives can be false, even with a good test.
+:::
+
+::: {.rb-src}
+Source: [Altman and Bland 1994, BMJ 309:102](https://pmc.ncbi.nlm.nih.gov/articles/PMC2540558/), predictive values
+:::
+
+## Report it fully {#report}
+
+Each design has a checklist of what readers need. Open yours before you write, not after.
+
+::: {#rb-report .rb-try}
+- Randomised trial: [CONSORT](https://equator-network.org/reporting-guidelines/consort/)
+- Cohort, case-control, cross-sectional: [STROBE](https://equator-network.org/reporting-guidelines/strobe)
+- Systematic review: [PRISMA](https://equator-network.org/reporting-guidelines/prisma)
+- Diagnostic test: [STARD](https://equator-network.org/reporting-guidelines/stard/)
+- Qualitative: [SRQR](https://equator-network.org/reporting-guidelines/srqr/)
+- Case report: [CARE](https://equator-network.org/reporting-guidelines/care/)
+:::
+
+::: {.rb-src}
+Source: [EQUATOR Network](https://equator-network.org/)
+:::
+
+## Decide who is an author {#authors}
+
+An author meets all four rules. Tap a person, or tick the boxes for yourself.
+
+::: {#rb-authors .rb-try}
+1. A substantial part in the idea, design or data
+2. Drafted the paper or reviewed it critically
+3. Approved the final version
+4. Answers for all of the work
+
+Someone who meets some but not all is thanked in the acknowledgements. An AI tool can't be an author, and its use must be stated.
+:::
+
+::: {.rb-src}
+Source: [ICMJE Recommendations, section II.A](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html)
+:::
+
+:::
+
+## Go further {#further}
+
+::: {.rs-tools}
+[**Systematic review training** Step by step, with practice data](srma_tutorial.qmd)
+
+[**Data analysis with R** Tools and where to start](public_health_data_analysis.qmd)
+
+[**Research consortium** Join or start a study](research_consortium.qmd)
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## All references
+1. Farrugia P, Petrisor BA, Farrokhyar F, Bhandari M. Research questions, hypotheses and objectives. Can J Surg 2010;53(4):278-281. <https://pmc.ncbi.nlm.nih.gov/articles/PMC2912019/>
+2. Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, 3rd ed. Lesson 1 Section 7 and Lesson 3 Section 5. Archived copy. <https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section7.html>
+3. Vandenbroucke JP, von Elm E, Altman DG, et al. Strengthening the Reporting of Observational Studies in Epidemiology (STROBE): explanation and elaboration. PLoS Med 2007;4(10):e297. <https://doi.org/10.1371/journal.pmed.0040297>
+4. United Nations Statistics Division. Designing Household Survey Samples: Practical Guidelines. Series F No. 98. New York: United Nations; 2005. <https://unstats.un.org/unsd/demographic/sources/surveys/Handbook23June05.pdf>
+5. Charan J, Biswas T. How to calculate sample size for different study designs in medical research? Indian J Psychol Med 2013;35(2):121-126. <https://doi.org/10.4103/0253-7176.116232>
+6. Indian Council of Medical Research. National Ethical Guidelines for Biomedical and Health Research Involving Human Participants. New Delhi: ICMR; 2017. <https://ethics.ncdirindia.org/asset/pdf/ICMR_National_Ethical_Guidelines.pdf>
+7. Indian Council of Medical Research. Ethical requirements for systematic review and meta-analysis proposals: an addendum. 2024. <https://ethics.ncdirindia.org/asset/pdf/Ethical_Requirements_for_Systematic_Review_Metaanalysis_proposals_An_addendum.pdf>
+8. Clinical Trials Registry - India. Frequently asked questions. <https://ctri.nic.in/Clinicaltrials/faq.php>
+9. Morris JA, Gardner MJ. Calculating confidence intervals for relative risks (odds ratios) and standardised ratios and rates. BMJ 1988;296:1313-1316. <https://doi.org/10.1136/bmj.296.6632.1313>
+10. Bland JM, Altman DG. The odds ratio. BMJ 2000;320:1468. <https://doi.org/10.1136/bmj.320.7247.1468>
+11. Cochrane Handbook for Systematic Reviews of Interventions. Chapter 15, section 15.3. <https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15>
+12. American Statistical Association. Statement on statistical significance and P-values. 7 March 2016. <https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf>
+13. Altman DG, Bland JM. Diagnostic tests 2: predictive values. BMJ 1994;309:102. <https://doi.org/10.1136/bmj.309.6947.102>
+14. EQUATOR Network. Reporting guidelines by study type. <https://equator-network.org/>
+15. International Committee of Medical Journal Editors. Recommendations, section II.A: Defining the role of authors and contributors. <https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html>
+
+Each was read on 24 December 2026. The drawings are Epinava's own. Numbers marked as made up are for practice only.
+:::
+
+```{=html}
+<script src="research-basics/basics-math.js?v=241224"></script>
+<script src="research-basics/basics.js?v=241224"></script>
+```
