@@ -35,6 +35,12 @@ main .app-tile { display: flex; flex-direction: column; gap: .35rem; min-height:
 .app-send li { border-top: 1px solid #d5e0dc; }
 .app-send a { display: flex; align-items: center; min-height: 44px; font-weight: 600; }
 .app-send small { display: block; margin: -.5rem 0 .5rem; color: #40544e; overflow-wrap: anywhere; }
+/* Back to the website: in the top bar where there is room, and under the last calculator on a phone */
+.app-top .app-site { display: none; align-items: center; min-height: 44px; padding: 0 .5rem; color: #fff; font-weight: 600; }
+.app-site:focus-visible { outline: 3px solid #f0a37c; outline-offset: -3px; }
+.app-foot { margin: 1.6rem 0 1rem; text-align: center; }
+.app-foot a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+@media (min-width: 560px) { .app-top .app-site { display: inline-flex; } .app-foot { display: none; } }
 /* The tour: the lit part stays bright and its shadow darkens the rest */
 .app-lit { position: relative; z-index: 20; border-radius: 14px; background: #fff; box-shadow: 0 0 0 .5rem #fff, 0 0 0 200vmax rgba(8, 30, 27, .66) !important; }
 .app-nav:has(.app-lit) { z-index: 20; }
