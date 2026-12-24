@@ -1,102 +1,45 @@
 ---
-title: "Resource Hub"
-format:
-  html:
-    toc: true
+title: "Data analysis with R"
+description: "Clean, label and export health data in R, with or without help from AI, and get answers to your questions. What each resource is for and how to use it."
 ---
 
-## Purpose
+Resources for turning a raw survey file into a clean dataset that others can check. All of them use R, which is free.
 
-This page is the central academic and technical resource index for Epinava. It is designed to support research quality, reproducibility, ethics, and implementation readiness across all internal divisions.
+## AI-assisted data cleaning workflow {#cleaning}
 
-## Academic Objective
+A guide with R code for the work between data entry and analysis: names, types, labels, missing values and export to R, SPSS, Stata or CSV. An AI model drafts the cleaning code, and you read it before you run it. You can also use the sample code with no AI at all.
 
-Epinava resources are developed to:
+**You need:** R, RStudio and your data as a CSV file. For AI that runs on your own computer, you also need Ollama.
 
-- Strengthen protocol-to-publication research workflows
-- Improve evidence quality in public health decision-making
-- Build practical skills in epidemiology, analytics, and implementation
-- Standardize documentation, data governance, and reproducibility
-- Support collaborative work across research, program, and systems teams
+1. **Remove what identifies people first:** names, phone numbers, addresses, ID numbers and free-text columns. The summary made for the AI lists every different value in each text column, so nothing private should be left in them.
+2. Install R, RStudio and the packages listed under **Setting Up**.
+3. **Without AI:** go to **Sample Code Output** and change the column names to yours.
+4. **With AI:** prefer the **local model** for health data, because nothing leaves your computer. The OpenAI option sends the summary to OpenAI.
+5. Read every line the AI writes. It should not delete rows, fill in missing values or change your outcome.
+6. Run the code on a copy of the data, and compare the number of rows before and after.
+7. Export the clean file with its data dictionary, and say in your methods that AI helped to write the code.
 
-## Core Resource Collection
+[Open the data cleaning workflow](ai_with_r.qmd){.btn .btn-primary}
 
-- [AI-assisted Data Cleaning Workflow](ai_with_r.qmd)  
-  Practical R workflow for de-identified AI-assisted data cleaning, typing, labeling, and export.
+## Meta-analysis code
 
-- [Community](community.qmd)  
-  Discussion space for technical questions, peer support, and method exchange.
+The [review tutorial](srma_tutorial.qmd) has R code for effect sizes, a forest plot, heterogeneity, subgroups and a funnel plot. Run it with the example numbers first, then with yours. It is part of [Systematic reviews](systematic_reviews.qmd).
 
-- [Transparency](transparency.qmd)  
-  Legal structure, governance framework, and pre-launch operational status.
+## Scores for a whole survey file
 
-## Resource Architecture by Internal Division
+You do not need R for child growth or socioeconomic class. The [calculators](calculators.qmd) read a CSV file and give it back with the scores added, ready to open in R.
 
-### 1) Research and Evidence Division
+## Community discussion board {#community}
 
-- Protocol templates
-- Study design and methods notes
-- Evidence synthesis and review workflows
-- Manuscript and reporting guides
+A place to ask about methods, code and study design, and to help others.
 
-### 2) Public Health Implementation Division
+1. Open the board and look for an earlier answer.
+2. Sign in with a GitHub account to write.
+3. Say what you are trying to do, paste the shortest code that shows the problem, and add the exact error message.
+4. Never post real patient or survey data. Make up a few rows instead.
 
-- Program design templates
-- Field implementation SOPs
-- Community intervention documentation tools
-- Operational learning notes
+[Open the community page](community.qmd){.btn .btn-primary}
 
-### 3) Collaboration and Partnerships Division
+## Need someone to work with you?
 
-- Collaboration framework notes
-- Partner onboarding documents
-- CSR-alignment concept notes
-- Joint implementation documentation standards
-
-### 4) Accounts and Legal Compliance Division
-
-- Compliance checklist templates
-- Statutory reporting tracker formats
-- Donation policy and governance documentation
-- Basic audit-preparedness templates
-
-### 5) Software and Systems Division
-
-- Data pipeline setup guides
-- Reproducible coding conventions
-- Version control and release notes templates
-- Data interoperability and export standards
-
-### 6) Education and Fellowship Division
-
-- Learning modules for students and professionals
-- Workshop and mentorship materials
-- Fellowship and internship learning pathways
-- Competency tracking templates
-
-### 7) Monitoring, Evaluation, Impact, and Ethics Division
-
-- Indicator frameworks
-- M&E toolkits
-- Ethics and data responsibility checklists
-- Impact reporting templates (to be activated post-launch)
-
-### 8) Grants, Funding, and Resource Mobilization Division
-
-- Concept note templates
-- Grant narrative and budget drafting guides
-- Funding opportunity tracker formats
-- Donor communication structure templates
-
-## Recommended Path for New Users
-
-1. Start with the [AI-assisted Data Cleaning Workflow](ai_with_r.qmd)
-2. Review legal and operational status on [Transparency](transparency.qmd)
-3. Use division-specific templates relevant to your workstream
-4. Discuss practical challenges in [Community](community.qmd)
-5. Archive outputs with clear versioning and data dictionaries
-
-## Archive
-
-The earlier long-form draft remains available:
-[Legacy technical page](public_health_data_analaysis.qmd)
+See the [health data analysis and research service](health_data_analysis_service.qmd).

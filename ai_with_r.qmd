@@ -118,7 +118,7 @@ model <- chat_ollama(
   model = "codegemma"
 )
 
-chat(model, "Respond with: Ollama is working")
+model$chat("Respond with: Ollama is working")
 ```
 
 If successful, the model will return a short confirmation message.
@@ -201,18 +201,16 @@ ai_generate_cleaning_code <- function(summary_text, model) {
     summary_text
   )
 
-  response <- model$chat(prompt)
-  response$content
+  code <- as.character(model$chat(prompt))
+  gsub("^```[rR]?\\s*|```\\s*$", "", code)   # remove code fences
 }
 
-prompt <- paste("Use the specified cleaning instructions and return R code only.")
-
-response <- chat_openai(
+model <- chat_openai(
   model = "gpt-4.1-mini",
-  params = list(temperature = 0.1)
-)$chat(prompt)
+  params = params(temperature = 0.1)
+)
 
-cleaning_code <- response$content
+cleaning_code <- ai_generate_cleaning_code(summary_text, model)
 cat(cleaning_code)
 ```
 

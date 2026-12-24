@@ -36,3 +36,11 @@ main.content { line-height: 1.7; }
 .quarto-title-banner h1, .quarto-title-banner .title { color: #fff; }
 .card, .info-card, .quick-link-card { transition: transform .15s ease, box-shadow .15s ease; }
 .card:hover, .info-card:hover, .quick-link-card:hover { transform: translateY(-3px); }
+/* Resources: group cards */
+.rs-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1rem; margin: 1.4rem 0 2rem; }
+.rs-card { background: #fff; border: 1px solid #e3ebe8; border-radius: 1rem; padding: 1.2rem 1.3rem .6rem; }
+.rs-card h3 { font-size: 1.2rem; margin: 0 0 .3rem; }
+.rs-card h3 a { text-decoration: none; }
+.rs-card ul { padding-left: 1.1rem; margin-bottom: .6rem; }
+main.content p > .btn { margin: .3rem .5rem .3rem 0; }
+@media (min-width: 1200px) and (max-width: 1340px) { .navbar .nav-link { font-size: .88rem; } .navbar .navbar-nav > .nav-item { padding: 0; } }

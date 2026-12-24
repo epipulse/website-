@@ -5,7 +5,7 @@ website:
     logo-alt: "Epinava: Evidence, Equity, Action"
     title: false
     background: light
-    collapse-below: lg
+    collapse-below: xl
     left:
       - text: "About"
         menu:
@@ -37,24 +37,28 @@ website:
             text: "Book an appointment"
           - href: online_consultations.qmd
             text: "Online consultations"
-      - text: "Learn"
+      - text: "Resources"
         menu:
-          - href: community_medicine/index.qmd
-            text: "Clinico-social case taking"
-          - href: public_health_data_analysis.qmd
-            text: "Data analysis resource hub"
-          - href: srma_tutorial.qmd
-            text: "Systematic review and meta-analysis"
-          - href: ai_with_r.qmd
-            text: "AI workflow for data cleaning"
           - href: resources.qmd
-            text: "Health reference materials"
-          - href: growth_calculator.qmd
-            text: "Growth calculator (IAP and WHO)"
-          - href: ses_calculator.qmd
-            text: "Socioeconomic status calculator"
+            text: "All resources"
+          - text: "---"
+          - href: calculators.qmd
+            text: "Calculators"
+          - href: community_medicine/index.qmd
+            text: "Case taking"
           - href: caregrid.qmd
             text: "CareGrid app"
+      - text: "Research hub"
+        menu:
+          - href: research_hub.qmd
+            text: "About the hub"
+          - text: "---"
+          - href: systematic_reviews.qmd
+            text: "Systematic reviews"
+          - href: viruvi.qmd
+            text: "Viruvi review app"
+          - href: public_health_data_analysis.qmd
+            text: "Data analysis with R"
       - text: "News and opportunities"
         menu:
           - href: public_health_news.qmd

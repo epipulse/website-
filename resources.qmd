@@ -1,158 +1,60 @@
 ---
-title: "Resources & Learning Materials"
-description: "Evidence-based health resources, learning materials, and research support tools for health professionals and communities."
+title: "Resources"
+description: "Free calculators, case-taking guides and a field app from Epinava. What each one is for and how to use it."
+toc: false
 ---
 
-# Resources & Learning Materials
+Free tools and guides for students, clinicians and field teams. They are in three groups. For systematic reviews, data analysis and working with other researchers, go to the [Research hub](research_hub.qmd).
 
-Explore our collection of research-backed resources, tools, and learning materials to support public health practice and evidence-based decision-making.
+::: {.rs-cards}
+::: {.rs-card}
+### [Calculators](calculators.qmd)
+Score one child or family, or a whole survey file.
 
-## Health Data Analysis Tools
+- Growth calculator (IAP and WHO)
+- Socioeconomic status calculator
+:::
 
-### Growth calculator
-Check one child or a whole CSV file against the IAP 2015 charts and the WHO standards, with the double burden index, waist and blood pressure.
+::: {.rs-card}
+### [Case taking](community_medicine/index.qmd)
+Learn clinico-social cases, question by question.
 
-[**Open the growth calculator**](growth_calculator.qmd)
+- Six proformas, with viva answers
+:::
 
-### Socioeconomic status calculator
-B.G. Prasad and Kuppuswamy classes for any month since September 2020, with Udai Pareek, the Standard of Living Index and India's MPI.
+::: {.rs-card}
+### [CareGrid app](caregrid.qmd)
+House-by-house health surveillance for field teams.
 
-[**Open the socioeconomic status calculator**](ses_calculator.qmd)
+- Visit plans, alerts and maps
+- Can be tried on a computer
+:::
+:::
 
----
+## Find what you need
 
-## Community Medicine Learning
+| I want to | Go to |
+|---|---|
+| Check whether a child is stunted, wasted or overweight | [Growth calculator](growth_calculator.qmd) |
+| Find a family's B.G. Prasad or Kuppuswamy class | [Socioeconomic status calculator](ses_calculator.qmd) |
+| Prepare for a community medicine case or viva | [Case taking](community_medicine/index.qmd) |
+| Map houses, visits and alerts in a field area | [CareGrid](caregrid.qmd) |
+| Do a systematic review | [Systematic reviews](systematic_reviews.qmd) |
+| Clean a survey file in R | [Data analysis with R](public_health_data_analysis.qmd) |
 
-### Clinico-Social Case Taking Wiki
-Every question of the community medicine case proforma (general, ANC/PNC, under-five, NCD, TB, geriatric), linked to why it is asked, probable viva questions with answers, public health relevance and the latest programme updates, with references to Park's textbook and government guidelines.
+## Official sources {#official-sources}
 
-[**Open the Case Taking Wiki**](community_medicine/index.qmd)
+Programmes and guidelines change. Check these before you quote a figure or act on it.
 
-### Public Health News & Updates
-Daily headlines from WHO, CDC, ECDC, PIB/MoHFW and Indian news, refreshed automatically every morning.
+- **[Ministry of Health and Family Welfare](https://www.mohfw.gov.in/):** national programmes, guidelines and circulars for India.
+- **[Indian Council of Medical Research](https://www.icmr.gov.in/):** research and ethics guidelines, and treatment workflows.
+- **[World Health Organization](https://www.who.int/):** global guidelines, fact sheets and health data.
+- **[Centers for Disease Control and Prevention](https://www.cdc.gov/):** disease information and public health guidance from the United States.
 
-[**Read today's public health news**](public_health_news.qmd)
+**How to use them:** search the site for the topic, open the document itself, note its year, and check that no later version replaces it. Cite the document and not the page that led you to it.
 
-### Funding, Calls & Workshops
-Calls for proposals, research grants (ICMR, ANRF, India Alliance, Wellcome, WHO TDR and more), fellowships, CSR and NGO grants, workshops, courses and conferences, with filters by type, area of interest, region and audience. New calls are added automatically every morning.
+## Also on Epinava
 
-[**Find funding, calls and workshops**](opportunities.qmd)
+[Public health news](public_health_news.qmd), [funding, calls and workshops](opportunities.qmd), and the [health calendar for 2027](public_health_calendar.qmd) are under **News and opportunities** in the menu.
 
----
-
-## Research & Technical Resources
-
-### Public Health Data Analysis
-Comprehensive guides and methodologies for health data analysis, research design, and evidence generation for public health programs.
-
-[Public Health Data Analysis Resource Hub](public_health_data_analysis.qmd)
-
-### Data Cleaning & Preparation Workflow
-Learn systematic approaches to health data cleaning, validation, and preparation using AI-assisted tools and R programming.
-
-[AI-Assisted Data Cleaning Workflow](ai_with_r.qmd)
-
-### Systematic Review & Meta-Analysis Tutorial
-Step-by-step guidance for conducting systematic reviews and meta-analyses in public health research.
-
-[SRMA Tutorial](srma_tutorial.qmd)
-
-### Technical Implementation Guides
-Documentation for technical setup, deployment, and systems integration.
-
-[Technical Documentation](railway_setup.qmd)
-
----
-
-## Health Reference Materials
-
-### NCD Prevention Guidelines
-- Evidence-based approaches to Non-Communicable Disease prevention
-- Risk screening and assessment tools
-- Intervention frameworks
-- Monitoring and evaluation methods
-
-### Maternal, Child & Adolescent Health
-- Best practice protocols for MCH programs
-- Quality improvement frameworks
-- Health system strengthening approaches
-
-### Environmental & Occupational Health
-- Environmental assessment methodologies
-- Occupational health surveillance
-- Safety protocols and guidelines
-
-### Public Health Data & Surveillance
-- Disease surveillance frameworks
-- Health information systems
-- Data quality standards
-- Epidemiological analysis methods
-
----
-
-## Learning & Development
-
-### For Professionals
-- Training modules on public health practice
-- Research methodology courses
-- Implementation science guides
-- Capacity building resources
-
-**For more:** [Education & Capacity Building](education_capacity_service.qmd)
-
-### For Communities
-- Health awareness materials
-- Preventive care guidelines
-- Self-management resources
-- Community health promotion
-
----
-
-## Quick Reference Guides
-
-- **Preventive Care Checklists**: Evidence-based prevention protocols
-- **Program Monitoring Tools**: Quality assurance and evaluation frameworks
-- **Health Education Materials**: Community-friendly learning resources
-- **Implementation Toolkits**: Practical guidance for program delivery
-
----
-
-## Partner Resources
-
-- [WHO Health Topics & Guidelines](https://www.who.int/)
-- [Ministry of Health and Family Welfare, India](https://www.mohfw.gov.in/)
-- [CDC Public Health Resources](https://www.cdc.gov/)
-- [National Institute of Public Health](https://niph.gov.in/)
-
----
-
-## Getting Support
-
-Looking for specific resources or need customized training materials?
-
-**Contact us:** {{< var contact.email >}} or visit [Contact Page](contact.qmd)
-
----
-
-*Our resources are designed to be evidence-based, practical, and focused on strengthening public health practice and systems.*
-
-### Articles
-- Latest health research summaries
-- Public health news
-- Expert opinions
-
-## Downloadable Resources
-
-[Download our comprehensive health toolkit (PDF)](health_toolkit.pdf)
-
-## Partner Resources
-
-- [Ministry of Health and Family Welfare](https://www.mohfw.gov.in/)
-- [World Health Organization](https://www.who.int/)
-- [Indian Council of Medical Research](https://www.icmr.gov.in/)
-
-## Contribute Resources
-
-Help us expand our resource library! If you have health education materials you'd like to share, please contact us at {{< var contact.email >}}.
-
-*All resources are reviewed for accuracy and relevance. For medical advice, please consult healthcare professionals.*
+Missing something, or have a resource to share? Write to {{< var contact.email >}}.

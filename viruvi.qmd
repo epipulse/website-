@@ -1,0 +1,73 @@
+---
+title: "Viruvi"
+description: "Viruvi is Epinava's app for systematic reviews: protocol, search, screening, extraction, meta-analysis and the PRISMA report. What it does, how to use it, and its limits."
+---
+
+Viruvi takes a review team from the protocol to the final report. Phones can screen by swiping, and there is no Viruvi server, so your review stays on your devices and in your own Google Drive.
+
+::: {.callout-note}
+## Where it stands
+You can try Viruvi in the browser today. The demo runs with made-up articles, or your own files, and **saves nothing after you close the page**. The Windows and Android apps are not released yet, so please do not start a real review in the demo.
+:::
+
+[Try the demo](https://epipulse.github.io/viruvi/demo/){.btn .btn-primary} [Code on GitHub](https://github.com/epipulse/viruvi){.btn .btn-outline-primary}
+
+## Try it in five minutes
+
+1. Open the demo and tap **Try the sample review**. It has 80 made-up records and a second reviewer who has already voted.
+2. Tap **Screen** beside Title and abstract. Swipe right to include or left to exclude, or use the buttons. On a computer, press I, E or M.
+3. Open the menu and tap **Conflicts**. Any article where you and the sample colleague disagreed is there to settle.
+4. Tap **PRISMA**. The flow diagram has already counted your decisions.
+5. Tap **Analysis** to see a forest plot and a funnel plot made from invented studies.
+
+## What it does
+
+| Step | In Viruvi |
+|--|--------|
+| Plan | Protocol sections to copy into PROSPERO or OSF, and a search builder for PubMed, Ovid MEDLINE, Embase, CENTRAL, Scopus and Web of Science |
+| Import | RIS, PubMed NBIB, BibTeX, CSV and EndNote XML files |
+| Duplicates | Matches by DOI, PMID and title, side by side, with undo |
+| Screen | Title and abstract, then full text, with votes hidden until everyone has voted |
+| Agree | Conflicts, Cohen's kappa and batch sign-off |
+| Extract | Your own form, two people per study, with RoB 2, ROBINS-I, Newcastle-Ottawa and QUADAS-2 |
+| Analyse | Risk and odds ratios, differences, proportions, forest and funnel plots, and an R script to check the result |
+| Report | GRADE, the PRISMA 2020 diagram and checklist, and a full report |
+
+## How to run a review with it
+
+1. **Set up:** tap **New review**. In **Setup**, write the question, the criteria and the reasons for excluding full texts.
+2. **Register:** fill in **Protocol**, copy it into PROSPERO or OSF, and record the number. Do this before screening.
+3. **Search:** list the words for each idea in **Search**, count the results in PubMed, and copy the search for each database.
+4. **Add your team:** in **Authors**, say who is an admin, a reviewer or a conflict resolver.
+5. **Import:** add one file for each database, with the search date and the exact search text.
+6. **Remove duplicates:** merge the certain matches, then compare the rest side by side.
+7. **Assign and screen:** share the articles in **Assign**. Begin with a small pilot, then compare how you each applied the criteria.
+8. **Settle conflicts:** discuss first, then ask someone who did not vote. Check **Agreement** for kappa.
+9. **Screen full texts:** every exclusion needs one reason.
+10. **Extract:** add your outcomes in **Analysis**, then have two people fill in **Extract** separately and settle the differences.
+11. **Analyse:** choose the effect measure and model. Save the R script and run it in R to check the numbers.
+12. **Report:** rate the certainty with GRADE, complete the checklist and save the report.
+
+Each step in the app has a **Guide** entry that says why it matters and which PRISMA item it supports. You can also start at full-text screening, extraction or meta-analysis.
+
+## Working as a team
+
+These need the Windows or Android app, except the share file.
+
+- **Google Sheet:** for people in different places. The review lives in the admin's own Drive, and everyone's votes come together there.
+- **Wi-Fi:** for people in one room. Phones connect to the Windows app with a pairing code, and the traffic is encrypted.
+- **Share file:** send a file and combine the one you get back. It works anywhere, but every vote in it can be read.
+
+## Know its limits
+
+- **Votes in the Google Sheet are scrambled, not strongly protected.** A determined co-author could read them, or change the Sheet by hand. Agree not to.
+- **Check the statistics before you publish.** They are tested against the R package metafor, and the R script lets you repeat them.
+- **Below 10 studies,** a funnel plot and Egger's test are not reliable. The app warns you.
+- **AI is optional and only suggests.** It uses your own Gemini key, or Ollama on your computer, and never counts as a reviewer. On Gemini's free plan Google may use what you send, so do not send unpublished papers.
+- **Registries need you.** Viruvi cannot submit to PROSPERO or OSF.
+
+## Learn more
+
+New to reviews? Read the [tutorial](srma_tutorial.qmd) first. For all the resources in this group, see [Systematic reviews](systematic_reviews.qmd). Viruvi's [privacy page](https://epipulse.github.io/viruvi/privacy.html) says what is stored and where.
+
+Questions, or want to test it with your team? Write to {{< var contact.email >}}.

@@ -104,9 +104,9 @@ bad = json.loads(json.dumps(base)); bad[0]["text"] = 'x"\n    - evil: 1 {{< x >}
 r, = do({"t": "menu", "menu": bad, "base": base}); ok("a menu name is one plain line", menu()[0]["text"] == "x evil: 1 x" or "\n" not in menu()[0]["text"], menu()[0]["text"]); do({"t": "undo", "of": r["id"]}); ok("undone", same())
 
 # --- new page
-r, = do({"t": "new", "title": "Field stories 2027", "desc": "From our work", "to": "Hello\n\n## First\n\n- one\n- two", "group": "Learn"})
-ok("new page", r["p"] == "field_stories_2027.qmd" and where(r["p"]) == "Learn" and "\n## First\n\n- one\n- two\n" in S.read(r["p"]), r)
-u, = do({"t": "undo", "of": r["id"]}); ok("taken away again", same()); u2, = do({"t": "undo", "of": u["id"]}); ok("and back", where("field_stories_2027.qmd") == "Learn"); do({"t": "undo", "of": u2["id"]}); ok("gone", same())
+r, = do({"t": "new", "title": "Field stories 2027", "desc": "From our work", "to": "Hello\n\n## First\n\n- one\n- two", "group": "Resources"})
+ok("new page", r["p"] == "field_stories_2027.qmd" and where(r["p"]) == "Resources" and "\n## First\n\n- one\n- two\n" in S.read(r["p"]), r)
+u, = do({"t": "undo", "of": r["id"]}); ok("taken away again", same()); u2, = do({"t": "undo", "of": u["id"]}); ok("and back", where("field_stories_2027.qmd") == "Resources"); do({"t": "undo", "of": u2["id"]}); ok("gone", same())
 for t in ("About", "admin", "../../x", "ஹலோ", ""):
     r, = do({"t": "new", "title": t, "to": "x"}); ok(f"new page {t!r} is refused", r["s"] == "no" and same(), r)
 
@@ -143,7 +143,7 @@ if "--build" in sys.argv:
         return t, sum(x[0] == "script" for x in tags), [x for x in tags if x[1]], [x for x in tags if x[0] in ("iframe", "object", "embed", "svg", "math")]
     go = lambda p: S.build(p if p != "all" else [f for f in S.files() if f in ("test_of_text.qmd", "about.qmd", "impact.qmd", "contact.qmd")])
     ok("build", S.build(["about.qmd", "impact.qmd", "index.qmd"])); before = {f: shape(f) for f in ("about.html", "index.html")}
-    r = do({"t": "new", "title": "Test of text", "desc": "\"><script>alert(1)</script>", "to": text, "group": "Learn"}, {"t": "text", "p": "about.qmd", "was": "Mission", "to": "<script>alert(1)</script>"},
+    r = do({"t": "new", "title": "Test of text", "desc": "\"><script>alert(1)</script>", "to": text, "group": "Resources"}, {"t": "text", "p": "about.qmd", "was": "Mission", "to": "<script>alert(1)</script>"},
            {"t": "title", "p": "impact.qmd", "title": "</title><script>alert(1)</script>", "desc": "\" onload=\"alert(1)"}, {"t": "hide", "p": "contact.qmd"},
            {"t": "text", "p": "index.qmd", "was": "Vision", "to": "\"><script>alert(1)</script>"}, render=go)
     ok("all done", all(x["s"] == "done" for x in r), r); ok("home built", S.build(["index.qmd"]))

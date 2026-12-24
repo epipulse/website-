@@ -3,23 +3,28 @@ title: "Systematic Review and Meta-Analysis (SRMA) Tutorial"
 description: "A step-by-step guide to conducting systematic reviews and meta-analyses in public health, with R code examples."
 ---
 
-# Systematic Review and Meta-Analysis (SRMA) Tutorial
-
 This tutorial provides a comprehensive, step-by-step guide to conducting systematic reviews and meta-analyses (SRMA) in public health research. It follows the methodology outlined in the [Cochrane Handbook for Systematic Reviews of Interventions](https://training.cochrane.org/handbook).
 
 Systematic reviews involve a rigorous, transparent process to identify, evaluate, and synthesize all relevant studies on a particular topic. Meta-analysis is the statistical combination of results from multiple studies to provide a more precise estimate of effect.
 
+## How to use this tutorial
+
+1. Read a step, then write down your own answer to it (your question, your search, your criteria) before you move on.
+2. To practise the code, copy the blocks into one R script and run them in order. Each block uses results from the ones before it.
+3. Step 3 needs two files from you: search results saved from PubMed (.nbib) and from Cochrane (.ris).
+4. **Steps 4 to 7 make up their numbers**, and the later steps use them, so the code runs before you have real data. Replace every `sample()`, `rnorm()` and `runif()` line with your team's real decisions and extracted data before you report anything.
+
+If you would rather not write code, [Viruvi](viruvi.qmd), Epinava's review app, covers the same steps with buttons.
+
 ## Prerequisites
 
-Before starting, ensure you have R and RStudio installed. You'll need the following packages:
+Install R and RStudio first. Then install these packages once:
 
 ```r
-install.packages(c("revtools", "dplyr", "stringr", "metagear", "meta", "metafor", "PRISMAstatement"))
+install.packages(c("revtools", "dplyr", "metafor", "PRISMA2020"))
 ```
 
-# ================================
-# 1. Define Research Question and Protocol
-# ================================
+## 1. Define Research Question and Protocol
 
 The first step is to clearly define your research question using the PICO framework:
 - **P**: Population
@@ -45,9 +50,7 @@ cat("Research Question:\n")
 cat("In", pico$population, ", does", pico$intervention, "compared to", pico$comparison, "result in", pico$outcome, "?\n")
 ```
 
-# ================================
-# 2. Develop Search Strategy
-# ================================
+## 2. Develop Search Strategy
 
 Create a comprehensive search strategy for multiple databases (PubMed, Cochrane, Web of Science, etc.). Use Boolean operators and controlled vocabulary.
 
@@ -58,23 +61,25 @@ library(dplyr)
 
 # Define search terms
 search_terms <- list(
-  population = c("diabetes mellitus, type 2", "type 2 diabetes"),
-  intervention = c("metformin", "glucophage"),
-  outcome = c("glycated hemoglobin", "HbA1c")
+  population = c("type 2 diabetes", "type 2 diabetic", "T2DM"),
+  intervention = c("metformin", "glucophage")
 )
+# Outcome words such as HbA1c are left out on purpose. Many abstracts do not
+# name every outcome, so searching for them can miss studies.
 
 # Create search string
 create_search_string <- function(terms) {
-  paste(sapply(terms, function(x) paste0("(", paste(x, collapse = " OR "), ")")), collapse = " AND ")
+  quoted <- function(x) paste0('"', x, '"[tiab]', collapse = " OR ")   # [tiab] = title or abstract in PubMed
+  paste(sapply(terms, function(x) paste0("(", quoted(x), ")")), collapse = " AND ")
 }
 
 search_string <- create_search_string(search_terms)
 cat("PubMed Search String:\n", search_string, "\n")
 ```
 
-# ================================
-# 3. Import and Deduplicate References
-# ================================
+Add the matching MeSH headings as well, such as `"Diabetes Mellitus, Type 2"[Mesh]`. Each database has its own search rules, so rewrite the search for each one and save the exact text you ran.
+
+## 3. Import and Deduplicate References
 
 Import references from multiple sources and remove duplicates.
 
@@ -84,31 +89,30 @@ Import references from multiple sources and remove duplicates.
 library(revtools)
 library(dplyr)
 
-# Import RIS files from different databases
-pubmed_refs <- read_bibliography("pubmed_results.ris") %>% as.data.frame()
+# PubMed: Send to > Citation manager saves a .nbib file. Cochrane exports RIS.
+pubmed_refs <- read_bibliography("pubmed_results.nbib") %>% as.data.frame()
 cochrane_refs <- read_bibliography("cochrane_results.ris") %>% as.data.frame()
 
 # Combine all references
 all_refs <- bind_rows(pubmed_refs, cochrane_refs)
 
-# Find and remove duplicates
-deduped_refs <- find_duplicates(all_refs, match_variable = "title", group_variable = "source")
+# Find records with nearly the same title, then keep one of each
+matches <- find_duplicates(all_refs, match_variable = "title", to_lower = TRUE)
+deduped_refs <- extract_unique_references(all_refs, matches)
 
 cat("Original references:", nrow(all_refs), "\n")
 cat("After deduplication:", nrow(deduped_refs), "\n")
 ```
 
-# ================================
-# 4. Screen Titles and Abstracts
-# ================================
+Title matching can join two different papers, so look at the matched records before you trust the count.
 
-Use screening tools to assess eligibility based on titles and abstracts.
+## 4. Screen Titles and Abstracts
+
+Two people should read each title and abstract independently. When unsure, keep the article for the full-text step.
 
 **R Code Example:**
 
 ```r
-library(metagear)
-
 # Create screening dataset
 screening_data <- data.frame(
   title = deduped_refs$title,
@@ -116,11 +120,10 @@ screening_data <- data.frame(
   stringsAsFactors = FALSE
 )
 
-# Launch abstract screener (interactive)
-# Note: This opens an interactive interface
-# abstract_screener(screening_data, title_column = "title", abstract_column = "abstract")
+# To screen for real, open an interactive screener in your browser:
+# screen_abstracts(deduped_refs)      # from the revtools package
 
-# For demonstration, simulate screening results
+# For demonstration only: made-up decisions
 set.seed(123)
 screening_data$include <- sample(c(TRUE, FALSE), nrow(screening_data), prob = c(0.2, 0.8), replace = TRUE)
 
@@ -128,11 +131,9 @@ included_abstracts <- screening_data %>% filter(include)
 cat("Studies included after abstract screening:", nrow(included_abstracts), "\n")
 ```
 
-# ================================
-# 5. Full-Text Review
-# ================================
+## 5. Full-Text Review
 
-Retrieve and review full texts of potentially eligible studies.
+Retrieve and review full texts of potentially eligible studies. Record one reason for each report you exclude.
 
 **R Code Example:**
 
@@ -141,9 +142,9 @@ Retrieve and review full texts of potentially eligible studies.
 full_text_dir <- "full_texts/"
 
 # List available PDFs
-pdf_files <- list.files(full_text_dir, pattern = "*.pdf", full.names = TRUE)
+pdf_files <- list.files(full_text_dir, pattern = "\\.pdf$", full.names = TRUE)
 
-# Simulate full-text screening results
+# For demonstration only: made-up full-text decisions
 set.seed(456)
 full_text_data <- included_abstracts
 full_text_data$full_text_include <- sample(c(TRUE, FALSE), nrow(full_text_data), prob = c(0.8, 0.2), replace = TRUE)
@@ -152,9 +153,7 @@ included_studies <- full_text_data %>% filter(full_text_include)
 cat("Studies included after full-text review:", nrow(included_studies), "\n")
 ```
 
-# ================================
-# 6. Data Extraction
-# ================================
+## 6. Data Extraction
 
 Extract relevant data from included studies using standardized forms.
 
@@ -174,13 +173,14 @@ extraction_template <- data.frame(
   stringsAsFactors = FALSE
 )
 
-# Simulate data extraction for included studies
+# For demonstration only: made-up data for the included studies
 set.seed(789)
 extracted_data <- data.frame(
   study_id = 1:nrow(included_studies),
   author_year = paste("Author", 1:nrow(included_studies), "2020"),
-  study_design = sample(c("RCT", "Cohort", "Case-control"), nrow(included_studies), replace = TRUE),
-  sample_size = sample(50:200, nrow(included_studies), replace = TRUE),
+  study_design = "RCT",
+  follow_up = sample(c("under 6 months", "6 months or more"), nrow(included_studies), replace = TRUE),
+  sample_size = 2 * sample(25:100, nrow(included_studies), replace = TRUE),   # both groups together
   intervention_mean = rnorm(nrow(included_studies), mean = -1.5, sd = 0.5),
   intervention_sd = runif(nrow(included_studies), 0.5, 1.5),
   control_mean = rnorm(nrow(included_studies), mean = -0.5, sd = 0.3),
@@ -190,46 +190,43 @@ extracted_data <- data.frame(
 print(head(extracted_data))
 ```
 
-# ================================
-# 7. Risk of Bias Assessment
-# ================================
+## 7. Risk of Bias Assessment
 
-Assess the risk of bias in included studies using tools like Cochrane's RoB 2.0.
+Choose the tool that fits the study design: RoB 2 for randomised trials, ROBINS-I for non-randomised studies of interventions, the Newcastle-Ottawa Scale for cohort and case-control studies, and QUADAS-2 for diagnostic accuracy. RoB 2 has five domains, each judged low risk, some concerns or high risk.
 
 **R Code Example:**
 
 ```r
-# Simulate risk of bias assessment
-bias_domains <- c("randomization", "allocation_concealment", "blinding", "incomplete_outcome", "selective_reporting")
+# For demonstration only: made-up judgements for the five RoB 2 domains
+bias_domains <- c("randomisation_process", "deviations_from_intervention", "missing_outcome_data",
+                  "outcome_measurement", "selective_reporting")
 
 set.seed(101)
 bias_assessment <- data.frame(
   study_id = extracted_data$study_id,
-  matrix(sample(c("Low", "High", "Unclear"), 
-                nrow(extracted_data) * length(bias_domains), 
-                replace = TRUE), 
+  matrix(sample(c("Low", "Some concerns", "High"),
+                nrow(extracted_data) * length(bias_domains),
+                replace = TRUE, prob = c(0.8, 0.15, 0.05)),
          nrow = nrow(extracted_data), 
          dimnames = list(NULL, bias_domains))
 )
 
-# Calculate overall risk of bias
+# Overall: at least as bad as the worst domain. Several domains with
+# some concerns can also make the overall judgement High, so check each study.
 bias_assessment$overall_bias <- apply(bias_assessment[, bias_domains], 1, 
                                       function(x) ifelse(any(x == "High"), "High", 
-                                                         ifelse(any(x == "Unclear"), "Unclear", "Low")))
+                                                         ifelse(any(x == "Some concerns"), "Some concerns", "Low")))
 
 print(table(bias_assessment$overall_bias))
 ```
 
-# ================================
-# 8. Meta-Analysis
-# ================================
+## 8. Meta-Analysis
 
-Perform statistical synthesis of the results.
+Pool results only when the studies are similar enough in their participants, interventions and outcomes. Keep randomised trials and observational studies in separate analyses.
 
 **R Code Example:**
 
 ```r
-library(meta)
 library(metafor)
 
 # Calculate effect sizes (mean difference)
@@ -253,9 +250,7 @@ forest(meta_model,
        main = "Meta-Analysis of Metformin vs Control")
 ```
 
-# ================================
-# 9. Assess Heterogeneity and Subgroup Analyses
-# ================================
+## 9. Assess Heterogeneity and Subgroup Analyses
 
 Investigate sources of heterogeneity and perform subgroup analyses.
 
@@ -267,18 +262,16 @@ cat("Heterogeneity test:\n")
 cat("Q =", meta_model$QE, ", p =", meta_model$QEp, "\n")
 cat("I² =", meta_model$I2, "%\n")
 
-# Subgroup analysis by study design
-subgroup_model <- rma(yi = es_data$yi, vi = es_data$vi, 
-                      mods = ~ extracted_data$study_design, method = "REML")
+# Subgroup analysis by length of follow-up (choose subgroups in your protocol)
+subgroup_model <- rma(yi = es_data$yi, vi = es_data$vi,
+                      mods = ~ extracted_data$follow_up, method = "REML")
 
 summary(subgroup_model)
 ```
 
-# ================================
-# 10. Assess Publication Bias
-# ================================
+## 10. Assess Publication Bias
 
-Check for publication bias using funnel plots and statistical tests.
+Check for small-study effects with a funnel plot and Egger's test. With fewer than 10 studies, neither is reliable. An uneven funnel can have causes other than publication bias.
 
 **R Code Example:**
 
@@ -290,36 +283,34 @@ funnel(meta_model, main = "Funnel Plot")
 regtest(meta_model)
 ```
 
-# ================================
-# 11. Generate PRISMA Flow Diagram
-# ================================
+## 11. Generate PRISMA Flow Diagram
 
-Create a PRISMA flow diagram to document the review process.
+Show how many records you found, removed, screened and included. PRISMA 2020 is the current version of the diagram.
 
 **R Code Example:**
 
 ```r
-library(PRISMAstatement)
+library(PRISMA2020)
 
-# Define PRISMA data
-prisma_data <- data.frame(
-  identification = c(records_identified = nrow(all_refs)),
-  screening = c(records_screened = nrow(deduped_refs), 
-                records_excluded = nrow(deduped_refs) - nrow(included_abstracts)),
-  eligibility = c(full_text_assessed = nrow(included_abstracts),
-                  full_text_excluded = nrow(included_abstracts) - nrow(included_studies),
-                  reasons_excluded = "Not meeting inclusion criteria"),
-  included = c(studies_included = nrow(included_studies))
-)
+# Start from the package's blank table of boxes, then fill in your own counts
+counts <- read.csv(system.file("extdata", "PRISMA.csv", package = "PRISMA2020"))
+fill <- function(box, n) counts$n[which(counts$data == box)] <<- as.character(n)
 
-# Generate PRISMA diagram
-prisma_diagram <- prisma(prisma_data)
-plot(prisma_diagram)
+fill("database_results", nrow(all_refs))
+fill("database_specific_results", paste0("PubMed, ", nrow(pubmed_refs), "; Cochrane, ", nrow(cochrane_refs)))
+fill("duplicates", nrow(all_refs) - nrow(deduped_refs))
+fill("records_screened", nrow(deduped_refs))
+fill("records_excluded", nrow(deduped_refs) - nrow(included_abstracts))
+fill("dbr_sought_reports", nrow(included_abstracts))
+fill("dbr_assessed", nrow(included_abstracts))
+fill("dbr_excluded", paste0("Did not meet the criteria, ", nrow(included_abstracts) - nrow(included_studies)))
+fill("new_studies", nrow(included_studies))
+
+# previous = FALSE and other = FALSE: a new review that searched databases only
+PRISMA_flowdiagram(PRISMA_data(counts), previous = FALSE, other = FALSE, detail_databases = TRUE)
 ```
 
-# ================================
-# 12. Report Results and Conclusions
-# ================================
+## 12. Report Results and Conclusions
 
 Compile all findings into a comprehensive report following PRISMA guidelines.
 
@@ -348,9 +339,10 @@ save(meta_model, file = "meta_analysis_model.RData")
 ## Additional Resources
 
 - [Cochrane Handbook for Systematic Reviews of Interventions](https://training.cochrane.org/handbook)
-- [PRISMA Statement](http://prisma-statement.org/)
-- [ROBIS Tool for assessing risk of bias in systematic reviews](https://www.bristol.ac.uk/population-health-sciences/centres/cresyda/centres-of-excellence/robis/)
-- R packages: `meta`, `metafor`, `revtools`, `metagear`, `PRISMAstatement`
+- [PRISMA 2020 statement](https://doi.org/10.1136/bmj.n71)
+- [ROBIS, for judging the risk of bias in a finished systematic review](https://doi.org/10.1016/j.jclinepi.2015.06.005)
+- [RoB 2, the risk of bias tool for randomised trials](https://doi.org/10.1136/bmj.l4898)
+- R packages: `metafor`, `revtools`, `PRISMA2020`
 
 ## Notes
 
