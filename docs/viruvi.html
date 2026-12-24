@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-294b02f5807812279e1b85b688049ef9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-749cd19e366c284e460c78f2a68110b6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -87,7 +87,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <meta property="og:site_name" content="Epinava">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -179,8 +179,12 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
-    <a class="dropdown-item" href="./calculators.html">
- <span class="dropdown-text">Calculators</span></a>
+    <a class="dropdown-item" href="./growth_calculator.html">
+ <span class="dropdown-text">Growth calculator</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./ses_calculator.html">
+ <span class="dropdown-text">Socioeconomic status calculator</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./community_medicine/index.html">
@@ -199,20 +203,20 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
     <ul class="dropdown-menu" aria-labelledby="nav-menu-research-hub">    
         <li>
     <a class="dropdown-item" href="./research_hub.html">
- <span class="dropdown-text">About the hub</span></a>
+ <span class="dropdown-text">All of the hub</span></a>
   </li>  
         <li><hr class="dropdown-divider"></li>
-        <li>
-    <a class="dropdown-item" href="./systematic_reviews.html">
- <span class="dropdown-text">Systematic reviews</span></a>
-  </li>  
         <li>
     <a class="dropdown-item" href="./viruvi.html">
  <span class="dropdown-text">Viruvi review app</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./public_health_data_analysis.html">
- <span class="dropdown-text">Data analysis with R</span></a>
+    <a class="dropdown-item" href="./srma_tutorial.html">
+ <span class="dropdown-text">Review tutorial</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./ai_with_r.html">
+ <span class="dropdown-text">Data cleaning in R</span></a>
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
@@ -222,6 +226,15 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
         <li>
     <a class="dropdown-item" href="./srma_consortium.html">
  <span class="dropdown-text">SRMA consortium</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./systematic_reviews.html">
+ <span class="dropdown-text">Systematic reviews</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./public_health_data_analysis.html">
+ <span class="dropdown-text">Data analysis with R</span></a>
   </li>  
     </ul>
   </li>
@@ -285,23 +298,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#viruvi" id="toc-viruvi" class="nav-link active" data-scroll-target="#viruvi">Viruvi</a>
-  <ul class="collapse">
-  <li><a href="#try-it-in-five-minutes" id="toc-try-it-in-five-minutes" class="nav-link" data-scroll-target="#try-it-in-five-minutes">Try it in five minutes</a></li>
-  <li><a href="#what-it-does" id="toc-what-it-does" class="nav-link" data-scroll-target="#what-it-does">What it does</a></li>
-  <li><a href="#how-to-run-a-review-with-it" id="toc-how-to-run-a-review-with-it" class="nav-link" data-scroll-target="#how-to-run-a-review-with-it">How to run a review with it</a></li>
-  <li><a href="#working-as-a-team" id="toc-working-as-a-team" class="nav-link" data-scroll-target="#working-as-a-team">Working as a team</a></li>
-  <li><a href="#know-its-limits" id="toc-know-its-limits" class="nav-link" data-scroll-target="#know-its-limits">Know its limits</a></li>
-  <li><a href="#learn-more" id="toc-learn-more" class="nav-link" data-scroll-target="#learn-more">Learn more</a></li>
-  </ul></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
@@ -331,23 +328,21 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 <section id="viruvi" class="level1">
 <h1>Viruvi</h1>
-<p>Viruvi takes a review team from the protocol to the final report. Phones can screen by swiping, and there is no Viruvi server, so your review stays on your devices and in your own Google Drive.</p>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
+<p>Epinava’s app for doing a systematic review with your team.</p>
+<p><a href="https://epipulse.github.io/viruvi/demo/" class="btn btn-primary">Try the demo</a> <a href="https://github.com/epipulse/viruvi" class="btn btn-outline-primary">Code on GitHub</a></p>
+<p><strong>The demo saves nothing after you close it,</strong> so do not start a real review there. The Windows and Android apps are not released yet.</p>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
-<i class="callout-icon"></i>
+<i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Where it stands
+<span class="screen-reader-only">Note</span>Try it in five minutes
 </div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>You can try Viruvi in the browser today. The demo runs with made-up articles, or your own files, and <strong>saves nothing after you close the page</strong>. The Windows and Android apps are not released yet, so please do not start a real review in the demo.</p>
-</div>
-</div>
-<p><a href="https://epipulse.github.io/viruvi/demo/" class="btn btn-primary">Try the demo</a> <a href="https://github.com/epipulse/viruvi" class="btn btn-outline-primary">Code on GitHub</a></p>
-<section id="try-it-in-five-minutes" class="level2">
-<h2 class="anchored" data-anchor-id="try-it-in-five-minutes">Try it in five minutes</h2>
 <ol type="1">
 <li>Open the demo and tap <strong>Try the sample review</strong>. It has 80 made-up records and a second reviewer who has already voted.</li>
 <li>Tap <strong>Screen</strong> beside Title and abstract. Swipe right to include or left to exclude, or use the buttons. On a computer, press I, E or M.</li>
@@ -355,9 +350,21 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <li>Tap <strong>PRISMA</strong>. The flow diagram has already counted your decisions.</li>
 <li>Tap <strong>Analysis</strong> to see a forest plot and a funnel plot made from invented studies.</li>
 </ol>
-</section>
-<section id="what-it-does" class="level2">
-<h2 class="anchored" data-anchor-id="what-it-does">What it does</h2>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>What it does
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
 <table class="caption-top table">
 <colgroup>
 <col style="width: 20%">
@@ -404,9 +411,21 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 </tr>
 </tbody>
 </table>
-</section>
-<section id="how-to-run-a-review-with-it" class="level2">
-<h2 class="anchored" data-anchor-id="how-to-run-a-review-with-it">How to run a review with it</h2>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>How to run a review with it
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
 <ol type="1">
 <li><strong>Set up:</strong> tap <strong>New review</strong>. In <strong>Setup</strong>, write the question, the criteria and the reasons for excluding full texts.</li>
 <li><strong>Register:</strong> fill in <strong>Protocol</strong>, copy it into PROSPERO or OSF, and record the number. Do this before screening.</li>
@@ -422,18 +441,42 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <li><strong>Report:</strong> rate the certainty with GRADE, complete the checklist and save the report.</li>
 </ol>
 <p>Each step in the app has a <strong>Guide</strong> entry that says why it matters and which PRISMA item it supports. You can also start at full-text screening, extraction or meta-analysis.</p>
-</section>
-<section id="working-as-a-team" class="level2">
-<h2 class="anchored" data-anchor-id="working-as-a-team">Working as a team</h2>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Working as a team
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
 <p>These need the Windows or Android app, except the share file.</p>
 <ul>
 <li><strong>Google Sheet:</strong> for people in different places. The review lives in the admin’s own Drive, and everyone’s votes come together there.</li>
 <li><strong>Wi-Fi:</strong> for people in one room. Phones connect to the Windows app with a pairing code, and the traffic is encrypted.</li>
 <li><strong>Share file:</strong> send a file and combine the one you get back. It works anywhere, but every vote in it can be read.</li>
 </ul>
-</section>
-<section id="know-its-limits" class="level2">
-<h2 class="anchored" data-anchor-id="know-its-limits">Know its limits</h2>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Know its limits
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
 <ul>
 <li><strong>Votes in the Google Sheet are scrambled, not strongly protected.</strong> A determined co-author could read them, or change the Sheet by hand. Agree not to.</li>
 <li><strong>Check the statistics before you publish.</strong> They are tested against the R package metafor, and the R script lets you repeat them.</li>
@@ -441,14 +484,12 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <li><strong>AI is optional and only suggests.</strong> It uses your own Gemini key, or Ollama on your computer, and never counts as a reviewer. On Gemini’s free plan Google may use what you send, so do not send unpublished papers.</li>
 <li><strong>Registries need you.</strong> Viruvi cannot submit to PROSPERO or OSF.</li>
 </ul>
-</section>
-<section id="learn-more" class="level2">
-<h2 class="anchored" data-anchor-id="learn-more">Learn more</h2>
-<p>New to reviews? Read the <a href="./srma_tutorial.html">tutorial</a> first. For all the resources in this group, see <a href="./systematic_reviews.html">Systematic reviews</a>. Viruvi’s <a href="https://epipulse.github.io/viruvi/privacy.html">privacy page</a> says what is stored and where.</p>
-<p>Questions, or want to test it with your team? Write to contact@epinava.org.</p>
+</div>
+</div>
+</div>
+<p>New to reviews? Start with the <a href="./srma_tutorial.html">tutorial</a>. Viruvi’s <a href="https://epipulse.github.io/viruvi/privacy.html">privacy page</a> says what is stored and where. Questions? Write to contact@epinava.org.</p>
 
 
-</section>
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->

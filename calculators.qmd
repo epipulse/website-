@@ -1,64 +1,15 @@
 ---
 title: "Calculators"
-description: "Two free calculators for clinics, field work and surveys: child growth and socioeconomic status. What each one is for and how to use it."
+description: "Two free calculators for clinics, field work and surveys: child growth and socioeconomic status."
+toc: false
 ---
 
 # Calculators
 
-Two calculators for clinics, field work and surveys. Both work on a phone or a computer, for one person or for a whole CSV file. **What you enter stays on your device.**
+::: {.rs-tools}
+[**Growth calculator** Height, weight and BMI from birth to 19 years](growth_calculator.qmd)
 
-## Growth calculator
+[**Socioeconomic status calculator** The class of a family, for the month of your survey](ses_calculator.qmd)
+:::
 
-Checks a child's height, weight and BMI from birth to 19 years against the WHO standards and the Indian (IAP 2015) charts. It can also check head circumference, waist and blood pressure, and it gives the double burden letter for undernutrition and overweight together.
-
-**You need:** sex, date of birth or age, weight in kilograms and height or length in centimetres.
-
-### One child
-
-1. Open the calculator and stay on **One child**.
-2. Choose the sex, then enter the date of birth and the date measured. If you only know the age, change **Age from**.
-3. Enter the weight and the height. Head circumference, waist, blood pressure and swelling of both feet are under **More measurements**.
-4. Tap **Calculate**.
-5. Read each card. It shows the WHO z-score, the IAP percentile from 5 to 18 years, and what they mean in words. The chart below shows where the child stands.
-
-### A class, village or survey
-
-1. Open **Group (CSV file)**. To see how it works first, tap **Try with made-up data**.
-2. Tap **Download blank CSV** and fill one row for each child. If your data is in Excel, use **Save as** and pick CSV.
-3. Choose your file, check that each column is matched, and tap **Calculate**.
-4. Tap **Download results (CSV)**. The last column says what was missing in any row that could not be scored.
-
-**Know before you use it:** one reading cannot show whether a child is growing well over time, so repeat an unexpected measurement. The method, checks and references are on the calculator's page.
-
-[Open the growth calculator](growth_calculator.qmd){.btn .btn-primary}
-
-## Socioeconomic status calculator
-
-Finds the socioeconomic class of a family on the scales most used in Indian studies. The rupee limits are updated for the month of your survey, for any month since September 2020.
-
-**Choose the scale first:**
-
-| Your families | Scale | You need |
-|---|---|---|
-| Rural or urban, income known | B.G. Prasad | Family income and family size |
-| Urban | Kuppuswamy | Income, and the education and occupation of the head |
-| Rural | Udai Pareek | Nine questions, no income |
-| Will not tell their income | Standard of living, or Urban assets | What the home owns |
-| Poverty in a population | MPI | Twelve yes or no indicators |
-
-### One family
-
-1. Open the calculator and tap the tab for your scale.
-2. For B.G. Prasad and Kuppuswamy, choose the **month of your survey**. Use the month the income is for, not the month you analyse the data.
-3. Fill in the boxes. The class appears as soon as you finish.
-
-### A survey
-
-1. Open **Group (CSV file)**, and choose whether your file holds income or the MPI indicators.
-2. Use **Download blank CSV**, or choose your own file and check the column matches.
-3. If the survey ran over several months, include a survey month for each family. Each one then gets the limits of its own month.
-4. Tap **Calculate**, then **Download results (CSV)**.
-
-**In your paper,** name the scale, the CPI-IW month and the method. Papers use slightly different methods, and the calculator's page explains how.
-
-[Open the socioeconomic status calculator](ses_calculator.qmd){.btn .btn-primary}
+Both work for one person or a whole CSV file. **What you enter stays on your device.** The steps are on each calculator's page, under the calculator.

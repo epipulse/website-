@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Epinava’s resources for researchers: systematic reviews, the Viruvi review app, and data analysis with R. What each one is for and how to use it.">
+<meta name="description" content="Epinava’s tools for researchers: the Viruvi review app, a systematic review tutorial with R code, and a data cleaning workflow.">
 
 <title>Research hub – Epinava</title>
 <style>
@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-294b02f5807812279e1b85b688049ef9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-749cd19e366c284e460c78f2a68110b6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -83,7 +83,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 
 <meta property="og:title" content="Research hub – Epinava">
-<meta property="og:description" content="Epinava’s resources for researchers: systematic reviews, the Viruvi review app, and data analysis with R. What each one is for and how to use it.">
+<meta property="og:description" content="Epinava’s tools for researchers: the Viruvi review app, a systematic review tutorial with R code, and a data cleaning workflow.">
 <meta property="og:site_name" content="Epinava">
 </head>
 
@@ -179,8 +179,12 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
-    <a class="dropdown-item" href="./calculators.html">
- <span class="dropdown-text">Calculators</span></a>
+    <a class="dropdown-item" href="./growth_calculator.html">
+ <span class="dropdown-text">Growth calculator</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./ses_calculator.html">
+ <span class="dropdown-text">Socioeconomic status calculator</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./community_medicine/index.html">
@@ -199,20 +203,20 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
     <ul class="dropdown-menu" aria-labelledby="nav-menu-research-hub">    
         <li>
     <a class="dropdown-item" href="./research_hub.html">
- <span class="dropdown-text">About the hub</span></a>
+ <span class="dropdown-text">All of the hub</span></a>
   </li>  
         <li><hr class="dropdown-divider"></li>
-        <li>
-    <a class="dropdown-item" href="./systematic_reviews.html">
- <span class="dropdown-text">Systematic reviews</span></a>
-  </li>  
         <li>
     <a class="dropdown-item" href="./viruvi.html">
  <span class="dropdown-text">Viruvi review app</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./public_health_data_analysis.html">
- <span class="dropdown-text">Data analysis with R</span></a>
+    <a class="dropdown-item" href="./srma_tutorial.html">
+ <span class="dropdown-text">Review tutorial</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./ai_with_r.html">
+ <span class="dropdown-text">Data cleaning in R</span></a>
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
@@ -222,6 +226,15 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
         <li>
     <a class="dropdown-item" href="./srma_consortium.html">
  <span class="dropdown-text">SRMA consortium</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./systematic_reviews.html">
+ <span class="dropdown-text">Systematic reviews</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./public_health_data_analysis.html">
+ <span class="dropdown-text">Data analysis with R</span></a>
   </li>  
     </ul>
   </li>
@@ -296,7 +309,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 <div>
   <div class="description">
-    Epinava’s resources for researchers: systematic reviews, the Viruvi review app, and data analysis with R. What each one is for and how to use it.
+    Epinava’s tools for researchers: the Viruvi review app, a systematic review tutorial with R code, and a data cleaning workflow.
   </div>
 </div>
 
@@ -315,87 +328,39 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 <section id="research-hub" class="level1">
 <h1>Research hub</h1>
-<p>Guides and tools for people doing health research, from the first question to the final report. Each group has a page that says what every resource is for and how to use it.</p>
-<div class="rs-cards">
-<section id="systematic-reviews" class="level3 rs-card">
-<h3 class="anchored" data-anchor-id="systematic-reviews"><a href="./systematic_reviews.html">Systematic reviews</a></h3>
-<p>Plan, screen, analyse and report a review.</p>
-<ul>
-<li><a href="./srma_tutorial.html">Tutorial</a> in twelve steps, with R code</li>
-<li><a href="./viruvi.html">Viruvi</a>, the review app</li>
-</ul>
-</section>
-<section id="data-analysis-with-r" class="level3 rs-card">
-<h3 class="anchored" data-anchor-id="data-analysis-with-r"><a href="./public_health_data_analysis.html">Data analysis with R</a></h3>
-<p>Clean, label and export survey data.</p>
-<ul>
-<li><a href="./ai_with_r.html">Data cleaning workflow</a>, with or without AI</li>
-<li><a href="./community.html">Community</a> discussion board</li>
-</ul>
-</section>
-<section id="research-consortium" class="level3 rs-card">
-<h3 class="anchored" data-anchor-id="research-consortium"><a href="./research_consortium.html">Research consortium</a></h3>
-<p>Find people to work with, or start a project of your own. Sign-ups are not open yet.</p>
-<ul>
-<li>Open project calls, for any type of study</li>
-<li><a href="./srma_consortium.html">SRMA consortium</a>, for early career researchers</li>
-</ul>
-</section>
+<div class="rs-tools">
+<p><a href="./viruvi.html"><strong>Viruvi review app</strong> Screen and analyse a review with your team</a></p>
+<p><a href="./srma_tutorial.html"><strong>Review tutorial</strong> A systematic review in twelve steps, with R code</a></p>
+<p><a href="./ai_with_r.html"><strong>Data cleaning in R</strong> Clean and label a survey file, with or without AI</a></p>
+<p><a href="./research_consortium.html"><strong>Research consortium</strong> Find people or start a project. Sign-ups are not open yet</a></p>
+<p><a href="./srma_consortium.html"><strong>SRMA consortium</strong> For early career researchers. Steps and templates are ready, sign-ups are not open yet</a></p>
+<p><a href="./community.html"><strong>Community board</strong> Ask about methods, code or study design</a></p>
 </div>
-<section id="where-to-start" class="level2">
-<h2 class="anchored" data-anchor-id="where-to-start">Where to start</h2>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>You are</th>
-<th>Start with</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Looking for a team or a project</td>
-<td><a href="./research_consortium.html">Research consortium</a></td>
-</tr>
-<tr class="even">
-<td>New to systematic reviews</td>
-<td><a href="./srma_tutorial.html">Review tutorial</a></td>
-</tr>
-<tr class="odd">
-<td>Screening articles with a team</td>
-<td><a href="./viruvi.html">Viruvi</a></td>
-</tr>
-<tr class="even">
-<td>Holding a messy survey file</td>
-<td><a href="./ai_with_r.html">Data cleaning workflow</a></td>
-</tr>
-<tr class="odd">
-<td>Scoring growth or socioeconomic class in a survey</td>
-<td><a href="./calculators.html">Calculators</a></td>
-</tr>
-<tr class="even">
-<td>Looking for money for a study</td>
-<td><a href="./opportunities.html">Funding and calls</a></td>
-</tr>
-<tr class="odd">
-<td>Ready to publish</td>
-<td><a href="https://epinava.org/jeaph/index.html">Our journal, JEAPH</a></td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="how-to-use-the-hub" class="level2">
-<h2 class="anchored" data-anchor-id="how-to-use-the-hub">How to use the hub</h2>
+<p><strong>By topic:</strong> <a href="./systematic_reviews.html">Systematic reviews</a>, <a href="./public_health_data_analysis.html">Data analysis with R</a>.</p>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Before you start a study
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
 <ol type="1">
 <li><strong>Write the question first.</strong> One clear question decides the design, the data and the analysis.</li>
-<li><strong>Open the group page</strong> that fits it, and read what each resource needs from you.</li>
 <li><strong>Practise with made-up data.</strong> The tutorial and Viruvi both come with examples.</li>
 <li><strong>Register or get approval before you begin.</strong> A review protocol is registered before screening. A study with people needs approval from your ethics committee before you collect data.</li>
 <li><strong>Keep a record of every decision,</strong> so someone else can repeat your work.</li>
 </ol>
-<p>Want help with a study? See the <a href="./health_data_analysis_service.html">health data analysis and research service</a>, or write to contact@epinava.org.</p>
+</div>
+</div>
+</div>
+<p><strong>Also useful:</strong> <a href="./opportunities.html">funding and calls</a>, <a href="https://epinava.org/jeaph/index.html">our journal, JEAPH</a>, and <a href="./health_data_analysis_service.html">help with your study</a>.</p>
 
 
-</section>
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->

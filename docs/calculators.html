@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Two free calculators for clinics, field work and surveys: child growth and socioeconomic status. What each one is for and how to use it.">
+<meta name="description" content="Two free calculators for clinics, field work and surveys: child growth and socioeconomic status.">
 
 <title>Calculators – Epinava</title>
 <style>
@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-294b02f5807812279e1b85b688049ef9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-749cd19e366c284e460c78f2a68110b6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -83,11 +83,11 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 
 <meta property="og:title" content="Calculators – Epinava">
-<meta property="og:description" content="Two free calculators for clinics, field work and surveys: child growth and socioeconomic status. What each one is for and how to use it.">
+<meta property="og:description" content="Two free calculators for clinics, field work and surveys: child growth and socioeconomic status.">
 <meta property="og:site_name" content="Epinava">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -179,8 +179,12 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
-    <a class="dropdown-item" href="./calculators.html">
- <span class="dropdown-text">Calculators</span></a>
+    <a class="dropdown-item" href="./growth_calculator.html">
+ <span class="dropdown-text">Growth calculator</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./ses_calculator.html">
+ <span class="dropdown-text">Socioeconomic status calculator</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./community_medicine/index.html">
@@ -199,20 +203,20 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
     <ul class="dropdown-menu" aria-labelledby="nav-menu-research-hub">    
         <li>
     <a class="dropdown-item" href="./research_hub.html">
- <span class="dropdown-text">About the hub</span></a>
+ <span class="dropdown-text">All of the hub</span></a>
   </li>  
         <li><hr class="dropdown-divider"></li>
-        <li>
-    <a class="dropdown-item" href="./systematic_reviews.html">
- <span class="dropdown-text">Systematic reviews</span></a>
-  </li>  
         <li>
     <a class="dropdown-item" href="./viruvi.html">
  <span class="dropdown-text">Viruvi review app</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./public_health_data_analysis.html">
- <span class="dropdown-text">Data analysis with R</span></a>
+    <a class="dropdown-item" href="./srma_tutorial.html">
+ <span class="dropdown-text">Review tutorial</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./ai_with_r.html">
+ <span class="dropdown-text">Data cleaning in R</span></a>
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
@@ -222,6 +226,15 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
         <li>
     <a class="dropdown-item" href="./srma_consortium.html">
  <span class="dropdown-text">SRMA consortium</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./systematic_reviews.html">
+ <span class="dropdown-text">Systematic reviews</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./public_health_data_analysis.html">
+ <span class="dropdown-text">Data analysis with R</span></a>
   </li>  
     </ul>
   </li>
@@ -285,27 +298,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#calculators" id="toc-calculators" class="nav-link active" data-scroll-target="#calculators">Calculators</a>
-  <ul class="collapse">
-  <li><a href="#growth-calculator" id="toc-growth-calculator" class="nav-link" data-scroll-target="#growth-calculator">Growth calculator</a>
-  <ul class="collapse">
-  <li><a href="#one-child" id="toc-one-child" class="nav-link" data-scroll-target="#one-child">One child</a></li>
-  <li><a href="#a-class-village-or-survey" id="toc-a-class-village-or-survey" class="nav-link" data-scroll-target="#a-class-village-or-survey">A class, village or survey</a></li>
-  </ul></li>
-  <li><a href="#socioeconomic-status-calculator" id="toc-socioeconomic-status-calculator" class="nav-link" data-scroll-target="#socioeconomic-status-calculator">Socioeconomic status calculator</a>
-  <ul class="collapse">
-  <li><a href="#one-family" id="toc-one-family" class="nav-link" data-scroll-target="#one-family">One family</a></li>
-  <li><a href="#a-survey" id="toc-a-survey" class="nav-link" data-scroll-target="#a-survey">A survey</a></li>
-  </ul></li>
-  </ul></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
@@ -316,7 +309,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 <div>
   <div class="description">
-    Two free calculators for clinics, field work and surveys: child growth and socioeconomic status. What each one is for and how to use it.
+    Two free calculators for clinics, field work and surveys: child growth and socioeconomic status.
   </div>
 </div>
 
@@ -335,100 +328,13 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 <section id="calculators" class="level1">
 <h1>Calculators</h1>
-<p>Two calculators for clinics, field work and surveys. Both work on a phone or a computer, for one person or for a whole CSV file. <strong>What you enter stays on your device.</strong></p>
-<section id="growth-calculator" class="level2">
-<h2 class="anchored" data-anchor-id="growth-calculator">Growth calculator</h2>
-<p>Checks a child’s height, weight and BMI from birth to 19 years against the WHO standards and the Indian (IAP 2015) charts. It can also check head circumference, waist and blood pressure, and it gives the double burden letter for undernutrition and overweight together.</p>
-<p><strong>You need:</strong> sex, date of birth or age, weight in kilograms and height or length in centimetres.</p>
-<section id="one-child" class="level3">
-<h3 class="anchored" data-anchor-id="one-child">One child</h3>
-<ol type="1">
-<li>Open the calculator and stay on <strong>One child</strong>.</li>
-<li>Choose the sex, then enter the date of birth and the date measured. If you only know the age, change <strong>Age from</strong>.</li>
-<li>Enter the weight and the height. Head circumference, waist, blood pressure and swelling of both feet are under <strong>More measurements</strong>.</li>
-<li>Tap <strong>Calculate</strong>.</li>
-<li>Read each card. It shows the WHO z-score, the IAP percentile from 5 to 18 years, and what they mean in words. The chart below shows where the child stands.</li>
-</ol>
-</section>
-<section id="a-class-village-or-survey" class="level3">
-<h3 class="anchored" data-anchor-id="a-class-village-or-survey">A class, village or survey</h3>
-<ol type="1">
-<li>Open <strong>Group (CSV file)</strong>. To see how it works first, tap <strong>Try with made-up data</strong>.</li>
-<li>Tap <strong>Download blank CSV</strong> and fill one row for each child. If your data is in Excel, use <strong>Save as</strong> and pick CSV.</li>
-<li>Choose your file, check that each column is matched, and tap <strong>Calculate</strong>.</li>
-<li>Tap <strong>Download results (CSV)</strong>. The last column says what was missing in any row that could not be scored.</li>
-</ol>
-<p><strong>Know before you use it:</strong> one reading cannot show whether a child is growing well over time, so repeat an unexpected measurement. The method, checks and references are on the calculator’s page.</p>
-<p><a href="./growth_calculator.html" class="btn btn-primary">Open the growth calculator</a></p>
-</section>
-</section>
-<section id="socioeconomic-status-calculator" class="level2">
-<h2 class="anchored" data-anchor-id="socioeconomic-status-calculator">Socioeconomic status calculator</h2>
-<p>Finds the socioeconomic class of a family on the scales most used in Indian studies. The rupee limits are updated for the month of your survey, for any month since September 2020.</p>
-<p><strong>Choose the scale first:</strong></p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Your families</th>
-<th>Scale</th>
-<th>You need</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Rural or urban, income known</td>
-<td>B.G. Prasad</td>
-<td>Family income and family size</td>
-</tr>
-<tr class="even">
-<td>Urban</td>
-<td>Kuppuswamy</td>
-<td>Income, and the education and occupation of the head</td>
-</tr>
-<tr class="odd">
-<td>Rural</td>
-<td>Udai Pareek</td>
-<td>Nine questions, no income</td>
-</tr>
-<tr class="even">
-<td>Will not tell their income</td>
-<td>Standard of living, or Urban assets</td>
-<td>What the home owns</td>
-</tr>
-<tr class="odd">
-<td>Poverty in a population</td>
-<td>MPI</td>
-<td>Twelve yes or no indicators</td>
-</tr>
-</tbody>
-</table>
-<section id="one-family" class="level3">
-<h3 class="anchored" data-anchor-id="one-family">One family</h3>
-<ol type="1">
-<li>Open the calculator and tap the tab for your scale.</li>
-<li>For B.G. Prasad and Kuppuswamy, choose the <strong>month of your survey</strong>. Use the month the income is for, not the month you analyse the data.</li>
-<li>Fill in the boxes. The class appears as soon as you finish.</li>
-</ol>
-</section>
-<section id="a-survey" class="level3">
-<h3 class="anchored" data-anchor-id="a-survey">A survey</h3>
-<ol type="1">
-<li>Open <strong>Group (CSV file)</strong>, and choose whether your file holds income or the MPI indicators.</li>
-<li>Use <strong>Download blank CSV</strong>, or choose your own file and check the column matches.</li>
-<li>If the survey ran over several months, include a survey month for each family. Each one then gets the limits of its own month.</li>
-<li>Tap <strong>Calculate</strong>, then <strong>Download results (CSV)</strong>.</li>
-</ol>
-<p><strong>In your paper,</strong> name the scale, the CPI-IW month and the method. Papers use slightly different methods, and the calculator’s page explains how.</p>
-<p><a href="./ses_calculator.html" class="btn btn-primary">Open the socioeconomic status calculator</a></p>
+<div class="rs-tools">
+<p><a href="./growth_calculator.html"><strong>Growth calculator</strong> Height, weight and BMI from birth to 19 years</a></p>
+<p><a href="./ses_calculator.html"><strong>Socioeconomic status calculator</strong> The class of a family, for the month of your survey</a></p>
+</div>
+<p>Both work for one person or a whole CSV file. <strong>What you enter stays on your device.</strong> The steps are on each calculator’s page, under the calculator.</p>
 
 
-</section>
-</section>
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->

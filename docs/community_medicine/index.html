@@ -49,7 +49,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-294b02f5807812279e1b85b688049ef9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-749cd19e366c284e460c78f2a68110b6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -180,8 +180,12 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
-    <a class="dropdown-item" href="../calculators.html">
- <span class="dropdown-text">Calculators</span></a>
+    <a class="dropdown-item" href="../growth_calculator.html">
+ <span class="dropdown-text">Growth calculator</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../ses_calculator.html">
+ <span class="dropdown-text">Socioeconomic status calculator</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="../community_medicine/index.html">
@@ -200,20 +204,20 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
     <ul class="dropdown-menu" aria-labelledby="nav-menu-research-hub">    
         <li>
     <a class="dropdown-item" href="../research_hub.html">
- <span class="dropdown-text">About the hub</span></a>
+ <span class="dropdown-text">All of the hub</span></a>
   </li>  
         <li><hr class="dropdown-divider"></li>
-        <li>
-    <a class="dropdown-item" href="../systematic_reviews.html">
- <span class="dropdown-text">Systematic reviews</span></a>
-  </li>  
         <li>
     <a class="dropdown-item" href="../viruvi.html">
  <span class="dropdown-text">Viruvi review app</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="../public_health_data_analysis.html">
- <span class="dropdown-text">Data analysis with R</span></a>
+    <a class="dropdown-item" href="../srma_tutorial.html">
+ <span class="dropdown-text">Review tutorial</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../ai_with_r.html">
+ <span class="dropdown-text">Data cleaning in R</span></a>
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
@@ -223,6 +227,15 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
         <li>
     <a class="dropdown-item" href="../srma_consortium.html">
  <span class="dropdown-text">SRMA consortium</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="../systematic_reviews.html">
+ <span class="dropdown-text">Systematic reviews</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../public_health_data_analysis.html">
+ <span class="dropdown-text">Data analysis with R</span></a>
   </li>  
     </ul>
   </li>
@@ -352,7 +365,6 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   <ul class="collapse">
   <li><a href="#clinico-social-case-taking-a-community-medicine-wiki" id="toc-clinico-social-case-taking-a-community-medicine-wiki" class="nav-link active" data-scroll-target="#clinico-social-case-taking-a-community-medicine-wiki">Clinico-Social Case Taking: A Community Medicine Wiki</a>
   <ul class="collapse">
-  <li><a href="#proformas" id="toc-proformas" class="nav-link" data-scroll-target="#proformas">Proformas</a></li>
   <li><a href="#how-to-use-this-guide" id="toc-how-to-use-this-guide" class="nav-link" data-scroll-target="#how-to-use-this-guide">How to use this guide</a></li>
   <li><a href="#how-a-clinico-social-case-is-presented" id="toc-how-a-clinico-social-case-is-presented" class="nav-link" data-scroll-target="#how-a-clinico-social-case-is-presented">How a clinico-social case is presented</a></li>
   <li><a href="#core-concepts-used-throughout" id="toc-core-concepts-used-throughout" class="nav-link" data-scroll-target="#core-concepts-used-throughout">Core concepts used throughout</a></li>
@@ -390,13 +402,15 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 <section id="clinico-social-case-taking-a-community-medicine-wiki" class="level1">
 <h1>Clinico-Social Case Taking: A Community Medicine Wiki</h1>
-<p>A clinico-social case asks more than <em>what disease does this person have?</em> It also asks <strong>why this person, in this family, in this place, got this disease, and what it is doing to their life</strong>. This guide takes the standard community medicine proforma one question at a time. For each question it gives:</p>
-<ul>
-<li><strong>Why we ask</strong>: the epidemiological or social reasoning behind the question</li>
-<li><strong>Viva</strong>: questions examiners commonly ask, with model answers</li>
-<li><strong>Public health relevance</strong>: how the question links to programmes, indicators and policy</li>
-<li><strong>Updates</strong>: recent changes to national programmes and guidelines</li>
-</ul>
+<p>Choose the proforma that fits your patient.</p>
+<div id="proformas" class="rs-tools">
+<p><a href="../community_medicine/general_proforma.html"><strong>General proforma</strong> Any person or family</a></p>
+<p><a href="../community_medicine/anc_pnc.html"><strong>Antenatal and postnatal</strong> Pregnant or recently delivered mother</a></p>
+<p><a href="../community_medicine/under5_pem.html"><strong>Under-five child</strong> Poor growth, malnutrition, diarrhoea, ARI</a></p>
+<p><a href="../community_medicine/ncd.html"><strong>Hypertension and diabetes</strong> NCDs and heart disease risk</a></p>
+<p><a href="../community_medicine/tuberculosis.html"><strong>Tuberculosis</strong> Pulmonary or extrapulmonary TB</a></p>
+<p><a href="../community_medicine/geriatric.html"><strong>Geriatric</strong> Elderly person</a></p>
+</div>
 <div class="callout callout-style-default callout-warning callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -410,8 +424,40 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <p>This page is for MBBS and postgraduate learning. Programme figures and guidelines change often. Check against the latest MoHFW, WHO and ICMR documents before you quote them in an exam or use them in practice. <em>Content last reviewed: December 2026.</em></p>
 </div>
 </div>
-<section id="proformas" class="level2">
-<h2 class="anchored" data-anchor-id="proformas">Proformas</h2>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>What each proforma gives you
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>A clinico-social case asks more than <em>what disease does this person have?</em> It also asks <strong>why this person, in this family, in this place, got this disease, and what it is doing to their life</strong>. This guide takes the standard community medicine proforma one question at a time. For each question it gives:</p>
+<ul>
+<li><strong>Why we ask</strong>: the epidemiological or social reasoning behind the question</li>
+<li><strong>Viva</strong>: questions examiners commonly ask, with model answers</li>
+<li><strong>Public health relevance</strong>: how the question links to programmes, indicators and policy</li>
+<li><strong>Updates</strong>: recent changes to national programmes and guidelines</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Scales and tools in each proforma
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -453,7 +499,9 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 </tr>
 </tbody>
 </table>
-</section>
+</div>
+</div>
+</div>
 <section id="how-to-use-this-guide" class="level2">
 <h2 class="anchored" data-anchor-id="how-to-use-this-guide">How to use this guide</h2>
 <ol type="1">
@@ -477,7 +525,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <li><strong>Management:</strong> a grid of <em>levels of prevention × individual / family / community</em>.</li>
 </ol>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -486,14 +534,14 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>A:</strong> A clinical case aims at a diagnosis and its treatment. A clinico-social case studies the patient <strong>as a member of a family and a community</strong>. It looks at the social, economic, cultural and environmental factors that contributed to the disease, the disease’s effect on the family, the use of health services, and the gaps in the health system (“levels of failure”). It then plans management across all levels of prevention, for the individual, family and community. It applies the <strong>biopsychosocial model</strong> (Engel, 1977) and the <strong>epidemiological triad</strong> (agent–host–environment).</p>
 </div>
 </div>
 </div>
 <div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -502,7 +550,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>A:</strong> These are points where the system failed to prevent the disease or its progression. Analyse them at each level:</p>
 <ul>

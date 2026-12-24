@@ -1,62 +1,23 @@
 ---
 title: "Resources"
-description: "Free calculators, case-taking guides and a field app from Epinava. What each one is for and how to use it."
+description: "Free tools from Epinava: growth calculator, socioeconomic status calculator, community medicine case taking and the CareGrid field app."
 toc: false
 ---
 
 # Resources
 
-Free tools and guides for students, clinicians and field teams. They are in three groups. For systematic reviews, data analysis and working with other researchers, go to the [Research hub](research_hub.qmd).
+::: {.rs-tools}
+[**Growth calculator** One child or a whole class, IAP and WHO](growth_calculator.qmd)
 
-::: {.rs-cards}
-::: {.rs-card}
-### [Calculators](calculators.qmd)
-Score one child or family, or a whole survey file.
+[**Socioeconomic status calculator** Prasad, Kuppuswamy and four other scales](ses_calculator.qmd)
 
-- Growth calculator (IAP and WHO)
-- Socioeconomic status calculator
+[**Case taking** Six proformas, with viva answers](community_medicine/index.qmd)
+
+[**CareGrid app** House-by-house surveillance for field teams](caregrid.qmd)
+
+[**Research hub** Viruvi, the review tutorial and data cleaning in R](research_hub.qmd)
 :::
 
-::: {.rs-card}
-### [Case taking](community_medicine/index.qmd)
-Learn clinico-social cases, question by question.
+**Official sources:** [Health Ministry (MoHFW)](https://www.mohfw.gov.in/), [ICMR](https://www.icmr.gov.in/), [WHO](https://www.who.int/), [CDC](https://www.cdc.gov/). Check the year on a guideline before you quote it.
 
-- Six proformas, with viva answers
-:::
-
-::: {.rs-card}
-### [CareGrid app](caregrid.qmd)
-House-by-house health surveillance for field teams.
-
-- Visit plans, alerts and maps
-- Can be tried on a computer
-:::
-:::
-
-## Find what you need
-
-| I want to | Go to |
-|---|---|
-| Check whether a child is stunted, wasted or overweight | [Growth calculator](growth_calculator.qmd) |
-| Find a family's B.G. Prasad or Kuppuswamy class | [Socioeconomic status calculator](ses_calculator.qmd) |
-| Prepare for a community medicine case or viva | [Case taking](community_medicine/index.qmd) |
-| Map houses, visits and alerts in a field area | [CareGrid](caregrid.qmd) |
-| Do a systematic review | [Systematic reviews](systematic_reviews.qmd) |
-| Clean a survey file in R | [Data analysis with R](public_health_data_analysis.qmd) |
-
-## Official sources {#official-sources}
-
-Programmes and guidelines change. Check these before you quote a figure or act on it.
-
-- **[Ministry of Health and Family Welfare](https://www.mohfw.gov.in/):** national programmes, guidelines and circulars for India.
-- **[Indian Council of Medical Research](https://www.icmr.gov.in/):** research and ethics guidelines, and treatment workflows.
-- **[World Health Organization](https://www.who.int/):** global guidelines, fact sheets and health data.
-- **[Centers for Disease Control and Prevention](https://www.cdc.gov/):** disease information and public health guidance from the United States.
-
-**How to use them:** search the site for the topic, open the document itself, note its year, and check that no later version replaces it. Cite the document and not the page that led you to it.
-
-## Also on Epinava
-
-[Public health news](public_health_news.qmd), [funding, calls and workshops](opportunities.qmd), and the [health calendar for 2027](public_health_calendar.qmd) are under **News and opportunities** in the menu.
-
-Missing something, or have a resource to share? Write to {{< var contact.email >}}.
+Missing something? Write to {{< var contact.email >}}.

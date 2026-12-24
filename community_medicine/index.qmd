@@ -7,20 +7,39 @@ toc-depth: 2
 
 # Clinico-Social Case Taking: A Community Medicine Wiki
 
-A clinico-social case asks more than *what disease does this person have?* It also asks **why this person, in this family, in this place, got this disease, and what it is doing to their life**. This guide takes the standard community medicine proforma one question at a time. For each question it gives:
+Choose the proforma that fits your patient.
 
-- **Why we ask**: the epidemiological or social reasoning behind the question
-- **Viva**: questions examiners commonly ask, with model answers
-- **Public health relevance**: how the question links to programmes, indicators and policy
-- **Updates**: recent changes to national programmes and guidelines
+::: {#proformas .rs-tools}
+[**General proforma** Any person or family](general_proforma.qmd)
+
+[**Antenatal and postnatal** Pregnant or recently delivered mother](anc_pnc.qmd)
+
+[**Under-five child** Poor growth, malnutrition, diarrhoea, ARI](under5_pem.qmd)
+
+[**Hypertension and diabetes** NCDs and heart disease risk](ncd.qmd)
+
+[**Tuberculosis** Pulmonary or extrapulmonary TB](tuberculosis.qmd)
+
+[**Geriatric** Elderly person](geriatric.qmd)
+:::
 
 ::: {.callout-warning}
 ## Educational resource
 This page is for MBBS and postgraduate learning. Programme figures and guidelines change often. Check against the latest MoHFW, WHO and ICMR documents before you quote them in an exam or use them in practice. *Content last reviewed: December 2026.*
 :::
 
-## Proformas
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## What each proforma gives you
+A clinico-social case asks more than *what disease does this person have?* It also asks **why this person, in this family, in this place, got this disease, and what it is doing to their life**. This guide takes the standard community medicine proforma one question at a time. For each question it gives:
 
+- **Why we ask**: the epidemiological or social reasoning behind the question
+- **Viva**: questions examiners commonly ask, with model answers
+- **Public health relevance**: how the question links to programmes, indicators and policy
+- **Updates**: recent changes to national programmes and guidelines
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## Scales and tools in each proforma
 | Proforma | Use it for | Key tools |
 |---|---|---|
 | [General clinico-social proforma](general_proforma.qmd) | Any individual or family presentation | Kuppuswamy / Udai Pareek SES, 24-hour diet recall, levels of prevention |
@@ -29,6 +48,7 @@ This page is for MBBS and postgraduate learning. Programme figures and guideline
 | [Non-communicable disease (HT/DM)](ncd.qmd) | Hypertension, diabetes, CVD risk | WHO STEPS, WHO CVD risk charts, NP-NCD |
 | [Tuberculosis](tuberculosis.qmd) | Pulmonary or extrapulmonary TB | NTEP case definitions, Ni-kshay, TPT |
 | [Geriatric](geriatric.qmd) | Elderly person | GDS-15, Katz ADL, Lawton IADL, NPHCE |
+:::
 
 ## How to use this guide
 

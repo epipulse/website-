@@ -1,17 +1,26 @@
 ---
 title: "Data analysis with R"
-description: "Clean, label and export health data in R, with or without help from AI, and get answers to your questions. What each resource is for and how to use it."
+description: "Clean, label and export health data in R, with or without help from AI, and get answers to your questions."
+toc: false
 ---
 
 # Data analysis with R
 
-Resources for turning a raw survey file into a clean dataset that others can check. All of them use R, which is free.
+::: {.rs-tools}
+[**Data cleaning in R** Clean, label and export a survey file, with or without AI](ai_with_r.qmd)
 
-## AI-assisted data cleaning workflow {#cleaning}
+[**Meta-analysis code** Forest plot, heterogeneity and funnel plot](srma_tutorial.qmd#meta-analysis)
 
-A guide with R code for the work between data entry and analysis: names, types, labels, missing values and export to R, SPSS, Stata or CSV. An AI model drafts the cleaning code, and you read it before you run it. You can also use the sample code with no AI at all.
+[**Calculators** Growth and socioeconomic scores for a CSV file, no R needed](calculators.qmd)
 
-**You need:** R, RStudio and your data as a CSV file. For AI that runs on your own computer, you also need Ollama.
+[**Community board** Ask about methods, code or study design](community.qmd)
+:::
+
+**Before any AI sees your data,** remove names, phone numbers, addresses, ID numbers and free-text columns.
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## How to use the data cleaning workflow
+You need R, RStudio and your data as a CSV file. For AI that runs on your own computer, you also need Ollama.
 
 1. **Remove what identifies people first:** names, phone numbers, addresses, ID numbers and free-text columns. The summary made for the AI lists every different value in each text column, so nothing private should be left in them.
 2. Install R, RStudio and the packages listed under **Setting Up**.
@@ -20,28 +29,14 @@ A guide with R code for the work between data entry and analysis: names, types, 
 5. Read every line the AI writes. It should not delete rows, fill in missing values or change your outcome.
 6. Run the code on a copy of the data, and compare the number of rows before and after.
 7. Export the clean file with its data dictionary, and say in your methods that AI helped to write the code.
+:::
 
-[Open the data cleaning workflow](ai_with_r.qmd){.btn .btn-primary}
-
-## Meta-analysis code
-
-The [review tutorial](srma_tutorial.qmd) has R code for effect sizes, a forest plot, heterogeneity, subgroups and a funnel plot. Run it with the example numbers first, then with yours. It is part of [Systematic reviews](systematic_reviews.qmd).
-
-## Scores for a whole survey file
-
-You do not need R for child growth or socioeconomic class. The [calculators](calculators.qmd) read a CSV file and give it back with the scores added, ready to open in R.
-
-## Community discussion board {#community}
-
-A place to ask about methods, code and study design, and to help others.
-
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## How to ask on the community board
 1. Open the board and look for an earlier answer.
 2. Sign in with a GitHub account to write.
 3. Say what you are trying to do, paste the shortest code that shows the problem, and add the exact error message.
 4. Never post real patient or survey data. Make up a few rows instead.
+:::
 
-[Open the community page](community.qmd){.btn .btn-primary}
-
-## Need someone to work with you?
-
-See the [health data analysis and research service](health_data_analysis_service.qmd).
+Need someone to work with you? See the [data analysis and research service](health_data_analysis_service.qmd).

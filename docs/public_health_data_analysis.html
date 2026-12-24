@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Clean, label and export health data in R, with or without help from AI, and get answers to your questions. What each resource is for and how to use it.">
+<meta name="description" content="Clean, label and export health data in R, with or without help from AI, and get answers to your questions.">
 
 <title>Data analysis with R – Epinava</title>
 <style>
@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-294b02f5807812279e1b85b688049ef9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-749cd19e366c284e460c78f2a68110b6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -83,11 +83,11 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 
 <meta property="og:title" content="Data analysis with R – Epinava">
-<meta property="og:description" content="Clean, label and export health data in R, with or without help from AI, and get answers to your questions. What each resource is for and how to use it.">
+<meta property="og:description" content="Clean, label and export health data in R, with or without help from AI, and get answers to your questions.">
 <meta property="og:site_name" content="Epinava">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -179,8 +179,12 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
-    <a class="dropdown-item" href="./calculators.html">
- <span class="dropdown-text">Calculators</span></a>
+    <a class="dropdown-item" href="./growth_calculator.html">
+ <span class="dropdown-text">Growth calculator</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./ses_calculator.html">
+ <span class="dropdown-text">Socioeconomic status calculator</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./community_medicine/index.html">
@@ -199,20 +203,20 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
     <ul class="dropdown-menu" aria-labelledby="nav-menu-research-hub">    
         <li>
     <a class="dropdown-item" href="./research_hub.html">
- <span class="dropdown-text">About the hub</span></a>
+ <span class="dropdown-text">All of the hub</span></a>
   </li>  
         <li><hr class="dropdown-divider"></li>
-        <li>
-    <a class="dropdown-item" href="./systematic_reviews.html">
- <span class="dropdown-text">Systematic reviews</span></a>
-  </li>  
         <li>
     <a class="dropdown-item" href="./viruvi.html">
  <span class="dropdown-text">Viruvi review app</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./public_health_data_analysis.html">
- <span class="dropdown-text">Data analysis with R</span></a>
+    <a class="dropdown-item" href="./srma_tutorial.html">
+ <span class="dropdown-text">Review tutorial</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./ai_with_r.html">
+ <span class="dropdown-text">Data cleaning in R</span></a>
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
@@ -222,6 +226,15 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
         <li>
     <a class="dropdown-item" href="./srma_consortium.html">
  <span class="dropdown-text">SRMA consortium</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./systematic_reviews.html">
+ <span class="dropdown-text">Systematic reviews</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./public_health_data_analysis.html">
+ <span class="dropdown-text">Data analysis with R</span></a>
   </li>  
     </ul>
   </li>
@@ -285,22 +298,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#data-analysis-with-r" id="toc-data-analysis-with-r" class="nav-link active" data-scroll-target="#data-analysis-with-r">Data analysis with R</a>
-  <ul class="collapse">
-  <li><a href="#cleaning" id="toc-cleaning" class="nav-link" data-scroll-target="#cleaning">AI-assisted data cleaning workflow</a></li>
-  <li><a href="#meta-analysis-code" id="toc-meta-analysis-code" class="nav-link" data-scroll-target="#meta-analysis-code">Meta-analysis code</a></li>
-  <li><a href="#scores-for-a-whole-survey-file" id="toc-scores-for-a-whole-survey-file" class="nav-link" data-scroll-target="#scores-for-a-whole-survey-file">Scores for a whole survey file</a></li>
-  <li><a href="#community" id="toc-community" class="nav-link" data-scroll-target="#community">Community discussion board</a></li>
-  <li><a href="#need-someone-to-work-with-you" id="toc-need-someone-to-work-with-you" class="nav-link" data-scroll-target="#need-someone-to-work-with-you">Need someone to work with you?</a></li>
-  </ul></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
@@ -311,7 +309,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 <div>
   <div class="description">
-    Clean, label and export health data in R, with or without help from AI, and get answers to your questions. What each resource is for and how to use it.
+    Clean, label and export health data in R, with or without help from AI, and get answers to your questions.
   </div>
 </div>
 
@@ -330,11 +328,26 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 <section id="data-analysis-with-r" class="level1">
 <h1>Data analysis with R</h1>
-<p>Resources for turning a raw survey file into a clean dataset that others can check. All of them use R, which is free.</p>
-<section id="cleaning" class="level2">
-<h2 class="anchored" data-anchor-id="cleaning">AI-assisted data cleaning workflow</h2>
-<p>A guide with R code for the work between data entry and analysis: names, types, labels, missing values and export to R, SPSS, Stata or CSV. An AI model drafts the cleaning code, and you read it before you run it. You can also use the sample code with no AI at all.</p>
-<p><strong>You need:</strong> R, RStudio and your data as a CSV file. For AI that runs on your own computer, you also need Ollama.</p>
+<div class="rs-tools">
+<p><a href="./ai_with_r.html"><strong>Data cleaning in R</strong> Clean, label and export a survey file, with or without AI</a></p>
+<p><a href="./srma_tutorial.html#meta-analysis"><strong>Meta-analysis code</strong> Forest plot, heterogeneity and funnel plot</a></p>
+<p><a href="./calculators.html"><strong>Calculators</strong> Growth and socioeconomic scores for a CSV file, no R needed</a></p>
+<p><a href="./community.html"><strong>Community board</strong> Ask about methods, code or study design</a></p>
+</div>
+<p><strong>Before any AI sees your data,</strong> remove names, phone numbers, addresses, ID numbers and free-text columns.</p>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>How to use the data cleaning workflow
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>You need R, RStudio and your data as a CSV file. For AI that runs on your own computer, you also need Ollama.</p>
 <ol type="1">
 <li><strong>Remove what identifies people first:</strong> names, phone numbers, addresses, ID numbers and free-text columns. The summary made for the AI lists every different value in each text column, so nothing private should be left in them.</li>
 <li>Install R, RStudio and the packages listed under <strong>Setting Up</strong>.</li>
@@ -344,33 +357,33 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <li>Run the code on a copy of the data, and compare the number of rows before and after.</li>
 <li>Export the clean file with its data dictionary, and say in your methods that AI helped to write the code.</li>
 </ol>
-<p><a href="./ai_with_r.html" class="btn btn-primary">Open the data cleaning workflow</a></p>
-</section>
-<section id="meta-analysis-code" class="level2">
-<h2 class="anchored" data-anchor-id="meta-analysis-code">Meta-analysis code</h2>
-<p>The <a href="./srma_tutorial.html">review tutorial</a> has R code for effect sizes, a forest plot, heterogeneity, subgroups and a funnel plot. Run it with the example numbers first, then with yours. It is part of <a href="./systematic_reviews.html">Systematic reviews</a>.</p>
-</section>
-<section id="scores-for-a-whole-survey-file" class="level2">
-<h2 class="anchored" data-anchor-id="scores-for-a-whole-survey-file">Scores for a whole survey file</h2>
-<p>You do not need R for child growth or socioeconomic class. The <a href="./calculators.html">calculators</a> read a CSV file and give it back with the scores added, ready to open in R.</p>
-</section>
-<section id="community" class="level2">
-<h2 class="anchored" data-anchor-id="community">Community discussion board</h2>
-<p>A place to ask about methods, code and study design, and to help others.</p>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>How to ask on the community board
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
 <ol type="1">
 <li>Open the board and look for an earlier answer.</li>
 <li>Sign in with a GitHub account to write.</li>
 <li>Say what you are trying to do, paste the shortest code that shows the problem, and add the exact error message.</li>
 <li>Never post real patient or survey data. Make up a few rows instead.</li>
 </ol>
-<p><a href="./community.html" class="btn btn-primary">Open the community page</a></p>
-</section>
-<section id="need-someone-to-work-with-you" class="level2">
-<h2 class="anchored" data-anchor-id="need-someone-to-work-with-you">Need someone to work with you?</h2>
-<p>See the <a href="./health_data_analysis_service.html">health data analysis and research service</a>.</p>
+</div>
+</div>
+</div>
+<p>Need someone to work with you? See the <a href="./health_data_analysis_service.html">data analysis and research service</a>.</p>
 
 
-</section>
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->

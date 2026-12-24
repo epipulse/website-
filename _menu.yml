@@ -42,8 +42,10 @@ website:
           - href: resources.qmd
             text: "All resources"
           - text: "---"
-          - href: calculators.qmd
-            text: "Calculators"
+          - href: growth_calculator.qmd
+            text: "Growth calculator"
+          - href: ses_calculator.qmd
+            text: "Socioeconomic status calculator"
           - href: community_medicine/index.qmd
             text: "Case taking"
           - href: caregrid.qmd
@@ -51,19 +53,24 @@ website:
       - text: "Research hub"
         menu:
           - href: research_hub.qmd
-            text: "About the hub"
+            text: "All of the hub"
           - text: "---"
-          - href: systematic_reviews.qmd
-            text: "Systematic reviews"
           - href: viruvi.qmd
             text: "Viruvi review app"
-          - href: public_health_data_analysis.qmd
-            text: "Data analysis with R"
+          - href: srma_tutorial.qmd
+            text: "Review tutorial"
+          - href: ai_with_r.qmd
+            text: "Data cleaning in R"
           - text: "---"
           - href: research_consortium.qmd
             text: "Research consortium"
           - href: srma_consortium.qmd
             text: "SRMA consortium"
+          - text: "---"
+          - href: systematic_reviews.qmd
+            text: "Systematic reviews"
+          - href: public_health_data_analysis.qmd
+            text: "Data analysis with R"
       - text: "News and opportunities"
         menu:
           - href: public_health_news.qmd

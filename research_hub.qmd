@@ -1,57 +1,33 @@
 ---
 title: "Research hub"
-description: "Epinava's resources for researchers: systematic reviews, the Viruvi review app, and data analysis with R. What each one is for and how to use it."
+description: "Epinava's tools for researchers: the Viruvi review app, a systematic review tutorial with R code, and a data cleaning workflow."
 toc: false
 ---
 
 # Research hub
 
-Guides and tools for people doing health research, from the first question to the final report. Each group has a page that says what every resource is for and how to use it.
+::: {.rs-tools}
+[**Viruvi review app** Screen and analyse a review with your team](viruvi.qmd)
 
-::: {.rs-cards}
-::: {.rs-card}
-### [Systematic reviews](systematic_reviews.qmd)
-Plan, screen, analyse and report a review.
+[**Review tutorial** A systematic review in twelve steps, with R code](srma_tutorial.qmd)
 
-- [Tutorial](srma_tutorial.qmd) in twelve steps, with R code
-- [Viruvi](viruvi.qmd), the review app
+[**Data cleaning in R** Clean and label a survey file, with or without AI](ai_with_r.qmd)
+
+[**Research consortium** Find people or start a project. Sign-ups are not open yet](research_consortium.qmd)
+
+[**SRMA consortium** For early career researchers. Steps and templates are ready, sign-ups are not open yet](srma_consortium.qmd)
+
+[**Community board** Ask about methods, code or study design](community.qmd)
 :::
 
-::: {.rs-card}
-### [Data analysis with R](public_health_data_analysis.qmd)
-Clean, label and export survey data.
+**By topic:** [Systematic reviews](systematic_reviews.qmd), [Data analysis with R](public_health_data_analysis.qmd).
 
-- [Data cleaning workflow](ai_with_r.qmd), with or without AI
-- [Community](community.qmd) discussion board
-:::
-
-::: {.rs-card}
-### [Research consortium](research_consortium.qmd)
-Find people to work with, or start a project of your own. Sign-ups are not open yet.
-
-- Open project calls, for any type of study
-- [SRMA consortium](srma_consortium.qmd), for early career researchers
-:::
-:::
-
-## Where to start
-
-| You are | Start with |
-|---|---|
-| Looking for a team or a project | [Research consortium](research_consortium.qmd) |
-| New to systematic reviews | [Review tutorial](srma_tutorial.qmd) |
-| Screening articles with a team | [Viruvi](viruvi.qmd) |
-| Holding a messy survey file | [Data cleaning workflow](ai_with_r.qmd) |
-| Scoring growth or socioeconomic class in a survey | [Calculators](calculators.qmd) |
-| Looking for money for a study | [Funding and calls](opportunities.qmd) |
-| Ready to publish | [Our journal, JEAPH](https://epinava.org/jeaph/index.html) |
-
-## How to use the hub
-
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## Before you start a study
 1. **Write the question first.** One clear question decides the design, the data and the analysis.
-2. **Open the group page** that fits it, and read what each resource needs from you.
-3. **Practise with made-up data.** The tutorial and Viruvi both come with examples.
-4. **Register or get approval before you begin.** A review protocol is registered before screening. A study with people needs approval from your ethics committee before you collect data.
-5. **Keep a record of every decision,** so someone else can repeat your work.
+2. **Practise with made-up data.** The tutorial and Viruvi both come with examples.
+3. **Register or get approval before you begin.** A review protocol is registered before screening. A study with people needs approval from your ethics committee before you collect data.
+4. **Keep a record of every decision,** so someone else can repeat your work.
+:::
 
-Want help with a study? See the [health data analysis and research service](health_data_analysis_service.qmd), or write to {{< var contact.email >}}.
+**Also useful:** [funding and calls](opportunities.qmd), [our journal, JEAPH](https://epinava.org/jeaph/index.html), and [help with your study](health_data_analysis_service.qmd).

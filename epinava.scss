@@ -36,12 +36,14 @@ main.content { line-height: 1.7; }
 .quarto-title-banner h1, .quarto-title-banner .title { color: #fff; }
 .card, .info-card, .quick-link-card { transition: transform .15s ease, box-shadow .15s ease; }
 .card:hover, .info-card:hover, .quick-link-card:hover { transform: translateY(-3px); }
-/* Resources: group cards */
-.rs-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1rem; margin: 1.4rem 0 2rem; }
-.rs-card { background: #fff; border: 1px solid #e3ebe8; border-radius: 1rem; padding: 1.2rem 1.3rem .6rem; }
-.rs-card h3 { font-size: 1.2rem; margin: 0 0 .3rem; }
-.rs-card h3 a { text-decoration: none; }
-.rs-card ul { padding-left: 1.1rem; margin-bottom: .6rem; }
+/* Tools as large buttons: a bold name, then a few words */
+.rs-tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: .6rem; margin: .9rem 0 1.3rem; }
+.rs-tools p { margin: 0; display: grid; }
+.rs-tools a { display: block; position: relative; background: #fff; border: 1px solid #cfdcd7; border-radius: .8rem; padding: .7rem 2.3rem .75rem 1rem; color: #4b5a55; font-family: $font-family-sans-serif; font-size: .92rem; line-height: 1.35; text-decoration: none; }
+.rs-tools a strong { display: block; color: #0b2f2a; font-size: 1.05rem; font-weight: 700; }
+.rs-tools a::after { content: "\203A"; position: absolute; right: 1rem; top: 50%; transform: translateY(-50%); color: #0e6b61; font-size: 1.6rem; line-height: 1; }
+.rs-tools a:hover { border-color: #0e6b61; background: #f3f9f6; }
+.rs-tools a:focus-visible { outline: 3px solid #0e6b61; outline-offset: 2px; }
 main.content p > .btn { margin: .3rem .5rem .3rem 0; }
 /* Eight menu items: keep each on one line and leave room for the logo */
 @media (min-width: 1200px) {

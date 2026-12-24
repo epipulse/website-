@@ -8,7 +8,7 @@ toc: true
 
 <h1 class="ht-title">Socioeconomic status calculator</h1>
 
-Find the socioeconomic class of one family, or of every family in a survey file. All the working happens in your browser, so nothing you enter leaves your device.
+One family, or every family in a survey file. Nothing you enter leaves your device. [Which scale to use](#which-scale-to-use)
 
 ::: {#ses-app .ht}
 The calculator needs JavaScript. If this line stays, turn JavaScript on and reload the page.
@@ -23,6 +23,23 @@ The calculator needs JavaScript. If this line stays, turn JavaScript on and relo
 | Rural | Udai Pareek | Nine questions, no income |
 | Families will not tell their income | Standard of Living Index, or the urban asset scale | What the home owns |
 | Poverty in a population | MPI | Twelve yes or no indicators |
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## How to use it: one family
+1. Tap the tab for your scale.
+2. For B.G. Prasad and Kuppuswamy, choose the **month of your survey**. Use the month the income is for, not the month you analyse the data.
+3. Fill in the boxes. The class appears as soon as you finish.
+:::
+
+::: {.callout-note collapse="true" appearance="simple" icon="false"}
+## How to use it: a survey
+1. Open **Group (CSV file)**, and choose whether your file holds income or the MPI indicators.
+2. Use **Download blank CSV**, or choose your own file and check the column matches.
+3. If the survey ran over several months, include a survey month for each family. Each one then gets the limits of its own month.
+4. Tap **Calculate**, then **Download results (CSV)**.
+
+In your paper, name the scale, the CPI-IW month and the method.
+:::
 
 ## How the limits are calculated
 

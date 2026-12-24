@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-294b02f5807812279e1b85b688049ef9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-749cd19e366c284e460c78f2a68110b6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -179,8 +179,12 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
-    <a class="dropdown-item" href="./calculators.html">
- <span class="dropdown-text">Calculators</span></a>
+    <a class="dropdown-item" href="./growth_calculator.html">
+ <span class="dropdown-text">Growth calculator</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./ses_calculator.html">
+ <span class="dropdown-text">Socioeconomic status calculator</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./community_medicine/index.html">
@@ -199,20 +203,20 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
     <ul class="dropdown-menu" aria-labelledby="nav-menu-research-hub">    
         <li>
     <a class="dropdown-item" href="./research_hub.html">
- <span class="dropdown-text">About the hub</span></a>
+ <span class="dropdown-text">All of the hub</span></a>
   </li>  
         <li><hr class="dropdown-divider"></li>
-        <li>
-    <a class="dropdown-item" href="./systematic_reviews.html">
- <span class="dropdown-text">Systematic reviews</span></a>
-  </li>  
         <li>
     <a class="dropdown-item" href="./viruvi.html">
  <span class="dropdown-text">Viruvi review app</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./public_health_data_analysis.html">
- <span class="dropdown-text">Data analysis with R</span></a>
+    <a class="dropdown-item" href="./srma_tutorial.html">
+ <span class="dropdown-text">Review tutorial</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./ai_with_r.html">
+ <span class="dropdown-text">Data cleaning in R</span></a>
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
@@ -222,6 +226,15 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
         <li>
     <a class="dropdown-item" href="./srma_consortium.html">
  <span class="dropdown-text">SRMA consortium</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./systematic_reviews.html">
+ <span class="dropdown-text">Systematic reviews</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./public_health_data_analysis.html">
+ <span class="dropdown-text">Data analysis with R</span></a>
   </li>  
     </ul>
   </li>
@@ -290,7 +303,8 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#which-reference-to-use" id="toc-which-reference-to-use" class="nav-link active" data-scroll-target="#which-reference-to-use">Which reference to use</a></li>
+  <li><a href="#how-to-use-it" id="toc-how-to-use-it" class="nav-link active" data-scroll-target="#how-to-use-it">How to use it</a></li>
+  <li><a href="#which-reference-to-use" id="toc-which-reference-to-use" class="nav-link" data-scroll-target="#which-reference-to-use">Which reference to use</a></li>
   <li><a href="#how-each-result-is-worked-out" id="toc-how-each-result-is-worked-out" class="nav-link" data-scroll-target="#how-each-result-is-worked-out">How each result is worked out</a></li>
   <li><a href="#double-burden-index" id="toc-double-burden-index" class="nav-link" data-scroll-target="#double-burden-index">Double burden index</a></li>
   <li><a href="#how-this-was-checked" id="toc-how-this-was-checked" class="nav-link" data-scroll-target="#how-this-was-checked">How this was checked</a></li>
@@ -330,7 +344,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <h1 class="ht-title">
 Growth calculator
 </h1>
-<p>Check one child, or a whole class or survey, against the Indian (IAP 2015) and WHO growth references. All the working happens in your browser, so nothing you enter leaves your device.</p>
+<p>One child, or a whole class or survey. Nothing you enter leaves your device. <a href="#how-to-use-it">How to use it</a></p>
 <div id="growth-app" class="ht">
 <p>The calculator needs JavaScript. If this line stays, turn JavaScript on and reload the page.</p>
 </div>
@@ -344,6 +358,52 @@ Growth calculator
 </div>
 </div>
 </div>
+<section id="how-to-use-it" class="level2">
+<h2 class="anchored" data-anchor-id="how-to-use-it">How to use it</h2>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>One child
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>Stay on <strong>One child</strong>.</li>
+<li>Choose the sex, then enter the date of birth and the date measured. If you only know the age, change <strong>Age from</strong>.</li>
+<li>Enter the weight and the height. Head circumference, waist, blood pressure and swelling of both feet are under <strong>More measurements</strong>.</li>
+<li>Tap <strong>Calculate</strong>.</li>
+<li>Read each card. It shows the WHO z-score, the IAP percentile from 5 to 18 years, and what they mean in words. The chart below shows where the child stands.</li>
+</ol>
+</div>
+</div>
+</div>
+<div class="callout callout-style-simple callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>A class, village or survey
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<ol type="1">
+<li>Open <strong>Group (CSV file)</strong>. To see how it works first, tap <strong>Try with made-up data</strong>.</li>
+<li>Tap <strong>Download blank CSV</strong> and fill one row for each child. If your data is in Excel, use <strong>Save as</strong> and pick CSV.</li>
+<li>Choose your file, check that each column is matched, and tap <strong>Calculate</strong>.</li>
+<li>Tap <strong>Download results (CSV)</strong>. The last column says what was missing in any row that could not be scored.</li>
+</ol>
+</div>
+</div>
+</div>
+</section>
 <section id="which-reference-to-use" class="level2">
 <h2 class="anchored" data-anchor-id="which-reference-to-use">Which reference to use</h2>
 <table class="caption-top table">
