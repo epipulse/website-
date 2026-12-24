@@ -10,7 +10,7 @@
   {
    "k": "-",
    "lab": "Text",
-   "say": "[Learn systematic reviews by doing one, in a small team with a mentor.]"
+   "say": "[Learn to review research by doing it, in a small team with a mentor. Systematic, scoping "
   },
   {
    "k": "x",
@@ -22,6 +22,36 @@
    "lab": "Heading",
    "lv": 2,
    "t": "How a review works"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Which kind of review?"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Systematic, scoping or narrative, and what each needs."
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Systematic review:** answers one focused question, with or without a meta-analysis. Register it on [PROSPERO](#prospero) and report it with [PRISMA 2020](https://www.prisma-statement.org/prisma-2020)."
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "**Scoping review:** maps what has been studied, clarifies ideas and [finds gaps](https://pubmed.ncbi.nlm.nih.gov/30453902/). It often comes before a systematic review, and its methods must be just as open. PROSPERO doesn't take it, so register it elsewhere, such as the Open Science Framework. Report it with [PRISMA-ScR](https://www.prisma-statement.org/scoping)."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "- Narrative review: explains a topic for readers. It needs no registration. [Say how you s"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[If you want to know whether something works, or how common it is, choose a systematic rev"
   },
   {
    "k": "x",
@@ -136,7 +166,7 @@
   {
    "k": "x",
    "lab": "Short text",
-   "t": "The path of one review"
+   "t": "The path of a systematic review"
   },
   {
    "k": "x",
@@ -386,7 +416,7 @@
   {
    "k": "p",
    "lab": "Text",
-   "t": "The methods follow the Cochrane Handbook, PRISMA 2020 and PROSPERO, all linked above and last read on 24 December 2026. The rest is Epinava's own choice for the pilot. This consortium is not part of, or endorsed by, any of those organisations."
+   "t": "The methods follow the Cochrane Handbook, PRISMA 2020, PRISMA-ScR and PROSPERO, all linked above and last read on 24 December 2026. The rest is Epinava's own choice for the pilot. This consortium is not part of, or endorsed by, any of those organisations."
   },
   {
    "k": "p",
