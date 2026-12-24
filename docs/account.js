@@ -52,13 +52,13 @@
   async function fetchMe() {
     const t = token(); if (!t) { put('epinava-acct', null); return null; }
     const c = get('epinava-acct');
-    if (c && c.t === t && Date.now() - c.at < 6 * 3600e3) return c.me;
+    if (c && c.t === t && c.me && c.me.v === 2 && Date.now() - c.at < 6 * 3600e3) return c.me;
     try {
       const url = await api(); if (!url) return c && c.me;
       const r = await fetch(url, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify({a: 'me', t})}).then(x => x.json());
       if (!r.ok) { if (r.signIn) { put('epinava-rc-token', null); put('epinava-acct', null); } return null; }
       const m = r.data || r, p = m.profile || {};
-      const me = {email: m.email || '', name: p['Your name'] || p.Name || p.name || '', orcid: (m.from || {}).orcid || p['ORCID iD'] || '', institution: p.Institution || p['Institution'] || '', stage: p['Career stage'] || '', owner: !!m.owner};
+      const me = {email: m.email || '', name: p['Your name'] || p.Name || p.name || '', orcid: (m.from || {}).orcid || p['ORCID iD'] || '', institution: p.Institution || p['Institution'] || '', stage: p['Career stage'] || '', country: p.Country || '', topics: p.Topics || '', experience: p.Experience || '', owner: !!m.owner, v: 2};
       put('epinava-acct', {t, at: Date.now(), me}); return me;
     } catch (e) { return c && c.me; }
   }

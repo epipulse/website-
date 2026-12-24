@@ -13,6 +13,11 @@ toc: false
 .jn-role { background:var(--gj-card); border:1px solid var(--gj-line); border-radius:1rem; padding:1rem 1.2rem; }
 .jn-role h3 { margin:.1rem 0 .4rem; }
 .jn-role ul { padding-left:1.1rem; font-size:.9rem; margin:.3rem 0; }
+.jn-acct { background:#eef6f2; border:1px solid #b9d9cc; border-radius:1rem; padding:.85rem 1rem; margin:0 0 1rem; font-size:.92rem; }
+.jn-acct small { display:block; color:#5b6b66; margin-top:.35rem; }
+.jn-acct-b { display:block; margin-top:.55rem; }
+.jn-acct .gj-btn { display:inline-block; text-decoration:none; }
+.af-filled { background:#fff8db !important; }
 .jn-pick { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:.6rem; }
 .jn-opt { display:flex; gap:.55rem; align-items:flex-start; border:2px solid var(--gj-line); border-radius:.9rem; padding:.7rem .8rem; cursor:pointer; font-weight:400; margin:0; }
 .gj-form .jn-opt { display:flex; flex-direction:row; }
@@ -36,6 +41,13 @@ toc: false
 JEAPH is built by practitioners, programme officers, teachers and researchers. We are recruiting **peer reviewers** and the founding **editorial board**. Postgraduate students and early-career researchers are welcome to apply as reviewers: we pair new reviewers with an experienced mentor for their first reviews.
 
 ```{=html}
+<div class="jn-acct" id="j-acct">
+  <div id="j-acct-out"><b>Have an Epinava account?</b> Sign in and your details fill in by themselves. You can sign in with an emailed code or with <b>ORCID</b>.
+    <span class="jn-acct-b"><a class="gj-btn" id="j-signin" href="#">Sign in or sign up</a></span>
+    <small>New here? The same button lets you sign up first; your details are then used for every Epinava and JEAPH form.</small></div>
+  <div id="j-acct-in" hidden>Signed in as <b id="j-acct-name"></b>. Your name, email, institution, country and ORCID iD are filled in from your profile: check them, then add the rest. <a href="../profile.html">Edit my profile</a></div>
+</div>
+
 <div class="jn-roles">
   <div class="jn-role" style="border-top:5px solid #0e7490">
     <h3>Peer reviewer</h3>
@@ -57,6 +69,7 @@ JEAPH is built by practitioners, programme officers, teachers and researchers. W
     <p style="font-size:.85rem;margin:.4rem 0 0"><b>Usually needed:</b> a postgraduate degree in public health, community medicine or a related field, and published peer-reviewed work.</p>
   </div>
 </div>
+
 
 <form class="gj-form" id="jn-form" novalidate>
   <fieldset>
@@ -169,6 +182,19 @@ JEAPH is built by practitioners, programme officers, teachers and researchers. W
   document.querySelectorAll('[name=j-mode]').forEach(r => r.addEventListener('change', () => setMode(r.value)));
   const want = new URLSearchParams(location.search).get('role');
   setMode(want === 'editor' || want === 'both' ? want : 'reviewer');
+
+  // signed in: use the details given at sign-up
+  $('j-signin').href = '../research_consortium.html?signin=1&back=' + encodeURIComponent(location.pathname + location.search);
+  const put = (id, v) => { const e = $(id); if (e && v && (!e.value.trim() || (id === 'j-country' && e.value === 'India'))) { e.value = v; e.classList.add('af-filled'); } };
+  const fillMe = m => {
+    if (!m) return;
+    $('j-acct-out').hidden = true; $('j-acct-in').hidden = false; $('j-acct-name').textContent = m.name || m.email;
+    put('j-name', m.name); put('j-email', m.email); put('j-aff', m.institution); put('j-country', m.country); put('j-orcid', m.orcid); put('j-pos', m.stage);
+    if (m.experience) put('j-prev', m.experience);
+  };
+  document.addEventListener('input', e => e.target.classList && e.target.classList.remove('af-filled'));
+  const tryMe = (n = 0) => { const A = window.EpinavaAccount; if (A) A.fetchMe().then(fillMe).catch(() => {}); else if (n < 40) setTimeout(() => tryMe(n + 1), 250); };
+  tryMe();
 
   const data = await GJ.load();
   $('j-steps').replaceChildren(...data.stages.map(s => GJ.el('label', {class: 'chk'}, GJ.el('input', {type: 'checkbox', value: GJ.tagOf(data, s.id)}), GJ.tagOf(data, s.id))));
