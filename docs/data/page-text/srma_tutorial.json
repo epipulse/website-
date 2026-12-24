@@ -2,6 +2,12 @@
  "f": "srma_tutorial.qmd",
  "blocks": [
   {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "Systematic Review and Meta-Analysis (SRMA) Tutorial"
+  },
+  {
    "k": "p",
    "lab": "Text",
    "t": "This tutorial provides a comprehensive, step-by-step guide to conducting systematic reviews and meta-analyses (SRMA) in public health research. It follows the methodology outlined in the [Cochrane Handbook for Systematic Reviews of Interventions](https://training.cochrane.org/handbook)."

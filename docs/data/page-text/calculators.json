@@ -2,6 +2,12 @@
  "f": "calculators.qmd",
  "blocks": [
   {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "Calculators"
+  },
+  {
    "k": "p",
    "lab": "Text",
    "t": "Two calculators for clinics, field work and surveys. Both work on a phone or a computer, for one person or for a whole CSV file. **What you enter stays on your device.**"

@@ -2,6 +2,12 @@
  "f": "resources.qmd",
  "blocks": [
   {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "Resources"
+  },
+  {
    "k": "p",
    "lab": "Text",
    "t": "Free tools and guides for students, clinicians and field teams. They are in three groups. For systematic reviews, data analysis and working with other researchers, go to the [Research hub](research_hub.qmd)."

@@ -2,6 +2,12 @@
  "f": "research_hub.qmd",
  "blocks": [
   {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "Research hub"
+  },
+  {
    "k": "p",
    "lab": "Text",
    "t": "Guides and tools for people doing health research, from the first question to the final report. Each group has a page that says what every resource is for and how to use it."

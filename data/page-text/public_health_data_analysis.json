@@ -2,6 +2,12 @@
  "f": "public_health_data_analysis.qmd",
  "blocks": [
   {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "Data analysis with R"
+  },
+  {
    "k": "p",
    "lab": "Text",
    "t": "Resources for turning a raw survey file into a clean dataset that others can check. All of them use R, which is free."

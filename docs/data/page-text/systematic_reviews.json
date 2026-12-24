@@ -2,6 +2,12 @@
  "f": "systematic_reviews.qmd",
  "blocks": [
   {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "Systematic reviews"
+  },
+  {
    "k": "p",
    "lab": "Text",
    "t": "A systematic review finds, checks and combines all the studies on one question. Start with the tutorial if you are new to it. Use Viruvi when your team is ready to work. This page is part of the [Research hub](research_hub.qmd)."
