@@ -32,9 +32,9 @@ main .app-tile { display: flex; flex-direction: column; gap: .35rem; min-height:
 .app-work button { font: inherit; font-weight: 600; min-height: 44px; padding: .3rem 1rem; border: 1.5px solid #0e6b61; border-radius: 999px; background: #fff; color: #0e6b61; }
 .app-work button[aria-pressed=true] { background: #0b2f2a; border-color: #0b2f2a; color: #fff; }
 .app-send { list-style: none; margin: 0; padding: 0; }
-.app-send li { border-top: 1px solid #d5e0dc; }
-.app-send a { display: flex; align-items: center; min-height: 44px; font-weight: 600; }
-.app-send small { display: block; margin: -.5rem 0 .5rem; color: #40544e; overflow-wrap: anywhere; }
+.app-send li { display: flex; align-items: center; justify-content: space-between; gap: .8rem; padding: .45rem 0; border-top: 1px solid #d5e0dc; }
+.app-send small { display: block; color: #40544e; overflow-wrap: anywhere; }
+.app-send a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem; border: 1.5px solid #0e6b61; border-radius: 8px; font-weight: 600; text-decoration: none; }
 /* Back to the website: in the top bar where there is room, and under the last calculator on a phone */
 .app-top .app-site { display: none; align-items: center; min-height: 44px; padding: 0 .5rem; color: #fff; font-weight: 600; }
 .app-site:focus-visible { outline: 3px solid #f0a37c; outline-offset: -3px; }

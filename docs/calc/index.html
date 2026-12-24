@@ -31,17 +31,17 @@
     <p><b>iPhone, in Safari:</b> tap the <b>Share</b> icon, then <b>Add to Home Screen</b>.</p>
   </div>
   <h2>Your own calculators first</h2>
-  <p>The four you use most are at the top of the first page. They sort themselves. To start with your department, tap it. Tap again to undo.</p>
+  <p>The four you use most are at the top of the first page, and the two you opened last are at the bottom of every screen. To put your department's calculators in both places now, tap it. Tap again to undo.</p>
   <div id="app-first"></div>
-  <h2>Send it to a department</h2>
-  <p>Each link opens the app with that department's calculators first. Tap one to send it on WhatsApp.</p>
+  <h2>Send it to colleagues</h2>
+  <p>Each link opens the app with that department's calculators first on their phone. It does not change yours.</p>
   <ul id="app-send" class="app-send"></ul>
   <h2>A whole class, village or survey</h2>
   <p>Open <a href="#growth">Child growth</a> or <a href="#ses">Socioeconomic status</a> and choose <b>Group (CSV file)</b>. The file is read on your phone or computer and is not sent anywhere.</p>
   <h2>Short tour</h2>
   <p id="app-again"></p>
   <h2>Your patients' details</h2>
-  <p>What you enter about a patient is not saved and is not sent to Epinava. It is gone when you clear the form or close the page. A report leaves your phone only when you share it, and it has no name unless you type one. The phone remembers only which calculators you open.</p>
+  <p>What you enter about a patient is not saved and is not sent to Epinava. It is gone when you clear the form or close the page. A report leaves your phone only when you share it, and it has no name unless you type one. The phone remembers only which calculators you open and the department you choose.</p>
   <h2>Methods and references</h2>
   <p><a href="../growth_calculator.html">Growth: which chart is used, how each result is worked out, and how it was checked</a></p>
   <p><a href="../ses_calculator.html">Socioeconomic status: which scale to use, how the limits are calculated, and the sources</a></p>
@@ -51,8 +51,9 @@
 </main>
 <nav class="app-nav" aria-label="Main">
   <a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>All</a>
-  <a href="#growth"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M7 16c4-1 8-4 12-10"/></svg>Growth</a>
-  <a href="#ses"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11l8-6 8 6v9zM10 20v-6h4v6"/></svg>SES</a>
+  <!-- app.js fills these two: the calculators opened last, or the chosen department's -->
+  <a></a>
+  <a></a>
   <a href="#more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v6M12 7.2v.1M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18z"/></svg>Help</a>
 </nav>
 <script src="../health-tools/common.js"></script>
