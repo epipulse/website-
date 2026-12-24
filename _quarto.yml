@@ -26,6 +26,8 @@ project:
     - review-stats.js
     - visits.js
     - site-decisions.js
+    - health-tools/*.js
+    - health-tools/tools.css
     - report.js
     - card-feed.js
     - firebase-config.json
@@ -95,6 +97,10 @@ website:
             text: AI workflow for data cleaning
           - href: resources.qmd
             text: Health reference materials
+          - href: growth_calculator.qmd
+            text: Growth calculator (IAP and WHO)
+          - href: ses_calculator.qmd
+            text: Socioeconomic status calculator
           - href: caregrid.qmd
             text: CareGrid app
       - text: News and opportunities

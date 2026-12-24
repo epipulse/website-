@@ -1,0 +1,126 @@
+---
+title: "Socioeconomic status calculator"
+description: "B.G. Prasad and Kuppuswamy classes for any month since September 2020, plus Udai Pareek, Standard of Living Index, an urban asset scale and India's MPI. For one family or a CSV file."
+toc: true
+---
+
+<link rel="stylesheet" href="health-tools/tools.css">
+
+<h1 class="ht-title">Socioeconomic status calculator</h1>
+
+Find the socioeconomic class of one family, or of every family in a survey file. All the working happens in your browser, so nothing you enter leaves your device.
+
+::: {#ses-app .ht}
+The calculator needs JavaScript. If this line stays, turn JavaScript on and reload the page.
+:::
+
+## Which scale to use
+
+| Your study | Scale | You need |
+| --- | --- | --- |
+| Rural or urban, income known | B.G. Prasad | Family income and family size |
+| Urban | Kuppuswamy | Income, and the head's education and occupation |
+| Rural | Udai Pareek | Nine questions, no income |
+| Families will not tell their income | Standard of Living Index, or the urban asset scale | What the home owns |
+| Poverty in a population | MPI | Twelve yes or no indicators |
+
+## How the limits are calculated
+
+Each scale was published with rupee limits for one past year. Prices have risen since, so the limits have to rise by the same proportion. The Consumer Price Index for Industrial Workers (CPI-IW) measures that rise.
+
+The CPI-IW has been restarted at 100 several times (1960, 1982, 2001, 2016). A joining number, called a linking factor, connects one series to the next:
+
+| Joining number | Connects | What it means |
+| --- | --- | --- |
+| 4.93 | 1960 to 1982 series | 100 on the 1982 series equals 493 on the 1960 series |
+| 4.63 | 1982 to 2001 series | 100 on the 2001 series equals 463 on the 1982 series |
+| 2.88 | 2001 to 2016 series | 100 on the 2016 series equals 288 on the 2001 series |
+
+Multiplied together they give 65.74, the rise from the 1960 series to 2016.
+
+**B.G. Prasad** (income per family member per month)
+
+limit = 1961 limit × CPI-IW ÷ 100 × 4.93 × 4.63 × 2.88
+
+**Kuppuswamy** (total family income per month)
+
+limit = 1976 limit × CPI-IW ÷ 100 × 4.93 × 4.63 × 2.88 ÷ 2.96
+
+Kuppuswamy's limits are in 1976 rupees. The index had already reached 296 by then (1960 = 100), so that part of the rise is taken out by dividing by 2.96.
+
+**The base limits stay fixed. Only the CPI-IW value changes each month.** At 2016 prices (CPI-IW = 100):
+
+| B.G. Prasad class | 1961 limit | 2016 limit | January 2025 (143.2) |
+| --- | --- | --- | --- |
+| I Upper | 100 and above | 6,574 and above | 9,414 and above |
+| II Upper middle | 50 | 3,287 | 4,707 |
+| III Middle | 30 | 1,972 | 2,824 |
+| IV Lower middle | 15 | 986 | 1,412 |
+| V Lower | below 15 | below 986 | below 1,412 |
+
+| Kuppuswamy income score | 1976 limit | 2016 limit | January 2025 (143.2) |
+| --- | --- | --- | --- |
+| 12 | 2,000 and above | 44,418 and above | 63,607 and above |
+| 10 | 1,000 | 22,209 | 31,803 |
+| 6 | 750 | 16,657 | 23,852 |
+| 4 | 500 | 11,104 | 15,902 |
+| 3 | 300 | 6,663 | 9,541 |
+| 2 | 101 | 2,243 | 3,212 |
+| 1 | 100 and below | below 2,243 | below 3,212 |
+
+Example: a family of 5 earns ₹30,000 a month in January 2025. B.G. Prasad uses 30,000 ÷ 5 = ₹6,000 per person, which is Class II. Kuppuswamy uses the full ₹30,000, which scores 6.
+
+Use only CPI-IW values marked "Base 2016 = 100". A future base year will need another joining number.
+
+## The other scales
+
+**Udai Pareek (rural families).** Nine questions on caste, occupation, education, social participation, land, house, farm power, possessions and family size, with fixed scores [6, 9]. It has no rupee limits, so it needs no price update.
+
+**Standard of Living Index (NFHS-2).** Points for the house, water, toilet, fuel, land, animals and household goods, 67 at most: 0 to 14 low, 15 to 24 medium, 25 and above high [10].
+
+**Urban asset scale (Puducherry).** Ten possessions, 20 points at most, in five classes [11].
+
+**MPI (India).** Twelve indicators in three equal parts: health, education and standard of living. A household is poor when its deprivations add up to one third or more. For a population, MPI = H × A, where H is the share of people who are poor and A is how deprived the poor are on average. India's figure for 2019-21 is 14.96% × 44.39% = 0.066 [12]. NITI Aayog's own worked example gives the same H and A here.
+
+**Not included.** The ISEC grid used in market research belongs to the [Market Research Society of India](https://mrsi.co.in), so use it from there. The scales of Aggarwal and Gururaj, and the DHS wealth index, are left out because a complete scoring table could not be opened.
+
+## Where each number comes from
+
+| Number | Source | How it is used |
+| --- | --- | --- |
+| Prasad limits 100, 50, 30, 15 and the per-person rule | Saraswathy 2025 [1] | Starting limits |
+| 4.93, 4.63, 2.88 | Saraswathy 2025 [1], Gupta 2026 [2]; 2.88 also in the Labour Bureau letter [3] | Carry 1960-series prices to 2016 |
+| Kuppuswamy limits 2000 to 100, their scores, and 2.96 | Gupta 2026 [2] | Starting limits, and removal of the rise before 1976 |
+| Monthly CPI-IW | Labour Bureau dashboard [4] | The one value that changes |
+| Prasad class names | Pathak 2025 [5] | Labels. Some papers call Class III "lower middle" |
+| Education scores 1-7, total score classes | Wani 2019 [6] | Kuppuswamy scoring |
+| Occupation scores 1-10 | Jabeen 2025 [7] | Kuppuswamy scoring. Older papers, Wani included, use a 7-group list. You can choose either |
+
+**Checks:** this calculator gives the same limits as three published tables: Prasad for April 2023 [8], Prasad for January 2024 [5], and Kuppuswamy 2026 [2]. The Kuppuswamy table matches CPI-IW 148.6 (January 2026), although its text says 148.2 (December 2025).
+
+**Methods differ between papers.** Jabeen 2025 [7] multiplies its own 2016 limits (₹6,000 and ₹41,986) by CPI-IW ÷ 100, without the joining numbers. Its January 2025 limits are 9% lower for B.G. Prasad and 5% lower for Kuppuswamy. Saraswathy 2025 [1] rounds to the nearest ₹10. Report the CPI-IW month and the method you used.
+
+**Not opened:** the original papers by B.G. Prasad (1961) and Kuppuswamy (1976), and the official letters for 4.93 and 4.63. Those numbers are taken from the papers above.
+
+## References
+
+1. Saraswathy SYI, Padmanandan A, Lakshmanan RS. A Seven-step Process to Update Dr. B.G. Prasad's Socioeconomic Status Scale. Indian J Community Med 2025;50(6):1047-1050. <https://doi.org/10.4103/ijcm.ijcm_825_23>
+2. Gupta K, Mishra A, Borle AL. Updated Kuppuswamy Socioeconomic Status Scale for the Year 2026. Indian J Community Med 2026;51(Suppl 3):S579-S580. <https://doi.org/10.4103/ijcm.ijcm_181_26>
+3. Labour Bureau, Government of India. Letter No. 23/15/2020-FLS on the linking factor for CPI-IW 2016 = 100, 22 October 2020.
+4. Labour Bureau, Government of India. CPI-IW dashboard. <https://labourbureau.gov.in/dashboard/cpi-iw>
+5. Pathak HN, Jahnavi G, Biswas B. B.G. Prasad Socioeconomic Scale 2024: An Update Using Conventional Approach and Linear Regression Modelling. Indian J Community Med 2025;50(Suppl 1):S140-S141. <https://doi.org/10.4103/ijcm.ijcm_153_24>
+6. Wani RT. Socioeconomic status scales-modified Kuppuswamy and Udai Pareekh's scale updated for 2019. J Family Med Prim Care 2019;8(6):1846-1849. <https://doi.org/10.4103/jfmpc.jfmpc_288_19>
+7. Jabeen R, Karthika P. Updated socioeconomic classification: revised modified B. G. Prasad and modified Kuppuswamy scales for January 2025. Int J Community Med Public Health 2025;12(5):2103-2107. <https://doi.org/10.18203/2394-6040.ijcmph20251038>
+8. Ghodke M. Updated BG Prasad's Socioeconomic Status Classification for the Year 2023. Indian J Community Med 2023;48(6):934-936. <https://doi.org/10.4103/ijcm.ijcm_401_23>
+9. Majumder S. Socioeconomic status scales: Revised Kuppuswamy, BG Prasad, and Udai Pareekh's scale updated for 2021. J Family Med Prim Care 2021;10(11):3964-3967. <https://doi.org/10.4103/jfmpc.jfmpc_600_21>
+10. Agrawal P, Agrawal S. Health care expenditure associated with overweight/obesity: a study among urban married women in Delhi, India. Int J Community Med Public Health 2015;2(3):308-317. The scoring list is printed there. <https://doi.org/10.18203/2394-6040.ijcmph20150488>
+11. Venugopal V, Dongre AR, Ponnusamy P. Constructing practical and realistic asset-based socioeconomic status assessment scale using principal component analysis for urban population of Puducherry, India. Indian J Community Med 2021;46(3):494-498. <https://doi.org/10.4103/ijcm.ijcm_925_20>
+12. NITI Aayog. National Multidimensional Poverty Index: A Progress Review 2023. New Delhi: Government of India; 2023.
+
+The Labour Bureau's monthly CPI-IW values were read on 24 December 2026. This page is a JavaScript version of the R package [sesIndia](https://github.com/pk041199/sesIndia), with corrected limits and classes.
+
+```{=html}
+<script src="health-tools/common.js"></script>
+<script src="health-tools/ses-calc.js"></script>
+<script src="health-tools/ses-page.js"></script>
+```

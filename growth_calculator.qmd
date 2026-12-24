@@ -1,0 +1,101 @@
+---
+title: "Growth calculator"
+description: "Check a child's growth, or a whole group from a CSV file, against the IAP 2015 charts and the WHO standards. Includes the double burden index, waist and blood pressure."
+toc: true
+---
+
+<link rel="stylesheet" href="health-tools/tools.css">
+
+<h1 class="ht-title">Growth calculator</h1>
+
+Check one child, or a whole class or survey, against the Indian (IAP 2015) and WHO growth references. All the working happens in your browser, so nothing you enter leaves your device.
+
+::: {#growth-app .ht}
+The calculator needs JavaScript. If this line stays, turn JavaScript on and reload the page.
+:::
+
+::: {.callout-note appearance="simple"}
+This tool supports clinical judgement and does not replace it. Repeat an unexpected measurement before acting on it. One reading cannot show whether a child is growing well over time.
+:::
+
+## Which reference to use
+
+| Age | Used here | Why |
+| --- | --- | --- |
+| Birth to 5 years | WHO 2006 standards | IAP recommends them for Indian children under 5 |
+| 5 to 18 years | IAP 2015 charts, with WHO 2007 beside them | IAP is built from Indian children. WHO allows comparison between countries |
+| 18 to 19 years | WHO 2007 | IAP charts end at 18 years |
+
+## How each result is worked out
+
+**WHO z-score.** It shows how far the child is from the middle of the reference, in standard deviations (SD). The formula is z = ((value ÷ M)^L^ − 1) ÷ (L × S), where L, M and S come from the WHO table for that age and sex. For weight, weight-for-height and BMI beyond 3 SD, WHO's adjusted formula is used. A child under 2 years is measured lying down. If the other position was used, 0.7 cm is added or taken away, as WHO advises [1, 2].
+
+**IAP percentile.** IAP publishes seven curves for each measure [3]. A child between two curves gets a percentile by moving evenly between them on the z-score scale, and evenly between the two nearest ages. Outside the lowest or highest curve no exact number exists, so the page says "below" or "above".
+
+**IAP BMI classes.** The top two lines are not ordinary percentiles. They lead to a BMI of 23 and 27 at 18 years, which are the adult cut-offs IAP chose for Indians. Below the 3rd percentile is thinness.
+
+**Waist.** The reference is the national nutrition survey (CNNS) of 2016 to 2018 [4]. The 90th percentile or higher is marked as high. A waist of half the height or more is marked at any age from 5 years.
+
+**Blood pressure.** The limits are from the US Fourth Report (2004) [10], by age, sex and height percentile. For 13 years and over the simpler AAP 2017 limits [11] are shown as well.
+
+## Double burden index
+
+The Composite Index of Anthropometric Failure (CIAF) counts every child with any kind of growth failure once. The first version covered undernutrition only [5]. The extended version adds overweight, so it shows undernutrition and overweight in the same community and in the same child.
+
+| Letter | Meaning |
+| --- | --- |
+| A | No failure |
+| B | Wasting only |
+| C | Wasting and underweight |
+| D | Wasting, stunting and underweight |
+| E | Stunting and underweight |
+| F | Stunting only |
+| Y | Underweight only |
+| G | Stunting and overweight |
+| H | Overweight only |
+
+Stunting, wasting and underweight mean below −2 SD. Overweight means weight-for-height above +2 SD under 5 years, and BMI-for-age above +1 SD from 5 years.
+
+**Published papers do not agree on G and H.** The list above follows Kuiti and Bose [6] and the NFHS-5 analysis by Dange and others [7]. Bejarano and others [8] use the two letters the other way round. You can switch between them, so always say which list you used. Three rare combinations have no letter in any list. They are named in words, and they count in the total.
+
+## How this was checked
+
+- **WHO, 5 to 19 years:** 140,796 results matched WHO's own R program exactly.
+- **WHO, under 5 years:** about 293,800 results were compared. All matched except 363 weight-for-height values, which differ by 0.02 SD or less because of a rounding slip in WHO's program.
+- **IAP:** all 1,134 published points come back as the right percentile.
+- **Waist:** within 0.2 of a percentile of the published table.
+- **Blood pressure:** all 1,904 limits agree with the formula the Fourth Report's table was made from.
+- **Double burden groups:** the counting gives the same groups and totals as the tables in two published studies [5, 9].
+
+## Limits
+
+- IAP percentiles between the printed curves are estimates.
+- The blood pressure limits come from American children.
+- Preterm babies need their corrected age until 2 years, so work that out before entering it.
+- Children with swelling of both feet get no weight-based score. WHO counts them as severely malnourished.
+- The 95% intervals treat your file as a simple random sample. A cluster survey needs its own analysis.
+
+## References
+
+1. WHO Multicentre Growth Reference Study Group. WHO Child Growth Standards. Geneva: World Health Organization; 2006. <https://www.who.int/tools/child-growth-standards>
+2. de Onis M, Onyango AW, Borghi E, Siyam A, Nishida C, Siekmann J. Development of a WHO growth reference for school-aged children and adolescents. Bull World Health Organ 2007;85(9):660-667. <https://doi.org/10.2471/blt.07.043497>
+3. Indian Academy of Pediatrics Growth Charts Committee, Khadilkar V, Yadav S, et al. Revised IAP growth charts for height, weight and body mass index for 5- to 18-year-old Indian children. Indian Pediatr 2015;52(1):47-55. <https://doi.org/10.1007/s13312-015-0566-5>
+4. Sarna A, Porwal A, Acharya R, et al. Waist circumference, waist-to-height ratio and BMI percentiles in children aged 5 to 19 years in India: a population-based study. Obes Sci Pract 2021;7(4):392-404. <https://doi.org/10.1002/osp4.493>
+5. Nandy S, Irving M, Gordon D, Subramanian SV, Smith GD. Poverty, child undernutrition and morbidity: new evidence from India. Bull World Health Organ 2005;83(3):210-216. <https://pmc.ncbi.nlm.nih.gov/articles/PMC2624218/>
+6. Kuiti BK, Bose K. The concept of Composite Index of Anthropometric Failure (CIAF): revisited and revised. Anthropol Open J 2018;3(1):32-35. <https://doi.org/10.17140/antpoj-3-118>
+7. Dange NS, Khadilkar V, Gondhalekar K, Khadilkar AV. Double burden of malnutrition in under-five children (NFHS-5 data) using extended CIAF. Indian Pediatr 2025;62(6):428-432. <https://doi.org/10.1007/s13312-025-00027-3>
+8. Bejarano IF, Oyhenart EE, Torres MF, et al. Extended composite index of anthropometric failure in Argentinean preschool and school children. Public Health Nutr 2019;22(18):3327-3335. <https://doi.org/10.1017/s1368980019002027>
+9. Destaw Z, Wencheko E, Zemenfeskidus S, et al. Use of modified composite index of anthropometric failure and MUAC-for-age to assess prevalence of malnutrition among school-age children and adolescents. BMC Nutr 2021;7:81. <https://doi.org/10.1186/s40795-021-00471-x>
+10. National High Blood Pressure Education Program Working Group. The fourth report on the diagnosis, evaluation, and treatment of high blood pressure in children and adolescents. Pediatrics 2004;114(2 Suppl):555-576. <https://doi.org/10.1542/peds.114.s2.555>
+11. Khullar S, Asaithambi A, Pais P, Chanchlani R. Approach to diagnosis and management of pediatric hypertension in an outpatient setting. Indian J Nephrol 2025;35(4):460-469. <https://doi.org/10.25259/ijn_385_2024>
+
+The AAP 2017 limits are taken from reference 11, because the original guideline could not be opened. CDC height tables are used only to find the height column of the blood pressure table.
+
+This page is a JavaScript version of the R project [iapgrowthr](https://github.com/pk041199/iapgrowthr-app), with corrected reference tables.
+
+```{=html}
+<script src="health-tools/common.js"></script>
+<script src="health-tools/growth-ref.js"></script>
+<script src="health-tools/growth-calc.js"></script>
+<script src="health-tools/growth-page.js"></script>
+```
