@@ -5,9 +5,20 @@ toc: false
 page-layout: full
 ---
 
-# Public Health News & Updates
+```{=html}
+<link rel="stylesheet" href="feeds.css?v=1">
+<div class="fd-hero"><h1>Public health news</h1><p>Headlines from WHO, CDC, ECDC, the Ministry of Health and Indian news, refreshed every morning and checked by our team.</p></div>
+<nav class="fd-tabs" aria-label="News and opportunities"><a href="public_health_news.html" data-tab="news" aria-current="page"><svg viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 13h7M7 17h4"/></svg>News</a><a href="opportunities.html" data-tab="all"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>All opportunities</a><a href="opportunities.html?tab=calls" data-tab="calls"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v10M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.6-.6-3-1.6"/></svg>Calls and funding</a><a href="opportunities.html?tab=workshops" data-tab="workshops"><svg viewBox="0 0 24 24"><path d="M3 9l9-4 9 4-9 4z"/><path d="M7 11v4c0 1.5 2.2 3 5 3s5-1.5 5-3v-4"/></svg>Workshops and courses</a><a href="opportunities.html?tab=conferences" data-tab="conferences"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Conferences</a></nav>
+```
+
+::: {.fd-about}
+<details><summary>How this page works</summary>
 
 Headlines from **WHO, CDC, ECDC, PIB / Ministry of Health and leading Indian news outlets**, refreshed automatically every morning (06:00 IST). Tap a card to read it full screen, then swipe for the next one; each card links to the original source. Choose a **domain**, such as NCDs or environmental health, and **Policy updates** for government and WHO decisions of the last three months. Your choice stays on this device. Looking for grants, fellowships or workshops? See [Funding, calls and workshops](opportunities.qmd). For how these updates connect to exam topics, see the [Clinico-Social Case Taking wiki](community_medicine/index.qmd).
+
+</details>
+:::
+
 
 ```{=html}
 <section id="brief" class="brief" hidden>
@@ -115,6 +126,7 @@ main.content > p{max-width:860px}
     const rb = document.createElement('div');
     rb.className = 'news-meta';
     rb.innerHTML = (it.added_by ? `<span>✓ Added by ${it.added_by.replace(/[&<>"]/g, '')}</span> · ` : '') + EpinavaReport.cardButton(it.title);
+    const slot = document.createElement('span'); slot.className = 'ep-save-slot'; Object.assign(slot.dataset, {url: it.link, title: it.title, kind: 'News', source: it.source || ''}); rb.append(slot);
     div.append(rb);
     return div;
   }

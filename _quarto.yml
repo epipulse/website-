@@ -30,6 +30,11 @@ project:
     - review-awards.js
     - learn.js
     - learn.css
+    - feeds.css
+    - account.js
+    - site.webmanifest
+    - site-sw.js
+    - offline.html
     - lookups.js
     - review-stats.js
     - admin-pages.js

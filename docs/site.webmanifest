@@ -1,0 +1,24 @@
+{
+  "id": "/",
+  "name": "Epinava: Evidence, Equity, Action",
+  "short_name": "Epinava",
+  "description": "Public health news, calls and events, calculators, research training and the JEAPH journal.",
+  "lang": "en-IN",
+  "start_url": "/?source=app",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b2f2a",
+  "categories": ["health", "education", "news"],
+  "icons": [
+    { "src": "/calc/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/calc/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/calc/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Public health news", "url": "/public_health_news.html", "icons": [{ "src": "/calc/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Calls and events", "url": "/opportunities.html", "icons": [{ "src": "/calc/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Calculators", "url": "/calc/", "icons": [{ "src": "/calc/icon-192.png", "sizes": "192x192" }] },
+    { "name": "JEAPH journal", "url": "/jeaph/", "icons": [{ "src": "/calc/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

@@ -73,6 +73,9 @@ website:
           - href: editorial-workflow.qmd
             text: How the journal works
     right:
+      - href: ../index.html
+        text: "← Epinava"
+        aria-label: Back to the Epinava website
       - href: submit.qmd
         text: Submit
         aria-label: Submit a manuscript

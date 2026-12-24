@@ -1,0 +1,65 @@
+/* News and opportunities pages: the same clean, app-like look as the calculators (calc/app.css).
+   Linked only from public_health_news.qmd and opportunities.qmd. */
+main.content { font-family: Inter, Roboto, system-ui, -apple-system, "Segoe UI", sans-serif; color: #17302c; }
+main.content :is(h1, h2, h3, h4, p, li, span, label, div, a, button, input, select, summary, small, b) { font-family: inherit; }
+
+/* header band */
+.fd-hero { background: #0b2f2a; color: #fff; border-radius: 18px; padding: 1.3rem 1.4rem 1.1rem; margin: .4rem 0 0; }
+.fd-hero h1 { font-family: inherit; color: #fff; font-size: 1.6rem; font-weight: 700; margin: 0 0 .3rem; border: 0; }
+.fd-hero p { margin: 0; color: #cfe2da; font-size: .98rem; max-width: 760px; }
+
+/* tabs: News | All | Calls and funding | Workshops | Conferences */
+.fd-tabs { display: flex; gap: .4rem; overflow-x: auto; scrollbar-width: none; padding: .7rem 0 .6rem; margin: 0 0 .4rem; background: #fff; }
+.fd-tabs::-webkit-scrollbar { display: none; }
+.fd-tabs a { flex: none; display: inline-flex; align-items: center; gap: .4rem; min-height: 42px; padding: .35rem 1rem; border-radius: 999px; background: #eef5f2; color: #17302c; font-weight: 600; font-size: .95rem; text-decoration: none; white-space: nowrap; }
+.fd-tabs a:hover { background: #dcebe5; }
+.fd-tabs a[aria-current="page"] { background: #0e6b61; color: #fff; }
+.fd-tabs a:focus-visible { outline: 3px solid #f0a37c; outline-offset: 2px; }
+.fd-tabs svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+
+/* "how this list works" */
+.fd-about { border: 1px solid #d5e0dc; border-radius: 14px; padding: 0 1rem; margin: .2rem 0 1rem; background: #fff; font-size: .94rem; color: #33413d; }
+.fd-about summary { cursor: pointer; font-weight: 600; color: #0e6b61; min-height: 40px; display: flex; align-items: center; }
+.fd-about p { margin: .2rem 0 .8rem; }
+.fd-about details:not([open]) > :not(summary) { display: none; }
+.fd-about > :last-child, .fd-about details > p:last-child { margin-bottom: .6rem; }
+
+/* big search box, as in the calculators */
+#news-search, #op-search { min-height: 50px; border-radius: 999px !important; padding-inline: 1.2rem !important; border: 1px solid #b7c9c2 !important; font: inherit; font-size: 1rem; background: #fff; box-shadow: 0 1px 3px rgba(11, 47, 42, .08); }
+#news-search:focus, #op-search:focus { outline: none; border-color: #0e6b61 !important; box-shadow: 0 0 0 3px rgba(14, 107, 97, .18); }
+
+/* chips */
+.news-filters button { min-height: 38px; font: inherit; font-size: .9rem; font-weight: 600; border-color: #cfe0da !important; background: #eef5f2 !important; color: #17302c !important; }
+.news-filters button.active { background: #0e6b61 !important; color: #fff !important; border-color: #0e6b61 !important; }
+
+/* cards, as calculator tiles */
+.news-card, .op-card { background: #fff !important; border: 1px solid #d5e0dc !important; border-radius: 16px !important; box-shadow: 0 1px 2px rgba(11, 47, 42, .05); transition: box-shadow .15s, transform .15s; }
+.news-card:hover, .op-card:hover { box-shadow: 0 6px 18px rgba(11, 47, 42, .1); transform: translateY(-1px); }
+.op-card.standing { border-left: 5px solid #0e6b61 !important; }
+.op-card.latest { border-left: 5px solid #f2b632 !important; }
+.op-card a.t, .news-card a { font-size: 1.03rem; color: #0b2f2a !important; }
+.op-tag, .news-tag { font-weight: 600; }
+
+/* opportunities: filters panel */
+.op-filters { background: #f6faf8 !important; border-color: #d5e0dc !important; border-radius: 16px !important; }
+.op-group label { min-height: 32px; align-items: center !important; }
+.op-group input[type=checkbox] { width: 18px; height: 18px; accent-color: #0e6b61; flex: none; }
+.fd-filter-btn, .fd-sheet-done { display: none; }
+
+@media (max-width: 900px) {
+  main.content { grid-column: screen-start / screen-end !important; padding-inline: 1rem !important; max-width: none !important; }
+  .fd-hero { border-radius: 0; margin: 0 -1rem; padding: 1rem 1rem .9rem; }
+  .fd-hero h1 { font-size: 1.35rem; }
+  .fd-tabs { margin: 0 -1rem .3rem; padding-inline: 1rem; }
+  /* filters become a bottom sheet opened by a button */
+  .fd-filter-btn { display: inline-flex; align-items: center; gap: .4rem; min-height: 42px; padding: .3rem 1rem; border: 1px solid #0e6b61; border-radius: 999px; background: #fff; color: #0e6b61; font: inherit; font-weight: 600; }
+  .fd-filter-btn b { background: #0e6b61; color: #fff; border-radius: 999px; padding: 0 .45rem; font-size: .8rem; }
+  .fd-filter-btn b:empty { display: none; }
+  .op-filters { position: fixed !important; inset: auto 0 0 0; z-index: 1040; max-height: 82vh; overflow-y: auto; border-radius: 18px 18px 0 0 !important; box-shadow: 0 -8px 30px rgba(0, 0, 0, .2); transform: translateY(105%); transition: transform .25s; padding-bottom: calc(1rem + env(safe-area-inset-bottom)) !important; }
+  .op-filters.open { transform: none; }
+  .op-filters #op-search { position: sticky; top: 0; }
+  .fd-sheet-done { display: block; width: 100%; min-height: 48px; margin-top: .8rem; border: 0; border-radius: 12px; background: #0e6b61; color: #fff; font: inherit; font-weight: 700; }
+  .fd-shade { position: fixed; inset: 0; z-index: 1039; background: rgba(0, 0, 0, .35); }
+  .op-list, .news-list { grid-template-columns: 1fr !important; }
+}
+@media (prefers-reduced-motion: reduce) { .news-card, .op-card, .op-filters { transition: none; } }

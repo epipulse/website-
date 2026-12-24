@@ -492,4 +492,6 @@ if (!fixed && CON[location.hash.slice(1)]) { const h = location.hash.slice(1); i
 draw(); load();
 if (SOON && token && (API || TEST)) call('me').then(m => { if (!m.owner) return; ON = true; setMe(m); return load().then(fromOrcid); }).catch(() => {});
 else if (ON) (token ? call('me').then(setMe).catch(() => {}) : Promise.resolve()).then(fromOrcid);
+// the Sign in button in the top bar links here with ?signin=1
+if (ON && /[?&]signin=1/.test(location.search)) { history.replaceState(null, '', location.pathname + location.hash); setTimeout(() => token ? mine() : signIn(mine), 0); }
 })();

@@ -200,6 +200,10 @@ ul.task-list li input[type="checkbox"] {
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
+    <a class="nav-link" href="./../index.html"> 
+<span class="menu-text">← Epinava</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./submit.html"> 
 <span class="menu-text">Submit</span></a>
   </li>  
@@ -468,6 +472,14 @@ GJ.load().then(data => {
   var s = document.createElement('script');
   s.src = (m ? m.content : './') + '../report.js'; s.defer = true;
   document.body.appendChild(s);
+  // account button in the top bar (account.js at the main website root)
+  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + '../account.js?v=2'; ac.defer = true; document.body.appendChild(ac);
+  // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
+  if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {
+    if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = '/site.webmanifest'; document.head.appendChild(mf); }
+    if (!document.querySelector('meta[name=theme-color]')) { var tc = document.createElement('meta'); tc.name = 'theme-color'; tc.content = '#0b2f2a'; document.head.appendChild(tc); }
+    if ('serviceWorker' in navigator && !location.pathname.startsWith('/calc/')) navigator.serviceWorker.register('/site-sw.js', {scope: '/'}).catch(function () {});
+  }
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

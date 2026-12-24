@@ -84,3 +84,16 @@ details.rc-f:last-of-type{border-bottom:1px solid #dde6e2;margin-bottom:1.4rem}
 .rc-d .fair ol,.rc-d .fair ul{padding-left:1.3rem;margin:.3rem 0 .7rem}.rc-d .fair li{margin:.35rem 0;overflow-wrap:anywhere}
 .rc-d .paper{border:1px solid #c9d8d2;border-radius:.6rem;padding:.9rem 1rem;max-height:22rem;overflow:auto;font-size:.97rem}.rc-d .paper h3{margin:1rem 0 .3rem;font-size:1.02rem}.rc-d .paper h3:first-child{margin-top:0}.rc-d .paper p{margin:0 0 .5rem}
 .rc-d .two2{display:flex;gap:.7rem;align-items:flex-end;margin-bottom:.6rem}.rc-d .two2 select{flex:1;min-width:0}.rc-d .ord{flex:none;width:5rem;font-size:.92rem;font-weight:600}.rc-d .ord[hidden]{display:none}
+/* phones: use the full width, smaller headings, buttons that fill the row */
+@media (max-width:700px){
+  main.content{grid-column:screen-start / screen-end !important;padding-inline:1rem !important;max-width:none !important}
+  main h1{font-size:1.6rem}
+  .rc-lead{font-size:1.05rem}
+  .rc h2,.rc-d h2{font-size:1.25rem}
+  main.content>section>h2,main.content section.level2>h2{font-size:1.3rem;margin-top:2rem}
+  .rc .groups{grid-template-columns:1fr}
+  .rc .row>button{flex:1 1 auto}
+  .rc .seg{display:flex;width:100%}
+  .deck{height:min(30rem,68vh)}
+  .rc .two{max-width:none}
+}
