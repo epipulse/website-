@@ -19,7 +19,7 @@
   /* r: 'added' (something new was put on the website) or 'none'. A yearly one with nothing yet is looked at again in 3 weeks. */
   function finish(x, r, uid, now, name) {
     const t = new Date(now || Date.now()), today = iso(new Date(t.getTime() + 330 * 60e3));
-    return {next: r === 'none' && long(x) ? plus(today, 21) : following(x, today), last: today, log: (x.log || []).concat({by: uid, bn: name || '', at: t.toISOString(), r, late: !!(x.next && x.next < plus(today, -7))}).slice(-KEEP)};
+    return {next: r === 'none' && x.kind === 'data' ? plus(today, 3) : r === 'none' && long(x) ? plus(today, 21) : following(x, today), last: today, log: (x.log || []).concat({by: uid, bn: name || '', at: t.toISOString(), r, late: !!(x.next && x.next < plus(today, -7))}).slice(-KEEP)};
   }
   const merge = (base, mine) => { const o = Object.fromEntries((Array.isArray(base) ? base : []).map(x => [x.id, x])); Object.entries(mine || {}).forEach(([id, x]) => { if (x && typeof x === 'object') o[id] = Object.assign({}, o[id], x, {id}); }); return Object.values(o).filter(x => x.name && !x.gone).sort((a, b) => String(a.next || '').localeCompare(String(b.next || '')) || a.name.localeCompare(b.name)); };
   /* When the AI could read the page after it became due, no person has to open it: what it found comes as cards.
@@ -51,6 +51,7 @@
       else if (!event && n === 0 && s >= 14) { p = 80; why = `its call is expected this month (${month(0)})`; }
       else if (!event && n === 1 && s >= 25) { p = 70; why = `its call is expected in ${month(1)}`; }
       else if (event && n <= 6 && s >= 45) { p = 65 - n; why = n ? `the event is expected in ${month(n)}` : `the event is expected this month (${month(0)})`; }
+      if (x.kind === 'data') { p = due(x, today, res(x)) ? 130 : 0; why = 'a new month\'s number should be out'; }
       if (!p && !snoozed && due(x, today, res(x))) { p = 40 + Math.min(20, s / 50); why = s === 999 ? 'nobody has looked yet' : `last looked ${s} days ago`; }
       return {x, p, why};
     }).filter(r => r.p > 0).sort((a, b) => b.p - a.p || a.x.name.localeCompare(b.x.name));
@@ -59,5 +60,7 @@
   }
   // finished looks as {id: {by, at}}, so that they count for active days like a reviewed card
   const asWork = list => Object.fromEntries(list.flatMap(x => (x.log || []).map((l, i) => [`look-${x.id}-${i}`, {by: l.by, at: l.at, look: l.r, late: l.late}])));
-  window.Lookups = {EVERY, NAMES, following, finish, merge, due, nextLook, expected, ahead, suggest, asWork, long};
+  // The number for a month comes out at the end of the next month, so the look is on the 1st after that ('2026-11' -> '2027-01-01')
+  const afterMonth = id => addMonths(id + '-01', 2);
+  window.Lookups = {afterMonth, EVERY, NAMES, following, finish, merge, due, nextLook, expected, ahead, suggest, asWork, long};
 })();

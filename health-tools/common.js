@@ -100,15 +100,15 @@ window.HealthTools = (function () {
     return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
   }).join(',')).join('\r\n') + '\r\n';
 
+  function saveCsv(fileName, text) {
+    const url = URL.createObjectURL(new Blob(['\uFEFF' + text], { type: 'text/csv;charset=utf-8' })), a = h('a', { href: url, download: fileName });
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 5000);
+  }
   function saveButtons(fileName, make) {
     const note = h('span', { class: 'ht-note', role: 'status' });
     return h('div', { class: 'ht-actions' },
-      h('button', { type: 'button', class: 'ht-main', onclick: () => {
-        const url = URL.createObjectURL(new Blob(['\uFEFF' + make()], { type: 'text/csv;charset=utf-8' }));
-        const a = h('a', { href: url, download: fileName });
-        document.body.appendChild(a); a.click(); a.remove();
-        setTimeout(() => URL.revokeObjectURL(url), 5000);
-      } }, 'Download results (CSV)'),
+      h('button', { type: 'button', class: 'ht-main', onclick: () => saveCsv(fileName, make()) }, 'Download results (CSV)'),
       h('button', { type: 'button', onclick: () => {
         const p = navigator.clipboard ? navigator.clipboard.writeText(make()) : Promise.reject();
         p.then(() => { note.textContent = 'Copied. Paste it into a spreadsheet or a text file.'; }, () => { note.textContent = 'Your browser did not allow copying.'; });
@@ -116,7 +116,8 @@ window.HealthTools = (function () {
   }
 
   /* File picker with column matching.
-     o: { fields: [{ id, name, words: [...], needed }], sample: () => csv text, sampleName, extra: element, run(get, table) } */
+     o: { fields: [{ id, name, words: [...], needed }], sample: () => csv text, sampleName, extra: element, run(get, table),
+        blank: { name, heads: [[heading, what to write], ...] } } */
   function filePanel(o) {
     const status = h('p', { class: 'ht-note', role: 'status' }), mapBox = h('div'), out = h('div');
     const file = h('input', { type: 'file', accept: '.csv,.txt,text/csv', onchange: () => {
@@ -151,14 +152,16 @@ window.HealthTools = (function () {
     return h('div', {},
       h('p', {}, o.intro),
       h('div', { class: 'ht-grid' }, field('Your CSV file', file, 'The file stays on your device.'),
+        h('div', { class: 'ht-field' }, h('span', { class: 'ht-label' }, 'Starting a new file?'), h('button', { type: 'button', onclick: () => saveCsv(o.blank.name, o.blank.heads.map((x) => x[0]).join(',') + '\r\n') }, 'Download blank CSV'), h('small', {}, 'Only the headings. Fill one row for each person or family.')),
         h('div', { class: 'ht-field' }, h('span', { class: 'ht-label' }, 'No file at hand?'), h('button', { type: 'button', onclick: () => load(o.sample(), o.sampleName) }, 'Try with made-up data'))),
+      h('details', {}, h('summary', {}, 'What to write under each heading'), table(['Heading', 'What to write'], o.blank.heads)),
       status, mapBox, out);
   }
 
   // Up to 20 rows, all columns, scrolls sideways
   function preview(names, rows) {
     return h('details', {}, h('summary', {}, 'See the first ' + Math.min(20, rows.length) + ' rows'),
-      h('div', { class: 'ht-scroll' }, h('table', {}, h('thead', {}, h('tr', {}, names.map((n) => h('th', {}, n)))),
+      h('div', { class: 'ht-scroll' }, h('table', { class: 'ht-first' }, h('thead', {}, h('tr', {}, names.map((n) => h('th', {}, n)))),
         h('tbody', {}, rows.slice(0, 20).map((r) => h('tr', {}, r.map((x) => h('td', {}, x === null || x === undefined ? '' : x))))))));
   }
   function table(head, rows, cls) {

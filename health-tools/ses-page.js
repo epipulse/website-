@@ -8,15 +8,27 @@
 
   // ---- price index, shared by the income scales ----
   const newest = S.cpiList[0];
-  const month = select(S.cpiList.map((c) => [c.id, c.label + ': ' + c.value.toFixed(1)]).concat([['own', 'Enter another value']]), newest.id, cpiChanged);
+  const monthOpts = () => S.cpiList.map((c) => h('option', { value: c.id }, c.label + ': ' + c.value.toFixed(1))).concat(h('option', { value: 'own' }, 'Enter another value'));
+  const month = select([], undefined, cpiChanged), upTo = h('span', {}, newest.label);
+  fill(month, monthOpts()); month.value = newest.id;
   const own = number({ min: 1 }), ownBox = field('CPI-IW value (base 2016 = 100)', own, 'All-India general index for the month of your survey');
   ownBox.hidden = true;
   own.addEventListener('input', cpiChanged);
   function cpiChanged() { ownBox.hidden = month.value !== 'own'; redraw.forEach((f) => f()); }
   const cpi = () => month.value === 'own' ? num(own.value) : S.cpiList.find((c) => c.id === month.value).value;
   const cpiName = () => month.value === 'own' ? 'your value' : S.cpiList.find((c) => c.id === month.value).label;
-  const cpiPanel = h('section', { class: 'ht-panelbox' }, h('h3', {}, 'Month of your survey'), h('div', { class: 'ht-grid' }, field('Price index (CPI-IW)', month, 'All-India figures from the Labour Bureau, read on 24 December 2026'), ownBox),
+  const cpiPanel = h('section', { class: 'ht-panelbox' }, h('h3', {}, 'Month of your survey'), h('div', { class: 'ht-grid' }, field('Price index (CPI-IW)', month, ['All-India figures from the Labour Bureau, up to ', upTo]), ownBox),
     h('p', { class: 'ht-note' }, 'Newer months are on the ', h('a', { href: 'https://labourbureau.gov.in/dashboard/cpi-iw', target: '_blank', rel: 'noopener' }, 'Labour Bureau dashboard'), '. Use only values with base 2016 = 100.'));
+
+  // Months added in the admin app since this page was made. Only those numbers are read; nothing is sent.
+  fetch('firebase-config.json').then((r) => r.json()).then((c) => fetch('https://firestore.googleapis.com/v1/projects/' + c.projectId + '/databases/(default)/documents/public/added?mask.fieldPaths=looks.cpiiw.cpi&key=' + c.apiKey))
+    .then((r) => (r.ok ? r.json() : {})).then((d) => {
+      let m = d.fields; ['looks', 'cpiiw', 'cpi'].forEach((k) => { m = m && m[k] && m[k].mapValue && m[k].mapValue.fields; });
+      if (!m) return;
+      S.addCpi(Object.keys(m).sort().map((k) => k + ',' + (m[k].doubleValue !== undefined ? m[k].doubleValue : m[k].integerValue)).join('\n'));
+      const was = month.value, last = S.cpiList[0];
+      fill(month, monthOpts()); month.value = was === newest.id ? last.id : was; upTo.textContent = last.label; cpiChanged();
+    }).catch(() => { /* offline: the months built into this page are used */ });
 
   const range = (r) => r.to === null ? T.rupees(r.from) + ' and above' : r.from === 0 ? 'Below ' + T.rupees(r.to + 1) : T.rupees(r.from) + ' to ' + T.rupees(r.to);
   const answer = (big, name, lines) => h('section', { class: 'ht-card ht-letter ok' }, h('p', { class: 'ht-big' }, h('strong', {}, big), ' ' + name), lines.map((l) => h('p', {}, l)));
@@ -81,29 +93,45 @@
   function incomeFile() {
     const list = select([['ten', '10 groups (codes 1 to 10, as in sesIndia)'], ['seven', '7 groups (scores 1, 2, 3, 4, 5, 6, 10)']], 'ten');
     return T.filePanel({
-      intro: 'B.G. Prasad and Kuppuswamy classes for every family in your file.', sampleName: 'made-up-families.csv', sample: famSample,
+      intro: 'B.G. Prasad and Kuppuswamy classes for every family in your file. If the survey ran over several months, include the survey month or date. Otherwise the month chosen above is used for everyone.', sampleName: 'made-up-families.csv', sample: famSample,
       fields: [
         { id: 'income', name: 'Total family income per month', words: ['income', 'family_income', 'monthly_income', 'total_income', 'family_income_per_month', 'total_family_income'], hint: 'In rupees' },
         { id: 'members', name: 'Family members', words: ['members', 'family_members', 'family_size', 'household_size', 'hh_size', 'size'], hint: 'Needed for B.G. Prasad' },
         { id: 'per', name: 'Income per person per month', words: ['per_capita_income', 'percapita_income', 'pci', 'income_per_person', 'per_capita'], hint: 'Only if your file already has it' },
+        { id: 'month', name: 'Survey month or date', words: ['month', 'survey_month', 'interview_month', 'income_month', 'month_year', 'date', 'survey_date', 'interview_date', 'date_of_survey', 'date_of_interview', 'visit_date'], hint: 'The month the income is for, such as 2025-01, Jan 2025 or 15/01/2025. Each family then gets the limits of its own month' },
         { id: 'edu', name: 'Education of the head (1 to 7)', words: ['education', 'edu', 'education_score', 'head_education'], hint: '7 professional degree ... 1 illiterate' },
         { id: 'occ', name: 'Occupation of the head (code)', words: ['occupation', 'occ', 'occupation_score', 'head_occupation'] }],
+      blank: { name: 'blank-families.csv', heads: [['family_id', 'Any number or code'], ['survey_month', 'The month the income is for: 2025-01, Jan 2025 or 15/01/2025'], ['family_income', 'Total for the family for one month, in rupees'], ['family_members', 'Everyone in the family'],
+        ['education', 'Head of the family. ' + S.EDUCATION.map((e) => e[0] + ' = ' + e[1]).join(', ')], ['occupation', 'Head of the family. ' + S.OCCUPATION.ten.map((e) => e[0] + ' = ' + e[1]).join(', ')]] },
       extra: h('div', { class: 'ht-grid' }, field('Occupation codes in my file', list)),
-      lacking: (got) => !cpi() ? 'Enter a price index value above.' : got('per') || (got('income') && got('members')) || (got('income') && got('edu') && got('occ')) ? null : 'Match family income and members for B.G. Prasad, or family income, education and occupation for Kuppuswamy.',
+      lacking: (got) => !cpi() && !got('month') ? 'Enter a price index value above.' : got('per') || (got('income') && got('members')) || (got('income') && got('edu') && got('occ')) ? null : 'Match family income and members for B.G. Prasad, or family income, education and occupation for Kuppuswamy.',
       run: (get, t) => {
-        const c = cpi(), P = {}, K = {}; let np = 0, nk = 0;
+        const one = cpi(), oneId = month.value, P = {}, K = {}, used = {}, byMonth = t.rows.some((r) => get(r, 'month') !== '');
+        let np = 0, nk = 0, moved = 0, blank = 0;
         const rows = t.rows.map((row) => {
-          const v = {}, notes = [];
+          const v = {}, notes = [], when = get(row, 'month');
           ['income', 'members', 'per', 'edu', 'occ'].forEach((k) => { const s = get(row, k); v[k] = num(s); if (s !== '' && v[k] === null) notes.push(k + ' is not a number'); });
-          const p = v.per !== null ? S.prasad(c, v.per, 1) : S.prasad(c, v.income, v.members), k = S.kuppuswamy(c, v.income, v.edu, v.occ, list.value);
-          if (p) { np++; P[p.cls] = (P[p.cls] || 0) + 1; } else if (v.income !== null && v.members !== null) notes.push('check income and members');
-          if (k) { nk++; K[k.name] = (K[k.name] || 0) + 1; } else if (v.edu !== null && v.occ !== null) notes.push('check income, education (1 to 7) and occupation codes');
-          return row.concat([c, p ? p.perPerson.toFixed(0) : '', p ? p.cls : '', p ? p.name : '', k ? k.income : '', k ? k.total : '', k ? k.cls : '', k ? k.name : '', notes.join('; ')]);
+          let c = one, id = oneId;
+          if (when !== '') {
+            id = S.monthId(when); const hit = id && S.cpiList.find((x) => x.id === id);
+            c = hit ? hit.value : null;
+            if (!id) notes.push('survey month not understood'); else if (!hit) notes.push('no CPI value for ' + S.monthName(id));
+          } else if (byMonth) { blank++; notes.push('no survey month, so ' + cpiName() + ' was used'); }
+          const inc = (x) => v.per !== null ? S.prasad(x, v.per, 1) : S.prasad(x, v.income, v.members);
+          const p = inc(c), k = S.kuppuswamy(c, v.income, v.edu, v.occ, list.value);
+          if (p) { np++; P[p.cls] = (P[p.cls] || 0) + 1; const q = inc(one); if (q && q.cls !== p.cls) moved++; } else if (c && v.income !== null && v.members !== null) notes.push('check income and members');
+          if (k) { nk++; K[k.name] = (K[k.name] || 0) + 1; } else if (c && v.edu !== null && v.occ !== null) notes.push('check income, education (1 to 7) and occupation codes');
+          if (p || k) used[id] = (used[id] || 0) + 1;
+          return row.concat([c ? (id === 'own' ? 'own value' : id) : '', c || '', p ? p.perPerson.toFixed(0) : '', p ? p.cls : '', p ? p.name : '', k ? k.income : '', k ? k.total : '', k ? k.cls : '', k ? k.name : '', notes.join('; ')]);
         });
-        const names = t.names.concat(['cpi_iw_used', 'income_per_person', 'prasad_class', 'prasad_name', 'kuppuswamy_income_score', 'kuppuswamy_total', 'kuppuswamy_class', 'kuppuswamy_name', 'note']);
+        const names = t.names.concat(['cpi_month_used', 'cpi_iw_used', 'income_per_person', 'prasad_class', 'prasad_name', 'kuppuswamy_income_score', 'kuppuswamy_total', 'kuppuswamy_class', 'kuppuswamy_name', 'note']);
+        const months = Object.keys(used).sort(), nameOf = (id) => (id === 'own' ? 'Your own value' : S.monthName(id));
         const part = (title, keys, M, n) => n ? [h('h4', {}, title + ' (' + n + ' families)'), T.bars(keys.map((q) => ({ label: q[1], value: (M[q[0]] || 0) / n, text: (M[q[0]] || 0) + ' (' + ((M[q[0]] || 0) / n * 100).toFixed(1) + '%)' })), title)] : null;
-        return [h('h3', {}, 'Results'), h('p', { class: 'ht-lead' }, 'Limits for ' + cpiName() + ', CPI-IW ' + c + '.'), T.saveButtons('ses-results.csv', () => T.toCsv(names, rows)), T.preview(names, rows),
+        return [h('h3', {}, 'Results'), h('p', { class: 'ht-lead' }, byMonth ? 'Each family was scored with the limits of its own survey month.' : 'Limits for ' + cpiName() + ', CPI-IW ' + one + ', for every family.'),
+          byMonth && np && one ? h('p', {}, 'Using ' + cpiName() + ' for everyone would have put ' + moved + ' of ' + np + ' families in a different B.G. Prasad class.') : null,
+          blank ? h('p', { class: 'ht-warn' }, blank + (blank === 1 ? ' family has' : ' families have') + ' no survey month. The month chosen above was used for them.') : null, T.saveButtons('ses-results.csv', () => T.toCsv(names, rows)), T.preview(names, rows),
           part('B.G. Prasad', [['I', 'I Upper'], ['II', 'II Upper middle'], ['III', 'III Middle'], ['IV', 'IV Lower middle'], ['V', 'V Lower']], P, np), part('Kuppuswamy', [['Upper', 'I Upper'], ['Upper middle', 'II Upper middle'], ['Lower middle', 'III Lower middle'], ['Upper lower', 'IV Upper lower'], ['Lower', 'V Lower']], K, nk),
+          byMonth && months.length ? h('details', {}, h('summary', {}, 'Survey months in this file'), T.table(['Month', 'CPI-IW', 'Families'], months.map((id) => [nameOf(id), id === 'own' ? one : S.cpiList.find((x) => x.id === id).value.toFixed(1), used[id]]), 'ht-num')) : null,
           np || nk ? null : h('p', { class: 'ht-warn' }, 'No row could be scored. The last column of the download says why.')];
       }
     });
@@ -111,6 +139,7 @@
   function mpiFile() {
     return T.filePanel({
       intro: 'One row for each household, with 1 (or yes) where the household is deprived and 0 (or no) where it is not.', sampleName: 'made-up-households.csv', sample: mpiSample,
+      blank: { name: 'blank-households.csv', heads: [['household', 'Any number or code'], ['members', 'Everyone in the household']].concat(S.MPI.map((i) => [i.id, '1 if true, 0 if not: ' + i.q])) },
       fields: [{ id: 'members', name: 'Household members', needed: true, words: ['members', 'household_size', 'hh_size', 'family_size', 'size'] }].concat(S.MPI.map((i) => ({ id: i.id, name: i.name, needed: true, words: [i.id, i.name.toLowerCase().replace(/[^a-z0-9]+/g, '_')] }))),
       lacking: (got) => got('members') && S.MPI.every((i) => got(i.id)) ? null : 'Match household members and all 12 indicators. NITI Aayog leaves out households with a missing indicator.',
       run: (get, t) => {
@@ -133,8 +162,8 @@
   }
   function famSample() {
     const r = T.seeded(5), rows = [];
-    for (let i = 0; i < 80; i++) { const e = 1 + Math.floor(r() * 7), o = Math.max(1, Math.min(10, Math.round(e * 1.2 + r() * 4 - 1.5))); rows.push(['F' + String(i + 1).padStart(3, '0'), Math.round(4000 * Math.exp(e * 0.33 + r() * 1.3) / 500) * 500, 2 + Math.floor(r() * 6), e, o]); }
-    return T.toCsv(['family_id', 'family_income', 'family_members', 'education', 'occupation'], rows);
+    for (let i = 0; i < 80; i++) { const e = 1 + Math.floor(r() * 7), o = Math.max(1, Math.min(10, Math.round(e * 1.2 + r() * 4 - 1.5))); rows.push(['F' + String(i + 1).padStart(3, '0'), S.cpiList[Math.floor(i / 80 * 24)].id, Math.round(4000 * Math.exp(e * 0.33 + r() * 1.3) / 500) * 500, 2 + Math.floor(r() * 6), e, o]); }
+    return T.toCsv(['family_id', 'survey_month', 'family_income', 'family_members', 'education', 'occupation'], rows);
   }
   function mpiSample() {
     const r = T.seeded(9), rows = [];

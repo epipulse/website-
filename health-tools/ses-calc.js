@@ -7,7 +7,7 @@
   const has = (x) => typeof x === 'number' && isFinite(x);
 
   // All-India CPI-IW, 2016 = 100. Labour Bureau dashboard, read on 24 December 2026.
-  // To add a month: add its value to the end of the year's list (January first; 2020 starts in September).
+  // Newer months are added in the admin app (Look-ups, CPI-IW) and read by the page, so this file needs no change each month.
   const CPI = {
     2020: [null, null, null, null, null, null, null, null, 118.1, 119.5, 119.9, 118.8],
     2021: [118.2, 119.0, 119.6, 120.1, 120.6, 121.7, 122.8, 123.0, 123.3, 124.9, 125.7, 125.4],
@@ -21,6 +21,32 @@
   const cpiList = [];
   Object.keys(CPI).sort().forEach((y) => CPI[y].forEach((v, i) => { if (v) cpiList.push({ id: y + '-' + String(i + 1).padStart(2, '0'), label: MONTHS[i] + ' ' + y, value: v }); }));
   cpiList.reverse();
+
+  // '2025-01' from: 2025-01, 01/2025, Jan 2025, January-25, or a full date (year first, or day first as in India)
+  function monthId(s) {
+    const t = String(s || '').trim().toLowerCase();
+    let m, y, mo;
+    if ((m = /^(\d{4})[-/. ](\d{1,2})([-/. ]\d{1,2})?([t ].*)?$/.exec(t))) { y = +m[1]; mo = +m[2]; }
+    else if ((m = /^(\d{1,2})[-/. ](\d{1,2})[-/. ](\d{4})([t ].*)?$/.exec(t))) { if (+m[1] < 1 || +m[1] > 31) return null; y = +m[3]; mo = +m[2]; }
+    else if ((m = /^(\d{1,2})[-/. ](\d{4})$/.exec(t))) { y = +m[2]; mo = +m[1]; }
+    else if ((m = /^(?:\d{1,2}[-/. ]+)?([a-z]{3,9})\.?[-/., ]*(\d{4}|'?\d{2})$/.exec(t))) { mo = MONTHS.findIndex((n) => n.toLowerCase().slice(0, 3) === m[1].slice(0, 3) && (n.toLowerCase().indexOf(m[1]) === 0 || m[1] === 'sept')) + 1; y = +m[2].replace("'", ''); if (y < 100) y += 2000; }
+    return y >= 1900 && y < 2200 && mo >= 1 && mo <= 12 ? y + '-' + String(mo).padStart(2, '0') : null;
+  }
+  const monthName = (id) => MONTHS[+id.slice(5) - 1] + ' ' + id.slice(0, 4);
+  // Adds lines such as "2026-11, 157.2" to the list. A value more than 10% away from the month before is taken as
+  // a typing mistake. Answer: the lines that were not used.
+  function addCpi(text) {
+    const bad = [];
+    String(text).split(/\r?\n/).map((l) => l.trim()).filter((l) => l && l[0] !== '#').forEach((l) => {
+      const cut = l.lastIndexOf(','), id = monthId(l.slice(0, cut)), v = Number(l.slice(cut + 1));
+      const before = id && cpiList.find((c) => c.id < id);
+      if (cut < 1 || !before || !(v > 0) || Math.abs(v / before.value - 1) > 0.1) { bad.push(l); return; }
+      const old = cpiList.find((c) => c.id === id);
+      if (old) old.value = v; else cpiList.push({ id, label: monthName(id), value: v });
+      cpiList.sort((a, b) => (a.id < b.id ? 1 : -1));
+    });
+    return bad;
+  }
 
   // Joining numbers between the 1960, 1982, 2001 and 2016 series; and the 1976 index on the 1960 series.
   const LINK = 4.93 * 4.63 * 2.88, CPI_1976 = 296;
@@ -148,5 +174,5 @@
     };
   }
 
-  return { cpiList, LINK, prasadLimits, kuppuLimits, prasad, kuppuswamy, EDUCATION, OCCUPATION, SCALES, score, MPI, mpiHousehold, mpiGroup };
+  return { cpiList, monthId, monthName, addCpi, LINK, prasadLimits, kuppuLimits, prasad, kuppuswamy, EDUCATION, OCCUPATION, SCALES, score, MPI, mpiHousehold, mpiGroup };
 });

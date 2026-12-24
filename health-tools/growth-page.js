@@ -185,6 +185,8 @@
     const over5 = select([['1', 'BMI-for-age above +1 SD (WHO)'], ['2', 'BMI-for-age above +2 SD (Bejarano 2019 table)']], '1');
     return T.filePanel({
       intro: 'Score a whole class, village or survey at once. You get WHO and IAP results for every child, the prevalence of each problem, and the double burden groups.',
+      blank: { name: 'blank-children.csv', heads: [['id', 'Any name, number or code'], ['sex', 'm or f'], ['date_of_birth', 'Day first or year first: 31/05/2020 or 2020-05-31'], ['date_measured', 'Written the same way'], ['age_months', 'Only when the date of birth is not known'], ['weight_kg', 'In kilograms, such as 12.4'], ['height_cm', 'In centimetres, such as 91.5'],
+        ['measured', 'l = lying, s = standing. Leave empty if lying under 2 years and standing after'], ['head_circumference_cm', 'Birth to 5 years, optional'], ['waist_cm', '5 to 19 years, optional'], ['sbp', 'Systolic pressure, optional'], ['dbp', 'Diastolic pressure, optional'], ['oedema', 'y if both feet are swollen, otherwise n']] },
       fields: FIELDS, sample, sampleName: 'made-up-children.csv',
       extra: h('div', { class: 'ht-grid' }, field('Age in my file is in', unit, 'Not used when both dates are matched'), field('Double burden letters', letters), field('Overweight from 5 years', over5)),
       lacking: (got) => !got('sex') ? 'Match the sex column.' : !got('age') && !(got('dob') && got('visit')) ? 'Match an age column, or both date columns.' : !['weight', 'height', 'hc', 'wc', 'sbp'].some(got) ? 'Match at least one measurement.' : null,
