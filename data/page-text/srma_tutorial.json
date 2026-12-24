@@ -15,6 +15,11 @@
   {
    "k": "p",
    "lab": "Text",
+   "t": "Not sure that it should be systematic? [Pick the right kind of review](review_types.qmd) first."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
    "t": "One example runs through all of it: do home visits by community health workers help adults control their blood pressure? The studies in it are made up."
   },
   {
@@ -62,7 +67,7 @@
   {
    "k": "l",
    "lab": "List",
-   "t": "- **Follow PRISMA-P,** the checklist for a review protocol.\n- **Register it** in PROSPERO, or in another register such as OSF. PROSPERO doesn't take scoping reviews.\n- **In India:** ICMR says that a review that follows standard guidelines and is registered before it starts doesn't need to go to the ethics committee.\n- **If the plan changes later,** note the date and the reason."
+   "t": "- **Follow PRISMA-P,** the checklist for a review protocol.\n- **Register it** in PROSPERO, or in another register such as OSF. PROSPERO doesn't take [scoping reviews](review_types.qmd).\n- **In India:** ICMR says that a review that follows standard guidelines and is registered before it starts doesn't need to go to the ethics committee.\n- **If the plan changes later,** note the date and the reason."
   },
   {
    "k": "p",

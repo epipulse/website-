@@ -1,0 +1,213 @@
+{
+ "f": "review_types.qmd",
+ "blocks": [
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 1,
+   "t": "Which review do I need?"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Systematic, scoping and narrative reviews do different jobs. The question decides which one fits, not the time you have."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "The three side by side"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Systematic"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Scoping"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Narrative"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "What it gives"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "One answer"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "A map and the gaps"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "An explained overview"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Written plan first"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Yes, registered"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Yes, on a site such as OSF"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Not required, but helps"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Search"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Every study"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Wide, many kinds of source"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Need not be complete, but say where you looked"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Judges each study's quality"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Always"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Usually not"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Say how you weighed them"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Can guide treatment"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Yes"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "No"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "No"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "How to do it"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Use it to see the range of evidence, to clear up what a word means, or to check whether a systematic review is worth doing."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. **Ask a broad question** with three parts: population, concept and context.\n2. **Write the plan first** and post it on a site such as OSF. PROSPERO doesn't accept scoping reviews at present.\n3. **Search widely.** Add reports, theses and guidelines to the journals.\n4. **Two people choose the sources,** each on their own.\n5. **Chart the same facts from each source:** who, where, what was done and how it was studied.\n6. **Show the map** in a table or chart, and name the gaps.\n7. **Report with PRISMA-ScR:** 20 essential items and 2 optional ones."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Stop here:** a scoping review doesn't pool results or tell doctors what to do. It can say what to study next."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**In Viruvi**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. Use **Search**, **Import**, **Duplicates**, **Screen** and **Conflicts** as in the [systematic review training](srma_tutorial.qmd#search).\n2. In **Extract**, make your own form for charting.\n3. **PRISMA** draws the flow diagram. Leave out risk of bias, **Analysis** and **Certainty**."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Standard: [JBI Manual, scoping reviews, 2026](https://jbi-global-wiki.refined.site/space/"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Use it to introduce a broad topic, to teach, or to bring a new idea together. Its weak point is choosing only the papers you like, so show how you chose."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. **Say why, and for whom.** One clear aim, and what you leave out.\n2. **Say where you looked:** the databases, the words and the years.\n3. **Say how you chose papers,** and include the ones that disagree.\n4. **Explain, don't list.** Group papers by idea, not one paragraph for each paper.\n5. **Say how strong the evidence is,** and give the numbers.\n6. **End with care.** State the limits, and don't recommend a treatment."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**In Viruvi**"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "You don't need it for a narrative review. **Search** and **Import** can still keep a record of where you looked."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Standard: [SANRA, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6434870/), a scale to ju"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Use it to answer one focused question with every study you can find, judged for quality."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Systematic review training** Twelve short steps with pictures and practice](srma_tutorial.qmd)"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Standard: [Cochrane Handbook, chapter 1](https://www.cochrane.org/authors/handbooks-and-m"
+  }
+ ]
+}

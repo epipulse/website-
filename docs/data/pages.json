@@ -539,7 +539,7 @@
    "d": "Learn to do a systematic review, find a team, plan with ready templates, and write and publish your study. For students and early career researchers.",
    "hid": false,
    "kind": "page",
-   "n": 27,
+   "n": 30,
    "by": [
     "Programs",
     "Resources"
@@ -559,6 +559,22 @@
    "by": [
     "Programs",
     "Research hub"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "review_types.qmd",
+   "u": "review_types.html",
+   "t": "Which review do I need?",
+   "d": "Pick between a systematic, a scoping and a narrative review with two questions, then follow the steps for each, with standard references.",
+   "hid": false,
+   "kind": "page",
+   "n": 38,
+   "by": [
+    "Research hub",
+    "Systematic review training"
    ],
    "foot": false,
    "keep": "",
@@ -617,11 +633,12 @@
    "d": "Learn to do a systematic review and meta-analysis in twelve short steps, with pictures, practice and Viruvi, Epinava's review app. Based on the Cochrane Handbook and PRISMA 2020.",
    "hid": false,
    "kind": "page",
-   "n": 56,
+   "n": 57,
    "by": [
     "R and maps",
     "Research basics",
     "Research hub",
+    "Which review do I need?",
     "SRMA consortium for early career researchers",
     "Viruvi"
    ],
@@ -818,6 +835,10 @@
     },
     {
      "line": 1
+    },
+    {
+     "f": "review_types.qmd",
+     "text": "Which review do I need?"
     },
     {
      "f": "srma_tutorial.qmd",
