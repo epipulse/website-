@@ -485,6 +485,7 @@
    "kind": "page",
    "n": 12,
    "by": [
+    "Research basics",
     "Research hub"
    ],
    "foot": false,
@@ -522,6 +523,19 @@
    "edit": true
   },
   {
+   "f": "research_basics.qmd",
+   "u": "research_basics.html",
+   "t": "Research basics",
+   "d": "The basics of health research in ten one-minute stops to tap and try: question, design, sample, bias, ethics in India, risk, chance, tests, reporting and authorship, each with its standard reference.",
+   "hid": false,
+   "kind": "page",
+   "n": 50,
+   "by": [],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
    "f": "research_consortium.qmd",
    "u": "research_consortium.html",
    "t": "Research consortium",
@@ -530,6 +544,7 @@
    "kind": "page",
    "n": 58,
    "by": [
+    "Research basics",
     "Research hub",
     "SRMA consortium for early career researchers"
    ],
@@ -624,6 +639,7 @@
    "n": 56,
    "by": [
     "Data analysis with R",
+    "Research basics",
     "Research hub",
     "SRMA consortium for early career researchers",
     "Systematic reviews",

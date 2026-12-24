@@ -2395,5 +2395,89 @@
     "title": "Growth calculator",
     "section": "How to use it",
     "text": "How to use it\n\n\n\n\n\n\nNoteOne child\n\n\n\n\n\n\nStay on One child.\nChoose the sex, then enter the date of birth and the date measured. If you only know the age, change Age from.\nEnter the weight and the height. Head circumference, waist, blood pressure and swelling of both feet are under More measurements.\nTap Calculate.\nRead each card. It shows the WHO z-score, the IAP percentile from 5 to 18 years, and what they mean in words. The chart below shows where the child stands.\n\n\n\n\n\n\n\n\n\n\nNoteA class, village or survey\n\n\n\n\n\n\nOpen Group (CSV file). To see how it works first, tap Try with made-up data.\nTap Download blank CSV and fill one row for each child. If your data is in Excel, use Save as and pick CSV.\nChoose your file, check that each column is matched, and tap Calculate.\nTap Download results (CSV). The last column says what was missing in any row that could not be scored."
+  },
+  {
+    "objectID": "research_basics.html",
+    "href": "research_basics.html",
+    "title": "Research basics",
+    "section": "",
+    "text": "Ten one-minute stops, from a question to a paper. Tap and try."
+  },
+  {
+    "objectID": "research_basics.html#question",
+    "href": "research_basics.html#question",
+    "title": "Research basics",
+    "section": "Ask one clear question",
+    "text": "Ask one clear question\nA good question names who, what, compared with what, and which result. Tap the words that answer each one.\n\n\nPopulation: who you study\nIntervention or exposure: what happens to them\nComparison: what you compare it with\nOutcome: what you measure\nTime: when you measure it\n\nFINER is the check before you start: Feasible, Interesting, Novel, Ethical, Relevant.\n\n\nSource: Farrugia 2010, Can J Surg 53:278, FINER and PICOT boxes"
+  },
+  {
+    "objectID": "research_basics.html#design",
+    "href": "research_basics.html#design",
+    "title": "Research basics",
+    "section": "Choose the design",
+    "text": "Choose the design\nThe question picks the design. Answer one or two taps and see it.\n\n\nCross-sectional: measure exposure and disease at the same time. Gives prevalence.\nCase-control: start with people with and without the disease, look back. Gives an odds ratio.\nCohort: start with exposed and unexposed people, count who falls ill. Gives a risk ratio.\nRandomised trial: chance decides who gets the treatment.\n\n\n\nSources: CDC Principles of Epidemiology, Lesson 1 Section 7 and STROBE explanation 2007, Box 1"
+  },
+  {
+    "objectID": "research_basics.html#sample",
+    "href": "research_basics.html#sample",
+    "title": "Research basics",
+    "section": "Pick a fair sample",
+    "text": "Pick a fair sample\nThis village has 96 houses and you can visit 24. Try each way of choosing them.\n\n\nSimple random: every house has the same chance.\nSystematic: a random start, then every 4th house.\nStratified: draw separately from each kind of hamlet, so each is represented.\nCluster: pick whole hamlets. Less travel, but you need more people.\n\nFor a prevalence survey, n = 1.96² × p × (1 − p) ÷ d², times the design effect, divided by the share who will take part.\n\n\nSources: UN Designing Household Survey Samples 2005, pages 30, 42, 44 and 51, and Charan and Biswas 2013 for the formula"
+  },
+  {
+    "objectID": "research_basics.html#bias",
+    "href": "research_basics.html#bias",
+    "title": "Research basics",
+    "section": "Spot bias and confounding",
+    "text": "Spot bias and confounding\nDoes reading a newspaper raise blood pressure? Look at everyone, then split them by age.\n\n\nConfounding: a third factor, linked to the exposure, that also affects the disease. Restrict, match, split into groups or adjust for it.\nBias: an error in who you studied or how you measured. A bigger sample does not remove it, and it usually can’t be repaired later.\n\n\n\nSource: STROBE explanation 2007, Box 3 (bias) and Box 5 (confounding)"
+  },
+  {
+    "objectID": "research_basics.html#ethics",
+    "href": "research_basics.html#ethics",
+    "title": "Research basics",
+    "section": "Get ethics approval and register",
+    "text": "Get ethics approval and register\nDoes the ethics committee need to see it? Should it be registered? Tap the study closest to yours.\n\n\nSend every proposal to the ethics committee. It decides whether the review is exempt, expedited or full.\nConsent is written and voluntary, taken before any study procedure. For a child, a parent consents and the child assents.\nRegister trials with CTRI before the first participant joins. It is free, and other studies can register too.\n\n\n\nSources: ICMR National Ethical Guidelines 2017, Table 4.2 and sections 3.7 and 5, ICMR addendum on systematic reviews 2024, page 1, and CTRI questions and answers"
+  },
+  {
+    "objectID": "research_basics.html#risk",
+    "href": "research_basics.html#risk",
+    "title": "Research basics",
+    "section": "Compare two risks",
+    "text": "Compare two risks\nPut in how many fell ill in each group. The picture shows each risk as people out of 100.\n\n\nRisk ratio = risk in the exposed ÷ risk in the unexposed. 1 means no difference.\nOdds ratio = (a × d) ÷ (b × c). Use it for a case-control study. It is close to the risk ratio when the disease is uncommon.\n\n\n\nSources: CDC Principles of Epidemiology, Lesson 3 Section 5 for the ratios and both examples, and Morris and Gardner 1988, pages 1313 and 1314, for the intervals"
+  },
+  {
+    "objectID": "research_basics.html#chance",
+    "href": "research_basics.html#chance",
+    "title": "Research basics",
+    "section": "See what chance does",
+    "text": "See what chance does\nIn this made-up town, 30% of adults have high blood pressure. Survey it again and again, and watch the 95% intervals.\n\n\nIf you repeated a study many times, about 95 in 100 of its 95% confidence intervals would contain the true value.\nBigger studies give narrower intervals.\nA P value does not tell you how likely it is that the finding is due to chance, or how large or important it is.\n\n\n\nSources: Cochrane Handbook, section 15.3 and American Statistical Association statement on P values 2016, page 2"
+  },
+  {
+    "objectID": "research_basics.html#tests",
+    "href": "research_basics.html#tests",
+    "title": "Research basics",
+    "section": "Read a test result",
+    "text": "Read a test result\nA test is positive. How likely is the disease? Move the sliders. Each square is one of 1,000 people.\n\n\nSensitivity: the share of ill people the test finds.\nSpecificity: the share of well people the test clears.\nPositive predictive value: the share of positive people who are ill. When a disease is rare, most positives can be false, even with a good test.\n\n\n\nSource: Altman and Bland 1994, BMJ 309:102, predictive values"
+  },
+  {
+    "objectID": "research_basics.html#report",
+    "href": "research_basics.html#report",
+    "title": "Research basics",
+    "section": "Report it fully",
+    "text": "Report it fully\nEach design has a checklist of what readers need. Open yours before you write, not after.\n\n\nRandomised trial: CONSORT\nCohort, case-control, cross-sectional: STROBE\nSystematic review: PRISMA\nDiagnostic test: STARD\nQualitative: SRQR\nCase report: CARE\n\n\n\nSource: EQUATOR Network"
+  },
+  {
+    "objectID": "research_basics.html#authors",
+    "href": "research_basics.html#authors",
+    "title": "Research basics",
+    "section": "Decide who is an author",
+    "text": "Decide who is an author\nAn author meets all four rules. Tap a person, or tick the boxes for yourself.\n\n\nA substantial part in the idea, design or data\nDrafted the paper or reviewed it critically\nApproved the final version\nAnswers for all of the work\n\nSomeone who meets some but not all is thanked in the acknowledgements. An AI tool can’t be an author, and its use must be stated.\n\n\nSource: ICMJE Recommendations, section II.A"
+  },
+  {
+    "objectID": "research_basics.html#further",
+    "href": "research_basics.html#further",
+    "title": "Research basics",
+    "section": "Go further",
+    "text": "Go further\n\nSystematic review training Step by step, with practice data\nData analysis with R Tools and where to start\nResearch consortium Join or start a study\n\n\n\n\n\n\n\nNoteAll references\n\n\n\n\n\n\nFarrugia P, Petrisor BA, Farrokhyar F, Bhandari M. Research questions, hypotheses and objectives. Can J Surg 2010;53(4):278-281. https://pmc.ncbi.nlm.nih.gov/articles/PMC2912019/\nCenters for Disease Control and Prevention. Principles of Epidemiology in Public Health Practice, 3rd ed. Lesson 1 Section 7 and Lesson 3 Section 5. Archived copy. https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section7.html\nVandenbroucke JP, von Elm E, Altman DG, et al. Strengthening the Reporting of Observational Studies in Epidemiology (STROBE): explanation and elaboration. PLoS Med 2007;4(10):e297. https://doi.org/10.1371/journal.pmed.0040297\nUnited Nations Statistics Division. Designing Household Survey Samples: Practical Guidelines. Series F No. 98. New York: United Nations; 2005. https://unstats.un.org/unsd/demographic/sources/surveys/Handbook23June05.pdf\nCharan J, Biswas T. How to calculate sample size for different study designs in medical research? Indian J Psychol Med 2013;35(2):121-126. https://doi.org/10.4103/0253-7176.116232\nIndian Council of Medical Research. National Ethical Guidelines for Biomedical and Health Research Involving Human Participants. New Delhi: ICMR; 2017. https://ethics.ncdirindia.org/asset/pdf/ICMR_National_Ethical_Guidelines.pdf\nIndian Council of Medical Research. Ethical requirements for systematic review and meta-analysis proposals: an addendum. 2024. https://ethics.ncdirindia.org/asset/pdf/Ethical_Requirements_for_Systematic_Review_Metaanalysis_proposals_An_addendum.pdf\nClinical Trials Registry - India. Frequently asked questions. https://ctri.nic.in/Clinicaltrials/faq.php\nMorris JA, Gardner MJ. Calculating confidence intervals for relative risks (odds ratios) and standardised ratios and rates. BMJ 1988;296:1313-1316. https://doi.org/10.1136/bmj.296.6632.1313\nBland JM, Altman DG. The odds ratio. BMJ 2000;320:1468. https://doi.org/10.1136/bmj.320.7247.1468\nCochrane Handbook for Systematic Reviews of Interventions. Chapter 15, section 15.3. https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15\nAmerican Statistical Association. Statement on statistical significance and P-values. 7 March 2016. https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf\nAltman DG, Bland JM. Diagnostic tests 2: predictive values. BMJ 1994;309:102. https://doi.org/10.1136/bmj.309.6947.102\nEQUATOR Network. Reporting guidelines by study type. https://equator-network.org/\nInternational Committee of Medical Journal Editors. Recommendations, section II.A: Defining the role of authors and contributors. https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html\n\nEach was read on 24 December 2026. The drawings are Epinava’s own. Numbers marked as made up are for practice only."
   }
 ]

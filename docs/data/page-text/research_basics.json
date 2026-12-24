@@ -1,0 +1,351 @@
+{
+ "f": "research_basics.qmd",
+ "blocks": [
+  {
+   "k": "-",
+   "lab": "Ready-made part"
+  },
+  {
+   "k": "-",
+   "lab": "Ready-made part",
+   "say": "Research basics"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Ten one-minute stops, from a question to a paper. Tap and try."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Ask one clear question"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "A good question names who, what, compared with what, and which result. Tap the words that answer each one."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **P**opulation: who you study\n- **I**ntervention or exposure: what happens to them\n- **C**omparison: what you compare it with\n- **O**utcome: what you measure\n- **T**ime: when you measure it"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "FINER is the check before you start: Feasible, Interesting, Novel, Ethical, Relevant."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Source: [Farrugia 2010, Can J Surg 53:278](https://pmc.ncbi.nlm.nih.gov/articles/PMC2912019/), FINER and PICOT boxes"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Choose the design"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "The question picks the design. Answer one or two taps and see it."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Cross-sectional:** measure exposure and disease at the same time. Gives prevalence.\n- **Case-control:** start with people with and without the disease, look back. Gives an odds ratio.\n- **Cohort:** start with exposed and unexposed people, count who falls ill. Gives a risk ratio.\n- **Randomised trial:** chance decides who gets the treatment."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Sources: [CDC Principles of Epidemiology, Lesson 1 Section 7](https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section7.html) and [STROBE explanation 2007, Box 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC2020496/)"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Pick a fair sample"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "This village has 96 houses and you can visit 24. Try each way of choosing them."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Simple random:** every house has the same chance.\n- **Systematic:** a random start, then every 4th house.\n- **Stratified:** draw separately from each kind of hamlet, so each is represented.\n- **Cluster:** pick whole hamlets. Less travel, but you need more people."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "For a prevalence survey, n = 1.96² × p × (1 − p) ÷ d², times the design effect, divided by the share who will take part."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Sources: [UN Designing Household Survey Samples 2005](https://unstats.un.org/unsd/demographic/sources/surveys/Handbook23June05.pdf), pages 30, 42, 44 and 51, and [Charan and Biswas 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3775042/) for the formula"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Spot bias and confounding"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Does reading a newspaper raise blood pressure? Look at everyone, then split them by age."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Confounding:** a third factor, linked to the exposure, that also affects the disease. Restrict, match, split into groups or adjust for it.\n- **Bias:** an error in who you studied or how you measured. A bigger sample does not remove it, and it usually can't be repaired later."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Source: [STROBE explanation 2007, Box 3 (bias) and Box 5 (confounding)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2020496/)"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Get ethics approval and register"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Does the ethics committee need to see it? Should it be registered? Tap the study closest to yours."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Send every proposal to the ethics committee. It decides whether the review is exempt, expedited or full.\n- Consent is written and voluntary, taken before any study procedure. For a child, a parent consents and the child assents.\n- Register trials with CTRI before the first participant joins. It is free, and other studies can register too."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Sources: [ICMR National Ethical Guidelines 2017](https://ethics.ncdirindia.org/asset/pdf/ICMR_National_Ethical_Guidelines.pdf), Table 4.2 and sections 3.7 and 5, [ICMR addendum on systematic reviews 2024](https://ethics.ncdirindia.org/asset/pdf/Ethical_Requirements_for_Systematic_Review_Metaanalysis_proposals_An_addendum.pdf), page 1, and [CTRI questions and answers](https://ctri.nic.in/Clinicaltrials/faq.php)"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Compare two risks"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Put in how many fell ill in each group. The picture shows each risk as people out of 100."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Risk ratio** = risk in the exposed ÷ risk in the unexposed. 1 means no difference.\n- **Odds ratio** = (a × d) ÷ (b × c). Use it for a case-control study. It is close to the risk ratio when the disease is uncommon."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Sources: [CDC Principles of Epidemiology, Lesson 3 Section 5](https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section5.html) for the ratios and both examples, and [Morris and Gardner 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC2545775/), pages 1313 and 1314, for the intervals"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "See what chance does"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "In this made-up town, 30% of adults have high blood pressure. Survey it again and again, and watch the 95% intervals."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- If you repeated a study many times, about 95 in 100 of its 95% confidence intervals would contain the true value.\n- Bigger studies give narrower intervals.\n- A P value does not tell you how likely it is that the finding is due to chance, or how large or important it is."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Sources: [Cochrane Handbook, section 15.3](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15) and [American Statistical Association statement on P values 2016](https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf), page 2"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Read a test result"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "A test is positive. How likely is the disease? Move the sliders. Each square is one of 1,000 people."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Sensitivity:** the share of ill people the test finds.\n- **Specificity:** the share of well people the test clears.\n- **Positive predictive value:** the share of positive people who are ill. When a disease is rare, most positives can be false, even with a good test."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Source: [Altman and Bland 1994, BMJ 309:102](https://pmc.ncbi.nlm.nih.gov/articles/PMC2540558/), predictive values"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Report it fully"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Each design has a checklist of what readers need. Open yours before you write, not after."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Randomised trial: [CONSORT](https://equator-network.org/reporting-guidelines/consort/)\n- Cohort, case-control, cross-sectional: [STROBE](https://equator-network.org/reporting-guidelines/strobe)\n- Systematic review: [PRISMA](https://equator-network.org/reporting-guidelines/prisma)\n- Diagnostic test: [STARD](https://equator-network.org/reporting-guidelines/stard/)\n- Qualitative: [SRQR](https://equator-network.org/reporting-guidelines/srqr/)\n- Case report: [CARE](https://equator-network.org/reporting-guidelines/care/)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Source: [EQUATOR Network](https://equator-network.org/)"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Decide who is an author"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "An author meets all four rules. Tap a person, or tick the boxes for yourself."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. A substantial part in the idea, design or data\n2. Drafted the paper or reviewed it critically\n3. Approved the final version\n4. Answers for all of the work"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Someone who meets some but not all is thanked in the acknowledgements. An AI tool can't be an author, and its use must be stated."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Source: [ICMJE Recommendations, section II.A](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html)"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Go further"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Systematic review training** Step by step, with practice data](srma_tutorial.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Data analysis with R** Tools and where to start](public_health_data_analysis.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Research consortium** Join or start a study](research_consortium.qmd)"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "All references"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "1. Farrugia P, Petrisor BA, Farrokhyar F, Bhandari M. Research questions, hypotheses and o"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "2. Centers for Disease Control and Prevention. Principles of Epidemiology in Public Health"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "3. Vandenbroucke JP, von Elm E, Altman DG, et al. Strengthening the Reporting of Observati"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "4. United Nations Statistics Division. Designing Household Survey Samples: Practical Guide"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "5. Charan J, Biswas T. How to calculate sample size for different study designs in medical"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "6. Indian Council of Medical Research. National Ethical Guidelines for Biomedical and Heal"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "7. Indian Council of Medical Research. Ethical requirements for systematic review and meta"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "8. Clinical Trials Registry - India. Frequently asked questions."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "9. Morris JA, Gardner MJ. Calculating confidence intervals for relative risks (odds ratios"
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "10. Bland JM, Altman DG. The odds ratio. BMJ 2000;320:1468."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "11. Cochrane Handbook for Systematic Reviews of Interventions. Chapter 15, section 15.3."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "12. American Statistical Association. Statement on statistical significance and P-values. "
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "13. Altman DG, Bland JM. Diagnostic tests 2: predictive values. BMJ 1994;309:102."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "14. EQUATOR Network. Reporting guidelines by study type."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "15. International Committee of Medical Journal Editors. Recommendations, section II.A: Def"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Each was read on 24 December 2026. The drawings are Epinava's own. Numbers marked as made up are for practice only."
+  }
+ ]
+}
