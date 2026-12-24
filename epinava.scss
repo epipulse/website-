@@ -43,4 +43,13 @@ main.content { line-height: 1.7; }
 .rs-card h3 a { text-decoration: none; }
 .rs-card ul { padding-left: 1.1rem; margin-bottom: .6rem; }
 main.content p > .btn { margin: .3rem .5rem .3rem 0; }
-@media (min-width: 1200px) and (max-width: 1340px) { .navbar .nav-link { font-size: .88rem; } .navbar .navbar-nav > .nav-item { padding: 0; } }
+/* Eight menu items: keep each on one line and leave room for the logo */
+@media (min-width: 1200px) {
+  .navbar .nav-link { white-space: nowrap; }
+  .navbar .navbar-brand-container { flex-shrink: 0; }
+  .navbar .navbar-nav > .nav-item { padding: 0; }
+}
+@media (min-width: 1200px) and (max-width: 1439px) { .navbar .nav-link { font-size: .88rem; } .navbar .navbar-nav .nav-link { padding-inline: .45rem !important; } }
+@media (min-width: 1200px) and (max-width: 1279px) { .navbar .nav-link { font-size: .84rem; } .navbar .navbar-nav .nav-link { padding-inline: .3rem !important; } }
+/* Long lines of code scroll inside their own box, so the page itself fits a phone */
+@media (max-width: 1260px) { main.content { max-width: 100%; } }
