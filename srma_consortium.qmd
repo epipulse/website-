@@ -33,6 +33,7 @@ toc: false
 ```{=html}
 <div id="rc" class="rc" data-con="srma"></div>
 <noscript><p>Please turn on JavaScript to see the projects.</p></noscript>
+<script src="consortium-api.js"></script>
 <script src="consortium.js"></script>
 ```
 

@@ -20,6 +20,8 @@ include-in-header:
 <script src="review-stats.js?v=241224"></script>
 <script src="visits.js?v=241224"></script>
 <script src="admin-pages.js?v=241224"></script>
+<script src="consortium-api.js"></script>
+<script src="admin-mentors.js"></script>
 <div id="adm" class="adm">
   <header class="adm-head">
     <h1>Epinava admin</h1>
@@ -58,6 +60,7 @@ include-in-header:
       <button type="button" data-in="site" data-deck="changes" hidden>Changes <b id="c-changes"></b></button>
       <button type="button" data-in="site" data-deck="stats" data-part="site" hidden>Visits</button>
       <button type="button" data-in="people" data-deck="team" data-part="assign" hidden>Who reviews what <b id="c-team"></b></button>
+      <button type="button" data-in="people" data-deck="mentors" hidden>Teams <b id="c-mentors"></b></button>
       <button type="button" data-in="people" data-deck="team" data-part="invite" hidden>Invite</button>
       <button type="button" data-in="people" data-deck="team" data-part="awards" hidden>Awards</button>
       <button type="button" data-in="people" data-deck="stats" data-part="work" hidden>Work done</button>
@@ -264,6 +267,8 @@ include-in-header:
 
     <section id="site" hidden></section>
 
+    <section id="mentors" hidden></section>
+
     <section id="status" hidden>
       <div id="src" hidden>
         <div data-part="src">
@@ -469,6 +474,9 @@ body.rv-full{overflow:hidden}body.rv-full #quarto-header{visibility:hidden}
 .adm-who{display:flex;align-items:center;gap:.5rem;border:0;background:none;color:#475569;padding:.2rem;min-height:44px;min-width:44px;justify-content:center}.adm-who i{font-style:normal;font-size:1.5rem;color:#0e6b61}
 #rv-find,.how{max-width:520px;margin:.5rem auto}#rv-find summary,.how summary{cursor:pointer;color:#0e6b61;font-weight:600;font-size:.92rem;padding:.45rem 0;min-height:40px}.how .adm-hint{text-align:left}
 .kw.left{margin-left:0}.adm section h2{margin-top:.6rem;border:0}.empty .adm-btn{margin-top:.6rem}
+#mentors{max-width:46rem;overflow-wrap:anywhere}#mentors .mt-in{padding:.2rem 1rem 1rem}#mentors dl{margin:.2rem 0 .6rem}#mentors dt{font-size:.82rem;font-weight:600;color:#5f6f69;margin-top:.45rem}#mentors dd{margin:0}#mentors fieldset{border:0;padding:0;margin:.6rem 0}#mentors legend{font-size:.92rem;font-weight:600;float:none;margin:0}#mentors fieldset label{display:flex;gap:.4rem;align-items:center;min-height:40px}#mentors fieldset input{width:1.2rem;height:1.2rem;accent-color:#0e6b61}
+#mentors .mt-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:.5rem}#mentors .adm-btn{min-height:44px;width:auto;margin:0}#mentors .mt-p{display:block}#mentors .mt-p small{display:block;color:#5f6f69}#mentors select,#mentors input:not([type=checkbox]){min-height:44px;font-size:1rem;padding:.4rem .7rem;border:1px solid #b7c4bf;border-radius:8px;max-width:100%}#mentors .mt-in>label,#mentors .mt-in div>label{display:grid;gap:.2rem;max-width:22rem;margin:.6rem 0;font-weight:600}
+#mentors .mt-err,#mentors .mt-ok{display:block;font-size:.9rem;font-weight:600;margin-top:.3rem}#mentors .mt-err{color:#9f1d1d}#mentors .mt-ok,#mentors .mt-said{color:#0e6b61}#mentors .mt-said{font-weight:600}#mentors .mt-err:empty,#mentors .mt-ok:empty,#mentors .mt-said:empty{display:none}#mentors .mt-no{color:#5f6f69}
 details.tm{display:block;padding:0}details.tm summary{cursor:pointer;padding:.75rem 1rem;min-height:48px}details.tm summary small{display:block;color:#5f6f69;margin-left:1.1rem}
 .tm-in{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;padding:.2rem 1rem .9rem}
 .st{display:inline-block;font-size:.75rem;font-weight:700;border-radius:6px;padding:.05rem .45rem;margin-left:.3rem;background:#e8eefc;color:#1e3a8a;white-space:nowrap}.st.pending,.st.wait{background:#fef3c7;color:#854d0e}.st.volunteer,.st.ok{background:#dcfce7;color:#166534}.st.removed,.st.hid{background:#e7e5e4;color:#44403c}.st.bad{background:#fde2e2;color:#9f1239}
@@ -628,7 +636,7 @@ onAuthStateChanged(auth, async user => {
   if (!owner && !allowed.length) msg('You are a volunteer, but no review decks are assigned to you yet. The admin will assign them soon. Pages to look up, if you have any, are under Review, Look-ups.');
   else msg('');
   $('adm-main').hidden = false;
-  deck = (allowed.concat('history', 'me', 'status', 'looks', 'add', owner ? ['stats', 'team', 'pages', 'menu', 'changes'] : [])).includes(wantDeck) ? wantDeck : (allowed[0] || 'me');
+  deck = (allowed.concat('history', 'me', 'status', 'looks', 'add', owner ? ['stats', 'team', 'pages', 'menu', 'changes', 'mentors'] : [])).includes(wantDeck) ? wantDeck : (allowed[0] || 'me');
   showTabs();
   if (allowed.includes('reports')) unsubR = onSnapshot(query(collection(db, 'reports'), where('status', '==', 'new')), snap => {
     reports = snap.docs.map(d => { const r = d.data(); return {kind: 'report', id: d.id, title: r.reason, item: r.item, page: r.page, details: r.details, email: r.email, date: r.at && r.at.toDate ? r.at.toDate() : ''}; })
@@ -641,6 +649,7 @@ onAuthStateChanged(auth, async user => {
     check: got => onSnapshot(doc(db, 'site', 'check'), s => got(s.data() || {}), () => got(null)),       // written by the robot after it has looked at the database rules
     save: (id, c) => setDoc(siteRef, {changes: {[id]: c}}, {merge: true}),
     drop: ids => updateDoc(siteRef, Object.fromEntries(ids.map(id => ['changes.' + id, deleteField()])))});
+  if (owner) AdminMentors.start({counts});
   if (owner) { loadTeam(); setDoc(ref, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); setDoc(addedRef, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); }   // creates the shared documents on first use
   onSnapshot(addedRef, snap => { extra = snap.data() || {}; added = extra.items || {}; pairs = extra.pairs || {}; addedReady = true; buildOpps(); showTabs(); fillAddKinds(); if (owner) { prune(); if (!autoAI.done) { autoAI.done = true; autoAI(); } } if (deck === 'add') drawAddList(); else if (deck === 'looks') { if (!$('looks').contains(document.activeElement) || !/INPUT|SELECT/.test(document.activeElement.tagName)) draw(); } else if (!document.querySelector('.card')) draw(); else counts(); }, () => {});
   fillAddKinds();
@@ -648,11 +657,11 @@ onAuthStateChanged(auth, async user => {
 });
 
 const tabs = () => [...document.querySelectorAll('.adm-tabs [data-deck]')];
-const AREA = {team: 'people', me: 'me', add: 'add', pages: 'site', menu: 'site', changes: 'site', status: 'setup'};
+const AREA = {team: 'people', mentors: 'people', me: 'me', add: 'add', pages: 'site', menu: 'site', changes: 'site', status: 'setup'};
 const areaNow = () => (tabs().find(b => b.dataset.deck === deck && (b.dataset.part || '') === part) || {dataset: {in: AREA[deck] || 'review'}}).dataset.in;
 const OWNER_PARTS = ['import', 'src', 'rules', 'jobs', 'all'];
 function mayOpen(d, p) {
-  return OWNER_PARTS.includes(p) || ['team', 'stats', 'pages', 'menu', 'changes'].includes(d) ? owner : d === 'jobs' ? jobsOn() && allowed.includes('jobs') : d === 'looks' ? looks().some(isMine) : d === 'sums' ? allowed.includes('news') && (deck === 'sums' || !!unseen().length)
+  return OWNER_PARTS.includes(p) || ['team', 'stats', 'pages', 'menu', 'changes', 'mentors'].includes(d) ? owner : d === 'jobs' ? jobsOn() && allowed.includes('jobs') : d === 'looks' ? looks().some(isMine) : d === 'sums' ? allowed.includes('news') && (deck === 'sums' || !!unseen().length)
     : ['news', 'calls', 'events', 'same', 'reports', 'unsure'].includes(d) ? allowed.includes(d)
     : d === 'add' ? CARDS.some(k => allowed.includes(k)) || looks().some(isMine)
     : d === 'history' ? !!allowed.length : d === 'status' ? owner || !!me && me.role === 'volunteer' : true;
@@ -1103,7 +1112,7 @@ function counts() {
   briefCount();
   const left = {}; CARDS.forEach(d => { left[d] = pending(deckItems(d).filter(inShare)).length; $('c-' + d).textContent = left[d] || ''; });
   shareBar(left);
-  if (owner) $('c-changes').textContent = AdminPages.waiting() || '';
+  if (owner) { $('c-changes').textContent = AdminPages.waiting() || ''; $('c-mentors').textContent = AdminMentors.waiting() || ''; }
   $('c-reports').textContent = pending(reports).length || '';
   $('c-sums').textContent = unseen().length || '';
   const sameN = owner ? asks().length : 0; $('c-same').textContent = sameN || '';
@@ -1111,7 +1120,7 @@ function counts() {
   const lookN = todays().length; $('c-looks').textContent = lookN || '';
   const n = left.news + left.calls + left.events + left.jobs + pending(reports).length + (owner ? unsureN : 0);
   document.title = (n ? `(${n}) ` : '') + 'Epinava admin';
-  $('n-review').textContent = n + lookN + (owner ? sameN : 0) || ''; $('n-people').textContent = owner ? $('c-team').textContent : ''; $('n-site').textContent = owner ? AdminPages.waiting() || '' : '';
+  $('n-review').textContent = n + lookN + (owner ? sameN : 0) || ''; $('n-people').textContent = owner ? +$('c-team').textContent + AdminMentors.waiting() || '' : ''; $('n-site').textContent = owner ? AdminPages.waiting() || '' : '';
   showTabs();
 }
 // the news item or call a reader report is about (reports carry the card's title)
@@ -1319,8 +1328,9 @@ function draw() {
   $('hint-sums').hidden = deck !== 'sums'; $('hint-items').hidden = ['reports', 'same', 'sums'].includes(deck); $('hint-reports').hidden = deck !== 'reports';
   $('deck-wrap').hidden = !isDeck; $('history').hidden = deck !== 'history'; $('status').hidden = deck !== 'status';
   $('me').hidden = deck !== 'me'; $('team').hidden = deck !== 'team'; $('add').hidden = deck !== 'add';
-  $('site').hidden = !['pages', 'menu', 'changes'].includes(deck);
+  $('site').hidden = !['pages', 'menu', 'changes'].includes(deck); $('mentors').hidden = deck !== 'mentors';
   if (!$('site').hidden) return AdminPages.show(deck);
+  if (!$('mentors').hidden) return AdminMentors.show();
   if (deck === 'add') { $('add').hidden = false; return drawAddList(); }
   if (deck === 'looks') return drawLooks();
   if (deck === 'stats') return drawAnalytics();

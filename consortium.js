@@ -1,8 +1,8 @@
 /* Research consortia: project calls, swiping, sign-in by emailed code, preferences, create, join and team pages.
-   Nothing is saved in this website or its repository. The Google Apps Script at API writes to a private Google Sheet.
-   While API is empty, the page says that sign-ups are not open yet. */
+   Nothing is saved in this website or its repository. The Google Apps Script at the address in consortium-api.js writes to a private Google Sheet.
+   While that address is empty, the page says that sign-ups are not open yet. */
 (() => {
-const API = '';
+const API = typeof window === 'undefined' ? '' : window.CONSORTIUM_API || '';
 // The names, designs, places and steps are the same as in the Google script (consortium.gs). A test compares them.
 const FIELD = ['Mentor', 'Data collection', 'Analysis', 'Writing', 'Study site partner', 'Topic adviser'], STUDY = ['Protocol', 'Ethics approved', 'Data collection', 'Analysis'];
 const CON = {
@@ -22,7 +22,9 @@ const LISTS = {
   done: ['Nothing yet', 'A course or tutorial', 'Screening or data extraction', 'Database searches', 'Statistics or meta-analysis', 'Field data collection', 'Interviews or focus groups', 'Software development', 'Machine learning', 'Author of a published paper', 'Author of two or more published studies', 'Author of two or more published systematic reviews'],
   hours: ['Fewer than 3', '3 to 5', 'More than 5'], ethics: ['Not applied yet', 'Applied', 'Approved or exempt', 'Not sure what is needed'], funds: ['No funding needed', 'Looking for funding', 'Funded']
 };
-if (typeof module !== 'undefined') { module.exports = {CON, LISTS}; return; }
+const DUTY = {Mentor: 'Checks the question, the plan and the draft, and meets the team about once a month.', 'Topic adviser': 'Answers questions about the health problem and the setting.', Reviewer: 'Screens studies and collects data, separately from the other reviewer.', Search: 'Builds and runs the searches, and keeps the record of them.', Analysis: 'Plans the analysis, runs it and explains the results.', 'Data collection': 'Collects data in the field and checks it the same day.', Writing: 'Writes the first draft and brings the comments together.', 'Study site partner': 'Arranges permission and visits at the place of study.', 'Data preparation': 'Gets, cleans and documents the data.', Interviews: 'Runs the interviews or groups, and writes up notes.', 'Health lead': 'Makes sure the content is right and safe for patients.', Developer: 'Builds the tool and fixes problems.', Designer: 'Designs the screens and tries them with users.', 'Data protection': 'Checks consent, storage and who can see the data.', Evaluation: 'Plans how to test whether it works, and measures it.', 'Model building': 'Builds the model and a simple one to compare it with.'};
+const BADGES = ['Published paper', 'Preprint', 'Conference presentation', 'Data or code shared', 'Award or other'];
+if (typeof module !== 'undefined') { module.exports = {CON, LISTS, BADGES, DUTY}; return; }
 
 const GROUPS = [['Reviews of evidence', ['srma']], ['Observational studies', ['survey', 'cohort', 'data']], ['Trials', ['trial']], ['Qualitative and implementation', ['qual', 'implement']], ['Digital and AI', ['digital', 'ai']]];
 // what each consortium does, what it needs before it starts, and how the project form words its questions
@@ -79,8 +81,9 @@ function swipe(p, v) {
 }
 const fmt = d => { const x = new Date(d + 'T12:00:00'); return isNaN(x) ? d : x.toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric'}); };
 const free = p => Object.entries(p.places).filter(([, n]) => n > 0);
-const labels = p => el('div', {class: 'rc-l'}, [CON[p.con].name, p.design, p.topic, p.stage].filter(Boolean).map(x => el('span', {}, x)));
+const labels = p => el('div', {class: 'rc-l'}, p.state && el('span', {class: p.state === 'Open' ? 'on' : 'off'}, p.state), (p.badges || []).map(b => el('span', {class: 'won'}, b.kind)), [CON[p.con].name, p.topic, p.state === 'Finished' ? '' : p.stage].filter(Boolean).map(x => el('span', {}, x)));
 const wants = p => { const f = free(p); return f.length ? 'Looking for: ' + f.map(([r, n]) => r.toLowerCase() + (n > 1 ? ' (' + n + ')' : '')).join(', ') : 'All places are filled'; };
+const teamLine = p => p.team.length ? 'Team: ' + p.team.map(t => t.name).join(', ') + (p.others ? ' and ' + p.others + (p.others === 1 ? ' other' : ' others') : '') + '.' : 'A team of ' + p.others + '.';
 const shown = () => all.filter(p => (!con || p.con === con) && (!topic || p.topic === topic));
 
 // ---------- page ----------
@@ -89,12 +92,12 @@ function draw() {
   root.replaceChildren(...[
     !ON && el('div', {class: 'soon'}, el('p', {}, el('b', {}, 'Sign-ups are not open yet. '), 'When they open, you will create and join projects here.')),
     ON && el('div', {class: 'row'}, el('button', {id: 'rc-new', class: 'main', onclick: () => start(() => create(con))}, 'Create a project'),
-      el('button', {id: 'rc-me', onclick: () => me ? mine() : signIn(mine)}, me ? 'My page' + (todo() ? ' (' + todo() + ' new)' : '') : 'Sign in')),
+      el('button', {id: 'rc-me', onclick: () => me ? mine() : signIn(mine)}, me ? 'My page' + (todo() ? ' (' + todo() + ' new)' : '') : 'Sign in'), el('button', {id: 'rc-mentor', class: 'plain', onclick: () => start(offer)}, me && me.mentor ? 'My mentoring' : 'Offer to mentor')),
     con && !fixed && el('div', {}, el('p', {}, el('a', {href: '#consortia'}, 'All types')), el('h2', {}, CON[con].name), el('p', {}, D[con].say)),
     ON && calls(), con ? !fixed && about(con) : hub()].filter(Boolean));
   if (had && document.getElementById(had)) document.getElementById(had).focus({preventScroll: true});
 }
-const todo = () => (me.waiting || []).length + (me.check || []).length + me.projects.reduce((n, p) => n + (p.asks || []).length, 0);
+const todo = () => (me.waiting || []).length + (me.check || []).length + (me.offers || 0) + me.projects.filter(p => p.mine && p.mine.status === 'Invited').length + me.projects.reduce((n, p) => n + (p.asks || []).length, 0);
 function hub() {
   return el('div', {}, el('h2', {id: 'consortia'}, 'Types of research'), el('div', {class: 'groups'}, GROUPS.map(([g, l]) => el('div', {}, el('h3', {}, g), l.map(c => {
     const n = all.filter(p => p.con === c && p.open).length;
@@ -111,7 +114,7 @@ function calls() {
   const box = el('div', {}, el('h2', {id: 'calls'}, 'Projects looking for people'));
   if (con && later.includes(con)) { box.append(el('p', {}, 'This consortium opens later.')); return box; }
   if (!loaded) { box.append(el('p', {role: 'status'}, failed ? 'We could not load the projects. ' : 'Loading projects…', failed && el('button', {class: 'plain', onclick: load}, 'Try again'))); return box; }
-  const list = shown();
+  const list = shown().sort((a, b) => b.open - a.open);
   box.append(el('div', {class: 'row tools'}, el('div', {class: 'seg', role: 'group', 'aria-label': 'View'}, [['swipe', 'Swipe'], ['list', 'List'], ['saved', 'Saved']].map(([v, t]) => el('button', {id: 'rc-v-' + v, 'aria-pressed': String(view === v), onclick: () => { view = v; draw(); }}, t))),
     !fixed && el('select', {id: 'rc-type', 'aria-label': 'Type of research', onchange: e => { const c = e.target.value; location.href = c === 'srma' ? 'srma_consortium.html' : '#' + (c || 'consortia'); }}, el('option', {value: ''}, 'All types'), Object.keys(CON).map(c => el('option', {value: c, selected: c === con}, CON[c].name))),
     el('select', {id: 'rc-topic', 'aria-label': 'Topic', onchange: e => { topic = e.target.value; draw(); }}, el('option', {value: ''}, 'All topics'), LISTS.topics.map(t => el('option', {value: t, selected: t === topic}, t)))));
@@ -122,7 +125,7 @@ function calls() {
   } else {
     const l = view === 'saved' ? list.filter(p => choice(p.id) === 1) : list;
     if (!l.length) box.append(el('p', {}, view === 'saved' ? 'You have not saved any projects yet. Swipe right on one to save it.' : 'No projects here yet. Yours could be the first.'));
-    l.forEach(p => box.append(el('div', {class: 'item'}, labels(p), el('h3', {}, p.title), el('p', {}, p.question), el('p', {}, p.open ? wants(p) + '. Apply by ' + fmt(p.by) + '.' : 'The team is formed.'),
+    l.forEach(p => box.append(el('div', {class: 'item'}, labels(p), el('h3', {}, p.title), el('p', {}, p.question), el('p', {}, p.open ? wants(p) + '. Apply by ' + fmt(p.by) + '.' : teamLine(p)),
       el('div', {class: 'row'}, el('button', {class: view === 'saved' ? 'main' : '', onclick: () => details(p)}, view === 'saved' && p.open ? 'Read and ask to join' : 'Read more'), view === 'saved' && el('button', {class: 'plain', onclick: () => swipe(p, 0)}, 'Remove')))));
   }
   return box;
@@ -189,49 +192,61 @@ function prefs(then) {
   box('Your preferences', form);
 }
 
-function create(c0) {
-  const lead = me.projects.find(p => p.lead && ['Waiting', 'Open', 'Team formed', 'Paused'].includes(p.status));
+function create(c0, p) {   // p: a project that the lead changes
+  const lead = !p && me.projects.find(x => x.lead && ['Waiting', 'Open', 'Closed', 'Paused'].includes(x.status));
   if (lead) return box('Create a project', el('p', {}, 'You already lead "' + lead.title + '". During the pilot, each person can lead one project.'), el('button', {class: 'main', onclick: mine}, 'Go to My page'));
-  if (me.profile.Affiliation === 'Not confirmed') return affil(() => create(c0), 'Project leads first confirm where they work or study. It takes a minute.');
-  const type = el('select', {id: 'c-con'}, el('option', {value: ''}, 'Choose…'), GROUPS.map(([g, l]) => el('optgroup', {label: g}, l.map(c => el('option', {value: c, selected: c === c0, disabled: later.includes(c)}, CON[c].name + (later.includes(c) ? ' (opening later)' : '')))))), rest = el('div', {});
+  if (!p && me.profile.Affiliation === 'Not confirmed') return affil(() => create(c0), 'Project leads first confirm where they work or study. It takes a minute.');
+  const type = el('select', {id: 'c-con'}, el('option', {value: ''}, 'Choose…'), GROUPS.map(([g, l]) => el('optgroup', {label: g}, l.map(c => el('option', {value: c, selected: c === (p ? p.con : c0), disabled: later.includes(c)}, CON[c].name + (later.includes(c) ? ' (opening later)' : '')))))), rest = el('div', {}), v = p || {};
   const fill = () => {
-    const c = type.value; if (!c) return rest.replaceChildren();
+    const c = p ? p.con : type.value; if (!c) return rest.replaceChildren();
     const w = q(c), keep = {}; ['c-title', 'c-question', 'c-why', 'c-topic', 'c-by', 'c-hours'].forEach(i => keep[i] = val(i));
-    const err = errBox(), b = el('button', {class: 'main'}, 'Send for checking'), rv = c === 'srma', made = c === 'digital' || c === 'ai';
-    const lim = d => new Date(Date.now() + d * 864e5).toISOString().slice(0, 10);
-    const form = el('form', {novalidate: true}, el('div', {class: 'box'}, el('h3', {}, 'Before you start, you need'), el('ul', {}, D[c].need.map(x => el('li', {}, x)))),
-      F.pick('c-design', 'Design', CON[c].designs), F.pick('c-topic', 'Topic', LISTS.topics, keep['c-topic']), F.text('c-title', 'Title', '', 160, keep['c-title']), F.text('c-question', made ? 'What do you want to make better?' : 'Your question', 'One or two sentences.', 400, keep['c-question']),
-      F.text('c-p', w.p, '', 200), F.text('c-i', w.i, '', 200), F.text('c-c', w.c, '', 200, '', true), F.text('c-o', w.o, '', 200), !rv && F.text('c-place', w.place, '', 200),
-      F.text('c-why', 'Why it matters', '', 600, keep['c-why']), F.text('c-known', w.known[0], w.known[1], 1000), made && F.text('c-owner', w.owner[0], w.owner[1], 300),
-      !rv && [F.pick('c-ethics', 'Ethics approval so far', LISTS.ethics), F.pick('c-funds', 'Funding', LISTS.funds, '', 'Epinava has no fund for projects yet.')],
-      el('fieldset', {}, el('legend', {}, 'People you need', el('span', {class: 'help'}, 'Don\'t count yourself. A project can\'t start without a mentor.')), el('div', {class: 'places'}, CON[c].roles.map((r, i) => [el('label', {for: 'c-n' + i}, r), el('input', {id: 'c-n' + i, type: 'number', min: 0, max: 4, inputmode: 'numeric', value: r === 'Mentor' ? 1 : 0})]))),
-      F.pick('c-hours', 'Hours a week for each person', LISTS.hours, keep['c-hours']), el('label', {class: 'f', for: 'c-by'}, 'Apply by'), el('input', {id: 'c-by', type: 'date', min: lim(1), max: lim(119), value: keep['c-by'] || lim(28)}),
-      el('div', {style: 'margin-top:1rem'}, F.tick('c-searched', w.searched), F.tick('c-show', 'Show my name on the public page. If you leave this empty, only your team sees it.')),
-      el('p', {}, 'Please don\'t write any patient\'s details, phone numbers or emails here. Everything above except your answer on what is already known', !rv && ', ethics, funding', made && ' and ownership', ' will be public once we open the project.'), err, el('div', {class: 'row'}, b));
+    const err = errBox(), b = el('button', {class: 'main'}, p ? 'Save' : 'Send for checking'), rv = c === 'srma', made = c === 'digital' || c === 'ai', first = !p || p.stage === stages(c)[0];
+    const lim = d => new Date(Date.now() + d * 864e5).toISOString().slice(0, 10), seats = p ? p.seats : {Mentor: 1};
+    const seat = (r, i) => { const n = el('input', {id: 'c-n' + i, type: 'number', min: 0, max: 4, inputmode: 'numeric', value: seats[r] || 0}), d = el('input', {id: 'c-d' + i, maxlength: 200, 'aria-label': r + ': what they will do', value: p && p.duties[r] || DUTY[r]}); d.hidden = !(+n.value > 0); n.oninput = () => { d.hidden = !(+n.value > 0); }; return el('div', {class: 'seat'}, el('label', {for: 'c-n' + i}, r), n, d); };
+    const more = [F.pick('c-design', 'Design', CON[c].designs, v.design), F.text('c-p', w.p, '', 200, v.p), F.text('c-i', w.i, '', 200, v.i), F.text('c-c', w.c, '', 200, v.c), F.text('c-o', w.o, '', 200, v.o), !rv && F.text('c-place', w.place, '', 200, v.place), made && F.text('c-owner', w.owner[0], w.owner[1], 300, v.owner), !rv && [F.pick('c-ethics', 'Ethics approval so far', LISTS.ethics, v.ethics), F.pick('c-funds', 'Funding', LISTS.funds, v.funds, 'Epinava has no fund for projects yet.')]];
+    const form = el('form', {novalidate: true}, F.text('c-title', 'Title', '', 160, keep['c-title'] || v.title), F.text('c-question', made ? 'What do you want to make better?' : 'Your idea or question', 'One or two sentences.', 400, keep['c-question'] || v.question), F.text('c-why', 'Why it matters', '', 600, keep['c-why'] || v.why), F.text('c-known', w.known[0], w.known[1], 1000, v.known), F.pick('c-topic', 'Topic', LISTS.topics, keep['c-topic'] || v.topic),
+      el('fieldset', {}, el('legend', {}, 'Help you need', el('span', {class: 'help'}, 'How many people for each role, not counting you, and what each will do. Work starts only once there is a mentor.')), CON[c].roles.map(seat)),
+      F.pick('c-hours', 'Hours a week for each person', LISTS.hours, keep['c-hours'] || v.hours), el('label', {class: 'f', for: 'c-by'}, 'Apply by'), el('input', {id: 'c-by', type: 'date', min: lim(p ? -400 : 1), max: lim(119), value: keep['c-by'] || v.by || lim(28)}),
+      el('details', {class: 'rc-f', open: !!p}, el('summary', {}, el('b', {}, 'More about the study'), ' ', el('span', {}, 'You can add this later, before the protocol.')), el('div', {}, more)),
+      el('details', {class: 'rc-f'}, el('summary', {}, el('b', {}, 'What you need before the work starts'), ' ', el('span', {}, 'For this type of research.')), el('ul', {}, D[c].need.map(x => el('li', {}, x)))),
+      el('div', {style: 'margin-top:1rem'}, !p && F.tick('c-searched', w.searched), F.tick('c-show', 'Show my name on the public page. If you leave this empty, only your team sees it.', p && p.showMe)),
+      el('p', {}, p ? first ? 'If you change the title or the question, we check the project again before others see it.' : 'The title and question can\'t change now, because the team has agreed on them.' : 'Everyone will see this once we open it, except what is already known, ethics and funding. Please don\'t write patients\' details, phone numbers or emails.'), err, el('div', {class: 'row'}, b));
     form.onsubmit = doing(b, err, async () => {
-      const places = {}; CON[c].roles.forEach((r, i) => places[r] = val('c-n' + i));
-      const f = {con: c, places, searched: val('c-searched'), show: val('c-show')}; ['design', 'topic', 'title', 'question', 'p', 'i', 'c', 'o', 'place', 'why', 'known', 'owner', 'ethics', 'funds', 'hours', 'by'].forEach(k => f[k] = val('c-' + k));
-      const m = await call('create', {f}); setMe(m); box('Sent for checking', el('p', {}, 'We check that the question is not already answered and that a mentor can guide it. You will get an email when your project opens.'), el('button', {class: 'main', onclick: mine}, 'Go to My page'));
+      const places = {}, duties = {}; CON[c].roles.forEach((r, i) => { places[r] = val('c-n' + i); duties[r] = val('c-d' + i); });
+      const f = {con: c, places, duties, searched: val('c-searched'), show: val('c-show')}; ['design', 'topic', 'title', 'question', 'p', 'i', 'c', 'o', 'place', 'why', 'known', 'owner', 'ethics', 'funds', 'hours', 'by'].forEach(k => f[k] = val('c-' + k));
+      setMe(await call('create', {f, id: p ? p.id : undefined})); if (p) { load(); return mine(); }
+      box('Sent for checking', el('p', {}, 'We check that the question is still open and that a small team can do it safely. You will get an email when your project opens. Then you can share its link in your groups.'), el('button', {class: 'main', onclick: mine}, 'Go to My page'));
     });
     rest.replaceChildren(form);
   };
   type.onchange = fill;
-  box('Create a project', el('label', {class: 'f', for: 'c-con'}, 'Type of research'), type, rest); fill();
+  box(p ? 'Change the project' : 'Create a project', !p && [el('p', {}, 'Start with your idea and the help you need. The rest can wait.'), el('label', {class: 'f', for: 'c-con'}, 'Type of research'), type], rest); fill();
 }
 
 const row = (k, v) => v ? [el('dt', {}, k), el('dd', {}, v)] : null;
-const facts = p => { const w = q(p.con); return el('dl', {}, row(p.con === 'digital' ? 'Aim' : 'Question', p.question), row(w.p, p.p), row(w.i, p.i), row(w.c, p.c), row(w.o, p.o), row(w.place, p.place), row('Why it matters', p.why), row(w.known[0], p.known), row('Ownership', p.owner), row('Ethics so far', p.ethics), row('Funding', p.funds), row('People needed', free(p).map(([r, n]) => r + (n > 1 ? ' (' + n + ')' : '')).join(', ')), row('Hours a week', p.hours), row('Apply by', fmt(p.by)), row('Registration', p.reg), row('Led by', p.leadName)); };
+const facts = p => { const w = q(p.con); return el('dl', {}, row(p.con === 'digital' ? 'Aim' : 'Question', p.question), row('Why it matters', p.why), free(p).length > 0 && row('Help needed', el('ul', {}, free(p).map(([r, n]) => el('li', {}, el('b', {}, r + (n > 1 ? ' (' + n + ')' : '')), p.duties && p.duties[r] ? ': ' + p.duties[r] : '')))), row('Hours a week', p.hours), p.open && row('Apply by', fmt(p.by)), row(w.p, p.p), row(w.i, p.i), row(w.c, p.c), row(w.o, p.o), row(w.place, p.place), row(w.known[0], p.known), row('Ownership', p.owner), row('Ethics so far', p.ethics), row('Funding', p.funds), row('Design', p.design), row('Registration', p.reg)); };
+const link = p => 'https://epinava.org/research_consortium.html#' + p.id;
+const month = m => new Date(m + '-15').toLocaleDateString('en-GB', {month: 'short', year: 'numeric'});
+const wins = p => (p.badges || []).length > 0 && el('ul', {class: 'wins'}, p.badges.map(b => el('li', {}, el('b', {}, b.kind), ' ', month(b.when), el('br'), b.what, b.link && [' ', el('a', {href: b.link, target: '_blank', rel: 'noopener'}, b.doi ? 'doi.org/' + b.doi : 'Link')], b.status === 'Waiting' ? ' (we are checking it)' : b.status === 'Not shown' ? ' (not confirmed)' : '')));
+const people = p => (p.team.length > 0 || !p.open) && [el('h3', {}, 'Team'), p.team.length > 0 && el('ul', {}, p.team.map(t => el('li', {}, el('b', {}, t.name), ', ' + t.role.toLowerCase()))), p.others > 0 && el('p', {}, p.team.length ? 'and ' + p.others + (p.others === 1 ? ' more person.' : ' more people.') : p.others + (p.others === 1 ? ' person' : ' people') + ', who have not put their names here.')];
+// the phone's own share sheet, or a copy
+function shareBtn(p, cls) {
+  const b = el('button', {type: 'button', class: cls || ''}, 'Share'), say = el('span', {role: 'status'});
+  b.onclick = async () => { const text = shareText(p); if (navigator.share) { try { await navigator.share({text}); return; } catch (e) { if (e.name === 'AbortError') return; } } try { await navigator.clipboard.writeText(text); say.textContent = ' Copied. Paste it in your groups.'; } catch (e) { say.textContent = ' ' + link(p); } };
+  return el('span', {}, b, say);
+}
 function details(p) {
   const mineP = me && me.projects.find(x => x.id === p.id);
-  box(p.title, labels(p), facts(p), mineP ? el('div', {class: 'row'}, el('button', {class: 'main', onclick: mine}, mineP.lead ? 'You lead this project' : 'You have asked to join')) :
-    el('div', {class: 'row'}, p.open && free(p).length > 0 && el('button', {class: 'main', onclick: () => start(() => join(p))}, 'Ask to join'), choice(p.id) !== 1 && p.open && el('button', {onclick: () => { shut(); swipe(p, 1); }}, 'Save for later')));
+  box(p.title, labels(p), wins(p) && [el('h3', {}, 'What came out of it'), wins(p)], facts(p), people(p), mineP ? el('div', {class: 'row go'}, el('button', {class: 'main', onclick: mine}, mineP.lead ? 'You lead this project' : 'See it on My page'), shareBtn(p)) :
+    el('div', {class: 'row go'}, p.open && free(p).length > 0 && el('button', {class: 'main', onclick: () => start(() => join(p))}, 'Ask to join'), choice(p.id) !== 1 && p.open && el('button', {onclick: () => { shut(); swipe(p, 1); }}, 'Save'), shareBtn(p)));
 }
 function join(p) {
-  if (me.projects.some(x => x.id === p.id)) return mine();
+  if (me.projects.some(x => x.id === p.id && ['Asked', 'Accepted', 'Invited'].includes(x.mine && x.mine.status) || x.id === p.id && x.lead)) return mine();
+  const duty = el('p', {class: 'help', role: 'status'}); setTimeout(() => { const e = document.getElementById('j-role'), f = () => { duty.textContent = p.duties[e.value] || ''; }; if (e) { e.onchange = f; f(); } });
   const err = errBox(), b = el('button', {class: 'main'}, 'Send my request');
-  const form = el('form', {novalidate: true}, el('p', {}, el('b', {}, p.title)), F.pick('j-role', 'Which place would you like?', free(p).map(x => x[0]), free(p).length === 1 ? free(p)[0][0] : ''), F.text('j-note', 'Why would you like to join?', 'A few words about your interest and what you can do.', 500),
-    F.text('j-int', 'Interests to declare', 'Money, jobs, patents, or close links to the topic. Write "None" if there are none.', 201, ''), el('p', {style: 'margin-top:1rem'}, 'The project lead will see your name, institution, ORCID iD, career stage, country, experience, hours and this note. They see your email only if they accept you.'), err, el('div', {class: 'row'}, b));
-  form.onsubmit = doing(b, err, async () => { const m = await call('join', {project: p.id, f: {role: val('j-role'), note: val('j-note'), interests: val('j-int')}}); setMe(m); box('Request sent', el('p', {}, 'The project lead will read it. You will get an email with their answer.'), el('button', {class: 'main', onclick: shut}, 'Back to projects')); });
+  const form = el('form', {novalidate: true}, el('p', {}, el('b', {}, p.title)), F.pick('j-role', 'Which place would you like?', free(p).map(x => x[0]), free(p).length === 1 ? free(p)[0][0] : ''), duty, F.text('j-note', 'Why would you like to join?', 'A few words about your interest and what you can do.', 500),
+    F.text('j-int', 'Interests to declare', 'Money, jobs, patents, or close links to the topic. Write "None" if there are none.', 201, ''), el('p', {style: 'margin-top:1rem'}, 'The project lead will see your name, institution, ORCID iD, career stage, country, experience, hours and this note. They see your email only if they accept you.'), F.tick('j-show', 'If I join, show my name and role on the project\'s public page. You can change this later.'), err, el('div', {class: 'row'}, b));
+  form.onsubmit = doing(b, err, async () => { const m = await call('join', {project: p.id, f: {role: val('j-role'), note: val('j-note'), interests: val('j-int'), show: val('j-show')}}); setMe(m); box('Request sent', el('p', {}, 'The project lead gets a list of everyone who asked, once a day. You will get an email with their answer.'), el('button', {class: 'main', onclick: shut}, 'Back to projects')); });
   box('Ask to join', form);
 }
 
@@ -268,49 +283,83 @@ async function fromOrcid() {
   try { setMe(await call('orcid', {code})); mine(); } catch (x) { box('ORCID is not connected', el('p', {}, x.message), el('button', {class: 'main', onclick: mine}, 'Go to My page')); }
 }
 
+// ---------- mentors ----------
+const MSAY = {Offered: 'We are looking at your offer. You will get an email.', Approved: 'You are an approved mentor.', 'Not now': 'We could not take up your offer this time.', Paused: 'Your offer is paused. Nobody will ask you for new teams.'};
+function offer() {
+  if (me.profile.Affiliation === 'Not confirmed') return affil(offer, 'Mentors first confirm where they work. It takes a minute.');
+  const o = me.mentor || {types: con ? [con] : [], topics: me.profile.Topics, teams: '1'}, err = errBox(), b = el('button', {class: 'main'}, me.mentor ? 'Save my offer' : 'Send my offer');
+  const form = el('form', {novalidate: true}, me.mentor && el('p', {}, el('b', {}, MSAY[o.status]), o.approved.length > 0 && ' Approved for: ' + o.approved.map(k => CON[k].name).join(', ') + '.'),
+    !me.mentor && el('p', {}, 'A mentor checks the question, the plan and the draft, and meets the team about once a month. It is unpaid. We look at each offer, and you say yes or no to every team.'),
+    el('fieldset', {id: 'm-types'}, el('legend', {}, 'Which types of research can you guide?'), Object.keys(CON).map(k => el('label', {class: 'tick'}, el('input', {type: 'checkbox', value: k, checked: o.types.includes(k)}), CON[k].name))),
+    F.many('m-topics', 'Topics', LISTS.topics, o.topics), F.pick('m-teams', 'How many teams at a time?', ['1', '2', '3'], o.teams), F.text('m-about', 'Your experience', 'Studies you have published or guided, in a few words.', 500, o.about), F.text('m-link', 'Link to your publications', 'For example ORCID, Google Scholar or your staff page.', 300, o.link, true),
+    el('div', {style: 'margin-top:1rem'}, el('p', {}, 'Nothing about you is public. For each team you say yes to, you choose whether your name shows.')), err,
+    el('div', {class: 'row'}, b, me.mentor && me.mentor.status !== 'Paused' && act('Stop offering', 'plain', async () => { setMe(await call('offer', {stop: true})); offer(); })));
+  form.onsubmit = doing(b, err, async () => { setMe(await call('offer', {f: {types: val('m-types'), topics: val('m-topics'), teams: val('m-teams'), about: val('m-about'), link: val('m-link').trim()}}));
+    box('Thank you', el('p', {}, MSAY[me.mentor.status]), el('button', {class: 'main', onclick: shut}, 'Back to projects')); });
+  box(me.mentor ? 'My mentoring' : 'Offer to mentor', form);
+}
+function invited(p, re) {
+  return el('div', {class: 'box'}, el('h3', {}, p.title), el('p', {}, 'The organiser asks you to mentor this team.'), labels(p), facts(p), F.text('i-' + p.mine.id, 'Your interests to declare', 'Money, jobs, patents, or close links to the topic. Write "None" if there are none.', 201, ''), F.tick('n-' + p.mine.id, 'Show my name on the project\'s public page.'), el('p', {}, 'If you say yes, the team sees your name, institution and email.'),
+    el('div', {class: 'row'}, act('Yes, I will mentor it', 'main', () => re('answer', {request: p.mine.id, yes: true, interests: val('i-' + p.mine.id), show: val('n-' + p.mine.id)})), act('Not this one', '', () => re('answer', {request: p.mine.id, yes: false}))));
+}
+
 // ---------- My page ----------
 function act(label, cls, f) { const e = errBox(), b = el('button', {class: cls}, label); b.onclick = doing(b, e, f); return el('div', {}, b, e); }
 function mine() {
   if (!me) return signIn(mine); if (!me.profile && !me.owner) return prefs(mine);
   const re = async (a, o) => { setMe(await call(a, o)); await load(); mine(); };
-  const lead = me.projects.filter(p => p.lead), asked = me.projects.filter(p => !p.lead);
+  const lead = me.projects.filter(p => p.lead), asked = me.projects.filter(p => !p.lead && p.mine.status !== 'Invited'), inv = me.projects.filter(p => p.mine && p.mine.status === 'Invited');
   box('My page', el('p', {}, 'Signed in as ' + me.email),
+    inv.length > 0 && [el('h2', {}, 'Can you mentor these teams?'), inv.map(p => invited(p, re))],
+    me.owner && el('p', {}, el('a', {href: 'admin.html#mentors'}, 'Mentors on the Admin page'), me.offers > 0 && ': ' + me.offers + (me.offers === 1 ? ' new offer' : ' new offers')),
     me.owner && me.check.length > 0 && [el('h2', {}, 'Affiliations to check'), me.check.map(a => el('div', {class: 'box'}, el('p', {}, el('b', {}, a.name)), el('dl', {}, row('Says they are at', a.inst), row('Email there, confirmed by code', a.work), row('Their page', a.page && el('a', {href: a.page, target: '_blank', rel: 'noopener noreferrer nofollow'}, a.page)), row('ORCID iD', orcidLink(a.orcid, a.linked))),
       el('p', {}, 'Open links only if they look right. Search for the institution yourself if you are not sure.'), el('div', {class: 'row'}, act('Confirm', 'main', () => re('affiliation', {email: a.email, yes: true})), act('Can\'t confirm', '', () => re('affiliation', {email: a.email, yes: false})))))],
     me.owner && [el('h2', {}, 'New projects to check'), me.waiting.length ? el('div', {class: 'rc', style: 'margin:0'}, deck(me.waiting, {yes: 'Open it', no: 'Not now', hint: 'Swipe right to open the project to everyone, left to turn it down. The lead gets an email either way.', act: (p, v) => re('review', {project: p.id, yes: !!v}).catch(x => box('That did not work', el('p', {}, x.message))), open: p => box(p.title, labels(p), facts(p), el('dl', {}, row('Lead', p.leadName), row('Career stage', p.leadCareer), row('Institution', p.leadInst && p.leadInst + '. ' + (p.leadAff === 'Confirmed' ? 'Confirmed.' : 'Not confirmed yet.'))), el('button', {class: 'main', onclick: mine}, 'Back'))})) : el('p', {}, 'Nothing is waiting.')],
     lead.length > 0 && [el('h2', {}, 'Projects you lead'), lead.map(p => leadBox(p, re))],
     asked.length > 0 && [el('h2', {}, 'Projects you asked to join'), asked.map(p => el('div', {class: 'box'}, el('h3', {}, p.title), el('p', {}, {Asked: 'Waiting for an answer, as ', Accepted: 'You are on the team, as ', Declined: 'Not this time, as ', Left: 'You left this team, as '}[p.mine.status] + p.mine.role.toLowerCase() + '.'),
-      p.team && [team(p), el('p', {}, el('b', {}, 'Now: '), p.stage, p.reg && ' (' + p.reg + ')')], p.mine.status === 'Accepted' && !p.mine.agreed && [el('p', {}, 'Read the ', el('a', {href: 'research_consortium.html#the-team-agreement', target: '_blank'}, 'team agreement'), ' and fill it in with your team first.'), act('I have read the agreement and I agree', 'main', () => re('agree', {request: p.mine.id}))],
+      p.crew && [team(p), nameBtn(p, re), wins({badges: p.allBadges}), el('p', {}, el('b', {}, 'Now: '), p.stage, p.reg && ' (' + p.reg + ')')], p.mine.status === 'Accepted' && !p.mine.agreed && [el('p', {}, 'Read the ', el('a', {href: 'research_consortium.html#the-team-agreement', target: '_blank'}, 'team agreement'), ' and fill it in with your team first.'), act('I have read the agreement and I agree', 'main', () => re('agree', {request: p.mine.id}))],
       ['Asked', 'Accepted'].includes(p.mine.status) && act(p.mine.status === 'Asked' ? 'Withdraw my request' : 'Leave this team', 'plain', () => re('leave', {request: p.mine.id}))))],
     !me.projects.length && me.profile && el('p', {}, 'You are not in any project yet. Swipe through the projects, or create one.'),
     me.profile && [el('h2', {}, 'Your affiliation'), el('p', {}, el('b', {}, me.profile.Institution), el('br'), badge(me.profile.Affiliation, me.profile['Confirmed by']), me.profile['ORCID iD'] && [el('br'), 'ORCID: ', orcidLink(me.profile['ORCID iD'], me.profile['ORCID connected'] === 'Yes')]),
       el('div', {class: 'row'}, me.profile.Affiliation !== 'Confirmed' ? el('button', {onclick: () => affil()}, me.profile.Affiliation === 'Not confirmed' ? 'Confirm it' : 'Confirm it another way') : orcidId && me.profile['ORCID connected'] !== 'Yes' && el('button', {onclick: goOrcid}, 'Connect my ORCID iD'))],
+    me.profile && [el('h2', {}, 'Mentoring'), el('p', {}, me.mentor ? MSAY[me.mentor.status] : 'Have you published studies or reviews? You can guide a team.'), el('div', {class: 'row'}, el('button', {onclick: offer}, me.mentor ? 'Change my offer' : 'Offer to mentor'))],
     el('h2', {}, 'Your details'), el('div', {class: 'row'}, el('button', {onclick: () => prefs(mine)}, me.profile ? 'Change my preferences' : 'Add my preferences'), el('button', {onclick: () => { shut(); out(); }}, 'Sign out')),
-    el('button', {class: 'plain', onclick: () => box('Delete my details', el('p', {}, 'This removes your preferences, requests and swipes from our Sheet for good. We can\'t bring them back.'), act('Delete everything about me', 'main', async () => { await call('forget'); sw = {}; mem.set('swipes', null); shut(); out(); load(); }), el('button', {onclick: mine}, 'Keep them'))}, 'Delete my details'));
+    el('button', {class: 'plain', onclick: () => box('Delete my details', el('p', {}, 'This removes your preferences, requests, swipes and any offer to mentor from our Sheet for good. We can\'t bring them back.'), act('Delete everything about me', 'main', async () => { await call('forget'); sw = {}; mem.set('swipes', null); shut(); out(); load(); }), el('button', {onclick: mine}, 'Keep them'))}, 'Delete my details'));
 }
-const team = p => el('ul', {}, p.team.map(t => el('li', {}, t.name + ', ' + t.role.toLowerCase() + (t.inst ? ' (' + t.inst + ')' : '') + ': ', el('a', {href: 'mailto:' + encodeURIComponent(t.email).replace('%40', '@')}, t.email), t.role !== 'Project lead' && (t.agreed ? '. Agreement confirmed.' : '. Agreement not confirmed yet.'))));
+// a paper, a talk or another result
+function achieve(p) {
+  const err = errBox(), b = el('button', {class: 'main'}, 'Send for checking'), form = el('form', {novalidate: true}, F.pick('b-kind', 'What is it?', BADGES), F.text('b-what', 'Title', 'The paper\'s title, or the talk and the name of the meeting.', 200), F.text('b-id', 'DOI or link', 'A paper or preprint needs its DOI, like 10.1000/xyz123. For a talk, paste a link to the programme or book of abstracts.', 300), el('label', {class: 'f', for: 'b-when'}, 'Month and year'), el('input', {id: 'b-when', type: 'month', placeholder: '2027-05', max: new Date().toISOString().slice(0, 7)}), el('p', {style: 'margin-top:1rem'}, 'We look the DOI up and check it before the badge shows.'), err, el('div', {class: 'row'}, b));
+  form.onsubmit = doing(b, err, async () => { setMe(await call('achieve', {project: p.id, f: {kind: val('b-kind'), what: val('b-what'), id: val('b-id').trim(), when: val('b-when')}})); mine(); });
+  box('Add an achievement', form);
+}
+const nameBtn = (p, re) => act(p.showMe ? 'Hide my name on the public page' : 'Show my name on the public page', 'plain', () => re('show', {project: p.id, yes: !p.showMe}));
+const team = p => el('ul', {}, p.crew.map(t => el('li', {}, t.name + ', ' + t.role.toLowerCase() + (t.inst ? ' (' + t.inst + ')' : '') + ': ', el('a', {href: 'mailto:' + encodeURIComponent(t.email).replace('%40', '@')}, t.email), t.role !== 'Project lead' && (t.agreed ? '. Agreement confirmed.' : '. Agreement not confirmed yet.'))));
 function leadBox(p, re) {
-  const S = stages(p.con), step = el('select', {id: 's-' + p.id, 'aria-label': 'Step'}, S.map(x => el('option', {value: x, selected: x === p.stage}, x))), has = x => S.includes(x), run = p.status === 'Open' || p.status === 'Team formed';
+  const S = stages(p.con), step = el('select', {id: 's-' + p.id, 'aria-label': 'Step'}, S.map(x => el('option', {value: x, selected: x === p.stage}, x))), has = x => S.includes(x), run = p.status === 'Open' || p.status === 'Closed';
   const reg = has('Registered') && F.text('r-' + p.id, p.con === 'srma' ? 'PROSPERO or other registration number' : 'Trial registration number', '', 80, p.reg), eth = has('Ethics approved') && F.text('e-' + p.id, 'Ethics approval number, or who said it is exempt', '', 160, p.ethicsRef);
-  return el('div', {class: 'box'}, el('h3', {}, p.title), el('p', {}, {Waiting: 'We are checking this project. You will get an email.', 'Not accepted': 'We could not open this project.', Finished: 'This project is finished.', Paused: 'This project is paused.'}[p.status] || wants(p) + '. ' + p.liked + (p.liked === 1 ? ' person has' : ' people have') + ' saved it.'),
+  return el('div', {class: 'box'}, el('h3', {}, p.title), el('p', {}, {Waiting: 'We are checking this project. You will get an email.', 'Not accepted': 'We could not open this project.', Finished: 'This project is finished.', Paused: 'This project is paused.', Closed: 'Closed to new people.'}[p.status] || wants(p) + '. ' + p.liked + (p.liked === 1 ? ' person has' : ' people have') + ' saved it.'),
     p.asks.length > 0 && [el('h3', {}, 'People who asked to join'), p.asks.map(a => el('div', {class: 'box'}, el('p', {}, el('b', {}, a.name), ', as ' + a.role.toLowerCase()), el('p', {}, a.note), el('dl', {}, row('Institution', a.inst && a.inst + '. ' + badge(a.aff, a.how || '')), row('ORCID iD', orcidLink(a.orcid, a.linked)), row('Career stage', a.career), row('Country', a.country), row('Has done', a.done), row('Hours a week', a.hours), row('Interests declared', a.interests)), el('div', {class: 'row'}, act('Accept', 'main', () => re('decide', {request: a.id, yes: true})), act('Not this time', '', () => re('decide', {request: a.id, yes: false})))))],
-    p.team.length > 1 && [el('h3', {}, 'Your team'), team(p)],
+    p.crew.length > 1 && [el('h3', {}, 'Your team'), team(p)],
     run && [el('h3', {}, 'Where the project is now'), step, reg, eth, act('Save the step', 'main', () => re('stage', {project: p.id, stage: step.value, reg: reg ? val('r-' + p.id) : undefined, ethics: eth ? val('e-' + p.id) : undefined}))],
-    el('div', {class: 'row'}, run && copyBtn('Copy a call to share', shareText(p)), p.con === 'srma' && copyBtn('Copy a PROSPERO worksheet', prospero(p))));
+    (run || p.status === 'Finished') && p.stage !== S[0] && [el('h3', {}, 'Achievements'), wins({badges: p.allBadges}) || el('p', {}, 'Papers, talks and other results show as badges on your project.'), el('button', {onclick: () => achieve(p)}, 'Add an achievement')],
+    el('div', {class: 'row'}, run && shareBtn(p), ['Waiting', 'Open', 'Closed'].includes(p.status) && el('button', {onclick: () => create('', p)}, 'Change the project'), run && act(p.status === 'Open' ? 'Close to new people' : 'Open to new people', '', () => re('gate', {project: p.id, open: p.status !== 'Open'}))),
+    nameBtn(p, re), p.con === 'srma' && el('div', {class: 'row'}, copyBtn('Copy a PROSPERO worksheet', prospero(p))));
 }
 function copyBtn(t, s) {
   const b = el('button', {type: 'button'}, t), area = el('textarea', {readonly: true, rows: 8, hidden: true, 'aria-label': t}, s);
   b.onclick = async () => { try { await navigator.clipboard.writeText(s); b.textContent = 'Copied'; setTimeout(() => b.textContent = t, 2000); } catch (e) { area.hidden = false; area.select(); } };
   return el('div', {style: 'width:100%'}, b, area);
 }
-const shareText = p => ['Looking for collaborators: ' + p.title, '', p.question, '', wants(p) + '.', p.hours + ' hours a week. Apply by ' + fmt(p.by) + '.', 'Type: ' + CON[p.con].name + (p.design ? ', ' + p.design.toLowerCase() : '') + '.', '', 'Read more and ask to join: https://epinava.org/' + (p.con === 'srma' ? 'srma_consortium.html' : 'research_consortium.html#' + p.con)].join('\n');
+const shareText = p => [(p.open === false ? 'Our project: ' : 'Looking for collaborators: ') + p.title, '', p.question, '', ...(free(p).length ? ['We need:', ...free(p).map(([r, n]) => '- ' + r + (n > 1 ? ' (' + n + ')' : '') + (p.duties[r] ? ': ' + p.duties[r] : ''))] : []), '', p.hours + ' hours a week. Apply by ' + fmt(p.by) + '.', 'Type: ' + CON[p.con].name + '.', '', 'Read more and ask to join: ' + link(p)].join('\n');
 const prospero = p => ['PROSPERO WORKSHEET', 'Fill the gaps with your team, then copy each part into the form on PROSPERO. Its headings may be worded differently.', '', 'Review title: ' + p.title, 'Review question: ' + p.question, 'Kind of review: ' + p.design, 'Population: ' + p.p, 'Intervention or exposure: ' + p.i, 'Comparator: ' + (p.c || 'None'), 'Main outcome: ' + p.o, 'Other outcomes: ', 'Why it is needed, and similar reviews: ' + p.why + (p.known ? ' ' + p.known : ''), '',
   'Which studies we include and leave out: ', 'Databases and registers to search, with dates and languages: ', 'Who screens, and how we settle disagreements: ', 'What data we collect, and who collects it: ', 'Risk of bias tool: ', 'How we combine results, or describe them if we can\'t: ', 'Subgroups planned in advance: ', '',
-  'Start date: ', 'Expected end date: ', 'Funding: ', 'Interests of each member: ', 'Guarantor (usually the senior member): ', '', 'Team:', ...(p.team || []).map(t => '- ' + t.name + ' (' + t.role + '), ' + t.email), '', 'Remember: PROSPERO shows every member\'s name and email in public, and each member must approve the record. Register before data collection starts.'].join('\n');
+  'Start date: ', 'Expected end date: ', 'Funding: ', 'Interests of each member: ', 'Guarantor (usually the senior member): ', '', 'Team:', ...(p.crew || []).map(t => '- ' + t.name + ' (' + t.role + '), ' + t.email), '', 'Remember: PROSPERO shows every member\'s name and email in public, and each member must approve the record. Register before data collection starts.'].join('\n');
 
 // ---------- start ----------
-async function load() { if (!ON) return; failed = false; try { const r = await call('list'); all = r.projects; later = r.later; orcidId = r.orcid; loaded = true; } catch (e) { failed = !loaded; } draw(); }
-function route() { const h = location.hash.slice(1); if (fixed) return; if (CON[h] && h !== 'srma') { con = h; again = false; draw(); root.scrollIntoView(); } else if (con) { con = ''; draw(); if (h) { const t = document.getElementById(h); if (t) t.scrollIntoView(); } } }
+async function load() { if (!ON) return; failed = false; try { const r = await call('list'); all = r.projects; later = r.later; orcidId = r.orcid; loaded = true; } catch (e) { failed = !loaded; } draw(); toProject(); }
+let asked = '';
+function toProject() { const h = location.hash.slice(1); if (!/^P\d+$/.test(h) || h === asked || !loaded) return; asked = h; const p = all.find(x => x.id === h); p ? details(p) : box('We can\'t find this project', el('p', {}, 'It may not be open yet, or it has been taken down.'), el('button', {class: 'main', onclick: shut}, 'See the other projects')); }
+function route() { asked = ''; toProject(); const h = location.hash.slice(1); if (/^P\d+$/.test(h)) return; if (fixed) return; if (CON[h] && h !== 'srma') { con = h; again = false; draw(); root.scrollIntoView(); } else if (con) { con = ''; draw(); if (h) { const t = document.getElementById(h); if (t) t.scrollIntoView(); } } }
 addEventListener('hashchange', route);
 if (window.CONSORTIUM_PREVIEW) window.CONSORTIUM_PREVIEW({as: async t => { shut(); token = t; me = null; sw = {}; mem.set('token', t); mem.set('swipes', null); if (t) try { setMe(await call('me')); } catch (e) {} await load(); if (t) mine(); }});
 if (!fixed && CON[location.hash.slice(1)]) con = location.hash.slice(1);

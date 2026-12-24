@@ -15,20 +15,23 @@ toc: false
 ```{=html}
 <div id="rc" class="rc"></div>
 <noscript><p>Please turn on JavaScript to see the projects.</p></noscript>
+<script src="consortium-api.js"></script>
 <script src="consortium.js"></script>
 ```
 
 ## Before you join
 
 ```{=html}
-<details class="rc-f" id="how"><summary><b>How it works</b> <span>Sign in, swipe, join. We check every project first.</span></summary><div>
+<details class="rc-f" id="how"><summary><b>How it works</b> <span>From an idea to a team, and to a published paper.</span></summary><div>
 ```
 
 1. **Sign in with your email.** We send a code, so there is no password. Then tell us what you want to do and how much time you have.
-2. **Swipe through the projects.** Right saves one, left skips it. Ask to join the ones you like, or create your own.
-3. **We check every new project** before others see it: is the question still open, can a small team do it, and is it safe for the people in it?
-4. **The project lead chooses the team.** Work starts only when there is a mentor and at least one more member, and everyone has confirmed the [team agreement](#the-team-agreement).
-5. **The team moves step by step.** The lead records the registration or ethics number before the project can go past those steps.
+2. **Swipe through the projects.** Right saves one, left skips it. Ask to join the ones you like.
+3. **Or post your own idea.** Say what help you need and what each person will do. We check it before others see it: is the question still open, can a small team do it, and is it safe for the people in it?
+4. **Share it.** Each open project has its own link for your groups. Once a day, the lead gets one email that lists the people who asked to join.
+5. **The lead chooses the team,** and can close the project to new people and open it again. Work starts only when there is a mentor and at least one more member, and everyone has confirmed the [team agreement](#the-team-agreement).
+6. **The team moves step by step.** The lead records the registration or ethics number before the project can go past those steps.
+7. **Results earn badges:** a published paper, a preprint, a conference presentation, shared data or code, or an award. We check the DOI or link before a badge shows.
 
 ```{=html}
 </div></details>
@@ -40,7 +43,7 @@ toc: false
 
 **As a team member or lead:** [students, PhD scholars, and people who finished their latest degree in the last 7 years, not counting career breaks.]{.sc-prop} [You can live in any country and must be 18 or older.]{.sc-prop}
 
-**As a mentor:** [an author of at least two published studies, or of two systematic reviews for a review, at any career stage.]{.sc-prop} Specialists, such as librarians, statisticians and developers, can join as advisers.
+**As a mentor:** press Offer to mentor and tell us what you have done. We look at each offer, and approve mentors for the types of research they know. [We look for at least two published studies, or two systematic reviews to guide a review.]{.sc-prop} A mentor says yes or no to every team. Specialists, such as librarians, statisticians and developers, can join as advisers.
 
 [During the pilot, each person leads one project at most and works in one team. Mentors and advisers can help more than one.]{.sc-prop} It costs nothing to join, and nobody is paid.
 
@@ -71,7 +74,8 @@ Other members can join without this. The project lead sees whether each person i
 - **We ask for** your name, email, country, institution, career stage, interests, experience and hours. An ORCID iD is optional. We don't ask for your phone number, address, ID numbers or CV.
 - **We keep them** in a private Google Sheet that only the organisers can open. They are not stored in this website, and your browser keeps you signed in for 14 days.
 - **A project lead sees** your name, institution, ORCID iD, career stage, country, experience, hours and note when you ask to join. Your email is shown only to your team, after you are accepted.
-- **The public sees** the project, never your email. The lead's name appears only if the lead chooses that.
+- **If you offer to mentor,** the organisers see your offer. A team sees your name, institution and email only after you say yes to it.
+- **The public sees** the project, never your email. Your name and role appear on your team's page only if you choose that, and you can change it on My page.
 - **You can delete everything** on My page, at any time. [If you haven't signed in for 12 months, we delete your details.]{.sc-prop}
 
 Joining is not a promise of a place, a finished study or a published paper.
