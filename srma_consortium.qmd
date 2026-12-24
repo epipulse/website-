@@ -1,0 +1,159 @@
+---
+title: "SRMA consortium for early career researchers"
+description: "Small mentored teams of early career researchers doing systematic reviews and meta-analyses together: open projects, how a review runs, registering on PROSPERO, and templates."
+toc: false
+---
+
+```{=html}
+<link rel="stylesheet" href="consortium.css">
+<style>
+.sc-steps{list-style:none;margin:1rem 0 1.4rem;padding:0}
+.sc-steps>li{display:grid;grid-template-columns:7.5rem 1fr;gap:0 1.2rem;padding:0 0 1.3rem}
+.sc-steps .when{font-size:.88rem;font-weight:600;color:#0e6b61;padding-top:.15rem;text-align:right}
+.sc-steps .what{border-left:2px solid #0e6b61;padding:0 0 .2rem 1.2rem;position:relative}
+.sc-steps .what::before{content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;background:#0e6b61}
+.sc-steps h3{font-size:1.1rem;margin:0 0 .25rem}
+.sc-steps p{margin:0 0 .35rem}
+.sc-roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:0 2rem;margin:1rem 0 1.2rem}
+.sc-roles div{border-top:1px solid #dde6e2;padding:.8rem 0}
+.sc-roles b{color:#0b2f2a}
+.sc-roles p{margin:.15rem 0 0;font-size:.96rem}
+@media (max-width:700px){
+ .sc-steps>li{grid-template-columns:1fr}
+ .sc-steps .when{text-align:left;padding:0 0 .1rem 1.35rem}
+ .sc-steps .what{padding-left:1.2rem}
+}
+</style>
+```
+
+# SRMA consortium for early career researchers
+
+[Learn systematic reviews by doing one, in a small team with a mentor.]{.rc-lead}
+
+```{=html}
+<div id="rc" class="rc" data-con="srma"></div>
+<noscript><p>Please turn on JavaScript to see the projects.</p></noscript>
+<script src="consortium.js"></script>
+```
+
+## How a review works
+
+```{=html}
+<details class="rc-f" id="expect"><summary><b>What to expect</b> <span>Five or six people, a few hours a week, about a year.</span></summary><div>
+```
+
+- **Team:** five or six people, with at least two reviewers and a mentor.
+- **Time:** [3 to 5 hours a week, for about a year.]{.sc-prop}
+- **Cost:** nothing to join, and nobody is paid.
+- **Before you start:** a short practice exercise. Our free [step-by-step tutorial](srma_tutorial.qmd) shows the whole path.
+
+A systematic review finds, judges and brings together all the studies on one question. A meta-analysis combines their results into one estimate, when the studies are alike enough. The [Cochrane Handbook](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-01) says reviews should be done by a team, and encourages first-time authors to work with experienced ones. Many early career researchers have no such team near them.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="roles"><summary><b>Who does what in a team</b> <span>Lead, mentor, reviewers, search, analysis, adviser.</span></summary><div>
+```
+
+```{=html}
+<div class="sc-roles">
+<div><b>Project lead</b><p>An early career member. Runs the plan, the meetings and the writing.</p></div>
+<div><b>Mentor</b><p>Checks the question, protocol, analysis and draft. Guides, and does not take over.</p></div>
+<div><b>Reviewers, at least two</b><p>Screen studies, collect data and judge risk of bias, each working separately.</p></div>
+<div><b>Search lead</b><p>Builds and records the searches, with a librarian's advice where we can get it.</p></div>
+<div><b>Analysis lead</b><p>Plans and runs the statistics. A second person repeats the main result.</p></div>
+<div><b>Topic adviser</b><p>Knows the health problem and the setting. The mentor or a member can fill this role.</p></div>
+</div>
+```
+
+
+One person can hold two roles. The project lead and the mentor are always different people.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="path"><summary><b>The path of one review</b> <span>Eight steps, from the question to the journal.</span></summary><div>
+```
+
+The months are our estimate for a small team working part-time. In a [study of 195 registered reviews](https://pubmed.ncbi.nlm.nih.gov/28242767/), finishing and publishing took 67 weeks on average, with about five authors.
+
+```{=html}
+<ol class="sc-steps">
+<li><div class="when">Month 1</div><div class="what"><h3>Question</h3><p>Write one clear question. Search PROSPERO, the Cochrane Library and PubMed for reviews that already answer it, and change or drop the question if one does.</p></div></li>
+<li><div class="when">Months 2 to 3</div><div class="what"><h3>Protocol</h3><p>Write down the methods before seeing the results, then register them on <a href="https://www.crd.york.ac.uk/prospero/">PROSPERO</a>, which is free. We register before screening starts. PROSPERO refuses reviews that have begun data extraction, and publishes a record only when every named author has approved it. It doesn't take scoping reviews, so those need another public registry.</p></div></li>
+<li><div class="when">Month 4</div><div class="what"><h3>Search</h3><p>Search at least two databases, because <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04">MEDLINE alone is not enough</a>. Add trial registers when the question is about treatments. Someone other than the search lead checks each strategy before it is run, a librarian if possible, and every search is saved with its date.</p></div></li>
+<li><div class="when">Months 4 to 6</div><div class="what"><h3>Screening by two people</h3><p>Two people decide on each study separately, without seeing each other's choice, first on titles and abstracts and then on full texts. A third person settles disagreements, in the way the protocol says.</p></div></li>
+<li><div class="when">Months 6 to 8</div><div class="what"><h3>Data and risk of bias</h3><p>Two people separately <a href="https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-05">collect the outcome data</a> and judge the risk of bias, on forms tested with a few studies first.</p></div></li>
+<li><div class="when">Months 9 to 10</div><div class="what"><h3>Analysis</h3><p>Combine results only if the studies are similar enough. If they aren't, describe them in a structured way. That is still a full review.</p></div></li>
+<li><div class="when">Months 10 to 12</div><div class="what"><h3>Writing</h3><p>Report with the <a href="https://www.prisma-statement.org/prisma-2020">PRISMA 2020</a> checklist and flow diagram, and list every change from the protocol. All authors read, correct and approve the final text.</p></div></li>
+<li><div class="when">After month 12</div><div class="what"><h3>Submission</h3><p>The team chooses a journal and answers its reviewers. This often takes several more months.</p></div></li>
+</ol>
+```
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="prospero"><summary><b>Registering on PROSPERO</b> <span>Seven steps. It is free, and comes before screening.</span></summary><div>
+```
+
+[PROSPERO](https://www.crd.york.ac.uk/prospero/) is a free public registry of review protocols. Registering shows that you chose your methods before you saw the results, and tells others that the question is taken.
+
+1. **Search PROSPERO first** for reviews like yours, and write down what makes yours different.
+2. **Fill in our [worksheet](research-templates/prospero-worksheet.docx) as a team.** If your project is on this site, My page can copy one that is partly filled in.
+3. **Agree who registers.** One member with a PROSPERO account fills in the form, and only that person sees the record in their account.
+4. **Tell every member** that PROSPERO shows their name and email in public. Each member gives their interests, even if there are none.
+5. **Choose the guarantor,** usually the mentor or another senior member, who approves the record.
+6. **Submit before screening starts.** PROSPERO doesn't accept a review once data extraction has begun. The record appears only when every named member has approved it.
+7. **Add the registration number** on My page and in your paper. If the plan changes later, add an amendment that says why.
+
+PROSPERO doesn't take scoping reviews. Register those on another public registry, such as the Open Science Framework. If you only want to practise, choose a training record, which can't become a real registration later.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="templates"><summary><b>Templates for a review</b> <span>Five Word files.</span></summary><div>
+```
+
+[Project proposal](research-templates/project-proposal.docx), [collaborator form](research-templates/collaborator-form.docx), [team agreement](research-templates/team-agreement.docx), [PROSPERO worksheet](research-templates/prospero-worksheet.docx) and [data collection form](research-templates/data-collection-form.docx). All are Word files.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="good-to-know"><summary><b>Good to know</b> <span>What we can't promise, costs, ethics and AI.</span></summary><div>
+```
+
+**What we can't promise:** that a paper will be accepted, that every review will finish, or that joining makes you an author. A question may turn out to have too few studies, or another team may publish first.
+
+**What it can cost:** some databases need a library subscription, so a team uses what its members can lawfully reach. Some journals charge authors. The consortium has no fund for this, so each team chooses a journal it can afford before it starts writing.
+
+**Ethics approval:** a review of published studies uses no patients' records. India's national guidelines say that a review protocol which follows standard guidance, and is registered in advance in a standard registry, doesn't need to go to an ethics committee ([ICMR, 2024 addendum](https://ethics.ncdirindia.org/ICMR_Ethical_Guidelines.aspx)). Your institution or your country may ask for more, so check.
+
+**Using AI:** it can suggest, but it never counts as one of the two people who decide on a study. Nobody uploads articles whose licence forbids it.
+
+**Your own studies:** nobody screens, scores or collects data from a study they helped to write.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="sources"><summary><b>Where this comes from</b> <span>Cochrane, PRISMA and PROSPERO, and what is our own choice.</span></summary><div>
+```
+
+The methods follow the Cochrane Handbook, PRISMA 2020 and PROSPERO, all linked above and last read on 24 December 2026. The rest is Epinava's own choice for the pilot. This consortium is not part of, or endorsed by, any of those organisations.
+
+```{=html}
+</div></details>
+```
+
+This is one group within the [research consortium](research_consortium.qmd). Who can join, authorship and your details follow [the same rules](research_consortium.qmd#rules) for everyone.

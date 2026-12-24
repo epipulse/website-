@@ -25,13 +25,20 @@ Clean, label and export survey data.
 - [Community](community.qmd) discussion board
 :::
 
-<!-- CONSORTIUM: the card with the SRMA consortium (srma_consortium.qmd) and the research consortium goes here once those pages exist. -->
+::: {.rs-card}
+### [Research consortium](research_consortium.qmd)
+Find people to work with, or start a project of your own. Sign-ups are not open yet.
+
+- Open project calls, for any type of study
+- [SRMA consortium](srma_consortium.qmd), for early career researchers
+:::
 :::
 
 ## Where to start
 
 | You are | Start with |
 |---|---|
+| Looking for a team or a project | [Research consortium](research_consortium.qmd) |
 | New to systematic reviews | [Review tutorial](srma_tutorial.qmd) |
 | Screening articles with a team | [Viruvi](viruvi.qmd) |
 | Holding a messy survey file | [Data cleaning workflow](ai_with_r.qmd) |

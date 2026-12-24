@@ -1,0 +1,212 @@
+---
+title: "Research consortium"
+description: "Find a team for your study or start one: systematic reviews, surveys, cohort studies, trials, qualitative research, digital health platforms and AI, for early career researchers with a mentor."
+toc: false
+---
+
+```{=html}
+<link rel="stylesheet" href="consortium.css">
+```
+
+# Research consortium
+
+[Find a team for your study, or start one, with a mentor who has done it before.]{.rc-lead}
+
+```{=html}
+<div id="rc" class="rc"></div>
+<noscript><p>Please turn on JavaScript to see the projects.</p></noscript>
+<script src="consortium.js"></script>
+```
+
+## Before you join
+
+```{=html}
+<details class="rc-f" id="how"><summary><b>How it works</b> <span>Sign in, swipe, join. We check every project first.</span></summary><div>
+```
+
+1. **Sign in with your email.** We send a code, so there is no password. Then tell us what you want to do and how much time you have.
+2. **Swipe through the projects.** Right saves one, left skips it. Ask to join the ones you like, or create your own.
+3. **We check every new project** before others see it: is the question still open, can a small team do it, and is it safe for the people in it?
+4. **The project lead chooses the team.** Work starts only when there is a mentor and at least one more member, and everyone has confirmed the [team agreement](#the-team-agreement).
+5. **The team moves step by step.** The lead records the registration or ethics number before the project can go past those steps.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="who"><summary><b>Who can join</b> <span>Students and early career researchers, with mentors. Free.</span></summary><div>
+```
+
+**As a team member or lead:** [students, PhD scholars, and people who finished their latest degree in the last 7 years, not counting career breaks.]{.sc-prop} [You can live in any country and must be 18 or older.]{.sc-prop}
+
+**As a mentor:** [an author of at least two published studies, or of two systematic reviews for a review, at any career stage.]{.sc-prop} Specialists, such as librarians, statisticians and developers, can join as advisers.
+
+[During the pilot, each person leads one project at most and works in one team. Mentors and advisers can help more than one.]{.sc-prop} It costs nothing to join, and nobody is paid.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="affiliation"><summary><b>How we check where people work</b> <span>Leads and mentors confirm it by email, a page or ORCID.</span></summary><div>
+```
+
+Everyone proves their email address when they sign in. Project leads and mentors also confirm their institution, in one of these ways:
+
+- **An institution's email.** We send a code to it. Addresses that end in .edu.in, .ac.in, .gov.in and the like are confirmed at once. We check others ourselves.
+- **A page that names you,** such as a staff list. We look at it.
+- **ORCID.** Connecting it proves that the ORCID iD is yours. It confirms your workplace only if your institution added that to your ORCID record. Entries that people type in themselves don't count.
+
+Other members can join without this. The project lead sees whether each person is confirmed.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="details"><summary><b>What happens to your details</b> <span>Kept in a private Sheet. Delete them any time.</span></summary><div>
+```
+
+- **We ask for** your name, email, country, institution, career stage, interests, experience and hours. An ORCID iD is optional. We don't ask for your phone number, address, ID numbers or CV.
+- **We keep them** in a private Google Sheet that only the organisers can open. They are not stored in this website, and your browser keeps you signed in for 14 days.
+- **A project lead sees** your name, institution, ORCID iD, career stage, country, experience, hours and note when you ask to join. Your email is shown only to your team, after you are accepted.
+- **The public sees** the project, never your email. The lead's name appears only if the lead chooses that.
+- **You can delete everything** on My page, at any time. [If you haven't signed in for 12 months, we delete your details.]{.sc-prop}
+
+Joining is not a promise of a place, a finished study or a published paper.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="templates"><summary><b>Templates</b> <span>Eight Word files, from first idea to registration.</span></summary><div>
+```
+
+Word files to fill in and keep in your team's own folder.
+
+| When | Template |
+|---|---|
+| You have an idea | [Project proposal](research-templates/project-proposal.docx) |
+| You need people | [Call for people](research-templates/call-for-people.docx) |
+| Someone joins | [Collaborator form](research-templates/collaborator-form.docx) |
+| Before the work starts | [Team agreement](research-templates/team-agreement.docx) |
+| Registering a review | [PROSPERO worksheet](research-templates/prospero-worksheet.docx) |
+| Collecting data from studies | [Data collection form](research-templates/data-collection-form.docx) |
+| Building an app or platform | [Digital platform brief](research-templates/digital-platform-brief.docx) |
+| Using AI on health data | [AI data and model plan](research-templates/ai-data-and-model-plan.docx) |
+
+```{=html}
+</div></details>
+```
+
+## Rules every team follows {#rules}
+
+```{=html}
+<details class="rc-f" id="authorship"><summary><b>Authorship</b> <span>Four things make an author. Nobody can buy a place.</span></summary><div>
+```
+
+We follow the four [ICMJE criteria](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html). An author has done **all four**: made a substantial contribution, drafted or revised the paper, approved the final version, and agreed to answer for the work.
+
+- Expected authors and their order are written down before work begins. [The team looks at the list again after the protocol, after data collection and before submission.]{.sc-prop}
+- Everyone who makes a substantial contribution is invited to draft, revise and approve. Nobody is left out by not being asked.
+- Order follows the work, not seniority. [The project lead is usually first author.]{.sc-prop}
+- Nobody can buy a place or receive one as a gift. That includes mentors, advisers and the people who run the consortium.
+- Others are thanked by name, with what they did, once they agree in writing.
+- Disagreements go to the mentor first, [then to a named person outside the team.]{.sc-prop} If that fails, the institutions decide, not the journal.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="leaving"><summary><b>If someone has to leave</b> <span>Leaving is fine, and work already done still counts.</span></summary><div>
+```
+
+Leaving is fine. Tell the project lead and hand over your files.
+
+- [If a member goes quiet for two weeks, the lead writes to them. After two more weeks, their tasks go to someone else.]{.sc-prop}
+- Work already done still counts. If it was a substantial contribution, the person is still invited to revise and approve the paper, and is an author if they do.
+- If the lead or the mentor leaves, the team pauses until someone takes their place.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="conflicts"><summary><b>Conflicts of interest and money</b> <span>Declare them when you ask to join.</span></summary><div>
+```
+
+- Everyone declares money, jobs, patents and close links to the topic when they ask to join, [and again before submission.]{.sc-prop}
+- [Nobody with a financial stake in the result joins that team, and a company with a stake can't pay for it.]{.sc-prop}
+- Epinava has no fund for projects yet. Each team agrees who pays for what before it starts, journal charges included.
+- Epinava publishes [JEAPH](https://epinava.org/jeaph/), which charges a fee after acceptance. Teams are never asked to submit to it. [During the pilot, consortium papers go to other journals.]{.sc-prop}
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="ethics"><summary><b>Studies with people or their data</b> <span>Ethics approval comes before anything is collected.</span></summary><div>
+```
+
+- The consortium doesn't give ethics approval. A team gets it from an ethics committee at an institution that takes responsibility for the study, before it collects or opens anything.
+- A trial is registered in a public registry before the first person takes part. Giving people a digital tool or a teaching programme to see its effect on their health is a trial too.
+- Patients' details never go on this website, in our Sheet, in a chat group or in a public AI tool.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="ai-data-code"><summary><b>AI, data and code</b> <span>AI helps. People check, and answer for it.</span></summary><div>
+```
+
+- AI can help, but people check it and answer for it. AI is never an author, and it never counts as one of two independent reviewers.
+- The team notes each AI tool, its version and its use, and reports it in the paper.
+- [When the paper is out, the team shares its protocol, code, and data where the law, the ethics approval and the participants allow it.]{.sc-prop}
+- Before building an app, platform or model, the team agrees in writing who owns the code, under which licence, and who keeps it running.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="conduct"><summary><b>How we treat each other</b> <span>Be kind and honest, and how to report a problem.</span></summary><div>
+```
+
+- Be kind and clear. New people are here to learn, so questions are welcome.
+- Never make up or change data, and never copy text without quoting it. Report your own mistakes early.
+- No harassment or discrimination, and no pressure to add an author or change a result.
+- If something goes wrong, tell your mentor or write to {{< var contact.email >}}. [If it concerns a mentor or an organiser, a named person outside the teams hears it.]{.sc-prop} Someone who breaks these rules can be asked to leave.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="the-team-agreement"><summary><b>The team agreement</b> <span>What each team settles in writing before it starts.</span></summary><div>
+```
+
+Each team fills in the [team agreement](research-templates/team-agreement.docx) before it starts, and every member confirms it on My page. It covers:
+
+- tasks, hours, expected authors and their order, and who is thanked;
+- interests, and who settles a disagreement;
+- what happens when someone leaves, or the project stops;
+- AI tools, files, data about people, and who owns the code and data;
+- the journal, and who pays any charge.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="sources"><summary><b>Where these rules come from</b> <span>ICMJE and EQUATOR, and what is our own choice.</span></summary><div>
+```
+
+Authorship, trial registration and ethics follow the [ICMJE recommendations](https://www.icmje.org/recommendations/), and reporting guidelines are listed by the [EQUATOR Network](https://www.equator-network.org/), last read on 24 December 2026. The rest is Epinava's own choice for the pilot. None of those organisations is part of this consortium or endorses it.
+
+```{=html}
+</div></details>
+```

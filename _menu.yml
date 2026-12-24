@@ -59,6 +59,11 @@ website:
             text: "Viruvi review app"
           - href: public_health_data_analysis.qmd
             text: "Data analysis with R"
+          - text: "---"
+          - href: research_consortium.qmd
+            text: "Research consortium"
+          - href: srma_consortium.qmd
+            text: "SRMA consortium"
       - text: "News and opportunities"
         menu:
           - href: public_health_news.qmd
