@@ -413,7 +413,7 @@ screening. Journal of Evidence and Action in Public Health [Internet].
   s.src = (m ? m.content : './') + '../report.js'; s.defer = true;
   document.body.appendChild(s);
   // account button in the top bar (account.js at the main website root)
-  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + '../account.js?v=2'; ac.defer = true; document.body.appendChild(ac);
+  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + '../account.js?v=3'; ac.defer = true; document.body.appendChild(ac);
   // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
   if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {
     if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = '/site.webmanifest'; document.head.appendChild(mf); }

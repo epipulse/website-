@@ -326,7 +326,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 <link rel="stylesheet" href="feeds.css?v=1">
 <div class="fd-hero"><h1>Funding, calls and workshops</h1><p>Grants, fellowships, CSR funding, workshops, courses and conferences for public health, checked by our team and refreshed every morning.</p></div>
-<nav class="fd-tabs" aria-label="News and opportunities"><a href="public_health_news.html" data-tab="news"><svg viewbox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"></path><path d="M17 9h3v8a2 2 0 0 1-2 2"></path><path d="M7 9h7M7 13h7M7 17h4"></path></svg>News</a><a href="opportunities.html" data-tab="all" aria-current="page"><svg viewbox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1.5"></rect><rect x="13" y="4" width="7" height="7" rx="1.5"></rect><rect x="4" y="13" width="7" height="7" rx="1.5"></rect><rect x="13" y="13" width="7" height="7" rx="1.5"></rect></svg>All opportunities</a><a href="opportunities.html?tab=calls" data-tab="calls"><svg viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M12 7v10M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.6-.6-3-1.6"></path></svg>Calls and funding</a><a href="opportunities.html?tab=workshops" data-tab="workshops"><svg viewbox="0 0 24 24"><path d="M3 9l9-4 9 4-9 4z"></path><path d="M7 11v4c0 1.5 2.2 3 5 3s5-1.5 5-3v-4"></path></svg>Workshops and courses</a><a href="opportunities.html?tab=conferences" data-tab="conferences"><svg viewbox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg>Conferences</a></nav>
+<nav class="fd-tabs" aria-label="News and opportunities"><a href="public_health_news.html" data-tab="news" title="Public health news" aria-label="Public health news"><span class="fd-ic"><svg viewbox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"></path><path d="M17 9h3v8a2 2 0 0 1-2 2"></path><path d="M7 9h7M7 13h7M7 17h4"></path></svg></span><span class="fd-lb">News</span></a><a href="opportunities.html?tab=calls" data-tab="calls" title="Calls and funding" aria-label="Calls and funding"><span class="fd-ic"><svg viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M12 7v10M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.6-.6-3-1.6"></path></svg></span><span class="fd-lb">Funding</span></a><a href="opportunities.html?tab=workshops" data-tab="workshops" title="Workshops and courses" aria-label="Workshops and courses"><span class="fd-ic"><svg viewbox="0 0 24 24"><path d="M3 9l9-4 9 4-9 4z"></path><path d="M7 11v4c0 1.5 2.2 3 5 3s5-1.5 5-3v-4"></path></svg></span><span class="fd-lb">Courses</span></a><a href="opportunities.html?tab=conferences" data-tab="conferences" title="Conferences" aria-label="Conferences"><span class="fd-ic"><svg viewbox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path></svg></span><span class="fd-lb">Events</span></a></nav>
 <div class="fd-about">
 <details>
 <summary>
@@ -340,7 +340,7 @@ How this list works
 <script src="opp-same.js?v=241224"></script>
 <script src="site-decisions.js?v=241224"></script>
 <script src="report.js?v=241224"></script>
-<script src="card-feed.js?v=241224"></script>
+<script src="card-feed.js?v=261225"></script>
 <div class="fd-bar"><input id="op-search" type="search" placeholder="Search: TB, ICMR, fellowship, workshop" aria-label="Search opportunities"></div>
 <div class="op-wrap">
   <div class="op-filters" id="op-filters" role="search" aria-label="Filters">
@@ -361,6 +361,11 @@ How this list works
   <section>
     <div class="op-top"><button id="op-filter-btn" class="fd-filter-btn" type="button" aria-controls="op-filters" aria-expanded="false">Filters <b id="op-filter-n"></b></button><p id="op-status" class="op-status">Loading…</p>
       <label class="op-sort">Sort <select id="op-sort"><option value="new">Newest first</option><option value="close">Closing soonest</option></select></label></div>
+    <details class="news-prefs" id="op-prefs">
+      <summary><span aria-hidden="true">⚙</span> Preferences <span id="op-pref-sum" class="np-sum"></span></summary>
+      <div class="np-body"><p class="np-help">Calls on the topics you pick come first; everything else follows below. The same topics are used on the news page. Saved on this device.</p>
+      <div id="op-pref-chips" class="news-filters" role="group" aria-label="Show these topics first"></div></div>
+    </details>
     <div id="op-list" class="op-list"></div>
   </section>
 </div>
@@ -380,6 +385,13 @@ How this list works
 .op-reset{margin-top:1rem;border:1px solid #0e6b61;background:#fff;color:#0e6b61;border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer}
 .op-status{color:#5f6f69;font-size:.9rem;margin:0}
 .op-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin:0 0 .6rem;flex-wrap:wrap}
+.news-prefs{border:1px solid #d6e4de;border-radius:14px;background:#fff;margin:.2rem 0 .7rem}
+.news-prefs>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:.5rem;padding:.65rem .9rem;min-height:46px;font-weight:600;color:#0b2f2a}
+.news-prefs>summary::-webkit-details-marker{display:none}.news-prefs>summary::after{content:"▾";margin-left:auto;color:#0e6b61}.news-prefs[open]>summary::after{content:"▴"}
+.np-sum{font-weight:400;font-size:.85rem;color:#4a5a55;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.np-body{padding:0 .9rem .9rem}.np-help{font-size:.85rem;color:#4a5a55;margin:0 0 .5rem}
+.news-filters{display:flex;flex-wrap:wrap;gap:.4rem}.news-filters button{border:1px solid #0e6b61;background:#fff;color:#0e6b61;border-radius:999px;padding:.35rem .9rem;font-size:.9rem;cursor:pointer;min-height:38px}.news-filters button.active{background:#0e6b61;color:#fff}
+.news-sep{display:flex;align-items:center;gap:.6rem;margin:1rem 0 .4rem;font-weight:700;color:#0e6b61;font-size:.9rem;grid-column:1/-1}.news-sep::before,.news-sep::after{content:"";flex:1;border-top:1px solid #d6e4de}
 .op-sort{font-size:.9rem;color:#33413d}.op-sort select{margin-left:.4rem;padding:.3rem .5rem;border:1px solid #b7c4bf;border-radius:8px;font:inherit}
 .op-due{font-size:.78rem;font-weight:700;border-radius:6px;padding:.12rem .5rem;align-self:flex-start;background:#e3efe9;color:#0e4c45}
 .op-due.soon{background:#fde2e2;color:#9f1239}.op-due.none{background:#f1f5f9;color:#64748b;font-weight:600}
@@ -481,8 +493,13 @@ How this list works
   function drawList() {
     const bySoon = (a, b) => (a._days === null ? 1e6 : a._days) - (b._days === null ? 1e6 : b._days);
     const byNew = (a, b) => (a.source === b.source ? (b.date || '').localeCompare(a.date || '') : a.source === 'Latest call' ? -1 : 1);
-    const rows = all.filter(x => matches(x)).sort($('op-sort').value === 'close' ? (a, b) => bySoon(a, b) || byNew(a, b) : byNew);
-    $('op-status').textContent = `${rows.length} of ${all.length} opportunities` + (updated ? ` · latest calls updated ${fmt(updated)}` : '');
+    const order = $('op-sort').value === 'close' ? (a, b) => bySoon(a, b) || byNew(a, b) : byNew;
+    const prefs = topics(), liked = x => prefs.size && (x.areas || []).some(a => prefs.has(a));
+    const match = all.filter(x => matches(x)), first = match.filter(liked).sort(order), rest = match.filter(x => !liked(x)).sort(order);
+    const rows = first.concat(rest);
+    $('op-status').textContent = `${rows.length} of ${all.length} opportunities` + (first.length ? ` · ${first.length} on your topics first` : '') + (updated ? ` · latest calls updated ${fmt(updated)}` : '');
+    $('op-pref-sum').textContent = prefs.size ? '· ' + [...prefs].join(', ') : '· all topics';
+    drawPrefs(prefs);
     OppShare.wire(rows); shown = rows;
     $('op-list').innerHTML = rows.map((x, i) => `
       <article class="op-card ${x.source === 'Standing programme' ? 'standing' : 'latest'}">
@@ -496,7 +513,19 @@ How this list works
         ${x.note ? `<p class="op-note">${esc(x.note)}</p>` : ''}
         <div class="op-meta">${x.source === 'Latest call' ? (x.listed ? 'Listed ' : 'Announced ') + esc(fmt(x.date)) : 'Deadline: ' + esc(x.deadline)} ${OppFields.isJob(x) ? '' : ' · For: ' + esc(OppFields.forText(x))}${x.supports && x.supports.length ? ' · Pays for: ' + esc(x.supports.join('; ')) : ''}</div>
         <div style="display:flex;gap:.8rem;align-items:center">${OppShare.button(x, i)}${EpinavaReport.cardButton(x.title)}<span class="ep-save-slot" data-url="${esc(x.url)}" data-title="${esc(x.title)}" data-kind="${esc(x.type)}" data-source="${esc(x.org)}" data-due="${esc(x.deadline_date || x.abstract_date || x.event_start || '')}"></span></div>
-      </article>`).join('') || '<p>No opportunities match these filters.</p>';
+      </article>`).map((h, i) => (first.length && i === 0 ? `<div class="news-sep">Your topics · ${first.length}</div>` : '') + (first.length && rest.length && i === first.length ? `<div class="news-sep">All other calls and events · ${rest.length}</div>` : '') + h).join('') || '<p>No opportunities match these filters.</p>';
+  }
+  // topics to show first: shared with the news page (same saved list)
+  const PREF = 'epinava-news-domains';
+  function topics() { try { return new Set(JSON.parse(localStorage.getItem(PREF) || '[]')); } catch (e) { return new Set(); } }
+  function drawPrefs(prefs) {
+    const names = OppFields.AREAS.filter(a => all.some(x => (x.areas || []).includes(a)) || prefs.has(a));
+    $('op-pref-chips').replaceChildren(...['All topics', ...names].map((a, i) => {
+      const b = document.createElement('button'), on = i ? prefs.has(a) : !prefs.size;
+      b.type = 'button'; b.textContent = a; b.setAttribute('aria-pressed', String(on)); if (on) b.classList.add('active');
+      b.addEventListener('click', () => { const p = topics(); if (!i) p.clear(); else if (!p.delete(a)) p.add(a); try { localStorage.setItem(PREF, JSON.stringify([...p])); } catch (e) {} drawList(); });
+      return b;
+    }));
   }
   // the first date that matters, in words
   const dueText = x => { const t = document.createElement('div'); t.innerHTML = dueBadge(x); const b = t.querySelector('.op-due'); return b && !b.classList.contains('none') ? b.textContent : ''; };
@@ -581,7 +610,7 @@ How this list works
   document.body.appendChild(s);
   // anonymous visit counter, off until its account is set (visits.js)
   // account button in the top bar (account.js)
-  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=2'; ac.defer = true; document.body.appendChild(ac);
+  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=3'; ac.defer = true; document.body.appendChild(ac);
   if (!window.EpinavaVisits) { var v = document.createElement('script'); v.src = (m ? m.content : './') + 'visits.js'; v.defer = true; document.body.appendChild(v); }
   // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
   if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {

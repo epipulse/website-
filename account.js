@@ -117,7 +117,7 @@
 .ep-acct-who small{color:#52665f}.ep-acct-who span{color:#52665f;font-size:.82rem}
 .ep-save{display:inline-flex;align-items:center;gap:.3rem;min-height:36px;padding:.2rem .7rem;border:1px solid #cfe0da;border-radius:999px;background:#fff;color:#0e6b61;font:600 .82rem/1 Inter,Roboto,system-ui,sans-serif;cursor:pointer}
 .ep-save[aria-pressed="true"]{background:#0e6b61;color:#fff;border-color:#0e6b61}
-@media (max-width:600px){.ep-acct-tx{display:none}.ep-acct-btn{padding:.25rem}.ep-acct{margin:0 .15rem}}`;
+@media (max-width:600px){.ep-acct-tx{display:none}.ep-acct-btn{padding:.25rem}.ep-acct{margin:0 .15rem}#quarto-header .navbar-container{flex-wrap:nowrap;min-width:0}#quarto-header .navbar-brand-container{margin-left:0!important;margin-right:auto!important;min-width:0}#quarto-header #quarto-search{margin-left:0!important}}`;
 
   /* save buttons on any card that has a link: pages call EpinavaAccount.saveButton(item) */
   function saveButton(item) {
@@ -144,5 +144,37 @@
     draw();
     fetchMe().then(m => { me = m; draw(); document.dispatchEvent(new CustomEvent('epinava-account', {detail: m})); if (m) pull(); });
   }
+
+  // ---- remember where you were on the page --------------------------------------------------
+  // News and calls are drawn after the page opens, so the browser cannot put you back where you were
+  // when you return from a story (phones often reload the page while the story is open). Keep the
+  // position for this page and go back to it once the cards are there.
+  (function () {
+    const KEY = 'ep-scroll:' + location.pathname + location.search;
+    const read = () => { try { return JSON.parse(sessionStorage.getItem(KEY) || 'null'); } catch (e) { return null; } };
+    const write = o => { try { sessionStorage.setItem(KEY, JSON.stringify(o)); } catch (e) {} };
+    let out = false, timer = 0;
+    const save = () => write({y: Math.round(scrollY), t: Date.now(), out});
+    addEventListener('scroll', () => { clearTimeout(timer); timer = setTimeout(save, 150); }, {passive: true});
+    addEventListener('pagehide', save);
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') save(); });
+    document.addEventListener('click', e => { const a = e.target.closest && e.target.closest('a[href]'); if (a && (a.target === '_blank' || a.host !== location.host)) { out = true; save(); } }, true);
+    addEventListener('pageshow', e => { if (e.persisted) out = false; });
+
+    const was = read();
+    const nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0] || {}).type;
+    if (!was || was.y < 200 || location.hash) return;
+    if (!(nav === 'back_forward' || nav === 'reload' || (was.out && Date.now() - was.t < 45 * 60e3))) return;
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    let stop = false; const quit = () => { stop = true; };
+    ['wheel', 'touchstart', 'keydown'].forEach(ev => addEventListener(ev, quit, {once: true, passive: true}));
+    const t0 = Date.now();
+    (function tryIt() {
+      if (stop) return;
+      const room = document.documentElement.scrollHeight - innerHeight;
+      if (room >= was.y - 5) { scrollTo(0, was.y); out = false; save(); return; }
+      if (Date.now() - t0 < 8000) setTimeout(tryIt, 120); else scrollTo(0, Math.max(0, room));
+    })();
+  })();
   document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', start) : start();
 })();

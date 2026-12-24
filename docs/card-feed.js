@@ -137,7 +137,7 @@
     function shut() {
       if (!box) return; const b = box; box = null; if (seen) seen.disconnect();
       if (b.d.open) b.d.close(); b.d.remove(); document.documentElement.classList.remove('cf-on');
-      const t = o.list.children[from]; const l = t && t.querySelector(o.title); if (l) l.focus({preventScroll: true});       // the list has not moved
+      const t = [...o.list.children].filter(k => k.querySelector(o.title))[from]; const l = t && t.querySelector(o.title); if (l) l.focus({preventScroll: true});       // the list has not moved
     }
     function close() { if (pushed) { pushed = false; history.back(); } shut(); }
     window.addEventListener('popstate', () => { pushed = false; shut(); });
@@ -148,7 +148,7 @@
       if (e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;              // open the report in a new tab as usual
       if (!a && String(window.getSelection ? getSelection() : '').length > 0) return;         // someone is marking text
       if (typeof HTMLDialogElement === 'undefined') return;                                  // an old browser: the link works as before
-      e.preventDefault(); open([...o.list.children].indexOf(c));
+      e.preventDefault(); open([...o.list.children].filter(k => k.querySelector(o.title)).indexOf(c));
     });
     return {open, close};
   }

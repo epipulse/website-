@@ -113,3 +113,22 @@
 .gj-path-stage { border-left:6px solid var(--c, #0e6b61); padding:.4rem 0 .4rem 1rem; margin:1.6rem 0; }
 .gj-path-stage h3 { margin-top:0; }
 .gj-path-stage .q { font-style:italic; color:#444; }
+
+/* phones: the 7-step coverage bar must shrink to the screen, not widen the page */
+.gj-threads, .gj-thread { min-width:0; }
+.gj-cover { grid-template-columns:repeat(7,minmax(0,1fr)); }
+.gj-cell { min-width:0; overflow:hidden; white-space:nowrap; text-overflow:ellipsis; padding:0 2px; }
+.gj-thread a { overflow-wrap:anywhere; }
+@media (max-width:600px) { .gj-thread { padding:.9rem; } .gj-cell { font-size:.62rem; } }
+
+/* phones: nothing may be wider than the screen (a wide table, box or menu made Chrome shrink the whole page) */
+main.content { min-width:0; }
+main.content input, main.content select, main.content textarea { max-width:100%; box-sizing:border-box; }
+main.content select { min-width:0; }
+@media (max-width:700px) {
+  main.content table { display:block; max-width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+  main.content td, main.content th { min-width:7.5rem; }
+}
+.gj-controls label { max-width:100%; min-width:0; }
+.gj-controls select { max-width:100%; width:auto; }
+@media (max-width:600px) { .gj-controls label:has(select) { display:flex; flex-direction:column; width:100%; } .gj-controls select { width:100%; } }
