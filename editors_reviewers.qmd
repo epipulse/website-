@@ -1,0 +1,87 @@
+---
+title: "Editors and reviewers"
+description: "Journals find reviewers and editors for public health articles, and people offer to review or edit. Everyone is verified first, and nobody's name is public."
+toc: false
+---
+
+```{=html}
+<link rel="stylesheet" href="consortium.css">
+```
+
+# Editors and reviewers
+
+[Journals find reviewers and editors here, and people offer to help. We check both sides first.]{.rc-lead}
+
+```{=html}
+<div id="rc" class="rc" data-con="edit"></div>
+<noscript><p>Please turn on JavaScript to see the calls.</p></noscript>
+<script src="consortium-api.js"></script>
+<script src="consortium.js"></script>
+```
+
+## How it works
+
+```{=html}
+<details class="rc-f" id="review"><summary><b>If you want to review or edit</b> <span>Offer once, or answer a call.</span></summary><div>
+```
+
+1. **Sign in** and confirm where you work or study.
+2. **Press Offer to review or edit.** Tell us your topics, your experience and how many you can take at a time. We look at each offer.
+3. **Editors can then ask you.** They see your topics, career stage and experience, not your name. You say yes or no each time.
+4. **Or answer a call yourself:** swipe through the calls, save the ones that fit, and press Offer to help.
+
+New to reviewing? Say so in your offer. Many journals, [JEAPH](https://epinava.org/jeaph/for-reviewers.html) among them, pair new reviewers with an experienced one.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="find"><summary><b>If you need reviewers or editors</b> <span>For editors, and for chief editors who are building a board.</span></summary><div>
+```
+
+1. **Sign in** and confirm where you work.
+2. **Press Post a call.** Give the journal, its website, your role there, and how many reviewers or editors you need.
+3. **We check the journal and your role,** then open the call.
+4. **Choose people.** You get one email a day that lists who offered. You can also ask people from the list of those who are willing.
+5. **When someone says yes,** you see each other's name and email. You then send the article through your journal's own system, never through this site.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="checks"><summary><b>How we check people and journals</b> <span>So that reviewers are who they say they are.</span></summary><div>
+```
+
+- **People** confirm their institution with a code to its email, or with a page that names them, which we look at.
+- **ORCID** counts only when its owner signs in at ORCID. Typing in someone else's number does nothing.
+- **Journals** are checked by us before a call opens. [We look for a real website, named editors, a clear peer review process and clear fees.]{.sc-prop} We don't open calls from journals that hide these.
+- An editor still checks each person before sending an article. Being on this page is not a recommendation.
+
+```{=html}
+</div></details>
+```
+
+```{=html}
+<details class="rc-f" id="rules"><summary><b>Rules for everyone</b> <span>Confidential, fair, and no conflicts of interest.</span></summary><div>
+```
+
+- **Keep articles confidential.** Calls describe the subject only, never an article's title or authors. Reviewers don't share an article, and delete it after the review.
+- **Declare your interests.** Say no if you know the authors, compete with the work or could gain from the result.
+- **Ask before you use AI.** Don't put an article into an AI tool unless the journal allows it.
+- **Ask before you involve a colleague,** and name them to the editor.
+- **Say yes only if you know the subject and have the time.** Tell the editor early if that changes.
+- **Say what people get.** Each call says how long a review may take and whether it is paid.
+- **Nobody buys or sells a good review** or a place on a board here.
+- **If something is wrong,** press "Report a problem privately" on My page. Only the organiser reads it.
+
+Epinava only helps journals and people find each other. The journal is responsible for its articles, reviews, fees and decisions. The [rules of taking part](research_consortium.qmd#epinavas-part) hold here too.
+
+These follow the [ICMJE](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/responsibilities-in-the-submission-and-peer-peview-process.html) and [COPE](https://publicationethics.org/guidance/guideline/ethical-guidelines-peer-reviewers) guidance for reviewers. The rules on calls, reports and buying a review are our own.
+
+```{=html}
+</div></details>
+```
+
+This is one group within the [research consortium](research_consortium.qmd). [Your details](research_consortium.qmd#details) are handled the same way everywhere.

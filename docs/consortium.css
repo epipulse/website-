@@ -80,3 +80,7 @@ details.rc-f:last-of-type{border-bottom:1px solid #dde6e2;margin-bottom:1.4rem}
 .rc-d dd ul{padding-left:1.1rem;margin:.2rem 0}
 .rc-d .seat{display:flex;flex-wrap:wrap;gap:.4rem .8rem;align-items:center;padding:.5rem 0;border-top:1px solid #dde6e2}.rc-d .seat label{flex:1 1 9rem;margin:0}.rc-d .seat input[type=number]{flex:0 0 5rem;width:5rem}.rc-d .seat input:last-child{flex:1 1 100%;width:100%}.rc-d .seat [hidden]{display:none}
 .rc-d .go{position:sticky;bottom:0;background:#fff;margin:.8rem 0 0;padding:.7rem 0;border-top:1px solid #dde6e2;z-index:1}
+.rc-d .gets{background:#eef6f2;border-radius:.8rem;padding:.9rem 1rem;margin:1rem 0}.rc-d .gets h3{margin-top:0}.rc-d .gets ul{margin:0 0 .5rem;padding-left:1.1rem}.rc-d .gets li{margin:.3rem 0}
+.rc-d .fair ol,.rc-d .fair ul{padding-left:1.3rem;margin:.3rem 0 .7rem}.rc-d .fair li{margin:.35rem 0;overflow-wrap:anywhere}
+.rc-d .paper{border:1px solid #c9d8d2;border-radius:.6rem;padding:.9rem 1rem;max-height:22rem;overflow:auto;font-size:.97rem}.rc-d .paper h3{margin:1rem 0 .3rem;font-size:1.02rem}.rc-d .paper h3:first-child{margin-top:0}.rc-d .paper p{margin:0 0 .5rem}
+.rc-d .two2{display:flex;gap:.7rem;align-items:flex-end;margin-bottom:.6rem}.rc-d .two2 select{flex:1;min-width:0}.rc-d .ord{flex:none;width:5rem;font-size:.92rem;font-weight:600}.rc-d .ord[hidden]{display:none}
