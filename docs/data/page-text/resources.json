@@ -10,103 +10,37 @@
   {
    "k": "p",
    "lab": "Text",
-   "t": "Free tools and guides for students, clinicians and field teams. They are in three groups. For systematic reviews, data analysis and working with other researchers, go to the [Research hub](research_hub.qmd)."
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "[Calculators](calculators.qmd)"
+   "t": "[**Growth calculator** One child or a whole class, IAP and WHO](growth_calculator.qmd)"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Score one child or family, or a whole survey file."
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Growth calculator (IAP and WHO)\n- Socioeconomic status calculator"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "[Case taking](community_medicine/index.qmd)"
+   "t": "[**Socioeconomic status calculator** Prasad, Kuppuswamy and four other scales](ses_calculator.qmd)"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Learn clinico-social cases, question by question."
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Six proformas, with viva answers"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "[CareGrid app](caregrid.qmd)"
+   "t": "[**Case taking** Six proformas, with viva answers](community_medicine/index.qmd)"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "House-by-house health surveillance for field teams."
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Visit plans, alerts and maps\n- Can be tried on a computer"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Find what you need"
-  },
-  {
-   "k": "-",
-   "lab": "Table",
-   "say": "I want to Go to --- --- Check whether a child is stunted, wasted or overweight [Growth cal"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Official sources"
+   "t": "[**CareGrid app** House-by-house surveillance for field teams](caregrid.qmd)"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Programmes and guidelines change. Check these before you quote a figure or act on it."
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- **[Ministry of Health and Family Welfare](https://www.mohfw.gov.in/):** national programmes, guidelines and circulars for India.\n- **[Indian Council of Medical Research](https://www.icmr.gov.in/):** research and ethics guidelines, and treatment workflows.\n- **[World Health Organization](https://www.who.int/):** global guidelines, fact sheets and health data.\n- **[Centers for Disease Control and Prevention](https://www.cdc.gov/):** disease information and public health guidance from the United States."
+   "t": "[**Research hub** Viruvi, the review tutorial and data cleaning in R](research_hub.qmd)"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "**How to use them:** search the site for the topic, open the document itself, note its year, and check that no later version replaces it. Cite the document and not the page that led you to it."
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Also on Epinava"
+   "t": "**Official sources:** [Health Ministry (MoHFW)](https://www.mohfw.gov.in/), [ICMR](https://www.icmr.gov.in/), [WHO](https://www.who.int/), [CDC](https://www.cdc.gov/). Check the year on a guideline before you quote it."
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "[Public health news](public_health_news.qmd), [funding, calls and workshops](opportunities.qmd), and the [health calendar for 2027](public_health_calendar.qmd) are under **News and opportunities** in the menu."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Missing something, or have a resource to share? Write to [[contact.email]]."
+   "t": "Missing something? Write to [[contact.email]]."
   }
  ]
 }

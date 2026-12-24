@@ -13,7 +13,7 @@
   {
    "k": "p",
    "lab": "Text",
-   "t": "Check one child, or a whole class or survey, against the Indian (IAP 2015) and WHO growth references. All the working happens in your browser, so nothing you enter leaves your device."
+   "t": "One child, or a whole class or survey. Nothing you enter leaves your device. [How to use it](#how-to-use-it)"
   },
   {
    "k": "p",
@@ -24,6 +24,34 @@
    "k": "p",
    "lab": "Text",
    "t": "This tool supports clinical judgement and does not replace it. Repeat an unexpected measurement before acting on it. One reading cannot show whether a child is growing well over time."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "How to use it"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "One child"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. Stay on **One child**.\n2. Choose the sex, then enter the date of birth and the date measured. If you only know the age, change **Age from**.\n3. Enter the weight and the height. Head circumference, waist, blood pressure and swelling of both feet are under **More measurements**.\n4. Tap **Calculate**.\n5. Read each card. It shows the WHO z-score, the IAP percentile from 5 to 18 years, and what they mean in words. The chart below shows where the child stands."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "A class, village or survey"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. Open **Group (CSV file)**. To see how it works first, tap **Try with made-up data**.\n2. Tap **Download blank CSV** and fill one row for each child. If your data is in Excel, use **Save as** and pick CSV.\n3. Choose your file, check that each column is matched, and tap **Calculate**.\n4. Tap **Download results (CSV)**. The last column says what was missing in any row that could not be scored."
   },
   {
    "k": "h",

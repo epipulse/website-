@@ -13,7 +13,7 @@
   {
    "k": "p",
    "lab": "Text",
-   "t": "Find the socioeconomic class of one family, or of every family in a survey file. All the working happens in your browser, so nothing you enter leaves your device."
+   "t": "One family, or every family in a survey file. Nothing you enter leaves your device. [Which scale to use](#which-scale-to-use)"
   },
   {
    "k": "p",
@@ -30,6 +30,33 @@
    "k": "-",
    "lab": "Table",
    "say": "Your study Scale You need --- --- --- Rural or urban, income known B.G. Prasad Family inco"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "How to use it: one family"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. Tap the tab for your scale.\n2. For B.G. Prasad and Kuppuswamy, choose the **month of your survey**. Use the month the income is for, not the month you analyse the data.\n3. Fill in the boxes. The class appears as soon as you finish."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "How to use it: a survey"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. Open **Group (CSV file)**, and choose whether your file holds income or the MPI indicators.\n2. Use **Download blank CSV**, or choose your own file and check the column matches.\n3. If the survey ran over several months, include a survey month for each family. Each one then gets the limits of its own month.\n4. Tap **Calculate**, then **Download results (CSV)**."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "In your paper, name the scale, the CPI-IW month and the method."
   },
   {
    "k": "h",

@@ -77,14 +77,12 @@
    "f": "calculators.qmd",
    "u": "calculators.html",
    "t": "Calculators",
-   "d": "Two free calculators for clinics, field work and surveys: child growth and socioeconomic status. What each one is for and how to use it.",
+   "d": "Two free calculators for clinics, field work and surveys: child growth and socioeconomic status.",
    "hid": false,
    "kind": "page",
-   "n": 18,
+   "n": 4,
    "by": [
-    "Data analysis with R",
-    "Research hub",
-    "Resources"
+    "Data analysis with R"
    ],
    "foot": false,
    "keep": "",
@@ -190,7 +188,7 @@
    "d": "A wiki-style guide to community medicine case taking: every proforma question linked to why it is asked, probable viva questions with answers, public health relevance and current programme updates.",
    "hid": false,
    "kind": "guide",
-   "n": 22,
+   "n": 30,
    "by": [
     "ANC / PNC Clinico-Social Proforma",
     "General Clinico-Social Proforma",
@@ -329,7 +327,7 @@
    "d": "Check a child's growth, or a whole group from a CSV file, against the IAP 2015 charts and the WHO standards. Includes the double burden index, waist and blood pressure.",
    "hid": false,
    "kind": "tool",
-   "n": 20,
+   "n": 25,
    "by": [
     "Calculators",
     "Clinico-Social Case Taking",
@@ -441,7 +439,6 @@
     "Epinava",
     "Public Health News & Updates",
     "Research hub",
-    "Resources",
     "Volunteer with Epinava"
    ],
    "foot": false,
@@ -473,8 +470,7 @@
    "n": 11,
    "by": [
     "Epinava",
-    "Funding, Calls & Workshops",
-    "Resources"
+    "Funding, Calls & Workshops"
    ],
    "foot": false,
    "keep": "",
@@ -484,13 +480,12 @@
    "f": "public_health_data_analysis.qmd",
    "u": "public_health_data_analysis.html",
    "t": "Data analysis with R",
-   "d": "Clean, label and export health data in R, with or without help from AI, and get answers to your questions. What each resource is for and how to use it.",
+   "d": "Clean, label and export health data in R, with or without help from AI, and get answers to your questions.",
    "hid": false,
    "kind": "page",
-   "n": 15,
+   "n": 12,
    "by": [
-    "Research hub",
-    "Resources"
+    "Research hub"
    ],
    "foot": false,
    "keep": "",
@@ -507,7 +502,6 @@
    "by": [
     "Epinava",
     "Funding, Calls & Workshops",
-    "Resources",
     "Volunteer with Epinava"
    ],
    "foot": false,
@@ -547,14 +541,13 @@
    "f": "research_hub.qmd",
    "u": "research_hub.html",
    "t": "Research hub",
-   "d": "Epinava's resources for researchers: systematic reviews, the Viruvi review app, and data analysis with R. What each one is for and how to use it.",
+   "d": "Epinava's tools for researchers: the Viruvi review app, a systematic review tutorial with R code, and a data cleaning workflow.",
    "hid": false,
    "kind": "page",
-   "n": 15,
+   "n": 11,
    "by": [
     "Programs",
-    "Resources",
-    "Systematic reviews"
+    "Resources"
    ],
    "foot": false,
    "keep": "",
@@ -564,10 +557,10 @@
    "f": "resources.qmd",
    "u": "resources.html",
    "t": "Resources",
-   "d": "Free calculators, case-taking guides and a field app from Epinava. What each one is for and how to use it.",
+   "d": "Free tools from Epinava: growth calculator, socioeconomic status calculator, community medicine case taking and the CareGrid field app.",
    "hid": false,
    "kind": "page",
-   "n": 19,
+   "n": 8,
    "by": [
     "Programs"
    ],
@@ -595,7 +588,7 @@
    "d": "B.G. Prasad and Kuppuswamy classes for any month since September 2020, plus Udai Pareek, Standard of Living Index, an urban asset scale and India's MPI. For one family or a CSV file.",
    "hid": false,
    "kind": "tool",
-   "n": 30,
+   "n": 35,
    "by": [
     "Calculators",
     "Clinico-Social Case Taking",
@@ -657,15 +650,12 @@
    "f": "systematic_reviews.qmd",
    "u": "systematic_reviews.html",
    "t": "Systematic reviews",
-   "d": "Learn to do a systematic review and meta-analysis, and do it with your team in Viruvi. What each resource is for and how to use it.",
+   "d": "Learn to do a systematic review and meta-analysis, and do it with your team in Viruvi.",
    "hid": false,
    "kind": "page",
-   "n": 16,
+   "n": 11,
    "by": [
-    "Data analysis with R",
-    "Research hub",
-    "Resources",
-    "Viruvi"
+    "Research hub"
    ],
    "foot": false,
    "keep": "",
@@ -697,7 +687,7 @@
    "d": "Viruvi is Epinava's app for systematic reviews: protocol, search, screening, extraction, meta-analysis and the PRISMA report. What it does, how to use it, and its limits.",
    "hid": false,
    "kind": "page",
-   "n": 18,
+   "n": 15,
    "by": [
     "Research hub",
     "Systematic Review and Meta-Analysis (SRMA) Tutorial",
@@ -800,8 +790,12 @@
      "line": 1
     },
     {
-     "f": "calculators.qmd",
-     "text": "Calculators"
+     "f": "growth_calculator.qmd",
+     "text": "Growth calculator"
+    },
+    {
+     "f": "ses_calculator.qmd",
+     "text": "Socioeconomic status calculator"
     },
     {
      "f": "community_medicine/index.qmd",
@@ -818,22 +812,22 @@
    "items": [
     {
      "f": "research_hub.qmd",
-     "text": "About the hub"
+     "text": "All of the hub"
     },
     {
      "line": 1
-    },
-    {
-     "f": "systematic_reviews.qmd",
-     "text": "Systematic reviews"
     },
     {
      "f": "viruvi.qmd",
      "text": "Viruvi review app"
     },
     {
-     "f": "public_health_data_analysis.qmd",
-     "text": "Data analysis with R"
+     "f": "srma_tutorial.qmd",
+     "text": "Review tutorial"
+    },
+    {
+     "f": "ai_with_r.qmd",
+     "text": "Data cleaning in R"
     },
     {
      "line": 1
@@ -845,6 +839,17 @@
     {
      "f": "srma_consortium.qmd",
      "text": "SRMA consortium"
+    },
+    {
+     "line": 1
+    },
+    {
+     "f": "systematic_reviews.qmd",
+     "text": "Systematic reviews"
+    },
+    {
+     "f": "public_health_data_analysis.qmd",
+     "text": "Data analysis with R"
     }
    ]
   },

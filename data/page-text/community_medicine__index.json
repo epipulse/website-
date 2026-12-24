@@ -10,12 +10,37 @@
   {
    "k": "p",
    "lab": "Text",
-   "t": "A clinico-social case asks more than *what disease does this person have?* It also asks **why this person, in this family, in this place, got this disease, and what it is doing to their life**. This guide takes the standard community medicine proforma one question at a time. For each question it gives:"
+   "t": "Choose the proforma that fits your patient."
   },
   {
-   "k": "l",
-   "lab": "List",
-   "t": "- **Why we ask**: the epidemiological or social reasoning behind the question\n- **Viva**: questions examiners commonly ask, with model answers\n- **Public health relevance**: how the question links to programmes, indicators and policy\n- **Updates**: recent changes to national programmes and guidelines"
+   "k": "p",
+   "lab": "Text",
+   "t": "[**General proforma** Any person or family](general_proforma.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Antenatal and postnatal** Pregnant or recently delivered mother](anc_pnc.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Under-five child** Poor growth, malnutrition, diarrhoea, ARI](under5_pem.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Hypertension and diabetes** NCDs and heart disease risk](ncd.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Tuberculosis** Pulmonary or extrapulmonary TB](tuberculosis.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Geriatric** Elderly person](geriatric.qmd)"
   },
   {
    "k": "h",
@@ -32,7 +57,23 @@
    "k": "h",
    "lab": "Heading",
    "lv": 2,
-   "t": "Proformas"
+   "t": "What each proforma gives you"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "A clinico-social case asks more than *what disease does this person have?* It also asks **why this person, in this family, in this place, got this disease, and what it is doing to their life**. This guide takes the standard community medicine proforma one question at a time. For each question it gives:"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Why we ask**: the epidemiological or social reasoning behind the question\n- **Viva**: questions examiners commonly ask, with model answers\n- **Public health relevance**: how the question links to programmes, indicators and policy\n- **Updates**: recent changes to national programmes and guidelines"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Scales and tools in each proforma"
   },
   {
    "k": "-",

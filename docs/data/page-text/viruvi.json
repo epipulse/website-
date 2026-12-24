@@ -10,23 +10,17 @@
   {
    "k": "p",
    "lab": "Text",
-   "t": "Viruvi takes a review team from the protocol to the final report. Phones can screen by swiping, and there is no Viruvi server, so your review stays on your devices and in your own Google Drive."
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Where it stands"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "You can try Viruvi in the browser today. The demo runs with made-up articles, or your own files, and **saves nothing after you close the page**. The Windows and Android apps are not released yet, so please do not start a real review in the demo."
+   "t": "Epinava's app for doing a systematic review with your team."
   },
   {
    "k": "-",
    "lab": "Text",
    "say": "[Try the demo](https://epipulse.github.io/viruvi/demo/) [Code on GitHub](https://github.co"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**The demo saves nothing after you close it,** so do not start a real review there. The Windows and Android apps are not released yet."
   },
   {
    "k": "h",
@@ -94,20 +88,9 @@
    "t": "- **Votes in the Google Sheet are scrambled, not strongly protected.** A determined co-author could read them, or change the Sheet by hand. Agree not to.\n- **Check the statistics before you publish.** They are tested against the R package metafor, and the R script lets you repeat them.\n- **Below 10 studies,** a funnel plot and Egger's test are not reliable. The app warns you.\n- **AI is optional and only suggests.** It uses your own Gemini key, or Ollama on your computer, and never counts as a reviewer. On Gemini's free plan Google may use what you send, so do not send unpublished papers.\n- **Registries need you.** Viruvi cannot submit to PROSPERO or OSF."
   },
   {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Learn more"
-  },
-  {
    "k": "p",
    "lab": "Text",
-   "t": "New to reviews? Read the [tutorial](srma_tutorial.qmd) first. For all the resources in this group, see [Systematic reviews](systematic_reviews.qmd). Viruvi's [privacy page](https://epipulse.github.io/viruvi/privacy.html) says what is stored and where."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Questions, or want to test it with your team? Write to [[contact.email]]."
+   "t": "New to reviews? Start with the [tutorial](srma_tutorial.qmd). Viruvi's [privacy page](https://epipulse.github.io/viruvi/privacy.html) says what is stored and where. Questions? Write to [[contact.email]]."
   }
  ]
 }

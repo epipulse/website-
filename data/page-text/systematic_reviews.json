@@ -10,96 +10,49 @@
   {
    "k": "p",
    "lab": "Text",
-   "t": "A systematic review finds, checks and combines all the studies on one question. Start with the tutorial if you are new to it. Use Viruvi when your team is ready to work. This page is part of the [Research hub](research_hub.qmd)."
+   "t": "[**Try Viruvi in your browser** Screen a sample review by swiping. The demo saves nothing](https://epipulse.github.io/viruvi/demo/)"
   },
   {
-   "k": "-",
-   "lab": "Table",
-   "say": "Where you are Start with --- --- Learning the steps, or writing the analysis in R [Tutoria"
+   "k": "p",
+   "lab": "Text",
+   "t": "[**How Viruvi works** Every step, teamwork and its limits](viruvi.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Review tutorial** Twelve steps from question to report, with R code](srma_tutorial.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**SRMA consortium** Steps and templates for early career researchers. Sign-ups are not open yet](srma_consortium.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Register your protocol before you screen anything.** Ask a librarian to check your search and a statistician to check your analysis if you can."
   },
   {
    "k": "h",
    "lab": "Heading",
    "lv": 2,
-   "t": "Review tutorial"
+   "t": "How to use the tutorial"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Twelve steps from the question to the report, each with a short explanation and R code: question and protocol, search, duplicates, screening, full texts, extraction, risk of bias, meta-analysis, heterogeneity, publication bias, PRISMA diagram and reporting."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**You need:** R and RStudio to run the code. You can read it without them."
+   "t": "You need R and RStudio to run the code. You can read it without them. The example numbers are made up, and are not evidence about metformin."
   },
   {
    "k": "l",
    "lab": "List",
-   "t": "1. Read all twelve steps once, so you know what is coming.\n2. Write your question in PICO form, and write and register your protocol before you screen anything.\n3. Run the code blocks in order with the example numbers.\n4. Replace the made-up numbers with your own data, one step at a time."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**Know before you use it:** the example numbers are made up and are not evidence about metformin. Ask a librarian to check your search and a statistician to check your analysis if you can."
-  },
-  {
-   "k": "-",
-   "lab": "Text",
-   "say": "[Open the tutorial](srma_tutorial.qmd)"
+   "t": "1. Read all twelve steps once, so you know what is coming.\n2. Write your question in PICO form, and write your protocol.\n3. Run the code blocks in order with the example numbers.\n4. Replace the made-up numbers with your own data, one step at a time."
   },
   {
    "k": "h",
    "lab": "Heading",
    "lv": 2,
-   "t": "Viruvi, the review app"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Epinava's own app for a review team. It covers the protocol, search, duplicates, screening by swipe or keyboard, conflicts, data extraction, risk of bias, meta-analysis and the PRISMA report. There is no Viruvi server, so the review stays with your team."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**Today you can try it in the browser.** The demo saves nothing after you close it. The Windows and Android apps are not released yet."
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "1. Open the demo and tap **Try the sample review**.\n2. Tap **Screen**, then swipe right to include or left to exclude.\n3. Open the menu and look at **PRISMA**, **Analysis** and **Guide**."
-  },
-  {
-   "k": "-",
-   "lab": "Text",
-   "say": "[How to use Viruvi](viruvi.qmd) [Try the demo](https://epipulse.github.io/viruvi/demo/)"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "SRMA consortium"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "A group for early career researchers who want to do a systematic review with others. Its page lists the open review projects, and has the review path, the PROSPERO steps and templates. **Sign-ups are not open yet,** but the steps and templates are ready to use. Once they open:"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "1. Open the page and look through the open projects.\n2. Join one that suits you, or create a project and call for people.\n3. Agree on roles and authorship before the work starts."
-  },
-  {
-   "k": "-",
-   "lab": "Text",
-   "say": "[Open the SRMA consortium](srma_consortium.qmd)"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Guidance to follow"
+   "t": "Guidance to follow: Cochrane, PRISMA, PROSPERO"
   },
   {
    "k": "l",

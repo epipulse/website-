@@ -10,23 +10,38 @@
   {
    "k": "p",
    "lab": "Text",
-   "t": "Resources for turning a raw survey file into a clean dataset that others can check. All of them use R, which is free."
+   "t": "[**Data cleaning in R** Clean, label and export a survey file, with or without AI](ai_with_r.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Meta-analysis code** Forest plot, heterogeneity and funnel plot](srma_tutorial.qmd#meta-analysis)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Calculators** Growth and socioeconomic scores for a CSV file, no R needed](calculators.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Community board** Ask about methods, code or study design](community.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Before any AI sees your data,** remove names, phone numbers, addresses, ID numbers and free-text columns."
   },
   {
    "k": "h",
    "lab": "Heading",
    "lv": 2,
-   "t": "AI-assisted data cleaning workflow"
+   "t": "How to use the data cleaning workflow"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "A guide with R code for the work between data entry and analysis: names, types, labels, missing values and export to R, SPSS, Stata or CSV. An AI model drafts the cleaning code, and you read it before you run it. You can also use the sample code with no AI at all."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**You need:** R, RStudio and your data as a CSV file. For AI that runs on your own computer, you also need Ollama."
+   "t": "You need R, RStudio and your data as a CSV file. For AI that runs on your own computer, you also need Ollama."
   },
   {
    "k": "l",
@@ -34,42 +49,10 @@
    "t": "1. **Remove what identifies people first:** names, phone numbers, addresses, ID numbers and free-text columns. The summary made for the AI lists every different value in each text column, so nothing private should be left in them.\n2. Install R, RStudio and the packages listed under **Setting Up**.\n3. **Without AI:** go to **Sample Code Output** and change the column names to yours.\n4. **With AI:** prefer the **local model** for health data, because nothing leaves your computer. The OpenAI option sends the summary to OpenAI.\n5. Read every line the AI writes. It should not delete rows, fill in missing values or change your outcome.\n6. Run the code on a copy of the data, and compare the number of rows before and after.\n7. Export the clean file with its data dictionary, and say in your methods that AI helped to write the code."
   },
   {
-   "k": "-",
-   "lab": "Text",
-   "say": "[Open the data cleaning workflow](ai_with_r.qmd)"
-  },
-  {
    "k": "h",
    "lab": "Heading",
    "lv": 2,
-   "t": "Meta-analysis code"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "The [review tutorial](srma_tutorial.qmd) has R code for effect sizes, a forest plot, heterogeneity, subgroups and a funnel plot. Run it with the example numbers first, then with yours. It is part of [Systematic reviews](systematic_reviews.qmd)."
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Scores for a whole survey file"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "You do not need R for child growth or socioeconomic class. The [calculators](calculators.qmd) read a CSV file and give it back with the scores added, ready to open in R."
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Community discussion board"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "A place to ask about methods, code and study design, and to help others."
+   "t": "How to ask on the community board"
   },
   {
    "k": "l",
@@ -77,20 +60,9 @@
    "t": "1. Open the board and look for an earlier answer.\n2. Sign in with a GitHub account to write.\n3. Say what you are trying to do, paste the shortest code that shows the problem, and add the exact error message.\n4. Never post real patient or survey data. Make up a few rows instead."
   },
   {
-   "k": "-",
-   "lab": "Text",
-   "say": "[Open the community page](community.qmd)"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Need someone to work with you?"
-  },
-  {
    "k": "p",
    "lab": "Text",
-   "t": "See the [health data analysis and research service](health_data_analysis_service.qmd)."
+   "t": "Need someone to work with you? See the [data analysis and research service](health_data_analysis_service.qmd)."
   }
  ]
 }
