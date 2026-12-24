@@ -117,7 +117,65 @@ JEAPH tags every article with one of five levels, modelled on how ICMR groups it
 **Example:** *From trial to national guideline: how evidence on fixed-dose combinations shaped the hypertension protocol.*
 :::
 
-### Still not sure?
+## A worked example: one newborn, five levels
+
+*This is an illustrative example of how a single problem can travel along the path. The patient, studies and findings are hypothetical.*
+
+**The starting point.** A 3-week-old boy is brought to a district hospital clinic with abdominal distension, a weak, dribbling urinary stream, poor feeding and fever. On examination the bladder is palpable. Ultrasound shows bilateral hydroureteronephrosis, a thick-walled, trabeculated bladder and a dilated posterior urethra (the "keyhole" sign). A voiding cystourethrogram (VCUG) confirms **posterior urethral valves (PUV)**, the commonest cause of congenital lower urinary tract obstruction in boys. Serum creatinine is raised for his age, and he is treated for urosepsis, catheterised and referred for endoscopic valve ablation. He is now at risk of chronic kidney disease (CKD) in childhood.
+
+Looking back at his records, the public health specialist notices two things. His antenatal ultrasound had reported hydronephrosis, but this did not reach the team that examined him after birth. And no one recorded **whether he passed urine within 24 hours of birth**: the newborn check had passed him as normal, and the screening under the Rashtriya Bal Swasthya Karyakram (RBSK) did not ask the question. Most healthy newborns pass urine within the first 24 hours, so a missed or delayed first void is a simple warning sign.
+
+How this problem could move through JEAPH:
+
+| Level | Article | Design | What it adds |
+|---|---|---|---|
+| **1 · Detection and diagnosis** | *A missed first void: delayed diagnosis of posterior urethral valves in a neonate passed as normal at newborn screening* | Case report (CARE guideline), with a short commentary or letter | Names the gap: no question on the first void, and no link from the antenatal scan to the newborn check. Signed parental consent for publication. |
+| **2 · Descriptive** | *How often is the first void recorded? A record review of newborns in one district, with the frequency of antenatal hydronephrosis and age at diagnosis of PUV* | Cross-sectional record review, with a registry analysis at a paediatric nephrology centre | Shows how often the first void is missing from records, how many babies with congenital anomalies of the kidney and urinary tract (CAKUT) are diagnosed late, and their kidney function at diagnosis. |
+| **3 · Discovery** | *Why are obstructive uropathies diagnosed late? A mixed-methods study of discharge practice, antenatal scan communication and screening checklists* | Case-control study, with interviews of nurses, ANMs, ASHAs, RBSK mobile health teams and parents | Finds the causes: discharge before 24 hours, scan reports that stay with the mother, and checklists with no urinary item. |
+| **4 · Development** | *A first-void check and referral pathway for newborns: Delphi consensus and a stepped-wedge evaluation across delivery points* | Delphi study, then a pilot and a stepped-wedge cluster trial | Builds and tests a simple package: record the time of first void before discharge; ASHAs ask on home visits; refer for renal and bladder ultrasound at the District Early Intervention Centre (DEIC) if there is no void by 24 hours, a poor stream, a palpable bladder or antenatal hydronephrosis. Outcomes: age at diagnosis and creatinine at diagnosis. |
+| **5 · Delivery** | *Scaling up first-void screening through RBSK and DEICs: an implementation study*, and *Adding urinary tract obstruction to the RBSK birth-defect screen: a policy brief* | Implementation research (RE-AIM), cost analysis, policy analysis | Shows reach, fidelity and cost at scale, and supports adding the first-void question and CAKUT referral to the state's RBSK newborn screening card. |
+
+Each article cites the one before it, so a reader who lands on any of them can follow the whole thread, from one baby in a clinic to a change in the screening programme.
+
+## Keeping the thread: how articles stay linked
+
+JEAPH keeps every problem as a **thread**, so articles on the same problem form a visible chain.
+
+**For authors**
+
+- On the submission form, say which level and step your article contributes to, and list earlier JEAPH articles on the same problem (by DOI or title) in the network links section.
+- In the introduction, say what the earlier work found, and in the discussion, the next question your work leaves open (the "next questions" line of the Action Map).
+
+**For the editorial office**
+
+- At the technical check, give the manuscript a **thread name** (for example *Late diagnosis of urinary tract obstruction in newborns*). Reuse an existing thread when the problem is the same; start a new one only for a new problem.
+- Confirm the **level and step**. The level is about the article's main contribution, not its design.
+- At acceptance, record the earlier JEAPH articles it builds on. When the article is published, these become arrows in the [evidence network](network.qmd), and the thread's grid on the home page fills in that level.
+- When a thread has a gap (a level with no article), the call for papers shows it, so authors can fill it.
+
+## Ethics approval and consent: what we check
+
+Editors check ethics approval and consent at the technical check, before peer review. Authors upload the documents with the submission; they go only to the editorial office and are never shared with reviewers.
+
+**Ethics committee approval**
+
+1. **The letter itself.** A copy of the signed approval letter from the Institutional Ethics Committee (IEC) on the committee's letterhead, giving the study title, the principal investigator, the approval or reference number and the date.
+2. **The committee is registered.** In India, ethics committees that review biomedical and health research are registered with the Department of Health Research (DHR), through the [Naitik portal](https://naitik.gov.in/); committees that review clinical trials of drugs are registered with CDSCO under the New Drugs and Clinical Trials Rules, 2019. Editors check the committee's registration number.
+3. **The details match.** The title, investigator, site and dates on the letter must match the manuscript. Data collection must have started **after** the approval date and within its validity.
+4. **Trials are registered.** Trials need prospective registration in the [Clinical Trials Registry – India (CTRI)](https://ctri.nic.in/) or another WHO-recognised registry, with the number in the abstract.
+5. **When in doubt, we ask the committee.** If anything does not match, the managing editor writes to the IEC member secretary (using contact details from the institution's website, not from the letter) to confirm that the approval is genuine.
+6. **Exemptions are explained.** If the authors say approval was not needed (for example, analysis of fully anonymised public data), the committee's written exemption, or the reason under the [ICMR National Ethical Guidelines](https://ethics.ncdirindia.org/) (2017), must be given.
+
+**Consent**
+
+- **Research participants:** the manuscript states how informed consent was taken (written, or oral with a witness, and assent for children), as approved by the IEC. Editors may ask to see a blank consent form in the language used.
+- **Case reports, images and identifiable details:** a signed **consent for publication** form from the patient, or from a parent or guardian for a child, is required. It must say what will be published, that the journal is open access, and that the person can still be recognised by people who know them. JEAPH keeps the form on file and does not publish it.
+- **Deceased patients:** consent from the next of kin.
+- Faces, names, hospital numbers and dates of birth are removed even when consent is given.
+
+**If a problem is found**, the manuscript is put on hold until it is fixed. Suspected forged documents or research without approval are handled with the [COPE flowcharts](https://publicationethics.org/guidance/Flowcharts) and may be reported to the authors' institution.
+
+## Still not sure?
 
 - **Ask which question your article answers.** Each step has one question; pick the one your results answer.
 - **Your study spans two steps?** Choose the one your conclusion is about. A survey that measures prevalence *and* risk factors goes under step 2 if the headline is how common the problem is, and step 3 if it is why.

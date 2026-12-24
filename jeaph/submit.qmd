@@ -107,6 +107,9 @@ Fields marked * are required. The live preview of your Action Map is shown below
     <div class="hint">Accepted: Word, PDF, ODT, RTF, images, Excel/CSV, PowerPoint. Up to 8 files, 20 MB in total.</div>
     <label for="f-guide">Reporting guideline followed <span class="hint">(<a href="https://www.equator-network.org/" target="_blank">EQUATOR Network</a>)</span></label>
     <select id="f-guide"><option value="">Choose…</option><option>CONSORT (randomised trial)</option><option>STROBE (observational study)</option><option>PRISMA (systematic review)</option><option>COREQ / SRQR (qualitative)</option><option>StaRI (implementation study)</option><option>SQUIRE (quality improvement)</option><option>SPIRIT (trial protocol)</option><option>STARD (diagnostic accuracy)</option><option>TRIPOD (prediction model)</option><option>CHEERS (economic evaluation)</option><option>CARE (case report)</option><option>AGREE / RIGHT (guideline)</option><option>Other</option><option>Not applicable (letter, editorial, commentary)</option></select>
+    <label for="f-iec">Ethics committee approval letter <span class="hint">(PDF or image of the signed letter; needed unless ethics approval was not required)</span></label><input type="file" id="f-iec" accept=".pdf,.png,.jpg,.jpeg">
+    <label for="f-consent">Consent for publication <span class="hint">(signed form; needed for case reports and for any photo or detail that could identify a person)</span></label><input type="file" id="f-consent" accept=".pdf,.png,.jpg,.jpeg">
+    <p class="hint">These two files go only to the editorial office, never to reviewers.</p>
     <label for="f-chk">Completed reporting checklist <span class="hint">(required for research articles)</span></label><input type="file" id="f-chk" accept=".doc,.docx,.pdf,.odt">
     <label for="f-note">Message to the editor <span class="hint">(optional)</span></label><textarea id="f-note" rows="3"></textarea>
   </fieldset>
@@ -243,8 +246,10 @@ GJ.load().then(data => {
         const em = (l.match(/[^\s,;<>]+@[^\s,;<>]+\.[^\s,;<>]+/) || [''])[0];
         return {name: l.replace(em, '').replace(/[<>,;]+/g, ' ').trim(), email: em};
       });
+      if (!$('f-iec').files[0] && !/^\s*not (required|applicable)/i.test(val('f-ethics'))) throw new Error('Please attach the ethics committee approval letter, or write "Not required" and the reason in the ethics statement.');
+      if (/case report/i.test(val('f-type')) && !$('f-consent').files[0]) throw new Error('Case reports need the signed consent for publication form.');
       if (coauthors.some(c => !c.email)) throw new Error('Each co-author line needs an email address (Name, email).');
-      const picked = [[$('f-ms').files[0], 'manuscript'], [$('f-tp').files[0], 'titlepage'], [$('f-cl').files[0], 'cover'], [$('f-chk').files[0], 'checklist'],
+      const picked = [[$('f-ms').files[0], 'manuscript'], [$('f-tp').files[0], 'titlepage'], [$('f-cl').files[0], 'cover'], [$('f-chk').files[0], 'checklist'], [$('f-iec').files[0], 'ethics'], [$('f-consent').files[0], 'consent'],
         ...[...$('f-fig').files].map(f => [f, /\.(png|jpe?g|tiff?)$/i.test(f.name) ? 'figure' : 'supplement'])].filter(x => x[0]);
       if (picked.length > 8) throw new Error('Please attach at most 8 files.');
       if (picked.reduce((n, x) => n + x[0].size, 0) > 20 * 1048576) throw new Error('The files together must be under 20 MB.');
