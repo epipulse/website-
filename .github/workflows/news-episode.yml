@@ -33,7 +33,7 @@ jobs:
           key: kokoro-model-files-v1.1
       - name: Install the backup voice
         run: |
-          pip install -q "kokoro-onnx==0.6.1" numpy
+          pip install -q "kokoro-onnx==0.6.1" numpy pillow
           mkdir -p .kokoro
           base=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1
           [ -f .kokoro/kokoro-v1.0.onnx ] || curl -sSL -o .kokoro/kokoro-v1.0.onnx $base/kokoro-v1.0.onnx
@@ -42,6 +42,13 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GH_TOKEN: ${{ github.token }}
+          # YouTube (optional; nothing is uploaded until all three secrets exist and the variable YT_UPLOAD is "on")
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_UPLOAD: ${{ vars.YT_UPLOAD }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY }}
+          YT_PLAYLIST: ${{ vars.YT_PLAYLIST }}
         run: python scripts/make_episode.py
       - name: Save the transcript
         run: |

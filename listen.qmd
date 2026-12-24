@@ -113,6 +113,8 @@ page-layout: full
       if (day && !day.video && v.episode !== false) { day.video = vid; if (v.title) day.vtitle = v.title; }
       else loose.push({date: v.date || '', title: v.title || 'Video brief', video: vid, stories: [], turns: []});
     });
+    // the robot's own YouTube upload of a day's brief (used when the admin has not set a video for that day)
+    if (videoOn) (ep.episodes || []).forEach(e => { const id = ytId(e.youtube || ''), day = byDate[e.date]; if (id && day && !day.video) day.video = {id, title: e.title}; });
     items = Object.values(byDate).concat(loose).sort((x, y) => String(y.date).localeCompare(String(x.date)));
     // only one kind left: no need for the All / Audio / Video switch
     if (!audioOn || !videoOn || !items.some(x => x.video) || !items.some(x => x.audio)) document.querySelector('.ls-seg').hidden = true;

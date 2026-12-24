@@ -25,6 +25,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import decisions  # noqa: E402
 import gemini  # noqa: E402
+import youtube  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 NEWS = ROOT / "data" / "news.json"
@@ -180,11 +181,28 @@ def main():
     try:
         mp3 = ROOT / name
         ep["seconds"], ep["voice"] = make_audio(turns, mp3)
+        files = [str(mp3)]
+        mp4 = ROOT / name.replace(".mp3", ".mp4")
+        try:      # the same brief as a video, for YouTube (kept on the release, outside the repository)
+            youtube.make_video(mp3, ep, mp4); files.append(str(mp4))
+        except Exception as e:
+            print("Video not made:", e); mp4 = None
         gh("release", "delete", tag, "--yes", "--cleanup-tag", check=False)
-        gh("release", "create", tag, str(mp3), "--title", f"Public Health Brief, {day}",
+        gh("release", "create", tag, *files, "--title", f"Public Health Brief, {day}",
            "--notes", f"{title}\n\nAI-generated audio discussion. Transcript: https://epinava.org/public_health_news.html",
            "--latest=false")
         ep["audio"] = f"https://github.com/{REPO}/releases/download/{tag}/{name}"
+        if mp4:
+            ep["video_file"] = f"https://github.com/{REPO}/releases/download/{tag}/{mp4.name}"
+            try:
+                yt = youtube.upload(mp4, ep)
+                if yt and yt["privacy"] in ("public", "unlisted"):
+                    ep["youtube"] = yt["url"]          # the Listen page shows it with this day's brief
+                elif yt:
+                    print("YouTube kept the video private (the API project is not audited yet): not linked on the site")
+            except Exception as e:
+                print("YouTube upload failed (the audio is still published):", e)
+            mp4.unlink(missing_ok=True)
         mp3.unlink()
     except Exception as e:
         print("Audio not made (the transcript is still published):", e)

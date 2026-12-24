@@ -35,7 +35,7 @@ window.AdminVideos = (function () {
 
   // ---- audio: the robot's daily briefs, plus MP3 links added here ----
   function audioPart() {
-    let rows = robot.map(e => ({date: e.date, title: e.title, url: e.audio, len: mins(e.seconds), mine: false, hide: cfg.hideAudio.includes(e.date), keep: cfg.keepAudio.includes(e.date)}))
+    let rows = robot.map(e => ({date: e.date, title: e.title, url: e.audio, mp4: e.video_file || '', yt: e.youtube || '', len: mins(e.seconds), mine: false, hide: cfg.hideAudio.includes(e.date), keep: cfg.keepAudio.includes(e.date)}))
       .concat(cfg.audio.map((a, i) => ({date: a.date, title: a.title, url: a.url, len: a.duration || '', mine: true, i, hide: !!a.hide, keep: !!a.keep})))
       .sort((a, b) => b.date.localeCompare(a.date));
     const newest = (rows.find(r => !r.hide) || {}).date;
@@ -44,7 +44,7 @@ window.AdminVideos = (function () {
       <p class="adm-small">Daily briefs are made by the robot every morning. New ones show on their own; after 7 days they hide on their own, but the newest always stays. Switch any of them on or off by hand. You can also add an MP3 link.</p>
       <ul class="ls-rows">${rows.map(r => `<li class="${r.on && !cfg.audioOff ? '' : 'off'}">
         <span class="ls-ic">🎧</span><div><b>${esc(day(r.date))}</b><span class="adm-small">${esc(r.title || '')}${r.len ? ' · ' + esc(r.len) : ''}${r.mine ? ' · added by you' : ''}${r.old && !r.keep && !r.hide ? ' · older than a week, hidden on its own' : ''}</span>
-        <a href="${esc(r.url)}" target="_blank" rel="noopener" class="ls-link">${esc(String(r.url).replace(/^https?:\/\//, '').slice(0, 60))}…</a>${r.mine ? ` <button type="button" class="ls-x" data-adel="${r.i}">Delete</button>` : ''}</div>
+        <a href="${esc(r.url)}" target="_blank" rel="noopener" class="ls-link">${esc(String(r.url).replace(/^https?:\/\//, '').slice(0, 60))}…</a>${r.yt ? ` <a href="${esc(r.yt)}" target="_blank" rel="noopener" class="ls-link">On YouTube ↗</a>` : r.mp4 ? ` <a href="${esc(r.mp4)}" class="ls-link" download>Video file for YouTube (MP4)</a>` : ''}${r.mine ? ` <button type="button" class="ls-x" data-adel="${r.i}">Delete</button>` : ''}</div>
         ${r.mine ? sw(r.on, `data-amine="${r.i}" data-old="${r.old ? 1 : ''}"`, 'Show ' + r.date) : sw(r.on, `data-adate="${esc(r.date)}" data-old="${r.old ? 1 : ''}"`, 'Show ' + r.date)}</li>`).join('') || '<li class="adm-small">No audio yet.</li>'}</ul>
       <form class="ls-form" id="ls-aform" novalidate><h3>Add an MP3 link</h3>
         <div class="ls-two"><label>Date <input name="date" type="date" value="${today()}" required></label><label>Length <span class="adm-small">(optional)</span><input name="duration" placeholder="e.g. 7 min"></label></div>
