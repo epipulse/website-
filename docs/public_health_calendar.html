@@ -397,10 +397,10 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 <script>
 (async () => {
-  const data = await fetch('data/calendar-2027.json?v=241224', {cache: 'no-cache'}).then(r => r.json());
+  const data = await fetch('data/calendar-2027.json?v=241224b', {cache: 'no-cache'}).then(r => r.json());
   const health = data.events;
   // Festivals are a separate file: without it, the health calendar works as before
-  const fest = await fetch('data/festivals-2027.json?v=241224', {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null) || {events: [], sources: []};
+  const fest = await fetch('data/festivals-2027.json?v=241224b', {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null) || {events: [], sources: []};
   fest.events.forEach(e => { e.fest = true; });
   const evs = [...health, ...fest.events].sort((a, b) => a.start < b.start ? -1 : a.start > b.start ? 1 : !!a.fest - !!b.fest);
   const $ = id => document.getElementById(id);
@@ -430,7 +430,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   const gcal = e => 'https://calendar.google.com/calendar/render?action=TEMPLATE'
     + '&text=' + encodeURIComponent(e.title)
     + '&dates=' + ymd(e.start) + '/' + ymd(nextDay(e.end || e.start))
-    + '&details=' + encodeURIComponent(`${e.fest ? `${e.group} · ${e.where}${e.note ? '\n' + e.note : ''}` : `${e.scope} · ${e.theme} · ${e.organiser}`}\nFrom the Epinava Health Calendar 2027: ${location.href.split('#')[0]}`);
+    + '&details=' + encodeURIComponent(`${e.fest ? `${e.group} · ${e.where}${e.note ? '\n' + e.note : ''}` : `${e.scope} · ${e.theme} · ${e.organiser}`}\nFrom the Epinava Health Calendar 2027: ${location.origin + location.pathname}`);
   const fmt = (d, o) => new Date(d + 'T00:00').toLocaleDateString('en-IN', o);
   const today = localIso(new Date());
   let view = 'list';
