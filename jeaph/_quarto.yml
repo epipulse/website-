@@ -11,6 +11,7 @@ project:
     - data/topics.json
     - gjph.js
     - recognition.js
+    - submit-autofill.js
     - gjph.css
     - brand/*.svg
 
@@ -55,10 +56,14 @@ website:
             text: Submit a manuscript
           - href: publishing.qmd
             text: How publishing works
+          - href: portal.qmd
+            text: "My journal: follow and revise"
           - href: status.qmd
             text: Track your manuscript
       - text: Reviewers
         menu:
+          - href: portal.qmd#reviewer
+            text: "My reviews (sign in)"
           - href: for-reviewers.qmd
             text: Guidelines for reviewers
           - href: join.qmd
@@ -77,6 +82,9 @@ website:
       - href: ../index.html
         text: "← Epinava"
         aria-label: Back to the Epinava website
+      - href: portal.qmd
+        text: My journal
+        aria-label: "My journal: submissions, reviews and editing"
       - href: submit.qmd
         text: Submit
         aria-label: Submit a manuscript

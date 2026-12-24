@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-068244283d2f7d2cd7c45e58a32d4875.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-6a013efee2e51a24b684de80b89e00c7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -154,6 +154,10 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">How publishing works</span></a>
   </li>  
         <li>
+    <a class="dropdown-item" href="./portal.html">
+ <span class="dropdown-text">My journal: follow and revise</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="./status.html">
  <span class="dropdown-text">Track your manuscript</span></a>
   </li>  
@@ -164,6 +168,10 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Reviewers</span>
     </a>
     <ul class="dropdown-menu" aria-labelledby="nav-menu-reviewers">    
+        <li>
+    <a class="dropdown-item" href="./portal.html#reviewer">
+ <span class="dropdown-text">My reviews (sign in)</span></a>
+  </li>  
         <li>
     <a class="dropdown-item" href="./for-reviewers.html">
  <span class="dropdown-text">Guidelines for reviewers</span></a>
@@ -202,6 +210,10 @@ ul.task-list li input[type="checkbox"] {
   <li class="nav-item">
     <a class="nav-link" href="./../index.html"> 
 <span class="menu-text">← Epinava</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./portal.html"> 
+<span class="menu-text">My journal</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="./submit.html" aria-current="page"> 
@@ -249,7 +261,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="gjph.js"></script>
-<p>Submit online in one step: fill in the form below, attach your files and press <strong>Submit manuscript</strong>. You receive your manuscript number on screen and by email straight away. No account or sign-in is needed.</p>
+<p>Submit online in one step: attach your files, fill in the form and press <strong>Submit manuscript</strong>. You receive your manuscript number on screen and by email straight away. No account is needed, but if you <a href="./portal.html">sign in</a> your details are filled in, and you can follow the manuscript and upload revisions on <strong>My journal</strong>.</p>
 <p>Part of the form is the <strong>Action Map</strong>, a short summary that places your work on the evidence-to-action path. Not sure which step your article belongs to? See <strong><a href="./path.html">Where does my article fit?</a></strong>.</p>
 <section id="the-process" class="level2">
 <h2 class="anchored" data-anchor-id="the-process">The process</h2>
@@ -268,6 +280,23 @@ ul.task-list li input[type="checkbox"] {
 <p>Fields marked * are required. The live preview of your Action Map is shown below the form. <em>Nothing is sent until you press <strong>Submit manuscript</strong>.</em></p>
 <form class="gj-form" id="gj-form" onsubmit="return false">
   <fieldset>
+    <legend>Start here · Your two main files</legend>
+    <label for="f-ms">Anonymised manuscript * <span class="hint">(Word or PDF; no author names, affiliations or acknowledgements)</span></label><input type="file" id="f-ms" accept=".doc,.docx,.odt,.rtf,.pdf">
+    <label for="f-tp">Title page * <span class="hint">(authors, affiliations, corresponding author, funding, competing interests, acknowledgements; reviewers never see it)</span></label><input type="file" id="f-tp" accept=".doc,.docx,.odt,.rtf,.pdf">
+    <div class="af" id="af">
+      <b>Fill the form from these files</b> <span class="hint">(optional: you check every field before submitting)</span>
+      <div class="af-row"><button type="button" class="gj-btn af-b" id="af-free">Fill basic details (free)</button></div>
+      <details class="af-ai"><summary>Fill more with AI, using your own Gemini key</summary>
+        <p class="hint">Reads your two files and fills the title, authors, abstract, article type, Action Map and statements. Your key stays <b>in this browser only</b>: the files go straight from your computer to Google, and Epinava never sees the key. Get a free key at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>.</p>
+        <label for="af-key">Gemini API key</label><input type="password" id="af-key" autocomplete="off" spellcheck="false" placeholder="Paste your key">
+        <label class="af-rem"><input type="checkbox" id="af-remember"> Remember the key on this device</label>
+        <div class="af-row"><button type="button" class="gj-btn af-b" id="af-ai">Fill with AI</button></div>
+      </details>
+      <p class="hint" id="af-msg" role="status" aria-live="polite"></p>
+    </div>
+  </fieldset>
+
+  <fieldset>
     <legend>1 · Corresponding author</legend>
     <label for="f-sal">Title</label>
     <select id="f-sal"><option>Dr</option><option>Prof</option><option>Mr</option><option>Ms</option><option>Mx</option></select>
@@ -276,6 +305,32 @@ ul.task-list li input[type="checkbox"] {
     <label for="f-orcid">ORCID iD <span class="hint">(free at <a href="https://orcid.org/register" target="_blank">orcid.org</a>)</span></label><input type="text" id="f-orcid" placeholder="0000-0000-0000-0000">
     <label for="f-inst">Institution(s) of all authors</label><input type="text" id="f-inst" placeholder="e.g. AIIMS Mangalagiri; District Health Office, Guntur">
     <label for="f-country">Country</label><input type="text" id="f-country" value="India">
+    <div class="fee">
+      <b>Publication fee and waiver</b>
+      <ul class="fee-pol">
+        <li><b>Free to submit and free to review.</b> A fee is charged <b>only if the manuscript is accepted</b>: ₹3,000 for authors in India, US$35 for authors elsewhere.</li>
+        <li><b>Ask for a waiver now.</b> Every request made at submission is considered: full or partial waivers for students and postgraduate residents, unfunded work, and authors in low-income countries.</li>
+        <li><b>It cannot affect the decision.</b> Editors and reviewers never see your answer; only the editorial office does, and the invoice comes only after acceptance. <a href="for-authors.html#publication-fee-and-waivers" target="_blank">Full policy</a></li>
+      </ul>
+      <fieldset class="fee-q"><legend>Do you want to request a waiver?</legend>
+        <label><input type="radio" name="f-wv" value="no" checked=""> No</label>
+        <label><input type="radio" name="f-wv" value="full"> Yes, a full waiver</label>
+        <label><input type="radio" name="f-wv" value="partial"> Yes, a partial waiver</label>
+      </fieldset>
+      <div id="f-wv-more" hidden="">
+        <label for="f-wv-why">Reason</label>
+        <select id="f-wv-why"><option value="">Choose…</option><option>Student or postgraduate resident</option><option>No funding for this work</option><option>Author in a low-income or lower-middle-income country</option><option>Other</option></select>
+        <label for="f-wv-note">Anything the office should know <span class="hint">(optional)</span></label><textarea id="f-wv-note" rows="2"></textarea>
+      </div>
+      <fieldset class="fee-q"><legend>If accepted, who would pay the fee?</legend>
+        <label><input type="radio" name="f-pay" value="Authors" checked=""> The authors</label>
+        <label><input type="radio" name="f-pay" value="Institution"> Our institution</label>
+        <label><input type="radio" name="f-pay" value="Funder"> A research funder or grant</label>
+        <label><input type="radio" name="f-pay" value="Not decided"> Not decided yet</label>
+      </fieldset>
+      <div id="f-pay-fund" hidden=""><label for="f-funder">Funder</label><input type="text" id="f-funder" placeholder="e.g. ICMR, DBT/Wellcome India Alliance, NIH"><label for="f-grant">Grant number</label><input type="text" id="f-grant"></div>
+      <div id="f-pay-inst" hidden=""><label for="f-payinst">Institution to invoice</label><input type="text" id="f-payinst"></div>
+    </div>
     <div style="position:absolute;left:-9999px" aria-hidden="true"><label>Website <input type="text" id="f-website" tabindex="-1" autocomplete="off"></label></div>
   </fieldset>
 
@@ -332,8 +387,6 @@ Arun Kumar, arun.k@example.org"></textarea>
 
   <fieldset>
     <legend>6 · Files</legend>
-    <label for="f-ms">Anonymised manuscript * <span class="hint">(Word or PDF; no author names)</span></label><input type="file" id="f-ms" accept=".doc,.docx,.odt,.rtf,.pdf">
-    <label for="f-tp">Title page <span class="hint">(authors, affiliations, declarations)</span></label><input type="file" id="f-tp" accept=".doc,.docx,.odt,.rtf,.pdf">
     <label for="f-cl">Cover letter <span class="hint">(optional)</span></label><input type="file" id="f-cl" accept=".doc,.docx,.odt,.rtf,.pdf">
     <label for="f-fig">Figures and supplementary files <span class="hint">(optional, several allowed)</span></label><input type="file" id="f-fig" multiple="" accept=".png,.jpg,.jpeg,.tif,.tiff,.xls,.xlsx,.csv,.pdf,.doc,.docx,.pptx">
     <div class="hint">Accepted: Word, PDF, ODT, RTF, images, Excel/CSV, PowerPoint. Up to 8 files, 20 MB in total.</div>
@@ -363,7 +416,6 @@ Arun Kumar, arun.k@example.org"></textarea>
     <label><input type="checkbox" id="f-d2"> * Every author meets all four <a href="https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html" target="_blank">ICMJE authorship criteria</a> and has approved this submission; no one who qualifies has been left out.</label>
     <label><input type="checkbox" id="f-d3"> * Ethics approval and informed consent were obtained where needed, following the ICMR National Ethical Guidelines or the local equivalent.</label>
     <label><input type="checkbox" id="f-d4"> * I understand each co-author will be emailed to confirm their authorship, and that each author will submit an ICMJE disclosure form and the licence agreement if the manuscript is accepted.</label>
-    <label><input type="checkbox" id="f-waiver"> I would like to request a waiver of the publication fee (decided after acceptance; it does not affect peer review).</label>
     <p class="hint">Your details are used only to process this manuscript (see the <a href="./policies.html">journal policies</a>).</p>
   </fieldset>
 </form>
@@ -378,6 +430,16 @@ Arun Kumar, arun.k@example.org"></textarea>
 <div id="gj-result" role="status" aria-live="polite"></div>
 <p class="gj-legend">Problems submitting? Email your files to <b class="gj-email"></b> with "JEAPH submission:" and the title in the subject.</p>
 
+<style>
+.fee{margin-top:1rem;background:#fbf8ef;border:1px solid #eadfbf;border-radius:12px;padding:.8rem .9rem}
+.fee-pol{margin:.4rem 0 .6rem;padding-left:1.1rem;font-size:.9rem}.fee-pol li{margin:.2rem 0}
+.fee-q{border:0;padding:0;margin:.5rem 0}.fee-q legend{font-weight:600;font-size:.92rem;margin-bottom:.2rem}.fee-q label{display:inline-flex;align-items:center;gap:.35rem;margin:0 1rem .3rem 0;font-weight:400}
+.af{margin-top:.8rem;background:#f1f7f4;border:1px solid #cfe2da;border-radius:12px;padding:.8rem .9rem}
+.af-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0}.af-b{margin:0}
+.af-ai summary{cursor:pointer;font-weight:600;color:#0e6b61;margin:.3rem 0}.af-rem{font-weight:400!important}
+.af-filled{background:#fffbea!important}
+</style>
+<script src="submit-autofill.js?v=1"></script>
 <script>
 GJ.load().then(data => {
   const {el} = GJ, $ = id => document.getElementById(id);
@@ -390,6 +452,9 @@ GJ.load().then(data => {
   if (params.get('stage')) $('f-stage').value = params.get('stage');
 
   const mesh = [], refs = [];
+  const wv = () => (document.querySelector('[name=f-wv]:checked') || {}).value || 'no', pay = () => (document.querySelector('[name=f-pay]:checked') || {}).value || 'Authors';
+  const feeUi = () => { $('f-wv-more').hidden = wv() === 'no'; $('f-pay-fund').hidden = pay() !== 'Funder'; $('f-pay-inst').hidden = pay() !== 'Institution'; };
+  document.querySelectorAll('[name=f-wv],[name=f-pay]').forEach(r => r.addEventListener('change', feeUi));
   const val = id => $(id).value.trim();
 
   function current() {
@@ -471,6 +536,9 @@ GJ.load().then(data => {
       if (!GJ.SUBMIT_URL) throw new Error('Online submission is not open yet. Please email your files to the editorial office.');
       if (!val('f-name') || !val('f-email') || !val('f-title')) throw new Error('Please fill in your name, email and the title.');
       if (!$('f-ms').files[0]) throw new Error('Please attach the anonymised manuscript.');
+      if (!$('f-tp').files[0]) throw new Error('Please attach the title page as a separate file (it keeps the review blind).');
+      const leak = await AF.blindCheck($('f-ms').files[0], val('f-authors') + ',' + val('f-name'), val('f-email'));
+      if (leak.length && !confirm(`The anonymised manuscript seems to contain: ${leak.join(', ')}. Reviewers must not see author names. Submit anyway? (Press Cancel to fix the file.)`)) throw new Error('Please remove author names and affiliations from the anonymised manuscript, then attach it again.');
       if (!['f-d1', 'f-d2', 'f-d3', 'f-d4'].every(id => $(id).checked)) throw new Error('Please tick all four declarations.');
       const coauthors = val('f-co').split('\n').map(l => l.trim()).filter(Boolean).map(l => {
         const em = (l.match(/[^\s,;<>]+@[^\s,;<>]+\.[^\s,;<>]+/) || [''])[0];
@@ -479,6 +547,8 @@ GJ.load().then(data => {
       if (!$('f-iec').files[0] && !/^\s*not (required|applicable)/i.test(val('f-ethics'))) throw new Error('Please attach the ethics committee approval letter, or write "Not required" and the reason in the ethics statement.');
       if (/case report/i.test(val('f-type')) && !$('f-consent').files[0]) throw new Error('Case reports need the signed consent for publication form.');
       if (coauthors.some(c => !c.email)) throw new Error('Each co-author line needs an email address (Name, email).');
+      if (wv() !== 'no' && !val('f-wv-why')) throw new Error('Please choose the reason for the waiver request (in section 1).');
+      if (pay() === 'Funder' && !val('f-funder')) throw new Error('Please name the funder who would pay the fee (in section 1).');
       const picked = [[$('f-ms').files[0], 'manuscript'], [$('f-tp').files[0], 'titlepage'], [$('f-cl').files[0], 'cover'], [$('f-chk').files[0], 'checklist'], [$('f-iec').files[0], 'ethics'], [$('f-consent').files[0], 'consent'],
         ...[...$('f-fig').files].map(f => [f, /\.(png|jpe?g|tiff?)$/i.test(f.name) ? 'figure' : 'supplement'])].filter(x => x[0]);
       if (picked.length > 8) throw new Error('Please attach at most 8 files.');
@@ -488,7 +558,9 @@ GJ.load().then(data => {
       const m = current(), st = GJ.stageOf(data, m.stage);
       const payload = {salutation: val('f-sal'), name: val('f-name'), email: val('f-email'), institutions: val('f-inst'),
         country: val('f-country'), website: val('f-website'), title: m.title, authors: val('f-authors'), abstract: val('f-abstract'),
-        article_type: m.article_type, cover_note: val('f-note'), waiver: $('f-waiver').checked, orcid: val('f-orcid'), coauthors,
+        article_type: m.article_type, cover_note: val('f-note'), orcid: val('f-orcid'), coauthors,
+        waiver: wv() !== 'no', waiver_type: wv(), waiver_reason: [val('f-wv-why'), val('f-wv-note')].filter(Boolean).join(': '),
+        apc_payer: pay(), apc_funder: val('f-funder'), apc_grant: val('f-grant'), apc_institution: val('f-payinst'),
         guideline: val('f-guide'), ethics: val('f-ethics'), trial: val('f-trial'), funding: val('f-fund'), coi: val('f-coi'),
         data: val('f-data'), ai: val('f-ai'), preprint: val('f-pre'),
         declarations: {original: true, authorship: true, ethics: true, coauthors: true},
@@ -504,6 +576,7 @@ GJ.load().then(data => {
     }
   });
 
+  AF.start({$, render});
   $('gj-form').addEventListener('input', render);
   $('gj-form').addEventListener('change', render);
   render();

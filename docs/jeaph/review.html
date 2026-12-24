@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="JEAPH review desk: read the anonymised manuscript and comment line by line.">
+
+<title>Review – JEAPH</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./brand/jeaph-mark.svg" rel="icon" type="image/svg+xml">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-6a013efee2e51a24b684de80b89e00c7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="gjph.css">
+<meta property="og:title" content="Review – JEAPH">
+<meta property="og:description" content="JEAPH review desk: read the anonymised manuscript and comment line by line.">
+<meta property="og:site_name" content="JEAPH">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./brand/jeaph-logo-compact-white.svg" alt="Journal of Evidence and Action in Public Health" class="navbar-logo light-content">
+    <img src="./brand/jeaph-logo-compact-white.svg" alt="Journal of Evidence and Action in Public Health" class="navbar-logo dark-content">
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-articles" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Articles</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-articles">    
+        <li>
+    <a class="dropdown-item" href="./issues.html">
+ <span class="dropdown-text">Current issue</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./archive.html">
+ <span class="dropdown-text">All articles</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./network.html">
+ <span class="dropdown-text">Evidence network</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./topics.html">
+ <span class="dropdown-text">Topic explorer</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-authors" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Authors</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-authors">    
+        <li>
+    <a class="dropdown-item" href="./call-for-papers.html">
+ <span class="dropdown-text">Call for manuscripts</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./for-authors.html">
+ <span class="dropdown-text">Instructions for authors</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./path.html">
+ <span class="dropdown-text">Where does my article fit?</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./submit.html">
+ <span class="dropdown-text">Submit a manuscript</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./publishing.html">
+ <span class="dropdown-text">How publishing works</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./portal.html">
+ <span class="dropdown-text">My journal: follow and revise</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./status.html">
+ <span class="dropdown-text">Track your manuscript</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-reviewers" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Reviewers</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-reviewers">    
+        <li>
+    <a class="dropdown-item" href="./portal.html#reviewer">
+ <span class="dropdown-text">My reviews (sign in)</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./for-reviewers.html">
+ <span class="dropdown-text">Guidelines for reviewers</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./join.html">
+ <span class="dropdown-text">Become a reviewer or editor</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
+        <li>
+    <a class="dropdown-item" href="./about.html">
+ <span class="dropdown-text">About the journal</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./editorial-board.html">
+ <span class="dropdown-text">Editorial board</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./policies.html">
+ <span class="dropdown-text">Editorial policies</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./editorial-workflow.html">
+ <span class="dropdown-text">How the journal works</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./../index.html"> 
+<span class="menu-text">← Epinava</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./portal.html"> 
+<span class="menu-text">My journal</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./submit.html"> 
+<span class="menu-text">Submit</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Review</h1>
+</div>
+
+<div>
+  <div class="description">
+    JEAPH review desk: read the anonymised manuscript and comment line by line.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta column-page">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<script src="gjph.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<div id="rv" class="rv"><p class="rv-note">Loading…</p></div>
+
+<style>
+main.content{max-width:none!important;padding:0 .6rem!important;margin:0!important}
+#title-block-header,.quarto-title-banner{display:none}
+.rv{--top:64px}
+.rv-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding:.5rem 0;border-bottom:1px solid #dbe6e1}
+.rv-bar h1{font-size:1.05rem;margin:0;border:0;flex:1 1 260px;min-width:0;line-height:1.3}.rv-bar small{display:block;color:#4a5a55;font-weight:400}
+.rv-b{min-height:40px;padding:.35rem .9rem;border-radius:999px;border:1px solid #0e6b61;background:#fff;color:#0e6b61;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.rv-b.p{background:#0e6b61;color:#fff}.rv-b:disabled{opacity:.5}
+.rv-split{display:grid;grid-template-columns:minmax(0,1fr) 430px;gap:.8rem;height:calc(100vh - var(--top) - 70px);min-height:480px}
+.rv-doc{overflow:auto;background:#e9efed;border-radius:12px;padding:.8rem;position:relative;contain:inline-size}
+.rv-page{position:relative;margin:0 auto 14px;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.12);padding-left:42px;box-sizing:content-box}
+.rv-page canvas{display:block}
+.rv-page::after{content:"Confidential · for peer review only";position:absolute;left:42px;right:0;top:45%;text-align:center;font:700 28px system-ui,sans-serif;color:rgba(14,107,97,.07);transform:rotate(-24deg);pointer-events:none}
+.rv-gut{position:absolute;left:0;top:0;width:38px;height:100%}
+.rv-ln{position:absolute;right:4px;font:10px/1 system-ui,sans-serif;color:#94a3a0;cursor:pointer;padding:1px 2px;border-radius:3px;transform:translateY(-50%)}
+.rv-ln:hover{background:#fff3d6;color:#7a5200}.rv-ln.has{background:#f2b632;color:#0b2f2a;font-weight:700}
+.textLayer{position:absolute;top:0;bottom:0;right:0;overflow:hidden;line-height:1;text-size-adjust:none;forced-color-adjust:none;transform-origin:0 0;z-index:2}
+.textLayer span,.textLayer br{color:transparent;position:absolute;white-space:pre;cursor:text;transform-origin:0% 0%}
+.textLayer ::selection{background:rgba(242,182,50,.45)}
+.rv-hl{position:absolute;left:42px;right:0;background:rgba(242,182,50,.18);pointer-events:none;z-index:1}
+.rv-pop{position:fixed;z-index:50;display:none}.rv-pop.on{display:block}
+.rv-side{display:flex;flex-direction:column;min-height:0;background:#fff;border:1px solid #dbe6e1;border-radius:12px}
+.rv-tabs{display:flex;border-bottom:1px solid #dbe6e1;overflow-x:auto}.rv-tabs button{flex:1 0 auto;min-height:44px;border:0;background:none;font-weight:700;color:#4a5a55;cursor:pointer;padding:0 .7rem;border-bottom:3px solid transparent}
+.rv-tabs button[aria-selected=true]{color:#0e6b61;border-color:#0e6b61}
+.rv-pane{flex:1;overflow:auto;padding:.8rem}
+.rv-c{border:1px solid #e1eae6;border-left:4px solid #0e6b61;border-radius:10px;padding:.55rem .65rem;margin-bottom:.6rem;background:#fbfdfc}
+.rv-c.major{border-left-color:#c2410c}.rv-c.typo{border-left-color:#94a3a0}
+.rv-c .h{display:flex;gap:.4rem;align-items:center;font-size:.8rem;color:#4a5a55}.rv-c .h a{color:#0e6b61;font-weight:700;cursor:pointer}
+.rv-c .q{font-size:.8rem;color:#64748b;font-style:italic;margin:.25rem 0;overflow-wrap:anywhere}
+.rv-c textarea{width:100%;min-height:64px;font:inherit;font-size:.9rem;border:1px solid #cfdcd6;border-radius:8px;padding:.4rem .5rem;box-sizing:border-box}
+.rv-c select{font-size:.8rem;border:1px solid #cfdcd6;border-radius:6px;padding:.1rem .3rem}.rv-c .x{margin-left:auto;border:0;background:none;color:#a33;cursor:pointer;font-size:.8rem}
+.rv-f label{display:grid;gap:.25rem;font-weight:700;font-size:.88rem;margin-bottom:.7rem}.rv-f small{font-weight:400;color:#4a5a55}
+.rv-f textarea,.rv-f select{font:inherit;font-weight:400;font-size:.92rem;border:1px solid #cfdcd6;border-radius:8px;padding:.45rem .55rem;min-width:0}
+.rv-f textarea{min-height:90px}
+.rv-msg{font-size:.88rem;margin:.4rem 0}.rv-msg.bad{color:#a33}.rv-msg.ok{color:#0b5a50}
+.rv-note{color:#4a5a55}.rv-empty{color:#4a5a55;background:#f6faf8;border:1px dashed #cfe0d9;border-radius:10px;padding:.8rem;font-size:.9rem}
+.rv-mob{display:none}
+@media(max-width:900px){
+  .rv-split{grid-template-columns:minmax(0,1fr);height:auto}
+  .rv-doc{height:calc(100vh - var(--top) - 120px);padding:.4rem}
+  .rv-side{min-height:70vh}
+  .rv-mob{display:flex;gap:.4rem;width:100%}.rv-mob button{flex:1}
+  .rv[data-view=doc] .rv-side,.rv[data-view=side] .rv-doc{display:none}
+}
+</style>
+
+<script>
+(function () {
+  const API = GJ.SUBMIT_URL, root = document.getElementById('rv'), q = new URLSearchParams(location.search);
+  const ROW = Number(q.get('row')) || 0, MID = q.get('id') || '', EDITOR = !ROW && !!MID;
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  const token = () => { try { return JSON.parse(localStorage.getItem('epinava-rc-token')); } catch (e) { return null; } };
+  const call = async (a, o) => { const r = await fetch(API, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify(Object.assign({a, t: token()}, o || {}))}).then(x => x.json()); if (!r.ok) throw Object.assign(new Error(r.message || 'Something went wrong.'), {signIn: r.signIn}); return r; };
+  const KEY = 'jeaph-review:' + (EDITOR ? 'ed:' + MID : 'row:' + ROW);
+  const RECS = EDITOR ? ['Accept', 'Minor revision', 'Major revision', 'Reject', 'Send for (more) review'] : ['Accept', 'Minor revision', 'Major revision', 'Reject'];
+  let info = null, rep = {lines: [], general: {}, recommendation: '', confidential: '', closing: ''}, pages = [], dirty = false, side = 'lines';
+
+  if (!token()) { root.innerHTML = `<div class="rv-empty" style="margin:2rem auto;max-width:560px">Please <a href="../research_consortium.html?signin=1&back=${encodeURIComponent(location.pathname + location.search)}">sign in</a> first.</div>`; return; }
+  if (!ROW && !MID) { root.innerHTML = '<div class="rv-empty">Open this page from <a href="portal.html">My journal</a>.</div>'; return; }
+
+  async function start() {
+    try {
+      if (EDITOR) { const d = await call('editing'); info = d.manuscripts.find(m => m.id === MID); if (!info) throw new Error('This manuscript is not assigned to you.'); }
+      else { const d = await call('reviews'); info = d.reviews.find(r => r.row === ROW); if (!info) throw new Error('This review is not in your account.'); if (info.status !== 'Accepted') throw new Error(info.status === 'Report received' ? 'You have already submitted this review. Thank you!' : 'Accept the invitation first, on My journal.'); }
+    } catch (e) { root.innerHTML = `<div class="rv-empty" style="margin:2rem auto;max-width:560px">${esc(e.message)} <a href="portal.html">Back to My journal</a></div>`; return; }
+    let local = null; try { local = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
+    const server = info.draft; rep = Object.assign(rep, (local && (!server || (local.saved || 0) >= (server.saved || 0))) ? local : server || {});
+    rep.lines = rep.lines || []; rep.general = rep.general || {};
+    root.dataset.view = 'doc';
+    root.innerHTML = `<div class="rv-bar"><h1>${esc(info.title)}<small>${esc(info.id)}${info.round > 1 ? ' · revised version ' + info.round : ''}${EDITOR ? ' · editor view' : info.due ? ' · due ' + esc(info.due) : ''} · anonymised</small></h1>
+      <button class="rv-b" data-z="-1" aria-label="Smaller">−</button><button class="rv-b" data-z="1" aria-label="Larger">+</button><button class="rv-b" id="rv-save">Save draft</button><a class="rv-b" href="portal.html${EDITOR ? '#editor' : '#reviewer'}">Close</a>
+      <div class="rv-mob"><button class="rv-b p" data-v="doc">Manuscript</button><button class="rv-b" data-v="side">My ${EDITOR ? 'notes' : 'review'} (<span class="rv-n">0</span>)</button></div></div>
+      <div class="rv-split"><div class="rv-doc" id="rv-doc"><p class="rv-note">Opening the manuscript…</p></div>
+      <div class="rv-side"><div class="rv-tabs" role="tablist">${[['lines', 'Line comments'], ['general', EDITOR ? 'For authors' : 'General'], ...(EDITOR ? [['reviews', 'Reviews']] : []), ['finish', EDITOR ? 'Recommend' : 'Finish']].map(([k, l]) => `<button role="tab" data-s="${k}" aria-selected="${k === side}">${l}${k === 'lines' ? ' (<span class="rv-n">0</span>)' : ''}</button>`).join('')}</div><div class="rv-pane" id="rv-pane"></div></div></div>
+      <div class="rv-pop" id="rv-pop"><button class="rv-b p" id="rv-add">💬 Comment</button></div>`;
+    root.addEventListener('click', onClick);
+    drawSide(); loadPdf();
+    setInterval(() => { if (dirty) save(false, true); }, 90000);
+    addEventListener('beforeunload', e => { if (dirty) { keep(); } });
+  }
+
+  // ---------- the manuscript
+  let pdf = null, scale = 1;
+  async function loadPdf() {
+    const doc = document.getElementById('rv-doc');
+    try {
+      const r = await call('pdf', EDITOR ? {id: MID} : {row: ROW});
+      const bytes = Uint8Array.from(atob(r.data), c => c.charCodeAt(0));
+      pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+      pdf = await pdfjsLib.getDocument({data: bytes}).promise;
+      const first = await pdf.getPage(1), w = first.getViewport({scale: 1}).width;
+      scale = Math.max(.6, Math.min(1.6, (doc.clientWidth - 70) / w));
+      render();
+    } catch (e) { doc.innerHTML = `<div class="rv-empty">${esc(e.message || 'The manuscript could not be opened.')} You can still write your review on the right using the copy in your email; give page and line numbers in your comments.</div>`; }
+  }
+  async function render() {
+    const doc = document.getElementById('rv-doc'), top = doc.scrollTop / (doc.scrollHeight || 1); doc.innerHTML = ''; pages = [];
+    for (let n = 1; n <= pdf.numPages; n++) {
+      const page = await pdf.getPage(n), vp = page.getViewport({scale}), dpr = window.devicePixelRatio || 1;
+      const wrap = document.createElement('div'); wrap.className = 'rv-page'; wrap.dataset.page = n; wrap.style.width = vp.width + 'px'; wrap.style.height = vp.height + 'px';
+      const cv = document.createElement('canvas'); cv.width = vp.width * dpr; cv.height = vp.height * dpr; cv.style.width = vp.width + 'px'; cv.style.height = vp.height + 'px';
+      const gut = document.createElement('div'); gut.className = 'rv-gut';
+      const tl = document.createElement('div'); tl.className = 'textLayer'; tl.style.left = '42px'; tl.style.width = vp.width + 'px'; tl.style.setProperty('--scale-factor', scale);
+      wrap.append(gut, cv, tl); doc.append(wrap);
+      await page.render({canvasContext: cv.getContext('2d'), viewport: vp, transform: dpr !== 1 ? [dpr, 0, 0, dpr, 0, 0] : null}).promise;
+      const tc = await page.getTextContent();
+      await pdfjsLib.renderTextLayer({textContentSource: tc, container: tl, viewport: vp, textDivs: []}).promise;
+      // lines: text runs grouped by their height on the page, numbered from the top
+      const ys = []; tc.items.forEach(it => { if (!it.str || !it.str.trim()) return; const y = vp.convertToViewportPoint(it.transform[4], it.transform[5])[1] - (it.height || 8) * scale * .35; if (!ys.some(v => Math.abs(v - y) < 4 * scale)) ys.push(y); });
+      ys.sort((a, b) => a - b);
+      pages[n] = {wrap, ys};
+      gut.innerHTML = ys.map((y, i) => `<span class="rv-ln" data-p="${n}" data-l="${i + 1}" style="top:${y}px" title="Comment on page ${n}, line ${i + 1}">${i + 1}</span>`).join('');
+    }
+    doc.scrollTop = top * doc.scrollHeight; marks();
+  }
+  const lineAt = (n, y) => { const ys = (pages[n] || {}).ys || []; let best = 0; ys.forEach((v, i) => { if (Math.abs(v - y) < Math.abs(ys[best] - y)) best = i; }); return ys.length ? best + 1 : 1; };
+  function whereOf(node, end) {
+    const el = (node.nodeType === 3 ? node.parentElement : node), pg = el && el.closest('.rv-page'); if (!pg) return null;
+    const r = el.getBoundingClientRect(), b = pg.getBoundingClientRect();
+    return {page: Number(pg.dataset.page), line: lineAt(Number(pg.dataset.page), (end ? r.bottom - 3 : r.top + 3) - b.top)};
+  }
+  function marks() {
+    document.querySelectorAll('.rv-ln.has').forEach(x => x.classList.remove('has'));
+    rep.lines.forEach(c => { const s = document.querySelector(`.rv-ln[data-p="${c.page}"][data-l="${c.line}"]`); if (s) s.classList.add('has'); });
+    document.querySelectorAll('.rv-n').forEach(x => { x.textContent = rep.lines.length; });
+  }
+  function goTo(c) {
+    const p = pages[c.page]; if (!p) return; const doc = document.getElementById('rv-doc'), y = p.ys[c.line - 1] || 0;
+    root.dataset.view = 'doc'; setMob();
+    doc.scrollTo({top: p.wrap.offsetTop + y - 120, behavior: 'smooth'});
+    document.querySelectorAll('.rv-hl').forEach(x => x.remove());
+    const to = p.ys[(c.to || c.line) - 1] || y, hl = document.createElement('div'); hl.className = 'rv-hl'; hl.style.top = (y - 8) + 'px'; hl.style.height = (to - y + 16) + 'px'; p.wrap.append(hl); setTimeout(() => hl.remove(), 2500);
+  }
+
+  // selecting text shows a Comment button
+  let pending = null;
+  document.addEventListener('selectionchange', () => setTimeout(pick, 0));
+  function pick() {
+    const sel = getSelection(), pop = document.getElementById('rv-pop'); if (!pop) return;
+    if (!sel || sel.isCollapsed || !sel.rangeCount) { pop.classList.remove('on'); pending = null; return; }
+    const a = whereOf(sel.anchorNode), f = whereOf(sel.focusNode, true); if (!a || !f) { pop.classList.remove('on'); return; }
+    const [s, e] = (a.page < f.page || (a.page === f.page && a.line <= f.line)) ? [a, f] : [f, a];
+    pending = {page: s.page, line: s.line, to: e.page === s.page ? e.line : s.line, quote: String(sel).replace(/\s+/g, ' ').trim().slice(0, 300)};
+    const r = sel.getRangeAt(0).getBoundingClientRect(), mob = matchMedia('(max-width:900px)').matches;
+    pop.style.left = mob ? '50%' : Math.min(innerWidth - 150, r.right + 8) + 'px'; pop.style.top = mob ? 'auto' : Math.max(70, r.top - 6) + 'px';
+    pop.style.bottom = mob ? '18px' : 'auto'; pop.style.transform = mob ? 'translateX(-50%)' : 'none'; pop.classList.add('on');
+  }
+  function addLine(c) {
+    const item = Object.assign({id: Date.now().toString(36), kind: 'minor', text: ''}, c);
+    rep.lines.push(item); rep.lines.sort((x, y) => x.page - y.page || x.line - y.line); change();
+    getSelection().removeAllRanges(); document.getElementById('rv-pop').classList.remove('on');
+    side = 'lines'; root.dataset.view = 'side'; setMob(); drawSide();
+    const t = document.querySelector(`[data-c="${item.id}"] textarea`); if (t) { t.focus(); t.scrollIntoView({block: 'center'}); }
+  }
+
+  // ---------- the review panel
+  const G = EDITOR ? [['summary', 'Comments for the authors', 'What the authors must change, in order of importance. These go into the decision letter.']]
+    : [['summary', 'Summary', 'What the study did and found, in 3–5 sentences.'], ['strengths', 'Strengths', ''], ['methods', 'Methods', 'Design, sample, measurement, analysis, ethics.'], ['results', 'Results', 'Are the findings clear and supported by the data?'], ['discussion', 'Discussion and Action Map', 'Are conclusions justified? Is the step on the path right, and is any action or policy claim supported?'], ['other', 'Anything else', '']];
+  function drawSide() {
+    document.querySelectorAll('[data-s]').forEach(b => b.setAttribute('aria-selected', b.dataset.s === side));
+    const p = document.getElementById('rv-pane'); if (!p) return;
+    if (side === 'lines') p.innerHTML = rep.lines.length ? rep.lines.map(c => `<div class="rv-c ${esc(c.kind)}" data-c="${esc(c.id)}"><div class="h"><a data-go="${esc(c.id)}">Page ${c.page}, line ${c.line}${c.to && c.to !== c.line ? '–' + c.to : ''}</a>
+        <select data-k="${esc(c.id)}" aria-label="Kind of comment">${[['major', 'Major'], ['minor', 'Minor'], ['typo', 'Typo / language']].map(([v, l]) => `<option value="${v}"${v === c.kind ? ' selected' : ''}>${l}</option>`).join('')}</select><button class="x" data-del="${esc(c.id)}">Delete</button></div>
+        ${c.quote ? `<div class="q">“${esc(c.quote)}”</div>` : ''}<textarea data-t="${esc(c.id)}" placeholder="Your comment">${esc(c.text)}</textarea></div>`).join('')
+      : `<div class="rv-empty"><b>How to comment:</b> select words in the manuscript and press <b>💬 Comment</b>, or tap a line number. Each comment keeps its page and line number. Mark it Major, Minor or Typo.</div>`;
+    if (side === 'general') p.innerHTML = `<div class="rv-f">${G.map(([k, l, h]) => `<label>${l}${h ? ` <small>${h}</small>` : ''}<textarea data-g="${k}" rows="${k === 'summary' ? 6 : 4}">${esc(rep.general[k] || '')}</textarea></label>`).join('')}</div>`;
+    if (side === 'reviews') p.innerHTML = info.reviewers.filter(r => r.report).map(r => `<div class="rv-c"><div class="h"><b>${esc(r.label)}</b> · round ${r.round}${r.recommendation ? ' · recommends ' + esc(r.recommendation) : ''}</div><div style="white-space:pre-wrap;font-size:.88rem;margin-top:.3rem">${esc(r.report)}</div></div>`).join('') || '<div class="rv-empty">No reviews submitted yet.</div>';
+    if (side === 'finish') p.innerHTML = `<div class="rv-f"><label>Recommendation *<select data-f="recommendation"><option value="">Choose…</option>${RECS.map(r => `<option${r === rep.recommendation ? ' selected' : ''}>${r}</option>`).join('')}</select></label>
+        <label>Confidential comments to the ${EDITOR ? 'editorial office' : 'editor'} <small>Never shown to the authors.</small><textarea data-f="confidential">${esc(rep.confidential)}</textarea></label>
+        ${EDITOR ? '' : `<label>Closing comments <small>A final word to the authors (shown to them).</small><textarea data-f="closing">${esc(rep.closing)}</textarea></label>`}
+        <p class="rv-note" style="font-size:.86rem">${rep.lines.length} line comment${rep.lines.length === 1 ? '' : 's'}${EDITOR ? '' : `, ${G.filter(([k]) => (rep.general[k] || '').trim()).length} of ${G.length} general sections written`}. Your draft is kept on this device and saved to the journal every few minutes.</p>
+        <button class="rv-b p" id="rv-send">${EDITOR ? 'Send recommendation to the office' : 'Submit review'}</button><p class="rv-msg" id="rv-msg" role="status" aria-live="polite"></p></div>`;
+  }
+  function onClick(e) {
+    const t = e.target;
+    if (t.closest('#rv-add')) { if (pending) addLine(pending); return; }
+    const ln = t.closest('.rv-ln'); if (ln) return addLine({page: Number(ln.dataset.p), line: Number(ln.dataset.l), to: Number(ln.dataset.l), quote: ''});
+    const s = t.closest('[data-s]'); if (s) { side = s.dataset.s; drawSide(); return; }
+    const v = t.closest('[data-v]'); if (v) { root.dataset.view = v.dataset.v; setMob(); return; }
+    const z = t.closest('[data-z]'); if (z && pdf) { scale = Math.max(.5, Math.min(2.5, scale * (z.dataset.z > 0 ? 1.15 : 1 / 1.15))); render(); return; }
+    const go = t.closest('[data-go]'); if (go) return goTo(rep.lines.find(c => c.id === go.dataset.go));
+    const del = t.closest('[data-del]'); if (del && confirm('Delete this comment?')) { rep.lines = rep.lines.filter(c => c.id !== del.dataset.del); change(); drawSide(); return; }
+    if (t.closest('#rv-save')) return save(false);
+    if (t.closest('#rv-send')) return save(true);
+  }
+  function setMob() { document.querySelectorAll('[data-v]').forEach(b => b.classList.toggle('p', b.dataset.v === root.dataset.view)); }
+  root.addEventListener('input', e => {
+    const t = e.target, d = t.dataset;
+    if (d.t) { const c = rep.lines.find(x => x.id === d.t); if (c) c.text = t.value; }
+    if (d.g) rep.general[d.g] = t.value;
+    if (d.f) rep[d.f] = t.value;
+    change(false);
+  });
+  root.addEventListener('change', e => { const d = e.target.dataset; if (d.k) { const c = rep.lines.find(x => x.id === d.k); if (c) { c.kind = e.target.value; change(false); drawSide(); } } if (d.f) { rep[d.f] = e.target.value; change(false); } });
+  function keep() { rep.saved = Date.now(); try { localStorage.setItem(KEY, JSON.stringify(rep)); } catch (e) {} }
+  function change(redraw) { dirty = true; keep(); if (redraw !== false) marks(); }
+  async function save(submit, quiet) {
+    const msg = document.getElementById('rv-msg'), btn = document.getElementById(submit ? 'rv-send' : 'rv-save'), say = (cls, m) => { if (msg) { msg.className = 'rv-msg ' + cls; msg.textContent = m; } else if (!quiet) btn.textContent = m; };
+    if (submit) {
+      if (!rep.recommendation) return say('bad', 'Please choose a recommendation.');
+      const empty = rep.lines.filter(c => !String(c.text).trim()).length; if (empty) return say('bad', `${empty} line comment${empty > 1 ? 's are' : ' is'} empty: write it or delete it.`);
+      if (!confirm(EDITOR ? 'Send your recommendation to the editorial office?' : 'Submit your review? You cannot change it afterwards.')) return;
+    }
+    if (btn) btn.disabled = true; if (!quiet) say('', submit ? 'Sending…' : 'Saving…');
+    try {
+      const r = await call(EDITOR ? 'edreport' : 'report', Object.assign(EDITOR ? {id: MID} : {row: ROW}, {report: rep, submit: !!submit}));
+      dirty = false;
+      if (submit) { try { localStorage.removeItem(KEY); } catch (e) {} root.innerHTML = `<div class="rv-empty" style="margin:2rem auto;max-width:560px;font-size:1rem"><b>${esc(r.message)}</b><br><br><a class="rv-b p" href="portal.html${EDITOR ? '#editor' : '#reviewer'}">Back to My journal</a></div>`; return; }
+      if (!quiet) { if (msg) say('ok', 'Draft saved.'); else { btn.textContent = 'Saved ✓'; setTimeout(() => { btn.textContent = 'Save draft'; }, 2000); } }
+    } catch (e) { if (!quiet) say('bad', e.signIn ? 'Please sign in again (your draft is kept on this device).' : e.message); }
+    if (btn) btn.disabled = false;
+  }
+  start();
+})();
+</script>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script>
+
+(function () {  // "Report a mistake" button (report.js at the main website root, one level above the journal)
+
+  var m = document.querySelector('meta[name="quarto:offset"]');
+
+  var s = document.createElement('script');
+
+  s.src = (m ? m.content : './') + '../report.js'; s.defer = true;
+
+  document.body.appendChild(s);
+
+  // account button in the top bar (account.js at the main website root)
+
+  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + '../account.js?v=3'; ac.defer = true; document.body.appendChild(ac);
+
+  // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
+
+  if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {
+
+    if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = '/site.webmanifest'; document.head.appendChild(mf); }
+
+    if (!document.querySelector('meta[name=theme-color]')) { var tc = document.createElement('meta'); tc.name = 'theme-color'; tc.content = '#0b2f2a'; document.head.appendChild(tc); }
+
+    if ('serviceWorker' in navigator && !location.pathname.startsWith('/calc/')) navigator.serviceWorker.register('/site-sw.js', {scope: '/'}).catch(function () {});
+
+  }
+
+})();
+
+</script>
+
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/epinava\.org\/jeaph");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p><strong>Journal of Evidence and Action in Public Health</strong> · <em>Path to Action</em><br> Open access (CC BY 4.0) · Free to submit; fee only after acceptance, waivers on request · Online ISSN applied for</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="./about.html">
+<p>About</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./policies.html">
+<p>Policies</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./about.html#contact">
+<p>Contact</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

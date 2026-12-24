@@ -429,6 +429,8 @@ function invited(p, re) {
 function act(label, cls, f) { const e = errBox(), b = el('button', {class: cls}, label); b.onclick = doing(b, e, f); return el('div', {}, b, e); }
 function mine() {
   if (!me) return signIn(mine); if (!me.profile && !me.owner) return prefs(mine);
+  // came here to sign in from another page (e.g. the journal's My journal page): go back there
+  try { const b = sessionStorage.getItem('ep-back'); if (b) { sessionStorage.removeItem('ep-back'); location.href = b; return; } } catch (e) {}
   const re = async (a, o) => { setMe(await call(a, o)); await load(); mine(); };
   const lead = me.projects.filter(p => p.lead), asked = me.projects.filter(p => !p.lead && p.mine.status !== 'Invited'), ask1 = p => !p.lead && (p.toLead || p.mine.status === 'Invited'), toLead = p => p.toLead || p.mine.role === 'Project lead', inv = me.projects.filter(p => ask1(p) && !toLead(p)), run = me.projects.filter(p => ask1(p) && toLead(p));
   box('My page', el('p', {}, 'Signed in as ' + me.email), me.hold && el('div', {class: 'box'}, el('p', {}, el('b', {}, 'Your account is on hold. '), me.hold), el('p', {}, 'You can still report a problem in a project, or delete your details.')),
@@ -493,5 +495,6 @@ draw(); load();
 if (SOON && token && (API || TEST)) call('me').then(m => { if (!m.owner) return; ON = true; setMe(m); return load().then(fromOrcid); }).catch(() => {});
 else if (ON) (token ? call('me').then(setMe).catch(() => {}) : Promise.resolve()).then(fromOrcid);
 // the Sign in button in the top bar links here with ?signin=1
+try { const b = new URLSearchParams(location.search).get('back'); if (b && /^\/[\w\-./]*$/.test(b)) sessionStorage.setItem('ep-back', b); } catch (e) {}
 if (ON && /[?&]signin=1/.test(location.search)) { history.replaceState(null, '', location.pathname + location.hash); setTimeout(() => token ? mine() : signIn(mine), 0); }
 })();

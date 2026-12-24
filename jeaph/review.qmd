@@ -1,0 +1,230 @@
+---
+title: "Review"
+description: "JEAPH review desk: read the anonymised manuscript and comment line by line."
+toc: false
+page-layout: full
+title-block-banner: false
+search: false
+---
+
+```{=html}
+<script src="gjph.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<div id="rv" class="rv"><p class="rv-note">Loading…</p></div>
+
+<style>
+main.content{max-width:none!important;padding:0 .6rem!important;margin:0!important}
+#title-block-header,.quarto-title-banner{display:none}
+.rv{--top:64px}
+.rv-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;padding:.5rem 0;border-bottom:1px solid #dbe6e1}
+.rv-bar h1{font-size:1.05rem;margin:0;border:0;flex:1 1 260px;min-width:0;line-height:1.3}.rv-bar small{display:block;color:#4a5a55;font-weight:400}
+.rv-b{min-height:40px;padding:.35rem .9rem;border-radius:999px;border:1px solid #0e6b61;background:#fff;color:#0e6b61;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.rv-b.p{background:#0e6b61;color:#fff}.rv-b:disabled{opacity:.5}
+.rv-split{display:grid;grid-template-columns:minmax(0,1fr) 430px;gap:.8rem;height:calc(100vh - var(--top) - 70px);min-height:480px}
+.rv-doc{overflow:auto;background:#e9efed;border-radius:12px;padding:.8rem;position:relative;contain:inline-size}
+.rv-page{position:relative;margin:0 auto 14px;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.12);padding-left:42px;box-sizing:content-box}
+.rv-page canvas{display:block}
+.rv-page::after{content:"Confidential · for peer review only";position:absolute;left:42px;right:0;top:45%;text-align:center;font:700 28px system-ui,sans-serif;color:rgba(14,107,97,.07);transform:rotate(-24deg);pointer-events:none}
+.rv-gut{position:absolute;left:0;top:0;width:38px;height:100%}
+.rv-ln{position:absolute;right:4px;font:10px/1 system-ui,sans-serif;color:#94a3a0;cursor:pointer;padding:1px 2px;border-radius:3px;transform:translateY(-50%)}
+.rv-ln:hover{background:#fff3d6;color:#7a5200}.rv-ln.has{background:#f2b632;color:#0b2f2a;font-weight:700}
+.textLayer{position:absolute;top:0;bottom:0;right:0;overflow:hidden;line-height:1;text-size-adjust:none;forced-color-adjust:none;transform-origin:0 0;z-index:2}
+.textLayer span,.textLayer br{color:transparent;position:absolute;white-space:pre;cursor:text;transform-origin:0% 0%}
+.textLayer ::selection{background:rgba(242,182,50,.45)}
+.rv-hl{position:absolute;left:42px;right:0;background:rgba(242,182,50,.18);pointer-events:none;z-index:1}
+.rv-pop{position:fixed;z-index:50;display:none}.rv-pop.on{display:block}
+.rv-side{display:flex;flex-direction:column;min-height:0;background:#fff;border:1px solid #dbe6e1;border-radius:12px}
+.rv-tabs{display:flex;border-bottom:1px solid #dbe6e1;overflow-x:auto}.rv-tabs button{flex:1 0 auto;min-height:44px;border:0;background:none;font-weight:700;color:#4a5a55;cursor:pointer;padding:0 .7rem;border-bottom:3px solid transparent}
+.rv-tabs button[aria-selected=true]{color:#0e6b61;border-color:#0e6b61}
+.rv-pane{flex:1;overflow:auto;padding:.8rem}
+.rv-c{border:1px solid #e1eae6;border-left:4px solid #0e6b61;border-radius:10px;padding:.55rem .65rem;margin-bottom:.6rem;background:#fbfdfc}
+.rv-c.major{border-left-color:#c2410c}.rv-c.typo{border-left-color:#94a3a0}
+.rv-c .h{display:flex;gap:.4rem;align-items:center;font-size:.8rem;color:#4a5a55}.rv-c .h a{color:#0e6b61;font-weight:700;cursor:pointer}
+.rv-c .q{font-size:.8rem;color:#64748b;font-style:italic;margin:.25rem 0;overflow-wrap:anywhere}
+.rv-c textarea{width:100%;min-height:64px;font:inherit;font-size:.9rem;border:1px solid #cfdcd6;border-radius:8px;padding:.4rem .5rem;box-sizing:border-box}
+.rv-c select{font-size:.8rem;border:1px solid #cfdcd6;border-radius:6px;padding:.1rem .3rem}.rv-c .x{margin-left:auto;border:0;background:none;color:#a33;cursor:pointer;font-size:.8rem}
+.rv-f label{display:grid;gap:.25rem;font-weight:700;font-size:.88rem;margin-bottom:.7rem}.rv-f small{font-weight:400;color:#4a5a55}
+.rv-f textarea,.rv-f select{font:inherit;font-weight:400;font-size:.92rem;border:1px solid #cfdcd6;border-radius:8px;padding:.45rem .55rem;min-width:0}
+.rv-f textarea{min-height:90px}
+.rv-msg{font-size:.88rem;margin:.4rem 0}.rv-msg.bad{color:#a33}.rv-msg.ok{color:#0b5a50}
+.rv-note{color:#4a5a55}.rv-empty{color:#4a5a55;background:#f6faf8;border:1px dashed #cfe0d9;border-radius:10px;padding:.8rem;font-size:.9rem}
+.rv-mob{display:none}
+@media(max-width:900px){
+  .rv-split{grid-template-columns:minmax(0,1fr);height:auto}
+  .rv-doc{height:calc(100vh - var(--top) - 120px);padding:.4rem}
+  .rv-side{min-height:70vh}
+  .rv-mob{display:flex;gap:.4rem;width:100%}.rv-mob button{flex:1}
+  .rv[data-view=doc] .rv-side,.rv[data-view=side] .rv-doc{display:none}
+}
+</style>
+
+<script>
+(function () {
+  const API = GJ.SUBMIT_URL, root = document.getElementById('rv'), q = new URLSearchParams(location.search);
+  const ROW = Number(q.get('row')) || 0, MID = q.get('id') || '', EDITOR = !ROW && !!MID;
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  const token = () => { try { return JSON.parse(localStorage.getItem('epinava-rc-token')); } catch (e) { return null; } };
+  const call = async (a, o) => { const r = await fetch(API, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify(Object.assign({a, t: token()}, o || {}))}).then(x => x.json()); if (!r.ok) throw Object.assign(new Error(r.message || 'Something went wrong.'), {signIn: r.signIn}); return r; };
+  const KEY = 'jeaph-review:' + (EDITOR ? 'ed:' + MID : 'row:' + ROW);
+  const RECS = EDITOR ? ['Accept', 'Minor revision', 'Major revision', 'Reject', 'Send for (more) review'] : ['Accept', 'Minor revision', 'Major revision', 'Reject'];
+  let info = null, rep = {lines: [], general: {}, recommendation: '', confidential: '', closing: ''}, pages = [], dirty = false, side = 'lines';
+
+  if (!token()) { root.innerHTML = `<div class="rv-empty" style="margin:2rem auto;max-width:560px">Please <a href="../research_consortium.html?signin=1&back=${encodeURIComponent(location.pathname + location.search)}">sign in</a> first.</div>`; return; }
+  if (!ROW && !MID) { root.innerHTML = '<div class="rv-empty">Open this page from <a href="portal.html">My journal</a>.</div>'; return; }
+
+  async function start() {
+    try {
+      if (EDITOR) { const d = await call('editing'); info = d.manuscripts.find(m => m.id === MID); if (!info) throw new Error('This manuscript is not assigned to you.'); }
+      else { const d = await call('reviews'); info = d.reviews.find(r => r.row === ROW); if (!info) throw new Error('This review is not in your account.'); if (info.status !== 'Accepted') throw new Error(info.status === 'Report received' ? 'You have already submitted this review. Thank you!' : 'Accept the invitation first, on My journal.'); }
+    } catch (e) { root.innerHTML = `<div class="rv-empty" style="margin:2rem auto;max-width:560px">${esc(e.message)} <a href="portal.html">Back to My journal</a></div>`; return; }
+    let local = null; try { local = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
+    const server = info.draft; rep = Object.assign(rep, (local && (!server || (local.saved || 0) >= (server.saved || 0))) ? local : server || {});
+    rep.lines = rep.lines || []; rep.general = rep.general || {};
+    root.dataset.view = 'doc';
+    root.innerHTML = `<div class="rv-bar"><h1>${esc(info.title)}<small>${esc(info.id)}${info.round > 1 ? ' · revised version ' + info.round : ''}${EDITOR ? ' · editor view' : info.due ? ' · due ' + esc(info.due) : ''} · anonymised</small></h1>
+      <button class="rv-b" data-z="-1" aria-label="Smaller">−</button><button class="rv-b" data-z="1" aria-label="Larger">+</button><button class="rv-b" id="rv-save">Save draft</button><a class="rv-b" href="portal.html${EDITOR ? '#editor' : '#reviewer'}">Close</a>
+      <div class="rv-mob"><button class="rv-b p" data-v="doc">Manuscript</button><button class="rv-b" data-v="side">My ${EDITOR ? 'notes' : 'review'} (<span class="rv-n">0</span>)</button></div></div>
+      <div class="rv-split"><div class="rv-doc" id="rv-doc"><p class="rv-note">Opening the manuscript…</p></div>
+      <div class="rv-side"><div class="rv-tabs" role="tablist">${[['lines', 'Line comments'], ['general', EDITOR ? 'For authors' : 'General'], ...(EDITOR ? [['reviews', 'Reviews']] : []), ['finish', EDITOR ? 'Recommend' : 'Finish']].map(([k, l]) => `<button role="tab" data-s="${k}" aria-selected="${k === side}">${l}${k === 'lines' ? ' (<span class="rv-n">0</span>)' : ''}</button>`).join('')}</div><div class="rv-pane" id="rv-pane"></div></div></div>
+      <div class="rv-pop" id="rv-pop"><button class="rv-b p" id="rv-add">💬 Comment</button></div>`;
+    root.addEventListener('click', onClick);
+    drawSide(); loadPdf();
+    setInterval(() => { if (dirty) save(false, true); }, 90000);
+    addEventListener('beforeunload', e => { if (dirty) { keep(); } });
+  }
+
+  // ---------- the manuscript
+  let pdf = null, scale = 1;
+  async function loadPdf() {
+    const doc = document.getElementById('rv-doc');
+    try {
+      const r = await call('pdf', EDITOR ? {id: MID} : {row: ROW});
+      const bytes = Uint8Array.from(atob(r.data), c => c.charCodeAt(0));
+      pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+      pdf = await pdfjsLib.getDocument({data: bytes}).promise;
+      const first = await pdf.getPage(1), w = first.getViewport({scale: 1}).width;
+      scale = Math.max(.5, Math.min(1.6, (doc.clientWidth - 100) / w));
+      render();
+    } catch (e) { doc.innerHTML = `<div class="rv-empty">${esc(e.message || 'The manuscript could not be opened.')} You can still write your review on the right using the copy in your email; give page and line numbers in your comments.</div>`; }
+  }
+  async function render() {
+    const doc = document.getElementById('rv-doc'), top = doc.scrollTop / (doc.scrollHeight || 1); doc.innerHTML = ''; pages = [];
+    for (let n = 1; n <= pdf.numPages; n++) {
+      const page = await pdf.getPage(n), vp = page.getViewport({scale}), dpr = window.devicePixelRatio || 1;
+      const wrap = document.createElement('div'); wrap.className = 'rv-page'; wrap.dataset.page = n; wrap.style.width = vp.width + 'px'; wrap.style.height = vp.height + 'px';
+      const cv = document.createElement('canvas'); cv.width = vp.width * dpr; cv.height = vp.height * dpr; cv.style.width = vp.width + 'px'; cv.style.height = vp.height + 'px';
+      const gut = document.createElement('div'); gut.className = 'rv-gut';
+      const tl = document.createElement('div'); tl.className = 'textLayer'; tl.style.left = '42px'; tl.style.width = vp.width + 'px'; tl.style.setProperty('--scale-factor', scale);
+      wrap.append(gut, cv, tl); doc.append(wrap);
+      await page.render({canvasContext: cv.getContext('2d'), viewport: vp, transform: dpr !== 1 ? [dpr, 0, 0, dpr, 0, 0] : null}).promise;
+      const tc = await page.getTextContent();
+      await pdfjsLib.renderTextLayer({textContentSource: tc, container: tl, viewport: vp, textDivs: []}).promise;
+      // lines: text runs grouped by their height on the page, numbered from the top
+      const ys = []; tc.items.forEach(it => { if (!it.str || !it.str.trim()) return; const y = vp.convertToViewportPoint(it.transform[4], it.transform[5])[1] - (it.height || 8) * scale * .35; if (!ys.some(v => Math.abs(v - y) < 4 * scale)) ys.push(y); });
+      ys.sort((a, b) => a - b);
+      pages[n] = {wrap, ys};
+      gut.innerHTML = ys.map((y, i) => `<span class="rv-ln" data-p="${n}" data-l="${i + 1}" style="top:${y}px" title="Comment on page ${n}, line ${i + 1}">${i + 1}</span>`).join('');
+    }
+    doc.scrollTop = top * doc.scrollHeight; marks();
+  }
+  const lineAt = (n, y) => { const ys = (pages[n] || {}).ys || []; let best = 0; ys.forEach((v, i) => { if (Math.abs(v - y) < Math.abs(ys[best] - y)) best = i; }); return ys.length ? best + 1 : 1; };
+  function whereOf(node, end) {
+    const el = (node.nodeType === 3 ? node.parentElement : node), pg = el && el.closest('.rv-page'); if (!pg) return null;
+    const r = el.getBoundingClientRect(), b = pg.getBoundingClientRect();
+    return {page: Number(pg.dataset.page), line: lineAt(Number(pg.dataset.page), (end ? r.bottom - 3 : r.top + 3) - b.top)};
+  }
+  function marks() {
+    document.querySelectorAll('.rv-ln.has').forEach(x => x.classList.remove('has'));
+    rep.lines.forEach(c => { const s = document.querySelector(`.rv-ln[data-p="${c.page}"][data-l="${c.line}"]`); if (s) s.classList.add('has'); });
+    document.querySelectorAll('.rv-n').forEach(x => { x.textContent = rep.lines.length; });
+  }
+  function goTo(c) {
+    const p = pages[c.page]; if (!p) return; const doc = document.getElementById('rv-doc'), y = p.ys[c.line - 1] || 0;
+    root.dataset.view = 'doc'; setMob();
+    doc.scrollTo({top: p.wrap.offsetTop + y - 120, behavior: 'smooth'});
+    document.querySelectorAll('.rv-hl').forEach(x => x.remove());
+    const to = p.ys[(c.to || c.line) - 1] || y, hl = document.createElement('div'); hl.className = 'rv-hl'; hl.style.top = (y - 8) + 'px'; hl.style.height = (to - y + 16) + 'px'; p.wrap.append(hl); setTimeout(() => hl.remove(), 2500);
+  }
+
+  // selecting text shows a Comment button
+  let pending = null;
+  document.addEventListener('selectionchange', () => setTimeout(pick, 0));
+  function pick() {
+    const sel = getSelection(), pop = document.getElementById('rv-pop'); if (!pop) return;
+    if (!sel || sel.isCollapsed || !sel.rangeCount) { pop.classList.remove('on'); pending = null; return; }
+    const a = whereOf(sel.anchorNode), f = whereOf(sel.focusNode, true); if (!a || !f) { pop.classList.remove('on'); return; }
+    const [s, e] = (a.page < f.page || (a.page === f.page && a.line <= f.line)) ? [a, f] : [f, a];
+    pending = {page: s.page, line: s.line, to: e.page === s.page ? e.line : s.line, quote: String(sel).replace(/\s+/g, ' ').trim().slice(0, 300)};
+    const r = sel.getRangeAt(0).getBoundingClientRect(), mob = matchMedia('(max-width:900px)').matches;
+    pop.style.left = mob ? '50%' : Math.min(innerWidth - 150, r.right + 8) + 'px'; pop.style.top = mob ? 'auto' : Math.max(70, r.top - 6) + 'px';
+    pop.style.bottom = mob ? '18px' : 'auto'; pop.style.transform = mob ? 'translateX(-50%)' : 'none'; pop.classList.add('on');
+  }
+  function addLine(c) {
+    const item = Object.assign({id: Date.now().toString(36), kind: 'minor', text: ''}, c);
+    rep.lines.push(item); rep.lines.sort((x, y) => x.page - y.page || x.line - y.line); change();
+    getSelection().removeAllRanges(); document.getElementById('rv-pop').classList.remove('on');
+    side = 'lines'; root.dataset.view = 'side'; setMob(); drawSide();
+    const t = document.querySelector(`[data-c="${item.id}"] textarea`); if (t) { t.focus(); t.scrollIntoView({block: 'center'}); }
+  }
+
+  // ---------- the review panel
+  const G = EDITOR ? [['summary', 'Comments for the authors', 'What the authors must change, in order of importance. These go into the decision letter.']]
+    : [['summary', 'Summary', 'What the study did and found, in 3–5 sentences.'], ['strengths', 'Strengths', ''], ['methods', 'Methods', 'Design, sample, measurement, analysis, ethics.'], ['results', 'Results', 'Are the findings clear and supported by the data?'], ['discussion', 'Discussion and Action Map', 'Are conclusions justified? Is the step on the path right, and is any action or policy claim supported?'], ['other', 'Anything else', '']];
+  function drawSide() {
+    document.querySelectorAll('[data-s]').forEach(b => b.setAttribute('aria-selected', b.dataset.s === side));
+    const p = document.getElementById('rv-pane'); if (!p) return;
+    if (side === 'lines') p.innerHTML = rep.lines.length ? rep.lines.map(c => `<div class="rv-c ${esc(c.kind)}" data-c="${esc(c.id)}"><div class="h"><a data-go="${esc(c.id)}">Page ${c.page}, line ${c.line}${c.to && c.to !== c.line ? '–' + c.to : ''}</a>
+        <select data-k="${esc(c.id)}" aria-label="Kind of comment">${[['major', 'Major'], ['minor', 'Minor'], ['typo', 'Typo / language']].map(([v, l]) => `<option value="${v}"${v === c.kind ? ' selected' : ''}>${l}</option>`).join('')}</select><button class="x" data-del="${esc(c.id)}">Delete</button></div>
+        ${c.quote ? `<div class="q">“${esc(c.quote)}”</div>` : ''}<textarea data-t="${esc(c.id)}" placeholder="Your comment">${esc(c.text)}</textarea></div>`).join('')
+      : `<div class="rv-empty"><b>How to comment:</b> select words in the manuscript and press <b>💬 Comment</b>, or tap a line number. Each comment keeps its page and line number. Mark it Major, Minor or Typo.</div>`;
+    if (side === 'general') p.innerHTML = `<div class="rv-f">${G.map(([k, l, h]) => `<label>${l}${h ? ` <small>${h}</small>` : ''}<textarea data-g="${k}" rows="${k === 'summary' ? 6 : 4}">${esc(rep.general[k] || '')}</textarea></label>`).join('')}</div>`;
+    if (side === 'reviews') p.innerHTML = info.reviewers.filter(r => r.report).map(r => `<div class="rv-c"><div class="h"><b>${esc(r.label)}</b> · round ${r.round}${r.recommendation ? ' · recommends ' + esc(r.recommendation) : ''}</div><div style="white-space:pre-wrap;font-size:.88rem;margin-top:.3rem">${esc(r.report)}</div></div>`).join('') || '<div class="rv-empty">No reviews submitted yet.</div>';
+    if (side === 'finish') p.innerHTML = `<div class="rv-f"><label>Recommendation *<select data-f="recommendation"><option value="">Choose…</option>${RECS.map(r => `<option${r === rep.recommendation ? ' selected' : ''}>${r}</option>`).join('')}</select></label>
+        <label>Confidential comments to the ${EDITOR ? 'editorial office' : 'editor'} <small>Never shown to the authors.</small><textarea data-f="confidential">${esc(rep.confidential)}</textarea></label>
+        ${EDITOR ? '' : `<label>Closing comments <small>A final word to the authors (shown to them).</small><textarea data-f="closing">${esc(rep.closing)}</textarea></label>`}
+        <p class="rv-note" style="font-size:.86rem">${rep.lines.length} line comment${rep.lines.length === 1 ? '' : 's'}${EDITOR ? '' : `, ${G.filter(([k]) => (rep.general[k] || '').trim()).length} of ${G.length} general sections written`}. Your draft is kept on this device and saved to the journal every few minutes.</p>
+        <button class="rv-b p" id="rv-send">${EDITOR ? 'Send recommendation to the office' : 'Submit review'}</button><p class="rv-msg" id="rv-msg" role="status" aria-live="polite"></p></div>`;
+  }
+  function onClick(e) {
+    const t = e.target;
+    if (t.closest('#rv-add')) { if (pending) addLine(pending); return; }
+    const ln = t.closest('.rv-ln'); if (ln) return addLine({page: Number(ln.dataset.p), line: Number(ln.dataset.l), to: Number(ln.dataset.l), quote: ''});
+    const s = t.closest('[data-s]'); if (s) { side = s.dataset.s; drawSide(); return; }
+    const v = t.closest('[data-v]'); if (v) { root.dataset.view = v.dataset.v; setMob(); return; }
+    const z = t.closest('[data-z]'); if (z && pdf) { scale = Math.max(.5, Math.min(2.5, scale * (z.dataset.z > 0 ? 1.15 : 1 / 1.15))); render(); return; }
+    const go = t.closest('[data-go]'); if (go) return goTo(rep.lines.find(c => c.id === go.dataset.go));
+    const del = t.closest('[data-del]'); if (del && confirm('Delete this comment?')) { rep.lines = rep.lines.filter(c => c.id !== del.dataset.del); change(); drawSide(); return; }
+    if (t.closest('#rv-save')) return save(false);
+    if (t.closest('#rv-send')) return save(true);
+  }
+  function setMob() { document.querySelectorAll('[data-v]').forEach(b => b.classList.toggle('p', b.dataset.v === root.dataset.view)); }
+  root.addEventListener('input', e => {
+    const t = e.target, d = t.dataset;
+    if (d.t) { const c = rep.lines.find(x => x.id === d.t); if (c) c.text = t.value; }
+    if (d.g) rep.general[d.g] = t.value;
+    if (d.f) rep[d.f] = t.value;
+    change(false);
+  });
+  root.addEventListener('change', e => { const d = e.target.dataset; if (d.k) { const c = rep.lines.find(x => x.id === d.k); if (c) { c.kind = e.target.value; change(false); drawSide(); } } if (d.f) { rep[d.f] = e.target.value; change(false); } });
+  function keep() { rep.saved = Date.now(); try { localStorage.setItem(KEY, JSON.stringify(rep)); } catch (e) {} }
+  function change(redraw) { dirty = true; keep(); if (redraw !== false) marks(); }
+  async function save(submit, quiet) {
+    const msg = document.getElementById('rv-msg'), btn = document.getElementById(submit ? 'rv-send' : 'rv-save'), say = (cls, m) => { if (msg) { msg.className = 'rv-msg ' + cls; msg.textContent = m; } else if (!quiet) btn.textContent = m; };
+    if (submit) {
+      if (!rep.recommendation) return say('bad', 'Please choose a recommendation.');
+      const empty = rep.lines.filter(c => !String(c.text).trim()).length; if (empty) return say('bad', `${empty} line comment${empty > 1 ? 's are' : ' is'} empty: write it or delete it.`);
+      if (!confirm(EDITOR ? 'Send your recommendation to the editorial office?' : 'Submit your review? You cannot change it afterwards.')) return;
+    }
+    if (btn) btn.disabled = true; if (!quiet) say('', submit ? 'Sending…' : 'Saving…');
+    try {
+      const r = await call(EDITOR ? 'edreport' : 'report', Object.assign(EDITOR ? {id: MID} : {row: ROW}, {report: rep, submit: !!submit}));
+      dirty = false;
+      if (submit) { try { localStorage.removeItem(KEY); } catch (e) {} root.innerHTML = `<div class="rv-empty" style="margin:2rem auto;max-width:560px;font-size:1rem"><b>${esc(r.message)}</b><br><br><a class="rv-b p" href="portal.html${EDITOR ? '#editor' : '#reviewer'}">Back to My journal</a></div>`; return; }
+      if (!quiet) { if (msg) say('ok', 'Draft saved.'); else { btn.textContent = 'Saved ✓'; setTimeout(() => { btn.textContent = 'Save draft'; }, 2000); } }
+    } catch (e) { if (!quiet) say('bad', e.signIn ? 'Please sign in again (your draft is kept on this device).' : e.message); }
+    if (btn) btn.disabled = false;
+  }
+  start();
+})();
+</script>
+```
