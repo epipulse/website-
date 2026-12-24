@@ -1,0 +1,90 @@
+/* Growth and SES calculators. Everything sits under .ht so nothing else on the site changes. */
+.ht { --ink: #17302c; --soft: #52665f; --line: #d5e0dc; --tint: #f3f8f6; --main: #0e6b61; --dark: #0b2f2a; --warn: #c2410c; --bad: #a3182b; color: var(--ink); margin: 1rem 0 2rem; }
+.ht [hidden] { display: none !important; }
+.ht *, .ht *::before { box-sizing: border-box; }
+.ht h3 { font-size: 1.3rem; margin: 1.8rem 0 .6rem; }
+.ht h4 { font-size: 1.05rem; margin: 1.3rem 0 .5rem; }
+.ht p { margin: 0 0 .7rem; }
+.ht button { font: inherit; font-weight: 600; min-height: 44px; padding: .5rem 1rem; border: 1px solid var(--main); border-radius: 8px; background: #fff; color: var(--main); cursor: pointer; }
+.ht button:hover { background: var(--tint); }
+.ht button.ht-main { background: var(--main); color: #fff; }
+.ht button.ht-main:hover { background: var(--dark); }
+.ht :is(button, input, select, summary):focus-visible { outline: 3px solid #f0a37c; outline-offset: 2px; }
+.ht-tabs { display: flex; flex-wrap: wrap; gap: .4rem; padding-bottom: .9rem; border-bottom: 1px solid var(--line); margin-bottom: 1.2rem; }
+.ht .ht-tabs button { border-color: var(--line); color: var(--ink); padding: .4rem .85rem; }
+.ht .ht-tabs button[aria-selected=true] { background: var(--dark); border-color: var(--dark); color: #fff; }
+.ht-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: .9rem 1.1rem; margin-bottom: 1rem; align-items: start; }
+.ht-field { min-width: 0; }
+.ht-field label, .ht-label, .ht legend { display: block; font-size: .95rem; font-weight: 600; margin: 0 0 .3rem; float: none; width: auto; }
+.ht-field :is(input, select) { width: 100%; min-height: 44px; font: inherit; font-size: 1rem; padding: .45rem .6rem; border: 1px solid #8fa39d; border-radius: 8px; background: #fff; color: var(--ink); }
+.ht-field select { text-overflow: ellipsis; }
+.ht-field small, .ht-note { color: var(--soft); font-size: .88rem; line-height: 1.45; }
+.ht-field small { display: block; margin-top: .25rem; }
+.ht-warn { color: var(--warn); font-weight: 600; }
+ul.ht-warn { padding-left: 1.2rem; }
+.ht-lead { font-size: 1.1rem; font-weight: 600; }
+.ht-check { display: flex; gap: .6rem; align-items: center; min-height: 44px; font-weight: 400; }
+.ht-check input { flex: none; width: 1.25rem; height: 1.25rem; accent-color: var(--main); }
+.ht-check.ht-line { align-items: flex-start; padding: .55rem 0; border-top: 1px solid var(--line); }
+.ht-check.ht-line input { margin-top: .15rem; }
+.ht fieldset { grid-column: 1 / -1; border: 0; padding: 0; margin: 0 0 1rem; min-width: 0; }
+.ht-checks { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); column-gap: 1rem; }
+.ht-actions { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 1rem 0; }
+.ht details { margin: .6rem 0 1rem; }
+.ht summary { cursor: pointer; font-weight: 600; color: var(--main); padding: .6rem 0; }
+.ht-panelbox { background: var(--tint); border-radius: 10px; padding: 1rem 1.1rem .5rem; margin-bottom: 1.4rem; }
+.ht-panelbox h3 { margin-top: 0; font-size: 1.1rem; }
+.ht-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: .9rem; margin: 1rem 0; }
+.ht-card { border: 1px solid var(--line); border-radius: 10px; padding: .9rem 1rem .5rem; background: #fff; }
+.ht-card h4 { display: flex; justify-content: space-between; gap: .8rem; margin: 0 0 .5rem; font-size: 1rem; }
+.ht-card h4 span { color: var(--soft); font-weight: 500; text-align: right; }
+.ht-card h4 span:empty { display: none; }
+.ht-card p { font-size: .97rem; margin-bottom: .45rem; }
+.ht-card.watch { background: #fff8f3; border-color: #ecc3a9; }
+.ht-card.bad { background: #fdf3f4; border-color: #e3aeb6; }
+.ht-card.ok { background: var(--tint); }
+.ht-letter { margin: 1rem 0; }
+.ht-big { font-size: 1.15rem !important; }
+.ht-big strong { font-size: 1.6rem; margin-right: .35rem; }
+.ht-sticky { position: sticky; bottom: .5rem; z-index: 2; background: #fff; }
+.ht-sticky .ht-letter { margin: 0; }
+.ht-sticky .ht-note { margin: 0; padding: .7rem 1rem; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.ht-scroll { overflow-x: auto; margin: .3rem 0 1rem; }
+.ht table { border-collapse: collapse; width: 100%; font-size: .95rem; margin: 0; }
+.ht :is(th, td) { text-align: left; padding: .5rem .7rem .5rem 0; border-bottom: 1px solid var(--line); vertical-align: top; font-variant-numeric: tabular-nums; }
+.ht thead th { color: var(--soft); font-weight: 600; border-bottom: 1px solid #9db0aa; }
+.ht tbody th { font-weight: 600; }
+.ht details td { white-space: nowrap; }
+.ht .ht-num :is(th, td):not(:first-child) { text-align: right; white-space: nowrap; }
+.ht-bar { display: grid; grid-template-columns: minmax(8rem, 17rem) 1fr 7rem; gap: .2rem .8rem; align-items: center; padding: .3rem 0; font-size: .93rem; }
+.ht-bar b { font-weight: 600; font-variant-numeric: tabular-nums; }
+.ht-track { height: 14px; background: var(--tint); border-radius: 0 4px 4px 0; }
+.ht-track i { display: block; height: 100%; background: var(--main); border-radius: 0 4px 4px 0; }
+.ht-chart { margin: .6rem 0 1.2rem; }
+.ht-chart figcaption { font-weight: 600; font-size: 1rem; color: var(--ink); margin: 0 0 .3rem; text-align: left; }
+.ht-plot { position: relative; min-height: 300px; }
+.ht-plot svg { display: block; touch-action: pan-y; }
+.ht-plot text { font: 12px Inter, system-ui, sans-serif; fill: var(--soft); font-variant-numeric: tabular-nums; }
+.ht-plot .axis { font-weight: 600; }
+.ht-plot .grid { stroke: #e6edea; }
+.ht-plot .curve { fill: none; stroke-width: 1.5; stroke: #8fa39d; }
+.ht-plot .curve.mid { stroke: var(--main); stroke-width: 2.25; }
+.ht-plot .curve.warn { stroke: #d9773f; }
+.ht-plot .curve.far { stroke: var(--bad); }
+.ht-plot .dot { fill: var(--dark); stroke: #fff; stroke-width: 2; }
+.ht-plot .dot.many { fill-opacity: .55; stroke-width: 1; }
+.ht-plot .bar { fill: #9cc9c1; }
+.ht-plot .cross { stroke: var(--ink); stroke-dasharray: 3 3; }
+.ht-tip { position: absolute; pointer-events: none; background: #fff; border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 4px 14px rgba(11, 47, 42, .14); padding: .5rem .7rem; font-size: .84rem; line-height: 1.45; max-width: 210px; }
+@media (max-width: 560px) {
+  .ht-bar { grid-template-columns: 1fr auto; }
+  .ht-bar .ht-track { grid-column: 1 / -1; grid-row: 2; }
+  .ht-actions button { width: 100%; }
+}
+@media print { .ht-tabs, .ht form, .ht-actions { display: none !important; } }
+/* Page text around the calculator: long links and tables must not widen a phone screen. */
+.ht { font-family: Inter, system-ui, sans-serif; }
+.ht :is(p, li, td, th, small, h3, h4, legend, summary) { font-family: inherit; }
+main.content { min-width: 0; width: 100%; }
+main.content > section :is(li, p, a.uri) { overflow-wrap: anywhere; }
+@media (max-width: 767px) { main.content > section table { display: block; overflow-x: auto; } }
