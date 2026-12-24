@@ -85,11 +85,11 @@
   }
 
   /* Questions answered with one tap each. A finished question folds up and the next one opens.
-     items: [{ id, name, opts: [[value, label], ...], many }], ans is filled in place. */
+     items: [{ id, name, opts: [[value, label], ...], many, skip }], ans is filled in place. skip() true: not asked. */
   function questions(items, ans, onchange, ondone) {
     let open = 0;
     const el = h('div', { class: 'ht-qs' });
-    const left = (it) => (it.many ? !it.seen : ans[it.id] === null || ans[it.id] === undefined);
+    const left = (it) => !(it.skip && it.skip()) && (it.many ? !it.seen : ans[it.id] === null || ans[it.id] === undefined);
     function next(i) {
       let j = items.findIndex((it, k) => k > i && left(it));
       if (j < 0) j = items.findIndex(left);
@@ -101,6 +101,7 @@
     }
     function draw() {
       fill(el, items.map((it, i) => {
+        if (it.skip && it.skip()) return h('section', { hidden: true });
         const chosen = it.many ? it.opts.filter((o) => ans[it.id].indexOf(o[0]) >= 0).map((o) => o[1]).join(', ') || (it.seen ? 'None' : '') : left(it) ? '' : it.opts.find((o) => o[0] === ans[it.id])[1];
         const on = i === open, id = 'q' + it.id;
         return h('section', { class: 'ht-qbox' + (on ? ' on' : '') },
@@ -170,7 +171,7 @@
 
   function message(rep, name) {
     const l = ['*' + rep.title + '*' + (name ? ' for ' + name : ''), rep.date, rep.who, ''];
-    rep.rows.forEach((r) => l.push('\u2022 ' + r.name + ': ' + r.value + (r.score ? ', ' + r.score : '') + ' (' + r.word + ')'));
+    rep.rows.forEach((r) => { const v = [r.value, r.score].filter(Boolean).join(', '); l.push('\u2022 ' + r.name + ': ' + (rep.wordFirst ? r.word + (v ? ' (' + v + ')' : '') : v + ' (' + r.word + ')')); });
     if (rep.ladder) l.push('', rep.ladder.title + ':', rep.ladder.steps.map((s) => (s.on ? '*' + s.name + ': ' + s.text + '*' : s.name + ': ' + s.text)).join('\n'));
     l.push('', rep.means.join('\n'), '', 'Reference: ' + rep.ref, rep.note, '', 'Epinava calculators: ' + APP);
     return l.join('\n').replace(/\n{3,}/g, '\n\n');

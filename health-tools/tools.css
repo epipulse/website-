@@ -175,3 +175,32 @@ dialog.ht-sheet { margin-top: auto; max-width: 560px; margin-left: auto; margin-
   .ht-patient .ht-actions button { width: auto; flex: 1; }
 }
 .ht-applink { background: var(--tint); border-radius: 10px; padding: .7rem 1rem; margin: 1rem 0 !important; } .ht-applink p { margin: 0; }
+
+/* ---- the other calculators ---- */
+.ht-count { display: grid; grid-template-columns: 44px minmax(3rem, 1fr) 44px; gap: .3rem; align-items: center; }
+.ht .ht-count button { padding: 0; font-size: 1.3rem; line-height: 1; }
+.ht .ht-count input { width: 100%; min-height: 44px; font: inherit; font-weight: 600; text-align: center; border: 1px solid #8fa39d; border-radius: 8px; background: #fff; color: var(--ink); }
+.ht-chips { display: flex; flex-wrap: wrap; gap: .45rem; }
+.ht .ht-chips button { border-radius: 999px; padding: .35rem .95rem; border-color: #8fa39d; color: var(--ink); }
+.ht .ht-chips button:active { background: var(--main); color: #fff; }
+.ht-search { margin: .9rem 0; }
+.ht-hits { display: grid; gap: .3rem; margin-top: .4rem; }
+.ht .ht-hits button { display: flex; justify-content: space-between; gap: 1rem; align-items: center; text-align: left; font-weight: 500; color: var(--ink); border-color: var(--line); }
+.ht-hits small { color: var(--soft); text-align: right; font-size: .8rem; }
+.ht-food { display: grid; grid-template-columns: 1fr 148px; gap: .35rem .7rem; align-items: center; padding: .6rem 0; border-bottom: 1px solid var(--line); }
+.ht-food > div:first-child { grid-column: 1 / -1; display: flex; justify-content: space-between; gap: 1rem; font-weight: 600; }
+.ht-food b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ht-food small { color: var(--soft); font-size: .86rem; line-height: 1.35; }
+.ht-food select { width: 100%; min-width: 0; min-height: 44px; font: inherit; font-size: .92rem; padding: .3rem .5rem; border: 1px solid #8fa39d; border-radius: 8px; background: #fff; color: var(--ink); }
+.ht-units > div { display: grid; grid-template-columns: 1fr 148px; gap: .7rem; align-items: center; padding: .35rem 0; border-bottom: 1px solid var(--line); }
+.ht-units small { display: block; color: var(--soft); font-size: .82rem; }
+.ht-units, .ht-foods, .ht-hits, .ht-square { max-width: 560px; }
+.ht-square { display: grid; grid-template-columns: auto 1fr 1fr; gap: .5rem .6rem; align-items: center; margin-bottom: 1rem; }
+.ht-square b { font-size: .92rem; }
+.ht-square input { width: 100%; min-width: 0; min-height: 54px; font: inherit; font-size: 1.25rem; font-weight: 600; text-align: center; border: 1px solid #8fa39d; border-radius: 8px; background: #fff; color: var(--ink); }
+.ht-due { background: #fdeee3; box-shadow: -.6rem 0 #fdeee3, .6rem 0 #fdeee3; }
+.ht .ht-long .ht-q { flex-direction: column; align-items: flex-start; gap: .1rem; font-weight: 500; line-height: 1.35; }
+.ht-long .ht-q b { text-align: left; }
+.ht-out:empty { display: none; }
+.ht-gap > * + * { margin-top: 1rem; }
+.ht-ladder li span { text-align: right; }

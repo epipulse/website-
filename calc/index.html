@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>Epinava Calculators: growth and socioeconomic status</title>
-<meta name="description" content="Growth (IAP and WHO) and socioeconomic status (B.G. Prasad, Kuppuswamy) on your phone, with or without internet. Nothing you enter leaves your device.">
+<title>Epinava Calculators for clinics, field work and case taking</title>
+<meta name="description" content="Growth, socioeconomic status, pregnancy dates, 24-hour diet, vaccines, risk scores and study tools on your phone, with or without internet. Nothing you enter leaves your device.">
 <link rel="canonical" href="https://epinava.org/calc/">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0b2f2a">
@@ -16,10 +16,11 @@
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
-<header class="app-top"><img src="icon-192.png" alt="" width="32" height="32"><h1 id="app-title">Growth</h1><button type="button" id="app-install" hidden>Install</button></header>
+<header class="app-top"><img id="app-logo" src="icon-192.png" alt="" width="32" height="32"><a id="app-back" href="#home" aria-label="All calculators" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a><h1 id="app-title">Calculators</h1><button type="button" id="app-install" hidden>Install</button></header>
 <p id="app-new" class="app-new" role="status" hidden>A newer version is ready. <button type="button">Use it now</button></p>
 <main>
-<section id="view-growth"><div id="growth-app" class="ht">The calculator needs JavaScript. If this line stays, turn JavaScript on and reload.</div></section>
+<section id="view-home"><div class="ht" id="home">The calculators need JavaScript. If this line stays, turn JavaScript on and reload.</div></section>
+<section id="view-growth" hidden><div id="growth-app" class="ht"></div></section>
 <section id="view-ses" hidden><div id="ses-app" class="ht"></div></section>
 <section id="view-more" hidden><div class="ht">
   <h2>Keep it on your phone</h2>
@@ -34,13 +35,15 @@
   <h2>Methods and references</h2>
   <p><a href="../growth_calculator.html">Growth: which chart is used, how each result is worked out, and how it was checked</a></p>
   <p><a href="../ses_calculator.html">Socioeconomic status: which scale to use, how the limits are calculated, and the sources</a></p>
+  <p>The other calculators name their source at the bottom of the screen and in every report.</p>
   <p class="ht-note">These tools support clinical judgement and do not replace it.</p>
 </div></section>
 </main>
-<nav class="app-nav" aria-label="Calculators">
+<nav class="app-nav" aria-label="Main">
+  <a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>All</a>
   <a href="#growth"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M7 16c4-1 8-4 12-10"/></svg>Growth</a>
   <a href="#ses"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11l8-6 8 6v9zM10 20v-6h4v6"/></svg>SES</a>
-  <a href="#more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v6M12 7.2v.1M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18z"/></svg>Install and help</a>
+  <a href="#more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v6M12 7.2v.1M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18z"/></svg>Help</a>
 </nav>
 <script src="../health-tools/common.js"></script>
 <script src="../health-tools/quick.js"></script>
@@ -49,6 +52,8 @@
 <script src="../health-tools/growth-page.js"></script>
 <script src="../health-tools/ses-calc.js"></script>
 <script src="../health-tools/ses-page.js"></script>
+<script src="../health-tools/more-calc.js"></script>
+<script src="../health-tools/more-page.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

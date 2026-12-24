@@ -5,7 +5,8 @@
 const NAME = 'epinava-calc', WAIT = 3500;
 const PAGE = new URL('./', self.location).href;
 const FILES = ['./', 'app.css', 'app.js', 'manifest.webmanifest', 'icon-192.png', '../health-tools/tools.css', '../health-tools/common.js', '../health-tools/quick.js',
-  '../health-tools/growth-ref.js', '../health-tools/growth-calc.js', '../health-tools/growth-page.js', '../health-tools/ses-calc.js', '../health-tools/ses-page.js'].map((f) => new URL(f, self.location).href);
+  '../health-tools/growth-ref.js', '../health-tools/growth-calc.js', '../health-tools/growth-page.js', '../health-tools/ses-calc.js', '../health-tools/ses-page.js',
+  '../health-tools/more-calc.js', '../health-tools/more-page.js'].map((f) => new URL(f, self.location).href);
 
 const same = (a, b) => { const x = new Uint8Array(a), y = new Uint8Array(b); return x.length === y.length && x.every((v, i) => v === y[i]); };
 // All files or none. Answers whether anything is different from the saved copy.

@@ -2,7 +2,7 @@
   "id": "/calc/",
   "name": "Epinava Calculators",
   "short_name": "Calculators",
-  "description": "Growth and socioeconomic status, with or without internet.",
+  "description": "Growth, socioeconomic status, pregnancy dates, diet and other calculators, with or without internet.",
   "lang": "en-IN",
   "start_url": "./",
   "scope": "./",
@@ -17,6 +17,8 @@
   ],
   "shortcuts": [
     { "name": "Growth", "url": "./#growth", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
-    { "name": "Socioeconomic status", "url": "./#ses", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+    { "name": "Socioeconomic status", "url": "./#ses", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Pregnancy dates", "url": "./#pregnancy", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "24-hour diet", "url": "./#diet", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
   ]
 }
