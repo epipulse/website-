@@ -8,6 +8,26 @@
    "t": "Resources"
   },
   {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Learn"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Research basics** From a question to a paper in ten short stops to tap and try](research_basics.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Case taking** Six proformas, with viva answers](community_medicine/index.qmd)"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Calculate"
+  },
+  {
    "k": "p",
    "lab": "Text",
    "t": "[**Growth calculator** One child or a whole class, IAP and WHO](growth_calculator.qmd)"
@@ -18,29 +38,38 @@
    "t": "[**Socioeconomic status calculator** Prasad, Kuppuswamy and four other scales](ses_calculator.qmd)"
   },
   {
-   "k": "p",
-   "lab": "Text",
-   "t": "[**Case taking** Six proformas, with viva answers](community_medicine/index.qmd)"
+   "k": "-",
+   "lab": "Ready-made part"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Apps"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "[**CareGrid app** House-by-house surveillance for field teams](caregrid.qmd)"
+   "t": "[**Viruvi** Do a systematic review with your team](viruvi.qmd)"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "[**Research hub** Viruvi, the review tutorial and data cleaning in R](research_hub.qmd)"
+   "t": "[**CareGrid** House-by-house surveillance for field teams](caregrid.qmd)"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Data and maps"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "**Official sources:** [Health Ministry (MoHFW)](https://www.mohfw.gov.in/), [ICMR](https://www.icmr.gov.in/), [WHO](https://www.who.int/), [CDC](https://www.cdc.gov/). Check the year on a guideline before you quote it."
+   "t": "[**R and maps** Which free tool, where to start, and using AI safely](r_guide.qmd)"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Missing something? Write to [[contact.email]]."
+   "t": "Learning to do a review, or looking for a team? Go to the [Research hub](research_hub.qmd). Missing something? Write to [[contact.email]]."
   }
  ]
 }

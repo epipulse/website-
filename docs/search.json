@@ -266,55 +266,6 @@
     "text": "Create GitHub Account → github.com\nCreate Railway Account → railway.app\nFollow Step 1-3 Above → Complete in 30 minutes\nTest System → Book test appointment\nGo Live → Add to your website\n\nNeed Help? - Email: contact@epinava.org - Consult: Railway Documentation - GitHub: Railway GitHub\n\nYour appointment system, your way, for free!"
   },
   {
-    "objectID": "public_health_data_analysis.html",
-    "href": "public_health_data_analysis.html",
-    "title": "Data analysis with R",
-    "section": "",
-    "text": "Data analysis with R\n\nData cleaning in R Clean, label and export a survey file, with or without AI\nMeta-analysis code Forest plot, heterogeneity and funnel plot\nCalculators Growth and socioeconomic scores for a CSV file, no R needed\nCommunity board Ask about methods, code or study design\n\nBefore any AI sees your data, remove names, phone numbers, addresses, ID numbers and free-text columns.\n\n\n\n\n\n\nNoteHow to use the data cleaning workflow\n\n\n\n\n\nYou need R, RStudio and your data as a CSV file. For AI that runs on your own computer, you also need Ollama.\n\nRemove what identifies people first: names, phone numbers, addresses, ID numbers and free-text columns. The summary made for the AI lists every different value in each text column, so nothing private should be left in them.\nInstall R, RStudio and the packages listed under Setting Up.\nWithout AI: go to Sample Code Output and change the column names to yours.\nWith AI: prefer the local model for health data, because nothing leaves your computer. The OpenAI option sends the summary to OpenAI.\nRead every line the AI writes. It should not delete rows, fill in missing values or change your outcome.\nRun the code on a copy of the data, and compare the number of rows before and after.\nExport the clean file with its data dictionary, and say in your methods that AI helped to write the code.\n\n\n\n\n\n\n\n\n\n\nNoteHow to ask on the community board\n\n\n\n\n\n\nOpen the board and look for an earlier answer.\nSign in with a GitHub account to write.\nSay what you are trying to do, paste the shortest code that shows the problem, and add the exact error message.\nNever post real patient or survey data. Make up a few rows instead.\n\n\n\n\nNeed someone to work with you? See the data analysis and research service.\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "public_health_data_analysis.html#purpose",
-    "href": "public_health_data_analysis.html#purpose",
-    "title": "Resource Hub",
-    "section": "",
-    "text": "This page is the central academic and technical resource index for Epinava. It is designed to support research quality, reproducibility, ethics, and implementation readiness across all internal divisions."
-  },
-  {
-    "objectID": "public_health_data_analysis.html#academic-objective",
-    "href": "public_health_data_analysis.html#academic-objective",
-    "title": "Resource Hub",
-    "section": "Academic Objective",
-    "text": "Academic Objective\nEpinava resources are developed to:\n\nStrengthen protocol-to-publication research workflows\nImprove evidence quality in public health decision-making\nBuild practical skills in epidemiology, analytics, and implementation\nStandardize documentation, data governance, and reproducibility\nSupport collaborative work across research, program, and systems teams"
-  },
-  {
-    "objectID": "public_health_data_analysis.html#core-resource-collection",
-    "href": "public_health_data_analysis.html#core-resource-collection",
-    "title": "Resource Hub",
-    "section": "Core Resource Collection",
-    "text": "Core Resource Collection\n\nAI-assisted Data Cleaning Workflow\nPractical R workflow for de-identified AI-assisted data cleaning, typing, labeling, and export.\nCommunity\nDiscussion space for technical questions, peer support, and method exchange.\nTransparency\nLegal structure, governance framework, and pre-launch operational status."
-  },
-  {
-    "objectID": "public_health_data_analysis.html#resource-architecture-by-internal-division",
-    "href": "public_health_data_analysis.html#resource-architecture-by-internal-division",
-    "title": "Resource Hub",
-    "section": "Resource Architecture by Internal Division",
-    "text": "Resource Architecture by Internal Division\n\n1) Research and Evidence Division\n\nProtocol templates\nStudy design and methods notes\nEvidence synthesis and review workflows\nManuscript and reporting guides\n\n\n\n2) Public Health Implementation Division\n\nProgram design templates\nField implementation SOPs\nCommunity intervention documentation tools\nOperational learning notes\n\n\n\n3) Collaboration and Partnerships Division\n\nCollaboration framework notes\nPartner onboarding documents\nCSR-alignment concept notes\nJoint implementation documentation standards\n\n\n\n4) Accounts and Legal Compliance Division\n\nCompliance checklist templates\nStatutory reporting tracker formats\nDonation policy and governance documentation\nBasic audit-preparedness templates\n\n\n\n5) Software and Systems Division\n\nData pipeline setup guides\nReproducible coding conventions\nVersion control and release notes templates\nData interoperability and export standards\n\n\n\n6) Education and Fellowship Division\n\nLearning modules for students and professionals\nWorkshop and mentorship materials\nFellowship and internship learning pathways\nCompetency tracking templates\n\n\n\n7) Monitoring, Evaluation, Impact, and Ethics Division\n\nIndicator frameworks\nM&E toolkits\nEthics and data responsibility checklists\nImpact reporting templates (to be activated post-launch)\n\n\n\n8) Grants, Funding, and Resource Mobilization Division\n\nConcept note templates\nGrant narrative and budget drafting guides\nFunding opportunity tracker formats\nDonor communication structure templates"
-  },
-  {
-    "objectID": "public_health_data_analysis.html#recommended-path-for-new-users",
-    "href": "public_health_data_analysis.html#recommended-path-for-new-users",
-    "title": "Resource Hub",
-    "section": "Recommended Path for New Users",
-    "text": "Recommended Path for New Users\n\nStart with the AI-assisted Data Cleaning Workflow\nReview legal and operational status on Transparency\nUse division-specific templates relevant to your workstream\nDiscuss practical challenges in Community\nArchive outputs with clear versioning and data dictionaries"
-  },
-  {
-    "objectID": "public_health_data_analysis.html#archive",
-    "href": "public_health_data_analysis.html#archive",
-    "title": "Resource Hub",
-    "section": "Archive",
-    "text": "Archive\nThe earlier long-form draft remains available: Legacy technical page"
-  },
-  {
     "objectID": "public_health_calendar.html",
     "href": "public_health_calendar.html",
     "title": "Health Calendar 2027",
@@ -1757,13 +1708,6 @@
     "text": "Collaboration\nFor collaborations, grants, and institutional partnerships, visit Contact."
   },
   {
-    "objectID": "public_health_data_analaysis.html",
-    "href": "public_health_data_analaysis.html",
-    "title": "Legacy Technical Draft (Archived)",
-    "section": "",
-    "text": "This page has been archived and replaced by the updated resource page: Data analysis with R\n\n\n\n Back to top"
-  },
-  {
     "objectID": "public_health_news.html",
     "href": "public_health_news.html",
     "title": "Public Health News & Updates",
@@ -2054,41 +1998,6 @@
     ]
   },
   {
-    "objectID": "public_health_data_analysis.html#cleaning",
-    "href": "public_health_data_analysis.html#cleaning",
-    "title": "Data analysis with R",
-    "section": "",
-    "text": "A guide with R code for the work between data entry and analysis: names, types, labels, missing values and export to R, SPSS, Stata or CSV. An AI model drafts the cleaning code, and you read it before you run it. You can also use the sample code with no AI at all.\nYou need: R, RStudio and your data as a CSV file. For AI that runs on your own computer, you also need Ollama.\n\nRemove what identifies people first: names, phone numbers, addresses, ID numbers and free-text columns. The summary made for the AI lists every different value in each text column, so nothing private should be left in them.\nInstall R, RStudio and the packages listed under Setting Up.\nWithout AI: go to Sample Code Output and change the column names to yours.\nWith AI: prefer the local model for health data, because nothing leaves your computer. The OpenAI option sends the summary to OpenAI.\nRead every line the AI writes. It should not delete rows, fill in missing values or change your outcome.\nRun the code on a copy of the data, and compare the number of rows before and after.\nExport the clean file with its data dictionary, and say in your methods that AI helped to write the code.\n\nOpen the data cleaning workflow"
-  },
-  {
-    "objectID": "public_health_data_analysis.html#meta-analysis-code",
-    "href": "public_health_data_analysis.html#meta-analysis-code",
-    "title": "Data analysis with R",
-    "section": "",
-    "text": "The review tutorial has R code for effect sizes, a forest plot, heterogeneity, subgroups and a funnel plot. Run it with the example numbers first, then with yours. It is part of Systematic reviews."
-  },
-  {
-    "objectID": "public_health_data_analysis.html#scores-for-a-whole-survey-file",
-    "href": "public_health_data_analysis.html#scores-for-a-whole-survey-file",
-    "title": "Data analysis with R",
-    "section": "",
-    "text": "You do not need R for child growth or socioeconomic class. The calculators read a CSV file and give it back with the scores added, ready to open in R."
-  },
-  {
-    "objectID": "public_health_data_analysis.html#community",
-    "href": "public_health_data_analysis.html#community",
-    "title": "Data analysis with R",
-    "section": "",
-    "text": "A place to ask about methods, code and study design, and to help others.\n\nOpen the board and look for an earlier answer.\nSign in with a GitHub account to write.\nSay what you are trying to do, paste the shortest code that shows the problem, and add the exact error message.\nNever post real patient or survey data. Make up a few rows instead.\n\nOpen the community page"
-  },
-  {
-    "objectID": "public_health_data_analysis.html#need-someone-to-work-with-you",
-    "href": "public_health_data_analysis.html#need-someone-to-work-with-you",
-    "title": "Data analysis with R",
-    "section": "",
-    "text": "See the health data analysis and research service."
-  },
-  {
     "objectID": "research_hub.html",
     "href": "research_hub.html",
     "title": "Research hub",
@@ -2222,39 +2131,11 @@
     "text": "Compile all findings into a comprehensive report following PRISMA guidelines.\nR Code Example:\n# Generate summary statistics\nsummary_stats &lt;- data.frame(\n  total_studies = nrow(included_studies),\n  total_participants = sum(extracted_data$sample_size),\n  pooled_effect = meta_model$beta[,1],\n  ci_lower = meta_model$ci.lb,\n  ci_upper = meta_model$ci.ub,\n  heterogeneity_i2 = meta_model$I2,\n  publication_bias_p = regtest(meta_model)$pval\n)\n\nprint(summary_stats)\n\n# Save results\nwrite.csv(extracted_data, \"extracted_data.csv\", row.names = FALSE)\nwrite.csv(bias_assessment, \"bias_assessment.csv\", row.names = FALSE)\nsave(meta_model, file = \"meta_analysis_model.RData\")"
   },
   {
-    "objectID": "systematic_reviews.html",
-    "href": "systematic_reviews.html",
-    "title": "Systematic reviews",
-    "section": "",
-    "text": "Systematic reviews\n\nTry Viruvi in your browser Screen a sample review by swiping. The demo saves nothing\nHow Viruvi works Every step, teamwork and its limits\nReview tutorial Twelve steps from question to report, with R code\nSRMA consortium Steps and templates for early career researchers. Sign-ups are not open yet\n\nRegister your protocol before you screen anything. Ask a librarian to check your search and a statistician to check your analysis if you can.\n\n\n\n\n\n\nNoteHow to use the tutorial\n\n\n\n\n\nYou need R and RStudio to run the code. You can read it without them. The example numbers are made up, and are not evidence about metformin.\n\nRead all twelve steps once, so you know what is coming.\nWrite your question in PICO form, and write your protocol.\nRun the code blocks in order with the example numbers.\nReplace the made-up numbers with your own data, one step at a time.\n\n\n\n\n\n\n\n\n\n\nNoteGuidance to follow: Cochrane, PRISMA, PROSPERO\n\n\n\n\n\n\nCochrane Handbook: how to do each step. Chapters 4, 5, 8 and 10 cover searching, collecting data, risk of bias and meta-analysis.\nPRISMA 2020: what to report. Fill in its checklist as you work, not at the end.\nPRISMA-P: what a protocol should contain.\nPROSPERO and OSF: where to register the protocol before screening.\n\n\n\n\n\n\n\n\n Back to top"
-  },
-  {
-    "objectID": "systematic_reviews.html#tutorial",
-    "href": "systematic_reviews.html#tutorial",
-    "title": "Systematic reviews",
-    "section": "",
-    "text": "Twelve steps from the question to the report, each with a short explanation and R code: question and protocol, search, duplicates, screening, full texts, extraction, risk of bias, meta-analysis, heterogeneity, publication bias, PRISMA diagram and reporting.\nYou need: R and RStudio to run the code. You can read it without them.\n\nRead all twelve steps once, so you know what is coming.\nWrite your question in PICO form, and write and register your protocol before you screen anything.\nRun the code blocks in order with the example numbers.\nReplace the made-up numbers with your own data, one step at a time.\n\nKnow before you use it: the example numbers are made up and are not evidence about metformin. Ask a librarian to check your search and a statistician to check your analysis if you can.\nOpen the tutorial"
-  },
-  {
-    "objectID": "systematic_reviews.html#viruvi",
-    "href": "systematic_reviews.html#viruvi",
-    "title": "Systematic reviews",
-    "section": "",
-    "text": "Epinava’s own app for a review team. It covers the protocol, search, duplicates, screening by swipe or keyboard, conflicts, data extraction, risk of bias, meta-analysis and the PRISMA report. There is no Viruvi server, so the review stays with your team.\nToday you can try it in the browser. The demo saves nothing after you close it. The Windows and Android apps are not released yet.\n\nOpen the demo and tap Try the sample review.\nTap Screen, then swipe right to include or left to exclude.\nOpen the menu and look at PRISMA, Analysis and Guide.\n\nHow to use Viruvi Try the demo"
-  },
-  {
-    "objectID": "systematic_reviews.html#guidance-to-follow",
-    "href": "systematic_reviews.html#guidance-to-follow",
-    "title": "Systematic reviews",
-    "section": "",
-    "text": "Cochrane Handbook: how to do each step. Chapters 4, 5, 8 and 10 cover searching, collecting data, risk of bias and meta-analysis.\nPRISMA 2020: what to report. Fill in its checklist as you work, not at the end.\nPRISMA-P: what a protocol should contain.\nPROSPERO and OSF: where to register the protocol before screening."
-  },
-  {
     "objectID": "viruvi.html",
     "href": "viruvi.html",
     "title": "Viruvi",
     "section": "",
-    "text": "Viruvi\nEpinava’s app for doing a systematic review with your team.\nTry the demo Code on GitHub\nThe demo saves nothing after you close it, so do not start a real review there. The Windows and Android apps are not released yet.\n\n\n\n\n\n\nNoteTry it in five minutes\n\n\n\n\n\n\nOpen the demo and tap Try the sample review. It has 80 made-up records and a second reviewer who has already voted.\nTap Screen beside Title and abstract. Swipe right to include or left to exclude, or use the buttons. On a computer, press I, E or M.\nOpen the menu and tap Conflicts. Any article where you and the sample colleague disagreed is there to settle.\nTap PRISMA. The flow diagram has already counted your decisions.\nTap Analysis to see a forest plot and a funnel plot made from invented studies.\n\n\n\n\n\n\n\n\n\n\nNoteWhat it does\n\n\n\n\n\n\n\n\n\n\n\n\nStep\nIn Viruvi\n\n\n\n\nPlan\nProtocol sections to copy into PROSPERO or OSF, and a search builder for PubMed, Ovid MEDLINE, Embase, CENTRAL, Scopus and Web of Science\n\n\nImport\nRIS, PubMed NBIB, BibTeX, CSV and EndNote XML files\n\n\nDuplicates\nMatches by DOI, PMID and title, side by side, with undo\n\n\nScreen\nTitle and abstract, then full text, with votes hidden until everyone has voted\n\n\nAgree\nConflicts, Cohen’s kappa and batch sign-off\n\n\nExtract\nYour own form, two people per study, with RoB 2, ROBINS-I, Newcastle-Ottawa and QUADAS-2\n\n\nAnalyse\nRisk and odds ratios, differences, proportions, forest and funnel plots, and an R script to check the result\n\n\nReport\nGRADE, the PRISMA 2020 diagram and checklist, and a full report\n\n\n\n\n\n\n\n\n\n\n\n\nNoteHow to run a review with it\n\n\n\n\n\n\nSet up: tap New review. In Setup, write the question, the criteria and the reasons for excluding full texts.\nRegister: fill in Protocol, copy it into PROSPERO or OSF, and record the number. Do this before screening.\nSearch: list the words for each idea in Search, count the results in PubMed, and copy the search for each database.\nAdd your team: in Authors, say who is an admin, a reviewer or a conflict resolver.\nImport: add one file for each database, with the search date and the exact search text.\nRemove duplicates: merge the certain matches, then compare the rest side by side.\nAssign and screen: share the articles in Assign. Begin with a small pilot, then compare how you each applied the criteria.\nSettle conflicts: discuss first, then ask someone who did not vote. Check Agreement for kappa.\nScreen full texts: every exclusion needs one reason.\nExtract: add your outcomes in Analysis, then have two people fill in Extract separately and settle the differences.\nAnalyse: choose the effect measure and model. Save the R script and run it in R to check the numbers.\nReport: rate the certainty with GRADE, complete the checklist and save the report.\n\nEach step in the app has a Guide entry that says why it matters and which PRISMA item it supports. You can also start at full-text screening, extraction or meta-analysis.\n\n\n\n\n\n\n\n\n\nNoteWorking as a team\n\n\n\n\n\nThese need the Windows or Android app, except the share file.\n\nGoogle Sheet: for people in different places. The review lives in the admin’s own Drive, and everyone’s votes come together there.\nWi-Fi: for people in one room. Phones connect to the Windows app with a pairing code, and the traffic is encrypted.\nShare file: send a file and combine the one you get back. It works anywhere, but every vote in it can be read.\n\n\n\n\n\n\n\n\n\n\nNoteKnow its limits\n\n\n\n\n\n\nVotes in the Google Sheet are scrambled, not strongly protected. A determined co-author could read them, or change the Sheet by hand. Agree not to.\nCheck the statistics before you publish. They are tested against the R package metafor, and the R script lets you repeat them.\nBelow 10 studies, a funnel plot and Egger’s test are not reliable. The app warns you.\nAI is optional and only suggests. It uses your own Gemini key, or Ollama on your computer, and never counts as a reviewer. On Gemini’s free plan Google may use what you send, so do not send unpublished papers.\nRegistries need you. Viruvi cannot submit to PROSPERO or OSF.\n\n\n\n\nNew to reviews? Start with the tutorial. Viruvi’s privacy page says what is stored and where. Questions? Write to contact@epinava.org.\n\n\n\n\n Back to top"
+    "text": "Viruvi\nEpinava’s app for doing a systematic review with your team.\nTry the demo Code on GitHub\n\nLearn to use it Our review training shows Viruvi at every step\n\nThe demo saves nothing after you close it, so do not start a real review there. The Windows and Android apps are not released yet.\n\n\n\n\n\n\nNoteTry it in five minutes\n\n\n\n\n\n\nOpen the demo and tap Try the sample review. It has 80 made-up records and a second reviewer who has already voted.\nTap Screen beside Title and abstract. Swipe right to include or left to exclude, or use the buttons. On a computer, press I, E or M.\nOpen the menu and tap Conflicts. Any article where you and the sample colleague disagreed is there to settle.\nTap PRISMA. The flow diagram has already counted your decisions.\nTap Analysis to see a forest plot and a funnel plot made from invented studies.\n\n\n\n\n\n\n\n\n\n\nNoteWhat it does\n\n\n\n\n\n\n\n\n\n\n\n\nStep\nIn Viruvi\n\n\n\n\nPlan\nProtocol sections to copy into PROSPERO or OSF, and a search builder for PubMed, Ovid MEDLINE, Embase, CENTRAL, Scopus and Web of Science\n\n\nImport\nRIS, PubMed NBIB, BibTeX, CSV and EndNote XML files\n\n\nDuplicates\nMatches by DOI, PMID and title, side by side, with undo\n\n\nScreen\nTitle and abstract, then full text, with votes hidden until everyone has voted\n\n\nAgree\nConflicts, Cohen’s kappa and batch sign-off\n\n\nExtract\nYour own form, two people per study, with RoB 2, ROBINS-I, Newcastle-Ottawa and QUADAS-2\n\n\nAnalyse\nRisk and odds ratios, differences, proportions, forest and funnel plots, and an R script to check the result\n\n\nReport\nGRADE, the PRISMA 2020 diagram and checklist, and a full report\n\n\n\n\n\n\n\n\n\n\n\n\nNoteWorking as a team\n\n\n\n\n\nThese need the Windows or Android app, except the share file.\n\nGoogle Sheet: for people in different places. The review lives in the admin’s own Drive, and everyone’s votes come together there.\nWi-Fi: for people in one room. Phones connect to the Windows app with a pairing code, and the traffic is encrypted.\nShare file: send a file and combine the one you get back. It works anywhere, but every vote in it can be read.\n\n\n\n\n\n\n\n\n\n\nNoteKnow its limits\n\n\n\n\n\n\nVotes in the Google Sheet are scrambled, not strongly protected. A determined co-author could read them, or change the Sheet by hand. Agree not to.\nCheck the statistics before you publish. They are tested against the R package metafor, and the R script lets you repeat them.\nBelow 10 studies, a funnel plot and Egger’s test are not reliable. The app warns you.\nAI is optional and only suggests. It uses your own Gemini key, or Ollama on your computer, and never counts as a reviewer. On Gemini’s free plan Google may use what you send, so do not send unpublished papers.\nRegistries need you. Viruvi cannot submit to PROSPERO or OSF.\n\n\n\n\nViruvi’s privacy page says what is stored and where. Questions? Write to contact@epinava.org.\n\n\n\n\n Back to top"
   },
   {
     "objectID": "viruvi.html#try-it-in-five-minutes",
@@ -2318,13 +2199,6 @@
     "title": "SRMA consortium for early career researchers",
     "section": "How a review works",
     "text": "How a review works\nWhat to expect Five or six people, a few hours a week, about a year.\n\nTeam: five or six people, with at least two reviewers and a mentor.\nTime: 3 to 5 hours a week, for about a year.\nCost: nothing to join, and nobody is paid.\nBefore you start: a short practice exercise. Our free step-by-step tutorial shows the whole path.\n\nA systematic review finds, judges and brings together all the studies on one question. A meta-analysis combines their results into one estimate, when the studies are alike enough. The Cochrane Handbook says reviews should be done by a team, and encourages first-time authors to work with experienced ones. Many early career researchers have no such team near them.\n\nWho does what in a team Lead, mentor, reviewers, search, analysis, adviser.\n\nProject leadAn early career member. Runs the plan, the meetings and the writing.\nMentorChecks the question, protocol, analysis and draft. Guides, and does not take over.\nReviewers, at least twoScreen studies, collect data and judge risk of bias, each working separately.\nSearch leadBuilds and records the searches, with a librarian's advice where we can get it.\nAnalysis leadPlans and runs the statistics. A second person repeats the main result.\nTopic adviserKnows the health problem and the setting. The mentor or a member can fill this role.\n\nOne person can hold two roles. The project lead and the mentor are always different people.\n\nThe path of one review Eight steps, from the question to the journal.\nThe months are our estimate for a small team working part-time. In a study of 195 registered reviews, finishing and publishing took 67 weeks on average, with about five authors.\n\nMonth 1QuestionWrite one clear question. Search PROSPERO, the Cochrane Library and PubMed for reviews that already answer it, and change or drop the question if one does.\nMonths 2 to 3ProtocolWrite down the methods before seeing the results, then register them on PROSPERO, which is free. We register before screening starts. PROSPERO refuses reviews that have begun data extraction, and publishes a record only when every named author has approved it. It doesn't take scoping reviews, so those need another public registry.\nMonth 4SearchSearch at least two databases, because MEDLINE alone is not enough. Add trial registers when the question is about treatments. Someone other than the search lead checks each strategy before it is run, a librarian if possible, and every search is saved with its date.\nMonths 4 to 6Screening by two peopleTwo people decide on each study separately, without seeing each other's choice, first on titles and abstracts and then on full texts. A third person settles disagreements, in the way the protocol says.\nMonths 6 to 8Data and risk of biasTwo people separately collect the outcome data and judge the risk of bias, on forms tested with a few studies first.\nMonths 9 to 10AnalysisCombine results only if the studies are similar enough. If they aren't, describe them in a structured way. That is still a full review.\nMonths 10 to 12WritingReport with the PRISMA 2020 checklist and flow diagram, and list every change from the protocol. All authors read, correct and approve the final text.\nAfter month 12SubmissionThe team chooses a journal and answers its reviewers. This often takes several more months.\n\n\nRegistering on PROSPERO Seven steps. It is free, and comes before screening.\nPROSPERO is a free public registry of review protocols. Registering shows that you chose your methods before you saw the results, and tells others that the question is taken.\n\nSearch PROSPERO first for reviews like yours, and write down what makes yours different.\nFill in our worksheet as a team. If your project is on this site, My page can copy one that is partly filled in.\nAgree who registers. One member with a PROSPERO account fills in the form, and only that person sees the record in their account.\nTell every member that PROSPERO shows their name and email in public. Each member gives their interests, even if there are none.\nChoose the guarantor, usually the mentor or another senior member, who approves the record.\nSubmit before screening starts. PROSPERO doesn’t accept a review once data extraction has begun. The record appears only when every named member has approved it.\nAdd the registration number on My page and in your paper. If the plan changes later, add an amendment that says why.\n\nPROSPERO doesn’t take scoping reviews. Register those on another public registry, such as the Open Science Framework. If you only want to practise, choose a training record, which can’t become a real registration later.\n\nTemplates for a review Five Word files.\nProject proposal, collaborator form, team agreement, PROSPERO worksheet and data collection form. All are Word files.\n\nGood to know What we can't promise, costs, ethics and AI.\nWhat we can’t promise: that a paper will be accepted, that every review will finish, or that joining makes you an author. A question may turn out to have too few studies, or another team may publish first.\nWhat it can cost: some databases need a library subscription, so a team uses what its members can lawfully reach. Some journals charge authors. The consortium has no fund for this, so each team chooses a journal it can afford before it starts writing.\nEthics approval: a review of published studies uses no patients’ records. India’s national guidelines say that a review protocol which follows standard guidance, and is registered in advance in a standard registry, doesn’t need to go to an ethics committee (ICMR, 2024 addendum). Your institution or your country may ask for more, so check.\nUsing AI: it can suggest, but it never counts as one of the two people who decide on a study. Nobody uploads articles whose licence forbids it.\nYour own studies: nobody screens, scores or collects data from a study they helped to write.\n\nWhere this comes from Cochrane, PRISMA and PROSPERO, and what is our own choice.\nThe methods follow the Cochrane Handbook, PRISMA 2020 and PROSPERO, all linked above and last read on 24 December 2026. The rest is Epinava’s own choice for the pilot. This consortium is not part of, or endorsed by, any of those organisations.\n\nThis is one group within the research consortium. Who can join, authorship and your details follow the same rules for everyone."
-  },
-  {
-    "objectID": "systematic_reviews.html#consortium",
-    "href": "systematic_reviews.html#consortium",
-    "title": "Systematic reviews",
-    "section": "",
-    "text": "A group for early career researchers who want to do a systematic review with others. Its page lists the open review projects, and has the review path, the PROSPERO steps and templates. Sign-ups are not open yet, but the steps and templates are ready to use. Once they open:\n\nOpen the page and look through the open projects.\nJoin one that suits you, or create a project and call for people.\nAgree on roles and authorship before the work starts.\n\nOpen the SRMA consortium"
   },
   {
     "objectID": "growth_calculator.html#how-to-use-it",

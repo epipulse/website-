@@ -10,53 +10,172 @@
   {
    "k": "p",
    "lab": "Text",
-   "t": "[**Viruvi review app** Screen and analyse a review with your team](viruvi.qmd)"
+   "t": "From a question to a published paper, one step at a time."
   },
   {
-   "k": "p",
-   "lab": "Text",
-   "t": "[**Review tutorial** A systematic review in twelve steps, with R code](srma_tutorial.qmd)"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "[**Data cleaning in R** Clean and label a survey file, with or without AI](ai_with_r.qmd)"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "[**Research consortium** Find people or start a project. Sign-ups are not open yet](research_consortium.qmd)"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "[**SRMA consortium** For early career researchers. Steps and templates are ready, sign-ups are not open yet](srma_consortium.qmd)"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "[**Community board** Ask about methods, code or study design](community.qmd)"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**By topic:** [Systematic reviews](systematic_reviews.qmd), [Data analysis with R](public_health_data_analysis.qmd)."
-  },
-  {
-   "k": "h",
+   "k": "x",
    "lab": "Heading",
-   "lv": 2,
-   "t": "Before you start a study"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "1. **Write the question first.** One clear question decides the design, the data and the analysis.\n2. **Practise with made-up data.** The tutorial and Viruvi both come with examples.\n3. **Register or get approval before you begin.** A review protocol is registered before screening. A study with people needs approval from your ethics committee before you collect data.\n4. **Keep a record of every decision,** so someone else can repeat your work."
+   "t": "Learn"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "**Also useful:** [funding and calls](opportunities.qmd), [our journal, JEAPH](https://epinava.org/jeaph/index.html), and [help with your study](health_data_analysis_service.qmd)."
+   "t": "[**Systematic review training** Twelve short steps with pictures and practice](srma_tutorial.qmd)"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Find a team"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**SRMA consortium** Systematic reviews, for early career researchers](srma_consortium.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Research consortium** Surveys, trials, cohorts, digital health and more](research_consortium.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Sign-ups are not open yet. You can already read how it works."
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Plan with a template"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Word files to fill in with your team."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Project proposal](research-templates/project-proposal.docx)"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[PROSPERO worksheet](research-templates/prospero-worksheet.docx)"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Data collection form](research-templates/data-collection-form.docx)"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Team agreement](research-templates/team-agreement.docx)"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Call for people](research-templates/call-for-people.docx)"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Collaborator form](research-templates/collaborator-form.docx)"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Digital platform brief](research-templates/digital-platform-brief.docx)"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[AI data and model plan](research-templates/ai-data-and-model-plan.docx)"
+  },
+  {
+   "k": "x",
+   "lab": "Heading",
+   "t": "Write and publish"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Which checklist does my paper need?** Journals ask for one. Pick your study."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**[CONSORT 2025](https://equator-network.org/reporting-guidelines/consort/)**"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**[STROBE](https://equator-network.org/reporting-guidelines/strobe/)**"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**[PRISMA 2020](https://equator-network.org/reporting-guidelines/prisma/)**"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**[PRISMA-P](https://equator-network.org/reporting-guidelines/prisma-protocols/)**"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**[SPIRIT 2025](https://equator-network.org/reporting-guidelines/spirit/)**"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**[STARD 2015](https://equator-network.org/reporting-guidelines/stard/)**"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**[CARE](https://equator-network.org/reporting-guidelines/care/)**"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**[SRQR](https://equator-network.org/reporting-guidelines/srqr/)** for any qualitative study, or **[COREQ](https://equator-network.org/reporting-guidelines/coreq/)** for interviews and focus groups."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**[SQUIRE 2.0](https://equator-network.org/reporting-guidelines/squire/)**"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**[TRIPOD+AI](https://equator-network.org/reporting-guidelines/tripod/)**"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**[CHEERS 2022](https://equator-network.org/reporting-guidelines/cheers/)**"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Our journal, JEAPH** Send us your paper](https://epinava.org/jeaph/index.html)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Funding and calls** Grants, workshops and calls for papers](opportunities.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "[**Help with your study** Design, analysis and writing](health_data_analysis_service.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Looking for calculators, the Viruvi app or R? They are in [Resources](resources.qmd)."
   }
  ]
 }

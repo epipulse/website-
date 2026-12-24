@@ -5,378 +5,450 @@
    "k": "h",
    "lab": "Heading",
    "lv": 1,
-   "t": "Systematic Review and Meta-Analysis (SRMA) Tutorial"
+   "t": "Systematic review training"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "This tutorial provides a comprehensive, step-by-step guide to conducting systematic reviews and meta-analyses (SRMA) in public health research. It follows the methodology outlined in the [Cochrane Handbook for Systematic Reviews of Interventions](https://training.cochrane.org/handbook)."
+   "t": "From a question to a finished review in twelve short steps. Each step has a picture to try and shows how to do it in [Viruvi](viruvi.qmd), our free review app."
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Systematic reviews involve a rigorous, transparent process to identify, evaluate, and synthesize all relevant studies on a particular topic. Meta-analysis is the statistical combination of results from multiple studies to provide a more precise estimate of effect."
+   "t": "One example runs through all of it: do home visits by community health workers help adults control their blood pressure? The studies in it are made up."
   },
   {
    "k": "h",
    "lab": "Heading",
    "lv": 2,
-   "t": "How to use this tutorial"
-  },
-  {
-   "k": "i",
-   "lab": "List line",
-   "t": "Read a step, then write down your own answer to it (your question, your search, your criteria) before you move on."
-  },
-  {
-   "k": "i",
-   "lab": "List line",
-   "t": "To practise the code, copy the blocks into one R script and run them in order. Each block uses results from the ones before it."
-  },
-  {
-   "k": "i",
-   "lab": "List line",
-   "t": "Step 3 needs two files from you: search results saved from PubMed (.nbib) and from Cochrane (.ris)."
+   "t": "1. Ask a clear question"
   },
   {
    "k": "-",
-   "lab": "List line",
-   "say": "4. Steps 4 to 7 make up their numbers , and the later steps use them, so the code runs bef"
-  },
-  {
-   "k": "p",
    "lab": "Text",
-   "t": "If you would rather not write code, [Viruvi](viruvi.qmd), Epinava's review app, covers the same steps with buttons."
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Prerequisites"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Install R and RStudio first. Then install these packages once:"
-  },
-  {
-   "k": "-",
-   "lab": "Code",
-   "say": "r install.packages(c(\"revtools\", \"dplyr\", \"metafor\", \"PRISMA2020\"))"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "1. Define Research Question and Protocol"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "The first step is to clearly define your research question using the PICO framework:"
+   "say": "[A review answers one question. Four parts make it clear: who, what, compared with what, a"
   },
   {
    "k": "l",
    "lab": "List",
-   "t": "- **P**: Population\n- **I**: Intervention\n- **C**: Comparison\n- **O**: Outcome"
+   "t": "- **Look for an existing review first,** in the Cochrane Library and PROSPERO.\n- **Decide which kinds of study can answer it.** For a treatment, that is usually randomised trials.\n- **Choose studies by people, treatment, comparison and design.** Don't drop a study only because it doesn't report your result."
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Develop a protocol that outlines your methods in advance to minimize bias."
+   "t": "**In Viruvi**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. Tap **New review** and write the question.\n2. In **Setup**, list what you include, what you exclude and the reasons for excluding."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Standard: Cochrane Handbook, [chapter 2](https://www.cochrane.org/authors/handbooks-and-m"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "2. Write and register the plan"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Decide how you will do the review before you see any results, and make the plan public.]"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Follow PRISMA-P,** the checklist for a review protocol.\n- **Register it** in PROSPERO, or in another register such as OSF. PROSPERO doesn't take scoping reviews.\n- **In India:** ICMR says that a review that follows standard guidelines and is registered before it starts doesn't need to go to the ethics committee.\n- **If the plan changes later,** note the date and the reason."
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "**R Code Example:**"
+   "t": "**In Viruvi**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. Fill in each part under **Protocol**.\n2. Copy it into PROSPERO or OSF yourself, then save the registration number."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Standard: Cochrane Handbook, [chapter 1](https://www.cochrane.org/authors/handbooks-and-m"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "3. Search widely"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Authors use different words for the same thing. Join words for one idea with OR, and join"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Search more than one database:** at least MEDLINE (free in PubMed), CENTRAL and, if you have access, Embase. Look in trial registers too.\n- **Add each database's subject headings,** such as MeSH in PubMed.\n- **Don't limit by language.** Limit by date only if your question needs it.\n- **Save the exact search and the date** for every database. Ask a librarian to check it."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**In Viruvi**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. In **Search**, tap **Add an idea** and list its words. Viruvi joins them for you.\n2. Copy the version for each database: PubMed, Ovid MEDLINE, Embase, CENTRAL, Scopus or Web of Science.\n3. In **Import**, add one file for each database, with the date and the search text."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Standard: Cochrane Handbook, [chapter 4](https://www.cochrane.org/authors/handbooks-and-m"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "4. Remove duplicates"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Databases overlap, so the same paper turns up more than once. One study can also have sev"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Same paper twice:** keep one record and count the other as a duplicate.\n- **Several papers from one study:** keep them all, link them, and count the study once."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**In Viruvi**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. In **Duplicates**, tap **Merge all** for the certain matches.\n2. Compare the others side by side. You can undo a merge."
+  },
+  {
+   "k": "-",
+   "lab": "Picture",
+   "say": "![Two records side by side, in Viruvi's sample review](images/viruvi/duplicates.webp)"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Standard: Cochrane Handbook, [chapter 4](https://www.cochrane.org/authors/handbooks-and-m"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "5. Screen titles and abstracts"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Drop what is clearly off the question. Keep everything you are unsure about.]"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Two people read each abstract** without seeing each other's votes. Cochrane advises this here and requires it for full texts.\n- **Try the first 20 or so together,** then make the criteria clearer."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**In Viruvi**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. Add your team in **Authors**, and share the articles in **Assign**.\n2. In **Screen**, swipe right to include or left to exclude. On a computer, press I, E or M.\n3. Votes stay hidden until everyone has voted."
+  },
+  {
+   "k": "-",
+   "lab": "Picture",
+   "say": "![A made-up abstract to screen](images/viruvi/screen.webp)"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Standard: Cochrane Handbook, [chapter 4](https://www.cochrane.org/authors/handbooks-and-m"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "6. Read full texts and agree"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Read what is left in full. Two people decide on their own, then settle the differences.]"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Give one reason for each full text you exclude.** The final report needs it.\n- **Disagree? Talk first,** then ask a third person.\n- **Kappa is agreement beyond chance.** It shows whether your criteria are clear. It doesn't replace settling each article."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**In Viruvi**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. **Conflicts** lists the articles where you disagree.\n2. **Agreement** shows kappa. It marks a value under 0.5, the level that Viruvi takes from ICMR's guide for beginners."
+  },
+  {
+   "k": "-",
+   "lab": "Picture",
+   "say": "![Three articles to settle in the sample review](images/viruvi/conflicts.webp)"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Standard: Cochrane Handbook, [chapter 4](https://www.cochrane.org/authors/handbooks-and-m"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "7. Collect the data"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Copy the numbers you planned to collect from each study into one form.]"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Test the form on two or three studies** before you use it on all of them.\n- **Two people copy the results separately,** then compare.\n- **Something missing? Write to the authors.** Don't guess a number."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**In Viruvi**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. Add your outcomes in **Analysis**.\n2. In **Extract**, two people fill in the form for each study and then settle the differences."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Standard: Cochrane Handbook, [chapter 5](https://www.cochrane.org/authors/handbooks-and-m"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "8. Judge the risk of bias"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Ask of each result: could the way the study was done have pushed it one way?]"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Judge each result,** not the whole paper. One trial can be sound for deaths and weak for pain.\n- **Don't add up points.** A total score hides which problem matters.\n- **Two people judge,** and write down why."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**In Viruvi**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. In **Extract**, choose RoB 2, ROBINS-I, Newcastle-Ottawa or QUADAS-2.\n2. **Certainty** shows the summary for all studies."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Standard: Cochrane Handbook, [chapter 8](https://www.cochrane.org/authors/handbooks-and-m"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "9. Combine the results"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[A meta-analysis is a weighted average. Studies that tell us more, usually the larger ones"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **How to read it:** a square is one study, and a bigger square has more weight. The line through it is its 95% interval. The diamond is the average.\n- **Combine only studies that are alike enough** in people, treatment and result. A good review may have no meta-analysis.\n- **Choose fixed or random by thinking,** not by a test: could every study have the same true effect? In health, that is rare."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**In Viruvi**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. In **Analysis**, choose the measure and the model. The forest plot draws itself.\n2. Tap **R script to check this** and run it in R before you publish."
+  },
+  {
+   "k": "-",
+   "lab": "Picture",
+   "say": "![The sample review's forest plot](images/viruvi/analysis.webp)"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "The same analysis in R"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "This gives the numbers in the forest plot above. Install the package once with install.pac"
   },
   {
    "k": "-",
    "lab": "Code",
-   "say": "r Define PICO elements pico <- list( population = \"Adults with type 2 diabetes\", intervent"
+   "say": "r library(metafor) trials <- data.frame( study = c(\"Study A\", \"Study B\", \"Study C\", \"Study"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "To go further, read [Doing Meta-Analysis in R](https://doing-meta.guide/), a free book."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Standard: Cochrane Handbook, [chapter 10](https://www.cochrane.org/authors/handbooks-and-"
   },
   {
    "k": "h",
    "lab": "Heading",
    "lv": 2,
-   "t": "2. Develop Search Strategy"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Create a comprehensive search strategy for multiple databases (PubMed, Cochrane, Web of Science, etc.). Use Boolean operators and controlled vocabulary."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**R Code Example:**"
-  },
-  {
-   "k": "-",
-   "lab": "Code",
-   "say": "r library(dplyr) Define search terms search_terms <- list( population = c(\"type 2 diabetes"
+   "t": "10. Look for differences and gaps"
   },
   {
    "k": "-",
    "lab": "Text",
-   "say": "Add the matching MeSH headings as well, such as \"Diabetes Mellitus, Type 2\"[Mesh] . Each d"
+   "say": "[An average can hide two things: studies that disagree, and studies that were never publis"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **I² is the share of the difference between studies that chance doesn't explain.** As a rough guide, up to 40% may not matter, and 75% or more is a lot.\n- **Plan your subgroups in the protocol.** Looking for them afterwards finds patterns that are only chance.\n- **Test a funnel plot only with 10 studies or more.** An uneven funnel doesn't prove that studies are missing."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**In Viruvi**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. **Analysis** shows I² and the range where a new study would probably fall.\n2. Tap **Funnel plot**. Viruvi warns you when there are fewer than 10 studies.\n3. Tap **Leave one study out** to see whether one study drives the result."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Standard: Cochrane Handbook, [chapter 10](https://www.cochrane.org/authors/handbooks-and-"
   },
   {
    "k": "h",
    "lab": "Heading",
    "lv": 2,
-   "t": "3. Import and Deduplicate References"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Import references from multiple sources and remove duplicates."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**R Code Example:**"
+   "t": "11. Say how sure you are"
   },
   {
    "k": "-",
-   "lab": "Code",
-   "say": "r library(revtools) library(dplyr) PubMed: Send to > Citation manager saves a .nbib file. "
+   "lab": "Text",
+   "say": "[GRADE rates how much to trust the evidence for each result, from high to very low.]"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Rate each outcome by itself,** and write a reason for every step down.\n- **Trials start high.** Other studies usually start low. A very large effect can raise them.\n- **Use the words in your conclusion:** \"home visits probably improve control\" is right for moderate certainty."
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Title matching can join two different papers, so look at the matched records before you trust the count."
+   "t": "**In Viruvi**"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. In **Certainty**, open an outcome and rate it.\n2. Save the **Summary of findings** table for your paper."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Standard: Cochrane Handbook, [chapter 14](https://www.cochrane.org/authors/handbooks-and-"
   },
   {
    "k": "h",
    "lab": "Heading",
    "lv": 2,
-   "t": "4. Screen Titles and Abstracts"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Two people should read each title and abstract independently. When unsure, keep the article for the full-text step."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**R Code Example:**"
+   "t": "12. Report it"
   },
   {
    "k": "-",
-   "lab": "Code",
-   "say": "r Create screening dataset screening_data % filter(include) cat(\"Studies included after ab"
+   "lab": "Text",
+   "say": "[Show every number from the first search to the last study, so that a reader can check you"
   },
   {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "5. Full-Text Review"
+   "k": "l",
+   "lab": "List",
+   "t": "- **Fill in the PRISMA 2020 checklist** of 27 items as you write, not at the end.\n- **Share your search, your data and your code** with the paper.\n- **Keep the paper up to date with the plan:** say what you changed, and why."
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Retrieve and review full texts of potentially eligible studies. Record one reason for each report you exclude."
+   "t": "**In Viruvi**"
   },
   {
-   "k": "p",
-   "lab": "Text",
-   "t": "**R Code Example:**"
+   "k": "l",
+   "lab": "List",
+   "t": "1. **PRISMA** counts your decisions and draws the diagram.\n2. **Report** holds the checklist and the full report to save."
   },
   {
    "k": "-",
-   "lab": "Code",
-   "say": "r Assuming you have full-text PDFs in a directory full_text_dir % filter(full_text_include"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "6. Data Extraction"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Extract relevant data from included studies using standardized forms."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**R Code Example:**"
+   "lab": "Picture",
+   "say": "![The flow diagram fills itself in as you screen](images/viruvi/prisma.webp)"
   },
   {
    "k": "-",
-   "lab": "Code",
-   "say": "r Create data extraction template extraction_template <- data.frame( study_id = character("
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "7. Risk of Bias Assessment"
+   "lab": "Text",
+   "say": "[Standard: [PRISMA 2020 statement](https://doi.org/10.1136/bmj.n71) and its [flow diagram]"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Choose the tool that fits the study design: RoB 2 for randomised trials, ROBINS-I for non-randomised studies of interventions, the Newcastle-Ottawa Scale for cohort and case-control studies, and QUADAS-2 for diagnostic accuracy. RoB 2 has five domains, each judged low risk, some concerns or high risk."
+   "t": "**Ready for your own review?**"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "**R Code Example:**"
-  },
-  {
-   "k": "-",
-   "lab": "Code",
-   "say": "r For demonstration only: made-up judgements for the five RoB 2 domains bias_domains <- c("
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "8. Meta-Analysis"
+   "t": "[**Open Viruvi** Practise the whole review with made-up articles](viruvi.qmd)"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Pool results only when the studies are similar enough in their participants, interventions and outcomes. Keep randomised trials and observational studies in separate analyses."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**R Code Example:**"
-  },
-  {
-   "k": "-",
-   "lab": "Code",
-   "say": "r library(metafor) Calculate effect sizes (mean difference) es_data <- escalc(measure = \"M"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "9. Assess Heterogeneity and Subgroup Analyses"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Investigate sources of heterogeneity and perform subgroup analyses."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**R Code Example:**"
-  },
-  {
-   "k": "-",
-   "lab": "Code",
-   "say": "r Test for heterogeneity cat(\"Heterogeneity test:\\n\") cat(\"Q =\", meta_model$QE, \", p =\", m"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "10. Assess Publication Bias"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Check for small-study effects with a funnel plot and Egger's test. With fewer than 10 studies, neither is reliable. An uneven funnel can have causes other than publication bias."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**R Code Example:**"
-  },
-  {
-   "k": "-",
-   "lab": "Code",
-   "say": "r Funnel plot funnel(meta_model, main = \"Funnel Plot\") Egger's test for asymmetry regtest("
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "11. Generate PRISMA Flow Diagram"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Show how many records you found, removed, screened and included. PRISMA 2020 is the current version of the diagram."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**R Code Example:**"
-  },
-  {
-   "k": "-",
-   "lab": "Code",
-   "say": "r library(PRISMA2020) Start from the package's blank table of boxes, then fill in your own"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "12. Report Results and Conclusions"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Compile all findings into a comprehensive report following PRISMA guidelines."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**R Code Example:**"
-  },
-  {
-   "k": "-",
-   "lab": "Code",
-   "say": "r Generate summary statistics summary_stats <- data.frame( total_studies = nrow(included_s"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Additional Resources"
-  },
-  {
-   "k": "i",
-   "lab": "List line",
-   "t": "[Cochrane Handbook for Systematic Reviews of Interventions](https://training.cochrane.org/handbook)"
-  },
-  {
-   "k": "i",
-   "lab": "List line",
-   "t": "[PRISMA 2020 statement](https://doi.org/10.1136/bmj.n71)"
-  },
-  {
-   "k": "i",
-   "lab": "List line",
-   "t": "[ROBIS, for judging the risk of bias in a finished systematic review](https://doi.org/10.1016/j.jclinepi.2015.06.005)"
-  },
-  {
-   "k": "i",
-   "lab": "List line",
-   "t": "[RoB 2, the risk of bias tool for randomised trials](https://doi.org/10.1136/bmj.l4898)"
-  },
-  {
-   "k": "-",
-   "lab": "List line",
-   "say": "- R packages: metafor , revtools , PRISMA2020"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Notes"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "This tutorial provides a simplified overview. In practice, each step requires careful consideration and expertise. Always consult with methodologists and follow the latest guidelines. The R code examples are illustrative and may need adaptation for your specific research question and data."
+   "t": "[**SRMA consortium** Find a team for a review. Sign-ups are not open yet](srma_consortium.qmd)"
   }
  ]
 }

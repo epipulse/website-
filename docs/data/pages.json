@@ -29,22 +29,6 @@
    "edit": false
   },
   {
-   "f": "ai_with_r.qmd",
-   "u": "ai_with_r.html",
-   "t": "AI-assisted Data Cleaning Workflow",
-   "d": "",
-   "hid": false,
-   "kind": "page",
-   "n": 0,
-   "by": [
-    "Data analysis with R",
-    "Research hub"
-   ],
-   "foot": false,
-   "keep": "a page the robot can't rebuild",
-   "edit": false
-  },
-  {
    "f": "appointments.qmd",
    "u": "appointments.html",
    "t": "Manage Appointments",
@@ -81,9 +65,7 @@
    "hid": false,
    "kind": "page",
    "n": 4,
-   "by": [
-    "Data analysis with R"
-   ],
+   "by": [],
    "foot": false,
    "keep": "",
    "edit": true
@@ -113,8 +95,6 @@
    "n": 8,
    "by": [
     "Contact and Get Involved",
-    "Data analysis with R",
-    "Research hub",
     "Support Us"
    ],
    "foot": false,
@@ -347,7 +327,6 @@
    "n": 26,
    "by": [
     "Epinava",
-    "Data analysis with R",
     "Research hub"
    ],
    "foot": false,
@@ -477,22 +456,6 @@
    "edit": true
   },
   {
-   "f": "public_health_data_analysis.qmd",
-   "u": "public_health_data_analysis.html",
-   "t": "Data analysis with R",
-   "d": "Clean, label and export health data in R, with or without help from AI, and get answers to your questions.",
-   "hid": false,
-   "kind": "page",
-   "n": 12,
-   "by": [
-    "Research basics",
-    "Research hub"
-   ],
-   "foot": false,
-   "keep": "",
-   "edit": true
-  },
-  {
    "f": "public_health_news.qmd",
    "u": "public_health_news.html",
    "t": "Public Health News & Updates",
@@ -504,6 +467,21 @@
     "Epinava",
     "Funding, Calls & Workshops",
     "Volunteer with Epinava"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "r_guide.qmd",
+   "u": "r_guide.html",
+   "t": "R and maps",
+   "d": "Which free tool to use for health data in R and for maps, where to start, and how to use AI for code without sharing patient data.",
+   "hid": false,
+   "kind": "page",
+   "n": 31,
+   "by": [
+    "Resources"
    ],
    "foot": false,
    "keep": "",
@@ -530,7 +508,9 @@
    "hid": false,
    "kind": "page",
    "n": 50,
-   "by": [],
+   "by": [
+    "Resources"
+   ],
    "foot": false,
    "keep": "",
    "edit": true
@@ -556,10 +536,10 @@
    "f": "research_hub.qmd",
    "u": "research_hub.html",
    "t": "Research hub",
-   "d": "Epinava's tools for researchers: the Viruvi review app, a systematic review tutorial with R code, and a data cleaning workflow.",
+   "d": "Learn to do a systematic review, find a team, plan with ready templates, and write and publish your study. For students and early career researchers.",
    "hid": false,
    "kind": "page",
-   "n": 11,
+   "n": 27,
    "by": [
     "Programs",
     "Resources"
@@ -572,12 +552,13 @@
    "f": "resources.qmd",
    "u": "resources.html",
    "t": "Resources",
-   "d": "Free tools from Epinava: growth calculator, socioeconomic status calculator, community medicine case taking and the CareGrid field app.",
+   "d": "Free tools from Epinava: growth and socioeconomic status calculators, case taking, the Viruvi review app, the CareGrid field app, and a short guide to R and maps.",
    "hid": false,
    "kind": "page",
-   "n": 8,
+   "n": 13,
    "by": [
-    "Programs"
+    "Programs",
+    "Research hub"
    ],
    "foot": false,
    "keep": "",
@@ -623,7 +604,7 @@
    "n": 74,
    "by": [
     "Research hub",
-    "Systematic reviews"
+    "Systematic review training"
    ],
    "foot": false,
    "keep": "",
@@ -632,17 +613,16 @@
   {
    "f": "srma_tutorial.qmd",
    "u": "srma_tutorial.html",
-   "t": "Systematic Review and Meta-Analysis (SRMA) Tutorial",
-   "d": "A step-by-step guide to conducting systematic reviews and meta-analyses in public health, with R code examples.",
+   "t": "Systematic review training",
+   "d": "Learn to do a systematic review and meta-analysis in twelve short steps, with pictures, practice and Viruvi, Epinava's review app. Based on the Cochrane Handbook and PRISMA 2020.",
    "hid": false,
    "kind": "page",
    "n": 56,
    "by": [
-    "Data analysis with R",
+    "R and maps",
     "Research basics",
     "Research hub",
     "SRMA consortium for early career researchers",
-    "Systematic reviews",
     "Viruvi"
    ],
    "foot": false,
@@ -658,21 +638,6 @@
    "kind": "page",
    "n": 18,
    "by": [],
-   "foot": false,
-   "keep": "",
-   "edit": true
-  },
-  {
-   "f": "systematic_reviews.qmd",
-   "u": "systematic_reviews.html",
-   "t": "Systematic reviews",
-   "d": "Learn to do a systematic review and meta-analysis, and do it with your team in Viruvi.",
-   "hid": false,
-   "kind": "page",
-   "n": 11,
-   "by": [
-    "Research hub"
-   ],
    "foot": false,
    "keep": "",
    "edit": true
@@ -700,14 +665,14 @@
    "f": "viruvi.qmd",
    "u": "viruvi.html",
    "t": "Viruvi",
-   "d": "Viruvi is Epinava's app for systematic reviews: protocol, search, screening, extraction, meta-analysis and the PRISMA report. What it does, how to use it, and its limits.",
+   "d": "Viruvi is Epinava's app for systematic reviews: protocol, search, screening, extraction, meta-analysis and the PRISMA report. What it does, teamwork and its limits.",
    "hid": false,
    "kind": "page",
-   "n": 15,
+   "n": 13,
    "by": [
-    "Research hub",
-    "Systematic Review and Meta-Analysis (SRMA) Tutorial",
-    "Systematic reviews"
+    "R and maps",
+    "Resources",
+    "Systematic review training"
    ],
    "foot": false,
    "keep": "",
@@ -806,6 +771,17 @@
      "line": 1
     },
     {
+     "f": "research_basics.qmd",
+     "text": "Research basics"
+    },
+    {
+     "f": "community_medicine/index.qmd",
+     "text": "Case taking"
+    },
+    {
+     "line": 1
+    },
+    {
      "f": "growth_calculator.qmd",
      "text": "Growth calculator"
     },
@@ -814,12 +790,22 @@
      "text": "Socioeconomic status calculator"
     },
     {
-     "f": "community_medicine/index.qmd",
-     "text": "Case taking"
+     "line": 1
+    },
+    {
+     "f": "viruvi.qmd",
+     "text": "Viruvi review app"
     },
     {
      "f": "caregrid.qmd",
      "text": "CareGrid app"
+    },
+    {
+     "line": 1
+    },
+    {
+     "f": "r_guide.qmd",
+     "text": "R and maps"
     }
    ]
   },
@@ -834,38 +820,19 @@
      "line": 1
     },
     {
-     "f": "viruvi.qmd",
-     "text": "Viruvi review app"
-    },
-    {
      "f": "srma_tutorial.qmd",
-     "text": "Review tutorial"
-    },
-    {
-     "f": "ai_with_r.qmd",
-     "text": "Data cleaning in R"
+     "text": "Systematic review training"
     },
     {
      "line": 1
-    },
-    {
-     "f": "research_consortium.qmd",
-     "text": "Research consortium"
     },
     {
      "f": "srma_consortium.qmd",
      "text": "SRMA consortium"
     },
     {
-     "line": 1
-    },
-    {
-     "f": "systematic_reviews.qmd",
-     "text": "Systematic reviews"
-    },
-    {
-     "f": "public_health_data_analysis.qmd",
-     "text": "Data analysis with R"
+     "f": "research_consortium.qmd",
+     "text": "Research consortium"
     }
    ]
   },
