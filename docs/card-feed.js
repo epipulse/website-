@@ -24,6 +24,7 @@
   .cf{border:0;padding:0;margin:0;width:100vw;max-width:none;height:100vh;height:100dvh;max-height:none;background:#0b1f1d;color:#fff;font-family:inherit;overflow:hidden}
   .cf::backdrop{background:#0b1f1d}
   .cf *{box-sizing:border-box}
+  .cf-card p,.cf-card h2,.cf-lines div,.cf-lines b{color:#fff !important}      /* the site's own text colour is dark */
   .cf-scroll{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;outline:none;scrollbar-width:none}
   .cf-scroll::-webkit-scrollbar{display:none}
   .cf-card{min-height:100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;justify-content:center;max-width:560px;margin:0 auto;padding:4.6rem 1.4rem 5rem;background:var(--c);position:relative;outline:none}

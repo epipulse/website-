@@ -98,7 +98,7 @@ main.content > p{max-width:860px}
     info.textContent = it.source + ' · ' + new Date(it.date).toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata'});
     if (before && it.date > before) { const n = document.createElement('span'); n.className = 'news-tag new'; n.textContent = 'New'; meta.append(n); }
     words.append(el('news-dn', special ? it.domains[0] : it.category), info); head.append(pic, words);
-    meta.append(...(special ? [tag] : []), ...it.domains.slice(1).filter(d => d !== OppFields.GENERAL).concat((it.tags || []).filter(t => !it.domains.includes(t))).map(t => { const s = document.createElement('span'); s.className = 'news-tag'; s.textContent = t; return s; }));
+    meta.append(...(special ? [tag] : []), ...it.domains.slice(1).filter(d => d !== OppFields.GENERAL).concat((it.tags || []).filter(t => !it.domains.includes(t) && t !== it.category)).map(t => { const s = document.createElement('span'); s.className = 'news-tag'; s.textContent = t; return s; }));
     if (it.pinned) { const pin = document.createElement('span'); pin.className = 'news-tag'; pin.textContent = 'Pinned'; meta.prepend(pin); }
     const a = document.createElement('a');
     a.className = 'news-title'; a.href = it.link; a.target = '_blank'; a.rel = 'noopener noreferrer';
