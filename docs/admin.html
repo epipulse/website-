@@ -308,6 +308,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" data-deck="events">Conferences &amp; workshops <b id="c-events"></b></button>
       <button type="button" data-deck="jobs" hidden="">Jobs &amp; postdocs <b id="c-jobs"></b></button>
       <button type="button" data-deck="looks" hidden="">Look-ups <b id="c-looks"></b></button>
+      <button type="button" data-deck="sums" hidden="">Check summaries <b id="c-sums"></b></button>
       <button type="button" data-deck="reports">Reader reports <b id="c-reports"></b></button>
       <button type="button" data-deck="same" hidden="">Same call? <b id="c-same"></b></button>
       <button type="button" data-deck="unsure" hidden="">Not sure <b id="c-unsure"></b></button>
@@ -320,6 +321,8 @@ ul.task-list li input[type="checkbox"] {
     </nav>
 
     <section id="deck-wrap">
+      <div class="rv-top"><button type="button" id="rv-menu">☰ Menu</button><span id="rv-say"></span></div>
+      <p class="rv-open"><button type="button" class="adm-btn" id="rv-go">Review full screen</button></p>
       <div class="share" id="share-bar" hidden=""><span id="share-txt"></span> <button type="button" id="share-all" class="adm-btn ghost" hidden=""></button></div>
       <div class="kw" id="kw-bar">
         <input id="kw" type="search" placeholder="Find cards by word, e.g. inaugur, webinar, ranking" aria-label="Find cards by word">
@@ -334,6 +337,7 @@ ul.task-list li input[type="checkbox"] {
       </div>
       <div class="kw" id="area-bar" hidden=""><select id="f-dom" aria-label="Show cards of one domain"></select></div>
       <div id="stack" class="stack" aria-live="polite"></div>
+      <p class="rv-tip" id="rv-tip"></p>
       <div class="adm-actions" id="acts">
         <button type="button" class="act no" data-act="hidden" title="Hide (← key)" aria-label="Hide">✕</button>
         <button type="button" class="act undo" data-act="undo" title="Undo last (Z key)" aria-label="Undo">↺</button>
@@ -341,6 +345,7 @@ ul.task-list li input[type="checkbox"] {
         <button type="button" class="act pin" data-act="pinned" title="Pin to the top (P key)" aria-label="Pin">★</button>
         <button type="button" class="act yes" data-act="approved" title="Keep (→ key)" aria-label="Keep">✓</button>
       </div>
+      <p class="adm-hint" id="hint-sums" hidden="">The AI wrote these summaries after the card was kept, so nobody has checked them. Swipe <b>right</b> if it is right (edit it first if you like), <b>left</b> to leave the summary out. The card itself stays on the website.</p>
       <p class="adm-hint" id="hint-items">Swipe <b>right</b> to keep (for a funding call or event you will be asked for missing dates), <b>left</b> to hide, <b>up</b> if you are <b>not sure</b> (the admin decides)<span id="pin-hint">; ★ pins a headline to the top</span>. To scroll the page, touch outside the card. Keys: ← → ↑, P to pin, Z to undo.</p>
       <p class="brief-count" id="brief-count" hidden=""></p>
       <p class="adm-hint" id="hint-same" hidden="">Are these two the same call? <b>Yes</b> (swipe right) makes one card with the funder's own link. <b>No</b> (swipe left) keeps both. You are asked only once.</p>
@@ -498,7 +503,40 @@ ul.task-list li input[type="checkbox"] {
   </div>
 </div>
 
+<dialog id="ed" class="ed" aria-labelledby="ed-t">
+  <div class="ed-top"><button type="button" id="ed-reset" class="adm-btn light"></button><button type="button" id="ed-done" class="adm-btn">Done</button></div>
+  <h2 id="ed-t" class="anchored"></h2>
+  <textarea id="ed-x" maxlength="400" lang="en-IN" autocapitalize="sentences" spellcheck="true" aria-label="Summary for readers"></textarea>
+  <p class="ed-say"><span id="ed-n"></span> <span id="ed-say"></span></p>
+</dialog>
+
 <style>
+.ed{border:0;padding:0;margin:0 auto;width:100%;max-width:640px;height:100dvh;max-height:none;background:#fff;color:#1f2d29}
+.ed[open]{display:flex;flex-direction:column}.ed::backdrop{background:rgba(15,30,35,.6)}
+.ed-top{display:flex;justify-content:space-between;gap:.6rem;padding:.7rem .9rem;border-bottom:1px solid #dde6e2}.ed-top button{min-height:44px;font:inherit;font-weight:600;cursor:pointer}
+.ed h2{font-size:1rem;line-height:1.35;margin:0;padding:.7rem .9rem .5rem;border:0;color:#113f47;max-height:5.2rem;overflow:hidden;flex:none}
+.ed textarea{flex:1 1 auto;min-height:6rem;max-height:18rem;margin:0 .9rem;border:2px solid #0e6b61;border-radius:12px;padding:.7rem .8rem;font:inherit;font-size:1.12rem;line-height:1.5;resize:none}
+.ed-say{margin:.5rem .9rem .8rem;font-size:.85rem;color:#5f6f69}
+.card .sumbox{display:flex;flex-direction:column;gap:.35rem;align-items:flex-start}
+.card .ed-btn{border:1px solid #0e6b61;background:#fff;color:#0e6b61;border-radius:999px;padding:.35rem .95rem;font-size:.88rem;font-weight:600;min-height:40px}
+.card .sum small{font-weight:700;color:#6b5a1e;background:#fbf1cf;border-radius:4px;padding:0 .35rem;margin-right:.35rem}.card .sum small.mine{color:#065f46;background:#d1fae5}
+.card.long{touch-action:pan-y}
+/* full screen on a phone: one card, the buttons under it, and nothing else */
+.rv-top,.rv-tip{display:none}.rv-open{text-align:center;margin:.6rem 0 0}
+body.rv-full{overflow:hidden}body.rv-full #quarto-header{visibility:hidden}
+.rv-full #deck-wrap{position:fixed;inset:0;z-index:1100;background:#dfe9e5;display:flex;flex-direction:column;padding:.5rem .5rem calc(.6rem + env(safe-area-inset-bottom))}
+.rv-full #deck-wrap > *{display:none}
+.rv-full #deck-wrap > .rv-top{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex:none;padding:0 .2rem .45rem;font-weight:600;color:#113f47}
+.rv-top button{min-height:44px;border:0;border-radius:999px;background:#113f47;color:#fff;font-weight:600;padding:.3rem 1.1rem}
+.rv-full #deck-wrap > .stack,.rv-full #deck-wrap > .stack.tall{display:block;flex:1 1 auto;height:auto;min-height:0;width:100%;max-width:640px;margin:0 auto}
+.rv-full #deck-wrap > .rv-tip{display:block;flex:none;text-align:center;font-size:.82rem;color:#3d4f49;margin:.45rem 0 .35rem}
+.rv-full #deck-wrap > .adm-actions{display:flex;flex:none;margin:0}
+.rv-full .card{padding:1.4rem 1.3rem;gap:.8rem;border-radius:18px}
+.rv-full .card:nth-child(2),.rv-full .card:nth-child(3){transform:none}
+.rv-full .card h3{font-size:1.5rem;line-height:1.28}.rv-full .card .sum{display:block;font-size:1.12rem;line-height:1.5}.rv-full .card .meta{font-size:.95rem}
+.rv-full .card .open{font-size:1.02rem;padding:.3rem 0}
+.rv-full .act{width:58px;height:58px}.rv-full .act.undo{width:46px;height:46px}
+.rv-full .adm-msg.err{position:fixed;top:3.6rem;left:.8rem;right:.8rem;margin:0;z-index:1200;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 .adm{max-width:1100px;margin:0 auto;padding-bottom:3rem}
 .adm #looks,.adm #stats,.adm #history,.adm #status,.adm #me,.adm #team,.adm #add{max-width:860px;margin-left:auto;margin-right:auto}
 .adm-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
@@ -656,8 +694,8 @@ const [newsData, oppData] = await Promise.all([
   fetch('data/news.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({items: []})),
   fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({latest: []})),
 ]);
-news = (newsData.items || []).map(x => ({kind: 'news', id: keyId('news', x.title), title: x.title, url: x.link, org: x.source, date: x.date, label: x.category, summary: x.summary, lane: OppFields.newsLane(x.category, x.title, x.source)}));
-const oppCard = x => ({kind: 'opportunity', id: keyId('opportunity', x.title), title: x.title, url: x.url, org: x.org, date: x.date, label: x.type, region: x.region, place: x.place || '', open: x.open_to || '', countries: x.open_countries || '', lane: OppFields.lane(x), areas: OppFields.areas(x.areas), job: OppFields.isJob(x), quals: x.quals || [], advert: x.advert || '', audience: OppFields.audiences(x.audience), supports: x.supports || [], govt_college: x.govt_college || '', type: x.type || '', deadline: x.deadline_date || '', rolling: !!x.rolling, es: x.event_start || '', ee: x.event_end || '', ab: x.abstract_date || '', event: EVENT_RX.test(x.type), conf: /conference|symposium|congress|summit/i.test(x.type + ' ' + x.title), roundup: OppFields.isRoundup(x.title), from: x.from || '', summary: x.summary || x.note || '', direct: !!x.direct, original: !!x.original, unconfirmed: !!x.unconfirmed, why: x.why || '', changed: x.changed || null, merged: x.merged || [], own: x.own || null, amount: x.amount || ''});
+news = (newsData.items || []).map(x => ({kind: 'news', id: keyId('news', x.title), title: x.title, url: x.link, org: x.source, date: x.date, label: x.category, summary: x.summary || '', ai: !!x.ai_summary, edited: !!x.edited, lane: OppFields.newsLane(x.category, x.title, x.source)}));
+const oppCard = x => ({kind: 'opportunity', id: keyId('opportunity', x.title), title: x.title, url: x.url, org: x.org, date: x.date, label: x.type, region: x.region, place: x.place || '', open: x.open_to || '', countries: x.open_countries || '', lane: OppFields.lane(x), areas: OppFields.areas(x.areas), job: OppFields.isJob(x), quals: x.quals || [], advert: x.advert || '', audience: OppFields.audiences(x.audience), supports: x.supports || [], govt_college: x.govt_college || '', type: x.type || '', deadline: x.deadline_date || '', rolling: !!x.rolling, es: x.event_start || '', ee: x.event_end || '', ab: x.abstract_date || '', event: EVENT_RX.test(x.type), conf: /conference|symposium|congress|summit/i.test(x.type + ' ' + x.title), roundup: OppFields.isRoundup(x.title), from: x.from || '', summary: x.summary || x.note || '', edited: !!x.edited, direct: !!x.direct, original: !!x.original, unconfirmed: !!x.unconfirmed, why: x.why || '', changed: x.changed || null, merged: x.merged || [], own: x.own || null, amount: x.amount || ''});
 let robotOpps = [], pairs = {}, extra = {};
 
 const wantDeck = location.hash.slice(1);
@@ -696,8 +734,21 @@ const CARDS = ['news', 'calls', 'events', 'jobs'];
 const asks = () => (oppData.ask || []).filter(k => !pairs[k]).map(k => { const [a, b] = k.split('_').map(i => opps.find(x => x.id === i)); return a && b && !((decisions[a.id] || {}).s === 'hidden' && (decisions[b.id] || {}).s === 'hidden') ? {kind: 'same', id: k, title: a.title, a, b} : null; }).filter(Boolean);
 // kept earlier, but the dates or eligibility on the organiser's page have changed since
 const stale = x => { const d = decisions[x.id]; return !!(d && x.changed && ['approved', 'pinned'].includes(d.s) && d.at && d.at.toMillis && Date.parse(x.changed.at) > d.at.toMillis()); };
-const pool = () => deck === 'same' ? asks() : deck === 'reports' ? reports : deck === 'unsure' ? news.concat(opps).filter(isUnsure) : deckItems(deck).filter(inShare);
-const pending = (list, unsureToo) => list.filter(x => x.kind === 'same' ? !pairs[x.id] : x.kind === 'report' ? !done[x.id] : unsureToo ? isUnsure(x) : !decisions[x.id] || stale(x));
+// the summary on a card: what was typed here and not saved yet, else what a reviewer saved, else what the robot found
+const DRAFTS = 'epinava-summaries';
+let drafts = {}; try { drafts = JSON.parse(localStorage.getItem(DRAFTS) || '{}'); } catch (_) { /* private window */ }
+function setDraft(id, text) {                              // kept on this phone until it is saved, so a swipe, a call or a closed tab loses nothing
+  if (text == null) delete drafts[id]; else drafts[id] = {x: String(text), at: Date.now()};
+  Object.keys(drafts).forEach(k => { if (Date.now() - drafts[k].at > 21 * 864e5) delete drafts[k]; });
+  try { localStorage.setItem(DRAFTS, JSON.stringify(drafts)); } catch (_) { /* private window */ }
+}
+const clean = t => String(t || '').replace(/\s+/g, ' ').trim().slice(0, 400);
+const savedSum = x => { const d = decisions[x.id]; return d && typeof d.sx === 'string' ? d.sx : x.summary || ''; };
+const sumOf = x => drafts[x.id] ? clean(drafts[x.id].x) : savedSum(x);
+// kept news whose AI summary was written after the review: nobody has read it yet
+const unseen = () => news.filter(x => { const d = decisions[x.id]; return d && ['approved', 'pinned'].includes(d.s) && x.ai && x.summary && !d.sm && typeof d.sx !== 'string' && (owner || d.by === me.uid); }).map(x => Object.assign({}, x, {kind: 'sum'}));
+const pool = () => deck === 'sums' ? unseen() : deck === 'same' ? asks() : deck === 'reports' ? reports : deck === 'unsure' ? news.concat(opps).filter(isUnsure) : deckItems(deck).filter(inShare);
+const pending = (list, unsureToo) => list.filter(x => x.kind === 'sum' ? true : x.kind === 'same' ? !pairs[x.id] : x.kind === 'report' ? !done[x.id] : unsureToo ? isUnsure(x) : !decisions[x.id] || stale(x));
 const waiting = () => pending(pool(), deck === 'unsure').filter(labelFilter);
 const SITE = location.pathname.replace(/admin\.html$/, '');
 
@@ -722,7 +773,7 @@ onAuthStateChanged(auth, async user => {
     me = (await getDoc(myRef)).data(); me.uid = user.uid;
   } catch (e) { msg('Could not open your profile: ' + esc(e.code || e.message), true); return; }
   owner = await getDocs(query(collection(db, 'people'), limit(1))).then(() => true, () => false);   // only the owner may list the team
-  allowed = owner ? ['news', 'calls', 'events', 'jobs', 'same', 'reports', 'unsure'] : me.role === 'volunteer' ? (me.decks || []) : [];
+  allowed = owner ? ['news', 'calls', 'events', 'jobs', 'same', 'reports', 'unsure', 'sums'] : me.role === 'volunteer' ? (me.decks || []).concat((me.decks || []).includes('news') ? ['sums'] : []) : [];
   fillMe();
   if (!owner && me.role !== 'volunteer') {
     msg(me.role === 'removed'
@@ -751,7 +802,7 @@ onAuthStateChanged(auth, async user => {
 function showTabs() {
   document.querySelectorAll('.adm-tabs [data-deck]').forEach(b => {
     const d = b.dataset.deck;
-    b.hidden = ['team', 'stats'].includes(d) ? !owner : d === 'jobs' ? !jobsOn() || !allowed.includes('jobs') : d === 'looks' ? !looks().some(isMine)
+    b.hidden = ['team', 'stats'].includes(d) ? !owner : d === 'jobs' ? !jobsOn() || !allowed.includes('jobs') : d === 'looks' ? !looks().some(isMine) : d === 'sums' ? !(allowed.includes('news') && (deck === 'sums' || unseen().length))
       : ['news', 'calls', 'events', 'same', 'reports', 'unsure'].includes(d) ? !allowed.includes(d)
       : d === 'add' ? !CARDS.some(k => allowed.includes(k)) && !looks().some(isMine)
       : d === 'history' ? !allowed.length : d === 'status' ? !(owner || (me && me.role === 'volunteer')) : false;
@@ -1002,6 +1053,8 @@ async function prune() {
   if (aiWaiting && answered.length) await updateDoc(addedRef, Object.fromEntries(answered.map(k => ['ai.' + k, deleteField()]))).catch(() => {});
   const cutoff = Date.now() - 120 * 864e5, del = {};
   Object.entries(decisions).forEach(([id, d]) => { if (!(added[id] || {}).hold && !news.some(x => x.id === id) && !opps.some(x => x.id === id) && d.at && d.at.toMillis && d.at.toMillis() < cutoff) del['items.' + id] = deleteField(); });
+  // the shared list has a size limit of 1 MB: when it grows large, hidden headlines older than a month go first
+  if (JSON.stringify(decisions).length > 6e5) Object.entries(decisions).forEach(([id, d]) => { if (d.k === 'news' && d.s === 'hidden' && !news.some(x => x.id === id) && d.at && d.at.toMillis && d.at.toMillis() < Date.now() - 30 * 864e5) del['items.' + id] = deleteField(); });
   if (Object.keys(del).length) await updateDoc(ref, del).catch(() => {});
   // imported calls that were hidden, or closed over a week ago, are no longer needed
   const old = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10), gone = {};
@@ -1025,9 +1078,12 @@ async function decideReport(item, status) {
 async function decide(item, status, redraw = true) {
   if (item.kind === 'same') return decideSame(item, status === 'approved' ? 'same' : 'different');
   if (item.kind === 'report') return decideReport(item, status === 'approved' ? 'fixed' : 'dismissed');
+  if (item.kind === 'sum') return saveSum(item, status === 'hidden' ? '' : sumOf(item), redraw);
   const d = {k: item.kind, s: status, t: item.title.slice(0, 140), at: serverTimestamp(), by: me.uid, bn: credit()};
   if (item.kind === 'news' && ['approved', 'pinned'].includes(status)) { const tg = [...document.querySelectorAll(`.card[data-id="${item.id}"] [data-tg]:checked`)].map(b => b.dataset.tg); if (tg.length) d.tg = tg; }
-  if (item.kind === 'news' && item.summary) d.sm = true;          // the summary was on the card when it was reviewed
+  const text = sumOf(item);
+  if (item.kind === 'news' && text) d.sm = true;          // the summary was on the card when it was reviewed
+  if (status !== 'hidden' && (text !== (item.summary || '') || item.edited)) { d.sx = text; if (item.ai) d.sa = true; }     // written or changed by the reviewer; sa: the AI wrote the first version
   if (['news', 'opportunity'].includes(item.kind) && !CARDS.filter(k => allowed.includes(k)).some(k => pending(deckItems(k).filter(inShare)).some(x => x.id !== item.id))) d.z = true;   // that was the last card waiting for this person
   if (item.kind === 'opportunity' && !['hidden', 'unsure'].includes(status)) {
     const card = document.querySelector(`.card[data-id="${item.id}"]`);
@@ -1046,11 +1102,49 @@ async function decide(item, status, redraw = true) {
       const gb = card.querySelector('[data-gm]'), gm = !!(gb && gb.checked); if (gb && gm !== (item.govt_college === 'only')) d.gm = gm;
     }
   }
-  lastAction = item.id;
+  lastAction = item.id; lastSum = null;
   decisions[item.id] = d; if (redraw) draw();   // instant on screen; the snapshot confirms
-  try { await updateDoc(ref, {['items.' + item.id]: d}); }
+  try { await updateDoc(ref, {['items.' + item.id]: d}); if ('sx' in d) setDraft(item.id, null); if (/^Could not save/.test($('adm-msg').textContent)) msg(''); }
   catch (e) { delete decisions[item.id]; draw(); msg('Could not save: ' + esc(e.code || e.message), true); }
 }
+// a summary changed on a card that is already on the website, or checked afterwards
+let lastSum = null;
+async function saveSum(item, text, redraw = true) {
+  const d = decisions[item.id]; if (!d) return false;
+  const before = {sm: d.sm, sx: d.sx, sa: d.sa}, up = {}; text = clean(text);
+  if (item.kind === 'news' || item.kind === 'sum') up.sm = true;
+  if (text !== (item.summary || '') || item.edited || typeof d.sx === 'string') { up.sx = text; if (item.ai) up.sa = true; }
+  Object.assign(d, up); lastAction = item.id; lastSum = {id: item.id, before}; if (redraw) draw();
+  try { await updateDoc(ref, Object.fromEntries(Object.entries(up).map(([k, v]) => [`items.${item.id}.${k}`, v]))); setDraft(item.id, null); return true; }
+  catch (e) { putBack(d, before); lastSum = null; if ('sx' in up) setDraft(item.id, text); draw(); msg('Could not save the summary: ' + esc(e.code || e.message) + '. Your text is kept on this phone.', true); return false; }
+}
+const putBack = (d, before) => Object.entries(before).forEach(([k, v]) => { if (v === undefined) delete d[k]; else d[k] = v; });
+// ---------- the summary box: a plain text box, so the phone keyboard's own microphone works ----------
+let editing = null;
+function editSummary(item) {
+  editing = item; const base = savedSum(item);
+  $('ed-t').textContent = item.title; $('ed-x').value = sumOf(item);
+  $('ed-reset').textContent = base ? (item.ai && base === item.summary ? "Use the AI's text" : 'Undo my changes') : 'Clear'; $('ed-reset').onclick = () => { $('ed-x').value = base; setDraft(item.id, null); edCount(); $('ed-x').focus(); };
+  edCount(); fitEditor(); $('ed').showModal(); const x = $('ed-x'); x.focus(); x.setSelectionRange(x.value.length, x.value.length);
+}
+function edCount() {
+  $('ed-n').textContent = `${$('ed-x').value.length} of 400.`;
+  $('ed-say').textContent = 'To speak it, tap the microphone on your keyboard. ' + (editing && editing.live ? 'Done saves it to the website.' : 'It is saved when you keep the card.');
+}
+const fitEditor = () => { const v = window.visualViewport; if (v) { $('ed').style.height = Math.round(v.height) + 'px'; $('ed').style.top = Math.round(v.offsetTop) + 'px'; } };      // stays above the keyboard
+if (window.visualViewport) ['resize', 'scroll'].forEach(n => visualViewport.addEventListener(n, () => { if ($('ed').open) fitEditor(); }));
+$('ed-x').addEventListener('input', () => { if (editing) setDraft(editing.id, $('ed-x').value); edCount(); });
+$('ed-done').addEventListener('click', () => $('ed').close());
+$('ed').addEventListener('close', async () => {           // Done, Escape and the phone's Back button all keep the text
+  const item = editing; editing = null; if (!item) return;
+  if (drafts[item.id] && clean(drafts[item.id].x) === savedSum(item)) setDraft(item.id, null);
+  if (item.live) { if (drafts[item.id] && await saveSum(item, drafts[item.id].x, false)) msg('Summary saved.'); return drawHistory(); }
+  const box = document.querySelector(`.card[data-id="${item.id}"] .sumbox`); if (box) box.outerHTML = sumHtml(item);      // the rest of the card, with its dates and ticks, stays as it is
+  fit();
+});
+const sumHtml = x => { const t = sumOf(x), mine = drafts[x.id] || (decisions[x.id] && typeof decisions[x.id].sx === 'string') || x.edited;
+  return `<div class="sumbox">${t ? `<p class="sum">${mine ? '<small class="mine">Edited</small>' : x.ai ? '<small>AI summary</small>' : ''}${esc(t)}</p>` : ''}<button type="button" class="ed-btn" data-edit>${t ? '✎ Edit summary' : '✎ Write a summary'}</button></div>`; };
+$('stack').addEventListener('click', e => { if (!e.target.closest('[data-edit]')) return; const c = e.target.closest('.card'), item = pool().find(x => x.id === c.dataset.id); if (item) editSummary(item); });
 async function decideSame(item, a) {
   pairs[item.id] = {a, at: serverTimestamp(), ta: item.a.title.slice(0, 120), tb: item.b.title.slice(0, 120)}; lastAction = item.id; buildOpps();
   try { await updateDoc(addedRef, {['pairs.' + item.id]: pairs[item.id]}); }
@@ -1076,6 +1170,11 @@ $('same-list').addEventListener('click', async e => {
 });
 async function undo(id) {
   id = id || lastAction; if (!id) return;
+  if (lastSum && lastSum.id === id && decisions[id]) {      // only the summary was changed last
+    const {before} = lastSum, d = decisions[id]; lastSum = null; lastAction = null; putBack(d, before); $('stack').innerHTML = ''; draw();
+    return updateDoc(ref, Object.fromEntries(Object.entries(before).map(([k, v]) => [`items.${id}.${k}`, v === undefined ? deleteField() : v]))).catch(e => msg('Could not undo: ' + esc(e.code || e.message), true));
+  }
+  if (decisions[id] && typeof decisions[id].sx === 'string' && !drafts[id]) setDraft(id, decisions[id].sx);      // the text comes back with the card
   if (pairs[id]) return undoSame(id);
   if (done[id]) { delete done[id]; lastAction = null; draw(); return updateDoc(doc(db, 'reports', id), {status: 'new'}).catch(() => {}); }
   delete decisions[id]; if (id === lastAction) lastAction = null; draw();
@@ -1117,6 +1216,7 @@ function counts() {
   const left = {}; CARDS.forEach(d => { left[d] = pending(deckItems(d).filter(inShare)).length; $('c-' + d).textContent = left[d] || ''; });
   shareBar(left);
   $('c-reports').textContent = pending(reports).length || '';
+  $('c-sums').textContent = unseen().length || '';
   const sameN = owner ? asks().length : 0; $('c-same').textContent = sameN || '';
   const unsureN = news.concat(opps).filter(isUnsure).length; $('c-unsure').textContent = unsureN || '';
   const lookN = todays().length; $('c-looks').textContent = lookN || '';
@@ -1208,6 +1308,10 @@ function cardHtml(x) {
     <h3>${esc(x.title)}</h3><div class="meta">${esc(x.org || '')} · ${esc(day(x.date))}</div>
     <p class="sum">This is a list of many calls, so readers don't see it. To use it, make a table of its calls and bring it in under Add new, Import a list of calls. Swipe right when that is done, or left to skip it.</p>
     <a class="open" href="${esc(x.url)}" target="_blank" rel="noopener">Open the list ↗</a></article>`;
+  if (x.kind === 'sum') return `<article class="card" data-id="${esc(x.id)}"><span class="stamp keep">RIGHT</span><span class="stamp hide">LEAVE OUT</span><span class="stamp pin"></span>
+    <div class="tags"><span class="tag t">Check the summary</span><span class="tag r">Card is on the website</span></div>
+    <h3>${esc(x.title)}</h3><div class="meta">${esc(x.org || '')} · ${esc(day(x.date))}</div>${sumHtml(x)}
+    <a class="open" href="${esc(x.url)}" target="_blank" rel="noopener">Open the article to compare ↗</a></article>`;
   const isOpp = x.kind === 'opportunity', tp = tip(x);
   return `<article class="card" data-id="${x.id}">
     <span class="stamp keep">KEEP</span><span class="stamp hide">HIDE</span><span class="stamp unsure">NOT SURE</span><span class="stamp pin">PIN</span>
@@ -1218,7 +1322,7 @@ function cardHtml(x) {
     ${x.job ? qualNote(x) : ''}
     ${x.from ? `<div class="meta">From the list: ${esc(x.from)}. Check the details on the funder's page.</div>` : ''}${x.amount ? `<div class="meta">Amount: ${esc(x.amount)}</div>` : ''}
     ${tp ? `<p class="tip ${tp.s}"><b>${tp.s === 'keep' ? 'Suggest keep' : 'Suggest hide'}</b>${tp.w ? ': ' + esc(tp.w) : ''}</p><div class="tags">${tp.t.map(t => `<label class="tag pick"><input type="checkbox" data-tg="${esc(t)}" checked> ${esc(t)}</label>`).join('')}</div>` : ''}
-    ${x.summary ? `<p class="sum">${esc(x.summary)}</p>` : ''}
+    ${sumHtml(x)}
     ${isOpp && stale(x) ? `<p class="ask-msg"><b>Changed since it was kept:</b> ${esc(Object.entries(x.changed.what).map(([f, v]) => `${({deadline_date: 'closing date', event_start: 'start date', event_end: 'end date', abstract_date: 'abstracts due', open_to: 'open to', open_countries: 'countries'})[f] || f} ${v[0] || 'not stated'} → ${v[1]}`).join('; '))}</p>` : ''}
     ${x.unconfirmed ? `<div class="nolink"><b>Source not confirmed:</b> ${esc(x.why)}. Readers can't see this card. Paste the funder's or organiser's own page:<input type="url" data-f="ln" placeholder="https://…" aria-label="Official page"></div>` : ''}
     <a class="open" href="${esc(x.url)}" target="_blank" rel="noopener">Open the ${x.unconfirmed ? 'news ' : ''}${isOpp ? 'announcement' : 'article'} ↗</a>
@@ -1294,14 +1398,36 @@ $('kw-undo').addEventListener('click', async () => {
   msg(`Brought back ${ids.length} cards.`);
 });
 
+// ---------- full screen on a phone ----------
+const small = () => !!(window.matchMedia && matchMedia('(max-width:700px)').matches);
+let wantFull = small(), pushed = false;
+function full(isDeck) {
+  const n = isDeck ? waiting().filter(kwMatch).length : 0, on = wantFull && n > 0, was = document.body.classList.contains('rv-full');
+  document.body.classList.toggle('rv-full', on); $('rv-go').parentNode.hidden = n === 0;
+  if (!on) return;
+  const tab = document.querySelector(`.adm-tabs [data-deck="${deck}"]`), up = !['unsure', 'reports', 'same', 'sums'].includes(deck);
+  $('rv-say').textContent = `${tab.firstChild.textContent.trim()}: ${n} left${$('kw').value.trim() || onlyArea || onlyFor || onlyPays ? ' (filtered)' : ''}`;
+  $('rv-tip').textContent = {sums: 'Swipe right: summary is right · left: leave it out', same: 'Swipe right: same call · left: two calls', reports: 'Swipe right: fixed · left: dismiss'}[deck] || `Swipe right to keep · left to hide${up ? ' · up if not sure' : ''}`;
+  if (!was && !pushed) { try { history.pushState({review: true}, ''); pushed = true; } catch (_) { /* not allowed here */ } }      // the phone's Back button opens the menu
+}
+function leaveFull() { wantFull = false; document.body.classList.remove('rv-full'); window.scrollTo(0, 0); fit(); }
+$('rv-menu').addEventListener('click', () => { leaveFull(); if (pushed) { pushed = false; history.back(); } });
+$('rv-go').addEventListener('click', () => { wantFull = true; draw(); fit(); });
+window.addEventListener('popstate', () => { pushed = false; if ($('ed').open) $('ed').close(); if (document.body.classList.contains('rv-full')) leaveFull(); });
+$('adm-msg').addEventListener('click', e => { if (document.body.classList.contains('rv-full') && !e.target.closest('a,button')) msg(''); });
+// a card longer than the screen scrolls up and down; it still swipes left and right, and ? is the button for "not sure"
+function fit() { const c = $('stack').querySelector('.card'); if (c) c.classList.toggle('long', c.scrollHeight > c.clientHeight + 6); }
+$('stack').addEventListener('toggle', fit, true); window.addEventListener('resize', fit);
 function draw() {
   counts();
   document.querySelectorAll('.adm-tabs [data-deck]').forEach(b => b.classList.toggle('active', b.dataset.deck === deck));
-  const isDeck = ['news', 'calls', 'events', 'jobs', 'same', 'reports', 'unsure'].includes(deck);
+  const isDeck = ['news', 'calls', 'events', 'jobs', 'same', 'reports', 'unsure', 'sums'].includes(deck);
+  if (deck !== 'sums') document.querySelector('.adm-tabs [data-deck=sums]').hidden = !allowed.includes('sums') || !unseen().length;
+  full(isDeck);
   $('looks').hidden = deck !== 'looks'; $('stats').hidden = deck !== 'stats';
   $('hint-same').hidden = $('same-list').hidden = deck !== 'same'; if (deck === 'same') drawSameList();
   $('tip-bar').hidden = deck !== 'news'; if (deck === 'news') drawTipBar();
-  $('hint-items').hidden = deck === 'reports' || deck === 'same'; $('hint-reports').hidden = deck !== 'reports';
+  $('hint-sums').hidden = deck !== 'sums'; $('hint-items').hidden = ['reports', 'same', 'sums'].includes(deck); $('hint-reports').hidden = deck !== 'reports';
   $('deck-wrap').hidden = !isDeck; $('history').hidden = deck !== 'history'; $('status').hidden = deck !== 'status';
   $('me').hidden = deck !== 'me'; $('team').hidden = deck !== 'team'; $('add').hidden = deck !== 'add';
   if (deck === 'add') { $('add').hidden = false; return drawAddList(); }
@@ -1313,14 +1439,14 @@ function draw() {
   if (deck === 'status') return drawStatus();
   $('pin-hint').hidden = deck !== 'news';
   $('hint-unsure').hidden = deck !== 'unsure'; if (deck === 'unsure') $('hint-items').hidden = true;
-  document.querySelector('.act.unsure').hidden = ['unsure', 'reports', 'same'].includes(deck);
+  document.querySelector('.act.unsure').hidden = ['unsure', 'reports', 'same', 'sums'].includes(deck);
   document.querySelector('.act.pin').hidden = deck !== 'news';
   const list = waiting().filter(kwMatch);
   $('stack').classList.toggle('tall', ['calls', 'events', 'jobs'].includes(deck) || (deck === 'unsure' && !!list[0] && list[0].kind === 'opportunity'));
   kwInfo(list.length);
   const top = $('stack').querySelector('.card');
   // keep cards that are still pending so a half-typed date is not lost
-  if (top && !top.style.opacity && list[0] && top.dataset.id === list[0].id && $('stack').children.length === Math.min(3, list.length)) return;
+  if (top && !top.style.opacity && list[0] && top.dataset.id === list[0].id && $('stack').children.length === Math.min(3, list.length)) return wire();      // the last two cards come up without a redraw
   $('stack').innerHTML = list.length ? list.slice(0, 3).map(cardHtml).join('')
     : `<div class="empty"><div class="big">✓</div><p><strong>${onlyArea && deck !== 'same' && deck !== 'reports' || (onlyFor || onlyPays) && ['calls', 'events'].includes(deck) ? 'No cards match this filter.' : 'All reviewed.'}</strong><br>${deck === 'reports' ? 'No reader reports waiting.' : 'New items arrive every morning.'}${owner && myLanes() && !showAll && !['reports', 'unsure', 'same'].includes(deck) ? '<br>Press <b>Show all</b> to see the other regions.' : ''}</p></div>`;
   wire();
@@ -1335,13 +1461,15 @@ function drawHistory() {
   $('h-list').innerHTML = rows.map(({id, d, x}) => `<div class="hrow"><div class="main"><span class="flag ${esc(d.s)}">${esc({approved: 'Kept', hidden: 'Hidden', pinned: 'Pinned', unsure: 'Not sure'}[d.s] || d.s)}</span>
     ${x ? `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(d.t)}</a>` : esc(d.t)}
     <br><small>${d.k === 'news' ? 'News' : 'Opportunity'}${esc(datesText(d))}${d.bn ? ' · by ' + esc(d.bn) : ''}${d.at && d.at.toDate ? ' · ' + esc(day(d.at.toDate())) : ''}${x ? '' : ' · no longer in the feed'}</small></div>
+    ${(owner || d.by === (me && me.uid)) && x && ['approved', 'pinned'].includes(d.s) ? `<button type="button" data-sum="${esc(id)}">Edit summary</button>` : ''}
     ${owner && x && ['approved', 'pinned'].includes(d.s) ? `<button type="button" class="rm" data-hide="${esc(id)}">Remove from website</button>` : ''}
     ${owner || d.by === (me && me.uid) ? `<button type="button" data-undo="${esc(id)}">Review again</button>` : ''}</div>`).join('') || '<p>Nothing reviewed yet.</p>';
 }
 $('h-search').addEventListener('input', drawHistory);
 $('h-list').addEventListener('click', async e => {
   const ds = e.target.dataset || {};
-  if (ds.undo) return undo(ds.undo);
+  if (ds.undo) { lastSum = null; return undo(ds.undo); }
+  if (ds.sum) { const x = news.concat(opps).find(i => i.id === ds.sum); if (x) editSummary(Object.assign({}, x, {live: true})); return; }
   if (ds.hide) {
     const x = news.concat(opps).find(i => i.id === ds.hide);
     if (!x || !confirm(`Remove this card from the website?\n\n"${x.title.slice(0, 120)}"\n\nIt disappears within a few minutes. You can keep it again with "Review again".`)) return;
@@ -1540,26 +1668,28 @@ function drawStatus() {
 // ---------- swipe ----------
 const swipeOn = () => { try { return localStorage.getItem('epinava-swipe') !== 'off'; } catch (_) { return true; } };
 function wire() {
-  const card = $('stack').querySelector('.card'); if (!card) return;
+  const card = $('stack').querySelector('.card'); if (!card || card.dataset.on) return;
+  card.dataset.on = '1';
   card.querySelectorAll('[data-yn]').forEach(b => b.onclick = () => fling(b.dataset.yn));
   if (!swipeOn()) return;
   let sx = 0, sy = 0, dx = 0, dy = 0, drag = false;
-  const canUp = () => !['unsure', 'reports', 'same'].includes(deck);
+  const canUp = () => !['unsure', 'reports', 'same', 'sums'].includes(deck) && !card.classList.contains('long');
+  fit();
   const stamps = s => { card.querySelector('.keep').style.opacity = Math.max(0, dx / 120); card.querySelector('.hide').style.opacity = Math.max(0, -dx / 120); const u = card.querySelector('.stamp.unsure'); if (u) u.style.opacity = canUp() && Math.abs(dy) > Math.abs(dx) ? Math.max(0, -dy / 120) : 0; };
   card.addEventListener('pointerdown', e => {
-    if (e.target.closest('a,input,label,button,select,summary,.areas')) return;
+    if (e.target.closest('a,input,textarea,label,button,select,summary,.areas')) return;
     drag = true; sx = e.clientX; sy = e.clientY; dx = dy = 0; card.classList.add('dragging'); card.setPointerCapture(e.pointerId);
   });
   card.addEventListener('pointermove', e => {
     if (!drag) return; dx = e.clientX - sx; dy = e.clientY - sy;
-    card.style.transform = `translate(${dx}px,${dy}px) rotate(${dx / 18}deg)`; stamps();
+    card.style.transform = `translate(${dx}px,${card.classList.contains('long') ? 0 : dy}px) rotate(${dx / 18}deg)`; stamps();
   });
   const end = () => {
     if (!drag) return; drag = false; card.classList.remove('dragging');
     if (dx > 110 && dx > Math.abs(dy)) fling('approved'); else if (dx < -110 && -dx > Math.abs(dy)) fling('hidden'); else if (canUp() && dy < -110) fling('unsure');
     else { card.style.transform = ''; dx = dy = 0; stamps(); }
   };
-  card.addEventListener('pointerup', end); card.addEventListener('pointercancel', end);
+  card.addEventListener('pointerup', end); card.addEventListener('pointercancel', () => { dx = dy = 0; end(); });      // the phone took over, to scroll
 }
 function fling(status) {
   const card = $('stack').querySelector('.card'); if (!card) return;
@@ -1578,7 +1708,7 @@ function fling(status) {
         : 'Add the closing date before keeping this call (open the announcement to find it), or tick “Open, no fixed date”.';
       if (!box.querySelector('.ask-msg')) box.insertAdjacentHTML('afterbegin', `<p class="ask-msg">${text} <button type="button" class="nodate">Keep without a date</button></p>`);
       box.querySelector('.nodate').onclick = () => { card.dataset.force = '1'; fling('approved'); };
-      need[0].focus();
+      fit(); need[0].focus();
       if (!item.event) { const go = () => { if (ok()) { box.classList.remove('ask'); fling('approved'); } }; need.forEach(f => f.onchange = go); }
       else box.insertAdjacentHTML('beforeend', '<button type="button" class="adm-btn keepnow">Keep with these dates</button>'),
         box.querySelector('.keepnow').onclick = () => { if (ok()) { box.classList.remove('ask'); fling('approved'); } else need[0].focus(); };
@@ -1603,11 +1733,11 @@ function fling(status) {
   setTimeout(() => { card.remove(); draw(); }, 230);
 }
 $('acts').addEventListener('click', e => { const a = (e.target.closest('[data-act]') || {}).dataset; if (!a) return; a.act === 'undo' ? undo() : fling(a.act); });
-document.querySelector('.adm-tabs').addEventListener('click', e => { const b = e.target.closest('[data-deck]'); if (b && !b.hidden) { deck = b.dataset.deck; $('stack').innerHTML = ''; draw(); } });
+document.querySelector('.adm-tabs').addEventListener('click', e => { const b = e.target.closest('[data-deck]'); if (b && !b.hidden) { deck = b.dataset.deck; wantFull = small(); $('stack').innerHTML = ''; draw(); } });
 document.addEventListener('keydown', e => {
-  if ($('adm-main').hidden || e.target.closest('input,textarea,select') || !allowed.includes(deck)) return;
+  if ($('adm-main').hidden || $('ed').open || e.target.closest('input,textarea,select') || !allowed.includes(deck)) return;
   if (e.key === 'ArrowRight') fling('approved'); else if (e.key === 'ArrowLeft') fling('hidden');
-  else if (e.key === 'ArrowUp' && !['unsure', 'reports', 'same'].includes(deck)) { e.preventDefault(); fling('unsure'); }
+  else if (e.key === 'ArrowUp' && !['unsure', 'reports', 'same', 'sums'].includes(deck)) { e.preventDefault(); fling('unsure'); }
   else if (e.key.toLowerCase() === 'p' && deck === 'news') fling('pinned'); else if (e.key.toLowerCase() === 'z') undo();
 });
 </script>

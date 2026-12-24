@@ -291,6 +291,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="opp-same.js"></script>
 <script src="site-decisions.js"></script>
 <script src="report.js"></script>
+<script src="card-feed.js"></script>
 <div class="op-wrap">
   <div class="op-filters" role="search" aria-label="Filters">
     <input id="op-search" type="search" placeholder="Search (e.g. TB, ICMR, fellowship)…" aria-label="Search opportunities">
@@ -362,7 +363,7 @@ ul.task-list li input[type="checkbox"] {
     ['pays', 'f-pays', x => OppFields.paysFor(x)],
   ];
   const chosen = {}; FACETS.forEach(f => chosen[f[0]] = new Set());
-  let all = [], updated = '';
+  let shown = [], all = [], updated = '';
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const fmt = iso => { if (!iso) return ''; const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString('en-IN', {day:'numeric', month:'short', year:'numeric'}); };
   const params = new URLSearchParams(location.search);
@@ -432,7 +433,7 @@ ul.task-list li input[type="checkbox"] {
     const byNew = (a, b) => (a.source === b.source ? (b.date || '').localeCompare(a.date || '') : a.source === 'Latest call' ? -1 : 1);
     const rows = all.filter(x => matches(x)).sort($('op-sort').value === 'close' ? (a, b) => bySoon(a, b) || byNew(a, b) : byNew);
     $('op-status').textContent = `${rows.length} of ${all.length} opportunities` + (updated ? ` · latest calls updated ${fmt(updated)}` : '');
-    OppShare.wire(rows);
+    OppShare.wire(rows); shown = rows;
     $('op-list').innerHTML = rows.map((x, i) => `
       <article class="op-card ${x.source === 'Standing programme' ? 'standing' : 'latest'}">
         <div class="op-tags"><span class="op-tag type">${esc(x.type)}</span>${x.place ? `<span class="op-tag region">${esc(x.place)}</span>` : ''}${(x.areas || []).map(a => `<span class="op-tag">${esc(a)}</span>`).join('')}</div>
@@ -447,6 +448,12 @@ ul.task-list li input[type="checkbox"] {
         <div style="display:flex;gap:.8rem;align-items:center">${OppShare.button(x, i)}${EpinavaReport.cardButton(x.title)}</div>
       </article>`).join('') || '<p>No opportunities match these filters.</p>';
   }
+  // the first date that matters, in words
+  const dueText = x => { const t = document.createElement('div'); t.innerHTML = dueBadge(x); const b = t.querySelector('.op-due'); return b && !b.classList.contains('none') ? b.textContent : ''; };
+  CardFeed.wire({list: $('op-list'), title: 'a.t', items: () => shown, what: () => 'this list of calls and events', more: {text: 'See public health news', href: 'public_health_news.html'},
+    view: x => { const m = OppShare.message(x); return {area: (x.areas || [])[0], tags: [x.type, x.place, ...(x.areas || []).filter(a => a !== 'All areas').slice(0, 2)], due: dueText(x), title: x.title, org: x.org, text: x.note,
+      lines: [['Open to', OppFields.openText(x)], ['For', OppFields.isJob(x) ? '' : OppFields.forText(x)], ['Asks for', (x.quals || []).join('; ')], ['Pays for', (x.supports || []).join('; ')], ['Amount', x.amount], ['Deadline', x.source === 'Latest call' ? '' : x.deadline]],
+      by: x.checked && x.source === 'Latest call' ? x.added_by || 'Epinava' : '', url: x.url, action: 'Open the official page', share: {title: m.title, text: m.text}}; }});
   function redraw() { drawFilters(); drawList(); }
   // a reader's own choice is kept in this browser only (nothing is sent anywhere)
   const MINE = 'epinava-my-filters', KEEP = ['open', 'area', 'audience', 'pays', 'place', 'type'];

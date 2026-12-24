@@ -285,7 +285,7 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="public-health-news-updates" class="level1">
 <h1>Public Health News &amp; Updates</h1>
-<p>Headlines from <strong>WHO, CDC, ECDC, PIB / Ministry of Health and leading Indian news outlets</strong>, refreshed automatically every morning (06:00 IST). Each headline links to the original source. Choose a <strong>domain</strong>, such as NCDs or environmental health, and <strong>Policy updates</strong> for government and WHO decisions of the last three months. Your choice stays on this device. Looking for grants, fellowships or workshops? See <a href="./opportunities.html">Funding, calls and workshops</a>. For how these updates connect to exam topics, see the <a href="./community_medicine/index.html">Clinico-Social Case Taking wiki</a>.</p>
+<p>Headlines from <strong>WHO, CDC, ECDC, PIB / Ministry of Health and leading Indian news outlets</strong>, refreshed automatically every morning (06:00 IST). Tap a card to read it full screen, then swipe for the next one; each card links to the original source. Choose a <strong>domain</strong>, such as NCDs or environmental health, and <strong>Policy updates</strong> for government and WHO decisions of the last three months. Your choice stays on this device. Looking for grants, fellowships or workshops? See <a href="./opportunities.html">Funding, calls and workshops</a>. For how these updates connect to exam topics, see the <a href="./community_medicine/index.html">Clinico-Social Case Taking wiki</a>.</p>
 <section id="brief" class="brief" hidden="">
   <div class="brief-head">
     <span class="brief-kicker">Daily discussion · AI-generated</span>
@@ -319,11 +319,15 @@ main.content > p{max-width:860px}
 .news-status{color:var(--ep-muted,#5f6f69);font-size:.9rem}
 .news-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem;margin-top:1rem}
 .news-card{background:var(--ep-surface,#fffaf3);border:1px solid var(--ep-border,#dde);border-radius:1rem;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.4rem}
+.news-card{overflow:hidden;padding-top:0}
+.news-head{display:flex;gap:.7rem;align-items:center;background:var(--c,#0f3d3a);color:#fff;margin:0 -1.1rem .35rem;padding:.6rem 1.1rem}
+.news-pic{font-size:1.7rem;line-height:1}.news-dn{font-weight:700;font-size:.95rem;line-height:1.25}.news-src{font-size:.82rem;line-height:1.3}
+.news-card .news-title{font-size:1.08rem}
 .news-card a{font-weight:700;color:#113f47;text-decoration:none;line-height:1.35}
 .news-card a:hover{text-decoration:underline}
 .news-meta{font-size:.8rem;color:var(--ep-muted,#5f6f69);display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
 .news-tag{background:#e3efe9;color:#0e6b61;border-radius:999px;padding:.05rem .55rem;font-weight:600}
-.news-summary{font-size:.9rem;margin:0;color:#33413d}
+.news-summary{font-size:.95rem;line-height:1.5;margin:0;color:#33413d}
 .news-ai{font-size:.72rem;color:#6b5a1e;background:#fbf1cf;border-radius:4px;padding:0 .35rem;margin-right:.3rem;font-weight:600}
 .brief{background:#f1f7f4;border:1px solid #cfe2da;border-radius:1rem;padding:1rem 1.2rem;margin:1.2rem 0}
 .brief-head{display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;align-items:center}
@@ -340,6 +344,7 @@ main.content > p{max-width:860px}
 <script src="opp-fields.js"></script>
 <script src="site-decisions.js"></script>
 <script src="report.js"></script>
+<script src="card-feed.js"></script>
 <script>
 (function () {
   const listEl = document.getElementById('news-list');
@@ -347,33 +352,39 @@ main.content > p{max-width:860px}
   const filtersEl = document.getElementById('news-filters');
   const searchEl = document.getElementById('news-search');
   const domEl = document.getElementById('news-domains');
-  let items = [], updated = '', active = 'All', chosen = new Set();
+  let shown = [], items = [], updated = '', active = 'All', chosen = new Set();
   const POLICY = 'Policy updates', MINE = 'epinava-news-domains', LAST = 'epinava-news-last';
   const store = (k, v) => { try { return v === undefined ? localStorage.getItem(k) : localStorage.setItem(k, v); } catch (_) { return null; } };     // stays on the reader's device
   const before = store(LAST) || '';
 
+  const aiLabel = it => it.edited ? 'AI summary, edited by our team' : 'AI summary';
   function card(it) {
     const div = document.createElement('article');
     div.className = 'news-card';
     const meta = document.createElement('div');
     meta.className = 'news-meta';
+    // coloured top with the picture of its domain, the same as in the full-screen view
+    const el = (cls, text) => { const e = document.createElement('div'); e.className = cls; if (text) e.textContent = text; return e; };
+    const [colour, picture] = CardFeed.look(it.domains[0]), head = el('news-head'), pic = el('news-pic', picture), words = el(''), special = it.domains[0] !== OppFields.GENERAL;
+    head.style.setProperty('--c', colour); pic.setAttribute('aria-hidden', 'true');
     const tag = document.createElement('span');
     tag.className = 'news-tag';
     tag.textContent = it.category;
-    const info = document.createElement('span');
+    const info = el('news-src');
     info.textContent = it.source + ' · ' + new Date(it.date).toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata'});
     if (before && it.date > before) { const n = document.createElement('span'); n.className = 'news-tag new'; n.textContent = 'New'; meta.append(n); }
-    meta.append(tag, ...it.domains.filter(d => d !== OppFields.GENERAL).concat((it.tags || []).filter(t => !it.domains.includes(t))).map(t => { const s = document.createElement('span'); s.className = 'news-tag'; s.textContent = t; return s; }), info);
+    words.append(el('news-dn', special ? it.domains[0] : it.category), info); head.append(pic, words);
+    meta.append(...(special ? [tag] : []), ...it.domains.slice(1).filter(d => d !== OppFields.GENERAL).concat((it.tags || []).filter(t => !it.domains.includes(t))).map(t => { const s = document.createElement('span'); s.className = 'news-tag'; s.textContent = t; return s; }));
     if (it.pinned) { const pin = document.createElement('span'); pin.className = 'news-tag'; pin.textContent = 'Pinned'; meta.prepend(pin); }
     const a = document.createElement('a');
-    a.href = it.link; a.target = '_blank'; a.rel = 'noopener noreferrer';
+    a.className = 'news-title'; a.href = it.link; a.target = '_blank'; a.rel = 'noopener noreferrer';
     a.textContent = it.title;
-    div.append(meta, a);
+    div.append(head, ...(meta.childNodes.length ? [meta] : []), a);
     if (it.summary) {
       const p = document.createElement('p');
       p.className = 'news-summary';
       p.textContent = it.summary;
-      if (it.ai_summary) { const ai = document.createElement('span'); ai.className = 'news-ai'; ai.title = 'Summary written by AI (Gemini) from the article text; check the original'; ai.textContent = 'AI summary'; p.prepend(ai); }
+      if (it.ai_summary) { const ai = document.createElement('span'); ai.className = 'news-ai'; ai.title = it.edited ? 'Written by AI and edited by the Epinava team; check the original' : 'Summary written by AI (Gemini) from the article text; check the original'; ai.textContent = aiLabel(it); p.prepend(ai); }
       div.append(p);
     }
     const rb = document.createElement('div');
@@ -385,7 +396,7 @@ main.content > p{max-width:860px}
 
   function render() {
     const q = searchEl.value.trim().toLowerCase();
-    const shown = items.filter(it => inKind(it) && (!chosen.size || it.domains.some(d => chosen.has(d))) &&
+    shown = items.filter(it => inKind(it) && (!chosen.size || it.domains.some(d => chosen.has(d))) &&
       (!q || (it.title + ' ' + (it.summary || '') + ' ' + it.source + ' ' + (it.tags || []).join(' ')).toLowerCase().includes(q)));
     listEl.replaceChildren(...shown.map(card));
     if (!shown.length) listEl.textContent = 'No headlines match this filter. Choose fewer domains, or All.';
@@ -453,6 +464,12 @@ main.content > p{max-width:860px}
     })
     .catch(() => { statusEl.textContent = 'News feed could not be loaded right now. Please try again later.'; });
   searchEl.addEventListener('input', render);
+  // tap a card: full screen, then swipe through the rest of this list
+  CardFeed.wire({list: listEl, title: '.news-title', items: () => shown, audio: document.getElementById('brief-audio'),
+    what: () => (active === POLICY ? 'policy updates' : 'news') + (chosen.size ? ' on ' + [...chosen].join(', ') : ''), more: {text: 'See funding, calls and workshops', href: 'opportunities.html'},
+    view: it => ({area: it.domains[0], tags: [it.pinned ? 'Pinned' : '', it.category, ...it.domains.filter(d => d !== OppFields.GENERAL)], title: it.title,
+      org: it.source + ' · ' + new Date(it.date).toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata'}), text: it.summary || 'Open the full report to read more.', ai: it.summary && it.ai_summary ? aiLabel(it) : '', by: it.added_by,
+      url: it.link, action: 'Read the full report', share: {title: it.title, text: it.title + ' (' + it.source + ')', url: it.link}})});
 })();
 </script>
 <div class="callout callout-style-default callout-note callout-titled">
