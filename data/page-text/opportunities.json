@@ -13,28 +13,23 @@
   },
   {
    "k": "x",
-   "lab": "Link or button",
+   "lab": "Short text",
    "t": "News"
   },
   {
    "k": "x",
-   "lab": "Link or button",
-   "t": "All opportunities"
+   "lab": "Short text",
+   "t": "Funding"
   },
   {
    "k": "x",
-   "lab": "Link or button",
-   "t": "Calls and funding"
+   "lab": "Short text",
+   "t": "Courses"
   },
   {
    "k": "x",
-   "lab": "Link or button",
-   "t": "Workshops and courses"
-  },
-  {
-   "k": "x",
-   "lab": "Link or button",
-   "t": "Conferences"
+   "lab": "Short text",
+   "t": "Events"
   },
   {
    "k": "-",
@@ -100,6 +95,11 @@
    "k": "x",
    "lab": "Short text",
    "t": "Show"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Calls on the topics you pick come first; everything else follows below. The same topics are used on the news page. Saved on this device."
   },
   {
    "k": "h",
