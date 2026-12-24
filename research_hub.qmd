@@ -5,7 +5,7 @@ toc: false
 ---
 
 ```{=html}
-<link rel="stylesheet" href="learn.css">
+<link rel="stylesheet" href="learn.css?v=2">
 ```
 
 # Research hub
@@ -124,5 +124,5 @@ Word files to fill in with your team.
 Looking for calculators, the Viruvi app or R? They are in [Resources](resources.qmd).
 
 ```{=html}
-<script src="learn.js"></script>
+<script src="learn.js?v=2"></script>
 ```

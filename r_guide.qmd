@@ -5,7 +5,7 @@ toc: false
 ---
 
 ```{=html}
-<link rel="stylesheet" href="learn.css">
+<link rel="stylesheet" href="learn.css?v=2">
 ```
 
 # R and maps: which tool, and where to start
@@ -118,5 +118,5 @@ All are free to read online, and each book's own page says how you may reuse it.
 :::
 
 ```{=html}
-<script src="learn.js"></script>
+<script src="learn.js?v=2"></script>
 ```
