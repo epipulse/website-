@@ -334,15 +334,16 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <script src="opp-same.js?v=241224"></script>
 <script src="laptop-ai.js?v=241224"></script>
 <script src="news-tips.js?v=241224"></script>
-<script src="review-awards.js?v=241224"></script>
+<script src="review-awards.js?v=261225"></script>
 <script src="lookups.js?v=241224b"></script>
 <script src="health-tools/ses-calc.js"></script>
 <script src="review-stats.js?v=241224"></script>
 <script src="visits.js?v=241224"></script>
-<script src="admin-pages.js?v=241224"></script>
+<script src="admin-pages.js?v=261225"></script>
 <script src="consortium-api.js"></script>
 <script src="admin-mentors.js"></script>
 <script src="admin-videos.js?v=3"></script>
+<script src="admin-map.js?v=1"></script>
 <div id="adm" class="adm">
   <header class="adm-head">
     <h1>Epinava admin</h1>
@@ -359,7 +360,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
       <button type="button" data-area="add"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg><span>Add</span><b id="n-add"></b></button>
       <button type="button" data-area="site"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM4 9h16M7 13h5M7 16h8"></path></svg><span>Website</span><b id="n-site"></b></button>
       <button type="button" data-area="people"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.5a3.5 3.5 0 0 1 0 6.3M18 14.6c2.2.8 3.5 2.7 3.5 5.4"></path></svg><span>People</span><b id="n-people"></b></button>
-      <button type="button" data-area="me"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.5 20.5c0-4 3.3-6.5 7.5-6.5s7.5 2.5 7.5 6.5"></path></svg><span>Me</span><b id="n-me"></b></button>
+      <button type="button" data-area="me"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8.5 20h7M10 17h4"></path></svg><span>Me</span><b id="n-me"></b></button>
       <button type="button" data-area="setup"><svg viewbox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9M15 4.5v5M9 14.5v5"></path></svg><span>Set-up</span><b id="n-setup"></b></button>
     </nav>
     <nav class="adm-tabs" aria-label="In this part">
@@ -376,6 +377,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
       <button type="button" data-in="add" data-deck="add" data-part="one">One item</button>
       <button type="button" data-in="add" data-deck="add" data-part="import" hidden="">A list of calls</button>
       <button type="button" data-in="add" data-deck="add" data-part="list">Added so far</button>
+      <button type="button" data-in="site" data-deck="map" hidden="">Map</button>
       <button type="button" data-in="site" data-deck="pages" hidden="">Pages</button>
       <button type="button" data-in="site" data-deck="menu" hidden="">Menu</button>
       <button type="button" data-in="site" data-deck="changes" hidden="">Changes <b id="c-changes"></b></button>
@@ -392,9 +394,10 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
       <button type="button" data-in="setup" data-deck="status" data-part="rules" hidden="">AI rules</button>
       <button type="button" data-in="setup" data-deck="status" data-part="runs">Robots</button>
       <button type="button" data-in="setup" data-deck="status" data-part="links">Links</button>
-      <button type="button" data-in="me" data-deck="me" data-part="profile">My profile</button>
-      <button type="button" data-in="me" data-deck="me" data-part="awards">My awards</button>
+      <button type="button" data-in="setup" data-deck="map" data-builder="" hidden="">Website builder ›</button>
+      <button type="button" data-in="me" data-deck="me" data-part="awards">Badges &amp; certificates</button>
       <button type="button" data-in="me" data-deck="me" data-part="done">My reviews</button>
+      <button type="button" data-in="me" data-deck="me" data-part="profile">My profile</button>
       <button type="button" id="tabs-more" hidden=""></button>
     </nav>
 
@@ -552,7 +555,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
       <label class="row adm-small"><input type="checkbox" id="me-swipe"> Swipe cards with a finger (untick to use only the buttons)</label>
       </div>
       <div data-part="awards">
-      <h2 class="anchored">My awards</h2>
+      <h2 class="anchored">Badges and certificates</h2>
       <div id="me-awards"></div>
       </div>
       <div data-part="done">
@@ -591,6 +594,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
     <section id="mentors" hidden=""></section>
     <section id="videos" hidden=""></section>
+    <section id="sitemap" hidden=""></section>
 
     <section id="status" hidden="">
       <div id="src" hidden="">
@@ -971,7 +975,7 @@ onAuthStateChanged(auth, async user => {
   if (!owner && !allowed.length) msg('You are a volunteer, but no review decks are assigned to you yet. The admin will assign them soon. Pages to look up, if you have any, are under Review, Look-ups.');
   else msg('');
   $('adm-main').hidden = false;
-  deck = (allowed.concat('history', 'me', 'status', 'looks', 'add', owner ? ['stats', 'team', 'pages', 'menu', 'changes', 'mentors', 'videos'] : [])).includes(wantDeck) ? wantDeck : (allowed[0] || 'me');
+  deck = (allowed.concat('history', 'me', 'status', 'looks', 'add', owner ? ['stats', 'team', 'pages', 'menu', 'changes', 'mentors', 'videos', 'map'] : [])).includes(wantDeck) ? wantDeck : (allowed[0] || 'me');
   showTabs();
   if (allowed.includes('reports')) unsubR = onSnapshot(query(collection(db, 'reports'), where('status', '==', 'new')), snap => {
     reports = snap.docs.map(d => { const r = d.data(); return {kind: 'report', id: d.id, title: r.reason, item: r.item, page: r.page, details: r.details, email: r.email, date: r.at && r.at.toDate ? r.at.toDate() : ''}; })
@@ -993,14 +997,14 @@ onAuthStateChanged(auth, async user => {
 });
 
 const tabs = () => [...document.querySelectorAll('.adm-tabs [data-deck]')];
-const AREA = {team: 'people', mentors: 'people', me: 'me', add: 'add', pages: 'site', menu: 'site', changes: 'site', videos: 'site', status: 'setup'};
+const AREA = {team: 'people', mentors: 'people', me: 'me', add: 'add', pages: 'site', menu: 'site', changes: 'site', videos: 'site', map: 'site', status: 'setup'};
 const areaNow = () => (tabs().find(b => b.dataset.deck === deck && (b.dataset.part || '') === part) || {dataset: {in: AREA[deck] || 'review'}}).dataset.in;
 const OWNER_PARTS = ['import', 'src', 'rules', 'jobs', 'all'];
 function mayOpen(d, p) {
-  return OWNER_PARTS.includes(p) || ['team', 'stats', 'pages', 'menu', 'changes', 'mentors', 'videos'].includes(d) ? owner : d === 'jobs' ? jobsOn() && allowed.includes('jobs') : d === 'looks' ? looks().some(isMine) : d === 'sums' ? allowed.includes('news') && (deck === 'sums' || !!unseen().length)
+  return OWNER_PARTS.includes(p) || ['team', 'stats', 'pages', 'menu', 'changes', 'mentors', 'videos', 'map'].includes(d) ? owner : d === 'jobs' ? jobsOn() && allowed.includes('jobs') : d === 'looks' ? looks().some(isMine) : d === 'sums' ? allowed.includes('news') && (deck === 'sums' || !!unseen().length)
     : ['news', 'calls', 'events', 'same', 'reports', 'unsure'].includes(d) ? allowed.includes(d)
     : d === 'add' ? CARDS.some(k => allowed.includes(k)) || looks().some(isMine)
-    : d === 'history' ? !!allowed.length : d === 'status' ? owner || !!me && me.role === 'volunteer' : true;
+    : d === 'history' ? !!allowed.length : d === 'status' ? owner : true;
 }
 let allTabs = false;
 // the tabs of the open area; in Review, those with nothing waiting stay behind one button
@@ -1019,10 +1023,12 @@ function showTabs() {
   $('tabs-more').hidden = !idle.length; $('tabs-more').textContent = allTabs ? 'Show fewer' : small() ? `+${idle.length} more` : `${idle.length} more, nothing waiting`;
   document.querySelector('.adm-tabs').hidden = (open[area] || []).length < 2;
   document.querySelectorAll('#areas [data-area]').forEach(b => {
-    const a = b.dataset.area; b.hidden = !open[a] || a === 'me' && owner;       // the owner opens their profile from their picture at the top
-    b.classList.toggle('active', a === area); a === area ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current');
+    const a = b.dataset.area; b.hidden = !open[a] || a === 'me' && owner || a === 'setup' && !owner || a === 'site';      // volunteers: Review, Add, Achievements; the Website builder opens from Set-up       // the owner opens their profile from their picture at the top
+    const lit = a === area || a === 'setup' && area === 'site';
+    b.classList.toggle('active', lit); lit ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current');
   });
-  document.querySelector('[data-area=setup] span').textContent = owner ? 'Set-up' : 'More';
+  document.querySelector('[data-area=setup] span').textContent = 'Set-up';
+  document.querySelector('[data-area=me] span').textContent = owner ? 'Me' : 'Achievements';
   document.querySelectorAll('#adm-main section > [data-part], #src > [data-part]').forEach(x => { x.hidden = x.dataset.part !== part; });
 }
 function go(d, p) {
@@ -1174,9 +1180,11 @@ function drawAwards() {
   const st = myStats(me), all = Awards.badges(st, extra.awards), s = Awards.settings(extra.awards), goal = all.filter(b => !b.got).sort((a, b) => (a.need - a.have) - (b.need - b.have))[0];
   $('me-awards').innerHTML = `<div class="aw"><b>${st.active}</b> active day${st.active === 1 ? '' : 's'}</div><div class="aw"><b>${st.streak}</b> day${st.streak === 1 ? '' : 's'} in a row now</div><div class="aw"><b>${st.longest}</b> longest streak</div><div class="aw"><b>${st.cards}</b> cards reviewed</div>
     <p class="adm-small">A day counts when you review ${s.min} cards, or clear all that were waiting for you.${goal ? ` Next: <b>${esc(goal.name)}</b>, ${goal.need - goal.have} more day${goal.need - goal.have === 1 ? '' : 's'}.` : ' You have earned every badge. Thank you!'}${!st.streak && st.longest > 1 ? ' Your badges stay yours; a new streak can start today.' : ''}</p>
-    ${all.map(b => `<div class="badge ${b.got ? 'got' : ''}" style="--tone:${b.tone}"><b>${esc(b.name)}</b><small>${b.got ? esc(b.text) : `${b.have} of ${b.need} days`}</small>${b.got ? `<button type="button" class="adm-btn ghost" data-badge="${esc(b.id)}">Share</button>` : ''}</div>`).join('')}`;
+    ${all.map(b => `<div class="badge ${b.got ? 'got' : ''}" style="--tone:${b.tone}"><b>${esc(b.name)}</b><small>${b.got ? esc(b.text) : `${b.have} of ${b.need} days`}</small>${b.got ? `<button type="button" class="adm-btn ghost" data-badge="${esc(b.id)}">Share</button> <button type="button" class="adm-btn" data-cert="${esc(b.id)}">Certificate</button>` : ''}</div>`).join('')}`;
 }
 $('me-awards').addEventListener('click', async e => {
+  const cert = e.target.dataset && e.target.dataset.cert;
+  if (cert) { const b = Awards.badges(myStats(me), extra.awards).find(x => x.id === cert); if (b && b.got) Awards.certificate(b, me.publicName || me.name || 'Epinava volunteer', Awards.settings(extra.awards), me.uid); return; }
   const id = e.target.dataset && e.target.dataset.badge; if (!id) return;
   const b = Awards.badges(myStats(me), extra.awards).find(x => x.id === id); if (b && b.got) { const r = await Awards.share(b, credit()); e.target.textContent = {shared: 'Shared ✓', saved: 'Saved ✓', closed: 'Share'}[r] || 'Share'; }
 });
@@ -1457,6 +1465,7 @@ function counts() {
   const n = left.news + left.calls + left.events + left.jobs + pending(reports).length + (owner ? unsureN : 0);
   document.title = (n ? `(${n}) ` : '') + 'Epinava admin';
   $('n-review').textContent = n + lookN + (owner ? sameN : 0) || ''; $('n-people').textContent = owner ? +$('c-team').textContent + AdminMentors.waiting() || '' : ''; $('n-site').textContent = owner ? AdminPages.waiting() || '' : '';
+  $('n-setup').textContent = owner ? $('n-site').textContent : '';      // the Website builder opens from Set-up, so its count shows there
   showTabs();
 }
 // the news item or call a reader report is about (reports carry the card's title)
@@ -1668,6 +1677,7 @@ function draw() {
   if (!$('site').hidden) return AdminPages.show(deck);
   if (!$('mentors').hidden) return AdminMentors.show();
   $('videos').hidden = deck !== 'videos'; if (deck === 'videos') return AdminVideos.show();
+  $('sitemap').hidden = deck !== 'map'; if (deck === 'map') return AdminMap.show($('sitemap'), {go, edit: f => { go('pages'); AdminPages.edit(f); }});
   if (deck === 'add') { $('add').hidden = false; return drawAddList(); }
   if (deck === 'looks') return drawLooks();
   if (deck === 'stats') return drawAnalytics();

@@ -1,262 +1,133 @@
 ---
 title: "Volunteer with Epinava"
-description: "Join our team of dedicated volunteers making a difference in public health. Learn about volunteer opportunities, roles, and how to get involved."
+description: "Help keep public health news and opportunities accurate, or join as a writer, designer, coordinator or online OPD consultant. Earn badges and certificates."
+toc: false
+page-layout: full
 ---
 
-# Volunteer with Epinava
-
-Epinava is a public health initiative committed to evidence-based action. We rely on passionate volunteers to help us achieve our mission of improving health outcomes through education, research, and community engagement.
-
-## Why Volunteer with Us?
-
-- **Make a Real Impact**: Contribute to meaningful public health projects that directly benefit communities
-- **Skill Development**: Gain experience in public health, research, communication, and project management
-- **Networking**: Connect with like-minded professionals and experts in the field
-- **Flexible Commitment**: Choose roles that fit your schedule and interests
-- **Recognition**: Get certificates and public acknowledgment for your contributions
-
-## Current Volunteer Opportunities
-
-We have several volunteer positions available. Each role has specific requirements, expectations, and benefits. Please review the details below and apply if you meet the eligibility criteria.
-
-### 1. Content Creator
-
-**Role Description**: Create educational content, blog posts, social media materials, and resources for our website and platforms.
-
-**Expectations**:
-- Produce 2-4 pieces of content per month
-- Research and fact-check information
-- Collaborate with the team on content strategy
-- Meet deadlines and quality standards
-
-**Benefits**:
-- Writing portfolio development
-- Public health knowledge enhancement
-- Byline credits on published work
-- Certificate of contribution
-
-**Eligibility Criteria**:
-- Strong writing and communication skills
-- Interest in public health topics
-- Access to computer and internet
-- Basic knowledge of public health concepts (preferred)
-
-### 2. Idea Contributor & Strategist
-
-**Role Description**: Provide innovative ideas for projects, campaigns, and initiatives. Help develop strategies for program implementation.
-
-**Expectations**:
-- Attend monthly brainstorming sessions
-- Submit 1-2 ideas per month
-- Participate in strategy discussions
-- Help refine and implement selected ideas
-
-**Benefits**:
-- Strategic thinking skills development
-- Leadership experience
-- Networking with team members
-- Certificate of contribution
-
-**Eligibility Criteria**:
-- Creative thinking and problem-solving skills
-- Interest in public health innovation
-- Good communication skills
-- Experience in project planning (preferred)
-
-### 3. Activity Coordinator
-
-**Role Description**: Organize and conduct community health activities, workshops, and awareness campaigns.
-
-**Expectations**:
-- Plan and execute 1-2 activities per quarter
-- Coordinate with local partners and stakeholders
-- Manage logistics and participant engagement
-- Report on activity outcomes
-
-**Benefits**:
-- Event management experience
-- Community engagement skills
-- Leadership opportunities
-- Certificate of contribution
-
-**Eligibility Criteria**:
-- Organizational and coordination skills
-- Experience with community work (preferred)
-- Good interpersonal skills
-- Access to local resources/networks
-
-### 4. IEC Materials Developer
-
-**Role Description**: Design and create Information, Education, and Communication (IEC) materials including posters, infographics, videos, and presentations.
-
-**Expectations**:
-- Create 2-3 IEC materials per month
-- Use design software (Canva, Adobe Suite, etc.)
-- Ensure materials are culturally appropriate and accessible
-- Collaborate with content creators and health experts
-
-**Benefits**:
-- Graphic design and multimedia skills
-- Portfolio development
-- Creative expression opportunities
-- Certificate of contribution
-
-**Eligibility Criteria**:
-- Basic design skills or willingness to learn
-- Access to design software
-- Understanding of health communication principles
-- Attention to detail
-
-### 5. Online OPD Consultant
-
-**Role Description**: Provide online consultations for patients through our telehealth platform. Guide patients on public health issues and basic medical advice.
-
-**Expectations**:
-- Conduct 4-8 consultation sessions per week
-- Maintain detailed consultation logs
-- Follow ethical guidelines and privacy standards
-- Refer complex cases to appropriate specialists
-
-**Benefits**:
-- Clinical experience and skill enhancement
-- Professional development in telehealth
-- Networking with healthcare professionals
-- Certificate of contribution and CME credits (if applicable)
-
-**Eligibility Criteria**:
-- Qualified healthcare professional (MBBS, Nursing, etc.)
-- Valid medical license
-- Experience in patient consultation
-- Comfortable with digital tools and online platforms
-
-### 6. OPD Channel Manager
-
-**Role Description**: Manage online OPD appointments, coordinate consultation schedules, and maintain patient records.
-
-**Expectations**:
-- Schedule and manage appointments
-- Coordinate with consultants and patients
-- Maintain accurate logs and records
-- Handle technical issues with the platform
-
-**Benefits**:
-- Administrative and coordination skills
-- Experience in healthcare management
-- Understanding of telehealth operations
-- Certificate of contribution
-
-**Eligibility Criteria**:
-- Strong organizational skills
-- Experience with scheduling software
-- Good communication skills
-- Basic understanding of healthcare processes
-
-## Online OPD Platform
-
-We're launching our online OPD service using Google Meet for video consultations. Here's how it works:
-
-### For Patients:
-1. **Book Appointment**: Use our online booking system to schedule a consultation
-2. **Receive Link**: Get a personalized Google Meet link via email/SMS
-3. **Join Consultation**: Connect at the scheduled time for your virtual appointment
-4. **Get Prescription**: Receive digital prescriptions and follow-up instructions
-
-### For Consultants:
-1. **Check Schedule**: View your assigned consultation slots
-2. **Join Meeting**: Use the provided Google Meet link
-3. **Consult**: Provide professional medical advice
-4. **Document**: Maintain detailed consultation logs
-
-### Technical Setup:
-- We're using a dedicated Google account for NGO activities
-- Google Meet links are embedded in our website for seamless access
-- Appointments are managed through an integrated calendar system
-
-## Prescription Management
-
-For digital prescriptions, we recommend the following approach:
-
-### Option 1: Digital Prescription Templates
-- Use standardized templates in Google Docs or Microsoft Word
-- Include patient details, diagnosis, medications, and instructions
-- Email prescriptions to patients with digital signatures
-
-### Option 2: Prescription Software Integration
-- Consider free/open-source prescription software
-- Integrate with our website for direct prescription generation
-- Ensure compliance with local medical regulations
-
-### Option 3: Partner with Telemedicine Platforms
-- Explore partnerships with established telemedicine services
-- Use their prescription management systems
-- Maintain data privacy and security
-
-We're currently evaluating the best option that complies with Indian medical regulations and our NGO's capabilities.
-
-## How to Apply
-
-Interested in volunteering? Here's how to get started:
-
-1. **Review Opportunities**: Read the role descriptions above
-2. **Prepare Application**: Send us your resume/CV and a brief cover letter
-3. **Contact Us**: Email {{< var contact.email >}} with your application
-4. **Interview**: We'll schedule a quick chat to discuss your interests
-5. **Orientation**: Join our volunteer orientation session
-6. **Get Started**: Begin contributing to our mission!
-
-## Review volunteers: help keep our updates accurate
-
-Every day our website gathers public health news, funding calls, fellowships, workshops and conferences. **Review volunteers** check them from their phone in a simple swipe app: swipe right to keep an item (adding its deadlines and dates), left to hide it. Each item you add carries an **Added by** tag with your name, and your contributions are listed below.
-
-**To join:** open the [review app](admin.html), sign in with your Google account and set the name you would like shown. The Epinava team will then assign you a part of the work, by type (news, funding calls, or conferences and workshops) and by region (India, rest of Asia, Africa or international). It takes a few minutes a day, always at the same link.
-
 ```{=html}
-<div id="vol-board" class="vol-board"><p>Loading contributors…</p></div>
+<link rel="stylesheet" href="feeds.css?v=3">
+<div class="fd-hero vl-hero">
+  <h1>Volunteer with Epinava</h1>
+  <p>A few minutes a day from your phone helps students, health workers and researchers find accurate public health news, funding and training.</p>
+  <div class="vl-cta"><a class="vl-btn" href="admin.html">Start reviewing</a><a class="vl-btn l" href="#other-roles">Other ways to help</a></div>
+</div>
+
+<section class="vl-sec">
+  <h2>Review volunteers: how it works</h2>
+  <ol class="vl-steps">
+    <li><span class="vl-ic">1</span><b>Sign in</b><small>Open the review app and sign in with your Google account. Choose the name shown with your work.</small></li>
+    <li><span class="vl-ic">2</span><b>Get your part</b><small>The team assigns you news, funding calls or conferences and workshops, for the regions you know.</small></li>
+    <li><span class="vl-ic">3</span><b>Swipe</b><small>Right to keep an item (adding its dates), left to hide it. Items you add carry an <i>Added by</i> tag with your name.</small></li>
+    <li><span class="vl-ic">★</span><b>Earn badges</b><small>Active days and streaks earn badges, each with a certificate you can print or save as PDF.</small></li>
+  </ol>
+  <div class="vl-levels" id="vl-levels" aria-live="polite"></div>
+  <p class="vl-small">It takes 5 to 10 minutes a day, always at the same link: <a href="admin.html">epinava.org/admin.html</a>.</p>
+</section>
+
+<section class="vl-sec">
+  <h2>Our review volunteers</h2>
+  <div id="vol-board" class="vol-board"><p>Loading contributors…</p></div>
+</section>
+
+<section class="vl-sec" id="other-roles">
+  <h2>Other ways to help</h2>
+  <p class="vl-small">Every role comes with a certificate of contribution. Tap a role for what it involves and who can apply.</p>
+  <div class="vl-roles">
+    <details class="vl-role"><summary><span class="vl-ri">✍️</span><span><b>Content creator</b><small>Articles, posts and resources for the website · 2–4 pieces a month</small></span></summary>
+      <div><h4>What you do</h4><ul><li>Write 2–4 pieces a month and check the facts</li><li>Plan content with the team and keep to deadlines</li></ul>
+      <h4>What you get</h4><ul><li>A writing portfolio with bylines on published work</li><li>Deeper public health knowledge</li><li>Certificate of contribution</li></ul>
+      <h4>Who can apply</h4><ul><li>Good writing and communication; interest in public health</li><li>Basic public health knowledge helps</li></ul></div></details>
+    <details class="vl-role"><summary><span class="vl-ri">💡</span><span><b>Ideas and strategy</b><small>Shape projects and campaigns · monthly brainstorm</small></span></summary>
+      <div><h4>What you do</h4><ul><li>Join a monthly brainstorm and suggest 1–2 ideas</li><li>Help refine and carry out the chosen ideas</li></ul>
+      <h4>What you get</h4><ul><li>Strategy and leadership experience</li><li>A network of public health peers</li><li>Certificate of contribution</li></ul>
+      <h4>Who can apply</h4><ul><li>Creative problem-solvers who communicate well</li><li>Project planning experience helps</li></ul></div></details>
+    <details class="vl-role"><summary><span class="vl-ri">📣</span><span><b>Activity coordinator</b><small>Community health activities and awareness campaigns · 1–2 a quarter</small></span></summary>
+      <div><h4>What you do</h4><ul><li>Plan and run 1–2 activities a quarter with local partners</li><li>Manage logistics and report the outcomes</li></ul>
+      <h4>What you get</h4><ul><li>Event management and community engagement skills</li><li>Leadership opportunities</li><li>Certificate of contribution</li></ul>
+      <h4>Who can apply</h4><ul><li>Organised people with good interpersonal skills</li><li>Local networks and community work experience help</li></ul></div></details>
+    <details class="vl-role"><summary><span class="vl-ri">🎨</span><span><b>IEC materials designer</b><small>Posters, infographics, short videos · 2–3 a month</small></span></summary>
+      <div><h4>What you do</h4><ul><li>Design 2–3 IEC materials a month (Canva or similar)</li><li>Keep them accurate, culturally appropriate and accessible, with the health experts</li></ul>
+      <h4>What you get</h4><ul><li>Design and multimedia skills, and a portfolio</li><li>Certificate of contribution</li></ul>
+      <h4>Who can apply</h4><ul><li>Basic design skills, or keen to learn</li><li>An eye for detail and for clear health messages</li></ul></div></details>
+    <details class="vl-role"><summary><span class="vl-ri">🩺</span><span><b>Online OPD consultant</b><small>Online consultations by video · 4–8 sessions a week</small></span></summary>
+      <div><h4>What you do</h4><ul><li>Hold 4–8 online consultations a week (Google Meet) and keep consultation notes</li><li>Follow ethics and privacy rules; refer complex cases</li></ul>
+      <h4>What you get</h4><ul><li>Telehealth experience and professional development</li><li>Certificate of contribution, and CME credits where applicable</li></ul>
+      <h4>Who can apply</h4><ul><li>Qualified health professionals (MBBS, nursing and others) with a valid registration</li><li>Comfortable with online tools</li></ul>
+      <p class="vl-small">The online OPD is being set up: appointments are booked online, each patient gets a Google Meet link, and prescriptions will follow the Telemedicine Practice Guidelines (India).</p></div></details>
+    <details class="vl-role"><summary><span class="vl-ri">🗓️</span><span><b>OPD channel manager</b><small>Appointments, schedules and records for the online OPD</small></span></summary>
+      <div><h4>What you do</h4><ul><li>Book appointments and coordinate consultants and patients</li><li>Keep accurate records; help with technical problems</li></ul>
+      <h4>What you get</h4><ul><li>Coordination and health management experience</li><li>Certificate of contribution</li></ul>
+      <h4>Who can apply</h4><ul><li>Organised people with good communication</li><li>Experience with scheduling tools helps</li></ul></div></details>
+  </div>
+  <div class="vl-apply">
+    <h3>How to join a role</h3>
+    <ol><li>Email us your CV and a few lines about the role you'd like.</li><li>We'll set up a short call.</li><li>Join the orientation, and start.</li></ol>
+    <a class="vl-btn" id="vl-mail" href="#">Email us</a>
+  </div>
+</section>
+
+<details class="vl-guide"><summary>Volunteer guidelines</summary>
+  <ul><li><b>Commitment:</b> keep to the schedule you agree with the team.</li><li><b>Confidentiality:</b> keep patient and organisation information private.</li><li><b>Ethics:</b> follow ethical guidelines in every interaction.</li><li><b>Communication:</b> share regular updates and feedback.</li><li><b>Professionalism:</b> be courteous and professional at all times.</li></ul>
+</details>
+
 <style>
-.vol-board{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin:1rem 0 2rem}
-.vol-card{border:1px solid #dde6e2;border-radius:14px;padding:1rem 1.1rem;background:#fff}
-.vol-card h4{margin:0 0 .2rem;font-size:1.05rem;color:#113f47}
-.vol-card .n{font-size:.85rem;color:#5f6f69;margin-bottom:.5rem}
-.vol-card ul{margin:0;padding-left:1.1rem;font-size:.88rem}
-.vol-card li{margin:.2rem 0}
-.vol-badge{display:inline-block;border:1px solid #0f766e;color:#0f766e;border-radius:999px;padding:.05rem .55rem;font-size:.8rem}
+main.content{max-width:1100px;margin-left:auto!important;margin-right:auto!important}
+.vl-hero .vl-cta{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.vl-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.5rem 1.3rem;border-radius:999px;background:#f2b632;color:#0b2f2a;font-weight:700;text-decoration:none;border:2px solid #f2b632}
+.vl-btn.l{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}.vl-apply .vl-btn{background:#0e6b61;border-color:#0e6b61;color:#fff}
+.vl-sec{margin:1.6rem 0}.vl-sec h2{font-size:1.35rem;border:0;margin:0 0 .7rem}
+.vl-steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:.7rem}
+.vl-steps li{background:#fff;border:1px solid #d6e4de;border-radius:16px;padding:1rem}.vl-steps b{display:block;color:#0b2f2a;margin:.5rem 0 .2rem}.vl-steps small{display:block;color:#4a5a55;font-size:.88rem;line-height:1.45}
+.vl-ic{width:40px;height:40px;border-radius:50%;background:#eef5f2;color:#0e6b61;display:grid;place-items:center;font-weight:800}
+.vl-levels{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 .4rem}.vl-levels:empty{display:none}
+.vl-lv{display:flex;align-items:center;gap:.5rem;border:2px solid var(--t);border-radius:999px;padding:.3rem .9rem .3rem .4rem;font-size:.9rem;background:#fff}.vl-lv i{width:26px;height:26px;border-radius:50%;background:var(--t);color:#fff;display:grid;place-items:center;font-style:normal;font-size:.8rem}
+.vl-small{color:#4a5a55;font-size:.9rem}
+.vol-board{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:.8rem}
+.vol-card{border:1px solid #d6e4de;border-radius:16px;padding:1rem 1.1rem;background:#fff}
+.vol-card h4{margin:0 0 .2rem;font-size:1.05rem;color:#113f47}.vol-card .n{font-size:.85rem;color:#5f6f69;margin:.3rem 0 .5rem}
+.vol-card ul{margin:0;padding-left:1.1rem;font-size:.88rem}.vol-card li{margin:.2rem 0;overflow-wrap:anywhere}
+.vol-badge{display:inline-block;border:1px solid #0f766e;color:#0f766e;border-radius:999px;padding:.05rem .55rem;font-size:.8rem;margin:.1rem .1rem 0 0}
+.vl-roles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:.7rem;align-items:start}
+.vl-role{background:#fff;border:1px solid #d6e4de;border-radius:16px}
+.vl-role>summary{list-style:none;cursor:pointer;display:flex;gap:.8rem;align-items:center;padding:.9rem 1rem;min-height:64px}.vl-role>summary::-webkit-details-marker{display:none}
+.vl-role>summary::after{content:"▾";margin-left:auto;color:#0e6b61}.vl-role[open]>summary::after{content:"▴"}
+.vl-ri{width:44px;height:44px;border-radius:50%;background:#eef5f2;display:grid;place-items:center;font-size:1.3rem;flex:none}
+.vl-role summary b{display:block;color:#0b2f2a}.vl-role summary small{display:block;color:#4a5a55;font-size:.84rem}
+.vl-role>div{padding:0 1rem 1rem;font-size:.92rem}.vl-role h4{font-size:.9rem;margin:.6rem 0 .2rem;color:#0e6b61}.vl-role ul{margin:0;padding-left:1.1rem}
+.vl-apply{background:#f1f7f4;border:1px solid #cfe2da;border-radius:16px;padding:1rem 1.2rem;margin-top:1rem}.vl-apply h3{margin:0 0 .4rem;font-size:1.1rem}.vl-apply ol{margin:.2rem 0 .8rem;padding-left:1.2rem}
+.vl-guide{border-top:1px solid #d6e4de;padding:.6rem 0;margin:1rem 0 2rem}.vl-guide summary{cursor:pointer;font-weight:600;color:#0e6b61;min-height:40px;display:flex;align-items:center}
+@media(max-width:600px){.vl-hero .vl-btn{flex:1}}
 </style>
 <script src="site-decisions.js"></script>
+<script src="review-awards.js?v=261225"></script>
 <script>
 (async function () {
-  const box = document.getElementById('vol-board');
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const D = await EpinavaDecisions.load();
-  const people = {};
+  // badge levels: read from the award settings the admin chose, so they always match the app and the certificates
+  const s = Awards.settings((D.extra || {}).awards), tones = ['#a5672b', '#7d8a93', '#c79a1b'];
+  document.getElementById('vl-levels').innerHTML = s.days.map((n, i) => `<span class="vl-lv" style="--t:${tones[i]}"><i>★</i>${Awards.NAMES[i]}: ${n} active days</span>`).join('')
+    + s.streaks.map(n => `<span class="vl-lv" style="--t:#0f766e"><i>🔥</i>${n}-day streak</span>`).join('')
+    + `<span class="vl-small" style="align-self:center">A day counts with ${s.min} or more cards reviewed.</span>`;
+  const box = document.getElementById('vol-board'), people = {};
   Object.values(D.items || {}).forEach(d => {
     if (!d.by) return;
-    const p = people[d.by] = people[d.by] || {name: d.bn || 'Epinava volunteer', reviewed: 0, added: [], badges: (D.extra.badges || {})[d.by] || []};
+    const p = people[d.by] = people[d.by] || {name: d.bn || 'Epinava volunteer', reviewed: 0, added: [], badges: ((D.extra || {}).badges || {})[d.by] || []};
     if (d.bn) p.name = d.bn;
     p.reviewed++;
     if (d.s === 'approved' || d.s === 'pinned') p.added.push(d);
   });
   const list = Object.values(people).sort((a, b) => b.reviewed - a.reviewed);
-  if (!list.length) { box.innerHTML = '<p>Contributions will appear here as volunteers start reviewing.</p>'; return; }
-  box.innerHTML = list.map(p => `<div class="vol-card"><h4>${esc(p.name)}</h4>${p.badges.length ? `<div>${p.badges.map(b => `<span class="vol-badge">★ ${esc(b)}</span>`).join(' ')}</div>` : ''}
+  box.innerHTML = !list.length ? '<p class="vl-small">Contributions will appear here as volunteers start reviewing. <a href="admin.html">Be the first.</a></p>' : list.map(p => `<div class="vol-card"><h4>${esc(p.name)}</h4>${p.badges.length ? `<div>${p.badges.map(b => `<span class="vol-badge">★ ${esc(b)}</span>`).join('')}</div>` : ''}
     <div class="n">${p.reviewed} item${p.reviewed > 1 ? 's' : ''} reviewed · ${p.added.length} added to the website (last 4 months)</div>
     <ul>${p.added.slice(-5).reverse().map(d => `<li><a href="${d.k === 'news' ? 'public_health_news.html' : 'opportunities.html'}?q=${encodeURIComponent(String(d.t).slice(0, 40))}">${esc(d.t)}</a></li>`).join('')}</ul></div>`).join('');
 })();
 </script>
+<script>
+(function () {
+  const a = document.getElementById('vl-mail'), e = '{{< var contact.email >}}';
+  a.href = 'mailto:' + e + '?subject=' + encodeURIComponent('Volunteering with Epinava');
+})();
+</script>
 ```
-
-## Volunteer Guidelines
-
-- **Commitment**: We expect consistent participation based on your agreed schedule
-- **Confidentiality**: All patient and organizational information must be kept confidential
-- **Ethics**: Follow ethical guidelines in all interactions
-- **Communication**: Regular updates and feedback are essential
-- **Professionalism**: Maintain professional conduct in all volunteer activities
-
-## Contact Information
-
-For volunteer inquiries:
-- Email: {{< var contact.email >}}
-- Phone: [Contact number]
-- Website: [Contact form link]
-
-Join us in making a difference in public health! Your skills and passion can help transform communities and save lives.

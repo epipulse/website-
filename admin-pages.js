@@ -312,5 +312,6 @@ window.AdminPages = (function () {
       if (d.a === 'copyrule') { try { await navigator.clipboard.writeText(RULE()); $('sp-copied').textContent = 'Copied ✓'; } catch (_) { $('sp-copied').textContent = 'Press and hold the lines to copy them.'; } }
     });
   }
-  return {start, show, waiting, reload, render};
+  const editFromMap = f => { view = 'pages'; page = null; return openPage(f); };      // from the Map
+  return {start, show, waiting, reload, render, edit: editFromMap};
 })();

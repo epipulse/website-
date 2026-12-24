@@ -47,5 +47,37 @@
     if (navigator.canShare && navigator.canShare({files: [file]})) { try { await navigator.share({files: [file], text: `${b.name} at Epinava`}); return 'shared'; } catch (e) { if (e.name === 'AbortError') return 'closed'; } }
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = file.name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); return 'saved';
   }
-  window.Awards = {DEFAULTS, NAMES, settings, tally, stats, badges, csv, share, picture};
+  /* A printable A4 certificate for an earned badge (print, or "Save as PDF"). The wording comes from the award
+     settings in force now (admin > People > Awards), so a change of limits changes the certificates too. */
+  function certificate(b, name, s, uid) {
+    s = settings(s);
+    const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+    const date = new Date().toLocaleDateString('en-IN', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Kolkata'});
+    const why = b.id[0] === 'd'
+      ? `for reviewing public health news, funding calls and events on <b>${b.need} active days</b> (a day counts with at least ${s.min} cards reviewed, or every waiting card cleared)`
+      : `for reviewing public health news, funding calls and events on <b>${b.need} days in a row</b> (each with at least ${s.min} cards reviewed, or every waiting card cleared)`;
+    let h = 5381; const key = (uid || name) + '|' + b.id + '|' + s.min; for (let i = 0; i < key.length; i++) h = (((h << 5) + h) + key.charCodeAt(i)) >>> 0;
+    const no = 'EPV-' + new Date().getFullYear() + '-' + h.toString(36).toUpperCase().padStart(7, '0').slice(-7);
+    const logo = new URL('images/epinava-logo.svg', location.href).href;
+    const w = window.open('', '_blank'); if (!w) { alert('Please allow pop-ups for this page to open the certificate.'); return; }
+    w.document.write(`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Certificate – ${esc(name)}</title>
+<style>@page{size:A4 landscape;margin:0}*{box-sizing:border-box}body{margin:0;background:#e9efed;font-family:Georgia,'Times New Roman',serif;color:#17302c}
+.bar{font-family:system-ui,sans-serif;display:flex;gap:.5rem;justify-content:center;padding:.8rem}.bar button{font:600 1rem system-ui,sans-serif;padding:.6rem 1.2rem;border-radius:999px;border:1px solid #0e6b61;background:#0e6b61;color:#fff;cursor:pointer}.bar button.l{background:#fff;color:#0e6b61}
+.c{width:297mm;height:210mm;margin:0 auto;background:#fff;position:relative;padding:16mm 20mm;display:flex;flex-direction:column;align-items:center;text-align:center;transform-origin:top center}
+.c::before{content:"";position:absolute;inset:8mm;border:2.5px solid ${b.tone};border-radius:6px}.c::after{content:"";position:absolute;inset:10.5mm;border:1px solid #c9d8d2;border-radius:4px}
+.logo{height:20mm;margin-top:4mm}.k{letter-spacing:.35em;text-transform:uppercase;font:700 11pt system-ui,sans-serif;color:#0e6b61;margin:8mm 0 2mm}
+h1{font-size:34pt;margin:0;font-weight:400}.to{margin:7mm 0 2mm;font-size:13pt;color:#4a5a55}.n{font-size:30pt;font-style:italic;border-bottom:1px solid #c9d8d2;padding:0 12mm 2mm;margin:0}
+.b{display:inline-block;margin:6mm 0 3mm;padding:2mm 7mm;border-radius:999px;background:${b.tone};color:#fff;font:700 14pt system-ui,sans-serif}.w{max-width:200mm;font-size:13pt;line-height:1.5;margin:0}
+.f{margin-top:auto;width:100%;display:flex;justify-content:space-between;align-items:flex-end;font:10pt system-ui,sans-serif;color:#4a5a55;text-align:left}.f b{display:block;color:#17302c;font-size:11pt}
+@media print{body{background:#fff}.bar{display:none}.c{transform:none!important}}
+@media screen and (max-width:1250px){.c{transform:scale(calc(100vw / 1250px))}}</style></head><body>
+<div class="bar"><button onclick="print()">Print or save as PDF</button><button class="l" onclick="close()">Close</button></div>
+<div class="c"><img class="logo" src="${logo}" alt="Epinava"><p class="k">Certificate of contribution</p><h1>Epinava Review Volunteer</h1>
+<p class="to">This certificate is presented to</p><p class="n">${esc(name)}</p><span class="b">★ ${esc(b.name)}</span>
+<p class="w">${why}, helping keep Epinava's public health updates accurate and useful for students, health workers and researchers.</p>
+<div class="f"><div><b>Date of issue</b>${date}</div><div style="text-align:center"><b>Epinava</b>Evidence · Equity · Action<br>epinava.org</div><div style="text-align:right"><b>Certificate no.</b>${no}</div></div></div>
+<script>addEventListener('resize',()=>{});<\/script></body></html>`);
+    w.document.close();
+  }
+  window.Awards = {DEFAULTS, NAMES, settings, tally, stats, badges, csv, share, picture, certificate};
 })();

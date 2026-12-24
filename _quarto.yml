@@ -39,6 +39,7 @@ project:
     - review-stats.js
     - admin-pages.js
     - admin-videos.js
+    - admin-map.js
     - data/videos.json
     - visits.js
     - site-decisions.js
