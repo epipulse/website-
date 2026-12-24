@@ -10,6 +10,10 @@ toc: true
 
 One family, or every family in a survey file. Nothing you enter leaves your device. [Which scale to use](#which-scale-to-use)
 
+::: {.ht .ht-applink}
+**On your phone,** [use it like an app](calc/index.html#ses). It works without internet.
+:::
+
 ::: {#ses-app .ht}
 The calculator needs JavaScript. If this line stays, turn JavaScript on and reload the page.
 :::
@@ -27,8 +31,9 @@ The calculator needs JavaScript. If this line stays, turn JavaScript on and relo
 ::: {.callout-note collapse="true" appearance="simple" icon="false"}
 ## How to use it: one family
 1. Tap the tab for your scale.
-2. For B.G. Prasad and Kuppuswamy, choose the **month of your survey**. Use the month the income is for, not the month you analyse the data.
-3. Fill in the boxes. The class appears as soon as you finish.
+2. For B.G. Prasad and Kuppuswamy, choose the **month of the income**. Use the month the income is for, not the month you analyse the data.
+3. Tap the answers and type the income. The class appears in the bar at the bottom as soon as you finish.
+4. **Show** fills the screen in large words. **Share** makes a picture and a message for WhatsApp or another app.
 :::
 
 ::: {.callout-note collapse="true" appearance="simple" icon="false"}
@@ -140,6 +145,7 @@ The CPI-IW values up to October 2026 were read from the Labour Bureau on 24 Dece
 
 ```{=html}
 <script src="health-tools/common.js"></script>
+<script src="health-tools/quick.js"></script>
 <script src="health-tools/ses-calc.js"></script>
 <script src="health-tools/ses-page.js"></script>
 ```

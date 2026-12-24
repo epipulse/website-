@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>Epinava Calculators: growth and socioeconomic status</title>
+<meta name="description" content="Growth (IAP and WHO) and socioeconomic status (B.G. Prasad, Kuppuswamy) on your phone, with or without internet. Nothing you enter leaves your device.">
+<link rel="canonical" href="https://epinava.org/calc/">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b2f2a">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Calculators">
+<link rel="stylesheet" href="../health-tools/tools.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="app-top"><img src="icon-192.png" alt="" width="32" height="32"><h1 id="app-title">Growth</h1><button type="button" id="app-install" hidden>Install</button></header>
+<p id="app-new" class="app-new" role="status" hidden>A newer version is ready. <button type="button">Use it now</button></p>
+<main>
+<section id="view-growth"><div id="growth-app" class="ht">The calculator needs JavaScript. If this line stays, turn JavaScript on and reload.</div></section>
+<section id="view-ses" hidden><div id="ses-app" class="ht"></div></section>
+<section id="view-more" hidden><div class="ht">
+  <h2>Keep it on your phone</h2>
+  <p id="app-kept" hidden>It is already on your home screen. You can open it from there, even without internet.</p>
+  <div id="app-how">
+    <p>It opens from its own icon like any app, and works without internet after the first visit.</p>
+    <p><b>Android, in Chrome:</b> tap <b>Install</b> at the top. If you do not see it, open Chrome's menu <b>⋮</b> and choose <b>Add to home screen</b>, then <b>Install</b>.</p>
+    <p><b>iPhone, in Safari:</b> tap the <b>Share</b> icon, then <b>Add to Home Screen</b>.</p>
+  </div>
+  <h2>Your patients' details</h2>
+  <p>What you enter is not saved and is not sent to Epinava. It is gone when you clear the form or close the page. A report leaves your phone only when you share it, and it has no name unless you type one.</p>
+  <h2>Methods and references</h2>
+  <p><a href="../growth_calculator.html">Growth: which chart is used, how each result is worked out, and how it was checked</a></p>
+  <p><a href="../ses_calculator.html">Socioeconomic status: which scale to use, how the limits are calculated, and the sources</a></p>
+  <p class="ht-note">These tools support clinical judgement and do not replace it.</p>
+</div></section>
+</main>
+<nav class="app-nav" aria-label="Calculators">
+  <a href="#growth"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16M7 16c4-1 8-4 12-10"/></svg>Growth</a>
+  <a href="#ses"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V11l8-6 8 6v9zM10 20v-6h4v6"/></svg>SES</a>
+  <a href="#more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 11v6M12 7.2v.1M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18z"/></svg>Install and help</a>
+</nav>
+<script src="../health-tools/common.js"></script>
+<script src="../health-tools/quick.js"></script>
+<script src="../health-tools/growth-ref.js"></script>
+<script src="../health-tools/growth-calc.js"></script>
+<script src="../health-tools/growth-page.js"></script>
+<script src="../health-tools/ses-calc.js"></script>
+<script src="../health-tools/ses-page.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

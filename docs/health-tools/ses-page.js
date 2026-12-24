@@ -17,75 +17,127 @@
   function cpiChanged() { ownBox.hidden = month.value !== 'own'; redraw.forEach((f) => f()); }
   const cpi = () => month.value === 'own' ? num(own.value) : S.cpiList.find((c) => c.id === month.value).value;
   const cpiName = () => month.value === 'own' ? 'your value' : S.cpiList.find((c) => c.id === month.value).label;
-  const cpiPanel = h('section', { class: 'ht-panelbox' }, h('h3', {}, 'Month of your survey'), h('div', { class: 'ht-grid' }, field('Price index (CPI-IW)', month, ['All-India figures from the Labour Bureau, up to ', upTo]), ownBox),
-    h('p', { class: 'ht-note' }, 'Newer months are on the ', h('a', { href: 'https://labourbureau.gov.in/dashboard/cpi-iw', target: '_blank', rel: 'noopener' }, 'Labour Bureau dashboard'), '. Use only values with base 2016 = 100.'));
+  const checked = h('p', { class: 'ht-note', hidden: true });
+  const cpiPanel = h('section', { class: 'ht-prices' }, h('div', { class: 'ht-grid' }, field('Month of the income', month), ownBox), checked,
+    h('details', {}, h('summary', {}, 'About the price index'), h('p', { class: 'ht-note' }, 'All-India CPI-IW from the Labour Bureau, up to ', upTo, '. Newer months are on the ', h('a', { href: 'https://labourbureau.gov.in/dashboard/cpi-iw', target: '_blank', rel: 'noopener' }, 'Labour Bureau dashboard'), '. Use only values with base 2016 = 100.')));
 
   // Months added in the admin app since this page was made. Only those numbers are read; nothing is sent.
-  fetch('firebase-config.json').then((r) => r.json()).then((c) => fetch('https://firestore.googleapis.com/v1/projects/' + c.projectId + '/databases/(default)/documents/public/added?mask.fieldPaths=looks.cpiiw.cpi&key=' + c.apiKey))
-    .then((r) => (r.ok ? r.json() : {})).then((d) => {
+  // The last answer is kept on this device for use without internet, and is never used while the site can be reached.
+  const here = (document.currentScript || {}).src || location.href, KEEP = 'epinava-cpi';
+  function useCpi(text) {
+    S.addCpi(text);
+    const was = month.value, last = S.cpiList[0], before = upTo.dataset.id || newest.id;
+    fill(month, monthOpts()); month.value = was === before ? last.id : was; upTo.textContent = last.label; upTo.dataset.id = last.id; cpiChanged();
+  }
+  fetch(new URL('../firebase-config.json', here)).then((r) => r.json()).then((c) => fetch('https://firestore.googleapis.com/v1/projects/' + c.projectId + '/databases/(default)/documents/public/added?mask.fieldPaths=looks.cpiiw.cpi&key=' + c.apiKey))
+    .then((r) => { if (!r.ok) throw new Error('not read'); return r.json(); }).then((d) => {
       let m = d.fields; ['looks', 'cpiiw', 'cpi'].forEach((k) => { m = m && m[k] && m[k].mapValue && m[k].mapValue.fields; });
-      if (!m) return;
-      S.addCpi(Object.keys(m).sort().map((k) => k + ',' + (m[k].doubleValue !== undefined ? m[k].doubleValue : m[k].integerValue)).join('\n'));
-      const was = month.value, last = S.cpiList[0];
-      fill(month, monthOpts()); month.value = was === newest.id ? last.id : was; upTo.textContent = last.label; cpiChanged();
-    }).catch(() => { /* offline: the months built into this page are used */ });
+      const text = Object.keys(m || {}).sort().map((k) => k + ',' + (m[k].doubleValue !== undefined ? m[k].doubleValue : m[k].integerValue)).join('\n');
+      try { localStorage.setItem(KEEP, JSON.stringify({ on: new Date().toISOString().slice(0, 10), text })); } catch (e) { /* no storage */ }
+      if (text) useCpi(text);
+    }).catch(() => {
+      let k = null; try { k = JSON.parse(localStorage.getItem(KEEP)); } catch (e) { /* no storage */ }
+      if (!k) return;
+      if (k.text) useCpi(k.text);
+      checked.hidden = false; checked.textContent = 'Newer prices could not be checked just now. Last checked on ' + new Date(k.on + 'T00:00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' }) + '.';
+    });
 
   const range = (r) => r.to === null ? T.rupees(r.from) + ' and above' : r.from === 0 ? 'Below ' + T.rupees(r.to + 1) : T.rupees(r.from) + ' to ' + T.rupees(r.to);
-  const answer = (big, name, lines) => h('section', { class: 'ht-card ht-letter ok' }, h('p', { class: 'ht-big' }, h('strong', {}, big), ' ' + name), lines.map((l) => h('p', {}, l)));
+  const go = (out) => () => out.scrollIntoView({ block: 'start' });
+  const NOTE = 'For the month of the income shown. The limits change with prices.';
+  const report = (o) => Object.assign({ title: 'Socioeconomic status', date: 'Worked out on ' + T.today(), means: [], file: 'socioeconomic-status' }, o);
+  // The family income typed on one scale is there on the other too
+  const incomes = [];
+  function incomeBox(draw) {
+    const el = number({ inputmode: 'numeric' }), f = field('Total family income per month (\u20B9)', el, ' '), hint = f.querySelector('small');
+    const say = () => { const v = num(el.value); hint.textContent = v === null ? 'Add up everyone who earns' : T.rupees(v) + ' a month'; };
+    incomes.push({ el, say, draw });
+    el.addEventListener('input', () => incomes.forEach((o) => { if (o.el !== el) o.el.value = el.value; o.say(); o.draw(); }));
+    say();
+    return { el, f, clear: () => incomes.forEach((o) => { o.el.value = ''; o.say(); o.draw(); }) };
+  }
+  const again = (f) => h('button', { type: 'button', class: 'ht-link', onclick: () => { f(); mount.scrollIntoView({ block: 'start' }); } }, 'Clear, next family');
 
   function prasad() {
-    const income = number({}), members = number({ min: 1, step: 1, inputmode: 'numeric' }), out = h('div', { 'aria-live': 'polite' }), tbl = h('div');
+    const out = h('div', { class: 'ht-out' }), tbl = h('div'), bar = T.answerBar(go(out));
+    const many = number({ min: 1, step: 1, inputmode: 'numeric' }), manyBox = field('How many members?', many); manyBox.hidden = true;
+    const members = T.segment('Family members', [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((n) => [String(n), String(n)]).concat([['more', '12+']]), '', (v, keys) => { manyBox.hidden = v !== 'more'; draw(); if (!keys) (v === 'more' ? many : income.el).focus(); });
+    members.classList.add('six');
+    const size = () => (members.value === 'more' ? num(many.value) : num(members.value));
+    const income = incomeBox(() => draw());
+    many.addEventListener('input', () => draw());
+    T.chain([many, income.el], go(out));
     function draw() {
-      const c = cpi(), rows = S.prasadLimits(c);
-      fill(tbl, rows ? [h('h4', {}, 'Limits for ' + cpiName() + ' (CPI-IW ' + c + ')'), T.table(['Class', 'Income per person per month', '1961 limit'], rows.map((r) => [r.cls + ' ' + r.name, range(r), r.base ? '\u20B9' + r.base : 'Below \u20B915']))] : h('p', { class: 'ht-warn' }, 'Enter a price index value.'));
-      const r = S.prasad(c, num(income.value), num(members.value));
-      fill(out, r ? answer('Class ' + r.cls, r.name, [T.rupees(r.perPerson) + ' per person per month: family income \u00F7 members.']) : num(income.value) !== null && num(members.value) !== null ? h('p', { class: 'ht-warn' }, 'Family members must be a whole number, 1 or more.') : null);
+      const c = cpi(), rows = S.prasadLimits(c), n = size(), inc = num(income.el.value), r = S.prasad(c, inc, n);
+      const steps = rows && rows.map((x) => ({ name: x.cls + ' ' + x.name, text: range(x), on: !!r && x.cls === r.cls }));
+      fill(tbl, rows ? h('details', {}, h('summary', {}, 'Limits for ' + cpiName() + ' (CPI-IW ' + c + ')'), T.table(['Class', 'Income per person per month', '1961 limit'], rows.map((x) => [x.cls + ' ' + x.name, range(x), x.base ? '\u20B9' + x.base : 'Below \u20B915']))) : null);
+      if (!rows) { fill(out); bar.set(null, 'Enter a price index value.'); return; }
+      if (!r) { fill(out); bar.set(null, n === null && inc === null ? '' : n !== null && (n < 1 || n % 1) ? 'Family members must be a whole number, 1 or more.' : 'Still needed: ' + [n === null && 'family members', inc === null && 'family income'].filter(Boolean).join(', ') + '.'); return; }
+      const ladder = { title: 'Income per person per month, limits for ' + cpiName(), steps }, per = T.rupees(r.perPerson) + ' per person';
+      bar.set({ big: 'Class ' + r.cls + ', ' + r.name, small: 'B.G. Prasad \u00B7 ' + per + ' \u00B7 ' + cpiName(), tone: 'ok', report: () => report({ who: 'Family of ' + n + ', ' + T.rupees(inc) + ' a month', rows: [{ name: 'B.G. Prasad class', value: 'Class ' + r.cls, score: per, word: r.name, tone: 'ok' }], ladder,
+        means: ['Family income is divided by the number of members. The class shows where that amount falls among the five groups.'], ref: 'B.G. Prasad scale, CPI-IW ' + c + ' (' + cpiName() + ', 2016 = 100)', note: NOTE }) });
+      fill(out, h('h3', {}, 'Class ' + r.cls + ', ' + r.name), h('p', {}, per + ' per month: family income \u00F7 members.'), T.ladderOf(ladder));
     }
-    income.addEventListener('input', draw); members.addEventListener('input', draw); redraw.push(draw); draw();
-    return h('div', {}, h('p', {}, 'Uses only income per person, so it suits both rural and urban families.'), h('div', { class: 'ht-grid' }, field('Total family income per month (\u20B9)', income), field('Family members', members, 'Count everyone, newborns included')), out, tbl);
+    redraw.push(draw); draw();
+    return h('div', {}, h('form', { class: 'ht-form', autocomplete: 'off', onsubmit: (e) => e.preventDefault() }, h('div', { class: 'ht-field' }, h('span', { class: 'ht-label' }, 'Family members'), members, h('small', {}, 'Count everyone, newborns included')), manyBox, income.f), out, tbl,
+      again(() => { members.set(''); many.value = ''; manyBox.hidden = true; income.clear(); draw(); }), bar);
   }
+  const KCLASS = [['26 to 29', 'I', 'Upper'], ['16 to 25', 'II', 'Upper middle'], ['11 to 15', 'III', 'Lower middle'], ['5 to 10', 'IV', 'Upper lower'], ['3 to 4', 'V', 'Lower']];
   function kuppu() {
-    const income = number({}), list = select([['ten', '10 groups (newer, as in sesIndia)'], ['seven', '7 groups (older)']], 'ten', occList), occ = select([]), edu = select([['', 'Choose']].concat(S.EDUCATION.map((e) => [e[0], e[1]])), '', draw), out = h('div', { 'aria-live': 'polite' }), tbl = h('div');
-    function occList() { fill(occ, h('option', { value: '' }, 'Choose'), S.OCCUPATION[list.value].map((o) => h('option', { value: o[0] }, o[1]))); draw(); }
-    occ.addEventListener('change', () => draw());
-    function draw() {
-      const c = cpi(), rows = S.kuppuLimits(c);
-      fill(tbl, rows ? [h('h4', {}, 'Income scores for ' + cpiName() + ' (CPI-IW ' + c + ')'), T.table(['Score', 'Total family income per month'], rows.map((r) => [r.score, range(r)])),
-        h('h4', {}, 'Classes'), T.table(['Total score', 'Class'], [['26 to 29', 'I Upper'], ['16 to 25', 'II Upper middle'], ['11 to 15', 'III Lower middle'], ['5 to 10', 'IV Upper lower'], ['3 to 4', 'V Lower']])] : null);
-      const r = S.kuppuswamy(c, num(income.value), num(edu.value), num(occ.value), list.value);
-      fill(out, r ? answer('Class ' + r.cls, r.name, ['Total ' + r.total + ' of 29: education ' + r.education + ' + occupation ' + r.occupation + ' + income ' + r.income + '.']) : null);
+    const ans = {}, out = h('div', { class: 'ht-out' }), tbl = h('div'), bar = T.answerBar(go(out)), holder = h('div'), income = incomeBox(() => draw());
+    const list = select([['ten', '10 groups (newer, as in sesIndia)'], ['seven', '7 groups (older)']], 'ten', () => { build(ans.edu); draw(); });
+    let qs;
+    function build(edu) {
+      qs = T.questions([{ id: 'edu', name: 'Education of the head', opts: S.EDUCATION.map((e) => [e[0], e[1]]) }, { id: 'occ', name: 'Occupation of the head', opts: S.OCCUPATION[list.value].map((o) => [o[0], o[1]]) }], ans, () => draw(), () => { if (!income.el.value) income.el.focus(); });
+      if (edu !== undefined && edu !== null) { ans.edu = edu; qs.redraw(1); }
+      fill(holder, qs);
     }
-    income.addEventListener('input', draw); redraw.push(draw); occList();
-    return h('div', {}, h('p', {}, 'Made for urban families. Education and occupation are those of the head of the family.'), h('div', { class: 'ht-grid' }, field('Education', edu), field('Occupation', occ), field('Total family income per month (\u20B9)', income), field('Occupation list', list, 'The lists give different scores, so report which one you used')), out, tbl);
+    T.chain([income.el], go(out));
+    function draw() {
+      const c = cpi(), rows = S.kuppuLimits(c), inc = num(income.el.value), r = S.kuppuswamy(c, inc, ans.edu, ans.occ, list.value);
+      fill(tbl, rows ? h('details', {}, h('summary', {}, 'Scores and limits for ' + cpiName() + ' (CPI-IW ' + c + ')'), T.table(['Income score', 'Total family income per month'], rows.map((x) => [x.score, range(x)])), T.table(['Total score', 'Class'], KCLASS.map((k) => [k[0], k[1] + ' ' + k[2]]))) : null);
+      if (!rows) { fill(out); bar.set(null, 'Enter a price index value.'); return; }
+      const need = [ans.edu === null && 'education', ans.occ === null && 'occupation', inc === null && 'family income'].filter(Boolean);
+      if (!r) { fill(out); bar.set(null, need.length === 3 ? '' : 'Still needed: ' + need.join(', ') + '.'); return; }
+      const sum = 'education ' + r.education + ' + occupation ' + r.occupation + ' + income ' + r.income, ladder = { title: 'Total score', steps: KCLASS.map((k) => ({ name: k[1] + ' ' + k[2], text: k[0], on: k[1] === r.cls })) };
+      const words = (o, v) => (o.find((x) => x[0] === v) || [])[1];
+      bar.set({ big: 'Class ' + r.cls + ', ' + r.name, small: 'Kuppuswamy \u00B7 ' + r.total + ' of 29 \u00B7 ' + cpiName(), tone: 'ok', report: () => report({ who: T.rupees(inc) + ' a month. ' + words(S.EDUCATION, ans.edu) + '. ' + words(S.OCCUPATION[list.value], ans.occ) + '.', rows: [{ name: 'Kuppuswamy class', value: 'Class ' + r.cls, score: r.total + ' of 29', word: r.name, tone: 'ok' }], ladder,
+        means: ['Total ' + r.total + ': ' + sum + '.'], ref: 'Modified Kuppuswamy scale, ' + (list.value === 'ten' ? '10' : '7') + '-group occupation list, CPI-IW ' + c + ' (' + cpiName() + ', 2016 = 100)', note: NOTE }) });
+      fill(out, h('h3', {}, 'Class ' + r.cls + ', ' + r.name), h('p', {}, 'Total ' + r.total + ' of 29: ' + sum + '.'), T.ladderOf(ladder));
+    }
+    build(); redraw.push(draw); draw();
+    return h('div', {}, h('p', { class: 'ht-note' }, 'For urban families.'), h('form', { class: 'ht-form', autocomplete: 'off', onsubmit: (e) => e.preventDefault() }, holder, income.f), out, tbl,
+      h('details', {}, h('summary', {}, 'Occupation list used'), h('div', { class: 'ht-grid' }, field('Occupation list', list, 'The lists give different scores, so report which one you used'))), again(() => { qs.reset(); income.clear(); draw(); }), bar);
   }
 
   function points(key, intro, note) {
-    const sc = S.SCALES[key], ans = {}, out = h('div', { class: 'ht-sticky', 'aria-live': 'polite' });
-    const boxes = sc.items.map((it) => {
-      if (it.type === 'one') return field(it.name, select([['', 'Choose']].concat(it.opts.map((o, i) => [i, o[0] + ' (' + o[1] + ')'])), '', (e) => { ans[it.id] = e.target.value === '' ? null : +e.target.value; draw(); }));
-      ans[it.id] = [];
-      return h('fieldset', { class: 'ht-wide' }, h('legend', {}, it.name), h('div', { class: 'ht-checks' }, it.opts.map((o, i) => h('label', { class: 'ht-check' }, h('input', { type: 'checkbox', onchange: (e) => { const a = ans[it.id]; if (e.target.checked) a.push(i); else a.splice(a.indexOf(i), 1); draw(); } }), ' ' + o[0] + ' (' + o[1] + ')'))));
-    });
+    const sc = S.SCALES[key], ans = {}, out = h('div', { class: 'ht-out' }), bar = T.answerBar(go(out));
+    const items = sc.items.map((it) => ({ id: it.id, name: it.name, many: it.type === 'many', opts: it.opts.map((o, i) => [i, o[0] + ' (' + o[1] + ')']) }));
+    const qs = T.questions(items, ans, () => draw(), () => out.scrollIntoView({ block: 'nearest' }));
     function draw() {
-      const r = S.score(key, ans);
-      fill(out, r.missing.length ? h('p', { class: 'ht-note' }, r.missing.length + ' of ' + sc.items.filter((i) => i.type === 'one').length + ' questions left: ' + r.missing.slice(0, 3).join(', ') + (r.missing.length > 3 ? ' and more' : '') + '.') : answer(r.total + ' of ' + sc.max, r.cls, []));
+      const r = S.score(key, ans), left = items.filter((it) => (it.many ? !it.seen : ans[it.id] === null));
+      if (left.length) { fill(out); bar.set(null, left.length === items.length ? '' : left.length + ' of ' + items.length + ' left: ' + left.slice(0, 2).map((i) => i.name).join(', ') + (left.length > 2 ? ' and more' : '') + '.'); return; }
+      const title = r.total + ' of ' + sc.max;
+      bar.set({ big: r.cls, small: sc.name + ' \u00B7 ' + title, tone: 'ok', report: () => report({ who: sc.name, rows: [{ name: 'Class', value: title, score: 'points', word: r.cls, tone: 'ok' }], ref: sc.name, note }) });
+      fill(out, h('h3', {}, r.cls), h('p', {}, title + ' points.'));
     }
     draw();
-    return h('div', {}, h('p', {}, intro), h('div', { class: 'ht-grid' }, boxes), out, h('p', { class: 'ht-note' }, note));
+    return h('div', {}, h('p', {}, intro), qs, out, h('p', { class: 'ht-note' }, note), again(() => { qs.reset(); draw(); }), bar);
   }
 
   function mpi() {
-    const d = {}, out = h('div', { 'aria-live': 'polite' });
+    const d = {}, bar = T.answerBar(() => box.scrollIntoView({ block: 'start' })), dims = ['Health', 'Education', 'Standard of living'];
     S.MPI.forEach((i) => { d[i.id] = false; });
-    const dims = ['Health', 'Education', 'Standard of living'];
+    const note = 'A household is poor when its deprivations add up to one third (33.3%) or more.';
     function draw() {
-      const r = S.mpiHousehold(d), pct = (r.score * 100).toFixed(1);
-      fill(out, h('section', { class: 'ht-card ht-letter ' + (r.poor ? 'bad' : 'ok') }, h('p', { class: 'ht-big' }, h('strong', {}, pct + '%'), r.poor ? ' Multidimensionally poor' : ' Not multidimensionally poor'), h('p', {}, 'A household is poor when its deprivations add up to one third (33.3%) or more.')));
+      const r = S.mpiHousehold(d), pct = (r.score * 100).toFixed(1) + '%', yesNo = r.poor ? 'Multidimensionally poor' : 'Not multidimensionally poor', on = S.MPI.filter((i) => d[i.id]);
+      bar.set({ big: yesNo, small: 'Deprivation score ' + pct + ', ' + on.length + ' of 12 ticked', tone: r.poor ? 'bad' : 'ok', report: () => report({ title: 'Multidimensional poverty', who: 'One household', rows: [{ name: 'Deprivation score', value: pct, word: yesNo, tone: r.poor ? 'bad' : 'ok' }], means: [note, on.length ? 'Deprived in: ' + on.map((i) => i.name.toLowerCase()).join(', ') + '.' : 'Not deprived in any of the 12 indicators.'], ref: 'India\'s national MPI, NITI Aayog', note: 'The index for a village or survey needs many households.', file: 'poverty-index' }) });
     }
+    const box = h('div', {}, dims.map((dim) => h('fieldset', { class: 'ht-wide' }, h('legend', {}, dim + ' (one third)'), S.MPI.filter((i) => i.dim === dim).map((i) => h('label', { class: 'ht-check ht-line' }, h('input', { type: 'checkbox', onchange: (e) => { d[i.id] = e.target.checked; draw(); } }), h('span', {}, h('b', {}, i.name), ' (1/' + 84 / i.w + '): ' + i.q))))));
     draw();
-    return h('div', {}, h('p', {}, 'India\'s national Multidimensional Poverty Index, as NITI Aayog defines it. Tick each statement that is true for the household.'),
-      dims.map((dim) => h('fieldset', { class: 'ht-wide' }, h('legend', {}, dim + ' (one third)'), S.MPI.filter((i) => i.dim === dim).map((i) => h('label', { class: 'ht-check ht-line' }, h('input', { type: 'checkbox', onchange: (e) => { d[i.id] = e.target.checked; draw(); } }), h('span', {}, h('b', {}, i.name), ' (1/' + 84 / i.w + '): ' + i.q))))), out,
-      h('p', { class: 'ht-note' }, 'Undernourished means height-for-age or weight-for-age below \u22122 SD under 5 years, and in adults a BMI below 18.5. A home with no child or no recent birth is not deprived in that indicator. For a survey, use the group file tab: the index itself (H \u00D7 A) describes a population, not one household.'));
+    return h('div', {}, h('p', {}, 'Tick each statement that is true for the household. ' + note), box,
+      h('p', { class: 'ht-note' }, 'This is India\'s national Multidimensional Poverty Index, as NITI Aayog defines it. Undernourished means height-for-age or weight-for-age below \u22122 SD under 5 years, and in adults a BMI below 18.5. A home with no child or no recent birth is not deprived in that indicator. For a survey, use the group file tab: the index itself (H \u00D7 A) describes a population, not one household.'),
+      again(() => { box.querySelectorAll('input').forEach((i) => { i.checked = false; }); S.MPI.forEach((i) => { d[i.id] = false; }); draw(); }), bar);
   }
 
   // ---- group files ----
@@ -179,11 +231,11 @@
   let filesBody;
   const list = [
     { name: 'B.G. Prasad', body: prasad(), shown: withCpi }, { name: 'Kuppuswamy', body: kuppu(), shown: withCpi },
-    { name: 'Group (CSV file)', body: (filesBody = files()), shown: () => { cpiPanel.hidden = filesBody.querySelector('select').value !== 'a'; } },
     { name: 'MPI', body: mpi(), shown: noCpi },
     { name: 'Udai Pareek', shown: noCpi, body: points('pareek', 'Made for rural families. The words are those of the scale.', 'The published tables do not say whether possessions are added up or only the highest counts. The highest is used here, because the total then fits the published classes. They also give no class to a score of exactly 43, or a score to more than 6 draught animals.') },
     { name: 'Standard of living', shown: noCpi, body: points('sli', 'The Standard of Living Index from the second National Family Health Survey (NFHS-2). It needs no income question.', 'This index reflects the goods homes owned in 1998-99, so many homes today score high. Use it mainly to compare with older studies.') },
-    { name: 'Urban assets', shown: noCpi, body: points('asset', 'A short asset scale built from 500 homes in urban Puducherry.', 'It has been tested only in urban Puducherry. Its agreement with the Kuppuswamy scale there was moderate (correlation 0.52).') }
+    { name: 'Urban assets', shown: noCpi, body: points('asset', 'A short asset scale built from 500 homes in urban Puducherry.', 'It has been tested only in urban Puducherry. Its agreement with the Kuppuswamy scale there was moderate (correlation 0.52).') },
+    { name: 'Group (CSV file)', body: (filesBody = files()), shown: () => { cpiPanel.hidden = filesBody.querySelector('select').value !== 'a'; } }
   ];
   const t = T.tabs(list, 'Socioeconomic scales');
   t.insertBefore(cpiPanel, t.children[1]);

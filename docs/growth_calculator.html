@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-cc287c8b7d8ab97f3337189ae99e163e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-749cd19e366c284e460c78f2a68110b6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -347,6 +347,9 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 Growth calculator
 </h1>
 <p>One child, or a whole class or survey. Nothing you enter leaves your device. <a href="#how-to-use-it">How to use it</a></p>
+<div class="ht ht-applink">
+<p><strong>On your phone,</strong> <a href="calc/index.html#growth">use it like an app</a>. It works without internet.</p>
+</div>
 <div id="growth-app" class="ht">
 <p>The calculator needs JavaScript. If this line stays, turn JavaScript on and reload the page.</p>
 </div>
@@ -375,11 +378,11 @@ Growth calculator
 <div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
-<li>Stay on <strong>One child</strong>.</li>
-<li>Choose the sex, then enter the date of birth and the date measured. If you only know the age, change <strong>Age from</strong>.</li>
-<li>Enter the weight and the height. Head circumference, waist, blood pressure and swelling of both feet are under <strong>More measurements</strong>.</li>
-<li>Tap <strong>Calculate</strong>.</li>
-<li>Read each card. It shows the WHO z-score, the IAP percentile from 5 to 18 years, and what they mean in words. The chart below shows where the child stands.</li>
+<li>Tap <strong>Girl</strong> or <strong>Boy</strong>, then type the date of birth: day, month, year. If you only know the age, tap <strong>Age</strong>.</li>
+<li>Type the weight and the height. <strong>Next</strong> on the keyboard moves to the next box. Head circumference, waist, blood pressure, swelling of both feet and how the height was measured are under <strong>More measurements</strong>.</li>
+<li>Read the answer in the bar at the bottom. It appears as soon as there is enough to work with. The chart and each result are below the form.</li>
+<li><strong>Show</strong> fills the screen with large, plain words, to turn the phone round to the family. <strong>Share</strong> makes a picture and a message for WhatsApp or another app. No name is added unless you type one.</li>
+<li>If the child was measured on another day, tap <strong>Change the date</strong>.</li>
 </ol>
 </div>
 </div>
@@ -539,6 +542,7 @@ Growth calculator
 <p>The AAP 2017 limits are taken from reference 11, because the original guideline could not be opened. CDC height tables are used only to find the height column of the blood pressure table.</p>
 <p>This page is a JavaScript version of the R project <a href="https://github.com/pk041199/iapgrowthr-app">iapgrowthr</a>, with corrected reference tables.</p>
 <script src="health-tools/common.js"></script>
+<script src="health-tools/quick.js"></script>
 <script src="health-tools/growth-ref.js"></script>
 <script src="health-tools/growth-calc.js"></script>
 <script src="health-tools/growth-page.js"></script>

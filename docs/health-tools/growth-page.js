@@ -27,6 +27,8 @@
   const iapText = (s) => s.side === 'in' ? T.pctText(s.pct) : s.side === 'below' ? 'below the ' + T.ordinal(s.limit) + ' percentile' : 'above the ' + T.ordinal(s.limit) + ' percentile';
   const IAP_BMI = { thin: 'Thinness (below the 3rd percentile)', normal: 'Normal range', overweight: 'Overweight (at or above the adult-23 line)', obese: 'Obesity (at or above the adult-27 line)' };
 
+  const lower = (t) => t.replace(/^[A-Z](?=[a-z])/, (x) => x.toLowerCase()); // BMI stays BMI
+
   // ---- growth charts ----
   function growthChart(ref, key, sex, points, lying) {
     const who = sex === 'm' ? 'Boys' : 'Girls';
@@ -34,7 +36,7 @@
       const p = G.iapCurves(key, sex, 10).p;
       const lineName = (i) => key === 'bmi' && i >= 5 ? (i === 5 ? 'Adult 23' : 'Adult 27') : T.ordinal(p[i]);
       return T.chart({
-        title: who + ', ' + IAP_NAMES[key].toLowerCase() + ', IAP 2015', xName: 'Age in years', yName: UNIT[key], xs: [5, 18], digits: 1, step: 0.5, pad: key === 'bmi' ? 60 : 40,
+        title: who + ', ' + lower(IAP_NAMES[key]) + ', IAP 2015', xName: 'Age in years', yName: UNIT[key], xs: [5, 18], digits: 1, step: 0.5, pad: key === 'bmi' ? 60 : 40,
         lines: p.map((q, i) => ({ name: lineName(i), cls: q === 50 ? 'mid' : key === 'bmi' && i === 5 ? 'warn' : key === 'bmi' && i === 6 ? 'far' : 'base', f: (x) => { const c = G.iapCurves(key, sex, Math.min(18, x)); return c && c.v[i]; } })),
         points, xText: (x) => 'Age ' + x.toFixed(1) + ' years'
       });
@@ -49,7 +51,7 @@
     }
     const young = ref === 'who5', end = key === 'waz' ? 120 : 228;
     return T.chart({
-      title: who + ', ' + INDICATORS.find((i) => i[0] === key)[1].toLowerCase() + (young ? ', WHO 2006 (0 to 5 years)' : ', WHO 2007 (5 to ' + end / 12 + ' years)'), xName: young ? 'Age in months' : 'Age in years', yName: UNIT[key],
+      title: who + ', ' + lower(INDICATORS.find((i) => i[0] === key)[1]) + (young ? ', WHO 2006 (0 to 5 years)' : ', WHO 2007 (5 to ' + end / 12 + ' years)'), xName: young ? 'Age in months' : 'Age in years', yName: UNIT[key],
       xs: young ? [0, 59.95] : [60, end], digits: 1, step: 1, pad: 52, xTicks: young ? [0, 12, 24, 36, 48, 60].map((m) => Math.min(m, 59.95)) : Array.from({ length: end / 12 - 4 }, (_, i) => 60 + 12 * i).filter((m, i) => key === 'waz' || i % 2 === 0),
       xTick: (m) => young ? Math.round(m) : m / 12,
       lines: zs.map((z) => ({ name: name(z), cls: cls[z], f: (x) => G.whoCurve(key, sex, x, z) })), points,
@@ -69,10 +71,11 @@
     if (ch.key === 'whz') return ch.lying === (Math.floor((c.days !== null && c.days !== undefined ? c.days : c.months * G.DAYS_PER_MONTH) + 0.5) < 731) ? { x: r.w.height, y: c.weight } : null;
     return { x: c.months, y: { haz: r.w.height, waz: c.weight, baz: r.w.bmi, hcz: c.hc }[ch.key] };
   }
-  function chartPicker(list, sexes) {
+  function chartPicker(list, sexes, first, onpick) {
     const usable = CHARTS.filter((ch) => list.some((x) => pointFor(ch, x)));
     if (!usable.length) return null;
-    const holder = h('div'), pick = select(usable.map((c) => [c.id, c.name]), usable[0].id, draw), sex = select([['f', 'Girls'], ['m', 'Boys']], list[0].c.sex, draw);
+    const start = usable.some((c) => c.id === first) ? first : usable[0].id;
+    const holder = h('div'), pick = select(usable.map((c) => [c.id, c.name]), start, () => { if (onpick) onpick(pick.value); draw(); }), sex = select([['f', 'Girls'], ['m', 'Boys']], list[0].c.sex, draw);
     function draw() {
       const ch = usable.find((c) => c.id === pick.value), pts = [];
       let more = 0;
@@ -80,46 +83,121 @@
       fill(holder, growthChart(ch.ref, ch.key, sex.value, pts, ch.lying), list.length > 1 ? h('p', { class: 'ht-note' }, (pts.length + more) + ' children on this chart.' + (more ? ' The first 1,500 are drawn.' : '')) : null);
     }
     draw();
-    return h('div', {}, h('div', { class: 'ht-grid' }, field('Chart', pick), sexes ? field('Sex', sex) : null), holder);
+    const el = h('div', {}, h('div', { class: 'ht-grid' }, field('Chart', pick), sexes ? field('Sex', sex) : null), holder);
+    el.spec = () => holder.querySelector('.ht-chart').spec;
+    return el;
+  }
+
+  // ---- the answer in a few lines, for the bar, the patient view and the shared report ----
+  const PLAIN = {
+    'Severely stunted': 'Very short for age', Stunted: 'Short for age', 'Not stunted': 'Height as expected',
+    'Severely underweight': 'Very low weight for age', Underweight: 'Low weight for age', 'Not underweight': 'Weight not low for age',
+    'Severely wasted': 'Very thin for height', Wasted: 'Thin for height', 'Severe thinness': 'Very thin', Thinness: 'Thin', 'Normal range': 'Weight suits height', Overweight: 'Heavy for height', Obese: 'Very heavy for height',
+    'Below -2 SD': 'Head small for age', 'Above +2 SD': 'Head large for age', 'Within 2 SD': 'Head size as expected'
+  };
+  const SHORT = { haz: 'HAZ', waz: 'WAZ', whz: 'WHZ', baz: 'BAZ', hcz: 'HCZ' };
+  function toneOf(k, z, under5) {
+    if (!z) return '';
+    const hi = k === 'haz' || k === 'waz' ? 99 : k === 'baz' && !under5 ? 1 : 2;
+    return z.flag || z.z < -3 || z.z > hi + 1 ? 'bad' : z.z < -2 || z.z > hi ? 'watch' : 'ok';
+  }
+  const IAP_SAY = { height: ['Short stature', 'Short for age', 'Not short', 'Height as expected'], weight: ['Below the 3rd percentile', 'Low weight for age', 'Not below the 3rd percentile', 'Weight not low for age'] };
+  const IAP_BMI_SAY = { thin: ['Thinness', 'Thin'], normal: ['Normal range', 'Weight suits height'], overweight: ['Overweight', 'Heavy for height'], obese: ['Obesity', 'Very heavy for height'] };
+  // rows: { key, name, value, score, brief, word, plain, tone, chart }
+  function summary(c, r) {
+    const under5 = c.months < 60, rows = [];
+    const who = (k, name, value, chart) => {
+      const z = r.w[k]; if (!z) return;
+      const word = z.flag ? 'Check the measurement' : G.WORDS[k](z.z, c.months);
+      rows.push({ key: k, name, value, score: T.signed(z.z) + ' SD', brief: SHORT[k] + ' ' + T.signed(z.z), word, plain: z.flag ? 'Measure again' : PLAIN[word], tone: toneOf(k, z, under5), chart });
+    };
+    const iap = (k, name, value) => {
+      const s = r.iap[k]; if (!s) return false;
+      const low = s.side === 'below', say = k === 'bmi' ? IAP_BMI_SAY[r.iap.bmiClass] : IAP_SAY[k].slice(low ? 0 : 2, low ? 2 : 4);
+      rows.push({ key: k, name, value, score: iapText(s), brief: (k === 'bmi' ? 'BMI' : name.split('-')[0]) + ' ' + iapText(s).replace(' percentile', ''), word: say[0], plain: say[1], tone: k === 'bmi' ? { thin: 'watch', normal: 'ok', overweight: 'watch', obese: 'bad' }[r.iap.bmiClass] : low ? 'watch' : 'ok', chart: 'iap-' + k });
+      return true;
+    };
+    const kg = c.weight + '\u00A0kg', cm = c.height + '\u00A0cm', set = under5 ? 'who5-' : 'who19-';
+    if (!iap('height', 'Height-for-age', cm)) who('haz', c.months < 24 ? 'Length-for-age' : 'Height-for-age', cm, set + 'haz');
+    if (!iap('weight', 'Weight-for-age', kg)) who('waz', 'Weight-for-age', kg, set + 'waz');
+    if (r.w.whz) who('whz', c.months < 24 ? 'Weight-for-length' : 'Weight-for-height', kg + ', ' + cm, c.months < 24 ? 'who5-wfl' : 'who5-wfh');
+    else if (!iap('bmi', 'BMI-for-age', r.bmi && r.bmi.toFixed(1))) who('baz', 'BMI-for-age', r.w.bmi && r.w.bmi.toFixed(1), set + 'baz');
+    if (c.oedema) rows.push({ key: 'oedema', name: 'Swelling of both feet', value: 'Yes', score: '', brief: 'Swelling', word: 'Severely malnourished, refer the child', plain: 'Needs referral', tone: 'bad' });
+    who('hcz', 'Head circumference', c.hc + ' cm', 'who5-hcz');
+    if (r.waist) rows.push({ key: 'waist', name: 'Waist', value: c.wc + ' cm', score: T.pctText(r.waist.pct), brief: 'Waist ' + T.pctText(r.waist.pct).replace(' percentile', ''), word: r.waist.high ? 'Waist at or above the 90th percentile' : 'Waist below the 90th percentile', plain: r.waist.high ? 'Large waist for age' : 'Waist as expected', tone: r.waist.high ? 'watch' : 'ok' });
+    if (r.bp) rows.push({ key: 'bp', name: 'Blood pressure', value: c.sbp + '/' + c.dbp, score: 'mmHg', brief: 'BP ' + c.sbp + '/' + c.dbp, word: r.bp.cls, plain: ['Normal', 'A little high, check again', 'High, check again', 'Very high, check again'][r.bp.level], tone: ['ok', 'watch', 'watch', 'bad'][r.bp.level] });
+    return rows;
+  }
+  // Between two dates the age is counted by the calendar, as people say it. The scores use the exact days.
+  function calendarAge(a, b) {
+    const p = new Date(a * 864e5), q = new Date(b * 864e5);
+    return (q.getUTCFullYear() - p.getUTCFullYear()) * 12 + q.getUTCMonth() - p.getUTCMonth() - (q.getUTCDate() < p.getUTCDate() ? 1 : 0);
+  }
+  const ageText = (x) => ageWords(x.said === undefined ? x : { months: x.said }, x.days);
+  const ageWords = (c, days) => c.months < 1 && days !== undefined && days !== null ? days + (days === 1 ? ' day' : ' days') : c.months < 24 ? Math.floor(c.months + 1e-9) + (Math.floor(c.months + 1e-9) === 1 ? ' month' : ' months') : Math.floor(c.months / 12 + 1e-9) + ' years ' + Math.floor(c.months % 12 + 1e-9) + ' months';
+  function reportOf(c, r, rows, date, chart) {
+    const iap = rows.some((x) => /^(height|weight|bmi)$/.test(x.key)), who = rows.some((x) => SHORT[x.key]), means = [], ref = [];
+    if (who) { means.push('SD shows how far the child is from the middle of the WHO chart. Below \u22122 SD is low and below \u22123 SD is very low.'); ref.push(c.months < 60 ? 'WHO Child Growth Standards 2006' : 'WHO Growth Reference 2007'); }
+    if (iap) { means.push('The 50th percentile is the middle of Indian children of the same age and sex. Below the 3rd is low. For BMI, overweight and obesity start at the lines that reach 23 and 27 in adults.'); ref.push('IAP growth charts 2015'); }
+    if (r.waist) ref.push('CNNS 2016-18 (waist)');
+    if (r.bp) { means.push('High blood pressure needs readings on at least three occasions.'); ref.push('US Fourth Report 2004 (blood pressure)'); }
+    return { title: 'Growth report', who: [c.sex === 'm' ? 'Boy' : 'Girl', ageText(c)].join(', '), date: 'Measured on ' + date, rows, chart, means, ref: ref.join('; '), note: 'One reading cannot show growth over time. Repeat an unexpected measurement before acting on it.', file: 'growth-report' };
   }
 
   // ---- one child ----
   function oneChild() {
-    const sex = select([['', 'Choose'], ['f', 'Girl'], ['m', 'Boy']]);
-    const how = select([['dob', 'Date of birth'], ['age', 'Age in years and months']], 'dob', showAge);
     const now = new Date(), today = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
-    const dob = h('input', { type: 'date', max: today }), visit = h('input', { type: 'date', value: today, max: today });
-    const yy = number({ max: 19, step: 1, inputmode: 'numeric' }), mm = number({ max: 11, step: 1, inputmode: 'numeric' });
-    const f = { weight: number({}), height: number({}), hc: number({}), wc: number({}), sbp: number({}), dbp: number({}) };
-    const measured = select([['', 'Usual way for the age'], ['l', 'Lying down'], ['s', 'Standing']]);
-    const oedema = h('input', { type: 'checkbox' });
-    const byDob = h('div', { class: 'ht-grid' }, field('Date of birth', dob), field('Date measured', visit)), byAge = h('div', { class: 'ht-grid', hidden: true }, field('Completed years', yy), field('Extra months', mm));
-    function showAge() { byDob.hidden = how.value !== 'dob'; byAge.hidden = how.value === 'dob'; }
+    let how = 'dob'; try { how = localStorage.getItem('epinava-age-from') === 'age' ? 'age' : 'dob'; } catch (e) { /* no storage */ }
+    const startAge = () => (how === 'dob' ? dob.start() : yy.focus());
+    const sex = T.segment('Sex', [['f', 'Girl'], ['m', 'Boy']], '', (v, keys) => { calc(); if (!keys && !(how === 'dob' ? dob.ok() : yy.value)) startAge(); });
+    const mode = T.segment('Age from', [['dob', 'Date of birth'], ['age', 'Age']], how, (v, keys) => { how = v; try { localStorage.setItem('epinava-age-from', v); } catch (e) { /* no storage */ } showAge(); calc(); if (!keys) startAge(); });
+    const dob = T.dateBoxes('Date of birth', calcSoon, () => f.weight.focus()), visit = T.dateBoxes('Date measured', calcSoon, () => f.weight.focus());
+    const whole = { step: 1, inputmode: 'numeric' }, yy = number(Object.assign({ max: 19 }, whole)), mm = number(Object.assign({ max: 11 }, whole));
+    const f = { weight: number({}), height: number({}), hc: number({}), wc: number({}), sbp: number(whole), dbp: number(whole) };
+    const measured = T.segment('Height measured', [['', 'Usual way'], ['l', 'Lying'], ['s', 'Standing']], '', calc);
+    const oedema = h('input', { type: 'checkbox', onchange: calc });
+    const visitBox = h('div', { hidden: true }, visit), visitLine = h('p', { class: 'ht-note ht-today' }, 'Measured today. ', h('button', { type: 'button', class: 'ht-link', onclick: () => { visitBox.hidden = false; visitLine.hidden = true; visit.setText(today); visit.start(); } }, 'Change the date'));
+    const byDob = h('div', {}, dob, visitLine, visitBox), byAge = h('div', { class: 'ht-pair' }, field('Years', yy), field('Months', mm));
+    function showAge() { byDob.hidden = how !== 'dob'; byAge.hidden = how === 'dob'; }
     const letters = select(Object.keys(LETTERS).map((k) => [k, LETTERS[k]]), 'kuiti', () => calc());
-    const out = h('div', { 'aria-live': 'polite' });
-    let shown = false;
+    const htField = field('Height (cm)', f.height, ' '), htHint = htField.querySelector('small'), htLabel = htField.querySelector('label');
+    const out = h('div', { class: 'ht-out' }), bar = T.answerBar(() => out.scrollIntoView({ block: 'start' }));
+    const more = h('details', {}, h('summary', {}, 'More measurements'), h('div', { class: 'ht-field' }, h('span', { class: 'ht-label' }, 'Height measured'), measured, h('small', {}, 'Usual: lying under 2 years, standing from 2 years')),
+      h('div', { class: 'ht-pair' }, field('Head circumference (cm)', f.hc, 'Birth to 5 years'), field('Waist (cm)', f.wc, '5 to 19 years')), h('div', { class: 'ht-pair' }, field('Upper BP (systolic)', f.sbp, '2 to 17 years, needs height'), field('Lower BP (diastolic)', f.dbp)),
+      h('label', { class: 'ht-check' }, oedema, ' Swelling (oedema) of both feet'));
+    let timer, chartId = null, picked = false;
+    T.chain([yy, mm, f.weight, f.height, f.hc, f.wc, f.sbp, f.dbp], () => out.firstChild && out.scrollIntoView({ block: 'start' }));
+    // Years: a second digit is only possible after 1
+    yy.addEventListener('input', () => { if ((yy.value.length === 2 || +yy.value > 1) && document.activeElement === yy) mm.focus(); });
+    mm.addEventListener('input', () => { if ((mm.value.length === 2 || +mm.value > 1) && document.activeElement === mm) f.weight.focus(); });
+    function calcSoon() { clearTimeout(timer); timer = setTimeout(calc, 250); }
 
     function calc() {
-      if (!shown) return;
-      const problems = [];
-      if (!sex.value) problems.push('Choose girl or boy.');
-      let months = null, days = null;
-      if (how.value === 'dob') {
-        const a = T.dayNumber(dob.value), b = T.dayNumber(visit.value);
-        if (a === null || b === null) problems.push('Enter the date of birth and the date measured.');
-        else if (b < a) problems.push('The date measured is before the date of birth.');
-        else { days = b - a; months = days / G.DAYS_PER_MONTH; }
+      clearTimeout(timer);
+      const need = [], wrong = [];
+      let months = null, days = null, said;
+      if (!sex.value) need.push('girl or boy');
+      if (how === 'dob') {
+        const a = T.dayNumber(dob.text()), when = visitBox.hidden ? today : visit.text(), b = T.dayNumber(when);
+        dob.say(''); visit.say('');
+        if (a === null) { need.push('date of birth'); if (dob.text()) { dob.say('This date does not exist.', true); wrong.push('Check the date of birth'); } }
+        else if (b === null) { need.push('date measured'); if (visit.text()) { visit.say('This date does not exist.', true); wrong.push('Check the date measured'); } }
+        else if (b < a) { dob.say(new Date(a * 864e5).toLocaleDateString('en-IN', { timeZone: 'UTC', day: 'numeric', month: 'short', year: 'numeric' }) + ' is after the date measured.', true); wrong.push('Check the dates'); }
+        else { days = b - a; months = days / G.DAYS_PER_MONTH; said = calendarAge(a, b); dob.say(new Date(a * 864e5).toLocaleDateString('en-IN', { timeZone: 'UTC', day: 'numeric', month: 'short', year: 'numeric' }) + ': ' + ageText({ months, said, days })); }
       } else {
         const y = num(yy.value), m = num(mm.value) || 0;
-        if (y === null && !m) problems.push('Enter the age.');
-        else months = (y || 0) * 12 + m;
+        if (y === null && !mm.value) need.push('age'); else if (m > 11) wrong.push('Months must be 0 to 11'); else months = (y || 0) * 12 + m;
       }
-      if (months !== null && months >= 229) problems.push('These references end at 19 years.');
-      const c = { sex: sex.value, months, days, measured: measured.value || null, oedema: oedema.checked };
+      if (months !== null && months >= 229) { wrong.push('These charts end at 19 years'); }
+      const lying = months !== null && (measured.value === 'l' || (!measured.value && months < 24));
+      htLabel.textContent = lying ? 'Length (cm)' : 'Height (cm)'; htHint.textContent = months === null || months >= 60 ? '' : lying ? 'Lying down' : 'Standing';
+      const c = { sex: sex.value, months, days, said, measured: measured.value || null, oedema: oedema.checked };
       for (const k in f) c[k] = num(f[k].value);
-      if (!Object.keys(f).some((k) => c[k] > 0)) problems.push('Enter at least one measurement.');
-      if ((c.sbp > 0) !== (c.dbp > 0)) problems.push('Enter both blood pressure numbers.');
-      if (problems.length) { fill(out, h('ul', { class: 'ht-warn' }, problems.map((p) => h('li', {}, p)))); return; }
+      if (!Object.keys(f).some((k) => c[k] > 0)) need.push('weight or height');
+      if ((c.sbp > 0) !== (c.dbp > 0)) wrong.push('Enter both blood pressure numbers');
+      const started = sex.value || !dob.empty() || yy.value || mm.value || Object.keys(f).some((k) => f[k].value);
+      fresh.hidden = !started;
+      if (need.length || wrong.length) { fill(out); bar.set(null, !started ? '' : wrong.length ? wrong[0] + '.' : 'Still needed: ' + need.join(', ') + '.'); return; }
       show(c, assess(c, { over5: 1 }));
     }
     function card(title, value, lines, tone) {
@@ -129,7 +207,7 @@
       const w = r.w, under5 = c.months < 60, cards = [];
       const whoLine = (k) => w[k] && ['WHO', T.signed(w[k].z) + ' SD, ' + T.pctText(w[k].pct) + '. ' + (w[k].flag ? 'Outside WHO\'s plausible range, so check the measurement.' : G.WORDS[k](w[k].z, c.months) + '.')];
       const iapLine = (k, extra) => r.iap[k] && ['IAP', iapText(r.iap[k]) + '.' + (extra ? ' ' + extra + '.' : '')];
-      const tone = (k) => { const z = w[k]; if (!z) return ''; const hi = k === 'haz' || k === 'waz' ? 99 : k === 'baz' && !under5 ? 1 : 2; return z.flag || z.z < -3 || z.z > hi + 1 ? 'bad' : z.z < -2 || z.z > hi ? 'watch' : 'ok'; };
+      const tone = (k) => toneOf(k, w[k], under5);
       const lowIap = (k) => r.iap[k] && r.iap[k].side === 'below' ? 'watch' : 'ok';
       if (c.height > 0) cards.push(card(under5 && c.months < 24 ? 'Length-for-age' : 'Height-for-age', c.height + ' cm', [iapLine('height', r.iap.height && r.iap.height.side === 'below' ? 'Short stature by the IAP chart' : ''), whoLine('haz'), w.height && Math.abs(w.height - c.height) > 0.01 && ['Adjusted', w.height.toFixed(1) + ' cm was used, because of how the child was measured']], under5 ? tone('haz') : lowIap('height')));
       if (c.weight > 0 && (w.waz || r.iap.weight)) cards.push(card('Weight-for-age', c.weight + ' kg', [iapLine('weight'), whoLine('waz')], under5 ? tone('waz') : lowIap('weight')));
@@ -143,22 +221,29 @@
       if (c.wc > 0 && !r.waist) notes.push('The waist reference covers 5 to 19 years.');
       if (c.hc > 0 && !w.hcz) notes.push('The head circumference reference covers birth to 5 years.');
       if (c.oedema) notes.push('With swelling of both feet, weight does not show nutrition, so no weight-based result is given. WHO counts such a child as severely malnourished: refer the child.');
+      const rows = summary(c, r), rank = { bad: 0, watch: 1, ok: 2 }, worst = rows.slice().sort((a, b) => rank[a.tone] - rank[b.tone]), problems = worst.filter((x) => x.tone !== 'ok');
+      const best = picked ? chartId : (worst.find((x) => x.chart) || {}).chart, charts = chartPicker([{ c, r, label: 'This child' }], false, best, (id) => { picked = true; chartId = id; });
+      const visitDay = how === 'dob' && !visitBox.hidden ? visit.text() : today, date = new Date(visitDay + 'T00:00:00').toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+      const report = () => reportOf(c, r, rows, date, charts && charts.spec());
+      if (rows.length) bar.set({ big: problems.length ? problems.map((x) => x.word).filter((x, i, a) => a.indexOf(x) === i).join(', ') : rows.length === 1 ? rows[0].word : 'All in the expected range', small: rows.map((x) => x.brief).join(' \u00B7 '), tone: worst[0].tone, report });
+      else bar.set(null, notes[0] || 'No chart covers these numbers at this age.');
       fill(out,
-        h('p', { class: 'ht-lead' }, (c.sex === 'm' ? 'Boy' : 'Girl') + ', ' + (c.months < 24 ? c.months.toFixed(1) + ' months' : Math.floor(c.months / 12) + ' years ' + Math.floor(c.months % 12 + 1e-9) + ' months') + '. ' + (under5 ? 'IAP recommends the WHO standards under 5 years.' : r.years <= 18 ? 'IAP 2015 is the Indian reference for 5 to 18 years. WHO 2007 is shown beside it.' : 'IAP charts end at 18 years, so only WHO is shown.')),
-        h('div', { class: 'ht-cards' }, cards), notes.map((n) => h('p', { class: 'ht-warn' }, n)),
+        h('p', { class: 'ht-lead' }, (c.sex === 'm' ? 'Boy' : 'Girl') + ', ' + ageText(c) + '. ' + (under5 ? 'IAP recommends the WHO standards under 5 years.' : r.years <= 18 ? 'IAP 2015 is the Indian reference for 5 to 18 years. WHO 2007 is shown beside it.' : 'IAP charts end at 18 years, so only WHO is shown.')),
+        T.rowsOf({ rows }), notes.map((n) => h('p', { class: 'ht-warn' }, n)), charts,
+        h('h3', {}, 'Each result in detail'), h('div', { class: 'ht-cards' }, cards),
         g || c.months < 121 ? h('section', { class: 'ht-card ht-letter ' + (g ? (g.key === 'none' ? 'ok' : 'watch') : '') }, h('h4', {}, 'Double burden group (extended CIAF)'),
           g ? h('p', { class: 'ht-big' }, h('strong', {}, g[letters.value] || 'No letter'), ' ' + g.name + (g[letters.value] ? '' : '. The published lists have no letter for this combination.')) : h('p', {}, r.failure.why + '.'),
-          g ? field('Letters used', letters) : null) : null,
-        chartPicker([{ c, r, label: 'This child' }], false));
+          g ? field('Letters used', letters) : null) : null);
     }
-    const go = h('button', { type: 'submit', class: 'ht-main' }, 'Calculate');
-    const form = h('form', { onsubmit: (e) => { e.preventDefault(); shown = true; calc(); out.scrollIntoView({ block: 'nearest' }); }, oninput: calc },
-      h('div', { class: 'ht-grid' }, field('Sex', sex), field('Age from', how)), byDob, byAge,
-      h('div', { class: 'ht-grid' }, field('Weight (kg)', f.weight), field('Height or length (cm)', f.height), field('Height measured', measured, 'Usual: lying under 2 years, standing from 2 years')),
-      h('details', {}, h('summary', {}, 'More measurements'), h('div', { class: 'ht-grid' }, field('Head circumference (cm)', f.hc, 'Birth to 5 years'), field('Waist (cm)', f.wc, '5 to 19 years'), field('Systolic pressure (mmHg)', f.sbp, '2 to 17 years, needs height'), field('Diastolic pressure (mmHg)', f.dbp)),
-        h('label', { class: 'ht-check' }, oedema, ' Swelling (oedema) of both feet')),
-      h('div', { class: 'ht-actions' }, go));
-    return h('div', {}, form, out);
+    function reset() {
+      sex.set(''); measured.set(''); dob.clear(); visit.clear(); visitBox.hidden = true; visitLine.hidden = false; yy.value = mm.value = ''; for (const k in f) f[k].value = ''; oedema.checked = false; more.open = false; picked = false; chartId = null;
+      calc(); (mount.closest('main') || mount).scrollIntoView({ block: 'start' }); sex.querySelector('button').focus({ preventScroll: true });
+    }
+    const fresh = h('button', { type: 'button', class: 'ht-link', onclick: reset, hidden: true }, 'Clear, next child');
+    const form = h('form', { class: 'ht-form', autocomplete: 'off', onsubmit: (e) => e.preventDefault(), oninput: calcSoon },
+      sex, h('div', { class: 'ht-agehead' }, mode), byDob, byAge, h('div', { class: 'ht-pair' }, field('Weight (kg)', f.weight), htField), more, fresh);
+    showAge(); calc();
+    return h('div', {}, form, out, bar);
   }
 
   // ---- group ----

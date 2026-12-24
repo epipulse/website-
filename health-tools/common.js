@@ -100,11 +100,13 @@ window.HealthTools = (function () {
     return /[",\n\r]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
   }).join(',')).join('\r\n') + '\r\n';
 
-  function saveCsv(fileName, text) {
-    const url = URL.createObjectURL(new Blob(['\uFEFF' + text], { type: 'text/csv;charset=utf-8' })), a = h('a', { href: url, download: fileName });
+  function saveFile(fileName, blob) {
+    const url = URL.createObjectURL(blob), a = h('a', { href: url, download: fileName });
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 5000);
+    return Promise.resolve();
   }
+  const saveCsv = (fileName, text) => api.saveFile(fileName, new Blob(['\uFEFF' + text], { type: 'text/csv;charset=utf-8' }));
   function saveButtons(fileName, make) {
     const note = h('span', { class: 'ht-note', role: 'status' });
     return h('div', { class: 'ht-actions' },
@@ -182,10 +184,24 @@ window.HealthTools = (function () {
     for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) out.push(Number(v.toFixed(6)));
     return out;
   }
+  // The lines as points, and the ends of both axes
+  function chartScale(o, N) {
+    const [x0, x1] = o.xs, data = o.lines.map((l) => {
+      const pts = [];
+      for (let i = 0; i <= N; i++) { const x = x0 + (x1 - x0) * i / N, y = l.f(x); if (y !== null && isFinite(y)) pts.push([x, y]); }
+      return pts;
+    });
+    const ys = [].concat.apply([], data).map((p) => p[1]).concat(o.points.map((p) => p.y), (o.bars || []).map((b) => b.y));
+    let y0 = o.yFrom0 ? 0 : Infinity, y1 = -Infinity;
+    ys.forEach((v) => { if (v < y0) y0 = v; if (v > y1) y1 = v; });
+    const padY = (y1 - y0) * 0.04; y1 += padY; if (!o.yFrom0) y0 -= padY;
+    return { x0, x1, y0, y1, data };
+  }
   /* o: { title, xName, yName, xs:[lo,hi], lines:[{ name, cls, f(x) }], points:[{ x, y, label }], xText(x), digits, step,
           bars:[{ x0, x1, y }] (for a histogram), yFrom0 } */
   function chart(o) {
     const box = h('figure', { class: 'ht-chart' }, h('figcaption', {}, o.title));
+    box.spec = o; // kept for the shared picture
     const holder = h('div', { class: 'ht-plot' }), tip = h('div', { class: 'ht-tip', hidden: true });
     box.appendChild(holder);
     let width = 0;
@@ -194,15 +210,7 @@ window.HealthTools = (function () {
       if (!W || W === width) return;
       width = W;
       const H = Math.min(520, Math.max(300, W * 0.72)), L = 46, R = o.lines.length ? (o.pad || 46) : 12, T = 12, B = 44;
-      const [x0, x1] = o.xs, N = 120, data = o.lines.map((l) => {
-        const pts = [];
-        for (let i = 0; i <= N; i++) { const x = x0 + (x1 - x0) * i / N, y = l.f(x); if (y !== null && isFinite(y)) pts.push([x, y]); }
-        return pts;
-      });
-      let ys = [].concat.apply([], data).map((p) => p[1]).concat(o.points.map((p) => p.y), (o.bars || []).map((b) => b.y));
-      let y0 = o.yFrom0 ? 0 : Infinity, y1 = -Infinity;
-      ys.forEach((v) => { if (v < y0) y0 = v; if (v > y1) y1 = v; });
-      const padY = (y1 - y0) * 0.04; y1 += padY; if (!o.yFrom0) y0 -= padY;
+      const { x0, x1, y0, y1, data } = chartScale(o, 120);
       const X = (x) => L + (x - x0) / (x1 - x0) * (W - L - R), Y = (y) => T + (y1 - y) / (y1 - y0) * (H - T - B);
       const svg = h('svg', { width: W, height: H, viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': o.title });
       ticks(y0, y1, 6).forEach((v) => add(svg, [h('line', { class: 'grid', x1: L, x2: W - R, y1: Y(v), y2: Y(v) }), h('text', { x: L - 6, y: Y(v) + 4, 'text-anchor': 'end' }, o.yText ? o.yText(v) : v)]));
@@ -254,5 +262,6 @@ window.HealthTools = (function () {
   // Same made-up numbers every time
   function seeded(s) { return () => { s = (s * 1664525 + 1013904223) % 4294967296; return s / 4294967296; }; }
 
-  return { h, add, clear, fill, field, select, number, tabs, num, dayNumber, parseCsv, toCsv, saveButtons, filePanel, preview, table, bars, chart, ordinal, pctText, rupees, signed, seeded };
+  const api = { h, add, clear, fill, field, select, number, tabs, num, dayNumber, parseCsv, toCsv, saveButtons, filePanel, preview, table, bars, chart, chartScale, ticks, saveFile, ordinal, pctText, rupees, signed, seeded };
+  return api;
 })();

@@ -37,6 +37,7 @@ project:
     - health-tools/tools.css
     - research-basics/*.js
     - research-basics/basics.css
+    - calc/*
     - report.js
     - card-feed.js
     - day-colour.js
