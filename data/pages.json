@@ -428,13 +428,27 @@
    "d": "Calls for proposals, research grants, fellowships, CSR and NGO grants, workshops, courses and conferences in public health, filtered by who can apply, place and area of interest, and refreshed every day.",
    "hid": false,
    "kind": "tool",
-   "n": 14,
+   "n": 20,
    "by": [
     "Epinava",
+    "My profile",
     "Public Health News & Updates",
     "Research hub",
     "Volunteer with Epinava"
    ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "profile.qmd",
+   "u": "profile.html",
+   "t": "My profile",
+   "d": "Your Epinava account: who you are signed in as, your details, and the news, calls and events you saved.",
+   "hid": false,
+   "kind": "page",
+   "n": 2,
+   "by": [],
    "foot": false,
    "keep": "",
    "edit": true
@@ -477,10 +491,11 @@
    "d": "Public health headlines from WHO, CDC, ECDC, PIB/MoHFW and Indian news, gathered automatically every day.",
    "hid": false,
    "kind": "tool",
-   "n": 9,
+   "n": 15,
    "by": [
     "Epinava",
     "Funding, Calls & Workshops",
+    "My profile",
     "Volunteer with Epinava"
    ],
    "foot": false,
@@ -540,6 +555,7 @@
    "n": 71,
    "by": [
     "Editors and reviewers",
+    "My profile",
     "Research basics",
     "Research hub",
     "SRMA consortium for early career researchers"

@@ -2,15 +2,54 @@
  "f": "public_health_news.qmd",
  "blocks": [
   {
-   "k": "h",
+   "k": "x",
    "lab": "Heading",
-   "lv": 1,
-   "t": "Public Health News & Updates"
+   "t": "Public health news"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Headlines from WHO, CDC, ECDC, the Ministry of Health and Indian news, refreshed every morning and checked by our team."
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "News"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "All opportunities"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Calls and funding"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Workshops and courses"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Conferences"
+  },
+  {
+   "k": "-",
+   "lab": "Ready-made part",
+   "say": "How this page works"
   },
   {
    "k": "p",
    "lab": "Text",
    "t": "Headlines from **WHO, CDC, ECDC, PIB / Ministry of Health and leading Indian news outlets**, refreshed automatically every morning (06:00 IST). Tap a card to read it full screen, then swipe for the next one; each card links to the original source. Choose a **domain**, such as NCDs or environmental health, and **Policy updates** for government and WHO decisions of the last three months. Your choice stays on this device. Looking for grants, fellowships or workshops? See [Funding, calls and workshops](opportunities.qmd). For how these updates connect to exam topics, see the [Clinico-Social Case Taking wiki](community_medicine/index.qmd)."
+  },
+  {
+   "k": "-",
+   "lab": "Ready-made part",
+   "say": ":::"
   },
   {
    "k": "x",

@@ -2,15 +2,54 @@
  "f": "opportunities.qmd",
  "blocks": [
   {
-   "k": "h",
+   "k": "x",
    "lab": "Heading",
-   "lv": 1,
-   "t": "Funding, Calls & Workshops"
+   "t": "Funding, calls and workshops"
+  },
+  {
+   "k": "x",
+   "lab": "Text",
+   "t": "Grants, fellowships, CSR funding, workshops, courses and conferences for public health, checked by our team and refreshed every morning."
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "News"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "All opportunities"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Calls and funding"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Workshops and courses"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "Conferences"
+  },
+  {
+   "k": "-",
+   "lab": "Ready-made part",
+   "say": "How this list works"
   },
   {
    "k": "p",
    "lab": "Text",
    "t": "Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, courses and conferences for public health, in one place. **Standing programmes** are funders and training providers we have checked by hand; **latest calls** are new announcements gathered every morning from funders' and organisers' own pages and shown once a person on our team has checked them. Choose where you are applying from to see the calls you can use. Calls are removed automatically after their closing date; where a headline does not state the date, the card says so and you can filter by how recently the call was announced. Always confirm eligibility and deadlines on the official page before applying. Epinava is not affiliated with these organisations. See also [Public health news](public_health_news.qmd) and the [Health calendar](public_health_calendar.qmd)."
+  },
+  {
+   "k": "-",
+   "lab": "Ready-made part",
+   "say": ":::"
   },
   {
    "k": "x",
