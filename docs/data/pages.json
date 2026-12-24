@@ -37,8 +37,8 @@
    "kind": "page",
    "n": 0,
    "by": [
-    "Resource Hub",
-    "Resources & Learning Materials"
+    "Data analysis with R",
+    "Research hub"
    ],
    "foot": false,
    "keep": "a page the robot can't rebuild",
@@ -74,6 +74,23 @@
    "edit": true
   },
   {
+   "f": "calculators.qmd",
+   "u": "calculators.html",
+   "t": "Calculators",
+   "d": "Two free calculators for clinics, field work and surveys: child growth and socioeconomic status. What each one is for and how to use it.",
+   "hid": false,
+   "kind": "page",
+   "n": 17,
+   "by": [
+    "Data analysis with R",
+    "Research hub",
+    "Resources"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
    "f": "caregrid.qmd",
    "u": "caregrid.html",
    "t": "CareGrid",
@@ -81,7 +98,9 @@
    "hid": false,
    "kind": "page",
    "n": 92,
-   "by": [],
+   "by": [
+    "Resources"
+   ],
    "foot": false,
    "keep": "",
    "edit": true
@@ -96,7 +115,8 @@
    "n": 8,
    "by": [
     "Contact and Get Involved",
-    "Resource Hub",
+    "Data analysis with R",
+    "Research hub",
     "Support Us"
    ],
    "foot": false,
@@ -170,7 +190,7 @@
    "d": "A wiki-style guide to community medicine case taking: every proforma question linked to why it is asked, probable viva questions with answers, public health relevance and current programme updates.",
    "hid": false,
    "kind": "guide",
-   "n": 19,
+   "n": 22,
    "by": [
     "ANC / PNC Clinico-Social Proforma",
     "General Clinico-Social Proforma",
@@ -180,7 +200,7 @@
     "Under-Five Child / Malnutrition Proforma",
     "Epinava",
     "Public Health News & Updates",
-    "Resources & Learning Materials"
+    "Resources"
    ],
    "foot": false,
    "keep": "",
@@ -265,7 +285,6 @@
     "Online Consultations",
     "Programs",
     "Health Calendar 2027",
-    "Resources & Learning Materials",
     "Support Us",
     "Transparency"
    ],
@@ -282,8 +301,7 @@
    "kind": "page",
    "n": 36,
    "by": [
-    "Epinava",
-    "Resources & Learning Materials"
+    "Epinava"
    ],
    "foot": false,
    "keep": "",
@@ -313,7 +331,9 @@
    "kind": "tool",
    "n": 20,
    "by": [
-    "Resources & Learning Materials"
+    "Calculators",
+    "Clinico-Social Case Taking",
+    "Resources"
    ],
    "foot": false,
    "keep": "",
@@ -328,7 +348,9 @@
    "kind": "page",
    "n": 26,
    "by": [
-    "Epinava"
+    "Epinava",
+    "Data analysis with R",
+    "Research hub"
    ],
    "foot": false,
    "keep": "",
@@ -418,7 +440,8 @@
    "by": [
     "Epinava",
     "Public Health News & Updates",
-    "Resources & Learning Materials",
+    "Research hub",
+    "Resources",
     "Volunteer with Epinava"
    ],
    "foot": false,
@@ -450,7 +473,8 @@
    "n": 11,
    "by": [
     "Epinava",
-    "Funding, Calls & Workshops"
+    "Funding, Calls & Workshops",
+    "Resources"
    ],
    "foot": false,
    "keep": "",
@@ -459,14 +483,14 @@
   {
    "f": "public_health_data_analysis.qmd",
    "u": "public_health_data_analysis.html",
-   "t": "Resource Hub",
-   "d": "",
+   "t": "Data analysis with R",
+   "d": "Clean, label and export health data in R, with or without help from AI, and get answers to your questions. What each resource is for and how to use it.",
    "hid": false,
    "kind": "page",
-   "n": 27,
+   "n": 14,
    "by": [
-    "Programs",
-    "Resources & Learning Materials"
+    "Research hub",
+    "Resources"
    ],
    "foot": false,
    "keep": "",
@@ -483,7 +507,7 @@
    "by": [
     "Epinava",
     "Funding, Calls & Workshops",
-    "Resources & Learning Materials",
+    "Resources",
     "Volunteer with Epinava"
    ],
    "foot": false,
@@ -498,22 +522,39 @@
    "hid": false,
    "kind": "page",
    "n": 177,
-   "by": [
-    "Resources & Learning Materials"
-   ],
+   "by": [],
    "foot": true,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "research_hub.qmd",
+   "u": "research_hub.html",
+   "t": "Research hub",
+   "d": "Epinava's resources for researchers: systematic reviews, the Viruvi review app, and data analysis with R. What each one is for and how to use it.",
+   "hid": false,
+   "kind": "page",
+   "n": 11,
+   "by": [
+    "Programs",
+    "Resources",
+    "Systematic reviews"
+   ],
+   "foot": false,
    "keep": "",
    "edit": true
   },
   {
    "f": "resources.qmd",
    "u": "resources.html",
-   "t": "Resources & Learning Materials",
-   "d": "Evidence-based health resources, learning materials, and research support tools for health professionals and communities.",
+   "t": "Resources",
+   "d": "Free calculators, case-taking guides and a field app from Epinava. What each one is for and how to use it.",
    "hid": false,
    "kind": "page",
-   "n": 63,
-   "by": [],
+   "n": 18,
+   "by": [
+    "Programs"
+   ],
    "foot": false,
    "keep": "",
    "edit": true
@@ -540,7 +581,9 @@
    "kind": "tool",
    "n": 30,
    "by": [
-    "Resources & Learning Materials"
+    "Calculators",
+    "Clinico-Social Case Taking",
+    "Resources"
    ],
    "foot": false,
    "keep": "",
@@ -553,9 +596,12 @@
    "d": "A step-by-step guide to conducting systematic reviews and meta-analyses in public health, with R code examples.",
    "hid": false,
    "kind": "page",
-   "n": 73,
+   "n": 55,
    "by": [
-    "Resources & Learning Materials"
+    "Data analysis with R",
+    "Research hub",
+    "Systematic reviews",
+    "Viruvi"
    ],
    "foot": false,
    "keep": "",
@@ -575,6 +621,24 @@
    "edit": true
   },
   {
+   "f": "systematic_reviews.qmd",
+   "u": "systematic_reviews.html",
+   "t": "Systematic reviews",
+   "d": "Learn to do a systematic review and meta-analysis, and do it with your team in Viruvi. What each resource is for and how to use it.",
+   "hid": false,
+   "kind": "page",
+   "n": 12,
+   "by": [
+    "Data analysis with R",
+    "Research hub",
+    "Resources",
+    "Viruvi"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
    "f": "transparency.qmd",
    "u": "transparency.html",
    "t": "Transparency",
@@ -587,10 +651,26 @@
     "Contact and Get Involved",
     "Impact",
     "Epinava",
-    "Resource Hub",
     "Support Us"
    ],
    "foot": true,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "viruvi.qmd",
+   "u": "viruvi.html",
+   "t": "Viruvi",
+   "d": "Viruvi is Epinava's app for systematic reviews: protocol, search, screening, extraction, meta-analysis and the PRISMA report. What it does, how to use it, and its limits.",
+   "hid": false,
+   "kind": "page",
+   "n": 17,
+   "by": [
+    "Research hub",
+    "Systematic Review and Meta-Analysis (SRMA) Tutorial",
+    "Systematic reviews"
+   ],
+   "foot": false,
    "keep": "",
    "edit": true
   },
@@ -677,39 +757,50 @@
    ]
   },
   {
-   "text": "Learn",
+   "text": "Resources",
    "items": [
     {
-     "f": "community_medicine/index.qmd",
-     "text": "Clinico-social case taking"
-    },
-    {
-     "f": "public_health_data_analysis.qmd",
-     "text": "Data analysis resource hub"
-    },
-    {
-     "f": "srma_tutorial.qmd",
-     "text": "Systematic review and meta-analysis"
-    },
-    {
-     "f": "ai_with_r.qmd",
-     "text": "AI workflow for data cleaning"
-    },
-    {
      "f": "resources.qmd",
-     "text": "Health reference materials"
+     "text": "All resources"
     },
     {
-     "f": "growth_calculator.qmd",
-     "text": "Growth calculator (IAP and WHO)"
+     "line": 1
     },
     {
-     "f": "ses_calculator.qmd",
-     "text": "Socioeconomic status calculator"
+     "f": "calculators.qmd",
+     "text": "Calculators"
+    },
+    {
+     "f": "community_medicine/index.qmd",
+     "text": "Case taking"
     },
     {
      "f": "caregrid.qmd",
      "text": "CareGrid app"
+    }
+   ]
+  },
+  {
+   "text": "Research hub",
+   "items": [
+    {
+     "f": "research_hub.qmd",
+     "text": "About the hub"
+    },
+    {
+     "line": 1
+    },
+    {
+     "f": "systematic_reviews.qmd",
+     "text": "Systematic reviews"
+    },
+    {
+     "f": "viruvi.qmd",
+     "text": "Viruvi review app"
+    },
+    {
+     "f": "public_health_data_analysis.qmd",
+     "text": "Data analysis with R"
     }
    ]
   },

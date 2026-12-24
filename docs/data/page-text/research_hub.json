@@ -1,0 +1,74 @@
+{
+ "f": "research_hub.qmd",
+ "blocks": [
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Guides and tools for people doing health research, from the first question to the final report. Each group has a page that says what every resource is for and how to use it."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "[Systematic reviews](systematic_reviews.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Plan, screen, analyse and report a review."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- [Tutorial](srma_tutorial.qmd) in twelve steps, with R code\n- [Viruvi](viruvi.qmd), the review app"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "[Data analysis with R](public_health_data_analysis.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Clean, label and export survey data."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- [Data cleaning workflow](ai_with_r.qmd), with or without AI\n- [Community](community.qmd) discussion board"
+  },
+  {
+   "k": "-",
+   "lab": "Ready-made part",
+   "say": ":::"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Where to start"
+  },
+  {
+   "k": "-",
+   "lab": "Table",
+   "say": "You are Start with --- --- New to systematic reviews [Review tutorial](srma_tutorial.qmd) "
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "How to use the hub"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. **Write the question first.** One clear question decides the design, the data and the analysis.\n2. **Open the group page** that fits it, and read what each resource needs from you.\n3. **Practise with made-up data.** The tutorial and Viruvi both come with examples.\n4. **Register or get approval before you begin.** A review protocol is registered before screening. A study with people needs approval from your ethics committee before you collect data.\n5. **Keep a record of every decision,** so someone else can repeat your work."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Want help with a study? See the [health data analysis and research service](health_data_analysis_service.qmd), or write to [[contact.email]]."
+  }
+ ]
+}

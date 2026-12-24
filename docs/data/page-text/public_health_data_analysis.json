@@ -2,168 +2,89 @@
  "f": "public_health_data_analysis.qmd",
  "blocks": [
   {
+   "k": "p",
+   "lab": "Text",
+   "t": "Resources for turning a raw survey file into a clean dataset that others can check. All of them use R, which is free."
+  },
+  {
    "k": "h",
    "lab": "Heading",
    "lv": 2,
-   "t": "Purpose"
+   "t": "AI-assisted data cleaning workflow"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "This page is the central academic and technical resource index for Epinava. It is designed to support research quality, reproducibility, ethics, and implementation readiness across all internal divisions."
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Academic Objective"
+   "t": "A guide with R code for the work between data entry and analysis: names, types, labels, missing values and export to R, SPSS, Stata or CSV. An AI model drafts the cleaning code, and you read it before you run it. You can also use the sample code with no AI at all."
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Epinava resources are developed to:"
+   "t": "**You need:** R, RStudio and your data as a CSV file. For AI that runs on your own computer, you also need Ollama."
   },
   {
    "k": "l",
    "lab": "List",
-   "t": "- Strengthen protocol-to-publication research workflows\n- Improve evidence quality in public health decision-making\n- Build practical skills in epidemiology, analytics, and implementation\n- Standardize documentation, data governance, and reproducibility\n- Support collaborative work across research, program, and systems teams"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Core Resource Collection"
+   "t": "1. **Remove what identifies people first:** names, phone numbers, addresses, ID numbers and free-text columns. The summary made for the AI lists every different value in each text column, so nothing private should be left in them.\n2. Install R, RStudio and the packages listed under **Setting Up**.\n3. **Without AI:** go to **Sample Code Output** and change the column names to yours.\n4. **With AI:** prefer the **local model** for health data, because nothing leaves your computer. The OpenAI option sends the summary to OpenAI.\n5. Read every line the AI writes. It should not delete rows, fill in missing values or change your outcome.\n6. Run the code on a copy of the data, and compare the number of rows before and after.\n7. Export the clean file with its data dictionary, and say in your methods that AI helped to write the code."
   },
   {
    "k": "-",
-   "lab": "List with extra formatting",
-   "say": "- [AI-assisted Data Cleaning Workflow](ai_with_r.qmd) Practical R workflow for de-identifi"
-  },
-  {
-   "k": "-",
-   "lab": "List with extra formatting",
-   "say": "- [Community](community.qmd) Discussion space for technical questions, peer support, and m"
-  },
-  {
-   "k": "-",
-   "lab": "List with extra formatting",
-   "say": "- [Transparency](transparency.qmd) Legal structure, governance framework, and pre-launch o"
+   "lab": "Text",
+   "say": "[Open the data cleaning workflow](ai_with_r.qmd)"
   },
   {
    "k": "h",
    "lab": "Heading",
    "lv": 2,
-   "t": "Resource Architecture by Internal Division"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "1) Research and Evidence Division"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Protocol templates\n- Study design and methods notes\n- Evidence synthesis and review workflows\n- Manuscript and reporting guides"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "2) Public Health Implementation Division"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Program design templates\n- Field implementation SOPs\n- Community intervention documentation tools\n- Operational learning notes"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "3) Collaboration and Partnerships Division"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Collaboration framework notes\n- Partner onboarding documents\n- CSR-alignment concept notes\n- Joint implementation documentation standards"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "4) Accounts and Legal Compliance Division"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Compliance checklist templates\n- Statutory reporting tracker formats\n- Donation policy and governance documentation\n- Basic audit-preparedness templates"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "5) Software and Systems Division"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Data pipeline setup guides\n- Reproducible coding conventions\n- Version control and release notes templates\n- Data interoperability and export standards"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "6) Education and Fellowship Division"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Learning modules for students and professionals\n- Workshop and mentorship materials\n- Fellowship and internship learning pathways\n- Competency tracking templates"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "7) Monitoring, Evaluation, Impact, and Ethics Division"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Indicator frameworks\n- M&E toolkits\n- Ethics and data responsibility checklists\n- Impact reporting templates (to be activated post-launch)"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "8) Grants, Funding, and Resource Mobilization Division"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Concept note templates\n- Grant narrative and budget drafting guides\n- Funding opportunity tracker formats\n- Donor communication structure templates"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Recommended Path for New Users"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "1. Start with the [AI-assisted Data Cleaning Workflow](ai_with_r.qmd)\n2. Review legal and operational status on [Transparency](transparency.qmd)\n3. Use division-specific templates relevant to your workstream\n4. Discuss practical challenges in [Community](community.qmd)\n5. Archive outputs with clear versioning and data dictionaries"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Archive"
+   "t": "Meta-analysis code"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "The earlier long-form draft remains available: [Legacy technical page](public_health_data_analaysis.qmd)"
+   "t": "The [review tutorial](srma_tutorial.qmd) has R code for effect sizes, a forest plot, heterogeneity, subgroups and a funnel plot. Run it with the example numbers first, then with yours. It is part of [Systematic reviews](systematic_reviews.qmd)."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Scores for a whole survey file"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "You do not need R for child growth or socioeconomic class. The [calculators](calculators.qmd) read a CSV file and give it back with the scores added, ready to open in R."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Community discussion board"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "A place to ask about methods, code and study design, and to help others."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. Open the board and look for an earlier answer.\n2. Sign in with a GitHub account to write.\n3. Say what you are trying to do, paste the shortest code that shows the problem, and add the exact error message.\n4. Never post real patient or survey data. Make up a few rows instead."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Open the community page](community.qmd)"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Need someone to work with you?"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "See the [health data analysis and research service](health_data_analysis_service.qmd)."
   }
  ]
 }

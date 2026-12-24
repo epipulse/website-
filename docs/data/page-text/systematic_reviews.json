@@ -1,0 +1,87 @@
+{
+ "f": "systematic_reviews.qmd",
+ "blocks": [
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "A systematic review finds, checks and combines all the studies on one question. Start with the tutorial if you are new to it. Use Viruvi when your team is ready to work. This page is part of the [Research hub](research_hub.qmd)."
+  },
+  {
+   "k": "-",
+   "lab": "Table",
+   "say": "Where you are Start with --- --- Learning the steps, or writing the analysis in R [Tutoria"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Review tutorial"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Twelve steps from the question to the report, each with a short explanation and R code: question and protocol, search, duplicates, screening, full texts, extraction, risk of bias, meta-analysis, heterogeneity, publication bias, PRISMA diagram and reporting."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**You need:** R and RStudio to run the code. You can read it without them."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. Read all twelve steps once, so you know what is coming.\n2. Write your question in PICO form, and write and register your protocol before you screen anything.\n3. Run the code blocks in order with the example numbers.\n4. Replace the made-up numbers with your own data, one step at a time."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Know before you use it:** the example numbers are made up and are not evidence about metformin. Ask a librarian to check your search and a statistician to check your analysis if you can."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Open the tutorial](srma_tutorial.qmd)"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Viruvi, the review app"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Epinava's own app for a review team. It covers the protocol, search, duplicates, screening by swipe or keyboard, conflicts, data extraction, risk of bias, meta-analysis and the PRISMA report. There is no Viruvi server, so the review stays with your team."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**Today you can try it in the browser.** The demo saves nothing after you close it. The Windows and Android apps are not released yet."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. Open the demo and tap **Try the sample review**.\n2. Tap **Screen**, then swipe right to include or left to exclude.\n3. Open the menu and look at **PRISMA**, **Analysis** and **Guide**."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[How to use Viruvi](viruvi.qmd) [Try the demo](https://epipulse.github.io/viruvi/demo/)"
+  },
+  {
+   "k": "-",
+   "lab": "Ready-made part"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Guidance to follow"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **[Cochrane Handbook](https://training.cochrane.org/handbook):** how to do each step. Chapters 4, 5, 8 and 10 cover searching, collecting data, risk of bias and meta-analysis.\n- **[PRISMA 2020](https://doi.org/10.1136/bmj.n71):** what to report. Fill in its checklist as you work, not at the end.\n- **[PRISMA-P](https://doi.org/10.1186/2046-4053-4-1):** what a protocol should contain.\n- **[PROSPERO](https://www.crd.york.ac.uk/prospero/) and [OSF](https://osf.io/registries):** where to register the protocol before screening."
+  }
+ ]
+}

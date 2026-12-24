@@ -2,352 +2,105 @@
  "f": "resources.qmd",
  "blocks": [
   {
+   "k": "p",
+   "lab": "Text",
+   "t": "Free tools and guides for students, clinicians and field teams. They are in three groups. For systematic reviews, data analysis and working with other researchers, go to the [Research hub](research_hub.qmd)."
+  },
+  {
    "k": "h",
    "lab": "Heading",
-   "lv": 1,
-   "t": "Resources & Learning Materials"
+   "lv": 3,
+   "t": "[Calculators](calculators.qmd)"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Explore our collection of research-backed resources, tools, and learning materials to support public health practice and evidence-based decision-making."
+   "t": "Score one child or family, or a whole survey file."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Growth calculator (IAP and WHO)\n- Socioeconomic status calculator"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "[Case taking](community_medicine/index.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Learn clinico-social cases, question by question."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Six proformas, with viva answers"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 3,
+   "t": "[CareGrid app](caregrid.qmd)"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "House-by-house health surveillance for field teams."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- Visit plans, alerts and maps\n- Can be tried on a computer"
   },
   {
    "k": "h",
    "lab": "Heading",
    "lv": 2,
-   "t": "Health Data Analysis Tools"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Growth calculator"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Check one child or a whole CSV file against the IAP 2015 charts and the WHO standards, with the double burden index, waist and blood pressure."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "[**Open the growth calculator**](growth_calculator.qmd)"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Socioeconomic status calculator"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "B.G. Prasad and Kuppuswamy classes for any month since September 2020, with Udai Pareek, the Standard of Living Index and India's MPI."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "[**Open the socioeconomic status calculator**](ses_calculator.qmd)"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Community Medicine Learning"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Clinico-Social Case Taking Wiki"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Every question of the community medicine case proforma (general, ANC/PNC, under-five, NCD, TB, geriatric), linked to why it is asked, probable viva questions with answers, public health relevance and the latest programme updates, with references to Park's textbook and government guidelines."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "[**Open the Case Taking Wiki**](community_medicine/index.qmd)"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Public Health News & Updates"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Daily headlines from WHO, CDC, ECDC, PIB/MoHFW and Indian news, refreshed automatically every morning."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "[**Read today's public health news**](public_health_news.qmd)"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Funding, Calls & Workshops"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Calls for proposals, research grants (ICMR, ANRF, India Alliance, Wellcome, WHO TDR and more), fellowships, CSR and NGO grants, workshops, courses and conferences, with filters by type, area of interest, region and audience. New calls are added automatically every morning."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "[**Find funding, calls and workshops**](opportunities.qmd)"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Research & Technical Resources"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Public Health Data Analysis"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Comprehensive guides and methodologies for health data analysis, research design, and evidence generation for public health programs."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "[Public Health Data Analysis Resource Hub](public_health_data_analysis.qmd)"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Data Cleaning & Preparation Workflow"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Learn systematic approaches to health data cleaning, validation, and preparation using AI-assisted tools and R programming."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "[AI-Assisted Data Cleaning Workflow](ai_with_r.qmd)"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Systematic Review & Meta-Analysis Tutorial"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Step-by-step guidance for conducting systematic reviews and meta-analyses in public health research."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "[SRMA Tutorial](srma_tutorial.qmd)"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Technical Implementation Guides"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Documentation for technical setup, deployment, and systems integration."
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "[Technical Documentation](railway_setup.qmd)"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Health Reference Materials"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "NCD Prevention Guidelines"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Evidence-based approaches to Non-Communicable Disease prevention\n- Risk screening and assessment tools\n- Intervention frameworks\n- Monitoring and evaluation methods"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Maternal, Child & Adolescent Health"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Best practice protocols for MCH programs\n- Quality improvement frameworks\n- Health system strengthening approaches"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Environmental & Occupational Health"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Environmental assessment methodologies\n- Occupational health surveillance\n- Safety protocols and guidelines"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Public Health Data & Surveillance"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Disease surveillance frameworks\n- Health information systems\n- Data quality standards\n- Epidemiological analysis methods"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Learning & Development"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "For Professionals"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Training modules on public health practice\n- Research methodology courses\n- Implementation science guides\n- Capacity building resources"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**For more:** [Education & Capacity Building](education_capacity_service.qmd)"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "For Communities"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Health awareness materials\n- Preventive care guidelines\n- Self-management resources\n- Community health promotion"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Quick Reference Guides"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- **Preventive Care Checklists**: Evidence-based prevention protocols\n- **Program Monitoring Tools**: Quality assurance and evaluation frameworks\n- **Health Education Materials**: Community-friendly learning resources\n- **Implementation Toolkits**: Practical guidance for program delivery"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Partner Resources"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- [WHO Health Topics & Guidelines](https://www.who.int/)\n- [Ministry of Health and Family Welfare, India](https://www.mohfw.gov.in/)\n- [CDC Public Health Resources](https://www.cdc.gov/)\n- [National Institute of Public Health](https://niph.gov.in/)"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Getting Support"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Looking for specific resources or need customized training materials?"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**Contact us:** [[contact.email]] or visit [Contact Page](contact.qmd)"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "*Our resources are designed to be evidence-based, practical, and focused on strengthening public health practice and systems.*"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Articles"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Latest health research summaries\n- Public health news\n- Expert opinions"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Downloadable Resources"
+   "t": "Find what you need"
   },
   {
    "k": "-",
-   "lab": "Text",
-   "say": "[Download our comprehensive health toolkit (PDF)](health_toolkit.pdf)"
+   "lab": "Table",
+   "say": "I want to Go to --- --- Check whether a child is stunted, wasted or overweight [Growth cal"
   },
   {
    "k": "h",
    "lab": "Heading",
    "lv": 2,
-   "t": "Partner Resources"
+   "t": "Official sources"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Programmes and guidelines change. Check these before you quote a figure or act on it."
   },
   {
    "k": "l",
    "lab": "List",
-   "t": "- [Ministry of Health and Family Welfare](https://www.mohfw.gov.in/)\n- [World Health Organization](https://www.who.int/)\n- [Indian Council of Medical Research](https://www.icmr.gov.in/)"
+   "t": "- **[Ministry of Health and Family Welfare](https://www.mohfw.gov.in/):** national programmes, guidelines and circulars for India.\n- **[Indian Council of Medical Research](https://www.icmr.gov.in/):** research and ethics guidelines, and treatment workflows.\n- **[World Health Organization](https://www.who.int/):** global guidelines, fact sheets and health data.\n- **[Centers for Disease Control and Prevention](https://www.cdc.gov/):** disease information and public health guidance from the United States."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "**How to use them:** search the site for the topic, open the document itself, note its year, and check that no later version replaces it. Cite the document and not the page that led you to it."
   },
   {
    "k": "h",
    "lab": "Heading",
    "lv": 2,
-   "t": "Contribute Resources"
+   "t": "Also on Epinava"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Help us expand our resource library! If you have health education materials you'd like to share, please contact us at [[contact.email]]."
+   "t": "[Public health news](public_health_news.qmd), [funding, calls and workshops](opportunities.qmd), and the [health calendar for 2027](public_health_calendar.qmd) are under **News and opportunities** in the menu."
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "*All resources are reviewed for accuracy and relevance. For medical advice, please consult healthcare professionals.*"
+   "t": "Missing something, or have a resource to share? Write to [[contact.email]]."
   }
  ]
 }

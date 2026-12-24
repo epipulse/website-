@@ -1,0 +1,107 @@
+{
+ "f": "viruvi.qmd",
+ "blocks": [
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Viruvi takes a review team from the protocol to the final report. Phones can screen by swiping, and there is no Viruvi server, so your review stays on your devices and in your own Google Drive."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Where it stands"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "You can try Viruvi in the browser today. The demo runs with made-up articles, or your own files, and **saves nothing after you close the page**. The Windows and Android apps are not released yet, so please do not start a real review in the demo."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "[Try the demo](https://epipulse.github.io/viruvi/demo/) [Code on GitHub](https://github.co"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Try it in five minutes"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. Open the demo and tap **Try the sample review**. It has 80 made-up records and a second reviewer who has already voted.\n2. Tap **Screen** beside Title and abstract. Swipe right to include or left to exclude, or use the buttons. On a computer, press I, E or M.\n3. Open the menu and tap **Conflicts**. Any article where you and the sample colleague disagreed is there to settle.\n4. Tap **PRISMA**. The flow diagram has already counted your decisions.\n5. Tap **Analysis** to see a forest plot and a funnel plot made from invented studies."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "What it does"
+  },
+  {
+   "k": "-",
+   "lab": "Table",
+   "say": "Step In Viruvi -- -------- Plan Protocol sections to copy into PROSPERO or OSF, and a sear"
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "How to run a review with it"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "1. **Set up:** tap **New review**. In **Setup**, write the question, the criteria and the reasons for excluding full texts.\n2. **Register:** fill in **Protocol**, copy it into PROSPERO or OSF, and record the number. Do this before screening.\n3. **Search:** list the words for each idea in **Search**, count the results in PubMed, and copy the search for each database.\n4. **Add your team:** in **Authors**, say who is an admin, a reviewer or a conflict resolver.\n5. **Import:** add one file for each database, with the search date and the exact search text.\n6. **Remove duplicates:** merge the certain matches, then compare the rest side by side.\n7. **Assign and screen:** share the articles in **Assign**. Begin with a small pilot, then compare how you each applied the criteria.\n8. **Settle conflicts:** discuss first, then ask someone who did not vote. Check **Agreement** for kappa.\n9. **Screen full texts:** every exclusion needs one reason.\n10. **Extract:** add your outcomes in **Analysis**, then have two people fill in **Extract** separately and settle the differences.\n11. **Analyse:** choose the effect measure and model. Save the R script and run it in R to check the numbers.\n12. **Report:** rate the certainty with GRADE, complete the checklist and save the report."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Each step in the app has a **Guide** entry that says why it matters and which PRISMA item it supports. You can also start at full-text screening, extraction or meta-analysis."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Working as a team"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "These need the Windows or Android app, except the share file."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Google Sheet:** for people in different places. The review lives in the admin's own Drive, and everyone's votes come together there.\n- **Wi-Fi:** for people in one room. Phones connect to the Windows app with a pairing code, and the traffic is encrypted.\n- **Share file:** send a file and combine the one you get back. It works anywhere, but every vote in it can be read."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Know its limits"
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Votes in the Google Sheet are scrambled, not strongly protected.** A determined co-author could read them, or change the Sheet by hand. Agree not to.\n- **Check the statistics before you publish.** They are tested against the R package metafor, and the R script lets you repeat them.\n- **Below 10 studies,** a funnel plot and Egger's test are not reliable. The app warns you.\n- **AI is optional and only suggests.** It uses your own Gemini key, or Ollama on your computer, and never counts as a reviewer. On Gemini's free plan Google may use what you send, so do not send unpublished papers.\n- **Registries need you.** Viruvi cannot submit to PROSPERO or OSF."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "Learn more"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "New to reviews? Read the [tutorial](srma_tutorial.qmd) first. For all the resources in this group, see [Systematic reviews](systematic_reviews.qmd). Viruvi's [privacy page](https://epipulse.github.io/viruvi/privacy.html) says what is stored and where."
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Questions, or want to test it with your team? Write to [[contact.email]]."
+  }
+ ]
+}

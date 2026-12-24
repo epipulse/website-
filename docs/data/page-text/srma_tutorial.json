@@ -2,12 +2,6 @@
  "f": "srma_tutorial.qmd",
  "blocks": [
   {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
-   "t": "Systematic Review and Meta-Analysis (SRMA) Tutorial"
-  },
-  {
    "k": "p",
    "lab": "Text",
    "t": "This tutorial provides a comprehensive, step-by-step guide to conducting systematic reviews and meta-analyses (SRMA) in public health research. It follows the methodology outlined in the [Cochrane Handbook for Systematic Reviews of Interventions](https://training.cochrane.org/handbook)."
@@ -21,35 +15,54 @@
    "k": "h",
    "lab": "Heading",
    "lv": 2,
+   "t": "How to use this tutorial"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Read a step, then write down your own answer to it (your question, your search, your criteria) before you move on."
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "To practise the code, copy the blocks into one R script and run them in order. Each block uses results from the ones before it."
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "Step 3 needs two files from you: search results saved from PubMed (.nbib) and from Cochrane (.ris)."
+  },
+  {
+   "k": "-",
+   "lab": "List line",
+   "say": "4. Steps 4 to 7 make up their numbers , and the later steps use them, so the code runs bef"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "If you would rather not write code, [Viruvi](viruvi.qmd), Epinava's review app, covers the same steps with buttons."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
    "t": "Prerequisites"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Before starting, ensure you have R and RStudio installed. You'll need the following packages:"
+   "t": "Install R and RStudio first. Then install these packages once:"
   },
   {
    "k": "-",
    "lab": "Code",
-   "say": "r install.packages(c(\"revtools\", \"dplyr\", \"stringr\", \"metagear\", \"meta\", \"metafor\", \"PRISM"
+   "say": "r install.packages(c(\"revtools\", \"dplyr\", \"metafor\", \"PRISMA2020\"))"
   },
   {
    "k": "h",
    "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
+   "lv": 2,
    "t": "1. Define Research Question and Protocol"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
   },
   {
    "k": "p",
@@ -79,20 +92,8 @@
   {
    "k": "h",
    "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
+   "lv": 2,
    "t": "2. Develop Search Strategy"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
   },
   {
    "k": "p",
@@ -107,25 +108,18 @@
   {
    "k": "-",
    "lab": "Code",
-   "say": "r library(dplyr) Define search terms search_terms <- list( population = c(\"diabetes mellit"
+   "say": "r library(dplyr) Define search terms search_terms <- list( population = c(\"type 2 diabetes"
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "Add the matching MeSH headings as well, such as \"Diabetes Mellitus, Type 2\"[Mesh] . Each d"
   },
   {
    "k": "h",
    "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
+   "lv": 2,
    "t": "3. Import and Deduplicate References"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
   },
   {
    "k": "p",
@@ -140,30 +134,23 @@
   {
    "k": "-",
    "lab": "Code",
-   "say": "r library(revtools) library(dplyr) Import RIS files from different databases pubmed_refs %"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
-   "t": "4. Screen Titles and Abstracts"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
+   "say": "r library(revtools) library(dplyr) PubMed: Send to > Citation manager saves a .nbib file. "
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Use screening tools to assess eligibility based on titles and abstracts."
+   "t": "Title matching can join two different papers, so look at the matched records before you trust the count."
+  },
+  {
+   "k": "h",
+   "lab": "Heading",
+   "lv": 2,
+   "t": "4. Screen Titles and Abstracts"
+  },
+  {
+   "k": "p",
+   "lab": "Text",
+   "t": "Two people should read each title and abstract independently. When unsure, keep the article for the full-text step."
   },
   {
    "k": "p",
@@ -173,30 +160,18 @@
   {
    "k": "-",
    "lab": "Code",
-   "say": "r library(metagear) Create screening dataset screening_data % filter(include) cat(\"Studies"
+   "say": "r Create screening dataset screening_data % filter(include) cat(\"Studies included after ab"
   },
   {
    "k": "h",
    "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
+   "lv": 2,
    "t": "5. Full-Text Review"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Retrieve and review full texts of potentially eligible studies."
+   "t": "Retrieve and review full texts of potentially eligible studies. Record one reason for each report you exclude."
   },
   {
    "k": "p",
@@ -211,20 +186,8 @@
   {
    "k": "h",
    "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
+   "lv": 2,
    "t": "6. Data Extraction"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
   },
   {
    "k": "p",
@@ -244,25 +207,13 @@
   {
    "k": "h",
    "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
+   "lv": 2,
    "t": "7. Risk of Bias Assessment"
   },
   {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
-  },
-  {
    "k": "p",
    "lab": "Text",
-   "t": "Assess the risk of bias in included studies using tools like Cochrane's RoB 2.0."
+   "t": "Choose the tool that fits the study design: RoB 2 for randomised trials, ROBINS-I for non-randomised studies of interventions, the Newcastle-Ottawa Scale for cohort and case-control studies, and QUADAS-2 for diagnostic accuracy. RoB 2 has five domains, each judged low risk, some concerns or high risk."
   },
   {
    "k": "p",
@@ -272,30 +223,18 @@
   {
    "k": "-",
    "lab": "Code",
-   "say": "r Simulate risk of bias assessment bias_domains <- c(\"randomization\", \"allocation_concealm"
+   "say": "r For demonstration only: made-up judgements for the five RoB 2 domains bias_domains <- c("
   },
   {
    "k": "h",
    "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
+   "lv": 2,
    "t": "8. Meta-Analysis"
   },
   {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
-  },
-  {
    "k": "p",
    "lab": "Text",
-   "t": "Perform statistical synthesis of the results."
+   "t": "Pool results only when the studies are similar enough in their participants, interventions and outcomes. Keep randomised trials and observational studies in separate analyses."
   },
   {
    "k": "p",
@@ -305,25 +244,13 @@
   {
    "k": "-",
    "lab": "Code",
-   "say": "r library(meta) library(metafor) Calculate effect sizes (mean difference) es_data <- escal"
+   "say": "r library(metafor) Calculate effect sizes (mean difference) es_data <- escalc(measure = \"M"
   },
   {
    "k": "h",
    "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
+   "lv": 2,
    "t": "9. Assess Heterogeneity and Subgroup Analyses"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
   },
   {
    "k": "p",
@@ -343,25 +270,13 @@
   {
    "k": "h",
    "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
+   "lv": 2,
    "t": "10. Assess Publication Bias"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Check for publication bias using funnel plots and statistical tests."
+   "t": "Check for small-study effects with a funnel plot and Egger's test. With fewer than 10 studies, neither is reliable. An uneven funnel can have causes other than publication bias."
   },
   {
    "k": "p",
@@ -376,25 +291,13 @@
   {
    "k": "h",
    "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
+   "lv": 2,
    "t": "11. Generate PRISMA Flow Diagram"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
   },
   {
    "k": "p",
    "lab": "Text",
-   "t": "Create a PRISMA flow diagram to document the review process."
+   "t": "Show how many records you found, removed, screened and included. PRISMA 2020 is the current version of the diagram."
   },
   {
    "k": "p",
@@ -404,25 +307,13 @@
   {
    "k": "-",
    "lab": "Code",
-   "say": "r library(PRISMAstatement) Define PRISMA data prisma_data <- data.frame( identification = "
+   "say": "r library(PRISMA2020) Start from the package's blank table of boxes, then fill in your own"
   },
   {
    "k": "h",
    "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
+   "lv": 2,
    "t": "12. Report Results and Conclusions"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
-   "t": "================================"
   },
   {
    "k": "p",
@@ -453,17 +344,22 @@
   {
    "k": "i",
    "lab": "List line",
-   "t": "[PRISMA Statement](http://prisma-statement.org/)"
+   "t": "[PRISMA 2020 statement](https://doi.org/10.1136/bmj.n71)"
   },
   {
    "k": "i",
    "lab": "List line",
-   "t": "[ROBIS Tool for assessing risk of bias in systematic reviews](https://www.bristol.ac.uk/population-health-sciences/centres/cresyda/centres-of-excellence/robis/)"
+   "t": "[ROBIS, for judging the risk of bias in a finished systematic review](https://doi.org/10.1016/j.jclinepi.2015.06.005)"
+  },
+  {
+   "k": "i",
+   "lab": "List line",
+   "t": "[RoB 2, the risk of bias tool for randomised trials](https://doi.org/10.1136/bmj.l4898)"
   },
   {
    "k": "-",
    "lab": "List line",
-   "say": "- R packages: meta , metafor , revtools , metagear , PRISMAstatement"
+   "say": "- R packages: metafor , revtools , PRISMA2020"
   },
   {
    "k": "h",

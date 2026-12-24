@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Clean, label and export health data in R, with or without help from AI, and get answers to your questions. What each resource is for and how to use it.">
 
-<title>Resource Hub – Epinava</title>
+<title>Data analysis with R – Epinava</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -47,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-73428fdabb3bf160fba70ee16941e63a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-98241e41a501980071f642ba4df9723c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -81,8 +82,8 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 </script>
 
 
-<meta property="og:title" content="Resource Hub – Epinava">
-<meta property="og:description" content="Epinava is a not-for-profit public health organisation in India: evidence, equity and action for healthier communities.">
+<meta property="og:title" content="Data analysis with R – Epinava">
+<meta property="og:description" content="Clean, label and export health data in R, with or without help from AI, and get answers to your questions. What each resource is for and how to use it.">
 <meta property="og:site_name" content="Epinava">
 </head>
 
@@ -90,7 +91,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-xl " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -168,41 +169,50 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
     </ul>
   </li>
   <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-learn" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Learn</span>
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-resources" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Resources</span>
     </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-learn">    
-        <li>
-    <a class="dropdown-item" href="./community_medicine/index.html">
- <span class="dropdown-text">Clinico-social case taking</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./public_health_data_analysis.html">
- <span class="dropdown-text">Data analysis resource hub</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./srma_tutorial.html">
- <span class="dropdown-text">Systematic review and meta-analysis</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./ai_with_r.html">
- <span class="dropdown-text">AI workflow for data cleaning</span></a>
-  </li>  
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-resources">    
         <li>
     <a class="dropdown-item" href="./resources.html">
- <span class="dropdown-text">Health reference materials</span></a>
+ <span class="dropdown-text">All resources</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./calculators.html">
+ <span class="dropdown-text">Calculators</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./growth_calculator.html">
- <span class="dropdown-text">Growth calculator (IAP and WHO)</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./ses_calculator.html">
- <span class="dropdown-text">Socioeconomic status calculator</span></a>
+    <a class="dropdown-item" href="./community_medicine/index.html">
+ <span class="dropdown-text">Case taking</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./caregrid.html">
  <span class="dropdown-text">CareGrid app</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-research-hub" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Research hub</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-research-hub">    
+        <li>
+    <a class="dropdown-item" href="./research_hub.html">
+ <span class="dropdown-text">About the hub</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./systematic_reviews.html">
+ <span class="dropdown-text">Systematic reviews</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./viruvi.html">
+ <span class="dropdown-text">Viruvi review app</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./public_health_data_analysis.html">
+ <span class="dropdown-text">Data analysis with R</span></a>
   </li>  
     </ul>
   </li>
@@ -271,22 +281,11 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#purpose" id="toc-purpose" class="nav-link active" data-scroll-target="#purpose">Purpose</a></li>
-  <li><a href="#academic-objective" id="toc-academic-objective" class="nav-link" data-scroll-target="#academic-objective">Academic Objective</a></li>
-  <li><a href="#core-resource-collection" id="toc-core-resource-collection" class="nav-link" data-scroll-target="#core-resource-collection">Core Resource Collection</a></li>
-  <li><a href="#resource-architecture-by-internal-division" id="toc-resource-architecture-by-internal-division" class="nav-link" data-scroll-target="#resource-architecture-by-internal-division">Resource Architecture by Internal Division</a>
-  <ul class="collapse">
-  <li><a href="#research-and-evidence-division" id="toc-research-and-evidence-division" class="nav-link" data-scroll-target="#research-and-evidence-division">1) Research and Evidence Division</a></li>
-  <li><a href="#public-health-implementation-division" id="toc-public-health-implementation-division" class="nav-link" data-scroll-target="#public-health-implementation-division">2) Public Health Implementation Division</a></li>
-  <li><a href="#collaboration-and-partnerships-division" id="toc-collaboration-and-partnerships-division" class="nav-link" data-scroll-target="#collaboration-and-partnerships-division">3) Collaboration and Partnerships Division</a></li>
-  <li><a href="#accounts-and-legal-compliance-division" id="toc-accounts-and-legal-compliance-division" class="nav-link" data-scroll-target="#accounts-and-legal-compliance-division">4) Accounts and Legal Compliance Division</a></li>
-  <li><a href="#software-and-systems-division" id="toc-software-and-systems-division" class="nav-link" data-scroll-target="#software-and-systems-division">5) Software and Systems Division</a></li>
-  <li><a href="#education-and-fellowship-division" id="toc-education-and-fellowship-division" class="nav-link" data-scroll-target="#education-and-fellowship-division">6) Education and Fellowship Division</a></li>
-  <li><a href="#monitoring-evaluation-impact-and-ethics-division" id="toc-monitoring-evaluation-impact-and-ethics-division" class="nav-link" data-scroll-target="#monitoring-evaluation-impact-and-ethics-division">7) Monitoring, Evaluation, Impact, and Ethics Division</a></li>
-  <li><a href="#grants-funding-and-resource-mobilization-division" id="toc-grants-funding-and-resource-mobilization-division" class="nav-link" data-scroll-target="#grants-funding-and-resource-mobilization-division">8) Grants, Funding, and Resource Mobilization Division</a></li>
-  </ul></li>
-  <li><a href="#recommended-path-for-new-users" id="toc-recommended-path-for-new-users" class="nav-link" data-scroll-target="#recommended-path-for-new-users">Recommended Path for New Users</a></li>
-  <li><a href="#archive" id="toc-archive" class="nav-link" data-scroll-target="#archive">Archive</a></li>
+  <li><a href="#cleaning" id="toc-cleaning" class="nav-link active" data-scroll-target="#cleaning">AI-assisted data cleaning workflow</a></li>
+  <li><a href="#meta-analysis-code" id="toc-meta-analysis-code" class="nav-link" data-scroll-target="#meta-analysis-code">Meta-analysis code</a></li>
+  <li><a href="#scores-for-a-whole-survey-file" id="toc-scores-for-a-whole-survey-file" class="nav-link" data-scroll-target="#scores-for-a-whole-survey-file">Scores for a whole survey file</a></li>
+  <li><a href="#community" id="toc-community" class="nav-link" data-scroll-target="#community">Community discussion board</a></li>
+  <li><a href="#need-someone-to-work-with-you" id="toc-need-someone-to-work-with-you" class="nav-link" data-scroll-target="#need-someone-to-work-with-you">Need someone to work with you?</a></li>
   </ul>
 </nav>
     </div>
@@ -295,9 +294,14 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Resource Hub</h1>
+<h1 class="title">Data analysis with R</h1>
 </div>
 
+<div>
+  <div class="description">
+    Clean, label and export health data in R, with or without help from AI, and get answers to your questions. What each resource is for and how to use it.
+  </div>
+</div>
 
 
 <div class="quarto-title-meta">
@@ -312,120 +316,44 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 </header>
 
 
-<section id="purpose" class="level2">
-<h2 class="anchored" data-anchor-id="purpose">Purpose</h2>
-<p>This page is the central academic and technical resource index for Epinava. It is designed to support research quality, reproducibility, ethics, and implementation readiness across all internal divisions.</p>
-</section>
-<section id="academic-objective" class="level2">
-<h2 class="anchored" data-anchor-id="academic-objective">Academic Objective</h2>
-<p>Epinava resources are developed to:</p>
-<ul>
-<li>Strengthen protocol-to-publication research workflows</li>
-<li>Improve evidence quality in public health decision-making</li>
-<li>Build practical skills in epidemiology, analytics, and implementation</li>
-<li>Standardize documentation, data governance, and reproducibility</li>
-<li>Support collaborative work across research, program, and systems teams</li>
-</ul>
-</section>
-<section id="core-resource-collection" class="level2">
-<h2 class="anchored" data-anchor-id="core-resource-collection">Core Resource Collection</h2>
-<ul>
-<li><p><a href="./ai_with_r.html">AI-assisted Data Cleaning Workflow</a><br>
-Practical R workflow for de-identified AI-assisted data cleaning, typing, labeling, and export.</p></li>
-<li><p><a href="./community.html">Community</a><br>
-Discussion space for technical questions, peer support, and method exchange.</p></li>
-<li><p><a href="./transparency.html">Transparency</a><br>
-Legal structure, governance framework, and pre-launch operational status.</p></li>
-</ul>
-</section>
-<section id="resource-architecture-by-internal-division" class="level2">
-<h2 class="anchored" data-anchor-id="resource-architecture-by-internal-division">Resource Architecture by Internal Division</h2>
-<section id="research-and-evidence-division" class="level3">
-<h3 class="anchored" data-anchor-id="research-and-evidence-division">1) Research and Evidence Division</h3>
-<ul>
-<li>Protocol templates</li>
-<li>Study design and methods notes</li>
-<li>Evidence synthesis and review workflows</li>
-<li>Manuscript and reporting guides</li>
-</ul>
-</section>
-<section id="public-health-implementation-division" class="level3">
-<h3 class="anchored" data-anchor-id="public-health-implementation-division">2) Public Health Implementation Division</h3>
-<ul>
-<li>Program design templates</li>
-<li>Field implementation SOPs</li>
-<li>Community intervention documentation tools</li>
-<li>Operational learning notes</li>
-</ul>
-</section>
-<section id="collaboration-and-partnerships-division" class="level3">
-<h3 class="anchored" data-anchor-id="collaboration-and-partnerships-division">3) Collaboration and Partnerships Division</h3>
-<ul>
-<li>Collaboration framework notes</li>
-<li>Partner onboarding documents</li>
-<li>CSR-alignment concept notes</li>
-<li>Joint implementation documentation standards</li>
-</ul>
-</section>
-<section id="accounts-and-legal-compliance-division" class="level3">
-<h3 class="anchored" data-anchor-id="accounts-and-legal-compliance-division">4) Accounts and Legal Compliance Division</h3>
-<ul>
-<li>Compliance checklist templates</li>
-<li>Statutory reporting tracker formats</li>
-<li>Donation policy and governance documentation</li>
-<li>Basic audit-preparedness templates</li>
-</ul>
-</section>
-<section id="software-and-systems-division" class="level3">
-<h3 class="anchored" data-anchor-id="software-and-systems-division">5) Software and Systems Division</h3>
-<ul>
-<li>Data pipeline setup guides</li>
-<li>Reproducible coding conventions</li>
-<li>Version control and release notes templates</li>
-<li>Data interoperability and export standards</li>
-</ul>
-</section>
-<section id="education-and-fellowship-division" class="level3">
-<h3 class="anchored" data-anchor-id="education-and-fellowship-division">6) Education and Fellowship Division</h3>
-<ul>
-<li>Learning modules for students and professionals</li>
-<li>Workshop and mentorship materials</li>
-<li>Fellowship and internship learning pathways</li>
-<li>Competency tracking templates</li>
-</ul>
-</section>
-<section id="monitoring-evaluation-impact-and-ethics-division" class="level3">
-<h3 class="anchored" data-anchor-id="monitoring-evaluation-impact-and-ethics-division">7) Monitoring, Evaluation, Impact, and Ethics Division</h3>
-<ul>
-<li>Indicator frameworks</li>
-<li>M&amp;E toolkits</li>
-<li>Ethics and data responsibility checklists</li>
-<li>Impact reporting templates (to be activated post-launch)</li>
-</ul>
-</section>
-<section id="grants-funding-and-resource-mobilization-division" class="level3">
-<h3 class="anchored" data-anchor-id="grants-funding-and-resource-mobilization-division">8) Grants, Funding, and Resource Mobilization Division</h3>
-<ul>
-<li>Concept note templates</li>
-<li>Grant narrative and budget drafting guides</li>
-<li>Funding opportunity tracker formats</li>
-<li>Donor communication structure templates</li>
-</ul>
-</section>
-</section>
-<section id="recommended-path-for-new-users" class="level2">
-<h2 class="anchored" data-anchor-id="recommended-path-for-new-users">Recommended Path for New Users</h2>
+<p>Resources for turning a raw survey file into a clean dataset that others can check. All of them use R, which is free.</p>
+<section id="cleaning" class="level2">
+<h2 class="anchored" data-anchor-id="cleaning">AI-assisted data cleaning workflow</h2>
+<p>A guide with R code for the work between data entry and analysis: names, types, labels, missing values and export to R, SPSS, Stata or CSV. An AI model drafts the cleaning code, and you read it before you run it. You can also use the sample code with no AI at all.</p>
+<p><strong>You need:</strong> R, RStudio and your data as a CSV file. For AI that runs on your own computer, you also need Ollama.</p>
 <ol type="1">
-<li>Start with the <a href="./ai_with_r.html">AI-assisted Data Cleaning Workflow</a></li>
-<li>Review legal and operational status on <a href="./transparency.html">Transparency</a></li>
-<li>Use division-specific templates relevant to your workstream</li>
-<li>Discuss practical challenges in <a href="./community.html">Community</a></li>
-<li>Archive outputs with clear versioning and data dictionaries</li>
+<li><strong>Remove what identifies people first:</strong> names, phone numbers, addresses, ID numbers and free-text columns. The summary made for the AI lists every different value in each text column, so nothing private should be left in them.</li>
+<li>Install R, RStudio and the packages listed under <strong>Setting Up</strong>.</li>
+<li><strong>Without AI:</strong> go to <strong>Sample Code Output</strong> and change the column names to yours.</li>
+<li><strong>With AI:</strong> prefer the <strong>local model</strong> for health data, because nothing leaves your computer. The OpenAI option sends the summary to OpenAI.</li>
+<li>Read every line the AI writes. It should not delete rows, fill in missing values or change your outcome.</li>
+<li>Run the code on a copy of the data, and compare the number of rows before and after.</li>
+<li>Export the clean file with its data dictionary, and say in your methods that AI helped to write the code.</li>
 </ol>
+<p><a href="./ai_with_r.html" class="btn btn-primary">Open the data cleaning workflow</a></p>
 </section>
-<section id="archive" class="level2">
-<h2 class="anchored" data-anchor-id="archive">Archive</h2>
-<p>The earlier long-form draft remains available: <a href="./public_health_data_analaysis.html">Legacy technical page</a></p>
+<section id="meta-analysis-code" class="level2">
+<h2 class="anchored" data-anchor-id="meta-analysis-code">Meta-analysis code</h2>
+<p>The <a href="./srma_tutorial.html">review tutorial</a> has R code for effect sizes, a forest plot, heterogeneity, subgroups and a funnel plot. Run it with the example numbers first, then with yours. It is part of <a href="./systematic_reviews.html">Systematic reviews</a>.</p>
+</section>
+<section id="scores-for-a-whole-survey-file" class="level2">
+<h2 class="anchored" data-anchor-id="scores-for-a-whole-survey-file">Scores for a whole survey file</h2>
+<p>You do not need R for child growth or socioeconomic class. The <a href="./calculators.html">calculators</a> read a CSV file and give it back with the scores added, ready to open in R.</p>
+</section>
+<section id="community" class="level2">
+<h2 class="anchored" data-anchor-id="community">Community discussion board</h2>
+<p>A place to ask about methods, code and study design, and to help others.</p>
+<ol type="1">
+<li>Open the board and look for an earlier answer.</li>
+<li>Sign in with a GitHub account to write.</li>
+<li>Say what you are trying to do, paste the shortest code that shows the problem, and add the exact error message.</li>
+<li>Never post real patient or survey data. Make up a few rows instead.</li>
+</ol>
+<p><a href="./community.html" class="btn btn-primary">Open the community page</a></p>
+</section>
+<section id="need-someone-to-work-with-you" class="level2">
+<h2 class="anchored" data-anchor-id="need-someone-to-work-with-you">Need someone to work with you?</h2>
+<p>See the <a href="./health_data_analysis_service.html">health data analysis and research service</a>.</p>
 
 
 </section>
