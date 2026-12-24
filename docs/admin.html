@@ -302,7 +302,8 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <script src="laptop-ai.js?v=241224"></script>
 <script src="news-tips.js?v=241224"></script>
 <script src="review-awards.js?v=241224"></script>
-<script src="lookups.js?v=241224"></script>
+<script src="lookups.js?v=241224b"></script>
+<script src="health-tools/ses-calc.js"></script>
 <script src="review-stats.js?v=241224"></script>
 <script src="visits.js?v=241224"></script>
 <div id="adm" class="adm">
@@ -1544,7 +1545,7 @@ const lookDone = async (x, r) => { const now = looks().find(y => y.id === x.id) 
 const whoName = x => { const p = people.find(y => y.uid === x.who && y.role === 'volunteer'); return p ? p.publicName || p.name : 'You'; };
 const safeUrl = u => /^https?:\/\/[^\s/]+\.[^\s]+$/.test(u || '');
 // "Look up with AI": the request waits in Firebase; the robot (look-now.yml) reads the page and makes review cards
-const canAsk = x => /^https:\/\//.test(x.url || '');
+const canAsk = x => x.kind !== 'data' && /^https:\/\//.test(x.url || '');
 const askedToday = x => ((lookRes[x.id] || {}).at || '').slice(0, 10) === new Date().toISOString().slice(0, 10) && lookRes[x.id].s === 'ok';      // at most once a day
 const asking = x => x.ask && ((lookRes[x.id] || {}).ask !== x.ask || lookRes[x.id].s === 'later' && (lookRes[x.id].tries < 3 || !!(extra.ai || {})[lookRes[x.id].mark]));
 function aiNote(x) {
@@ -1563,15 +1564,35 @@ function lastLook(x) {
   if (l) rows.push([l.at, `${esc(who)}, ${esc(day(l.at))} (${l.r === 'added' ? 'added something' : 'nothing new'})`]);
   if (r && r.at) rows.push([r.at, `the AI, ${esc(day(r.at))} (${r.s === 'ok' ? r.n ? 'found ' + r.n : 'nothing open' : r.s === 'closed' ? "couldn't read it" : 'to be tried again'})`]);
   rows.sort((a, b) => Date.parse(b[0]) - Date.parse(a[0]));
-  return `<b>Expected:</b> ${esc(Lookups.expected(x) || (/year/.test(x.every) ? 'month not known yet' : 'any time'))} · <b>Last look:</b> ${rows.map(y => y[1]).join('; before that ') || 'nobody yet'}`;
+  return `<b>Expected:</b> ${esc(x.kind === 'data' ? 'at the end of each month' : Lookups.expected(x) || (/year/.test(x.every) ? 'month not known yet' : 'any time'))} · <b>Last look:</b> ${rows.map(y => y[1]).join('; before that ') || 'nobody yet'}`;
 }
 const askAI = x => saveLook(x.id, {ask: new Date().toISOString()});
 const known = x => x.known ? datesText(x.known).replace(/^ · /, '') : '';
+// CPI-IW for the socioeconomic status calculator: the reviewer types the month's number, the calculator reads it from here
+const cpiKnown = x => { SesCalc.addCpi(Object.entries(x.cpi || {}).sort().map(([m, v]) => `${m},${v}`).join('\n')); return SesCalc.cpiList; };
+const nextMonth = id => new Date(Date.UTC(+id.slice(0, 4), +id.slice(5), 1)).toISOString().slice(0, 7);
+function cpiForm(x) {
+  const l = cpiKnown(x), n = nextMonth(l[0].id);
+  return `<small>Newest in the calculator: <b>${esc(l[0].label)}, ${l[0].value.toFixed(1)}</b></small><div class="row"><a class="adm-btn ghost" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">Open the page ↗</a>
+    <label class="adm-small">Month <select data-cm><option value="${n}">${esc(SesCalc.monthName(n))} (new)</option>${l.slice(0, 3).map(c => `<option value="${c.id}">${esc(c.label)}: correct ${c.value.toFixed(1)}</option>`).join('')}</select></label>
+    <label class="adm-small">CPI-IW <input type="text" inputmode="decimal" data-cv size="6" placeholder="e.g. 157.2"></label>
+    <button type="button" class="adm-btn" data-l="cpi">Save</button><button type="button" class="adm-btn ghost" data-l="none">Not out yet</button></div><small class="cpi-say" aria-live="polite"></small>`;
+}
+async function saveCpi(x, box) {
+  const say = t => { box.querySelector('.cpi-say').textContent = t; }, m = box.querySelector('[data-cm]').value, raw = box.querySelector('[data-cv]').value.trim(), v = Number(raw);
+  if (!/^\d{2,3}(\.\d+)?$/.test(raw)) return say('Type the number, for example 157.2');
+  const before = SesCalc.cpiList.map(c => Object.assign({}, c));
+  if (SesCalc.addCpi(`${m},${v}`).length) return say(`${v} is more than 10% away from the month before. Check that it is the All-India general index with base 2016 = 100.`);
+  const latest = SesCalc.cpiList[0].id, f = Lookups.finish(x, 'added', me.uid, undefined, credit());
+  f.cpi = Object.assign({}, x.cpi, {[m]: v}); f.next = Lookups.afterMonth(nextMonth(latest));
+  if (await saveLook(x.id, f)) { drawLooks(); msg(`${esc(SesCalc.monthName(m))}: ${v} saved ✓ The calculator uses it from now. Next look: ${esc(day(f.next))}.`); }
+  else { SesCalc.cpiList.splice(0, SesCalc.cpiList.length, ...before); drawLooks(); }      // not saved: show the old numbers again
+}
 function lookHtml(x, now, why) {
   const late = now && x.next && x.next < new Date(Date.parse(today()) - 7 * 864e5).toISOString().slice(0, 10);
   return `<div class="lk" data-look="${esc(x.id)}"><b>${esc(x.name)}</b>${why ? `<small class="why">Why today: ${esc(why)}</small>` : ''}<small>${esc([x.org !== x.name ? x.org : '', Lookups.EVERY[x.every]].filter(Boolean).join(' · '))}${late ? ` · <span class="late">waiting since ${esc(day(x.next))}</span>` : ''}</small>
     <small>${lastLook(x)}</small>${x.usual ? `<small>${esc(x.usual)}</small>` : ''}${known(x) ? `<small><b>Dates seen on the page:</b> ${esc(known(x))}</small>` : ''}
-    ${now ? `<div class="row">${safeUrl(x.url) ? `<a class="adm-btn ghost" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">Open the page ↗</a>` : '<input type="url" data-lurl placeholder="Paste the official page, https://…" aria-label="Official page">'}
+    ${now && x.kind === 'data' ? cpiForm(x) : now ? `<div class="row">${safeUrl(x.url) ? `<a class="adm-btn ghost" href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">Open the page ↗</a>` : '<input type="url" data-lurl placeholder="Paste the official page, https://…" aria-label="Official page">'}
       <button type="button" class="adm-btn" data-l="add">Add what I found</button><button type="button" class="adm-btn ghost" data-l="none">Nothing new</button>${canAsk(x) ? `<button type="button" class="adm-btn ghost" data-l="ask" ${asking(x) || askedToday(x) ? 'disabled' : ''}>Look up with AI</button>` : ''}</div>${aiNote(x)}` : ''}</div>`;
 }
 function drawLooks() {
@@ -1588,7 +1609,7 @@ function drawLooks() {
   if (!$('l-every').options.length) { $('l-every').innerHTML = everyOpts('quarter'); $('l-month').innerHTML = Lookups.NAMES.map((n, i) => `<option value="${i + 1}">${n}</option>`).join(''); }
   const keep = $('l-who').value; $('l-who').innerHTML = whoOpts(keep); $('l-who').value = keep || '';
   const q = $('l-search').value.trim().toLowerCase(), list = looks().filter(x => !q || [x.name, x.org, x.kind, whoName(x), {calls: 'funding', events: 'conference workshop', jobs: 'job postdoc'}[x.kind]].join(' ').toLowerCase().includes(q));
-  $('l-all').innerHTML = [['calls', 'Funding'], ['events', 'Conferences and workshops'], ['jobs', 'Jobs and postdocs']].map(([k, n]) => { const l = list.filter(x => x.kind === k).sort((a, b) => Lookups.ahead(a, today()) - Lookups.ahead(b, today()) || a.name.localeCompare(b.name)); return l.length ? `<details ${q ? 'open' : ''}><summary><b>${n}</b> (${l.length})</summary>${l.map(x => `<div class="lk" data-look="${esc(x.id)}"><b>${esc(x.name)}</b><small>${esc(x.org !== x.name ? x.org || '' : '')}</small><small>${lastLook(x)}</small><div class="row">
+  $('l-all').innerHTML = [['calls', 'Funding'], ['events', 'Conferences and workshops'], ['jobs', 'Jobs and postdocs'], ['data', 'Numbers for the website']].map(([k, n]) => { const l = list.filter(x => x.kind === k).sort((a, b) => Lookups.ahead(a, today()) - Lookups.ahead(b, today()) || a.name.localeCompare(b.name)); return l.length ? `<details ${q ? 'open' : ''}><summary><b>${n}</b> (${l.length})</summary>${l.map(x => `<div class="lk" data-look="${esc(x.id)}"><b>${esc(x.name)}</b><small>${esc(x.org !== x.name ? x.org || '' : '')}</small><small>${lastLook(x)}</small><div class="row">
       <label class="adm-small">Who <select data-lf="who">${whoOpts(x.who)}</select></label><label class="adm-small">How often <select data-lf="every">${everyOpts(x.every)}</select></label><label class="adm-small">Next look <input type="date" data-lf="next" value="${esc(nextOf(x))}"></label>${canAsk(x) ? `<button type="button" class="adm-btn ghost" data-l="ask" ${asking(x) || askedToday(x) ? 'disabled' : ''}>${asking(x) ? 'Asked the AI' : 'Look up with AI'}</button>` : ''}
       <button type="button" class="adm-btn ghost" data-l="remove">Remove</button></div></div>`).join('')}</details>` : ''; }).join('') || '<p class="adm-small">No look-up matches.</p>';
 }
@@ -1606,6 +1627,7 @@ $('looks').addEventListener('click', async e => {
   if (b.dataset.l === 'remove') { if (confirm(`Remove "${x.name}" from the look-ups?`)) { await saveLook(x.id, {gone: true}); drawLooks(); } return; }
   const box = b.closest('.lk').querySelector('[data-lurl]');
   if (box && box.value.trim()) { if (!safeUrl(box.value.trim())) return box.focus(); x.url = box.value.trim(); if (!await saveLook(x.id, {url: x.url})) return; }
+  if (b.dataset.l === 'cpi') { b.disabled = true; await saveCpi(x, b.closest('.lk')); b.disabled = false; return; }
   if (b.dataset.l === 'ask') { b.disabled = true; await askAI(x); return drawLooks(); }
   if (b.dataset.l === 'none') return lookDone(x, 'none');
   startAdd(x);

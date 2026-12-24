@@ -54,7 +54,7 @@ ul.ht-warn { padding-left: 1.2rem; }
 .ht :is(th, td) { text-align: left; padding: .5rem .7rem .5rem 0; border-bottom: 1px solid var(--line); vertical-align: top; font-variant-numeric: tabular-nums; }
 .ht thead th { color: var(--soft); font-weight: 600; border-bottom: 1px solid #9db0aa; }
 .ht tbody th { font-weight: 600; }
-.ht details td { white-space: nowrap; }
+.ht .ht-first td { white-space: nowrap; }
 .ht .ht-num :is(th, td):not(:first-child) { text-align: right; white-space: nowrap; }
 .ht-bar { display: grid; grid-template-columns: minmax(8rem, 17rem) 1fr 7rem; gap: .2rem .8rem; align-items: center; padding: .3rem 0; font-size: .93rem; }
 .ht-bar b { font-weight: 600; font-variant-numeric: tabular-nums; }
