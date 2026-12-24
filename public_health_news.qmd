@@ -64,6 +64,7 @@ main.content > p{max-width:860px}
 <script src="opp-fields.js"></script>
 <script src="site-decisions.js"></script>
 <script src="report.js"></script>
+<script src="card-feed.js"></script>
 <script>
 (function () {
   const listEl = document.getElementById('news-list');
@@ -71,7 +72,7 @@ main.content > p{max-width:860px}
   const filtersEl = document.getElementById('news-filters');
   const searchEl = document.getElementById('news-search');
   const domEl = document.getElementById('news-domains');
-  let items = [], updated = '', active = 'All', chosen = new Set();
+  let shown = [], items = [], updated = '', active = 'All', chosen = new Set();
   const POLICY = 'Policy updates', MINE = 'epinava-news-domains', LAST = 'epinava-news-last';
   const store = (k, v) => { try { return v === undefined ? localStorage.getItem(k) : localStorage.setItem(k, v); } catch (_) { return null; } };     // stays on the reader's device
   const before = store(LAST) || '';
@@ -90,7 +91,7 @@ main.content > p{max-width:860px}
     meta.append(tag, ...it.domains.filter(d => d !== OppFields.GENERAL).concat((it.tags || []).filter(t => !it.domains.includes(t))).map(t => { const s = document.createElement('span'); s.className = 'news-tag'; s.textContent = t; return s; }), info);
     if (it.pinned) { const pin = document.createElement('span'); pin.className = 'news-tag'; pin.textContent = 'Pinned'; meta.prepend(pin); }
     const a = document.createElement('a');
-    a.href = it.link; a.target = '_blank'; a.rel = 'noopener noreferrer';
+    a.className = 'news-title'; a.href = it.link; a.target = '_blank'; a.rel = 'noopener noreferrer';
     a.textContent = it.title;
     div.append(meta, a);
     if (it.summary) {
@@ -109,7 +110,7 @@ main.content > p{max-width:860px}
 
   function render() {
     const q = searchEl.value.trim().toLowerCase();
-    const shown = items.filter(it => inKind(it) && (!chosen.size || it.domains.some(d => chosen.has(d))) &&
+    shown = items.filter(it => inKind(it) && (!chosen.size || it.domains.some(d => chosen.has(d))) &&
       (!q || (it.title + ' ' + (it.summary || '') + ' ' + it.source + ' ' + (it.tags || []).join(' ')).toLowerCase().includes(q)));
     listEl.replaceChildren(...shown.map(card));
     if (!shown.length) listEl.textContent = 'No headlines match this filter. Choose fewer domains, or All.';
@@ -177,6 +178,12 @@ main.content > p{max-width:860px}
     })
     .catch(() => { statusEl.textContent = 'News feed could not be loaded right now. Please try again later.'; });
   searchEl.addEventListener('input', render);
+  // tap a card: full screen, then swipe through the rest of this list
+  CardFeed.wire({list: listEl, title: '.news-title', items: () => shown, audio: document.getElementById('brief-audio'),
+    what: () => (active === POLICY ? 'policy updates' : 'news') + (chosen.size ? ' on ' + [...chosen].join(', ') : ''), more: {text: 'See funding, calls and workshops', href: 'opportunities.html'},
+    view: it => ({area: it.domains[0], tags: [it.pinned ? 'Pinned' : '', it.category, ...it.domains.filter(d => d !== OppFields.GENERAL)], title: it.title,
+      org: it.source + ' · ' + new Date(it.date).toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Kolkata'}), text: it.summary, ai: it.ai_summary, by: it.added_by,
+      url: it.link, action: 'Read the full report', share: {title: it.title, text: it.title + ' (' + it.source + ')', url: it.link}})});
 })();
 </script>
 ```

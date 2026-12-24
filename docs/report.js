@@ -65,12 +65,12 @@
       <div class="rp-msg" id="rp-m" role="status"></div>
       <div class="rp-row"><button type="button" id="rp-c">Cancel</button><button class="go" type="submit">Send report</button></div>
     </form>`;
-    document.body.appendChild(back);
+    (document.querySelector('dialog[open]') || document.body).appendChild(back);     // above the full-screen cards
     const $ = id => back.querySelector('#' + id);
     const close = () => back.remove();
     $('rp-c').onclick = close;
     back.addEventListener('click', e => { if (e.target === back) close(); });
-    back.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+    back.addEventListener('keydown', e => { if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); close(); } });
     $('rp-d').focus();
     back.querySelector('form').addEventListener('submit', async e => {
       e.preventDefault();

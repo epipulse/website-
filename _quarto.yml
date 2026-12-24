@@ -27,6 +27,7 @@ project:
     - visits.js
     - site-decisions.js
     - report.js
+    - card-feed.js
     - firebase-config.json
     - CNAME
     - data/calendar-2027.json
