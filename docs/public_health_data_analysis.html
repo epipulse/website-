@@ -75,6 +75,10 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
+<!-- The colour of the health day (day-colour.js). Loaded before the page is drawn, so it never flashes green first. -->
+<script>
+document.write('<script src="' + ((document.querySelector('meta[name="quarto:offset"]') || {}).content || './') + 'day-colour.js?v=241224"><\/script>');
+</script>
 
 
 <meta property="og:title" content="Resource Hub – Epinava">

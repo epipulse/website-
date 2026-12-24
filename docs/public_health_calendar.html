@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Global and Indian public health days and campaigns for 2027, with one-click links to add any day, or the whole calendar, to Google Calendar, Outlook or Apple Calendar.">
+<meta name="description" content="Global and Indian public health days and campaigns for 2027, with one-click links to add any day, or the whole calendar, to Google Calendar, Outlook or Apple Calendar. Indian festivals and national holidays can be shown or hidden.">
 
 <title>Health Calendar 2027 – Epinava</title>
 <style>
@@ -76,10 +76,14 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
+<!-- The colour of the health day (day-colour.js). Loaded before the page is drawn, so it never flashes green first. -->
+<script>
+document.write('<script src="' + ((document.querySelector('meta[name="quarto:offset"]') || {}).content || './') + 'day-colour.js?v=241224"><\/script>');
+</script>
 
 
 <meta property="og:title" content="Health Calendar 2027 – Epinava">
-<meta property="og:description" content="Global and Indian public health days and campaigns for 2027, with one-click links to add any day, or the whole calendar, to Google Calendar, Outlook or Apple Calendar.">
+<meta property="og:description" content="Global and Indian public health days and campaigns for 2027, with one-click links to add any day, or the whole calendar, to Google Calendar, Outlook or Apple Calendar. Indian festivals and national holidays can be shown or hidden.">
 <meta property="og:site_name" content="Epinava">
 </head>
 
@@ -266,7 +270,7 @@ ul.task-list li input[type="checkbox"] {
       <h1 class="title">Health Calendar 2027</h1>
                   <div>
         <div class="description">
-          Global and Indian public health days and campaigns for 2027, with one-click links to add any day, or the whole calendar, to Google Calendar, Outlook or Apple Calendar.
+          Global and Indian public health days and campaigns for 2027, with one-click links to add any day, or the whole calendar, to Google Calendar, Outlook or Apple Calendar. Indian festivals and national holidays can be shown or hidden.
         </div>
       </div>
                 </div>
@@ -303,6 +307,9 @@ ul.task-list li input[type="checkbox"] {
 .hc-btn:hover { filter: brightness(.95); }
 .hc-tools { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 0 0 1.2rem; }
 .hc-tools select, .hc-tools input { border: 1px solid #cfdcd7; border-radius: .55rem; padding: .45rem .7rem; font-size: .9rem; }
+.hc-tools label { display: flex; align-items: center; gap: .4rem; font-size: .9rem; font-weight: 600; min-height: 40px; }
+.hc-tools label input { width: 1.15rem; height: 1.15rem; accent-color: #0e6b61; }
+.hc-tools [hidden] { display: none !important; }
 .hc-tabs button { border: 1px solid #cfdcd7; background: #fff; border-radius: .55rem; padding: .45rem .9rem; font-weight: 600; cursor: pointer; }
 .hc-tabs button.on { background: #0b2f2a; color: #fff; border-color: #0b2f2a; }
 .hc-months { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.2rem; }
@@ -328,6 +335,18 @@ ul.task-list li input[type="checkbox"] {
 .hc-meta { font-size: .8rem; color: #5f6f69; }
 .hc-tag { display: inline-block; font-size: .7rem; font-weight: 700; border-radius: 999px; padding: .05rem .5rem; margin-right: .3rem; }
 .hc-tag.g { background: #e4eef7; color: #1d4f7a; } .hc-tag.i { background: #fde7d9; color: #9a3412; }
+/* Festivals: violet with a star and a dashed edge, never filled like a health day */
+.hc-tag.f { background: #f0e8fb; color: #5b21a6; white-space: nowrap; }
+.hc-note summary { cursor: pointer; font-weight: 600; }
+.hc-ev.fest { border-style: dashed; border-color: #b79ae0; }
+.hc-ev.fest .hc-date { background: #f6f1fd; }
+.hc-ev.fest .hc-date .m { color: #5b21a6; } .hc-ev.fest .hc-date .n { color: #3b1470; }
+.hc-ev.fest .hc-add { border-color: #5b21a6; color: #5b21a6; }
+.hc-grid .d.fs { box-shadow: inset 0 0 0 1.5px #8b5cf6; font-weight: 700; color: #3b1470; cursor: pointer; text-decoration: none; }
+.hc-grid .d.ev.fs { color: #fff; box-shadow: inset 0 0 0 2px #fff, 0 0 0 1.5px #8b5cf6; }
+.hc-mlist li.fest b { color: #5b21a6; }
+.hc-dot { display: inline-block; width: .8rem; height: .8rem; border-radius: 50%; border: 1px solid rgba(0,0,0,.25); vertical-align: -.1rem; margin-right: .3rem; }
+.hc-more { display: block; margin-top: .2rem; }
 .hc-add { white-space: nowrap; }
 .hc-note { font-size: .85rem; color: #5f6f69; margin-top: 1.4rem; }
 @media (max-width: 700px) { .hc-ev { grid-template-columns: 72px 1fr; } .hc-add { grid-column: 1 / -1; } }
@@ -346,30 +365,64 @@ ul.task-list li input[type="checkbox"] {
     </div>
   </div>
 
+  <div class="hc-sub">
+    <div>
+      <h3 class="anchored">Add Indian festivals too, if you like</h3>
+      <p>Festivals and national holidays are a calendar of their own, so the health calendar above stays as it is.</p>
+    </div>
+    <div class="hc-btns">
+      <a class="hc-btn" id="hc-google-fest" target="_blank" rel="noopener">＋ Add festivals to Google Calendar</a>
+      <a class="hc-btn" href="data/epinava-festivals-2027.ics" download="">⬇ Download festivals .ics</a>
+      <button class="hc-btn" id="hc-copy-fest" type="button">Copy festivals link</button>
+    </div>
+  </div>
+
   <div class="hc-tools">
     <div class="hc-tabs"><button class="on" data-v="list">List</button> <button data-v="months">Month view</button></div>
-    <select id="hc-scope"><option value="">Global and India</option><option>Global</option><option>India</option></select>
-    <select id="hc-theme"><option value="">All themes</option></select>
-    <input id="hc-q" type="search" placeholder="Search, e.g. diabetes">
+    <label><input type="checkbox" id="hc-health" checked=""> Health days</label>
+    <label><input type="checkbox" id="hc-fest" checked=""> ✦ Festivals and holidays</label>
+    <select id="hc-scope" aria-label="Global or India"><option value="">Global and India</option><option>Global</option><option>India</option></select>
+    <select id="hc-theme" aria-label="Health theme"><option value="">All health themes</option></select>
+    <select id="hc-group" aria-label="Kind of festival"><option value="">All festivals and holidays</option></select>
+    <input id="hc-q" type="search" placeholder="Search, e.g. diabetes or Diwali" aria-label="Search the calendar">
     <span class="hc-meta" id="hc-count"></span>
   </div>
 
   <div id="hc-view"><p>Loading the calendar…</p></div>
 
-  <p class="hc-note">Days fixed by a rule (for example World Kidney Day, the second Thursday of March) are calculated for 2027. Themes are announced by the organisers each year; check their announcement before planning an event. Spotted a missing day? Tell us via the <a href="contact.html">contact page</a>.</p>
+  <p class="hc-note">Days fixed by a rule (for example World Kidney Day, the second Thursday of March) are calculated for 2027. Themes are announced by the organisers each year; check their announcement before planning an event. The coloured dot beside a health day is the colour this website takes on that day. Many are the campaign's own colour; where a day has no colour of its own, we chose one. Spotted a missing day? Tell us via the <a href="contact.html">contact page</a>.</p>
+  <p class="hc-note">Festival dates come from government holiday lists for 2027. Dates that depend on the moon may move by a day, and customs differ from place to place, so check locally.</p>
+  <details class="hc-note" id="hc-lists" hidden=""><summary>Government lists used for the festival dates</summary><ul id="hc-sources"></ul></details>
 </div>
 
 <script>
 (async () => {
   const data = await fetch('data/calendar-2027.json', {cache: 'no-cache'}).then(r => r.json());
-  const evs = data.events;
+  const health = data.events;
+  // Festivals are a separate file: without it, the health calendar works as before
+  const fest = await fetch('data/festivals-2027.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : null).catch(() => null) || {events: [], sources: []};
+  fest.events.forEach(e => { e.fest = true; });
+  const evs = [...health, ...fest.events].sort((a, b) => a.start < b.start ? -1 : a.start > b.start ? 1 : !!a.fest - !!b.fest);
+  const $ = id => document.getElementById(id);
   const icsUrl = new URL('data/epinava-health-calendar-2027.ics', location.href).href;
   // Google Calendar: subscribe to the public .ics (works once the site is online, not from a local file)
-  document.getElementById('hc-google-all').href = 'https://calendar.google.com/calendar/render?cid=' + encodeURIComponent(icsUrl.replace(/^https?:/, 'webcal:'));
-  document.getElementById('hc-copy').onclick = async e => { await navigator.clipboard.writeText(icsUrl); e.target.textContent = 'Link copied ✓'; setTimeout(() => e.target.textContent = 'Copy subscription link', 2000); };
+  const subscribe = (link, copy, url) => {
+    $(link).href = 'https://calendar.google.com/calendar/render?cid=' + encodeURIComponent(url.replace(/^https?:/, 'webcal:'));
+    $(copy).onclick = async e => { const was = e.target.textContent; await navigator.clipboard.writeText(url); e.target.textContent = 'Link copied ✓'; setTimeout(() => e.target.textContent = was, 2000); };
+  };
+  subscribe('hc-google-all', 'hc-copy', icsUrl);
+  subscribe('hc-google-fest', 'hc-copy-fest', new URL('data/epinava-festivals-2027.ics', location.href).href);
 
-  const themes = [...new Set(evs.map(e => e.theme))].sort();
+  const themes = [...new Set(health.map(e => e.theme))].sort();
   document.getElementById('hc-theme').append(...themes.map(t => Object.assign(document.createElement('option'), {value: t, textContent: t})));
+  const groups = [...new Set(fest.events.map(e => e.group))].sort();
+  $('hc-group').append(...groups.map(t => Object.assign(document.createElement('option'), {value: t, textContent: t})));
+  $('hc-sources').append(...fest.sources.map(t => Object.assign(document.createElement('li'), {textContent: t})));
+  $('hc-lists').hidden = !fest.sources.length;
+  // What a reader hides stays hidden on this device
+  const KEEP = 'epinava-calendar-show';
+  try { const k = JSON.parse(localStorage.getItem(KEEP)); if (k) { $('hc-health').checked = k.health !== false; $('hc-fest').checked = k.fest !== false; } } catch (e) {}
+  if (location.hash) { const e = evs.find(x => x.id === location.hash.slice(1)); if (e) $(e.fest ? 'hc-fest' : 'hc-health').checked = true; }
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
   const ymd = d => d.replaceAll('-', '');
   const localIso = x => `${x.getFullYear()}-${String(x.getMonth() + 1).padStart(2, '0')}-${String(x.getDate()).padStart(2, '0')}`;
@@ -377,24 +430,37 @@ ul.task-list li input[type="checkbox"] {
   const gcal = e => 'https://calendar.google.com/calendar/render?action=TEMPLATE'
     + '&text=' + encodeURIComponent(e.title)
     + '&dates=' + ymd(e.start) + '/' + ymd(nextDay(e.end || e.start))
-    + '&details=' + encodeURIComponent(`${e.scope} · ${e.theme} · ${e.organiser}\nFrom the Epinava Health Calendar 2027: ${location.href.split('#')[0]}`);
+    + '&details=' + encodeURIComponent(`${e.fest ? `${e.group} · ${e.where}${e.note ? '\n' + e.note : ''}` : `${e.scope} · ${e.theme} · ${e.organiser}`}\nFrom the Epinava Health Calendar 2027: ${location.href.split('#')[0]}`);
   const fmt = (d, o) => new Date(d + 'T00:00').toLocaleDateString('en-IN', o);
   const today = localIso(new Date());
   let view = 'list';
 
   function filtered() {
-    const s = document.getElementById('hc-scope').value, t = document.getElementById('hc-theme').value, q = document.getElementById('hc-q').value.toLowerCase();
-    return evs.filter(e => (!s || e.scope === s) && (!t || e.theme === t) && (!q || (e.title + ' ' + e.theme + ' ' + e.organiser).toLowerCase().includes(q)));
+    const s = $('hc-scope').value, t = $('hc-theme').value, g = $('hc-group').value, q = $('hc-q').value.trim().toLowerCase();
+    const h = $('hc-health').checked, f = $('hc-fest').checked && fest.events.length > 0;
+    [$('hc-scope'), $('hc-theme')].forEach(x => { x.hidden = !h; });
+    $('hc-group').hidden = !f;
+    const has = (...x) => !q || x.join(' ').toLowerCase().includes(q);
+    // A health theme shows only health days, and a kind of festival only festivals
+    return evs.filter(e => e.fest
+      ? f && !t && s !== 'Global' && (!g || e.group === g) && has(e.title, e.group, e.where)
+      : h && !g && (!s || e.scope === s) && (!t || e.theme === t) && has(e.title, e.theme, e.organiser));
   }
+  const KIND = {festival: 'Festival', national: 'National holiday', observance: 'Observance'};
+  const until = e => e.end ? ` · until ${fmt(e.end, {day: 'numeric', month: 'short'})}` : '';
+  const about = e => e.fest
+    ? `<span class="hc-tag f">✦ ${KIND[e.kind]}</span>${e.kind === 'national' ? '' : esc(e.group) + ' · '}${esc(e.where)}${until(e)}<span class="hc-more">${e.note ? esc(e.note) + ' ' : ''}Date from: ${esc(e.source)}</span>`
+    : `<span class="hc-tag ${e.scope === 'India' ? 'i' : 'g'}">${e.scope}</span>${esc(e.theme)} · ${esc(e.organiser)}${until(e)}${e.colour ? `<span class="hc-more"><span class="hc-dot" style="background:${esc(e.colour.hex)}"></span>Site colour: ${esc(e.colour.name)}</span>` : ''}`;
   function list(items) {
     return '<div class="hc-list">' + items.map(e => `
-      <div class="hc-ev" id="${e.id}">
+      <div class="hc-ev${e.fest ? ' fest' : ''}" id="${e.id}">
         <div class="hc-date"><div class="m">${fmt(e.start, {month: 'short'})}</div><div class="n">${fmt(e.start, {day: 'numeric'})}</div><div class="w">${fmt(e.start, {weekday: 'short'})}</div></div>
         <div><h5>${esc(e.title)}</h5>
-          <div class="hc-meta"><span class="hc-tag ${e.scope === 'India' ? 'i' : 'g'}">${e.scope}</span>${esc(e.theme)} · ${esc(e.organiser)}${e.end ? ` · until ${fmt(e.end, {day: 'numeric', month: 'short'})}` : ''}</div></div>
+          <div class="hc-meta">${about(e)}</div></div>
         <a class="hc-btn hc-add" href="${gcal(e)}" target="_blank" rel="noopener">＋ Google Calendar</a>
       </div>`).join('') + '</div>';
   }
+  const span = e => new Date(e.end || e.start) - new Date(e.start);
   function months(items) {
     let html = '<div class="hc-months">';
     for (let m = 0; m < 12; m++) {
@@ -407,18 +473,19 @@ ul.task-list li input[type="checkbox"] {
         + ['S', 'M', 'T', 'W', 'T', 'F', 'S'].map(h => `<div class="h">${h}</div>`).join('')
         + '<div></div>'.repeat(first.getDay());
       for (let d = 1; d <= days; d++) {
-        const iso = `${data.year}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`, es = on[d] || [];
-        html += es.length ? `<a class="d ev ${es.some(e => e.scope === 'India') ? 'in' : ''} ${iso === today ? 'today' : ''}" href="#${es[0].id}" title="${esc(es.map(e => e.title).join('\n'))}" data-jump="${es[0].id}">${d}</a>`
+        const iso = `${data.year}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`, es = (on[d] || []).sort((a, b) => span(a) - span(b));      // a tap opens the event that is most about this day
+        html += es.length ? `<a class="d ${es.some(e => !e.fest) ? 'ev' : ''} ${es.some(e => e.scope === 'India') ? 'in' : ''} ${es.some(e => e.fest) ? 'fs' : ''} ${iso === today ? 'today' : ''}" href="#${es[0].id}" title="${esc(es.map(e => e.title).join('\n'))}" data-jump="${es[0].id}">${d}</a>`
           : `<div class="d ${iso === today ? 'today' : ''}">${d}</div>`;
       }
-      html += '</div><ul class="hc-mlist">' + mine.map(e => `<li><b>${fmt(e.start, {day: 'numeric'})}${e.end ? '–' + fmt(e.end, {day: 'numeric', month: 'short'}) : ''}</b>${esc(e.title)} · <a href="${gcal(e)}" target="_blank" rel="noopener">add</a></li>`).join('') + '</ul></div>';
+      html += '</div><ul class="hc-mlist">' + mine.map(e => `<li${e.fest ? ' class="fest"' : ''}><b>${e.fest ? '✦ ' : ''}${fmt(e.start, {day: 'numeric'})}${e.end ? '–' + fmt(e.end, {day: 'numeric', month: 'short'}) : ''}</b>${esc(e.title)} · <a href="${gcal(e)}" target="_blank" rel="noopener">add</a></li>`).join('') + '</ul></div>';
     }
     return html + '</div>';
   }
   function render() {
     const items = filtered();
-    document.getElementById('hc-count').textContent = `${items.length} of ${evs.length} days`;
-    document.getElementById('hc-view').innerHTML = items.length ? (view === 'list' ? list(items) : months(items)) : '<p>No days match.</p>';
+    const f = items.filter(e => e.fest).length, h = items.length - f;
+    $('hc-count').textContent = [$('hc-health').checked && `${h} health days`, $('hc-fest').checked && fest.events.length && `${f} festivals and holidays`].filter(Boolean).join(', ');
+    document.getElementById('hc-view').innerHTML = items.length ? (view === 'list' ? list(items) : months(items)) : '<p>Nothing to show. Tick Health days or Festivals above, or clear the search.</p>';
   }
   document.querySelectorAll('.hc-tabs button').forEach(b => b.onclick = () => {
     view = b.dataset.v; document.querySelectorAll('.hc-tabs button').forEach(x => x.classList.toggle('on', x === b)); render(); });
@@ -426,7 +493,12 @@ ul.task-list li input[type="checkbox"] {
     const a = ev.target.closest('[data-jump]'); if (!a) return;
     ev.preventDefault(); view = 'list'; document.querySelectorAll('.hc-tabs button').forEach(x => x.classList.toggle('on', x.dataset.v === 'list'));
     render(); location.hash = a.dataset.jump; });
-  ['hc-scope', 'hc-theme', 'hc-q'].forEach(id => document.getElementById(id).addEventListener('input', render));
+  ['hc-health', 'hc-fest'].forEach(id => $(id).addEventListener('change', () => {
+    try { localStorage.setItem(KEEP, JSON.stringify({health: $('hc-health').checked, fest: $('hc-fest').checked})); } catch (e) {} render(); }));
+  ['hc-scope', 'hc-theme', 'hc-group', 'hc-q'].forEach(id => $(id).addEventListener('input', () => {
+    if (id === 'hc-group' && $(id).value) $('hc-scope').value = $('hc-theme').value = '';
+    if ((id === 'hc-scope' || id === 'hc-theme') && $(id).value) $('hc-group').value = '';
+    render(); }));
   render();
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
 })();
