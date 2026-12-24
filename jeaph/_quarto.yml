@@ -15,7 +15,7 @@ project:
 
 website:
   title: "JEAPH"
-  description: "Journal of Evidence and Action in Public Health: open-access, double-blind peer-reviewed, no fees. Path to Action."
+  description: "Journal of Evidence and Action in Public Health: open-access, double-blind peer-reviewed, free to submit. Path to Action."
   site-url: "https://epinava.org/jeaph"
   favicon: brand/jeaph-mark.svg
   search:
@@ -80,7 +80,7 @@ website:
     background: "#0b2f2a"
     left: |
       **Journal of Evidence and Action in Public Health** · *Path to Action*<br>
-      Open access (CC BY 4.0) · No fees · Online ISSN applied for
+      Open access (CC BY 4.0) · Free to submit; fee only after acceptance, waivers on request · Online ISSN applied for
     right:
       - text: About
         href: about.qmd
