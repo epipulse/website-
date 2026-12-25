@@ -544,6 +544,8 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
     <section id="me" hidden="">
       <div data-part="profile">
+      <h2 class="anchored">My volunteering</h2>
+      <div id="me-roles"></div>
       <h2 class="anchored">My profile</h2>
       <p class="adm-small">This name appears on the website as <em>Added by …</em> on the items you keep, and on the Volunteer page with your contributions.</p>
       <form id="me-form" class="adm-form">
@@ -559,6 +561,8 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
       <div id="me-awards"></div>
       </div>
       <div data-part="done">
+      <h2 class="anchored">My tasks</h2>
+      <div id="me-tasks"></div>
       <h2 class="anchored">My reviews <small id="me-count"></small></h2>
       <div id="me-list"></div>
       </div>
@@ -848,6 +852,17 @@ details.tm{display:block;padding:0}details.tm summary{cursor:pointer;padding:.75
   .adm-msg{padding:.7rem .9rem;margin:.6rem 0}
   .rp-fab{display:none !important}
 }
+/* tasks: cards given to one volunteer with a due time */
+.task-b{display:block;margin:0 0 .5rem;padding:.35rem .6rem;border-radius:10px;font-size:.85rem;line-height:1.35;background:#e8f3ef;color:#0b4a43}
+.task-b.late{background:#fdecc8;color:#7a4a00}.task-b.other{background:#eef0f4;color:#3d4656}
+.tk{margin:.6rem 0 .2rem;padding:.6rem .7rem;border:1px dashed #b9cbc4;border-radius:12px}
+.tk-n{display:flex;flex-wrap:wrap;gap:.35rem .8rem;margin:.2rem 0 .5rem;font-size:.88rem}.tk-n b{font-size:1.05rem}
+.tk form{display:flex;flex-wrap:wrap;gap:.4rem;align-items:end}.tk label{display:flex;flex-direction:column;font-size:.8rem;gap:.15rem}
+.tk input,.tk select{min-height:38px;max-width:9rem}
+#me-tasks .tk-n{font-size:.95rem}
+.rl{display:grid;gap:.45rem;margin:.4rem 0 .7rem}.rl label{display:flex;gap:.55rem;align-items:flex-start;padding:.55rem .7rem;border:1px solid #d5e0dc;border-radius:12px;background:#fff}
+.rl label input{margin-top:.25rem;flex:none}.rl small{display:block;color:#52665f}.rl .st{margin-left:.3rem}
+.tm .wants{margin:.3rem 0;padding:.45rem .6rem;border-radius:10px;background:#fff7e0;font-size:.88rem}
 </style>
 
 <script type="module">
@@ -913,8 +928,41 @@ const volunteers = () => people.filter(p => p.role === 'volunteer');
 const leftOver = x => x.roundup || x.unconfirmed || (() => { const near = volunteers().filter(p => inLane(p, x)); return near.length > 0 && !near.some(p => covers(p, x)); })();     // a list of calls to split is always the admin's
 const nobody = x => !x.roundup && !x.unconfirmed && !(!myLanes() || myLanes().includes(x.lane)) && !volunteers().some(p => inLane(p, x));
 const myLanes = () => (me && me.lanes && me.lanes.length ? me.lanes : null);
-const inShare = x => owner ? showAll || !myLanes() || myLanes().includes(x.lane) || leftOver(x)
+/* ---------- tasks ----------
+   One shared model for all volunteer work: public/added.assign.{id} = {k, to, deck, at, due, by}.
+   k is 'card' now (news, calls, events, jobs); later 'case' (online consultations) and 'task' (NGO work) use the same fields.
+   A task is done when a decision exists; it counts for whoever made that decision. Until its due time a given card is shown
+   only to that volunteer (and to the owner, last); after it, anyone may finish it. Nothing is ever done twice. */
+const asgOf = x => (extra.assign || {})[x.id];
+const isDone = id => !!decisions[id];
+const heldByOther = x => { const a = asgOf(x); return !!a && !isDone(x.id) && a.to !== (me && me.uid) && a.due > Date.now(); };
+const mineGiven = x => { const a = asgOf(x); return !!a && !isDone(x.id) && a.to === (me && me.uid); };
+const decidedAt = d => d && d.at && d.at.toMillis ? d.at.toMillis() : (d ? Date.now() : 0);
+const cardExists = id => news.some(x => x.id === id) || opps.some(x => x.id === id);
+function taskStats(uid) {
+  const s = {given: 0, onTime: 0, late: 0, byOthers: 0, open: 0, overdue: 0, next: 0};
+  Object.entries(extra.assign || {}).forEach(([id, a]) => {
+    if (a.to !== uid) return; const d = decisions[id];
+    if (!d && !cardExists(id)) return;                     // the card left the site before anyone reviewed it
+    s.given++;
+    if (d) { if (d.by !== uid) s.byOthers++; else if (decidedAt(d) <= a.due) s.onTime++; else s.late++; }
+    else if (Date.now() > a.due) s.overdue++; else { s.open++; s.next = s.next ? Math.min(s.next, a.due) : a.due; }
+  });
+  return s;
+}
+const hm = t => new Date(t).toLocaleTimeString('en-IN', {hour: 'numeric', minute: '2-digit'});
+const dueIn = t => { const m = Math.round((t - Date.now()) / 60e3); return m >= 120 ? Math.round(m / 60) + ' h' : m + ' min'; };
+function taskBanner(x) {
+  const a = asgOf(x); if (!a || isDone(x.id) || !['news', 'opportunity'].includes(x.kind)) return '';
+  const late = Date.now() > a.due;
+  if (me && a.to === me.uid) return `<span class="task-b${late ? ' late' : ''}">${late ? 'Given to you, overdue since ' + hm(a.due) + '. Please finish it now; the team may finish it instead.' : 'Given to you · due ' + hm(a.due) + ' (in ' + dueIn(a.due) + ')'}</span>`;
+  if (owner) { const p = people.find(q => q.uid === a.to); return `<span class="task-b ${late ? 'late' : 'other'}">Given to ${esc(p ? p.publicName || p.name : 'a volunteer')} · ${late ? 'overdue since ' + hm(a.due) + ': you can finish it' : 'due ' + hm(a.due)}</span>`; }
+  return '';
+}
+const taskOrder = (a, b) => (mineGiven(b) - mineGiven(a)) || (heldByOther(a) - heldByOther(b));
+const inShare0 = x => owner ? showAll || !myLanes() || myLanes().includes(x.lane) || leftOver(x)
   : !x.roundup && !x.unconfirmed && (!myLanes() || myLanes().includes(x.lane)) && (x.kind === 'news' || x.job || OppFields.matchesLabels(me, x));
+const inShare = x => mineGiven(x) || (!(!owner && heldByOther(x)) && inShare0(x));
 const domains = x => x.kind === 'news' ? OppFields.newsAreas(Object.assign({}, x, {tags: (tip(x) || {}).t})) : x.areas || [];
 const labelFilter = x => (!onlyArea || !['news', 'opportunity'].includes(x.kind) || domains(x).includes(onlyArea)) && (x.kind !== 'opportunity' || x.job || ((!onlyFor || OppFields.forWhom(x).includes(onlyFor)) && (!onlyPays || x.event || OppFields.paysFor(x).includes(onlyPays))));
 const deckItems = d => d === 'news' ? news : opps.filter(x => DECK_OF(x) === d && (d !== 'jobs' || jobsOn()));
@@ -938,7 +986,7 @@ const sumOf = x => drafts[x.id] ? clean(drafts[x.id].x) : savedSum(x);
 const unseen = () => news.filter(x => { const d = decisions[x.id]; return d && ['approved', 'pinned'].includes(d.s) && x.ai && x.summary && !d.sm && typeof d.sx !== 'string' && (owner || d.by === me.uid); }).map(x => Object.assign({}, x, {kind: 'sum'}));
 const pool = () => deck === 'sums' ? unseen() : deck === 'same' ? asks() : deck === 'reports' ? reports : deck === 'unsure' ? news.concat(opps).filter(isUnsure) : deckItems(deck).filter(inShare);
 const pending = (list, unsureToo) => list.filter(x => x.kind === 'sum' ? true : x.kind === 'same' ? !pairs[x.id] : x.kind === 'report' ? !done[x.id] : unsureToo ? isUnsure(x) : !decisions[x.id] || stale(x));
-const waiting = () => pending(pool(), deck === 'unsure').filter(labelFilter);
+const waiting = () => pending(pool(), deck === 'unsure').filter(labelFilter).sort(taskOrder);
 const SITE = location.pathname.replace(/admin\.html$/, '');
 
 // ---------- sign-in ----------
@@ -947,7 +995,7 @@ onAuthStateChanged(auth, async user => {
   if (unsubR) { unsubR(); unsubR = null; }
   if (!user) {
     $('adm-main').hidden = true; $('adm-user').innerHTML = '';
-    msg('<p>Admins and review volunteers: sign in with your Google account. New volunteers can sign in too; the admin will then assign you a part of the review work.</p><button type="button" class="adm-btn" id="signin">Sign in with Google</button>');
+    msg('<p><b>Volunteers and admins:</b> sign in with your Google account. New here? After signing in, choose the roles you would like (news and calls curation, online consultations, NGO work) and the team will accept you.</p><button type="button" class="adm-btn" id="signin">Sign in with Google</button>');
     $('signin').onclick = () => signInWithPopup(auth, new GoogleAuthProvider()).catch(e => msg('Sign-in did not complete: ' + esc(e.code || e.message), true));
     return;
   }
@@ -963,12 +1011,13 @@ onAuthStateChanged(auth, async user => {
     me = (await getDoc(myRef)).data(); me.uid = user.uid;
   } catch (e) { msg('Could not open your profile: ' + esc(e.code || e.message), true); return; }
   owner = await getDocs(query(collection(db, 'people'), limit(1))).then(() => true, () => false);   // only the owner may list the team
-  allowed = owner ? ['news', 'calls', 'events', 'jobs', 'same', 'reports', 'unsure', 'sums'] : me.role === 'volunteer' ? (me.decks || []).concat((me.decks || []).includes('news') ? ['sums'] : []) : [];
+  allowed = owner ? ['news', 'calls', 'events', 'jobs', 'same', 'reports', 'unsure', 'sums'] : me.role === 'volunteer' && !me.resigned ? (me.decks || []).concat((me.decks || []).includes('news') ? ['sums'] : []) : [];
   fillMe();
-  if (!owner && me.role !== 'volunteer') {
-    msg(me.role === 'removed'
-      ? '<strong>Your volunteer access has ended.</strong> Thank you for your help. Contact the Epinava team if this is a mistake.'
-      : `<strong>Thank you for offering to help!</strong> Your request has reached the Epinava admin, who will assign you a part of the review work. Meanwhile you can set the name shown with your contributions:`, me.role === 'removed');
+  if (!owner && (me.role !== 'volunteer' || me.resigned)) {
+    msg(me.resigned ? '<strong>You have resigned.</strong> Thank you for your help. Your badges and certificates are below; you can offer to help again at any time.'
+      : me.role === 'removed' ? '<strong>Your volunteer access has ended.</strong> Thank you for your help. Contact the Epinava team if this is a mistake.'
+      : (me.wants || []).length ? '<strong>Thank you for offering to help!</strong> The Epinava team will look at your request and accept your roles soon.'
+      : '<strong>Welcome!</strong> Choose what you would like to help with below and press Send.', me.role === 'removed');
     $('adm-main').hidden = false; deck = 'me'; showTabs(); draw();
     return;
   }
@@ -1045,9 +1094,45 @@ document.querySelector('.adm-tabs').addEventListener('click', e => {
   const b = e.target.closest('[data-deck]'); if (b && !b.hidden) go(b.dataset.deck, b.dataset.part);
 });
 
+// ---------- volunteer roles (teams) ----------
+// live: true opens the work now; the others are kept ready (join, accept, assign, resign) and open later
+const TEAMS = [
+  ['curation', 'News and calls curation', 'Check news, funding calls, conferences and workshops before they go on the website.', true],
+  ['consult', 'Online consultations', 'Doctors and health workers who answer patients online, in shifts.', false],
+  ['channel', 'OPD channel manager', 'Run the consultation queue: bookings, reminders and follow-up.', false],
+  ['content', 'Content creator', 'Write or film short health explainers and posts.', false],
+  ['iec', 'IEC designer', 'Design posters, leaflets and social media cards.', false],
+  ['activity', 'Activity coordinator', 'Plan and run camps, campaigns and events.', false],
+  ['ideas', 'Ideas and strategy', 'Help shape programmes, partnerships and funding.', false]];
+const teamName = k => (TEAMS.find(t => t[0] === k) || [k, k])[1];
+function drawRoles() {
+  if (!me || !$('me-roles')) return;
+  const want = new URLSearchParams(location.search).get('join'), wants = me.wants || [], teams = me.teams || [];
+  const isVol = me.role === 'volunteer' && !me.resigned;
+  const stateOf = k => teams.includes(k) || (k === 'curation' && isVol && (me.decks || []).length) ? ['volunteer', 'Active'] : wants.includes(k) ? ['pending', 'Requested'] : null;
+  $('me-roles').innerHTML = (me.resigned ? `<p class="adm-small">You resigned on ${me.resigned.toDate ? esc(me.resigned.toDate().toLocaleDateString('en-IN')) : 'a recent date'}. Thank you for your help. Your certificates and badges stay yours. To come back, choose a role below and send it again.</p>` : '')
+    + `<form id="roles-form"><p class="adm-small">Choose what you would like to help with. The Epinava team accepts each role and tells you what to do.</p><div class="rl">${TEAMS.map(([k, n, d, live]) => { const st = stateOf(k);
+      return `<label><input type="checkbox" value="${k}" ${wants.includes(k) || teams.includes(k) || want === k ? 'checked' : ''} ${st && st[1] === 'Active' ? 'disabled' : ''}><span><b>${esc(n)}</b>${st ? ` <span class="st ${st[0]}">${st[1]}</span>` : ''}${live ? '' : ' <span class="st removed">Opening soon</span>'}<small>${esc(d)}</small></span></label>`; }).join('')}</div>
+      <label class="adm-small">Anything we should know (experience, hours a week, languages)<textarea id="roles-note" rows="2" maxlength="400" style="width:100%">${esc(me.wantNote || '')}</textarea></label>
+      <button type="submit" class="adm-btn">Send</button> <span id="roles-ok" class="adm-small"></span></form>
+      ${isVol || wants.length ? '<p class="adm-small" style="margin-top:.8rem">Need to stop? <button type="button" class="adm-btn ghost" id="resign">Resign</button> Your unfinished cards go back to the team; your record and certificates are kept.</p>' : ''}`;
+  $('roles-form').addEventListener('submit', async e => {
+    e.preventDefault(); const pick = [...$('roles-form').querySelectorAll('input[type=checkbox]:checked:not(:disabled)')].map(b => b.value);
+    if (!pick.length) { $('roles-ok').textContent = 'Tick at least one role.'; return; }
+    const upd = {wants: pick, wantNote: $('roles-note').value.trim().slice(0, 400), wantAt: serverTimestamp(), resigned: deleteField()};
+    try { await updateDoc(doc(db, 'people', me.uid), upd); Object.assign(me, upd, {resigned: null}); $('roles-ok').textContent = 'Sent ✓ The team will reply soon.'; drawRoles(); }
+    catch (err) { $('roles-ok').textContent = 'Could not send: ' + (err.code || err.message); }
+  });
+  const r = $('resign'); if (r) r.onclick = async () => {
+    if (!confirm('Resign from volunteering at Epinava? Your unfinished cards go back to the team.')) return;
+    try { await updateDoc(doc(db, 'people', me.uid), {resigned: serverTimestamp(), wants: []}); me.resigned = {toDate: () => new Date()}; me.wants = []; msg('You have resigned. Thank you for your help.'); drawRoles(); }
+    catch (err) { msg('Could not save: ' + esc(err.code || err.message), true); }
+  };
+}
+
 // ---------- me ----------
 function fillMe() {
-  $('me-name').value = me.publicName || ''; $('me-show').checked = me.showName !== false;
+  $('me-name').value = me.publicName || ''; $('me-show').checked = me.showName !== false; drawRoles();
 }
 $('me-form').addEventListener('submit', async e => {
   e.preventDefault();
@@ -1190,6 +1275,7 @@ $('me-awards').addEventListener('click', async e => {
 });
 function drawMe() {
   $('me-swipe').checked = swipeOn(); drawAwards();
+  if (me) { const t = taskStats(me.uid); $('me-tasks').innerHTML = t.given ? `<div class="tk"><div class="tk-n"><span><b>${t.open}</b> to do${t.next ? ' (next due ' + hm(t.next) + ')' : ''}</span><span><b>${t.overdue}</b> overdue</span><span><b>${t.onTime}</b> done on time</span><span><b>${t.late}</b> done late</span><span><b>${t.byOthers}</b> finished by the team</span></div><p class="adm-small">Cards given to you come first in your lists. Cards finished by someone else after the due time are not counted for you.</p></div>` : '<p class="adm-small">No cards have been given to you. You can still review any card in your lists.</p>'; }
   const mine = Object.values(decisions).filter(d => me && d.by === me.uid);
   const kept = mine.filter(d => ['approved', 'pinned'].includes(d.s)).length;
   $('me-count').textContent = mine.length ? `(${mine.length} reviewed, ${kept} added to the website)` : '';
@@ -1203,8 +1289,10 @@ const DECKS = [['news', 'News'], ['calls', 'Funding calls'], ['events', 'Confere
 async function loadTeam() {
   onSnapshot(collection(db, 'people'), snap => {
     people = snap.docs.map(d => Object.assign({uid: d.id}, d.data())); peopleReady = true; prune();
+    // someone who resigned: their access ends and their unfinished cards go back, once
+    people.filter(p => p.resigned && p.role === 'volunteer').forEach(p => { updateDoc(doc(db, 'people', p.uid), {role: 'removed', decks: []}).catch(() => {}); takeBack(p.uid).catch(() => {}); });
     const mine = people.find(p => me && p.uid === me.uid); if (mine) me.days = mine.days;
-    $('c-team').textContent = people.filter(p => p.role === 'pending' && p.uid !== (me && me.uid)).length || '';
+    $('c-team').textContent = people.filter(p => p.uid !== (me && me.uid) && (p.role === 'pending' || (p.wants || []).length) && !p.resigned).length || '';
     if (deck === 'team') drawTeam(); else if (deck !== 'looks' || !$('looks').contains(document.activeElement)) draw();
   }, () => {});
 }
@@ -1224,8 +1312,42 @@ function drawTeam() {
       <div class="grp"><b>Regions</b><div class="decks">${laneBoxes(p.lanes, 'data-lanebox')}</div></div>
       <div class="grp"><b>Who can apply</b><div class="decks">${labelBoxes(AUD, p.audience, 'data-audbox')}</div></div>
       <div class="grp"><b>What it pays for</b><div class="decks">${labelBoxes(SUP, p.supports, 'data-supbox')}</div></div>
+      ${(p.wants || []).length || p.resigned ? `<div class="wants">${p.resigned ? '<b>Resigned</b>' + (p.resigned.toDate ? ' on ' + esc(p.resigned.toDate().toLocaleDateString('en-IN')) : '') : `<b>Asked for:</b> ${esc(p.wants.map(teamName).join(', '))}${p.wantNote ? '<br>“' + esc(p.wantNote) + '”' : ''}`}</div>` : ''}
+      <div class="grp"><b>Roles accepted</b><div class="decks">${TEAMS.map(([k, n, , live]) => `<label><input type="checkbox" data-teambox="${k}" ${(p.teams || []).includes(k) ? 'checked' : ''}> ${esc(n)}${live ? '' : ' (soon)'}</label>`).join('')}</div></div>
+      ${p.role === 'volunteer' ? taskBox(p) : ''}
     </div></details>`).join('') || '<p class="adm-small">Nobody has signed in to help yet. Send the message in step 2.</p>';
 }
+function taskBox(p) {
+  const t = taskStats(p.uid), decks = DECKS.filter(d => CARDS.includes(d[0]) && (p.decks || []).includes(d[0]));
+  return `<div class="tk"><b>Tasks</b>
+    <div class="tk-n"><span><b>${t.given}</b> given</span><span><b>${t.onTime}</b> done on time</span><span><b>${t.late}</b> done late</span><span><b>${t.open}</b> pending${t.next ? ' (next due ' + hm(t.next) + ')' : ''}</span><span><b>${t.overdue}</b> overdue</span><span><b>${t.byOthers}</b> finished by others</span></div>
+    ${decks.length ? `<form data-give="${esc(p.uid)}"><label>Cards<input type="number" name="n" min="1" max="50" value="10"></label><label>From<select name="deck">${decks.map(d => `<option value="${d[0]}">${esc(d[1])}</option>`).join('')}</select></label><label>Due in<select name="h"><option value="1">1 hour</option><option value="3">3 hours</option><option value="24">1 day</option><option value="72">3 days</option></select></label><button class="adm-btn" type="submit">Give</button>${t.open + t.overdue ? `<button class="adm-btn ghost" type="button" data-takeback="${esc(p.uid)}">Take back ${t.open + t.overdue} unfinished</button>` : ''}</form>` : '<p class="adm-small">Tick at least one kind of card above to give them tasks.</p>'}
+    <p class="adm-small" data-tk-msg></p></div>`;
+}
+async function giveCards(uid, d, n, hours) {
+  const p = people.find(q => q.uid === uid); if (!p) return 'Not found.';
+  const free = pending(deckItems(d)).filter(x => !x.roundup && !x.unconfirmed && !(asgOf(x) && !isDone(x.id) && asgOf(x).due > Date.now()));
+  const pick = free.filter(x => covers(p, x)).concat(free.filter(x => !covers(p, x))).slice(0, n);
+  if (!pick.length) return 'No free cards waiting in that list.';
+  const at = Date.now(), due = at + hours * 3600e3, up = {};
+  pick.forEach(x => up['assign.' + x.id] = {k: 'card', to: uid, deck: d, at, due, by: me.uid});
+  await updateDoc(addedRef, up); extra.assign = Object.assign({}, extra.assign, Object.fromEntries(pick.map(x => [x.id, up['assign.' + x.id]])));
+  return `${pick.length} card${pick.length === 1 ? '' : 's'} given, due ${hm(due)}.`;
+}
+async function takeBack(uid) {
+  const ids = Object.entries(extra.assign || {}).filter(([id, a]) => a.to === uid && !isDone(id)).map(([id]) => id);
+  if (ids.length) await updateDoc(addedRef, Object.fromEntries(ids.map(id => ['assign.' + id, deleteField()])));
+  return `${ids.length} unfinished card${ids.length === 1 ? '' : 's'} taken back.`;
+}
+$('team-list').addEventListener('submit', async e => {
+  const f = e.target.closest('[data-give]'); if (!f) return; e.preventDefault();
+  const out = f.parentElement.querySelector('[data-tk-msg]'); out.textContent = 'Giving…';
+  try { out.textContent = await giveCards(f.dataset.give, f.deck.value, Math.max(1, Math.min(50, +f.n.value || 10)), +f.h.value || 1); drawTeam(); } catch (err) { out.textContent = 'Could not save: ' + (err.code || err.message); }
+});
+$('team-list').addEventListener('click', async e => {
+  const b = e.target.closest('[data-takeback]'); if (!b) return; const out = b.closest('.tk').querySelector('[data-tk-msg]');
+  try { out.textContent = await takeBack(b.dataset.takeback); drawTeam(); } catch (err) { out.textContent = 'Could not save: ' + (err.code || err.message); }
+});
 const laneBoxes = (chosen, attr) => labelBoxes(OppFields.LANES, chosen, attr);
 const labelBoxes = (all, chosen, attr) => all.map(l => `<label><input type="checkbox" ${attr}="${esc(l)}" ${(chosen || []).includes(l) ? 'checked' : ''}> ${esc(l)}</label>`).join('');
 $('aw-form').addEventListener('submit', async e => {
@@ -1275,12 +1397,14 @@ $('invite-copy').addEventListener('click', async () => {
   catch (_) { $('invite').select(); $('invite-ok').textContent = 'Press and hold the message to copy it.'; }
 });
 $('team-list').addEventListener('change', async e => {
-  const row = e.target.closest('.tm'); if (!row) return;
+  const row = e.target.closest('.tm'); if (!row || e.target.closest('.tk')) return;
   const role = row.querySelector('[data-role]').value;
   const decks = [...row.querySelectorAll('[data-deckbox]:checked')].map(b => b.dataset.deckbox);
   const lanes = [...row.querySelectorAll('[data-lanebox]:checked')].map(b => b.dataset.lanebox);
   const audience = [...row.querySelectorAll('[data-audbox]:checked')].map(b => b.dataset.audbox), supports = [...row.querySelectorAll('[data-supbox]:checked')].map(b => b.dataset.supbox);
-  try { await updateDoc(doc(db, 'people', row.dataset.uid), {role, decks, lanes, audience, supports}); }
+  const teams = [...row.querySelectorAll('[data-teambox]:checked')].map(b => b.dataset.teambox);
+  const p0 = people.find(q => q.uid === row.dataset.uid) || {}, wants = (p0.wants || []).filter(k => !teams.includes(k));   // an accepted role is no longer a request
+  try { await updateDoc(doc(db, 'people', row.dataset.uid), Object.assign({role, decks, lanes, audience, supports, teams, wants}, role === 'volunteer' && p0.resigned ? {resigned: deleteField()} : {})); }
   catch (err) { msg('Could not update the team: ' + esc(err.code || err.message), true); }
 });
 
@@ -1301,6 +1425,8 @@ async function prune() {
   const old = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10), gone = {};
   Object.entries(added).forEach(([id, x]) => { const c = decisions[id] || {}; if (x && x.hold && (c.s === 'hidden' || (c.d || (!c.r && x.d) || '9999') < old)) gone['items.' + id] = deleteField(); });
   if (Object.keys(gone).length) await updateDoc(addedRef, gone).catch(() => {});
+  const oldTasks = Object.entries(extra.assign || {}).filter(([id, a]) => a.at < Date.now() - 30 * 864e5 || (!decisions[id] && !cardExists(id))).map(([id]) => 'assign.' + id);
+  if (oldTasks.length) await updateDoc(addedRef, Object.fromEntries(oldTasks.map(k => [k, deleteField()]))).catch(() => {});
 }
 
 // ---------- decide ----------
@@ -1539,7 +1665,8 @@ function datesText(d) {
   if (d.r) p.push('open, no fixed date');
   return p.length ? ' · ' + p.join(' · ') : '';
 }
-function cardHtml(x) {
+function cardHtml(x) { const h = cardHtml0(x), b = taskBanner(x); return b ? h.replace(/(<article[^>]*>)/, '$1' + b) : h; }
+function cardHtml0(x) {
   if (x.kind === 'report') return reportHtml(x);
   if (x.kind === 'same') { const side = y => `<div class="side"><h3>${esc(y.title)}</h3><div class="meta">${esc(y.org || '')}${y.direct ? ' · <b>funder\'s own page</b>' : ''}</div>
       <div class="meta">${y.deadline ? 'Closes ' + esc(day(y.deadline)) : y.es ? 'Event ' + esc(day(y.es)) : 'No date stated'}${decisions[y.id] ? ' · already ' + ({approved: 'kept', pinned: 'pinned', hidden: 'hidden'}[decisions[y.id].s] || 'seen') : ''}</div>
@@ -2021,23 +2148,41 @@ document.addEventListener('keydown', e => {
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script>
+
 (function () {  // "Report a mistake" button (report.js at the website root)
+
   var m = document.querySelector('meta[name="quarto:offset"]');
+
   var s = document.createElement('script');
+
   s.src = (m ? m.content : './') + 'report.js'; s.defer = true;
+
   document.body.appendChild(s);
+
   // anonymous visit counter, off until its account is set (visits.js)
+
   // account button in the top bar (account.js)
+
   var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=4'; ac.defer = true; document.body.appendChild(ac);
+
   if (!window.EpinavaVisits) { var v = document.createElement('script'); v.src = (m ? m.content : './') + 'visits.js'; v.defer = true; document.body.appendChild(v); }
+
   // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
+
   if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {
+
     if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = '/site.webmanifest'; document.head.appendChild(mf); }
+
     if (!document.querySelector('meta[name=theme-color]')) { var tc = document.createElement('meta'); tc.name = 'theme-color'; tc.content = '#0b2f2a'; document.head.appendChild(tc); }
+
     if ('serviceWorker' in navigator && !location.pathname.startsWith('/calc/')) navigator.serviceWorker.register('/site-sw.js', {scope: '/'}).catch(function () {});
+
   }
+
 })();
+
 </script>
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
