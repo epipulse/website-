@@ -112,3 +112,5 @@ details.rc-f:last-of-type{border-bottom:1px solid #dde6e2;margin-bottom:1.4rem}
 .rc{max-width:100%;min-width:0}
 .rc .row{flex-wrap:wrap;min-width:0}
 .rc .row.tools>*{min-width:0}
+.rc select{max-width:100%;text-overflow:ellipsis}
+@media (max-width:600px){.rc .row.tools>select{flex:1 1 100%;width:100%}}
