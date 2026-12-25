@@ -263,6 +263,7 @@
     "Online Consultations",
     "Programs",
     "Health Calendar 2027",
+    "Research help desk",
     "Support Us",
     "Transparency"
    ],
@@ -575,8 +576,24 @@
     "Editors and reviewers",
     "My profile",
     "Research basics",
+    "Research help desk",
     "Research hub",
     "SRMA consortium for early career researchers"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "research_help.qmd",
+   "u": "research_help.html",
+   "t": "Research help desk",
+   "d": "Free help from volunteer researchers with your study protocol, sample size, analysis plan and data analysis. Sign in, ask, and follow the answer in one place.",
+   "hid": false,
+   "kind": "page",
+   "n": 0,
+   "by": [
+    "Volunteer with Epinava"
    ],
    "foot": false,
    "keep": "",
@@ -766,7 +783,7 @@
    "d": "Help keep public health news and opportunities accurate, or join as a writer, designer, coordinator or online OPD consultant. Earn badges and certificates.",
    "hid": false,
    "kind": "page",
-   "n": 96,
+   "n": 106,
    "by": [
     "Epinava",
     "Support Us"
@@ -914,6 +931,10 @@
     {
      "f": "research_consortium.qmd",
      "text": "Research consortium"
+    },
+    {
+     "f": "research_help.qmd",
+     "text": "Research help desk"
     }
    ]
   },
