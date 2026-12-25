@@ -80,6 +80,10 @@ ul.task-list li input[type="checkbox"] {
 <script>
 document.write('<script src="' + ((document.querySelector('meta[name="quarto:offset"]') || {}).content || './') + 'day-colour.js?v=241224"><\/script>');
 </script>
+<!-- PH News app (news-app.js): opened from its icon, hide the website menu before the page is drawn -->
+<script>
+try { if (/\/(public_health_news|listen|opportunities)\.html$/.test(location.pathname) && (matchMedia('(display-mode: standalone)').matches || navigator.standalone) && (/[?&]app=news/.test(location.search) || sessionStorage.getItem('epi-app') === 'news')) { sessionStorage.setItem('epi-app', 'news'); document.documentElement.classList.add('epi-app'); document.write('<style>html.epi-app #quarto-header,html.epi-app footer.footer,html.epi-app .fd-hero,html.epi-app .fd-about{display:none!important}html.epi-app body{padding-top:0!important}</style>'); } } catch (e) {}
+</script>
 
 
 <meta property="og:title" content="Reviewer training – Epinava">
@@ -641,7 +645,10 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   if (!window.EpinavaVisits) { var v = document.createElement('script'); v.src = (m ? m.content : './') + 'visits.js'; v.defer = true; document.body.appendChild(v); }
   // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
   if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {
-    if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = '/site.webmanifest'; document.head.appendChild(mf); }
+    // the news, listen and calls pages install as their own "PH News" app (news.webmanifest, news-app.js)
+    var newsApp = /\/(public_health_news|listen|opportunities)\.html$/.test(location.pathname);
+    if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = newsApp ? '/news.webmanifest' : '/site.webmanifest'; document.head.appendChild(mf); }
+    if (newsApp) { var na = document.createElement('script'); na.src = '/news-app.js?v=1'; document.body.appendChild(na); }
     if (!document.querySelector('meta[name=theme-color]')) { var tc = document.createElement('meta'); tc.name = 'theme-color'; tc.content = '#0b2f2a'; document.head.appendChild(tc); }
     if ('serviceWorker' in navigator && !location.pathname.startsWith('/calc/')) navigator.serviceWorker.register('/site-sw.js', {scope: '/'}).catch(function () {});
   }
