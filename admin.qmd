@@ -259,6 +259,9 @@ include-in-header:
       <div id="my-lanes" class="tm"></div>
       <h3>Is everything covered?</h3>
       <div id="coverage"></div>
+      <h3>Research help desk</h3>
+      <p class="adm-small">People ask for help with protocols, sample size and analysis on the help desk. Approve research helpers and give each request to one of them there; helpers answer on the same page and their answers, timeliness and ratings are recorded in the Sheet (Help and Helpers tabs).</p>
+      <p><a class="adm-btn" href="research_help.html?tab=all">Open help requests and helpers</a></p>
       </div>
       <div data-part="invite">
       <h2>Invite a volunteer</h2>

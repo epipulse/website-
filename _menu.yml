@@ -71,6 +71,8 @@ website:
             text: "SRMA consortium"
           - href: research_consortium.qmd
             text: "Research consortium"
+          - href: research_help.qmd
+            text: "Research help desk"
       - text: "News and opportunities"
         menu:
           - href: public_health_news.qmd

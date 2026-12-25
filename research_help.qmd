@@ -1,0 +1,186 @@
+---
+title: "Research help desk"
+description: "Free help from volunteer researchers with your study protocol, sample size, analysis plan and data analysis. Sign in, ask, and follow the answer in one place."
+page-layout: full
+---
+
+<div class="fd-hero rh-hero">
+  <h1>Research help desk</h1>
+  <p>Stuck on a protocol, a sample size or an analysis? Ask a volunteer researcher. Free for students, health workers and early career researchers.</p>
+  <div class="rh-cta"><a class="rh-btn" href="#rh-app">Ask for help</a><a class="rh-btn l" href="#rh-app" data-go="offer">Volunteer to help</a></div>
+</div>
+
+<section class="rh-sec rh-how">
+  <ol>
+    <li><b>Sign in</b><small>One Epinava account: ORCID or email.</small></li>
+    <li><b>Ask</b><small>Say what you need and share a link to your document if you like.</small></li>
+    <li><b>A volunteer takes it</b><small>They aim to answer within 7 days. You get an email.</small></li>
+    <li><b>Talk it through</b><small>Ask follow-ups, then close it with a rating.</small></li>
+  </ol>
+  <p class="rh-small">We help with <b>protocol review, sample size, analysis plans, data analysis, questionnaires and interpreting results</b>. We advise; we do not write theses or papers for you. Please do not paste names or other details of patients. To share files, paste a link (for example Google Drive, set to "anyone with the link can view"); we do not store files.</p>
+</section>
+
+<div id="rh-app" class="rh-app"><p>Loading…</p></div>
+
+<style>
+.rh-hero .rh-cta{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.rh-btn{display:inline-flex;align-items:center;min-height:44px;padding:.45rem 1.15rem;border-radius:999px;background:#f2b632;color:#10302b;font-weight:700;text-decoration:none;border:0;font:inherit;font-weight:700;cursor:pointer}
+.rh-btn.l{background:#fff;color:#0e6b61;border:1px solid #0e6b61}
+.rh-sec{max-width:900px;margin:1.2rem auto}
+.rh-how ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:.7rem;counter-reset:s}
+.rh-how li{counter-increment:s;background:#fff;border:1px solid #d5e0dc;border-radius:16px;padding:.8rem .9rem}
+.rh-how li::before{content:counter(s);display:inline-grid;place-items:center;width:1.7rem;height:1.7rem;border-radius:50%;background:#0e6b61;color:#fff;font-weight:700;margin-right:.45rem}
+.rh-how small{display:block;color:#52665f;margin-top:.25rem}
+.rh-small{color:#52665f;font-size:.9rem}
+.rh-app{max-width:900px;margin:1rem auto 2rem}
+.rh-tabs{display:flex;gap:.4rem;overflow-x:auto;margin:0 0 .8rem;padding-bottom:.2rem}
+.rh-tabs button{flex:none;min-height:42px;border:1px solid #0e6b61;border-radius:999px;background:#fff;color:#0e6b61;padding:.3rem .95rem;font:inherit;font-weight:600;cursor:pointer}
+.rh-tabs button[aria-selected=true]{background:#0e6b61;color:#fff}
+.rh-card{background:#fff;border:1px solid #d5e0dc;border-radius:16px;padding:1rem 1.1rem;margin:0 0 .8rem}
+.rh-card h3{font-size:1.05rem;margin:.1rem 0 .3rem;border:0}
+.rh-form{display:grid;gap:.65rem}.rh-form label{display:grid;gap:.25rem;font-weight:600;font-size:.93rem}
+.rh-form input,.rh-form select,.rh-form textarea{font:inherit;font-weight:400;min-height:44px;border:1px solid #b9cbc4;border-radius:10px;padding:.45rem .65rem;width:100%;box-sizing:border-box}
+.rh-form .tick{display:flex;gap:.5rem;align-items:flex-start;font-weight:400}.rh-form .tick input{width:auto;min-height:0;margin-top:.25rem}
+.rh-form .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:.65rem}
+.rh-go{min-height:44px;border:0;border-radius:999px;background:#0e6b61;color:#fff;padding:.45rem 1.2rem;font:inherit;font-weight:700;cursor:pointer}
+.rh-go.l{background:#fff;color:#0e6b61;border:1px solid #0e6b61}.rh-go:disabled{opacity:.6}
+.rh-row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-top:.6rem}
+.rh-pill{display:inline-block;border-radius:999px;padding:.08rem .6rem;font-size:.8rem;font-weight:700;background:#e3efe9;color:#0e4c45}
+.rh-pill.New{background:#fff1cc;color:#7a5200}.rh-pill.Answered{background:#dff3ff;color:#0b4a6b}.rh-pill.Closed,.rh-pill.Withdrawn{background:#eef0f4;color:#4a5160}.rh-pill.late{background:#fde2e2;color:#9f1239}
+.rh-meta{color:#52665f;font-size:.86rem}
+.rh-q{white-space:pre-wrap;overflow-wrap:anywhere;margin:.4rem 0}
+.rh-th{border-left:3px solid #d5e0dc;padding:.1rem 0 .1rem .7rem;margin:.6rem 0}
+.rh-th div{margin:.45rem 0}.rh-th b{font-size:.85rem}.rh-th p{margin:.15rem 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.rh-err{color:#b42318;font-size:.9rem;min-height:1.2em}
+.rh-ok{color:#0e6b61;font-size:.9rem}
+.rh-stars button{border:0;background:none;font-size:1.5rem;cursor:pointer;color:#c9b27a;padding:0 .1rem;min-height:40px}.rh-stars button.on{color:#e0a100}
+</style>
+
+<script>
+(() => {
+  const box = document.getElementById('rh-app');
+  const el = (t, a, ...k) => { const n = document.createElement(t); Object.entries(a || {}).forEach(([x, v]) => x.startsWith('on') ? n.addEventListener(x.slice(2), v) : v != null && v !== false && n.setAttribute(x, v === true ? '' : v)); k.flat(9).forEach(c => c != null && c !== false && n.append(c)); return n; };
+  const BACK = 'research_consortium.html?signin=1&back=' + encodeURIComponent('/research_help.html');
+  let tab = new URLSearchParams(location.search).get('tab') || 'ask', data = null;
+  document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', () => { tab = a.dataset.go; if (data) draw(); }));
+  const A = () => window.EpinavaAccount;
+  const say = (n, t, ok) => { n.className = ok ? 'rh-ok' : 'rh-err'; n.textContent = t; };
+  async function call(a, o) { return A().call(a, o); }
+  function act(btn, out, fn) { return async e => { e && e.preventDefault(); btn.disabled = true; say(out, ''); try { data = await fn(); draw(); } catch (x) { say(out, x.message); } finally { btn.disabled = false; } }; }
+
+  async function start() {
+    if (!A()) return setTimeout(start, 150);
+    const me = await A().fetchMe();
+    if (!me) return box.replaceChildren(el('div', {class: 'rh-card'}, el('h3', {}, 'Sign in to ask or to help'),
+      el('p', {}, 'Use your Epinava account: continue with ORCID (no email, no code) or with your email. New here? The same button creates your account.'),
+      el('a', {class: 'rh-go', href: BACK, style: 'display:inline-flex;align-items:center;text-decoration:none'}, 'Sign in or sign up')));
+    try { data = await call('help'); draw(); }
+    catch (x) {
+      if (/fill in your details/i.test(x.message)) return box.replaceChildren(el('div', {class: 'rh-card'}, el('h3', {}, 'One more step'), el('p', {}, 'Please add your name and institution once. They are shared with your helper.'), el('a', {class: 'rh-go', href: BACK, style: 'display:inline-flex;align-items:center;text-decoration:none'}, 'Add my details')));
+      box.replaceChildren(el('div', {class: 'rh-card'}, el('h3', {}, 'The help desk opens soon'), el('p', {}, 'We are setting it up. Until then, write to us and we will find a volunteer for you.'), el('a', {class: 'rh-go', href: 'contact.html', style: 'display:inline-flex;align-items:center;text-decoration:none'}, 'Contact us')));
+    }
+  }
+
+  function draw() {
+    const d = data, tabs = [['ask', 'Ask for help'], ['mine', `My requests${d.mine.length ? ' (' + d.mine.length + ')' : ''}`], ['offer', d.helper && d.helper.approved.length ? `Help others${d.queue.length ? ' (' + d.queue.length + ')' : ''}` : 'Volunteer to help']].concat(d.all ? [['all', `All requests (${d.all.length})`]] : []);
+    if (!tabs.some(t => t[0] === tab)) tab = 'ask';
+    box.replaceChildren(el('div', {class: 'rh-tabs', role: 'tablist'}, tabs.map(([k, n]) => el('button', {type: 'button', role: 'tab', 'aria-selected': String(k === tab), onclick: () => { tab = k; draw(); }}, n))),
+      ...[].concat(({ask, mine, offer, all})[tab]()).flat(9).filter(Boolean));
+    const sel = box.querySelector('.rh-tabs [aria-selected=true]'); if (sel) sel.parentElement.scrollLeft = sel.offsetLeft - 12;
+  }
+
+  function ask() {
+    const out = el('p', {class: 'rh-err', role: 'status'}), go = el('button', {class: 'rh-go', type: 'submit'}, 'Send my request');
+    const f = el('form', {class: 'rh-form rh-card', novalidate: true},
+      el('label', {}, 'What do you need help with?', el('select', {name: 'type'}, el('option', {value: ''}, 'Choose…'), data.types.map(t => el('option', {}, t)))),
+      el('label', {}, 'A short title', el('input', {name: 'title', maxlength: 160, placeholder: 'e.g. Sample size for a cross-sectional study on anaemia'})),
+      el('label', {}, 'Your question', el('textarea', {name: 'question', rows: 6, maxlength: 2500, placeholder: 'Your aim, the main outcome, what you have tried, and where you are stuck.'})),
+      el('div', {class: 'two'}, el('label', {}, 'Study design (optional)', el('input', {name: 'design', maxlength: 200, placeholder: 'e.g. cross-sectional, cohort, RCT'})),
+        el('label', {}, 'Where you are (optional)', el('select', {name: 'stage'}, ['', 'Idea', 'Writing the protocol', 'Ethics submitted', 'Collecting data', 'Analysing', 'Writing up'].map(s => el('option', {value: s}, s || 'Choose…'))))),
+      el('div', {class: 'two'}, el('label', {}, 'Needed by (optional)', el('input', {name: 'by', type: 'date'})),
+        el('label', {}, 'Link to your document (optional)', el('input', {name: 'link', type: 'url', placeholder: 'https://'}))),
+      el('label', {class: 'tick'}, el('input', {type: 'checkbox', name: 'ok'}), el('span', {}, 'An Epinava volunteer may read this request and my name and institution. I have removed any patient details.')),
+      out, el('div', {class: 'rh-row'}, go));
+    f.onsubmit = act(go, out, async () => { const v = n => f[n].value.trim(); const r = await call('helpask', {f: {type: f.type.value, title: v('title'), question: v('question'), design: v('design'), stage: f.stage.value, by: f.by.value, link: v('link'), ok: f.ok.checked}}); tab = 'mine'; return r; });
+    return f;
+  }
+
+  const stars = (n, on) => el('span', {class: 'rh-stars', 'aria-label': `Rating: ${n} of 5`}, [1, 2, 3, 4, 5].map(i => el('button', {type: 'button', class: i <= n ? 'on' : '', 'aria-label': i + ' star' + (i > 1 ? 's' : ''), onclick: on ? () => on(i) : null}, '★')));
+  function thread(x, who) {
+    const name = {asker: who === 'asker' ? 'You' : x.asker || 'Asker', helper: who === 'helper' ? 'You' : x.helper || 'Volunteer', organiser: 'Epinava team'};
+    return x.thread.length ? el('div', {class: 'rh-th'}, x.thread.map(t => el('div', {}, el('b', {}, name[t.who] + ' · ' + t.at), el('p', {}, t.text), t.link && el('a', {href: t.link, target: '_blank', rel: 'noopener'}, 'Open link ↗')))) : null;
+  }
+  function noteForm(x, label) {
+    const out = el('p', {class: 'rh-err'}), go = el('button', {class: 'rh-go', type: 'submit'}, label);
+    const f = el('form', {class: 'rh-form', novalidate: true}, el('textarea', {name: 'text', rows: 4, maxlength: 4000, 'aria-label': label}), el('input', {name: 'link', type: 'url', placeholder: 'Link (optional) https://', 'aria-label': 'Link'}), out, el('div', {class: 'rh-row'}, go));
+    f.onsubmit = act(go, out, () => call('helpnote', {id: x.id, text: f.text.value.trim(), link: f.link.value.trim()}));
+    return f;
+  }
+  const head = x => [el('h3', {}, x.title), el('div', {class: 'rh-meta'}, el('span', {class: 'rh-pill ' + x.status + (x.late ? ' late' : '')}, x.late ? 'Overdue' : x.status), ' ', x.type, ' · ', x.id, ' · asked ', x.created.slice(0, 10), x.by ? ' · needed by ' + x.by : '', x.design ? ' · ' + x.design : '', x.stage ? ' · ' + x.stage : '')];
+
+  function mine() {
+    if (!data.mine.length) return el('div', {class: 'rh-card'}, el('p', {}, 'You have not asked anything yet.'), el('button', {class: 'rh-go', type: 'button', onclick: () => { tab = 'ask'; draw(); }}, 'Ask for help'));
+    return data.mine.map(x => {
+      const out = el('p', {class: 'rh-err'}), open = ['New', 'Assigned', 'Answered'].includes(x.status);
+      let pick = 0; const sbox = el('span');
+      const drawStars = () => sbox.replaceChildren(stars(pick, i => { pick = i; drawStars(); }));
+      drawStars();
+      const closeB = el('button', {class: 'rh-go', type: 'button'}, 'Close with this rating'), wd = el('button', {class: 'rh-go l', type: 'button'}, 'Withdraw');
+      closeB.onclick = act(closeB, out, () => call('helpclose', {id: x.id, rating: pick}));
+      wd.onclick = e => { if (confirm('Withdraw this request?')) act(wd, out, () => call('helpclose', {id: x.id, withdraw: true}))(e); };
+      return el('details', {class: 'rh-card', open: open || null}, el('summary', {}, head(x)),
+        el('p', {class: 'rh-q'}, x.question), x.link && el('a', {href: x.link, target: '_blank', rel: 'noopener'}, 'Your document ↗'),
+        el('p', {class: 'rh-meta'}, x.status === 'New' ? 'Waiting for a volunteer to take it.' : x.helper ? `Helper: ${x.helper}${x.due && x.status === 'Assigned' ? ' · aims to answer by ' + x.due.slice(0, 10) : ''}` : ''),
+        thread(x, 'asker'),
+        x.rating && el('p', {}, 'Your rating: ', stars(+x.rating)),
+        open && x.status !== 'New' && noteForm(x, x.status === 'Answered' ? 'Ask a follow-up' : 'Add details for your helper'),
+        open && x.status === 'Answered' && el('div', {class: 'rh-row'}, el('span', {}, 'Was it helpful?'), sbox, closeB),
+        open && x.status !== 'Answered' && el('div', {class: 'rh-row'}, wd), out);
+    });
+  }
+
+  function offer() {
+    const h = data.helper;
+    if (h && h.approved.length) {
+      const stat = el('p', {class: 'rh-meta'}, `You help with: ${h.approved.join(', ')} · ${h.answered} answered, ${h.onTime} on time${h.rating ? ' · average rating ' + h.rating + ' ★' : ''}`);
+      if (!data.queue.length) return [el('div', {class: 'rh-card'}, stat, el('p', {}, 'No requests are waiting for you right now. We email you when one comes in for you.'))];
+      return [el('div', {class: 'rh-card'}, stat, el('p', {class: 'rh-small'}, 'Take a request only if you can answer within 7 days. You can hold 3 at a time. Give it back if you cannot finish.'))].concat(data.queue.map(x => {
+        const out = el('p', {class: 'rh-err'});
+        if (!x.mineHelp) { const t = el('button', {class: 'rh-go', type: 'button'}, 'Take this request'); t.onclick = act(t, out, () => call('helptake', {id: x.id}));
+          return el('div', {class: 'rh-card'}, head(x), el('p', {class: 'rh-q'}, x.question), el('div', {class: 'rh-row'}, t), out); }
+        const back = el('button', {class: 'rh-go l', type: 'button'}, 'Give it back'); back.onclick = e => { if (confirm('Give this request back to the queue?')) act(back, out, () => call('helpclose', {id: x.id, release: true}))(e); };
+        return el('details', {class: 'rh-card', open: true}, el('summary', {}, head(x)), el('p', {class: 'rh-meta'}, `Asked by ${x.asker}${x.askerInst ? ', ' + x.askerInst : ''}${x.due ? ' · answer by ' + x.due.slice(0, 10) : ''}`),
+          el('p', {class: 'rh-q'}, x.question), x.link && el('a', {href: x.link, target: '_blank', rel: 'noopener'}, 'Their document ↗'), thread(x, 'helper'),
+          noteForm(x, x.status === 'Answered' ? 'Add to your answer' : 'Send your answer'), el('div', {class: 'rh-row'}, back), out);
+      }));
+    }
+    const out = el('p', {class: 'rh-err'}), go = el('button', {class: 'rh-go', type: 'submit'}, h ? 'Update my offer' : 'Offer to help');
+    const f = el('form', {class: 'rh-form rh-card', novalidate: true},
+      el('h3', {}, 'Volunteer to help researchers'), el('p', {class: 'rh-small'}, 'Researchers, statisticians and faculty: answer a few questions a month in your strengths. Every answer counts towards your volunteer record and certificate.'),
+      h && el('p', {class: 'rh-meta'}, 'Your offer: ', el('span', {class: 'rh-pill New'}, h.status === 'Offered' ? 'Waiting for approval' : h.status)),
+      el('fieldset', {style: 'border:0;padding:0;margin:0'}, el('legend', {style: 'font-weight:600'}, 'I can help with'), data.types.map(t => el('label', {class: 'tick'}, el('input', {type: 'checkbox', name: 'types', value: t, checked: h && h.types.includes(t)}), el('span', {}, t)))),
+      el('label', {}, 'Your experience', el('textarea', {name: 'about', rows: 3, maxlength: 500, placeholder: 'e.g. MD Community Medicine, 5 years teaching biostatistics, 12 papers'}, h ? h.about : '')),
+      el('label', {}, 'A page about your work (optional)', el('input', {name: 'link', type: 'url', placeholder: 'https:// (ORCID, faculty page, Google Scholar)'})),
+      out, el('div', {class: 'rh-row'}, go));
+    f.onsubmit = act(go, out, () => call('helpoffer', {f: {types: [...f.querySelectorAll('[name=types]:checked')].map(i => i.value), about: f.about.value.trim(), link: f.link.value.trim()}}));
+    return f;
+  }
+
+  function all() {
+    const helpers = (data.helpers || []).filter(h => h.status === 'Approved');
+    const waitingH = (data.helpers || []).filter(h => h.status === 'Offered');
+    return [waitingH.length && el('div', {class: 'rh-card'}, el('h3', {}, `Helpers waiting for approval (${waitingH.length})`), waitingH.map(h => {
+        const out = el('p', {class: 'rh-err'}), yes = el('button', {class: 'rh-go', type: 'button'}, 'Approve'), no = el('button', {class: 'rh-go l', type: 'button'}, 'Not now');
+        yes.onclick = act(yes, out, () => call('helpdecide', {email: h.email, yes: true})); no.onclick = act(no, out, () => call('helpdecide', {email: h.email, yes: false}));
+        return el('div', {style: 'border-top:1px solid #e5ece9;padding:.6rem 0'}, el('b', {}, h.name), el('div', {class: 'rh-meta'}, h.email, ' · ', h.types), el('p', {class: 'rh-q'}, h.about), h.link && el('a', {href: h.link, target: '_blank', rel: 'noopener'}, 'Their page ↗'), el('div', {class: 'rh-row'}, yes, no), out); })),
+      el('div', {class: 'rh-card'}, el('h3', {}, `Helpers (${helpers.length})`), helpers.length ? helpers.map(h => el('div', {class: 'rh-meta'}, `${h.name} · ${h.types} · holding ${h.holding} · ${h.answered} answered, ${h.onTime} on time`)) : el('p', {class: 'rh-small'}, 'No approved helpers yet.')),
+      data.all.length ? data.all.map(x => {
+        const out = el('p', {class: 'rh-err'}), sel = el('select', {'aria-label': 'Give to'}, el('option', {value: ''}, x.helperEmail ? 'Give to someone else…' : 'Give to a helper…'), helpers.filter(h => h.email !== x.helperEmail).map(h => el('option', {value: h.email}, `${h.name} (${h.holding})`)));
+        const give = el('button', {class: 'rh-go', type: 'button'}, 'Give'); give.onclick = act(give, out, () => { if (!sel.value) throw new Error('Choose a helper.'); return call('helptake', {id: x.id, to: sel.value}); });
+        return el('details', {class: 'rh-card'}, el('summary', {}, head(x)), el('p', {class: 'rh-meta'}, `Asked by ${x.asker}${x.askerInst ? ', ' + x.askerInst : ''}${x.helper ? ' · helper: ' + x.helper : ''}`), el('p', {class: 'rh-q'}, x.question), thread(x, 'organiser'),
+          el('div', {class: 'rh-row'}, sel, give), out);
+      }) : el('div', {class: 'rh-card'}, el('p', {}, 'No open requests.'))].filter(Boolean);
+  }
+  start();
+})();
+</script>
