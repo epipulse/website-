@@ -124,51 +124,12 @@
 "Health systems & policy"
 ]
 },
-"n5f726e02": {
-"s": "hide",
-"w": "Crime and drug trafficking issue",
-"t": [
-"Health systems & policy"
-]
-},
 "n1b495f86": {
 "s": "keep",
 "w": "Healthcare spending and efficiency analysis",
 "t": [
 "Health systems & policy",
 "Equity & gender"
-]
-},
-"n10da2d2a": {
-"s": "keep",
-"w": "Nipah outbreak containment in India",
-"t": [
-"Outbreak",
-"Epidemiology",
-"Infectious diseases"
-]
-},
-"n974eb928": {
-"s": "hide",
-"w": "Anniversary celebration of health scheme",
-"t": [
-"Programme",
-"Health systems & policy"
-]
-},
-"nbe656d7b": {
-"s": "keep",
-"w": "Nipah virus outbreak status update",
-"t": [
-"Outbreak",
-"Infectious diseases"
-]
-},
-"nee1b4abf": {
-"s": "hide",
-"w": "Convocation ceremony speech without news",
-"t": [
-"Health systems & policy"
 ]
 },
 "n2aea5968": {
@@ -188,15 +149,6 @@
 "Equity & gender"
 ]
 },
-"n3b83c360": {
-"s": "keep",
-"w": "Public health analysis of Nipah containment",
-"t": [
-"Outbreak",
-"Epidemiology",
-"Infectious diseases"
-]
-},
 "nc3ca2534": {
 "s": "keep",
 "w": "Dengue outbreak rise during monsoon",
@@ -204,23 +156,6 @@
 "Outbreak",
 "Infectious diseases",
 "Environmental health & climate"
-]
-},
-"n76bea134": {
-"s": "keep",
-"w": "India universal immunisation programme data",
-"t": [
-"Programme",
-"Vaccines",
-"Data & reports"
-]
-},
-"nbbe11a2e": {
-"s": "keep",
-"w": "BRICS health ministers meeting outcomes",
-"t": [
-"Policy",
-"Health systems & policy"
 ]
 },
 "n94818fdd": {
@@ -258,23 +193,6 @@
 "Infectious diseases"
 ]
 },
-"n4cad9ba4": {
-"s": "keep",
-"w": "Transforming public health research ecosystem",
-"t": [
-"Research",
-"Health systems & policy"
-]
-},
-"nd0caf246": {
-"s": "keep",
-"w": "Ayushman Bharat admissions and out-of-pocket data",
-"t": [
-"Data & reports",
-"Health systems & policy",
-"Equity & gender"
-]
-},
 "nb173edde": {
 "s": "keep",
 "w": "ICMR funding increase and staffing data",
@@ -293,34 +211,12 @@
 "Equity & gender"
 ]
 },
-"n6138f9a": {
-"s": "hide",
-"w": "Trade fair exhibition of health programmes",
-"t": [
-"Programme"
-]
-},
-"n8bf1c5e": {
-"s": "keep",
-"w": "Telangana Nipah outbreak status update",
-"t": [
-"Outbreak",
-"Infectious diseases"
-]
-},
 "n720de9e4": {
 "s": "keep",
 "w": "Allied healthcare workforce regulations and recognition",
 "t": [
 "Occupational health",
 "Health systems & policy"
-]
-},
-"nebfb03c": {
-"s": "hide",
-"w": "President inaugurates institute golden jubilee",
-"t": [
-"Research"
 ]
 },
 "n8d24c13c": {
@@ -340,43 +236,12 @@
 "Digital health & AI"
 ]
 },
-"n4ca7919": {
-"s": "keep",
-"w": "Ayushman Bharat cost savings data",
-"t": [
-"Data & reports",
-"Health systems & policy"
-]
-},
 "na2f14bca": {
 "s": "keep",
 "w": "BIMSTEC health cooperation statement",
 "t": [
 "Policy",
 "Health systems & policy"
-]
-},
-"n982ba2fa": {
-"s": "keep",
-"w": "AMR drug rules amendment proposal",
-"t": [
-"Policy",
-"One Health & AMR"
-]
-},
-"nf88c819": {
-"s": "hide",
-"w": "Academic visit to port authority",
-"t": [
-"Research"
-]
-},
-"n504e73ad": {
-"s": "keep",
-"w": "International measles outbreak quarantine",
-"t": [
-"Outbreak",
-"Infectious diseases"
 ]
 },
 "ne5a07fa2": {
@@ -395,44 +260,339 @@
 "Nutrition"
 ]
 },
-"n2aaa7e98": {
-"s": "keep",
-"w": "Ayushman Bharat exclusion policy concerns",
-"t": [
-"Policy",
-"Health systems & policy",
-"Equity & gender"
-]
-},
-"nb2a555fe": {
-"s": "keep",
-"w": "One Health zoonotic surveillance workshop",
-"t": [
-"Occupational health",
-"One Health & AMR"
-]
-},
-"n96d5f086": {
-"s": "hide",
-"w": "Jan Aushadhi medicine quality promotion",
-"t": [
-"Policy"
-]
-},
-"nac995aa1": {
-"s": "keep",
-"w": "Measles cases and outbreak data",
-"t": [
-"Outbreak",
-"Infectious diseases"
-]
-},
 "n9aeea5ec": {
 "s": "keep",
 "w": "WHO nitrosamines contamination policy",
 "t": [
 "Policy",
 "Environmental health & climate"
+]
+},
+"nbe909957": {
+"s": "keep",
+"w": "Midlife women health policy in Karnataka",
+"t": [
+"Policy",
+"Maternal & child health",
+"Equity & gender"
+]
+},
+"ne226c0c": {
+"s": "keep",
+"w": "Ayushman Bharat treatment safety push",
+"t": [
+"Policy",
+"Health systems & policy"
+]
+},
+"n9087cac6": {
+"s": "keep",
+"w": "Epidemic preparedness and health systems",
+"t": [
+"Outbreak",
+"Epidemiology",
+"Infectious diseases"
+]
+},
+"n1362fd3d": {
+"s": "keep",
+"w": "WHO report on MERS cases",
+"t": [
+"Outbreak",
+"Epidemiology",
+"Infectious diseases"
+]
+},
+"nb99a4a36": {
+"s": "keep",
+"w": "Pollution impact on Parliament session",
+"t": [
+"Environmental health & climate"
+]
+},
+"ne6eaa5b1": {
+"s": "keep",
+"w": "NIMHANS adds mental health apps",
+"t": [
+"Mental health",
+"Digital health & AI"
+]
+},
+"n5b3c1e99": {
+"s": "keep",
+"w": "Prevention and healthcare systems role",
+"t": [
+"Policy",
+"Health systems & policy"
+]
+},
+"n9cfa4337": {
+"s": "keep",
+"w": "Blood transfusion services review",
+"t": [
+"Programme",
+"Health systems & policy"
+]
+},
+"n4ad1cf9f": {
+"s": "keep",
+"w": "ICMR biomedical innovation platform launch",
+"t": [
+"Research",
+"Digital health & AI"
+]
+},
+"nb1d01b51": {
+"s": "keep",
+"w": "HTA Conclave charts affordable care",
+"t": [
+"Policy",
+"Research methods & biostatistics"
+]
+},
+"ndd6a94b5": {
+"s": "hide",
+"w": "Ministerial inauguration and facility visit",
+"t": [
+"Health systems & policy"
+]
+},
+"nfe021e0c": {
+"s": "keep",
+"w": "Ayushman cards and hospital admissions",
+"t": [
+"Programme",
+"Data & reports"
+]
+},
+"n168063f2": {
+"s": "keep",
+"w": "India medical device invention need",
+"t": [
+"Research",
+"Health systems & policy"
+]
+},
+"n8d8191e7": {
+"s": "hide",
+"w": "Commencement speaker appointment",
+"t": []
+},
+"n7ddd4b23": {
+"s": "keep",
+"w": "Fruit intake and disease burden data",
+"t": [
+"Research",
+"Data & reports",
+"Nutrition"
+]
+},
+"n33685dee": {
+"s": "keep",
+"w": "Ayushman Bharat card milestones",
+"t": [
+"Programme",
+"Data & reports"
+]
+},
+"n66c39bcc": {
+"s": "keep",
+"w": "BIMSTEC health ministers meeting",
+"t": [
+"Policy",
+"Health systems & policy"
+]
+},
+"ne1e167b0": {
+"s": "hide",
+"w": "Local hospital surgery news",
+"t": []
+},
+"n319ffc72": {
+"s": "hide",
+"w": "Foundation training programme inauguration",
+"t": [
+"Health systems & policy"
+]
+},
+"n1ea23a93": {
+"s": "keep",
+"w": "Extreme heat and health actions",
+"t": [
+"Occupational health",
+"Environmental health & climate"
+]
+},
+"n2b2a7c33": {
+"s": "keep",
+"w": "AYUSH in military hospitals",
+"t": [
+"Programme",
+"Health systems & policy"
+]
+},
+"n665d173": {
+"s": "hide",
+"w": "AIIMS Madurai operational milestones",
+"t": [
+"Health systems & policy"
+]
+},
+"n9ec62eb1": {
+"s": "keep",
+"w": "Social media restriction and child harm",
+"t": [
+"Maternal & child health",
+"Mental health"
+]
+},
+"n6051ee79": {
+"s": "keep",
+"w": "AI integration in Indian healthcare",
+"t": [
+"Health systems & policy",
+"Digital health & AI"
+]
+},
+"nd761555e": {
+"s": "keep",
+"w": "JOSH campaign for TB elimination",
+"t": [
+"Programme",
+"Infectious diseases"
+]
+},
+"n40abcf30": {
+"s": "keep",
+"w": "Digital health scheme expansion data",
+"t": [
+"Data & reports",
+"Health systems & policy"
+]
+},
+"n652dcce1": {
+"s": "keep",
+"w": "Significant malaria decline in India",
+"t": [
+"Data & reports",
+"Epidemiology",
+"Infectious diseases"
+]
+},
+"naec2d555": {
+"s": "hide",
+"w": "Minister visit and speech",
+"t": [
+"Mental health"
+]
+},
+"nfef16897": {
+"s": "hide",
+"w": "Executive appointment in private company",
+"t": [
+"Health systems & policy"
+]
+},
+"n189aaf21": {
+"s": "hide",
+"w": "Hospital review and infrastructure tour",
+"t": [
+"Health systems & policy"
+]
+},
+"n16e424b6": {
+"s": "keep",
+"w": "Protecting child health from marketing",
+"t": [
+"Maternal & child health",
+"Nutrition"
+]
+},
+"n8028e47c": {
+"s": "keep",
+"w": "New Covid-19 testing labs approved",
+"t": [
+"Outbreak",
+"Infectious diseases"
+]
+},
+"n145309b9": {
+"s": "keep",
+"w": "International medical aid for Ebola",
+"t": [
+"Outbreak",
+"Infectious diseases"
+]
+},
+"n29098611": {
+"s": "keep",
+"w": "Grant to improve maternal child health",
+"t": [
+"Research",
+"Maternal & child health"
+]
+},
+"n3c2605eb": {
+"s": "hide",
+"w": "National awards for scheme implementation",
+"t": [
+"Health systems & policy"
+]
+},
+"n83aa54ed": {
+"s": "keep",
+"w": "Nationwide cervical cancer vaccination campaign",
+"t": [
+"Programme",
+"Vaccines",
+"Maternal & child health"
+]
+},
+"n1af8396b": {
+"s": "keep",
+"w": "Capacity building for drug de-addiction",
+"t": [
+"Programme",
+"Mental health"
+]
+},
+"n943f294": {
+"s": "keep",
+"w": "MERS-CoV cases notified to WHO",
+"t": [
+"Outbreak",
+"Infectious diseases"
+]
+},
+"n41f79a03": {
+"s": "keep",
+"w": "WHO partnership for emergency preparedness",
+"t": [
+"Policy",
+"Health systems & policy"
+]
+},
+"nc4015c1c": {
+"s": "hide",
+"w": "Health chief appointment overseas",
+"t": [
+"Health systems & policy"
+]
+},
+"n8ad2ce3c": {
+"s": "keep",
+"w": "Ayushman Bharat spending and OOP decline",
+"t": [
+"Data & reports",
+"Health systems & policy"
+]
+},
+"nf1e5b638": {
+"s": "keep",
+"w": "WHO foresight report on dual-use research",
+"t": [
+"Research",
+"One Health & AMR"
 ]
 }
 }
