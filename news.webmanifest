@@ -1,0 +1,25 @@
+{
+  "id": "/news-app",
+  "name": "Epinava Public Health News",
+  "short_name": "PH News",
+  "description": "Daily public health headlines from WHO, CDC, ECDC and the Ministry of Health, an audio brief, and funding calls, courses and events.",
+  "lang": "en-IN",
+  "start_url": "/public_health_news.html?app=news",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#0b2f2a",
+  "categories": ["health", "news", "education"],
+  "icons": [
+    { "src": "/images/app/news-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/images/app/news-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/images/app/news-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Listen: daily brief", "short_name": "Listen", "url": "/listen.html?app=news", "icons": [{ "src": "/images/app/news-192.png", "sizes": "192x192" }] },
+    { "name": "Funding and calls", "short_name": "Funding", "url": "/opportunities.html?tab=calls&app=news", "icons": [{ "src": "/images/app/news-192.png", "sizes": "192x192" }] },
+    { "name": "Courses and workshops", "short_name": "Courses", "url": "/opportunities.html?tab=workshops&app=news", "icons": [{ "src": "/images/app/news-192.png", "sizes": "192x192" }] },
+    { "name": "Conferences and events", "short_name": "Events", "url": "/opportunities.html?tab=conferences&app=news", "icons": [{ "src": "/images/app/news-192.png", "sizes": "192x192" }] }
+  ]
+}

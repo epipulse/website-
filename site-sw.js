@@ -1,8 +1,8 @@
 /* Makes epinava.org installable as an app (Chrome: "Install Epinava") and lets pages you have opened
    before load without internet. Always tries the site first, so people never see an old page when online.
    The calculators (calc/) keep their own offline helper; this one leaves them alone. */
-const NAME = 'epinava-site-v1', OFFLINE = '/offline.html';
-self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(NAME).then(c => c.addAll([OFFLINE, '/site.webmanifest', '/calc/icon-192.png']).catch(() => {}))); });
+const NAME = 'epinava-site-v2', OFFLINE = '/offline.html';
+self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(NAME).then(c => c.addAll([OFFLINE, '/site.webmanifest', '/images/app/site-192.png']).catch(() => {}))); });
 self.addEventListener('activate', e => e.waitUntil((async () => {
   for (const k of await caches.keys()) if (k.startsWith('epinava-site') && k !== NAME) await caches.delete(k);
   await self.clients.claim();

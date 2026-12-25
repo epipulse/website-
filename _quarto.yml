@@ -39,6 +39,9 @@ project:
     - consortium.js
     - consortium-api.js
     - site.webmanifest
+    - news.webmanifest
+    - news-app.js
+    - images/app/*
     - site-sw.js
     - offline.html
     - lookups.js

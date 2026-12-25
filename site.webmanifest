@@ -11,15 +11,15 @@
   "theme_color": "#0b2f2a",
   "categories": ["health", "education", "news"],
   "icons": [
-    { "src": "/calc/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/calc/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/calc/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "/images/app/site-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/images/app/site-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/images/app/site-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
   "shortcuts": [
-    { "name": "Public health news", "url": "/public_health_news.html", "icons": [{ "src": "/calc/icon-192.png", "sizes": "192x192" }] },
-    { "name": "Listen: daily brief", "url": "/listen.html", "icons": [{ "src": "/calc/icon-192.png", "sizes": "192x192" }] },
-    { "name": "Calls and events", "url": "/opportunities.html", "icons": [{ "src": "/calc/icon-192.png", "sizes": "192x192" }] },
-    { "name": "Calculators", "url": "/calc/", "icons": [{ "src": "/calc/icon-192.png", "sizes": "192x192" }] },
-    { "name": "JEAPH journal", "url": "/jeaph/", "icons": [{ "src": "/calc/icon-192.png", "sizes": "192x192" }] }
+    { "name": "Public health news", "url": "/public_health_news.html", "icons": [{ "src": "/images/app/site-192.png", "sizes": "192x192" }] },
+    { "name": "Listen: daily brief", "url": "/listen.html", "icons": [{ "src": "/images/app/site-192.png", "sizes": "192x192" }] },
+    { "name": "Calls and events", "url": "/opportunities.html", "icons": [{ "src": "/images/app/site-192.png", "sizes": "192x192" }] },
+    { "name": "Calculators", "url": "/calc/", "icons": [{ "src": "/images/app/site-192.png", "sizes": "192x192" }] },
+    { "name": "JEAPH journal", "url": "/jeaph/", "icons": [{ "src": "/images/app/site-192.png", "sizes": "192x192" }] }
   ]
 }
