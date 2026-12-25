@@ -414,7 +414,8 @@ try { if (/\/(public_health_news|listen|opportunities)\.html$/.test(location.pat
   Promise.all([
     fetch('data/episodes.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : {}).catch(() => ({})),
     fetch('data/videos.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : {}).catch(() => ({})),
-    fromAdmin(),
+    // the admin switches are extra: on a slow network, show the episodes after 4 seconds without them
+    Promise.race([fromAdmin(), new Promise(r => setTimeout(() => r({}), 4000))]),
   ]).then(([ep, file, a]) => {
     const hideAudio = new Set(a.hideAudio || []), keepAudio = new Set(a.keepAudio || []), audioOn = !a.audioOff, videoOn = !a.videoOff;
     // older than 7 days: hidden on its own, unless switched on in the admin page; the newest audio and the newest video always stay
@@ -525,7 +526,7 @@ try { if (/\/(public_health_news|listen|opportunities)\.html$/.test(location.pat
     // the news, listen and calls pages install as their own "PH News" app (news.webmanifest, news-app.js)
     var newsApp = /\/(public_health_news|listen|opportunities)\.html$/.test(location.pathname);
     if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = newsApp ? '/news.webmanifest' : '/site.webmanifest'; document.head.appendChild(mf); }
-    if (newsApp) { var na = document.createElement('script'); na.src = '/news-app.js?v=2'; document.body.appendChild(na); }
+    if (newsApp) { var na = document.createElement('script'); na.src = '/news-app.js?v=3'; document.body.appendChild(na); }
     if (!document.querySelector('meta[name=theme-color]')) { var tc = document.createElement('meta'); tc.name = 'theme-color'; tc.content = '#0b2f2a'; document.head.appendChild(tc); }
     if ('serviceWorker' in navigator && !location.pathname.startsWith('/calc/')) navigator.serviceWorker.register('/site-sw.js', {scope: '/'}).catch(function () {});
   }

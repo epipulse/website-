@@ -88,7 +88,8 @@ page-layout: full
   Promise.all([
     fetch('data/episodes.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : {}).catch(() => ({})),
     fetch('data/videos.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : {}).catch(() => ({})),
-    fromAdmin(),
+    // the admin switches are extra: on a slow network, show the episodes after 4 seconds without them
+    Promise.race([fromAdmin(), new Promise(r => setTimeout(() => r({}), 4000))]),
   ]).then(([ep, file, a]) => {
     const hideAudio = new Set(a.hideAudio || []), keepAudio = new Set(a.keepAudio || []), audioOn = !a.audioOff, videoOn = !a.videoOff;
     // older than 7 days: hidden on its own, unless switched on in the admin page; the newest audio and the newest video always stay

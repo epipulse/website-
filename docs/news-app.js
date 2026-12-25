@@ -17,11 +17,11 @@
   var css = document.createElement('style');
   css.textContent = [
     /* install card (browser) */
-    '.na-install{display:flex;align-items:center;gap:.8rem;margin:.7rem 0 .2rem;padding:.75rem .9rem;border:1px solid #d5e0dc;border-radius:16px;background:#f6faf8}',
-    '.na-install img{width:48px;height:48px;flex:none}',
-    '.na-install div{flex:1;min-width:0;line-height:1.3}.na-install b{display:block;color:#0b2f2a}.na-install small{color:#4a5a55;font-size:.86rem}',
-    '.na-install button{flex:none;min-height:44px;padding:.3rem 1.1rem;border:0;border-radius:999px;background:#0e6b61;color:#fff;font:inherit;font-weight:700}',
-    '.na-install .na-x{background:none;color:#5b6b66;padding:.3rem .5rem;min-height:44px;font-size:1.2rem;font-weight:400}',
+    '.na-install{position:relative;display:flex;align-items:center;gap:.7rem;margin:.7rem 0 .2rem;padding:.75rem 2rem .75rem .8rem;border:1px solid #d5e0dc;border-radius:16px;background:#f6faf8}',
+    '.na-install img{width:42px;height:42px;flex:none}',
+    '.na-install div{flex:1;min-width:0;line-height:1.25}.na-install b{display:block;color:#0b2f2a;font-size:.95rem;white-space:nowrap}.na-install small{display:block;color:#4a5a55;font-size:.8rem}',
+    '.na-install button{flex:none;min-height:42px;padding:.2rem .9rem;font-size:.92rem!important;border:0;border-radius:999px;background:#0e6b61;color:#fff;font:inherit;font-weight:700}',
+    '.na-install .na-x{position:absolute;top:0;right:0;width:36px;height:36px;min-height:0;padding:0;background:none;color:#5b6b66;font-size:1.2rem;font-weight:400}',
     '.na-how{margin:.2rem 0 .8rem;padding:.7rem 1rem;border-radius:14px;background:#fff;border:1px solid #d5e0dc;font-size:.94rem}.na-how p{margin:.3rem 0}',
     /* app mode (opened from the app icon) */
     'html.epi-app #quarto-header,html.epi-app footer.footer,html.epi-app .fd-hero,html.epi-app .fd-about,html.epi-app .rp-fab,html.epi-app #quarto-margin-sidebar,html.epi-app .na-install{display:none!important}',
