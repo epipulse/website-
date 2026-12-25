@@ -332,14 +332,14 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 </header>
 
 
-<link rel="stylesheet" href="consortium.css">
+<link rel="stylesheet" href="consortium.css?v=6">
 <section id="research-consortium" class="level1">
 <h1>Research consortium</h1>
 <p><span class="rc-lead">Find a team for your study, or start one, with a mentor who has done it before.</span></p>
 <div id="rc" class="rc"></div>
 <noscript><p>Please turn on JavaScript to see the projects.</p></noscript>
 <script src="consortium-api.js"></script>
-<script src="consortium.js?v=4"></script>
+<script src="consortium.js?v=5"></script>
 <section id="before-you-join" class="level2">
 <h2 class="anchored" data-anchor-id="before-you-join">Before you join</h2>
 <details class="rc-f" id="how"><summary><b>How it works</b> <span>From an idea to a team, and to a published paper.</span></summary><div>
@@ -534,7 +534,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   document.body.appendChild(s);
   // anonymous visit counter, off until its account is set (visits.js)
   // account button in the top bar (account.js)
-  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=4'; ac.defer = true; document.body.appendChild(ac);
+  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=5'; ac.defer = true; document.body.appendChild(ac);
   if (!window.EpinavaVisits) { var v = document.createElement('script'); v.src = (m ? m.content : './') + 'visits.js'; v.defer = true; document.body.appendChild(v); }
   // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
   if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {

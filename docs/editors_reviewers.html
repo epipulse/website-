@@ -332,14 +332,14 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 </header>
 
 
-<link rel="stylesheet" href="consortium.css">
+<link rel="stylesheet" href="consortium.css?v=6">
 <section id="editors-and-reviewers" class="level1">
 <h1>Editors and reviewers</h1>
 <p><span class="rc-lead">Journals find reviewers and editors here, and people offer to help. We check both sides first.</span></p>
 <div id="rc" class="rc" data-con="edit"></div>
 <noscript><p>Please turn on JavaScript to see the calls.</p></noscript>
 <script src="consortium-api.js"></script>
-<script src="consortium.js?v=4"></script>
+<script src="consortium.js?v=5"></script>
 <section id="how-it-works" class="level2">
 <h2 class="anchored" data-anchor-id="how-it-works">How it works</h2>
 <details class="rc-f" id="review"><summary><b>If you want to review or edit</b> <span>Offer once, or answer a call.</span></summary><div>
@@ -397,7 +397,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   document.body.appendChild(s);
   // anonymous visit counter, off until its account is set (visits.js)
   // account button in the top bar (account.js)
-  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=4'; ac.defer = true; document.body.appendChild(ac);
+  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=5'; ac.defer = true; document.body.appendChild(ac);
   if (!window.EpinavaVisits) { var v = document.createElement('script'); v.src = (m ? m.content : './') + 'visits.js'; v.defer = true; document.body.appendChild(v); }
   // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
   if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {

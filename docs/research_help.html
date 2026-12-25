@@ -418,8 +418,8 @@ Loading…
     if (!A()) return setTimeout(start, 150);
     const me = await A().fetchMe();
     if (!me) return box.replaceChildren(el('div', {class: 'rh-card'}, el('h3', {}, 'Sign in to ask or to help'),
-      el('p', {}, 'Use your Epinava account: continue with ORCID (no email, no code) or with your email. New here? The same button creates your account.'),
-      el('a', {class: 'rh-go', href: BACK, style: 'display:inline-flex;align-items:center;text-decoration:none'}, 'Sign in or sign up')));
+      el('p', {}, 'Use your Epinava account: Google, ORCID or email.'),
+      el('div', {class: 'rh-row'}, el('a', {class: 'rh-go', href: BACK, style: 'display:inline-flex;align-items:center;text-decoration:none'}, 'Sign in'), el('a', {class: 'rh-go l', href: BACK.replace('signin=1', 'signup=1'), style: 'display:inline-flex;align-items:center;text-decoration:none'}, 'Sign up'))));
     try { data = await call('help'); draw(); }
     catch (x) {
       if (/fill in your details/i.test(x.message)) return box.replaceChildren(el('div', {class: 'rh-card'}, el('h3', {}, 'One more step'), el('p', {}, 'Please add your name and institution once. They are shared with your helper.'), el('a', {class: 'rh-go', href: BACK, style: 'display:inline-flex;align-items:center;text-decoration:none'}, 'Add my details')));
@@ -542,7 +542,7 @@ Loading…
   document.body.appendChild(s);
   // anonymous visit counter, off until its account is set (visits.js)
   // account button in the top bar (account.js)
-  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=4'; ac.defer = true; document.body.appendChild(ac);
+  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=5'; ac.defer = true; document.body.appendChild(ac);
   if (!window.EpinavaVisits) { var v = document.createElement('script'); v.src = (m ? m.content : './') + 'visits.js'; v.defer = true; document.body.appendChild(v); }
   // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
   if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {

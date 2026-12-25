@@ -411,7 +411,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
           el('p', {class: 'pf-note'}, 'Your details are kept in Epinava\'s private Google Sheet, which only the organisers can open. You can ask us to delete them at any time.'))
       : el('section', {class: 'pf-card'}, el('h2', {}, 'You are not signed in'),
           el('p', {}, 'One account for the website, the JEAPH journal and the research consortium. Continue with ORCID (no email, no code) or with your email (a one-time code, no password). New here? The same button creates your account.'),
-          el('div', {class: 'pf-row'}, el('a', {class: 'pf-btn main', href: 'research_consortium.html?signin=1&back=/profile.html'}, 'Sign in or sign up')));
+          el('div', {class: 'pf-row'}, el('a', {class: 'pf-btn main', href: 'research_consortium.html?signin=1&back=/profile.html'}, 'Sign in'), el('a', {class: 'pf-btn', href: 'research_consortium.html?signup=1&back=/profile.html'}, 'Sign up')));
     box.replaceChildren(...[who, me && emailsCard(A, me), savedCard(A)].filter(Boolean));
     if (location.hash === '#saved') document.getElementById('saved').scrollIntoView();
   }
@@ -431,7 +431,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
   document.body.appendChild(s);
   // anonymous visit counter, off until its account is set (visits.js)
   // account button in the top bar (account.js)
-  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=4'; ac.defer = true; document.body.appendChild(ac);
+  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=5'; ac.defer = true; document.body.appendChild(ac);
   if (!window.EpinavaVisits) { var v = document.createElement('script'); v.src = (m ? m.content : './') + 'visits.js'; v.defer = true; document.body.appendChild(v); }
   // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
   if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {

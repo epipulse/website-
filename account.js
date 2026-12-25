@@ -82,7 +82,8 @@
         el('a', {href: ROOT + 'profile.html#saved', role: 'menuitem'}, 'Saved posts' + (n ? ` (${n})` : '')),
         el('a', {href: ROOT + 'research_consortium.html', role: 'menuitem'}, 'Research consortium'),
         el('button', {type: 'button', role: 'menuitem', class: 'out', onclick: signOut}, 'Sign out')]
-      : [el('a', {href: ROOT + 'research_consortium.html?signin=1&back=' + encodeURIComponent(location.pathname), role: 'menuitem', class: 'in'}, 'Sign in or sign up'),
+      : [el('a', {href: ROOT + 'research_consortium.html?signin=1&back=' + encodeURIComponent(location.pathname), role: 'menuitem', class: 'in'}, 'Sign in'),
+         el('a', {href: ROOT + 'research_consortium.html?signup=1&back=' + encodeURIComponent(location.pathname), role: 'menuitem'}, 'Sign up'),
         el('p', {}, 'One account for the website, the journal and the consortium. Use ORCID, or your email (a one-time code, no password). New here? The same button creates your account.'),
         el('a', {href: ROOT + 'profile.html#saved', role: 'menuitem'}, 'Saved posts' + (n ? ` (${n})` : ''))]);
   }

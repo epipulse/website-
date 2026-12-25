@@ -22,7 +22,8 @@
 .rc-l{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 .7rem}
 .rc-l span{border:1px solid #9cc9b8;border-radius:.4rem;padding:.12rem .5rem;font-size:.84rem;color:#0b2f2a;background:#fff}
 .rc .seg{display:inline-flex;border:1.5px solid #0e6b61;border-radius:.6rem;overflow:hidden}
-.rc .seg button{flex:1;border:0;border-radius:0;min-height:44px}
+.rc .seg{max-width:100%}
+.rc .seg button{flex:1 1 0;min-width:0;border:0;border-radius:0;min-height:44px;padding-left:.5rem;padding-right:.5rem}
 .rc .seg button[aria-pressed=true]{background:#0e6b61;color:#fff}
 .rc select,.rc-d select,.rc-d input:not([type=checkbox]),.rc-d textarea{font:400 1rem/1.4 inherit;font-family:inherit;width:100%;border:1.5px solid #8aa39b;border-radius:.55rem;padding:.6rem .7rem;background:#fff;color:#1c2624;min-height:46px}
 .rc .tools select{width:auto;max-width:100%;min-width:0}
@@ -97,3 +98,17 @@ details.rc-f:last-of-type{border-bottom:1px solid #dde6e2;margin-bottom:1.4rem}
   .deck{height:min(30rem,68vh)}
   .rc .two{max-width:none}
 }
+/* sign in / sign up: one short screen each */
+.rc-d .sso-col{display:grid;gap:.6rem;margin:.9rem 0 .4rem}
+.rc-d button.sso{display:flex;align-items:center;justify-content:center;gap:.6rem;width:100%;min-height:48px;border-radius:999px;font-weight:700;font-size:1rem;border:1px solid #0e6b61;background:#fff;color:#0e6b61}
+.rc-d button.sso.main{background:#0e6b61;color:#fff}
+.rc-d button.sso.l{border-color:#b9cbc4;color:#3c5751;font-weight:600}
+.rc-d .sso-i{display:inline-grid;place-items:center;width:1.6rem;height:1.6rem;border-radius:50%;background:#fff;color:#4285f4;font:700 .95rem/1 Arial,sans-serif}
+.rc-d button.sso:not(.main) .sso-i{background:#eef5f2;color:#0e6b61}
+.rc-d .sso-i.o{background:#a6ce39 !important;color:#fff !important;font-size:.72rem}
+.rc-d .sso-sw{text-align:center;margin-top:.8rem}
+/* phones: the page never grows wider than the screen */
+#quarto-content>main{min-width:0}
+.rc{max-width:100%;min-width:0}
+.rc .row{flex-wrap:wrap;min-width:0}
+.rc .row.tools>*{min-width:0}

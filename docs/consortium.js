@@ -176,25 +176,52 @@ const F = {
 };
 const val = id => { const e = document.getElementById(id); return !e ? '' : e.type === 'checkbox' ? e.checked : e.tagName === 'FIELDSET' ? [...e.querySelectorAll('input:checked')].map(i => i.value) : e.value; };
 
-function signIn(then, ticket) {
+// Sign in with Google through Firebase: free and unlimited, no email from us. Firebase is loaded only when the button is pressed.
+async function googleToken() {
+  const v = 'https://www.gstatic.com/firebasejs/10.12.2/';
+  const [{initializeApp, getApps}, A] = await Promise.all([import(v + 'firebase-app.js'), import(v + 'firebase-auth.js')]);
+  const cfg = await fetch('/firebase-config.json', {cache: 'no-cache'}).then(r => r.json());
+  const app = getApps()[0] || initializeApp(cfg), auth = A.getAuth(app), gp = new A.GoogleAuthProvider();
+  gp.setCustomParameters({prompt: 'select_account'});
+  try { return await (await A.signInWithPopup(auth, gp)).user.getIdToken(); }
+  catch (x) { throw new Error(/popup-closed|cancelled-popup/.test(x.code || '') ? 'Google sign-in was closed. Please try again.' : /popup-blocked/.test(x.code || '') ? 'Your browser blocked the Google window. Please allow pop-ups for this site, or use ORCID or email.' : 'Google sign-in did not work. Please use ORCID or email.'); }
+}
+// One short screen for each: Sign in, and Sign up (the same buttons; a new account then asks three questions once).
+function signIn(then, ticket, up) {
   // the ORCID button needs the page's settings: wait for them once (coming from "Sign in" elsewhere opens this at once)
-  if (!ticket && !orcidId && loadP && !signIn.waited) { signIn.waited = true; box('Sign in or sign up', el('p', {role: 'status'}, 'One moment…')); return loadP.then(() => signIn(then, ticket)); }
-  const err = errBox(), send = el('button', {class: orcidId && !ticket ? '' : 'main'}, 'Email me a code'), form = el('form', {novalidate: true}, ticket ? el('p', {class: 'good'}, orcidJoin ? 'ORCID confirmed that the iD is yours. Welcome! ORCID doesn\'t share your email, so please type it once (no code needed). From now on, ORCID alone signs you in.' : 'ORCID confirmed that the iD is yours. ORCID doesn\'t give us your email, so please add it once. Next time, ORCID alone signs you in.') : [el('p', {class: 'good'}, el('b', {}, 'New here? '), 'There is no separate sign-up form: the same steps create your account, then you add your details once. They are used for every Epinava and JEAPH form.'), orcidId && [el('div', {class: 'row'}, el('button', {type: 'button', class: 'main', onclick: () => goOrcid(then)}, 'Continue with ORCID')), el('p', {class: 'help'}, 'Quickest: no email, no code. The first time only, we ask your email once.'), el('p', {}, el('b', {}, 'Or with your email:'))]], el('p', {}, 'We send a 6-digit code, so there is no password. You stay signed in on this device for 14 days. ', 'Your college or work email confirms where you are at once.'), el('label', {class: 'f', for: 'rc-email'}, 'Your email'), el('input', {id: 'rc-email', type: 'email', autocomplete: 'email', inputmode: 'email'}), err, el('div', {class: 'row'}, send));
-  if (ticket && orcidJoin) { send.textContent = 'Finish signing up'; send.className = 'main'; }
+  if (!ticket && !orcidId && loadP && !signIn.waited) { signIn.waited = true; box(up ? 'Sign up' : 'Sign in', el('p', {role: 'status'}, 'One moment…')); return loadP.then(() => signIn(then, ticket, up)); }
+  const done = r => { token = r.token; mem.set('token', token); shut(); setMe(r.me); return me.profile ? then && then() : prefs(then); };
+  if (ticket) return emailStep(then, ticket, done);
+  const err = errBox(), g = el('button', {type: 'button', class: 'main sso'}, el('span', {class: 'sso-i', 'aria-hidden': 'true'}, 'G'), 'Continue with Google');
+  g.onclick = doing(g, err, async () => done(await call('fbin', {idToken: await googleToken()})));
+  box(up ? 'Sign up' : 'Sign in',
+    el('p', {class: 'help'}, up ? 'Free. One account for Epinava and the JEAPH journal.' : 'Welcome back.'),
+    el('div', {class: 'sso-col'}, g, orcidId && el('button', {type: 'button', class: 'sso', onclick: () => goOrcid(then)}, el('span', {class: 'sso-i o', 'aria-hidden': 'true'}, 'iD'), 'Continue with ORCID'),
+      el('button', {type: 'button', class: 'sso l', onclick: () => emailStep(then, null, done, up)}, el('span', {class: 'sso-i', 'aria-hidden': 'true'}, '✉'), 'Use my email instead')),
+    err,
+    el('p', {class: 'help sso-sw'}, up ? 'Already have an account? ' : 'New here? ', el('a', {href: '#', onclick: e => { e.preventDefault(); signIn(then, null, !up); }}, up ? 'Sign in' : 'Sign up')));
+}
+// email: a 6-digit code (only for people without Google or ORCID). After ORCID, someone new types the email once with no code.
+function emailStep(then, ticket, done, up) {
+  const err = errBox(), send = el('button', {class: 'main'}, ticket && orcidJoin && !signIn.code ? 'Finish signing up' : 'Email me a code');
+  const form = el('form', {novalidate: true}, ticket ? el('p', {class: 'good'}, 'ORCID confirmed your iD. ORCID doesn\'t share your email, so please type it once. Next time, ORCID alone signs you in.') : el('p', {class: 'help'}, 'We email you a 6-digit code. No password.'),
+    el('label', {class: 'f', for: 'rc-email'}, 'Your email'), el('input', {id: 'rc-email', type: 'email', autocomplete: 'email', inputmode: 'email'}), err, el('div', {class: 'row'}, send),
+    !ticket && el('p', {class: 'help sso-sw'}, el('a', {href: '#', onclick: e => { e.preventDefault(); signIn(then, null, up); }}, '← Back')));
   form.onsubmit = doing(send, err, async () => {
     const email = val('rc-email').trim();
     if (ticket && orcidJoin && !signIn.code) {   // ORCID already proved who this is: no code for a new account
       const r = await call('orcidjoin', {email, ticket});
-      if (r.token) { token = r.token; mem.set('token', token); shut(); setMe(r.me); return me.profile ? then && then() : prefs(then); }
+      if (r.token) return done(r);
       signIn.code = true; err.textContent = 'This email already has an Epinava account. To join it to your ORCID iD, we send one code to it. Press the button again.'; send.textContent = 'Email me a code'; return;
     }
     await call('code', {email});
-    const err2 = errBox(), go = el('button', {class: 'main'}, 'Sign in'), f2 = el('form', {novalidate: true}, el('p', {}, 'We sent a code to ', el('b', {}, email), '. It works for 10 minutes. If it doesn\'t come, look in your spam folder.'), el('label', {class: 'f', for: 'rc-code'}, 'The code'), el('input', {id: 'rc-code', class: 'code', inputmode: 'numeric', autocomplete: 'one-time-code', maxlength: 9}), err2, el('div', {class: 'row'}, go, el('button', {type: 'button', class: 'plain', onclick: () => signIn(then, ticket)}, 'Use another email or send again')));
-    f2.onsubmit = doing(go, err2, async () => { const r = await call('verify', {email, code: val('rc-code'), ticket}); token = r.token; mem.set('token', token); shut(); setMe(r.me); me.profile ? then && then() : prefs(then); });
+    const err2 = errBox(), go = el('button', {class: 'main'}, 'Sign in'), f2 = el('form', {novalidate: true}, el('p', {}, 'We sent a code to ', el('b', {}, email), '. It works for 10 minutes. Not there? Look in spam.'),
+      el('label', {class: 'f', for: 'rc-code'}, 'The code'), el('input', {id: 'rc-code', inputmode: 'numeric', autocomplete: 'one-time-code', maxlength: 6}), err2, el('div', {class: 'row'}, go));
+    f2.onsubmit = doing(go, err2, async () => done(await call('verify', {email, code: val('rc-code'), ticket})));
     box('Enter your code', f2); document.getElementById('rc-code').focus();
     if (window.CONSORTIUM_CODE) f2.prepend(el('p', {class: 'good'}, 'Preview only: no email is sent. Your code is ' + window.CONSORTIUM_CODE() + '.'));
   });
-  box(ticket ? 'Add your email' : 'Sign in or sign up', form); document.getElementById('rc-email').focus();
+  box(ticket ? 'One last step' : 'Use my email', form); document.getElementById('rc-email').focus();
 }
 const start = f => !me ? signIn(f) : !me.profile ? prefs(f) : f();
 
@@ -505,5 +532,5 @@ if (SOON && token && (API || TEST)) call('me').then(m => { if (!m.owner) return;
 else if (ON) (token ? call('me').then(setMe).catch(() => {}) : Promise.resolve()).then(fromOrcid);
 // the Sign in button in the top bar links here with ?signin=1
 try { const b = new URLSearchParams(location.search).get('back'); if (b && /^\/[\w\-./]*$/.test(b)) sessionStorage.setItem('ep-back', b); } catch (e) {}
-if (ON && /[?&]signin=1/.test(location.search)) { history.replaceState(null, '', location.pathname + location.hash); setTimeout(() => token ? mine() : signIn(mine), 0); }
+if (ON && /[?&]sign(in|up)=1/.test(location.search)) { const up = /[?&]signup=1/.test(location.search); history.replaceState(null, '', location.pathname + location.hash); setTimeout(() => token ? mine() : signIn(mine, null, up), 0); }
 })();

@@ -43,7 +43,7 @@ JEAPH is built by practitioners, programme officers, teachers and researchers. W
 ```{=html}
 <div class="jn-acct" id="j-acct">
   <div id="j-acct-out"><b>Have an Epinava account?</b> Sign in and your details fill in by themselves. You can sign in with an emailed code or with <b>ORCID</b>.
-    <span class="jn-acct-b"><a class="gj-btn" id="j-signin" href="#">Sign in or sign up</a></span>
+    <span class="jn-acct-b"><a class="gj-btn" id="j-signin" href="#">Sign in</a> <a class="gj-btn ghost" id="j-signup" href="#">Sign up</a></span>
     <small>New here? The same button lets you sign up first; your details are then used for every Epinava and JEAPH form.</small></div>
   <div id="j-acct-in" hidden>Signed in as <b id="j-acct-name"></b>. Your name, email, institution, country and ORCID iD are filled in from your profile: check them, then add the rest. <a href="../profile.html">Edit my profile</a></div>
 </div>
@@ -186,6 +186,7 @@ JEAPH is built by practitioners, programme officers, teachers and researchers. W
 
   // signed in: use the details given at sign-up
   $('j-signin').href = '../research_consortium.html?signin=1&back=' + encodeURIComponent(location.pathname + location.search);
+  $('j-signup').href = $('j-signin').href.replace('signin=1', 'signup=1');
   const put = (id, v) => { const e = $(id); if (e && v && (!e.value.trim() || (id === 'j-country' && e.value === 'India'))) { e.value = v; e.classList.add('af-filled'); } };
   const fillMe = m => {
     if (!m) return;

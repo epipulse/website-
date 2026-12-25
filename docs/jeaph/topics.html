@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Follow a broad topic (for example NCD → diabetes → type 2 diabetes treatment) down to a practice change, and see the world evidence and the JEAPH articles that led to it or were built on it.">
+
+<title>JEAPH Topic Explorer – JEAPH</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./brand/jeaph-mark.svg" rel="icon" type="image/svg+xml">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-6a013efee2e51a24b684de80b89e00c7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="gjph.css">
+<meta property="og:title" content="JEAPH Topic Explorer – JEAPH">
+<meta property="og:description" content="Follow a broad topic (for example NCD → diabetes → type 2 diabetes treatment) down to a practice change, and see the world evidence and the JEAPH articles that led to it or were built on it.">
+<meta property="og:site_name" content="JEAPH">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./brand/jeaph-logo-compact-white.svg" alt="Journal of Evidence and Action in Public Health" class="navbar-logo light-content">
+    <img src="./brand/jeaph-logo-compact-white.svg" alt="Journal of Evidence and Action in Public Health" class="navbar-logo dark-content">
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-articles" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Articles</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-articles">    
+        <li>
+    <a class="dropdown-item" href="./issues.html">
+ <span class="dropdown-text">Current issue</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./archive.html">
+ <span class="dropdown-text">All articles</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./network.html">
+ <span class="dropdown-text">Evidence network</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./topics.html">
+ <span class="dropdown-text">Topic explorer</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-authors" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Authors</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-authors">    
+        <li>
+    <a class="dropdown-item" href="./call-for-papers.html">
+ <span class="dropdown-text">Call for manuscripts</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./for-authors.html">
+ <span class="dropdown-text">Instructions for authors</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./path.html">
+ <span class="dropdown-text">Where does my article fit?</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./submit.html">
+ <span class="dropdown-text">Submit a manuscript</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./publishing.html">
+ <span class="dropdown-text">How publishing works</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./portal.html">
+ <span class="dropdown-text">My journal: follow and revise</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./status.html">
+ <span class="dropdown-text">Track your manuscript</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-reviewers" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Reviewers</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-reviewers">    
+        <li>
+    <a class="dropdown-item" href="./portal.html#reviewer">
+ <span class="dropdown-text">My reviews (sign in)</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./for-reviewers.html">
+ <span class="dropdown-text">Guidelines for reviewers</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./join.html">
+ <span class="dropdown-text">Become a reviewer or editor</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
+        <li>
+    <a class="dropdown-item" href="./about.html">
+ <span class="dropdown-text">About the journal</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./editorial-board.html">
+ <span class="dropdown-text">Editorial board</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./policies.html">
+ <span class="dropdown-text">Editorial policies</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./editorial-workflow.html">
+ <span class="dropdown-text">How the journal works</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./../index.html"> 
+<span class="menu-text">← Epinava</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./portal.html"> 
+<span class="menu-text">My journal</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./submit.html"> 
+<span class="menu-text">Submit</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">JEAPH Topic Explorer</h1>
+</div>
+
+<div>
+  <div class="description">
+    Follow a broad topic (for example NCD → diabetes → type 2 diabetes treatment) down to a practice change, and see the world evidence and the JEAPH articles that led to it or were built on it.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta column-page">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="gjph.js"></script>
+<style>
+.tp-tree { display:flex; flex-wrap:wrap; gap:.4rem; align-items:center; margin:1rem 0; font-size:.9rem; }
+.tp-tree button { border:1px solid var(--gj-line); background:#fff; border-radius:999px; padding:.3rem .8rem; cursor:pointer; font:inherit; }
+.tp-tree button.on { background:var(--gj-ink); color:#fff; border-color:var(--gj-ink); }
+.tp-tree button.has { border-color:var(--gj-gold); box-shadow:0 0 0 2px #f6e3a6 inset; }
+.tp-tree .sep { color:var(--gj-muted); }
+.tp-sub { display:flex; flex-wrap:wrap; gap:.4rem; margin:-.4rem 0 1rem; font-size:.85rem; }
+.tp-change { background:linear-gradient(135deg,#fff7dc,#fff); border:2px solid var(--gj-gold); border-radius:1rem; padding:1rem 1.3rem; margin:1rem 0; }
+.tp-change h3 { margin:.1rem 0 .4rem; }
+.tp-change .k { font-size:.75rem; text-transform:uppercase; letter-spacing:.06em; color:#7a5600; font-weight:800; }
+.tp-change .src { font-size:.8rem; color:var(--gj-muted); margin-top:.5rem; }
+.tp-svg { width:100%; height:auto; background:#fff; border:1px solid var(--gj-line); border-radius:1rem; }
+.tp-svg text { font-family:inherit; }
+.tp-lists { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:1rem; margin:1rem 0; }
+.tp-lists ol { padding-left:1.2rem; font-size:.86rem; }
+.tp-lists li { margin:.3rem 0; }
+.tp-trend { background:#fff; border:1px solid var(--gj-line); border-radius:1rem; padding:.8rem; }
+.tp-empty { background:var(--gj-card); border:1px dashed var(--gj-line); border-radius:1rem; padding:1.2rem; }
+@media (max-width: 900px) { .gj-net-wrap { grid-template-columns:1fr; } }
+</style>
+<p>Start from a <strong>broad topic</strong> and narrow it down. When a topic has seen a <strong>practice or policy change</strong>, the explorer lays out on a timeline the world evidence that led to it, the guidelines that adopted it, and the work published after it. JEAPH articles on the same question are added, so you can see whether this journal has contributed. Everything is linked by real citations (from OpenAlex). Click any point to light up the chain of evidence behind it and the work it led to.</p>
+<div class="gj-demo"><b>Prototype:</b> the worked example is <i>type 2 diabetes drug treatment</i>. World papers, citation links and counts are real (OpenAlex, NLM MeSH). JEAPH articles marked DEMO are demonstration entries.</div>
+
+<div class="tp-tree" id="tp-tree"></div>
+<div class="tp-sub" id="tp-sub"></div>
+<div id="tp-body"></div>
+
+<script>
+(async function () {
+  const {el} = GJ;
+  const [net, tp] = await Promise.all([GJ.load(), fetch(GJ.base + 'data/topics.json', {cache: 'no-cache'}).then(r => r.json())]);
+  const tree = tp.tree, byId = Object.fromEntries(tree.map(n => [n.id, n]));
+  const kids = id => tree.filter(n => n.parent === id);
+  const LANES = [
+    {id: 'landmark', label: 'Landmark trials', color: '#64748b'},
+    {id: 'trial', label: 'Outcome trials', color: '#0e7490'},
+    {id: 'synthesis', label: 'Meta-analyses', color: '#7c3aed'},
+    {id: 'policy', label: 'Guidelines & policy', color: '#b45309'},
+    {id: 'after', label: 'Published after the change', color: '#475569'},
+    {id: 'gjph', label: 'JEAPH articles', color: '#c2410c'}
+  ];
+  const laneOf = Object.fromEntries(LANES.map((l, i) => [l.id, i]));
+
+  const params = new URLSearchParams(location.search);
+  let current = params.get('node') && byId[params.get('node')] ? params.get('node') : 't2dm-tx';
+
+  function pathTo(id) { const p = []; while (id) { p.unshift(byId[id]); id = byId[id].parent; } return p; }
+  function threadCount(node) {
+    // JEAPH articles in this subtree: by thread or by MeSH overlap with the subtree terms
+    const ids = new Set([node.id]); let grew = true;
+    while (grew) { grew = false; for (const n of tree) if (n.parent && ids.has(n.parent) && !ids.has(n.id)) { ids.add(n.id); grew = true; } }
+    const nodes = tree.filter(n => ids.has(n.id));
+    const threads = new Set(nodes.map(n => n.thread || (n.topic)).filter(Boolean));
+    const terms = new Set(nodes.map(n => n.mesh_term));
+    return net.articles.filter(a => threads.has(a.thread) || (a.mesh || []).some(m => terms.has(m)));
+  }
+
+  function renderTree() {
+    const t = document.getElementById('tp-tree'), s = document.getElementById('tp-sub');
+    t.replaceChildren(); s.replaceChildren();
+    pathTo(current).forEach((n, i) => {
+      if (i) t.append(el('span', {class: 'sep'}, '›'));
+      t.append(el('button', {class: (n.id === current ? 'on ' : '') + (n.topic ? 'has' : ''), onclick: () => go(n.id)}, n.label));
+    });
+    const k = kids(current);
+    if (k.length) {
+      s.append(el('span', {style: 'color:var(--gj-muted)'}, 'Narrow down:'));
+      k.forEach(n => s.append(el('span', {class: 'tp-tree'}, el('button', {class: n.topic ? 'has' : '', onclick: () => go(n.id), title: n.topic ? 'Has a practice-change map' : ''}, n.label + (n.topic ? ' ★' : '')))));
+    }
+  }
+
+  function descTopic(id) { for (const k of kids(id)) { if (k.topic) return k; const d = descTopic(k.id); if (d) return d; } return null; }
+  function go(id) { current = id; history.replaceState(null, '', '?node=' + id); render(); }
+
+  function render() {
+    renderTree();
+    const body = document.getElementById('tp-body'); body.replaceChildren();
+    const node = byId[current];
+    const meshLink = node.mesh_id ? el('a', {href: `https://meshb.nlm.nih.gov/record/ui?ui=${node.mesh_id}`, target: '_blank', rel: 'noopener'}, `MeSH: ${node.mesh_term} (${node.mesh_id})`) : null;
+    const topic = node.topic && tp.topics.find(x => x.id === node.topic);
+    if (!topic) {
+      const arts = threadCount(node);
+      body.append(el('div', {class: 'tp-empty'},
+        el('h3', {style: 'margin-top:0'}, node.label), meshLink, el('p', {},
+          `${arts.length} JEAPH article${arts.length === 1 ? '' : 's'} sit under this topic. `,
+          node.thread ? el('a', {href: `network.html?thread=${node.thread}`}, 'See them in the evidence network →') : null),
+        el('p', {}, descTopic(current) ? el('span', {}, 'A practice-change map exists further down: ', el('a', {href: '#', onclick: e => { e.preventDefault(); go(descTopic(current).id); }}, descTopic(current).label + ' ★'), '.') :
+          'No practice-change map has been drawn for this topic yet. Editors add one when a guideline or policy changes; authors can start one with a letter or a review.'),
+        el('a', {class: 'gj-btn', href: 'submit.html' + (node.thread ? `?thread=${node.thread}` : '')}, 'Submit on this topic')));
+      if (arts.length) body.append(el('div', {class: 'gj-cards'}, arts.map(a => GJ.card(net, a))));
+      return;
+    }
+    drawTopic(body, topic, meshLink);
+  }
+
+  function drawTopic(body, t, meshLink) {
+    const c = t.change;
+    body.append(el('div', {class: 'tp-change'},
+      el('div', {class: 'k'}, '★ Practice change'),
+      el('h3', {}, c.title), el('p', {style: 'margin:.2rem 0'}, c.summary),
+      c.india_note ? el('p', {style: 'margin:.4rem 0 0'}, el('b', {}, 'India: '), c.india_note) : null,
+      el('div', {class: 'src'}, 'Sources: ', (c.sources || []).flatMap((s, i) => [i ? ' · ' : '', el('a', {href: s.url, target: '_blank', rel: 'noopener'}, s.label)]), meshLink ? [' · ', meshLink] : [])));
+    if (t.question) body.append(el('p', {}, el('b', {}, 'The question for this map: '), t.question));
+
+    // Nodes: world works + JEAPH articles
+    const gj = (t.jeaph || t.gjph || []).map(id => net.articles.find(a => a.id === id)).filter(Boolean);
+    const nodes = t.works.map(w => ({...w, kind: 'work', lane: laneOf[w.role]}))
+      .concat(gj.map(a => ({id: a.id, kind: 'gjph', lane: laneOf.gjph, year: +a.published.slice(0, 4) + (+a.published.slice(5, 7) - 1) / 12,
+        title: a.title, label: a.title, art: a, cited_by_count: 0})));
+    const nById = Object.fromEntries(nodes.map(n => [n.id, n]));
+    const links = t.links.filter(l => nById[l.source] && nById[l.target]).map(l => ({...l}));
+
+    const wrap = el('div', {class: 'gj-net-wrap'});
+    const svgBox = el('div', {});
+    const panel = el('div', {class: 'gj-panel'}, el('h4', {}, 'How to read this'),
+      el('p', {}, 'Left to right is time; each row is a kind of evidence. Arrows run from a paper to the earlier papers it cites. Bigger circles are cited more worldwide. Gold rings are guidelines and policies.'),
+      el('p', {}, el('b', {}, 'Click a guideline'), ' to see every trial and meta-analysis it rests on. ', el('b', {}, 'Click a trial'), ' to see which guidelines and later papers used it.'));
+    const key = el('div', {class: 'gj-key'}, LANES.map(l => el('span', {}, el('i', {class: 'gj-dot', style: `background:${l.color}`}), l.label)));
+    svgBox.append(key);
+    wrap.append(svgBox, panel); body.append(wrap);
+
+    const W = Math.max(svgBox.clientWidth || 800, 640), H = 680, M = {l: 150, r: 30, t: 20, b: 40};
+    const svg = d3.select(svgBox).append('svg').attr('class', 'tp-svg').attr('viewBox', `0 0 ${W} ${H}`);
+    const years = nodes.map(n => n.year).filter(Boolean);
+    const X0 = 2012.5; // older landmarks sit at the left edge, labelled with their real year
+    const x0 = d3.scaleLinear().domain([X0, 2026.8]).range([M.l + 30, W - M.r]);
+    const x = yr => x0(Math.max(yr, X0));
+    const laneH = (H - M.t - M.b) / LANES.length;
+    const y = i => M.t + laneH * (i + .5);
+    const r = d3.scaleSqrt().domain([0, d3.max(nodes, n => n.cited_by_count) || 1]).range([5, 20]);
+
+    svg.append('defs').append('marker').attr('id', 'tp-arr').attr('viewBox', '0 -4 8 8').attr('refX', 8).attr('markerWidth', 6).attr('markerHeight', 6).attr('orient', 'auto')
+      .append('path').attr('d', 'M0,-4L8,0L0,4').attr('fill', '#94a3b8');
+    LANES.forEach((l, i) => {
+      svg.append('rect').attr('x', 0).attr('y', M.t + laneH * i).attr('width', W).attr('height', laneH).attr('fill', i % 2 ? '#fafaf7' : '#fff');
+      svg.append('text').attr('x', 10).attr('y', y(i) + 4).attr('font-size', 12).attr('font-weight', 700).attr('fill', l.color).text(l.label);
+    });
+    svg.append('g').attr('transform', `translate(0,${H - M.b})`).call(d3.axisBottom(x0).tickFormat(d3.format('d')).ticks(Math.min(14, W / 70)));
+    svg.append('text').attr('x', x0(X0) - 4).attr('y', H - M.b + 28).attr('text-anchor', 'middle').attr('font-size', 10).attr('fill', '#64748b').text('earlier');
+    // Change marker: year of the first ADA/EASD consensus that broke the metformin-first rule
+    const changeYear = t.change_year || 2018.8;
+    svg.append('line').attr('x1', x(changeYear)).attr('x2', x(changeYear)).attr('y1', M.t).attr('y2', H - M.b).attr('stroke', '#e0a100').attr('stroke-width', 2).attr('stroke-dasharray', '6 4');
+    svg.append('text').attr('x', x(changeYear) + 5).attr('y', M.t + 12).attr('font-size', 11).attr('font-weight', 700).attr('fill', '#7a5600').text('Change begins');
+
+    nodes.forEach(n => { n.x = x(n.year || 2026); n.y = y(n.lane); });
+    const sim = d3.forceSimulation(nodes)
+      .force('x', d3.forceX(n => x(n.year || 2026)).strength(1))
+      .force('y', d3.forceY(n => y(n.lane)).strength(.25))
+      .force('c', d3.forceCollide(n => r(n.cited_by_count) + 3))
+      .stop();
+    for (let i = 0; i < 300; i++) {
+      sim.tick();
+      nodes.forEach(n => { const top = M.t + laneH * n.lane + 8, bot = top + laneH - 16; n.y = Math.max(top, Math.min(bot, n.y)); });
+    }
+
+    const linkSel = svg.append('g').selectAll('path').data(links).join('path')
+      .attr('fill', 'none').attr('stroke', l => l.kind === 'gjph-cites' ? '#c2410c' : '#94a3b8').attr('stroke-opacity', .35).attr('stroke-width', 1)
+      .attr('marker-end', 'url(#tp-arr)')
+      .attr('d', l => {
+        const s = nById[l.source], tg = nById[l.target];
+        const dx = tg.x - s.x, dy = tg.y - s.y, d = Math.hypot(dx, dy) || 1, rr = r(tg.cited_by_count) + 2;
+        const ex = tg.x - dx / d * rr, ey = tg.y - dy / d * rr;
+        return `M${s.x},${s.y} Q${(s.x + ex) / 2},${(s.y + ey) / 2 - 18} ${ex},${ey}`;
+      });
+    const nodeSel = svg.append('g').selectAll('g').data(nodes).join('g').attr('transform', n => `translate(${n.x},${n.y})`).style('cursor', 'pointer');
+    nodeSel.append('circle').attr('r', n => n.kind === 'gjph' ? 9 : r(n.cited_by_count))
+      .attr('fill', n => LANES[n.lane].color).attr('fill-opacity', n => n.role === 'after' && !n.india ? .55 : .9)
+      .attr('stroke', n => n.role === 'policy' || (n.art && (n.art.policy || n.art.actionable)) ? '#e0a100' : '#fff')
+      .attr('stroke-width', n => n.role === 'policy' || (n.art && (n.art.policy || n.art.actionable)) ? 3.5 : 1.5);
+    nodeSel.filter(n => n.role !== 'after').append('text').attr('y', n => -(n.kind === 'gjph' ? 9 : r(n.cited_by_count)) - 4).attr('text-anchor', 'middle')
+      .attr('font-size', 10.5).attr('fill', '#14211d').attr('paint-order', 'stroke').attr('stroke', '#fff').attr('stroke-width', 3)
+      .text(n => n.kind === 'gjph' ? 'JEAPH ' + n.id.slice(-3) : n.label + (n.year && n.year < X0 ? ` (${n.year})` : ''));
+    nodeSel.filter(n => n.india).append('text').attr('y', 4).attr('text-anchor', 'middle').attr('font-size', 9).attr('font-weight', 800).attr('fill', '#fff').text('IN');
+    nodeSel.append('title').text(n => `${n.title}${n.year ? ' (' + Math.floor(n.year) + ')' : ''}`);
+
+    // Chains: ancestors = what a node cites (transitively); descendants = what cites it
+    const out = {}, inn = {};
+    links.forEach(l => { (out[l.source] ||= []).push(l.target); (inn[l.target] ||= []).push(l.source); });
+    function reach(start, adj) { const seen = new Set([start]), q = [start]; while (q.length) for (const n of adj[q.shift()] || []) if (!seen.has(n)) { seen.add(n); q.push(n); } return seen; }
+
+    function select(n) {
+      const up = reach(n.id, out), down = reach(n.id, inn), on = new Set([...up, ...down]);
+      nodeSel.attr('opacity', d => on.has(d.id) ? 1 : .15);
+      linkSel.attr('stroke-opacity', l => (up.has(l.source) && up.has(l.target)) || (down.has(l.source) && down.has(l.target)) ? .85 : .04)
+        .attr('stroke-width', l => on.has(l.source) && on.has(l.target) ? 1.6 : 1);
+      const list = (ids, title) => {
+        const arr = [...ids].filter(i => i !== n.id).map(i => nById[i]).sort((a, b) => (a.year || 0) - (b.year || 0));
+        return arr.length ? [el('h5', {style: 'margin:.8rem 0 .2rem'}, `${title} (${arr.length})`), el('ul', {style: 'padding-left:1.1rem;margin:0'}, arr.map(m => el('li', {}, m.kind === 'gjph' ? 'JEAPH: ' : '', m.label, m.year ? ` (${Math.floor(m.year)})` : '')))] : [];
+      };
+      panel.replaceChildren(...[
+        el('div', {class: 'gj-meta'}, el('span', {class: 'gj-chip', style: `background:${LANES[n.lane].color}`}, LANES[n.lane].label), n.india ? el('span', {class: 'gj-badge'}, 'India') : null),
+        el('h4', {}, n.title),
+        n.kind === 'gjph'
+          ? [el('p', {}, el('b', {}, 'Addresses: '), n.art.problem), el('p', {}, el('b', {}, 'Contribution: '), n.art.contribution),
+             n.art.action ? el('p', {}, el('b', {}, 'Action: '), n.art.action) : null,
+             el('a', {class: 'gj-btn', href: GJ.articleUrl(n)}, 'Open the article map')]
+          : [el('p', {class: 'gj-meta'}, [n.first_author, n.venue, n.year].filter(Boolean).join(' · '), ` · cited ${(n.cited_by_count || 0).toLocaleString('en-IN')} times`),
+             n.doi ? el('a', {href: n.doi, target: '_blank', rel: 'noopener'}, 'Read (DOI) →') : el('a', {href: `https://openalex.org/${n.id}`, target: '_blank', rel: 'noopener'}, 'OpenAlex record →')],
+        list(up, 'Rests on'), list(down, 'Used by'),
+        el('p', {style: 'margin-top:.8rem'}, el('a', {href: '#', onclick: e => { e.preventDefault(); reset(); }}, 'Clear selection'))].flat(3).filter(Boolean));
+    }
+    function reset() { nodeSel.attr('opacity', 1); linkSel.attr('stroke-opacity', .35).attr('stroke-width', 1); }
+    nodeSel.on('click', (e, n) => select(n));
+    const anchor = nodes.find(n => n.citing_from);
+    if (anchor) select(anchor);
+
+    // Lists
+    const byRole = role => nodes.filter(n => n.role === role).sort((a, b) => a.year - b.year);
+    const li = n => el('li', {}, n.doi ? el('a', {href: n.doi, target: '_blank', rel: 'noopener'}, n.title) : n.title, ` (${n.year})`,
+      el('span', {class: 'gj-meta', style: 'display:inline'}, ` · cited ${(n.cited_by_count || 0).toLocaleString('en-IN')}`));
+    const after = byRole('after');
+    body.append(el('div', {class: 'tp-lists'},
+      el('div', {}, el('h3', {}, 'Evidence that led to the change'), el('ol', {}, [...byRole('landmark'), ...byRole('trial'), ...byRole('synthesis')].map(li))),
+      el('div', {}, el('h3', {}, 'Guidelines that adopted it'), el('ol', {}, byRole('policy').map(li))),
+      el('div', {}, el('h3', {}, 'Built on the change'),
+        el('p', {class: 'gj-meta'}, `Most-cited papers citing the ${anchor ? anchor.label : 'key guideline'}${anchor && anchor.cited_by_count ? ` (cited ${anchor.cited_by_count.toLocaleString('en-IN')} times in all)` : ''}, then work from India.`),
+        el('ol', {}, after.filter(n => !n.india).map(li)), el('h4', {}, 'From India'), el('ol', {}, after.filter(n => n.india).map(li)))));
+
+    // JEAPH contribution
+    body.append(el('h3', {}, 'What JEAPH has added'),
+      el('p', {}, gj.length ? `${gj.length} JEAPH article${gj.length > 1 ? 's' : ''} take this change to the Indian health system. Gaps on the path are open calls for papers.` : 'No JEAPH article on this topic yet.'));
+    body.append(GJ.pathway(net, null));
+    const have = new Set(gj.map(a => a.stage));
+    body.append(el('div', {class: 'gj-cover', style: 'margin-bottom:1rem'}, net.stages.map(s => have.has(s.id)
+      ? el('a', {class: 'gj-cell', style: `background:${GJ.STAGE_COLOR[s.id]}`, href: GJ.articleUrl(gj.find(a => a.stage === s.id))}, `${s.n}. ${s.label}`)
+      : el('a', {class: 'gj-cell gap', href: `submit.html?thread=${t.id}&stage=${s.id}`, title: 'Open gap: submit an article'}, `${s.n}. gap`))));
+    body.append(el('div', {class: 'gj-cards'}, gj.map(a => GJ.card(net, a))));
+
+    // Trend chart
+    if (t.trends && t.trends.length) {
+      const box = el('div', {class: 'tp-trend'}, el('h3', {style: 'margin:.2rem 0'}, 'How research attention moved'),
+        el('p', {class: 'gj-meta'}, 'Papers per year in OpenAlex matching each search (2026 is to date).'));
+      body.append(box);
+      const TW = Math.max(box.clientWidth - 20, 500), TH = 260, tm = {l: 55, r: 20, t: 10, b: 30};
+      const ts = d3.select(box).append('svg').attr('viewBox', `0 0 ${TW} ${TH}`).style('width', '100%');
+      const all = t.trends.flatMap(s => s.series);
+      const tx = d3.scaleLinear().domain(d3.extent(all, d => d[0])).range([tm.l, TW - tm.r]);
+      const ty = d3.scaleLinear().domain([0, d3.max(all, d => d[1])]).nice().range([TH - tm.b, tm.t]);
+      ts.append('g').attr('transform', `translate(0,${TH - tm.b})`).call(d3.axisBottom(tx).tickFormat(d3.format('d')));
+      ts.append('g').attr('transform', `translate(${tm.l},0)`).call(d3.axisLeft(ty).ticks(5).tickFormat(d3.format('~s')));
+      const colors = ['#64748b', '#0e7490'];
+      t.trends.forEach((s, i) => {
+        ts.append('path').datum(s.series).attr('fill', 'none').attr('stroke', colors[i % 2]).attr('stroke-width', 2.5).attr('d', d3.line().x(d => tx(d[0])).y(d => ty(d[1])));
+        const last = s.series[s.series.length - 1];
+        ts.append('text').attr('x', tx(last[0]) - 6).attr('y', ty(last[1]) - 8).attr('text-anchor', 'end').attr('font-size', 12).attr('font-weight', 700).attr('fill', colors[i % 2]).text(s.label);
+      });
+      ts.append('line').attr('x1', tx(changeYear)).attr('x2', tx(changeYear)).attr('y1', tm.t).attr('y2', TH - tm.b).attr('stroke', '#e0a100').attr('stroke-dasharray', '6 4');
+    }
+    if (t.unmatched && t.unmatched.length) body.append(el('p', {class: 'gj-meta'}, 'Not found in OpenAlex: ' + t.unmatched.join(', ')));
+  }
+
+  render();
+})();
+</script>
+<section id="how-a-topic-map-is-made" class="level2">
+<h2 class="anchored" data-anchor-id="how-a-topic-map-is-made">How a topic map is made</h2>
+<ol type="1">
+<li><strong>Topic tree.</strong> Broad areas follow the MeSH hierarchy (for example <em>Noncommunicable Diseases → Diabetes Mellitus → Type 2 → Hypoglycemic Agents</em>), so a map can be found from any level.</li>
+<li><strong>The change.</strong> Editors write a short, sourced statement of what changed in practice or policy, and when.</li>
+<li><strong>Seed evidence.</strong> Landmark trials, meta-analyses and the guidelines themselves are listed. The build script (<code>scripts/build_journal_network.py</code>) finds each one in OpenAlex and draws an arrow wherever one actually cites another.</li>
+<li><strong>After the change.</strong> The papers citing the key guideline are pulled in automatically: the most-cited ones first, then those from India.</li>
+<li><strong>JEAPH articles.</strong> Any JEAPH article whose MeSH terms overlap the topic joins the map, linked to the world papers it cites. Empty steps on the path become calls for papers.</li>
+</ol>
+<p>The data refreshes each time the build script runs. To propose a new topic map, write to the editors or <a href="./submit.html">submit a letter</a>.</p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script>
+(function () {  // "Report a mistake" button (report.js at the main website root, one level above the journal)
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  var s = document.createElement('script');
+  s.src = (m ? m.content : './') + '../report.js'; s.defer = true;
+  document.body.appendChild(s);
+  // account button in the top bar (account.js at the main website root)
+  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + '../account.js?v=4'; ac.defer = true; document.body.appendChild(ac);
+  // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
+  if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {
+    if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = '/site.webmanifest'; document.head.appendChild(mf); }
+    if (!document.querySelector('meta[name=theme-color]')) { var tc = document.createElement('meta'); tc.name = 'theme-color'; tc.content = '#0b2f2a'; document.head.appendChild(tc); }
+    if ('serviceWorker' in navigator && !location.pathname.startsWith('/calc/')) navigator.serviceWorker.register('/site-sw.js', {scope: '/'}).catch(function () {});
+  }
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/epinava\.org\/jeaph");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p><strong>Journal of Evidence and Action in Public Health</strong> · <em>Path to Action</em><br> Open access (CC BY 4.0) · Free to submit; fee only after acceptance, waivers on request · Online ISSN applied for</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="./about.html">
+<p>About</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./policies.html">
+<p>Policies</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./about.html#contact">
+<p>Contact</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

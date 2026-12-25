@@ -84,7 +84,7 @@ toc: false
           el('p', {class: 'pf-note'}, 'Your details are kept in Epinava\'s private Google Sheet, which only the organisers can open. You can ask us to delete them at any time.'))
       : el('section', {class: 'pf-card'}, el('h2', {}, 'You are not signed in'),
           el('p', {}, 'One account for the website, the JEAPH journal and the research consortium. Continue with ORCID (no email, no code) or with your email (a one-time code, no password). New here? The same button creates your account.'),
-          el('div', {class: 'pf-row'}, el('a', {class: 'pf-btn main', href: 'research_consortium.html?signin=1&back=/profile.html'}, 'Sign in or sign up')));
+          el('div', {class: 'pf-row'}, el('a', {class: 'pf-btn main', href: 'research_consortium.html?signin=1&back=/profile.html'}, 'Sign in'), el('a', {class: 'pf-btn', href: 'research_consortium.html?signup=1&back=/profile.html'}, 'Sign up')));
     box.replaceChildren(...[who, me && emailsCard(A, me), savedCard(A)].filter(Boolean));
     if (location.hash === '#saved') document.getElementById('saved').scrollIntoView();
   }
