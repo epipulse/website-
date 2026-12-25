@@ -12,7 +12,7 @@
   var standalone = function () { return matchMedia('(display-mode: standalone)').matches || matchMedia('(display-mode: minimal-ui)').matches || navigator.standalone === true; };
   if (q.get('app') === 'news') store('epi-app', 'news');
   var inApp = standalone() && store('epi-app') === 'news';
-  var page = /listen/.test(location.pathname) ? 'Listen' : /opportunities/.test(location.pathname) ? 'Calls and events' : 'Public health news';
+  var page = /listen/.test(location.pathname) ? 'Listen' : /opportunities/.test(location.pathname) ? 'Calls & events' : 'PH News';
 
   var css = document.createElement('style');
   css.textContent = [
@@ -37,6 +37,16 @@
     'html.epi-app .fd-ic{width:40px!important;height:40px!important}html.epi-app .fd-tabs svg{width:21px;height:21px}',
     'html.epi-app .fd-tabs a{font-size:.72rem}',
     'html.epi-app main.content{padding-top:.4rem}',
+    /* the tour */
+    '.na-lit{position:relative;z-index:1032;border-radius:14px;background:#fff;box-shadow:0 0 0 .4rem #fff,0 0 0 200vmax rgba(8,30,27,.66)!important}',
+    '.na-bar .na-lit,.fd-tabs .na-lit{background:transparent;box-shadow:0 0 0 .25rem #f2b632,0 0 0 200vmax rgba(8,30,27,.66)!important;border-radius:50%}',
+    'html.epi-app .fd-tabs:has(.na-lit),.na-bar:has(.na-lit){z-index:1033}',
+    'dialog.na-tour{inset:auto 0 0;width:min(100vw - 2rem,440px);max-width:none;margin:auto auto calc(96px + env(safe-area-inset-bottom));padding:1rem 1.1rem;border:0;border-radius:18px;background:#fff;color:#17302c;box-shadow:0 8px 30px rgba(0,0,0,.3)}',
+    'dialog.na-tour::backdrop{background:transparent}dialog.na-tour.dark::backdrop{background:rgba(8,30,27,.66)}',
+    '.na-tour h2{font-size:1.15rem;margin:0 0 .3rem;border:0;color:#0b2f2a}.na-tour p{margin:.3rem 0;font-size:.98rem}',
+    '.na-tour-foot{display:flex;align-items:center;justify-content:flex-end;gap:.8rem;margin-top:.9rem}.na-tour-foot span{margin-right:auto;color:#40544e;font-size:.9rem}',
+    '.na-tour-foot button{min-height:44px;padding:.3rem 1rem;border-radius:999px;font:inherit;font-weight:700;border:0}.na-next{background:#0e6b61;color:#fff}.na-skip{background:none;color:#0e6b61}',
+    '.na-bar button{flex:none}.na-bar{gap:.25rem}.na-bar img{margin-right:.35rem}',
     /* calls page: the closed Filters sheet must not peek above the bottom tabs */
     'html.epi-app .op-filters:not(.open){visibility:hidden}html.epi-app .op-filters{z-index:1045!important}'
   ].join('\n');
@@ -49,16 +59,57 @@
       bar.className = 'na-bar';
       bar.innerHTML = '<img src="/images/app/site-192.png" alt=""><h1></h1>' +
         '<button type="button" data-a="share" aria-label="Share"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>' +
-        '<button type="button" data-a="reload" aria-label="Refresh"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button>';
+        '<button type="button" data-a="reload" aria-label="Refresh"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></button>' +
+        '<button type="button" data-a="tour" aria-label="How to use"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.3a2.6 2.6 0 0 1 5 1c0 1.8-2.5 2.2-2.5 3.7M12 17.2h.01"/></svg></button>';
       bar.querySelector('h1').textContent = page;
       bar.addEventListener('click', function (e) {
         var b = e.target.closest('button'); if (!b) return;
         if (b.dataset.a === 'reload') location.reload();
-        else if (navigator.share) navigator.share({title: document.title, url: location.href.replace(/[?&]app=news/, '')}).catch(function () {});
+        else if (b.dataset.a === 'tour') tour();
+        else if (navigator.share) navigator.share({title: document.title, text: 'Daily public health news, an audio brief and funding calls, free from Epinava. Add it to your home screen:', url: location.href.replace(/[?&]app=news/, '')}).catch(function () {});
         else if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(function () { b.setAttribute('aria-label', 'Link copied'); });
       });
       document.body.insertBefore(bar, document.body.firstChild);
+      var seen = false; try { seen = !!localStorage.getItem('na-tour'); } catch (e) {}
+      if (!seen && /public_health_news/.test(location.pathname)) setTimeout(tour, 1500);
     };
+    /* the short tour: once, on the first open of the app, and again from the ? button */
+    var touring = false;
+    var tour = function () {
+      if (touring) return;
+      if (!/public_health_news/.test(location.pathname)) { location.href = '/public_health_news.html?tour=1'; return; }
+      touring = true; try { localStorage.setItem('na-tour', '1'); } catch (e) {}
+      var $ = function (s) { return document.querySelector(s); };
+      var steps = [
+        [null, 'Welcome to PH News', 'Public health headlines from WHO, CDC, ECDC and the Ministry of Health, checked by the Epinava team every morning.'],
+        [function () { return $('#news-search'); }, 'Find a story', 'Type a word such as TB, dengue or vaccine.'],
+        [function () { return $('#news-prefs'); }, 'Your topics first', 'Open Preferences and pick topics such as NCDs or maternal health. They come to the top, and the choice stays on this phone.'],
+        [function () { return $('.news-card'); }, 'Read and swipe', 'Tap a card to read it full screen, then swipe for the next one. Each card links to the original source.'],
+        [function () { return $('.fd-tabs a[data-tab=listen]'); }, 'Listen', 'A short audio brief of the day\'s stories, for the bus or the ward round.'],
+        [function () { return $('.fd-tabs a[data-tab=calls]'); }, 'Funding, courses and events', 'Grants, fellowships, workshops and conferences, with their closing dates.'],
+        [function () { return $('.na-bar [data-a=share]'); }, 'Share with colleagues', 'Send a story, or this app, on WhatsApp. Tap refresh for the latest news.']
+      ];
+      var i = 0, lit = null;
+      var d = document.createElement('dialog');
+      d.className = 'na-tour';
+      d.innerHTML = '<h2 tabindex="-1"></h2><p></p><div class="na-tour-foot"><span></span><button type="button" class="na-skip">Skip</button><button type="button" class="na-next">Next</button></div>';
+      var paint = function () {
+        var s = steps[i], el = s[0] && s[0]();
+        if (lit) lit.classList.remove('na-lit');
+        lit = el || null; d.classList.toggle('dark', !el);
+        if (el) { el.classList.add('na-lit'); var r = el.getBoundingClientRect(); if (!el.closest('.fd-tabs,.na-bar')) if (r.top < 70 || r.bottom > innerHeight - 260) scrollBy({top: r.top - 90, behavior: 'smooth'}); }
+        d.querySelector('h2').textContent = s[1]; d.querySelector('p').textContent = s[2];
+        d.querySelector('span').textContent = (i + 1) + ' of ' + steps.length;
+        d.querySelector('.na-next').textContent = i === steps.length - 1 ? 'Start' : 'Next';
+        d.querySelector('.na-skip').hidden = i === steps.length - 1;
+      };
+      d.querySelector('.na-next').onclick = function () { if (++i < steps.length) paint(); else d.close(); };
+      d.querySelector('.na-skip').onclick = function () { d.close(); };
+      d.addEventListener('close', function () { touring = false; if (lit) lit.classList.remove('na-lit'); d.remove(); scrollTo({top: 0, behavior: 'smooth'}); });
+      document.body.appendChild(d); paint(); if (d.showModal) d.showModal(); else d.setAttribute('open', '');
+      d.querySelector('.na-next').focus();
+    };
+    if (q.get('tour') === '1') setTimeout(function () { tour(); }, 1200);
     if (document.body) ready(); else document.addEventListener('DOMContentLoaded', ready);
     return;
   }
