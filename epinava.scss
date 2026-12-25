@@ -55,3 +55,9 @@ main.content p > .btn { margin: .3rem .5rem .3rem 0; }
 @media (min-width: 1200px) and (max-width: 1279px) { .navbar .nav-link { font-size: .84rem; } .navbar .navbar-nav .nav-link { padding-inline: .3rem !important; } }
 /* Long lines of code scroll inside their own box, so the page itself fits a phone */
 @media (max-width: 1260px) { main.content { max-width: 100%; } }
+
+/* phones: long web links wrap, wide tables scroll inside themselves (not the whole page) */
+main a.uri, main .csl-entry a, main li > a[href^="http"], main p > a[href^="http"] { overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  main table:not(.cov) { display: block; max-width: 100%; overflow-x: auto; }
+}
