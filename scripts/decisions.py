@@ -98,6 +98,12 @@ def load_extra(field):
     """Other lists kept beside the added items: "pairs" (same call or not), "sources" (pages to check), "ai" (answers from the laptop).
     For "sources" the Sheet's Sources tab comes first, then changes made in the admin app."""
     got = _load_doc("added", field)
+    if field == "ai":         # answers from the laptop's program (local-ai/check_cards.py), pushed as data/laptop_checks.json
+        try:
+            laptop = json.loads((ROOT / "data" / "laptop_checks.json").read_text(encoding="utf-8")).get("answers") or {}
+        except (OSError, ValueError):
+            laptop = {}
+        return {**laptop, **(got or {})}
     if field == "sources":
         sheet = (sheet_lists().get("sources") or {})
         return {**sheet, **(got or {})}

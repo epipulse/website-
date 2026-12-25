@@ -59,6 +59,11 @@ def main():
     rules = own if isinstance(own, str) and own.strip() else (ROOT / "data" / "review_rules.txt").read_text(encoding="utf-8")
     ids = {decisions.key_id("news", x["title"]): x for x in items}
     tips = {k: v for k, v in old.items() if k in ids}
+    try:      # suggestions made by the laptop's program (local-ai/check_cards.py) when Gemini could not
+        laptop = json.loads((ROOT / "data" / "laptop_checks.json").read_text(encoding="utf-8")).get("tips") or {}
+        tips.update({k: v for k, v in laptop.items() if k in ids and k not in tips})
+    except (OSError, ValueError):
+        pass
     todo = [x for k, x in ids.items() if k not in tips and k not in D]
     note = ""
     for i in range(0, len(todo), BATCH):

@@ -1421,6 +1421,7 @@ function cardHtml0(x) {
     ${x.from ? `<div class="meta">From the list: ${esc(x.from)}. Check the details on the funder's page.</div>` : ''}${x.amount ? `<div class="meta">Amount: ${esc(x.amount)}</div>` : ''}
     ${tp ? `<p class="tip ${tp.s}"><b>${tp.s === 'keep' ? 'Suggest keep' : 'Suggest hide'}</b>${tp.w ? ': ' + esc(tp.w) : ''}</p><div class="tags">${tp.t.map(t => `<label class="tag pick"><input type="checkbox" data-tg="${esc(t)}" checked> ${esc(t)}</label>`).join('')}</div>` : ''}
     ${sumHtml(x)}
+    ${isOpp ? lapNote(x) : ''}
     ${isOpp && stale(x) ? `<p class="ask-msg"><b>Changed since it was kept:</b> ${esc(Object.entries(x.changed.what).map(([f, v]) => `${({deadline_date: 'closing date', event_start: 'start date', event_end: 'end date', abstract_date: 'abstracts due', open_to: 'open to', open_countries: 'countries'})[f] || f} ${v[0] || 'not stated'} → ${v[1]}`).join('; '))}</p>` : ''}
     ${x.unconfirmed ? `<div class="nolink"><b>Source not confirmed:</b> ${esc(x.why)}. Readers can't see this card. Paste the funder's or organiser's own page:<input type="url" data-f="ln" placeholder="https://…" aria-label="Official page"></div>` : ''}
     <a class="open" href="${esc(x.url)}" target="_blank" rel="noopener">Open the ${x.unconfirmed ? 'news ' : ''}${isOpp ? 'announcement' : 'article'} ↗</a>
@@ -1436,7 +1437,16 @@ const kwMatch = x => { const w = kwWords(); if (!w.length) return true;
 let tips = {}, rulesText = '';
 fetch('data/review_rules.txt', {cache: 'no-cache'}).then(r => r.ok ? r.text() : '').then(t => { rulesText = t; }).catch(() => {});
 fetch('data/tips.json', {cache: 'no-cache'}).then(r => r.json()).then(t => { tips = t || {}; if (deck === 'news' && !$('adm-main').hidden) { $('stack').innerHTML = ''; draw(); } }).catch(e => console.error('lookups', e));
-const tip = x => x.kind === 'news' ? (extra.tips || {})[x.id] || tips[x.id] : null;
+let laptop = {};      // the free AI on the admin's laptop (local-ai/check_cards.py): card checks and headline suggestions
+fetch('data/laptop_checks.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : {}).then(t => { laptop = t || {}; if (!$('adm-main').hidden) { $('stack').innerHTML = ''; draw(); } }).catch(() => {});
+const tip = x => x.kind === 'news' ? (extra.tips || {})[x.id] || tips[x.id] || (laptop.tips || {})[x.id] : null;
+function lapNote(x) {
+  const c = (laptop.checks || {})[x.id]; if (!c || c.url !== x.url) return '';
+  const when = esc(day(c.at)), bits = [c.who ? 'Who can apply: ' + esc(c.who) : '', c.summary ? esc(c.summary) : ''].filter(Boolean).join('<br>');
+  if (c.notes && c.notes.length) return `<p class="tip hide"><b>Laptop AI read the page (${when}):</b> ${esc(c.notes.join('; '))}</p>${bits ? `<div class="meta">${bits}</div>` : ''}`;
+  if (c.status === 'not read') return `<div class="meta">Laptop AI could not read the page (${when}): ${esc(c.why || '')}</div>`;
+  return `<p class="tip keep"><b>Laptop AI read the page (${when}):</b> ${c.status === 'open' ? 'still open' : 'nothing differs from the card'}</p>${bits ? `<div class="meta">${bits}</div>` : ''}`;
+}
 const newsLeft = () => pending(news.filter(inShare));
 function drawTipBar() {
   const left = newsLeft(), hide = left.filter(x => (tip(x) || {}).s === 'hide').length, none = left.filter(x => !tip(x)).length;
