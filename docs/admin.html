@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.10">
+<meta name="generator" content="quarto-1.8.27">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,16 +10,10 @@
 
 <title>Epinava admin – Epinava</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -40,15 +34,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="./images/epinava-mark.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-cc287c8b7d8ab97f3337189ae99e163e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-eeecd62ab6273b3f8a72a4317a03faec.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,9 +71,13 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <!-- The colour of the health day (day-colour.js). Loaded before the page is drawn, so it never flashes green first. -->
+
 <script>
+
 document.write('<script src="' + ((document.querySelector('meta[name="quarto:offset"]') || {}).content || './') + 'day-colour.js?v=241224"><\/script>');
+
 </script>
+
 <meta name="robots" content="noindex, nofollow">
 
 
@@ -88,11 +86,11 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <meta property="og:site_name" content="Epinava">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-xl " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-xl " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -100,7 +98,8 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
     <img src="./images/epinava-logo.svg" alt="Epinava: Evidence, Equity, Action" class="navbar-logo dark-content">
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -297,7 +296,6 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
-            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -307,7 +305,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content" tabindex="-1">
+<main class="content column-page" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -596,8 +594,8 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
       <div data-part="awards">
       <h2 class="anchored">Active days and awards</h2>
       <p class="adm-small">Benefits follow total active days; streaks are for recognition. Times are in India time.</p>
-      <form id="aw-form" class="kw"><label>Cards for an active day <input type="number" id="aw-min" min="1" max="50"></label><label>Bronze, Silver, Gold (days) <input id="aw-days" pattern="\s*\d+\s*,\s*\d+\s*,\s*\d+\s*"></label><label>Streak badges (days) <input id="aw-streaks" pattern="\s*\d+\s*,\s*\d+\s*,\s*\d+\s*"></label><button type="submit" class="adm-btn ghost">Save</button> <span id="aw-ok" class="adm-small"></span></form>
-      <button type="button" class="adm-btn" id="aw-csv">Download volunteers (CSV)</button>
+      <p class="adm-small" id="aw-now"></p>
+      <button type="button" class="adm-btn ghost" id="aw-csv">Download volunteers (CSV, only if the Sheet is not set up)</button>
       </div>
     </section>
 
@@ -901,10 +899,11 @@ let me = null, owner = false, allowed = [], people = [], added = {};
 const addedRef = doc(db, 'public', 'added'), siteRef = doc(db, 'site', 'pages');       // site/pages: page changes, only the owner may read or write it
 let decisions = {}, news = [], opps = [], reports = [], deck = 'news', part = '', partOf = '', unsub = null, unsubR = null, lastAction = null;
 const done = {};   // reports handled in this session (instant feedback)
-const [newsData, oppData, bakedData, sheetCfg] = await Promise.all([
+const [newsData, oppData, bakedData, sheetCfg, AW] = await Promise.all([
   fetch('data/news.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({items: []})),
   fetch('data/decisions.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({items: {}})),
   fetch('data/sheet.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({})),
+  fetch('data/awards.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({})),     // award limits: set only in the certificates Sheet
   fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({latest: []})),
 ]);
 news = (newsData.items || []).map(x => ({kind: 'news', id: keyId('news', x.title), title: x.title, url: x.link, org: x.source, date: x.date, label: x.category, summary: x.summary || '', ai: !!x.ai_summary, edited: !!x.edited, lane: OppFields.newsLane(x.category, x.title, x.source)}));
@@ -1285,18 +1284,18 @@ $('a-list').addEventListener('click', async e => {
 const credit = () => (me && me.showName !== false && me.publicName) ? me.publicName : 'Epinava volunteer';
 $('me-swipe').addEventListener('change', e => { try { localStorage.setItem('epinava-swipe', e.target.checked ? 'on' : 'off'); } catch (_) { /* private window */ } });
 const work = () => Object.assign({}, decisions, Lookups.asWork(looks()));       // a finished look-up counts like a card
-const myStats = p => Awards.stats(Awards.tally(p.uid, work(), p.days), extra.awards);
+const myStats = p => Awards.stats(Awards.tally(p.uid, work(), p.days), AW);
 function drawAwards() {
-  const st = myStats(me), all = Awards.badges(st, extra.awards), s = Awards.settings(extra.awards), goal = all.filter(b => !b.got).sort((a, b) => (a.need - a.have) - (b.need - b.have))[0];
+  const st = myStats(me), all = Awards.badges(st, AW), s = Awards.settings(AW), goal = all.filter(b => !b.got).sort((a, b) => (a.need - a.have) - (b.need - b.have))[0];
   $('me-awards').innerHTML = `<div class="aw"><b>${st.active}</b> active day${st.active === 1 ? '' : 's'}</div><div class="aw"><b>${st.streak}</b> day${st.streak === 1 ? '' : 's'} in a row now</div><div class="aw"><b>${st.longest}</b> longest streak</div><div class="aw"><b>${st.cards}</b> cards reviewed</div>
     <p class="adm-small">A day counts when you review ${s.min} cards, or clear all that were waiting for you.${goal ? ` Next: <b>${esc(goal.name)}</b>, ${goal.need - goal.have} more day${goal.need - goal.have === 1 ? '' : 's'}.` : ' You have earned every badge. Thank you!'}${!st.streak && st.longest > 1 ? ' Your badges stay yours; a new streak can start today.' : ''}</p>
     ${all.map(b => `<div class="badge ${b.got ? 'got' : ''}" style="--tone:${b.tone}"><b>${esc(b.name)}</b><small>${b.got ? esc(b.text) : `${b.have} of ${b.need} days`}</small>${b.got ? `<button type="button" class="adm-btn ghost" data-badge="${esc(b.id)}">Share</button> <button type="button" class="adm-btn" data-cert="${esc(b.id)}">Certificate</button>` : ''}</div>`).join('')}`;
 }
 $('me-awards').addEventListener('click', async e => {
   const cert = e.target.dataset && e.target.dataset.cert;
-  if (cert) { const b = Awards.badges(myStats(me), extra.awards).find(x => x.id === cert); if (b && b.got) Awards.certificate(b, me.publicName || me.name || 'Epinava volunteer', Awards.settings(extra.awards), me.uid); return; }
+  if (cert) { const b = Awards.badges(myStats(me), AW).find(x => x.id === cert); if (b && b.got) Awards.certificate(b, me.publicName || me.name || 'Epinava volunteer', Awards.settings(AW), me.uid); return; }
   const id = e.target.dataset && e.target.dataset.badge; if (!id) return;
-  const b = Awards.badges(myStats(me), extra.awards).find(x => x.id === id); if (b && b.got) { const r = await Awards.share(b, credit()); e.target.textContent = {shared: 'Shared ✓', saved: 'Saved ✓', closed: 'Share'}[r] || 'Share'; }
+  const b = Awards.badges(myStats(me), AW).find(x => x.id === id); if (b && b.got) { const r = await Awards.share(b, credit()); e.target.textContent = {shared: 'Shared ✓', saved: 'Saved ✓', closed: 'Share'}[r] || 'Share'; }
 });
 function drawMe() {
   $('me-swipe').checked = swipeOn(); drawAwards();
@@ -1325,13 +1324,13 @@ const openTeam = new Set();
 $('team-list').addEventListener('toggle', e => { const d = e.target.closest('.tm'); if (d) d.open ? openTeam.add(d.dataset.uid) : openTeam.delete(d.dataset.uid); }, true);
 function drawTeam() {
   const st = Object.fromEntries(people.map(p => [p.uid, myStats(p)]));
-  const aw = Awards.settings(extra.awards); if (!$('aw-form').contains(document.activeElement)) { $('aw-min').value = aw.min; $('aw-days').value = aw.days.join(', '); $('aw-streaks').value = aw.streaks.join(', '); }
+  const aw = Awards.settings(AW); $('aw-now').innerHTML = `Limits now: an active day is ${aw.min}+ cards · Bronze, Silver, Gold at ${aw.days.join(', ')} active days · streak badges at ${aw.streaks.join(', ')} days. <b>To change them, edit the Levels tab (and "Cards for an active day" on the Start tab) of the certificates Sheet</b>; the website follows the next morning.`;
   const order = {pending: 0, volunteer: 1, removed: 2};
   drawTeamHelp();
   $('team-list').innerHTML = people.filter(p => p.uid !== (me && me.uid)).sort((a, b) => (order[a.role] ?? 3) - (order[b.role] ?? 3) || String(a.name).localeCompare(b.name)).map(p => `
     <details class="tm ${p.role === 'pending' ? 'pending' : ''}" data-uid="${esc(p.uid)}" ${openTeam.has(p.uid) || p.role === 'pending' ? 'open' : ''}>
       <summary><strong>${esc(p.name)}</strong> <span class="st ${esc(p.role)}">${{pending: 'Waiting', volunteer: 'Volunteer', removed: 'Removed'}[p.role] || ''}</span><small>${p.role === 'volunteer' ? esc([DECKS.filter(d => (p.decks || []).includes(d[0])).map(d => d[1]).join(', ') || 'no cards ticked yet', (p.lanes || []).join(', ') || 'all regions'].join(' · ')) : p.role === 'pending' ? 'signed in, waiting for you to assign work' : 'can no longer save anything'}</small></summary>
-      <div class="tm-in"><div class="who"><strong>${esc(p.name)}</strong><small>${esc(p.email)} · shown as “${esc(p.showName === false ? 'Epinava volunteer' : p.publicName)}” · ${st[p.uid].active} active days · streak ${st[p.uid].streak} (longest ${st[p.uid].longest}) · ${st[p.uid].cards} cards${Awards.badges(st[p.uid], extra.awards).filter(b => b.got).map(b => ` <span class="mini" style="--tone:${b.tone}">${esc(b.name)}</span>`).join('')}</small></div>
+      <div class="tm-in"><div class="who"><strong>${esc(p.name)}</strong><small>${esc(p.email)} · shown as “${esc(p.showName === false ? 'Epinava volunteer' : p.publicName)}” · ${st[p.uid].active} active days · streak ${st[p.uid].streak} (longest ${st[p.uid].longest}) · ${st[p.uid].cards} cards${Awards.badges(st[p.uid], AW).filter(b => b.got).map(b => ` <span class="mini" style="--tone:${b.tone}">${esc(b.name)}</span>`).join('')}</small></div>
       <select data-role aria-label="Role">${['pending', 'volunteer', 'removed'].map(r => `<option value="${r}" ${p.role === r ? 'selected' : ''}>${{pending: 'Waiting', volunteer: 'Volunteer', removed: 'Removed'}[r]}</option>`).join('')}</select>
       <div class="decks">${DECKS.map(([k, n]) => `<label><input type="checkbox" data-deckbox="${k}" ${(p.decks || []).includes(k) ? 'checked' : ''}> ${n}</label>`).join('')}</div>
       <div class="grp"><b>Regions</b><div class="decks">${laneBoxes(p.lanes, 'data-lanebox')}</div></div>
@@ -1375,11 +1374,6 @@ $('team-list').addEventListener('click', async e => {
 });
 const laneBoxes = (chosen, attr) => labelBoxes(OppFields.LANES, chosen, attr);
 const labelBoxes = (all, chosen, attr) => all.map(l => `<label><input type="checkbox" ${attr}="${esc(l)}" ${(chosen || []).includes(l) ? 'checked' : ''}> ${esc(l)}</label>`).join('');
-$('aw-form').addEventListener('submit', async e => {
-  e.preventDefault(); const nums = v => v.split(',').map(n => parseInt(n, 10)).filter(n => n > 0);
-  const awards = Awards.settings({min: +$('aw-min').value, days: nums($('aw-days').value), streaks: nums($('aw-streaks').value)});
-  try { await updateDoc(addedRef, {awards}); extra.awards = awards; $('aw-ok').textContent = 'Saved ✓'; drawTeam(); } catch (err) { $('aw-ok').textContent = 'Could not save: ' + (err.code || err.message); }
-});
 $('aw-csv').addEventListener('click', () => {
   const rows = people.filter(p => p.role === 'volunteer').map(p => { const s = myStats(p); return [p.publicName || p.name, p.email, s.active, s.streak, s.longest, s.cards]; });
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([Awards.csv(rows)], {type: 'text/csv'})); a.download = `epinava-volunteers-${new Date().toISOString().slice(0, 10)}.csv`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
@@ -1393,7 +1387,7 @@ async function saveStats() {
     for (const p of people) {
       const days = Awards.tally(p.uid, work(), p.days);
       if (Object.keys(days).length && !same(days, p.days)) { await updateDoc(doc(db, 'people', p.uid), {days}); p.days = days; }
-      const got = Awards.badges(myStats(p), extra.awards).filter(b => b.got).map(b => b.name);
+      const got = Awards.badges(myStats(p), AW).filter(b => b.got).map(b => b.name);
       if (got.length && p.showName !== false && p.role !== 'removed') badges[p.uid] = got;
     }
     if (!same(badges, extra.badges)) { await updateDoc(addedRef, {badges}); extra.badges = badges; }
@@ -1438,6 +1432,10 @@ let pruned = false, addedReady = false;
 async function prune() {
   if (pruned || !addedReady || !peopleReady || !Object.keys(decisions).length) return; pruned = true;
   if (!await saveStats()) return;            // volunteers' older days are kept before their decisions go
+  if (SITE_API && auth.currentUser) {          // the volunteer list for certificates: the Sheet checks with Google that this is the owner
+    const list = people.map(p => { const st = myStats(p); return {uid: p.uid, name: p.publicName || p.name || '', email: p.email || '', role: p.resigned ? 'removed' : p.role || 'pending', teams: p.teams || [], active: st.active, streak: st.streak, longest: st.longest, cards: st.cards}; });
+    auth.currentUser.getIdToken().then(t => fetch(SITE_API, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify({a: 'roster', t, people: list})})).catch(() => {});
+  }
   const answered = Object.keys(extra.ai || {}).filter(k => !(aiWaiting || []).some(p => p.id === k));
   const oldTips = Object.keys(extra.tips || {}).filter(k => !news.some(x => x.id === k)); if (oldTips.length) await updateDoc(addedRef, Object.fromEntries(oldTips.map(k => ['tips.' + k, deleteField()]))).catch(() => {});
   if (aiWaiting && answered.length) await updateDoc(addedRef, Object.fromEntries(answered.map(k => ['ai.' + k, deleteField()]))).catch(() => {});
@@ -2274,30 +2272,11 @@ document.addEventListener('keydown', e => {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/epinava\.org");
-      const newWindowLabel = "(opens in a new tab)";
-      const newWindowNoteId = "quarto-ext-newwindow-label";
-      // Links reference one hidden label through aria-describedby, so the
-      // announcement never changes their accessible name.
-      var describeNewWindow = (link) => {
-        if (!window.document.getElementById(newWindowNoteId)) {
-          var newWindowNote = window.document.createElement("span");
-          newWindowNote.id = newWindowNoteId;
-          newWindowNote.hidden = true;
-          newWindowNote.textContent = newWindowLabel;
-          window.document.body.appendChild(newWindowNote);
-        }
-        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
-        if (!describedBy.includes(newWindowNoteId)) {
-          describedBy.push(newWindowNoteId);
-          link.setAttribute("aria-describedby", describedBy.join(" "));
-        }
-      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-      window.quartoDecorateExternalLinks = function (root) {
-     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -2311,70 +2290,8 @@ document.addEventListener('keydown', e => {
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
-            describeNewWindow(link);
-          if (!link.classList.contains('no-external-icon')) {
-          }
         }
       }
-      };
-      window.quartoDecorateExternalLinks(window.document);
-    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
-    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
-    const hideOnEscAndFocusOut = {
-      name: 'hideOnEscAndFocusOut',
-      defaultValue: true,
-      fn(instance) {
-        const dismiss = () => {
-          // A show scheduled by the trigger delay would otherwise reopen it
-          instance.clearDelayTimeouts();
-          instance.hide();
-        };
-        const onKeyDown = (event) => {
-          if (event.key !== 'Escape') {
-            return;
-          }
-          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
-          // except an open reveal.js slide menu, which Esc should close too.
-          // The menu handles keys only when its keyboard option is on.
-          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
-            window.Reveal.getConfig().menu?.keyboard !== false;
-          if (!menuHandlesEsc) {
-            event.stopPropagation();
-          }
-          if (instance.popper.contains(window.document.activeElement)) {
-            // Disabled while refocusing so the focus trigger does not reopen it
-            instance.disable();
-            instance.reference.focus();
-            instance.enable();
-          }
-          dismiss();
-        };
-        const onFocusOut = (event) => {
-          const target = event.relatedTarget;
-          if (target && !instance.reference.contains(target) &&
-              !instance.popper.contains(target)) {
-            dismiss();
-          }
-        };
-        // On the trigger too: a click trigger (code-annotations: select) has no
-        // blur handling. Attached for the instance's lifetime so leaving the
-        // trigger also cancels a show still pending on the trigger delay.
-        instance.reference.addEventListener('focusout', onFocusOut);
-        return {
-          onShow() {
-            window.document.addEventListener('keydown', onKeyDown, true);
-            instance.popper.addEventListener('focusout', onFocusOut);
-          },
-          onHide() {
-            window.document.removeEventListener('keydown', onKeyDown, true);
-            instance.popper.removeEventListener('focusout', onFocusOut);
-          },
-          onDestroy() {
-            instance.reference.removeEventListener('focusout', onFocusOut);
-          },
-        };
-      },
-    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -2388,7 +2305,6 @@ document.addEventListener('keydown', e => {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
-        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -2551,54 +2467,44 @@ document.addEventListener('keydown', e => {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          // Each band is positioned against its own containing block, which is
-          // not the offsetParent of the lines, so place it from client rects.
-          const placeBand = (band, firstEl, lastEl, codeBlock) => {
-            const container = band.offsetParent;
-            if (container === null) {
-              return;
-            }
-            const containerRect = container.getBoundingClientRect();
-            // Reveal.js scales slides with a transform, so convert client
-            // pixels back to the CSS pixels of the container.
-            const scale = containerRect.height / container.offsetHeight || 1;
-            const firstRect = firstEl.getBoundingClientRect();
-            const lastRect = lastEl.getBoundingClientRect();
-            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
-            const height = (lastRect.bottom - firstRect.top) / scale;
-            band.style.top = top - 2 + "px";
-            band.style.height = height + 4 + "px";
-            if (codeBlock) {
-              // Without the copy button wrapper, the containing block is wider
-              // than the code block, so span the code block explicitly.
-              const blockRect = codeBlock.getBoundingClientRect();
-              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
-              band.style.width = blockRect.width / scale + "px";
-            }
-          };
+          let top = null;
+          let height = null;
+          let parent = null;
           if (lineIds.length > 0) {
-            const el = window.document.getElementById(lineIds[0]);
-            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const parent = el.parentElement.parentElement;
-            // cook up a div (if necessary) and position it
-            let div = window.document.getElementById("code-annotation-line-highlight");
-            if (div === null) {
-              div = window.document.createElement("div");
-              div.setAttribute("id", "code-annotation-line-highlight");
-              div.style.position = 'absolute';
-              parent.appendChild(div);
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
             }
-            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
-            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-            if (gutterDiv === null) {
-              gutterDiv = window.document.createElement("div");
-              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-              gutterDiv.style.position = 'absolute';
-              const codeCell = window.document.getElementById(targetCell);
-              const gutter = codeCell.querySelector('.code-annotation-gutter');
-              gutter.appendChild(gutterDiv);
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
             }
-            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -2696,9 +2602,6 @@ document.addEventListener('keydown', e => {
       }
     }
   });
-  </script>
-  <script type="application/javascript">
-  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

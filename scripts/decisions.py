@@ -155,5 +155,30 @@ def _load_doc(name, field="items"):
     return _value(doc.get("fields", {}).get(field, {})) or {}
 
 
+def bake_awards():
+    """data/awards.json: the award limits from the certificates Sheet (Levels tab), the only place they are set."""
+    try:
+        url = json.loads(SHEET.read_text(encoding="utf-8")).get("certificates_api", "")
+    except (OSError, ValueError):
+        url = ""
+    if not url.startswith("https://script.google.com/"):
+        return False
+    try:
+        with urllib.request.urlopen(f"{url}?a=levels", timeout=60) as r:
+            got = json.loads(r.read())
+        aw = got.get("awards") or {}
+        ok = isinstance(aw.get("min"), int) and all(isinstance(aw.get(k), list) and len(aw[k]) == 3 for k in ("days", "streaks"))
+    except Exception as e:
+        print(f"award limits not loaded: {e}")
+        return False
+    if not ok:
+        return False
+    body = json.dumps({"min": aw["min"], "days": aw["days"], "streaks": aw["streaks"]})
+    for out in ("data/awards.json", "docs/data/awards.json"):
+        (ROOT / out).write_text(body, encoding="utf-8")
+    return True
+
+
 if __name__ == "__main__":
     print(bake(["data/news.json", "data/opportunities.json"]), "decisions baked")
+    print("award limits copied" if bake_awards() else "award limits kept as they were")

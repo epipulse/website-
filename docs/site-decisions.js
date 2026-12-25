@@ -39,8 +39,8 @@
           if (cfg.projectId && cfg.apiKey) {
             const get = name => fetch(`https://firestore.googleapis.com/v1/projects/${cfg.projectId}/databases/(default)/documents/public/${name}?key=${cfg.apiKey}`)
               .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => val({mapValue: {fields: d.fields || {}}}) || {});
-            const [d, a, b] = await Promise.all([get('decisions'), get('added').catch(() => ({})), baked()]);
-            items = merge(b, d.items || {}); added = a.items || {}; extra = {pairs: a.pairs || {}, awards: a.awards || {}, badges: a.badges || {}, jobs: a.jobs || ''};
+            const [d, a, b, aw] = await Promise.all([get('decisions'), get('added').catch(() => ({})), baked(), fetch(base + 'data/awards.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : {}).catch(() => ({}))]);
+            items = merge(b, d.items || {}); added = a.items || {}; extra = {pairs: a.pairs || {}, awards: aw || {}, badges: a.badges || {}, jobs: a.jobs || ''};
           } else { items = await baked(); ok = Object.keys(items).length > 0; }
           if (ok) sessionStorage.setItem('epinava-decisions', JSON.stringify({at: Date.now(), items, added, extra}));
         } catch (_) { items = await baked(); ok = Object.keys(items).length > 0; /* Firebase unreachable: the decisions copied from the Sheet each morning; failing that, only cards marked as reviewed in the daily file */ }

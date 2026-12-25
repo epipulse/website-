@@ -70,4 +70,4 @@ jobs:
 
       - name: Keep the decisions for today's cards (from Firebase and the Sheet)
         if: ${{ !cancelled() }}
-        run: python scripts/decisions.py && scripts/commit_data.sh "Update card decisions" data/decisions.json docs/data/decisions.json
+        run: python scripts/decisions.py && scripts/commit_data.sh "Update card decisions and award limits" data/decisions.json docs/data/decisions.json data/awards.json docs/data/awards.json

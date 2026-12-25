@@ -272,8 +272,8 @@ include-in-header:
       <div data-part="awards">
       <h2>Active days and awards</h2>
       <p class="adm-small">Benefits follow total active days; streaks are for recognition. Times are in India time.</p>
-      <form id="aw-form" class="kw"><label>Cards for an active day <input type="number" id="aw-min" min="1" max="50"></label><label>Bronze, Silver, Gold (days) <input id="aw-days" pattern="\s*\d+\s*,\s*\d+\s*,\s*\d+\s*"></label><label>Streak badges (days) <input id="aw-streaks" pattern="\s*\d+\s*,\s*\d+\s*,\s*\d+\s*"></label><button type="submit" class="adm-btn ghost">Save</button> <span id="aw-ok" class="adm-small"></span></form>
-      <button type="button" class="adm-btn" id="aw-csv">Download volunteers (CSV)</button>
+      <p class="adm-small" id="aw-now"></p>
+      <button type="button" class="adm-btn ghost" id="aw-csv">Download volunteers (CSV, only if the Sheet is not set up)</button>
       </div>
     </section>
 
@@ -577,10 +577,11 @@ let me = null, owner = false, allowed = [], people = [], added = {};
 const addedRef = doc(db, 'public', 'added'), siteRef = doc(db, 'site', 'pages');       // site/pages: page changes, only the owner may read or write it
 let decisions = {}, news = [], opps = [], reports = [], deck = 'news', part = '', partOf = '', unsub = null, unsubR = null, lastAction = null;
 const done = {};   // reports handled in this session (instant feedback)
-const [newsData, oppData, bakedData, sheetCfg] = await Promise.all([
+const [newsData, oppData, bakedData, sheetCfg, AW] = await Promise.all([
   fetch('data/news.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({items: []})),
   fetch('data/decisions.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({items: {}})),
   fetch('data/sheet.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({})),
+  fetch('data/awards.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({})),     // award limits: set only in the certificates Sheet
   fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({latest: []})),
 ]);
 news = (newsData.items || []).map(x => ({kind: 'news', id: keyId('news', x.title), title: x.title, url: x.link, org: x.source, date: x.date, label: x.category, summary: x.summary || '', ai: !!x.ai_summary, edited: !!x.edited, lane: OppFields.newsLane(x.category, x.title, x.source)}));
@@ -961,18 +962,18 @@ $('a-list').addEventListener('click', async e => {
 const credit = () => (me && me.showName !== false && me.publicName) ? me.publicName : 'Epinava volunteer';
 $('me-swipe').addEventListener('change', e => { try { localStorage.setItem('epinava-swipe', e.target.checked ? 'on' : 'off'); } catch (_) { /* private window */ } });
 const work = () => Object.assign({}, decisions, Lookups.asWork(looks()));       // a finished look-up counts like a card
-const myStats = p => Awards.stats(Awards.tally(p.uid, work(), p.days), extra.awards);
+const myStats = p => Awards.stats(Awards.tally(p.uid, work(), p.days), AW);
 function drawAwards() {
-  const st = myStats(me), all = Awards.badges(st, extra.awards), s = Awards.settings(extra.awards), goal = all.filter(b => !b.got).sort((a, b) => (a.need - a.have) - (b.need - b.have))[0];
+  const st = myStats(me), all = Awards.badges(st, AW), s = Awards.settings(AW), goal = all.filter(b => !b.got).sort((a, b) => (a.need - a.have) - (b.need - b.have))[0];
   $('me-awards').innerHTML = `<div class="aw"><b>${st.active}</b> active day${st.active === 1 ? '' : 's'}</div><div class="aw"><b>${st.streak}</b> day${st.streak === 1 ? '' : 's'} in a row now</div><div class="aw"><b>${st.longest}</b> longest streak</div><div class="aw"><b>${st.cards}</b> cards reviewed</div>
     <p class="adm-small">A day counts when you review ${s.min} cards, or clear all that were waiting for you.${goal ? ` Next: <b>${esc(goal.name)}</b>, ${goal.need - goal.have} more day${goal.need - goal.have === 1 ? '' : 's'}.` : ' You have earned every badge. Thank you!'}${!st.streak && st.longest > 1 ? ' Your badges stay yours; a new streak can start today.' : ''}</p>
     ${all.map(b => `<div class="badge ${b.got ? 'got' : ''}" style="--tone:${b.tone}"><b>${esc(b.name)}</b><small>${b.got ? esc(b.text) : `${b.have} of ${b.need} days`}</small>${b.got ? `<button type="button" class="adm-btn ghost" data-badge="${esc(b.id)}">Share</button> <button type="button" class="adm-btn" data-cert="${esc(b.id)}">Certificate</button>` : ''}</div>`).join('')}`;
 }
 $('me-awards').addEventListener('click', async e => {
   const cert = e.target.dataset && e.target.dataset.cert;
-  if (cert) { const b = Awards.badges(myStats(me), extra.awards).find(x => x.id === cert); if (b && b.got) Awards.certificate(b, me.publicName || me.name || 'Epinava volunteer', Awards.settings(extra.awards), me.uid); return; }
+  if (cert) { const b = Awards.badges(myStats(me), AW).find(x => x.id === cert); if (b && b.got) Awards.certificate(b, me.publicName || me.name || 'Epinava volunteer', Awards.settings(AW), me.uid); return; }
   const id = e.target.dataset && e.target.dataset.badge; if (!id) return;
-  const b = Awards.badges(myStats(me), extra.awards).find(x => x.id === id); if (b && b.got) { const r = await Awards.share(b, credit()); e.target.textContent = {shared: 'Shared ✓', saved: 'Saved ✓', closed: 'Share'}[r] || 'Share'; }
+  const b = Awards.badges(myStats(me), AW).find(x => x.id === id); if (b && b.got) { const r = await Awards.share(b, credit()); e.target.textContent = {shared: 'Shared ✓', saved: 'Saved ✓', closed: 'Share'}[r] || 'Share'; }
 });
 function drawMe() {
   $('me-swipe').checked = swipeOn(); drawAwards();
@@ -1001,13 +1002,13 @@ const openTeam = new Set();
 $('team-list').addEventListener('toggle', e => { const d = e.target.closest('.tm'); if (d) d.open ? openTeam.add(d.dataset.uid) : openTeam.delete(d.dataset.uid); }, true);
 function drawTeam() {
   const st = Object.fromEntries(people.map(p => [p.uid, myStats(p)]));
-  const aw = Awards.settings(extra.awards); if (!$('aw-form').contains(document.activeElement)) { $('aw-min').value = aw.min; $('aw-days').value = aw.days.join(', '); $('aw-streaks').value = aw.streaks.join(', '); }
+  const aw = Awards.settings(AW); $('aw-now').innerHTML = `Limits now: an active day is ${aw.min}+ cards · Bronze, Silver, Gold at ${aw.days.join(', ')} active days · streak badges at ${aw.streaks.join(', ')} days. <b>To change them, edit the Levels tab (and "Cards for an active day" on the Start tab) of the certificates Sheet</b>; the website follows the next morning.`;
   const order = {pending: 0, volunteer: 1, removed: 2};
   drawTeamHelp();
   $('team-list').innerHTML = people.filter(p => p.uid !== (me && me.uid)).sort((a, b) => (order[a.role] ?? 3) - (order[b.role] ?? 3) || String(a.name).localeCompare(b.name)).map(p => `
     <details class="tm ${p.role === 'pending' ? 'pending' : ''}" data-uid="${esc(p.uid)}" ${openTeam.has(p.uid) || p.role === 'pending' ? 'open' : ''}>
       <summary><strong>${esc(p.name)}</strong> <span class="st ${esc(p.role)}">${{pending: 'Waiting', volunteer: 'Volunteer', removed: 'Removed'}[p.role] || ''}</span><small>${p.role === 'volunteer' ? esc([DECKS.filter(d => (p.decks || []).includes(d[0])).map(d => d[1]).join(', ') || 'no cards ticked yet', (p.lanes || []).join(', ') || 'all regions'].join(' · ')) : p.role === 'pending' ? 'signed in, waiting for you to assign work' : 'can no longer save anything'}</small></summary>
-      <div class="tm-in"><div class="who"><strong>${esc(p.name)}</strong><small>${esc(p.email)} · shown as “${esc(p.showName === false ? 'Epinava volunteer' : p.publicName)}” · ${st[p.uid].active} active days · streak ${st[p.uid].streak} (longest ${st[p.uid].longest}) · ${st[p.uid].cards} cards${Awards.badges(st[p.uid], extra.awards).filter(b => b.got).map(b => ` <span class="mini" style="--tone:${b.tone}">${esc(b.name)}</span>`).join('')}</small></div>
+      <div class="tm-in"><div class="who"><strong>${esc(p.name)}</strong><small>${esc(p.email)} · shown as “${esc(p.showName === false ? 'Epinava volunteer' : p.publicName)}” · ${st[p.uid].active} active days · streak ${st[p.uid].streak} (longest ${st[p.uid].longest}) · ${st[p.uid].cards} cards${Awards.badges(st[p.uid], AW).filter(b => b.got).map(b => ` <span class="mini" style="--tone:${b.tone}">${esc(b.name)}</span>`).join('')}</small></div>
       <select data-role aria-label="Role">${['pending', 'volunteer', 'removed'].map(r => `<option value="${r}" ${p.role === r ? 'selected' : ''}>${{pending: 'Waiting', volunteer: 'Volunteer', removed: 'Removed'}[r]}</option>`).join('')}</select>
       <div class="decks">${DECKS.map(([k, n]) => `<label><input type="checkbox" data-deckbox="${k}" ${(p.decks || []).includes(k) ? 'checked' : ''}> ${n}</label>`).join('')}</div>
       <div class="grp"><b>Regions</b><div class="decks">${laneBoxes(p.lanes, 'data-lanebox')}</div></div>
@@ -1051,11 +1052,6 @@ $('team-list').addEventListener('click', async e => {
 });
 const laneBoxes = (chosen, attr) => labelBoxes(OppFields.LANES, chosen, attr);
 const labelBoxes = (all, chosen, attr) => all.map(l => `<label><input type="checkbox" ${attr}="${esc(l)}" ${(chosen || []).includes(l) ? 'checked' : ''}> ${esc(l)}</label>`).join('');
-$('aw-form').addEventListener('submit', async e => {
-  e.preventDefault(); const nums = v => v.split(',').map(n => parseInt(n, 10)).filter(n => n > 0);
-  const awards = Awards.settings({min: +$('aw-min').value, days: nums($('aw-days').value), streaks: nums($('aw-streaks').value)});
-  try { await updateDoc(addedRef, {awards}); extra.awards = awards; $('aw-ok').textContent = 'Saved ✓'; drawTeam(); } catch (err) { $('aw-ok').textContent = 'Could not save: ' + (err.code || err.message); }
-});
 $('aw-csv').addEventListener('click', () => {
   const rows = people.filter(p => p.role === 'volunteer').map(p => { const s = myStats(p); return [p.publicName || p.name, p.email, s.active, s.streak, s.longest, s.cards]; });
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([Awards.csv(rows)], {type: 'text/csv'})); a.download = `epinava-volunteers-${new Date().toISOString().slice(0, 10)}.csv`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
@@ -1069,7 +1065,7 @@ async function saveStats() {
     for (const p of people) {
       const days = Awards.tally(p.uid, work(), p.days);
       if (Object.keys(days).length && !same(days, p.days)) { await updateDoc(doc(db, 'people', p.uid), {days}); p.days = days; }
-      const got = Awards.badges(myStats(p), extra.awards).filter(b => b.got).map(b => b.name);
+      const got = Awards.badges(myStats(p), AW).filter(b => b.got).map(b => b.name);
       if (got.length && p.showName !== false && p.role !== 'removed') badges[p.uid] = got;
     }
     if (!same(badges, extra.badges)) { await updateDoc(addedRef, {badges}); extra.badges = badges; }
@@ -1114,6 +1110,10 @@ let pruned = false, addedReady = false;
 async function prune() {
   if (pruned || !addedReady || !peopleReady || !Object.keys(decisions).length) return; pruned = true;
   if (!await saveStats()) return;            // volunteers' older days are kept before their decisions go
+  if (SITE_API && auth.currentUser) {          // the volunteer list for certificates: the Sheet checks with Google that this is the owner
+    const list = people.map(p => { const st = myStats(p); return {uid: p.uid, name: p.publicName || p.name || '', email: p.email || '', role: p.resigned ? 'removed' : p.role || 'pending', teams: p.teams || [], active: st.active, streak: st.streak, longest: st.longest, cards: st.cards}; });
+    auth.currentUser.getIdToken().then(t => fetch(SITE_API, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify({a: 'roster', t, people: list})})).catch(() => {});
+  }
   const answered = Object.keys(extra.ai || {}).filter(k => !(aiWaiting || []).some(p => p.id === k));
   const oldTips = Object.keys(extra.tips || {}).filter(k => !news.some(x => x.id === k)); if (oldTips.length) await updateDoc(addedRef, Object.fromEntries(oldTips.map(k => ['tips.' + k, deleteField()]))).catch(() => {});
   if (aiWaiting && answered.length) await updateDoc(addedRef, Object.fromEntries(answered.map(k => ['ai.' + k, deleteField()]))).catch(() => {});

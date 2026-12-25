@@ -1,7 +1,7 @@
 /* Volunteers' active days, streaks and badges, counted from their review decisions (India time).
    One card counts once. A day is active with at least `min` cards, or when the person cleared every card
    that was waiting for them. Older days are kept in the person's own record (field days), because review
-   decisions are deleted after 120 days. Settings live in public/added, field awards. */
+   decisions are deleted after 120 days. Limits are set only in the certificates Sheet (Levels tab), copied each morning to data/awards.json. */
 (function () {
   const DEFAULTS = {min: 3, days: [30, 90, 180], streaks: [7, 30, 100]}, NAMES = ['Bronze', 'Silver', 'Gold'], KEEP = 110;
   const settings = s => { const o = Object.assign({}, DEFAULTS, s || {}), nums = (v, d) => Array.isArray(v) && v.length === 3 && v.every(n => n > 0) ? v.map(Number).sort((a, b) => a - b) : d;
@@ -48,7 +48,7 @@
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = file.name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); return 'saved';
   }
   /* A printable A4 certificate for an earned badge (print, or "Save as PDF"). The wording comes from the award
-     settings in force now (admin > People > Awards), so a change of limits changes the certificates too. */
+     limits in force now (certificates Sheet, Levels tab), so a change of limits changes the certificates too. */
   function certificate(b, name, s, uid) {
     s = settings(s);
     const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
