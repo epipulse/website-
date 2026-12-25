@@ -105,7 +105,7 @@ main.content{max-width:1100px;margin-left:auto!important;margin-right:auto!impor
 .vl-guide{border-top:1px solid #d6e4de;padding:.6rem 0;margin:1rem 0 2rem}.vl-guide summary{cursor:pointer;font-weight:600;color:#0e6b61;min-height:40px;display:flex;align-items:center}
 @media(max-width:600px){.vl-hero .vl-btn{flex:1}}
 </style>
-<script src="site-decisions.js"></script>
+<script src="site-decisions.js?v=261225"></script>
 <script src="review-awards.js?v=261225"></script>
 <script>
 (async function () {

@@ -20,6 +20,11 @@
   }
   const base = (document.currentScript && document.currentScript.src || location.href).replace(/[^/]*$/, '');
   let pending = null;
+  // data/decisions.json: the robots' copy of the decisions for today's cards, from Firebase and the Sheet (the record).
+  // Firebase keeps only recent decisions; for the same card the newer one wins, so a change made in the Sheet counts.
+  const when = d => Date.parse(d && d.at) || 0;
+  const baked = () => fetch(base + 'data/decisions.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : {}).then(j => j.items || {}).catch(() => ({}));
+  function merge(sheet, fire) { const o = Object.assign({}, sheet); Object.entries(fire).forEach(([id, d]) => { if (!o[id] || when(d) >= when(o[id])) o[id] = d; }); return o; }
   function load() {
     if (pending) return pending;
     pending = (async () => {
@@ -34,11 +39,11 @@
           if (cfg.projectId && cfg.apiKey) {
             const get = name => fetch(`https://firestore.googleapis.com/v1/projects/${cfg.projectId}/databases/(default)/documents/public/${name}?key=${cfg.apiKey}`)
               .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => val({mapValue: {fields: d.fields || {}}}) || {});
-            const [d, a] = await Promise.all([get('decisions'), get('added').catch(() => ({}))]);
-            items = d.items || {}; added = a.items || {}; extra = {pairs: a.pairs || {}, awards: a.awards || {}, badges: a.badges || {}, jobs: a.jobs || ''};
-          } else ok = false;
+            const [d, a, b] = await Promise.all([get('decisions'), get('added').catch(() => ({})), baked()]);
+            items = merge(b, d.items || {}); added = a.items || {}; extra = {pairs: a.pairs || {}, awards: a.awards || {}, badges: a.badges || {}, jobs: a.jobs || ''};
+          } else { items = await baked(); ok = Object.keys(items).length > 0; }
           if (ok) sessionStorage.setItem('epinava-decisions', JSON.stringify({at: Date.now(), items, added, extra}));
-        } catch (_) { ok = false; /* offline: only cards already marked as reviewed in the daily file are shown */ }
+        } catch (_) { items = await baked(); ok = Object.keys(items).length > 0; /* Firebase unreachable: the decisions copied from the Sheet each morning; failing that, only cards marked as reviewed in the daily file */ }
       }
       const manual = kind => Object.entries(added).filter(([, x]) => x && x.k === kind && x.title).map(([id, x]) => Object.assign({_id: id}, x));
       return {ok, items, added, extra, manual, keyId, get: (kind, title) => items[keyId(kind, title)]};

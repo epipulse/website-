@@ -901,13 +901,31 @@ let me = null, owner = false, allowed = [], people = [], added = {};
 const addedRef = doc(db, 'public', 'added'), siteRef = doc(db, 'site', 'pages');       // site/pages: page changes, only the owner may read or write it
 let decisions = {}, news = [], opps = [], reports = [], deck = 'news', part = '', partOf = '', unsub = null, unsubR = null, lastAction = null;
 const done = {};   // reports handled in this session (instant feedback)
-const [newsData, oppData] = await Promise.all([
+const [newsData, oppData, bakedData, sheetCfg] = await Promise.all([
   fetch('data/news.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({items: []})),
+  fetch('data/decisions.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({items: {}})),
+  fetch('data/sheet.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({})),
   fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({latest: []})),
 ]);
 news = (newsData.items || []).map(x => ({kind: 'news', id: keyId('news', x.title), title: x.title, url: x.link, org: x.source, date: x.date, label: x.category, summary: x.summary || '', ai: !!x.ai_summary, edited: !!x.edited, lane: OppFields.newsLane(x.category, x.title, x.source)}));
 const oppCard = x => ({kind: 'opportunity', id: keyId('opportunity', x.title), title: x.title, url: x.url, org: x.org, date: x.date, label: x.type, region: x.region, place: x.place || '', open: x.open_to || '', countries: x.open_countries || '', lane: OppFields.lane(x), areas: OppFields.areas(x.areas), job: OppFields.isJob(x), quals: x.quals || [], advert: x.advert || '', audience: OppFields.audiences(x.audience), supports: x.supports || [], govt_college: x.govt_college || '', type: x.type || '', deadline: x.deadline_date || '', rolling: !!x.rolling, es: x.event_start || '', ee: x.event_end || '', ab: x.abstract_date || '', event: EVENT_RX.test(x.type), conf: /conference|symposium|congress|summit/i.test(x.type + ' ' + x.title), roundup: OppFields.isRoundup(x.title), from: x.from || '', summary: x.summary || x.note || '', edited: !!x.edited, direct: !!x.direct, original: !!x.original, unconfirmed: !!x.unconfirmed, why: x.why || '', changed: x.changed || null, merged: x.merged || [], own: x.own || null, amount: x.amount || ''});
 let robotOpps = [], pairs = {}, extra = {};
+/* ---------- the Sheet is the record ----------
+   Every decision and task is copied to the Epinava Site Sheet (Cards and Volunteers tabs): this page asks for a copy after
+   changes (toSheet), and the Sheet also copies every 15 minutes. Firebase keeps only what is still being worked on: the
+   owner's clean-up (prune) removes a hidden card's decision after 1 day and a kept one's after 7 days, but only once the
+   Sheet has it and the robots' copy for the website (data/decisions.json) has it or the card has left the site.
+   Until then, and after, this page sees both: decisions = Sheet copy + Firebase, the newer one winning. */
+let fireD = {}, fireSeen = 0, sheetAsk = 0, sheetTimer = 0;
+const SITE_API = /^https:\/\/script\.google\.com\//.test(sheetCfg.site_api || '') ? sheetCfg.site_api : '';
+const atMs = d => !d || !d.at ? 0 : d.at.toMillis ? d.at.toMillis() : Date.parse(d.at) || 0;
+const sheetD = Object.fromEntries(Object.entries(bakedData.items || {}).map(([id, d]) => [id, Object.assign({}, d, {_sheet: true, at: {toMillis: () => Date.parse(d.at) || 0}})]));
+function withSheet(fire) { const o = Object.assign({}, sheetD); Object.entries(fire).forEach(([id, d]) => { if (!o[id] || atMs(d) >= atMs(o[id])) o[id] = d; }); return o; }
+function toSheet() {
+  if (!SITE_API) return; clearTimeout(sheetTimer);
+  sheetTimer = setTimeout(() => { if (Date.now() - sheetAsk < 90e3) return toSheet(); sheetAsk = Date.now();
+    fetch(SITE_API, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify({a: 'sync'})}).catch(() => {}); }, 20e3);
+}
 
 const wantDeck = location.hash.slice(1);
 const isUnsure = x => (decisions[x.id] || {}).s === 'unsure';
@@ -1047,9 +1065,9 @@ onAuthStateChanged(auth, async user => {
   if (owner) AdminMentors.start({counts});
   if (owner) AdminVideos.start({db, doc, setDoc, onSnapshot, serverTimestamp});
   if (owner) { loadTeam(); setDoc(ref, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); setDoc(addedRef, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); }   // creates the shared documents on first use
-  onSnapshot(addedRef, snap => { extra = snap.data() || {}; added = extra.items || {}; pairs = extra.pairs || {}; addedReady = true; buildOpps(); showTabs(); fillAddKinds(); if (owner) { prune(); if (!autoAI.done) { autoAI.done = true; autoAI(); } } if (deck === 'add') drawAddList(); else if (deck === 'looks') { if (!$('looks').contains(document.activeElement) || !/INPUT|SELECT/.test(document.activeElement.tagName)) draw(); } else if (!document.querySelector('.card')) draw(); else counts(); }, () => {});
+  onSnapshot(addedRef, snap => { if (addedReady) toSheet(); extra = snap.data() || {}; added = extra.items || {}; pairs = extra.pairs || {}; addedReady = true; buildOpps(); showTabs(); fillAddKinds(); if (owner) { prune(); if (!autoAI.done) { autoAI.done = true; autoAI(); } } if (deck === 'add') drawAddList(); else if (deck === 'looks') { if (!$('looks').contains(document.activeElement) || !/INPUT|SELECT/.test(document.activeElement.tagName)) draw(); } else if (!document.querySelector('.card')) draw(); else counts(); }, () => {});
   fillAddKinds();
-  unsub = onSnapshot(ref, snap => { decisions = (snap.data() || {}).items || {}; if (owner) prune(); if (!document.querySelector('.card[style*="opacity: 0"]')) draw(); });
+  unsub = onSnapshot(ref, snap => { fireD = (snap.data() || {}).items || {}; decisions = withSheet(fireD); if (fireSeen++) toSheet(); if (owner) prune(); if (!document.querySelector('.card[style*="opacity: 0"]')) draw(); });
 });
 
 const tabs = () => [...document.querySelectorAll('.adm-tabs [data-deck]')];
@@ -1424,9 +1442,19 @@ async function prune() {
   const oldTips = Object.keys(extra.tips || {}).filter(k => !news.some(x => x.id === k)); if (oldTips.length) await updateDoc(addedRef, Object.fromEntries(oldTips.map(k => ['tips.' + k, deleteField()]))).catch(() => {});
   if (aiWaiting && answered.length) await updateDoc(addedRef, Object.fromEntries(answered.map(k => ['ai.' + k, deleteField()]))).catch(() => {});
   const cutoff = Date.now() - 120 * 864e5, del = {};
-  Object.entries(decisions).forEach(([id, d]) => { if (!(added[id] || {}).hold && !news.some(x => x.id === id) && !opps.some(x => x.id === id) && d.at && d.at.toMillis && d.at.toMillis() < cutoff) del['items.' + id] = deleteField(); });
+  if (SITE_API) {
+    const feed = await fetch(SITE_API + '?a=decisions').then(r => r.json()).then(j => j.ok ? j.items || {} : null).catch(() => null);
+    if (feed) Object.entries(fireD).forEach(([id, d]) => {
+      const age = Date.now() - atMs(d), f = feed[id];
+      if ((added[id] || {}).hold || !atMs(d) || !f || (Date.parse(f.at) || 0) < atMs(d) - 1000) return;     // not in the Sheet yet (or older there)
+      if (!(sheetD[id] || !cardExists(id))) return;                                                        // the website's copy does not have it yet
+      const task = (extra.assign || {})[id]; if (task && Date.now() - (task.at || 0) < 7 * 864e5) return;   // a task's card stays while it counts on the Team page this week
+      if ((d.s === 'hidden' && age > 864e5) || (d.s !== 'hidden' && d.s !== 'unsure' && age > 7 * 864e5)) del['items.' + id] = deleteField();
+    });
+  }
+  Object.entries(fireD).forEach(([id, d]) => { if (!(added[id] || {}).hold && !news.some(x => x.id === id) && !opps.some(x => x.id === id) && d.at && d.at.toMillis && d.at.toMillis() < cutoff) del['items.' + id] = deleteField(); });
   // the shared list has a size limit of 1 MB: when it grows large, hidden headlines older than a month go first
-  if (JSON.stringify(decisions).length > 6e5) Object.entries(decisions).forEach(([id, d]) => { if (d.k === 'news' && d.s === 'hidden' && !news.some(x => x.id === id) && d.at && d.at.toMillis && d.at.toMillis() < Date.now() - 30 * 864e5) del['items.' + id] = deleteField(); });
+  if (JSON.stringify(fireD).length > 6e5) Object.entries(fireD).forEach(([id, d]) => { if (d.k === 'news' && d.s === 'hidden' && !news.some(x => x.id === id) && d.at && d.at.toMillis && d.at.toMillis() < Date.now() - 30 * 864e5) del['items.' + id] = deleteField(); });
   if (Object.keys(del).length) await updateDoc(ref, del).catch(() => {});
   // imported calls that were hidden, or closed over a week ago, are no longer needed
   const old = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10), gone = {};
@@ -2155,23 +2183,41 @@ document.addEventListener('keydown', e => {
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script>
+
 (function () {  // "Report a mistake" button (report.js at the website root)
+
   var m = document.querySelector('meta[name="quarto:offset"]');
+
   var s = document.createElement('script');
+
   s.src = (m ? m.content : './') + 'report.js'; s.defer = true;
+
   document.body.appendChild(s);
+
   // anonymous visit counter, off until its account is set (visits.js)
+
   // account button in the top bar (account.js)
+
   var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=4'; ac.defer = true; document.body.appendChild(ac);
+
   if (!window.EpinavaVisits) { var v = document.createElement('script'); v.src = (m ? m.content : './') + 'visits.js'; v.defer = true; document.body.appendChild(v); }
+
   // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
+
   if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {
+
     if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = '/site.webmanifest'; document.head.appendChild(mf); }
+
     if (!document.querySelector('meta[name=theme-color]')) { var tc = document.createElement('meta'); tc.name = 'theme-color'; tc.content = '#0b2f2a'; document.head.appendChild(tc); }
+
     if ('serviceWorker' in navigator && !location.pathname.startsWith('/calc/')) navigator.serviceWorker.register('/site-sw.js', {scope: '/'}).catch(function () {});
+
   }
+
 })();
+
 </script>
+
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

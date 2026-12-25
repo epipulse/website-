@@ -308,6 +308,18 @@ def carry_over(items, before, today):
 
 def main(apply_only=False, more=()):
     standing = json.loads(CURATED.read_text(encoding="utf-8"))
+    sheet = decisions.sheet_lists().get("standing") or []        # the Standing calls tab: it wins for the same title
+    if sheet:
+        by = {x["title"].strip().lower(): x for x in standing}
+        for x in sheet:
+            t = str(x.get("title", "")).strip().lower()
+            if not t:
+                continue
+            if x.pop("on", True) is False:
+                by.pop(t, None)
+            else:
+                by[t] = {k: v for k, v in x.items() if v not in ("", [])}
+        standing = list(by.values())
     previous = {}
     if OUT_FILES[0].exists():
         try:

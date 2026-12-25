@@ -19,6 +19,8 @@ project:
     - data/look_results.json
     - data/policy.json
     - data/pages.json
+    - data/decisions.json
+    - data/sheet.json
     - data/site_changes.json
     - data/page-text/*.json
     - opp-share.js

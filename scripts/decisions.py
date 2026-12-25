@@ -44,9 +44,49 @@ def _value(v):
     return None
 
 
+SHEET = ROOT / "data" / "sheet.json"     # {"site_api": "<Epinava Site web app /exec address>"}; empty: Firebase only
+
+
+def _when(d):
+    """A decision's time as an ISO string (Firebase gives a timestamp string, the Sheet an ISO string)."""
+    return str((d or {}).get("at") or "")
+
+
+def _sheet(what):
+    try:
+        url = json.loads(SHEET.read_text(encoding="utf-8")).get("site_api", "")
+    except (OSError, ValueError):
+        return {}
+    if not url.startswith("https://script.google.com/"):
+        return {}
+    try:
+        with urllib.request.urlopen(f"{url}?a={what}", timeout=60) as r:
+            out = json.loads(r.read())
+        return out if out.get("ok") else {}
+    except Exception as e:  # the Sheet is a second copy: carry on with Firebase alone
+        print(f"sheet {what} not loaded: {e}")
+        return {}
+
+
+_merged = None
+
+
 def load():
-    """Return {id: decision}. Empty if Firebase is not set up or cannot be reached."""
-    return _load_doc("decisions")
+    """Return {id: decision}: Firebase (recent) and the Sheet (the record, which keeps older ones after the
+    website has cleared them). For the same card the newer decision wins, so an owner change in the Sheet counts."""
+    global _merged
+    if _merged is None:
+        fire, sheet = _load_doc("decisions"), (_sheet("decisions").get("items") or {})
+        _merged = dict(sheet)
+        for id_, d in fire.items():
+            if id_ not in _merged or _when(d) >= _when(_merged[id_]):
+                _merged[id_] = d
+    return _merged
+
+
+def sheet_lists():
+    """The Sources and Standing calls tabs of the Sheet: {"sources": {id: {...}}, "standing": [...]}."""
+    return _sheet("lists")
 
 
 def load_added():
@@ -55,8 +95,46 @@ def load_added():
 
 
 def load_extra(field):
-    """Other lists kept beside the added items: "pairs" (same call or not), "sources" (pages to check), "ai" (answers from the laptop)."""
-    return _load_doc("added", field)
+    """Other lists kept beside the added items: "pairs" (same call or not), "sources" (pages to check), "ai" (answers from the laptop).
+    For "sources" the Sheet's Sources tab comes first, then changes made in the admin app."""
+    got = _load_doc("added", field)
+    if field == "sources":
+        sheet = (sheet_lists().get("sources") or {})
+        return {**sheet, **(got or {})}
+    return got
+
+
+def bake(paths):
+    """Write data/decisions.json: the decisions for the cards in today's files, so the website still knows them
+    after they leave Firebase (it keeps only recent ones; the Sheet keeps all)."""
+    D, keep = load(), {}
+    try:      # if Firebase or the Sheet could not be reached today, yesterday's copy still counts
+        before = json.loads((ROOT / "data" / "decisions.json").read_text(encoding="utf-8")).get("items", {})
+    except (OSError, ValueError):
+        before = {}
+    D = {**before, **D}
+    for p in paths:
+        try:
+            items = json.loads((ROOT / p).read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        items = items.get("items", []) if isinstance(items, dict) else items
+        for x in items:
+            if not isinstance(x, dict) or not x.get("title"):
+                continue
+            for kind in ("news", "opportunity"):
+                id_ = key_id(kind, x["title"])
+                if id_ in D:
+                    keep[id_] = {k: v for k, v in D[id_].items() if k not in ("by",)}
+    for id_, x in load_added().items():
+        if id_ in D:
+            keep[id_] = {k: v for k, v in D[id_].items() if k not in ("by",)}
+    body = json.dumps({"items": keep}, ensure_ascii=False, separators=(",", ":"))
+    for out in ("data/decisions.json", "docs/data/decisions.json"):
+        (ROOT / out).parent.mkdir(parents=True, exist_ok=True)
+        (ROOT / out).write_text(body, encoding="utf-8")
+    return len(keep)
+
 
 
 def _load_doc(name, field="items"):
@@ -75,3 +153,7 @@ def _load_doc(name, field="items"):
         print(f"admin {name} not loaded: {e}")
         return {}
     return _value(doc.get("fields", {}).get(field, {})) or {}
+
+
+if __name__ == "__main__":
+    print(bake(["data/news.json", "data/opportunities.json"]), "decisions baked")
