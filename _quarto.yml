@@ -106,6 +106,12 @@ website:
       - href: jeaph/index.html
         text: JEAPH journal
     right:
+      - icon: instagram
+        href: https://www.instagram.com/epinavaorg/
+        aria-label: Epinava on Instagram
+      - icon: youtube
+        href: https://www.youtube.com/@epinavaorg
+        aria-label: Epinava on YouTube
       - icon: github
         href: https://github.com/epipulse/website-
         aria-label: Source on GitHub
