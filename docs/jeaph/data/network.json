@@ -1,0 +1,2203 @@
+{
+ "journal": "Journal of Evidence and Action in Public Health (JEAPH)",
+ "levels": [
+  {
+   "n": 1,
+   "id": "gap",
+   "name": "Detection and diagnosis",
+   "question": "What public health problem or evidence gap needs attention?"
+  },
+  {
+   "n": 2,
+   "id": "descriptive",
+   "name": "Descriptive",
+   "question": "How big is it, who is affected, where and when?"
+  },
+  {
+   "n": 3,
+   "id": "discovery",
+   "name": "Discovery",
+   "question": "Why does it happen?"
+  },
+  {
+   "n": 4,
+   "id": "development",
+   "name": "Development",
+   "question": "What could work, and does it work?"
+  },
+  {
+   "n": 5,
+   "id": "delivery",
+   "name": "Delivery",
+   "question": "How do we make it work at scale and in policy?"
+  }
+ ],
+ "stages": [
+  {
+   "id": "signal",
+   "n": 1,
+   "label": "Gap identification",
+   "question": "What public health problem or evidence gap needs attention?",
+   "level": 1
+  },
+  {
+   "id": "measure",
+   "n": 2,
+   "label": "Burden and distribution",
+   "question": "How large is the problem, and whom does it affect?",
+   "level": 2
+  },
+  {
+   "id": "understand",
+   "n": 3,
+   "label": "Determinants",
+   "question": "What causes it, and which factors change the risk?",
+   "level": 3
+  },
+  {
+   "id": "solution",
+   "n": 4,
+   "label": "Intervention development",
+   "question": "What intervention could address it?",
+   "level": 4
+  },
+  {
+   "id": "test",
+   "n": 5,
+   "label": "Effectiveness evaluation",
+   "question": "Does the intervention work, and at what cost?",
+   "level": 4
+  },
+  {
+   "id": "implement",
+   "n": 6,
+   "label": "Implementation research",
+   "question": "How can the health system deliver it at scale?",
+   "level": 5
+  },
+  {
+   "id": "policy",
+   "n": 7,
+   "label": "Policy translation",
+   "question": "Has the evidence changed practice, guidelines or policy?",
+   "level": 5
+  }
+ ],
+ "threads": [
+  {
+   "id": "silicosis",
+   "title": "Silicosis among stone-quarry and crusher workers",
+   "problem": "Undiagnosed, progressive silica lung disease in informal stone workers, with no routine screening or dust control."
+  },
+  {
+   "id": "htn-control",
+   "title": "Uncontrolled hypertension in urban poor communities",
+   "problem": "Most people with hypertension in urban slums are unaware, untreated or uncontrolled despite free drugs."
+  },
+  {
+   "id": "tb-nutrition",
+   "title": "Undernutrition and tuberculosis outcomes",
+   "problem": "Undernutrition drives TB incidence and poor treatment outcomes, but nutrition support has been patchy."
+  },
+  {
+   "id": "t2dm-first-line",
+   "title": "Cardiorenal-first treatment of type 2 diabetes in public programmes",
+   "problem": "Guidelines now recommend SGLT2 inhibitors or GLP-1 RAs for high-risk patients regardless of metformin, but most public-sector patients in India still receive metformin and sulfonylureas only."
+  }
+ ],
+ "articles": [
+  {
+   "id": "jeaph-demo-001",
+   "demo": true,
+   "thread": "silicosis",
+   "stage": "signal",
+   "article_type": "Letter",
+   "problem": "Several young stone-crusher workers attending a health camp reported progressive breathlessness; none had ever had a chest X-ray or spirometry.",
+   "contribution": "Flags a hidden occupational disease cluster that is invisible in routine PHC data.",
+   "measure": "Proposes spirometry with GLI-2012 lower limits of normal and chest X-ray (ILO classification).",
+   "action": "Calls for a systematic survey and for occupational history to be added to the NCD screening form.",
+   "implementation": "Suggests linking camp findings to the district NCD cell.",
+   "next_questions": "How common is silicosis in this workforce? What dust levels are workers exposed to?",
+   "actionable": false,
+   "policy": null,
+   "mesh": [
+    "Silicosis",
+    "Occupational Exposure",
+    "Dyspnea",
+    "India"
+   ],
+   "cites_internal": [],
+   "references": [
+    {
+     "title": "Silicosis",
+     "doi": "10.1016/S0140-6736(12)60235-9"
+    }
+   ],
+   "title": "Breathlessness among stone-crusher workers: a signal from a rural health camp",
+   "authors": [
+    "Demo Author A",
+    "Demo Author B"
+   ],
+   "published": "2026-01-10",
+   "doi": null,
+   "url": "articles/jeaph-demo-001.html",
+   "mesh_ids": [
+    "D012829",
+    "D016273",
+    "D004417",
+    "D007194"
+   ],
+   "ref_ids": [
+    "W4211204057"
+   ],
+   "cited_by_external": []
+  },
+  {
+   "id": "jeaph-demo-002",
+   "demo": true,
+   "thread": "silicosis",
+   "stage": "measure",
+   "article_type": "Original research",
+   "problem": "No local estimate of silicosis burden exists to justify a screening programme.",
+   "contribution": "First district estimate: about one in four workers with ≥5 years' exposure had abnormal spirometry or radiological silicosis (demo figures).",
+   "measure": "Spirometry interpreted against GLI-2012 LLN (ATS/ERS 2019 technique); ILO radiograph reading; exposure years.",
+   "action": "Recommends annual screening for workers with more than 3 years' exposure.",
+   "implementation": "Screening can be done with a portable spirometer by a trained technician at the AAM.",
+   "next_questions": "Which workplace and household factors explain who gets sick?",
+   "actionable": true,
+   "policy": null,
+   "mesh": [
+    "Silicosis",
+    "Spirometry",
+    "Prevalence",
+    "Cross-Sectional Studies",
+    "Occupational Exposure"
+   ],
+   "cites_internal": [
+    "jeaph-demo-001"
+   ],
+   "references": [
+    {
+     "title": "Multi-ethnic reference values for spirometry for the 3-95-yr age range: the global lung function 2012 equations"
+    },
+    {
+     "title": "Standardization of Spirometry 2019 Update. An Official American Thoracic Society and European Respiratory Society Technical Statement"
+    },
+    {
+     "title": "Silicosis",
+     "doi": "10.1016/S0140-6736(12)60235-9"
+    }
+   ],
+   "title": "Prevalence of restrictive spirometry and radiological silicosis among stone-crusher workers: a cross-sectional study",
+   "authors": [
+    "Demo Author C",
+    "Demo Author A"
+   ],
+   "published": "2026-03-02",
+   "doi": null,
+   "url": "articles/jeaph-demo-002.html",
+   "mesh_ids": [
+    "D012829",
+    "D013147",
+    "D015995",
+    "D003430",
+    "D016273"
+   ],
+   "ref_ids": [
+    "W2099449365",
+    "W2981067716",
+    "W4211204057"
+   ],
+   "cited_by_external": []
+  },
+  {
+   "id": "jeaph-demo-003",
+   "demo": true,
+   "thread": "silicosis",
+   "stage": "understand",
+   "article_type": "Mixed-methods study",
+   "problem": "Dust-control measures are known but rarely used in small units.",
+   "contribution": "Shows that piece-rate wages, water scarcity and no enforcement drive dry cutting; workers see breathlessness as normal ageing.",
+   "measure": "Personal respirable dust sampling plus in-depth interviews with workers and unit owners.",
+   "action": "Points to wet-cutting subsidies and worker education as levers.",
+   "implementation": "Identifies the labour department and panchayat as needed partners.",
+   "next_questions": "Will a low-cost wet-cutting kit plus screening reduce exposure?",
+   "actionable": false,
+   "policy": null,
+   "mesh": [
+    "Silicon Dioxide",
+    "Occupational Exposure",
+    "Dust",
+    "Qualitative Research"
+   ],
+   "cites_internal": [
+    "jeaph-demo-002"
+   ],
+   "references": [
+    {
+     "title": "Silica, silicosis, and tuberculosis",
+     "hint": "International Journal of Tuberculosis and Lung Disease"
+    }
+   ],
+   "title": "Why dry cutting persists: a mixed-methods study of dust exposure among stone workers",
+   "authors": [
+    "Demo Author D"
+   ],
+   "published": "2026-04-18",
+   "doi": null,
+   "url": "articles/jeaph-demo-003.html",
+   "mesh_ids": [
+    "D012822",
+    "D016273",
+    "D004391",
+    "D036301"
+   ],
+   "ref_ids": [
+    "W2226878536"
+   ],
+   "cited_by_external": []
+  },
+  {
+   "id": "jeaph-demo-004",
+   "demo": true,
+   "thread": "silicosis",
+   "stage": "solution",
+   "article_type": "Narrative review",
+   "problem": "Interventions are scattered across sectors with no package suited to small, informal units.",
+   "contribution": "Synthesises evidence into a three-part package: engineering control (wet cutting), PPE, and secondary prevention through screening at PHC.",
+   "measure": "Defines indicators: % units using wet cutting, % workers screened, time from detection to compensation claim.",
+   "action": "Proposes the package with costs and a responsibility matrix across health, labour and mines departments.",
+   "implementation": "Maps each component to existing schemes and the NP-NCD screening platform.",
+   "next_questions": "Is the package feasible and effective in a real district?",
+   "actionable": true,
+   "policy": null,
+   "mesh": [
+    "Silicosis",
+    "Primary Prevention",
+    "Occupational Health",
+    "Mass Screening"
+   ],
+   "cites_internal": [
+    "jeaph-demo-002",
+    "jeaph-demo-003"
+   ],
+   "references": [
+    {
+     "title": "Silicosis",
+     "doi": "10.1016/S0140-6736(12)60235-9"
+    },
+    {
+     "title": "Prevalence and attributable health burden of chronic respiratory diseases, 1990-2017: a systematic analysis for the Global Burden of Disease Study 2017"
+    }
+   ],
+   "title": "A package for silicosis prevention in informal stone units: wet cutting, masks and PHC screening",
+   "authors": [
+    "Demo Author B",
+    "Demo Author E"
+   ],
+   "published": "2026-05-25",
+   "doi": null,
+   "url": "articles/jeaph-demo-004.html",
+   "mesh_ids": [
+    "D012829",
+    "D011322",
+    "D016272",
+    "D008403"
+   ],
+   "ref_ids": [
+    "W4211204057",
+    "W3033438356"
+   ],
+   "cited_by_external": []
+  },
+  {
+   "id": "jeaph-demo-005",
+   "demo": true,
+   "thread": "silicosis",
+   "stage": "test",
+   "article_type": "Implementation pilot",
+   "problem": "Unknown whether PHC staff can screen reliably for silicosis.",
+   "contribution": "Trained CHOs produced acceptable spirometry in most tests; screening found new cases referred for compensation (demo figures).",
+   "measure": "Acceptability and repeatability of spirometry (ATS/ERS criteria), case yield, referral completion.",
+   "action": "Supports adding occupational history and spirometry to AAM services in mining districts.",
+   "implementation": "Training time, cost per worker screened, and referral pathway documented.",
+   "next_questions": "How can this scale district-wide, and who pays?",
+   "actionable": true,
+   "policy": null,
+   "mesh": [
+    "Silicosis",
+    "Spirometry",
+    "Primary Health Care",
+    "Feasibility Studies"
+   ],
+   "cites_internal": [
+    "jeaph-demo-004",
+    "jeaph-demo-002"
+   ],
+   "references": [
+    {
+     "title": "Standardization of Spirometry 2019 Update. An Official American Thoracic Society and European Respiratory Society Technical Statement"
+    }
+   ],
+   "title": "Pilot of PHC-based silicosis screening with portable spirometry: feasibility and yield",
+   "authors": [
+    "Demo Author C",
+    "Demo Author F"
+   ],
+   "published": "2026-08-11",
+   "doi": null,
+   "url": "articles/jeaph-demo-005.html",
+   "mesh_ids": [
+    "D012829",
+    "D013147",
+    "D011320",
+    "D005240"
+   ],
+   "ref_ids": [
+    "W2981067716"
+   ],
+   "cited_by_external": []
+  },
+  {
+   "id": "jeaph-demo-006",
+   "demo": true,
+   "thread": "silicosis",
+   "stage": "implement",
+   "article_type": "Health systems research",
+   "problem": "Pilot success does not guarantee district-wide delivery.",
+   "contribution": "Identifies what made scale-up work: a dedicated spirometer per block, a digital register shared with the labour department, and fixed screening days.",
+   "measure": "RE-AIM indicators: reach, adoption, fidelity and cost.",
+   "action": "Recommends inclusion in state occupational health policy, with compensation linked to screening results.",
+   "implementation": "Budget lines identified within NHM programme implementation plans.",
+   "next_questions": "Does screening plus dust control reduce new silicosis cases over 5 years?",
+   "actionable": true,
+   "policy": "Aligns with state pneumoconiosis policies that link diagnosis to compensation and rehabilitation (for example, Rajasthan, 2019).",
+   "mesh": [
+    "Silicosis",
+    "Implementation Science",
+    "Health Policy",
+    "Delivery of Health Care"
+   ],
+   "cites_internal": [
+    "jeaph-demo-005",
+    "jeaph-demo-004"
+   ],
+   "references": [],
+   "title": "Scaling silicosis screening through the district NCD programme: an implementation research study",
+   "authors": [
+    "Demo Author A",
+    "Demo Author G"
+   ],
+   "published": "2026-11-20",
+   "doi": null,
+   "url": "articles/jeaph-demo-006.html",
+   "mesh_ids": [
+    "D012829",
+    "D000077626",
+    "D006291",
+    "D003695"
+   ],
+   "ref_ids": [],
+   "cited_by_external": []
+  },
+  {
+   "id": "jeaph-demo-007",
+   "demo": true,
+   "thread": "htn-control",
+   "stage": "signal",
+   "article_type": "Narrative review",
+   "problem": "National data show high prevalence but low control, worst among the urban poor.",
+   "contribution": "Pulls together national survey evidence that awareness, treatment and control fall at each step of the care cascade.",
+   "measure": "Care cascade: screened → aware → treated → controlled (<140/90).",
+   "action": "Calls for local cascade measurement in urban slums.",
+   "implementation": "Notes urban primary care gaps compared with rural AAMs.",
+   "next_questions": "What is the cascade in our own urban slums?",
+   "actionable": false,
+   "policy": null,
+   "mesh": [
+    "Hypertension",
+    "Poverty Areas",
+    "Urban Population",
+    "India"
+   ],
+   "cites_internal": [],
+   "references": [
+    {
+     "title": "Hypertension screening, awareness, treatment, and control in India: A nationally representative cross-sectional study among individuals aged 15 to 49 years"
+    },
+    {
+     "title": "Worldwide trends in hypertension prevalence and progress in treatment and control from 1990 to 2019: a pooled analysis of 1201 population-representative studies with 104 million participants"
+    }
+   ],
+   "title": "The rule of halves revisited: why hypertension control remains elusive in India's cities",
+   "authors": [
+    "Demo Author H"
+   ],
+   "published": "2026-02-14",
+   "doi": null,
+   "url": "articles/jeaph-demo-007.html",
+   "mesh_ids": [
+    "D006973",
+    "D011204",
+    "D014505",
+    "D007194"
+   ],
+   "ref_ids": [
+    "W2943612449",
+    "W3193823764"
+   ],
+   "cited_by_external": []
+  },
+  {
+   "id": "jeaph-demo-008",
+   "demo": true,
+   "thread": "htn-control",
+   "stage": "measure",
+   "article_type": "Original research",
+   "problem": "No local cascade data to plan services.",
+   "contribution": "Only a small minority of adults with hypertension had controlled BP (demo figures); drop-off was largest between diagnosis and continued treatment.",
+   "measure": "WHO STEPS protocol; average of 3 BP readings; self-reported treatment verified by medicines.",
+   "action": "Targets follow-up and drug refill, not just screening.",
+   "implementation": "Shares slum-level maps with the urban PHC.",
+   "next_questions": "Why do people stop treatment?",
+   "actionable": true,
+   "policy": null,
+   "mesh": [
+    "Hypertension",
+    "Blood Pressure",
+    "Health Surveys",
+    "Poverty Areas"
+   ],
+   "cites_internal": [
+    "jeaph-demo-007"
+   ],
+   "references": [
+    {
+     "title": "Metabolic non-communicable disease health report of India: the ICMR-INDIAB national cross-sectional study (ICMR-INDIAB-17)"
+    }
+   ],
+   "title": "Hypertension care cascade in three urban slums: a community-based survey",
+   "authors": [
+    "Demo Author H",
+    "Demo Author I"
+   ],
+   "published": "2026-04-03",
+   "doi": null,
+   "url": "articles/jeaph-demo-008.html",
+   "mesh_ids": [
+    "D006973",
+    "D001794",
+    "D006306",
+    "D011204"
+   ],
+   "ref_ids": [
+    "W4379741127"
+   ],
+   "cited_by_external": []
+  },
+  {
+   "id": "jeaph-demo-009",
+   "demo": true,
+   "thread": "htn-control",
+   "stage": "understand",
+   "article_type": "Qualitative study",
+   "problem": "Patients stop medicines soon after diagnosis.",
+   "contribution": "Barriers: loss of daily wages for clinic visits, 7-day refills, belief that BP medicine is needed only when symptomatic.",
+   "measure": "Thematic analysis of interviews with patients, ASHAs and medical officers.",
+   "action": "Suggests 30-day refills, evening clinics and ASHA home BP checks.",
+   "implementation": "Barriers mapped to the health-system building blocks.",
+   "next_questions": "Will an ASHA-led refill and follow-up model improve control?",
+   "actionable": true,
+   "policy": null,
+   "mesh": [
+    "Hypertension",
+    "Medication Adherence",
+    "Community Health Workers",
+    "Qualitative Research"
+   ],
+   "cites_internal": [
+    "jeaph-demo-008"
+   ],
+   "references": [
+    {
+     "title": "Effect of a Community Health Worker-Led Multicomponent Intervention on Blood Pressure Control in Low-Income Patients in Argentina: A Randomized Clinical Trial"
+    }
+   ],
+   "title": "Lost after diagnosis: patient and provider barriers to continued hypertension treatment",
+   "authors": [
+    "Demo Author I"
+   ],
+   "published": "2026-06-09",
+   "doi": null,
+   "url": "articles/jeaph-demo-009.html",
+   "mesh_ids": [
+    "D006973",
+    "D055118",
+    "D003150",
+    "D036301"
+   ],
+   "ref_ids": [
+    "W2756932910"
+   ],
+   "cited_by_external": []
+  },
+  {
+   "id": "jeaph-demo-010",
+   "demo": true,
+   "thread": "htn-control",
+   "stage": "implement",
+   "article_type": "Health systems research",
+   "problem": "Proposed fixes need to work inside routine urban services.",
+   "contribution": "Documents the operational changes needed: protocol-based treatment, drug buffer stock, and a digital follow-up list for ASHAs.",
+   "measure": "Quarterly BP control rate among registered patients; drug stock-outs; follow-up completion.",
+   "action": "Recommends standard treatment protocols and monthly refills as the district norm.",
+   "implementation": "Builds on the India Hypertension Control Initiative model.",
+   "next_questions": "Missing: a controlled test of the ASHA refill model (stage 5 gap).",
+   "actionable": true,
+   "policy": "Consistent with the India Hypertension Control Initiative and NP-NCD standard treatment protocols.",
+   "mesh": [
+    "Hypertension",
+    "Community Health Workers",
+    "Primary Health Care",
+    "Implementation Science"
+   ],
+   "cites_internal": [
+    "jeaph-demo-009",
+    "jeaph-demo-008"
+   ],
+   "references": [],
+   "title": "Integrating ASHA-led follow-up and 30-day refills into urban primary care: lessons from a district scale-up",
+   "authors": [
+    "Demo Author H",
+    "Demo Author J"
+   ],
+   "published": "2026-10-28",
+   "doi": null,
+   "url": "articles/jeaph-demo-010.html",
+   "mesh_ids": [
+    "D006973",
+    "D003150",
+    "D011320",
+    "D000077626"
+   ],
+   "ref_ids": [],
+   "cited_by_external": []
+  },
+  {
+   "id": "jeaph-demo-011",
+   "demo": true,
+   "thread": "tb-nutrition",
+   "stage": "signal",
+   "article_type": "Editorial",
+   "problem": "Undernutrition is the largest attributable risk factor for TB in India, yet nutrition support has been an afterthought.",
+   "contribution": "Frames undernutrition as a modifiable TB driver needing programmatic action.",
+   "measure": "BMI at diagnosis; weight gain during treatment.",
+   "action": "Calls for nutrition support for TB patients and their households.",
+   "implementation": "Notes the role of the public distribution system and community support.",
+   "next_questions": "What is the effect of food support on outcomes?",
+   "actionable": false,
+   "policy": null,
+   "mesh": [
+    "Tuberculosis",
+    "Malnutrition",
+    "Food Assistance",
+    "India"
+   ],
+   "cites_internal": [],
+   "references": [
+    {
+     "title": "Nutritional supplementation to prevent tuberculosis incidence in household contacts of patients with pulmonary tuberculosis in India (RATIONS): a field-based, open-label, cluster-randomised, controlled trial"
+    }
+   ],
+   "title": "Food first: undernutrition as the forgotten driver of tuberculosis in India",
+   "authors": [
+    "Demo Author K"
+   ],
+   "published": "2026-01-28",
+   "doi": null,
+   "url": "articles/jeaph-demo-011.html",
+   "mesh_ids": [
+    "D014376",
+    "D044342",
+    "D063105",
+    "D007194"
+   ],
+   "ref_ids": [
+    "W4385651485"
+   ],
+   "cited_by_external": []
+  },
+  {
+   "id": "jeaph-demo-012",
+   "demo": true,
+   "thread": "tb-nutrition",
+   "stage": "test",
+   "article_type": "Cohort study",
+   "problem": "Programme-scale evidence for nutrition support delivered by community partners is limited.",
+   "contribution": "Patients receiving monthly food baskets had better weight gain and treatment success than the year before (demo figures).",
+   "measure": "Weight gain at 2 and 6 months, treatment success, loss to follow-up.",
+   "action": "Supports scaling community food support alongside cash transfers.",
+   "implementation": "Delivered through NGO partners registered as community supporters.",
+   "next_questions": "Missing: barriers to delivering cash and food at scale (stages 2, 3 and 6 are gaps).",
+   "actionable": true,
+   "policy": null,
+   "mesh": [
+    "Tuberculosis",
+    "Food Assistance",
+    "Treatment Outcome",
+    "Cohort Studies"
+   ],
+   "cites_internal": [
+    "jeaph-demo-011"
+   ],
+   "references": [
+    {
+     "title": "Nutritional support for adult patients with microbiologically confirmed pulmonary tuberculosis: outcomes in a programmatic cohort nested within the RATIONS trial in Jharkhand, India"
+    }
+   ],
+   "title": "Food baskets for TB patients through a community partnership: outcomes from a district cohort",
+   "authors": [
+    "Demo Author K",
+    "Demo Author L"
+   ],
+   "published": "2026-07-16",
+   "doi": null,
+   "url": "articles/jeaph-demo-012.html",
+   "mesh_ids": [
+    "D014376",
+    "D063105",
+    "D016896",
+    "D015331"
+   ],
+   "ref_ids": [
+    "W4385651852"
+   ],
+   "cited_by_external": []
+  },
+  {
+   "id": "jeaph-demo-013",
+   "demo": true,
+   "thread": "tb-nutrition",
+   "stage": "policy",
+   "article_type": "Policy analysis",
+   "problem": "Policy has changed, but the evidence-to-policy path is undocumented.",
+   "contribution": "Traces how trial and programme evidence fed into higher Ni-kshay Poshan Yojana support and community food support.",
+   "measure": "Benefit coverage and median days to first payment.",
+   "action": "Recommends linking benefit amounts to food prices and monitoring delays in payment.",
+   "implementation": "Identifies Ni-kshay data fields needed for monitoring.",
+   "next_questions": "Are the benefits reaching patients on time?",
+   "actionable": true,
+   "policy": "Ni-kshay Poshan Yojana support raised to ₹1000/month (November 2024); Ni-kshay Mitra community support under PM TB Mukt Bharat Abhiyaan.",
+   "mesh": [
+    "Tuberculosis",
+    "Health Policy",
+    "Food Assistance",
+    "Malnutrition"
+   ],
+   "cites_internal": [
+    "jeaph-demo-012",
+    "jeaph-demo-011"
+   ],
+   "references": [],
+   "title": "From evidence to entitlement: tracing India's TB nutrition support policy",
+   "authors": [
+    "Demo Author L"
+   ],
+   "published": "2026-12-05",
+   "doi": null,
+   "url": "articles/jeaph-demo-013.html",
+   "mesh_ids": [
+    "D014376",
+    "D006291",
+    "D063105",
+    "D044342"
+   ],
+   "ref_ids": [],
+   "cited_by_external": []
+  },
+  {
+   "id": "jeaph-demo-014",
+   "demo": true,
+   "thread": "t2dm-first-line",
+   "stage": "signal",
+   "article_type": "Letter",
+   "problem": "International guidelines recommend SGLT2 inhibitors or GLP-1 RAs for people with CVD, heart failure or CKD, but these drugs are rarely available in public facilities.",
+   "contribution": "Highlights the gap between the new recommendations and what NP-NCD patients actually receive.",
+   "measure": "Proposes tracking the % of diabetics with CKD or CVD on an SGLT2 inhibitor.",
+   "action": "Calls for a review of the state essential medicines list now that generic SGLT2 inhibitors are cheap.",
+   "implementation": "Points to district drug procurement and NP-NCD treatment protocols.",
+   "next_questions": "How many high-risk patients are missing cardiorenal protection?",
+   "actionable": false,
+   "policy": null,
+   "mesh": [
+    "Diabetes Mellitus, Type 2",
+    "Sodium-Glucose Transporter 2 Inhibitors",
+    "Metformin",
+    "Practice Guidelines as Topic"
+   ],
+   "cites_internal": [],
+   "references": [
+    {
+     "title": "Management of Hyperglycemia in Type 2 Diabetes, 2022. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)"
+    },
+    {
+     "title": "Empagliflozin, Cardiovascular Outcomes, and Mortality in Type 2 Diabetes"
+    }
+   ],
+   "title": "Guidelines moved beyond 'metformin first': can public-sector patients follow?",
+   "authors": [
+    "Demo Author M"
+   ],
+   "published": "2026-02-20",
+   "doi": null,
+   "url": "articles/jeaph-demo-014.html",
+   "mesh_ids": [
+    "D003924",
+    "D000077203",
+    "D008687",
+    "D017410"
+   ],
+   "ref_ids": [
+    "W4296802076",
+    "W2146264128"
+   ],
+   "cited_by_external": []
+  },
+  {
+   "id": "jeaph-demo-015",
+   "demo": true,
+   "thread": "t2dm-first-line",
+   "stage": "measure",
+   "article_type": "Original research",
+   "problem": "No local data on how many high-risk patients get guideline-recommended drugs.",
+   "contribution": "Among patients with CKD (eGFR or albuminuria criteria), only a small minority were on an SGLT2 inhibitor (demo figures); nearly all were on metformin with or without a sulfonylurea.",
+   "measure": "Record review: CKD stage (KDIGO), CVD history, current drugs.",
+   "action": "Recommends routine eGFR and urine albumin testing to identify eligible patients.",
+   "implementation": "Uses existing NCD registers; the gap indicator can be added to the NCD portal.",
+   "next_questions": "What would a cardiorenal-first protocol cost the state?",
+   "actionable": true,
+   "policy": null,
+   "mesh": [
+    "Diabetes Mellitus, Type 2",
+    "Renal Insufficiency, Chronic",
+    "Sodium-Glucose Transporter 2 Inhibitors",
+    "Practice Patterns, Physicians'"
+   ],
+   "cites_internal": [
+    "jeaph-demo-014"
+   ],
+   "references": [
+    {
+     "title": "Dapagliflozin in Patients with Chronic Kidney Disease"
+    },
+    {
+     "title": "Canagliflozin and Renal Outcomes in Type 2 Diabetes and Nephropathy"
+    }
+   ],
+   "title": "Who is missing cardiorenal protection? SGLT2 inhibitor use among people with type 2 diabetes and CKD in district NCD clinics",
+   "authors": [
+    "Demo Author M",
+    "Demo Author N"
+   ],
+   "published": "2026-06-30",
+   "doi": null,
+   "url": "articles/jeaph-demo-015.html",
+   "mesh_ids": [
+    "D003924",
+    "D051436",
+    "D000077203",
+    "D010818"
+   ],
+   "ref_ids": [
+    "W3088173406",
+    "W2939222610"
+   ],
+   "cited_by_external": []
+  },
+  {
+   "id": "jeaph-demo-016",
+   "demo": true,
+   "thread": "t2dm-first-line",
+   "stage": "implement",
+   "article_type": "Health economic / implementation study",
+   "problem": "Programme managers need cost and logistics estimates before changing protocols.",
+   "contribution": "Models drug costs after generic empagliflozin entered India in March 2025 at a fraction of the original price, and the number of patients eligible under ADA/EASD criteria (demo estimates).",
+   "measure": "Budget impact, number needed to treat, and stock-out risk.",
+   "action": "Proposes a stepwise protocol: metformin for most patients; SGLT2 inhibitor added from diagnosis for those with CKD, heart failure or CVD.",
+   "implementation": "Procurement through state drug corporations; protocol cards for CHOs at Ayushman Arogya Mandirs.",
+   "next_questions": "Missing: a pragmatic evaluation of the protocol in routine care (stage 5 gap).",
+   "actionable": true,
+   "policy": null,
+   "mesh": [
+    "Diabetes Mellitus, Type 2",
+    "Sodium-Glucose Transporter 2 Inhibitors",
+    "Drugs, Generic",
+    "Costs and Cost Analysis"
+   ],
+   "cites_internal": [
+    "jeaph-demo-015",
+    "jeaph-demo-014"
+   ],
+   "references": [
+    {
+     "title": "Management of Hyperglycemia in Type 2 Diabetes, 2022. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)"
+    },
+    {
+     "title": "SGLT2 inhibitors for primary and secondary prevention of cardiovascular and renal outcomes in type 2 diabetes: a systematic review and meta-analysis of cardiovascular outcome trials"
+    }
+   ],
+   "title": "After generic empagliflozin: costing a cardiorenal-first diabetes protocol for a state NCD programme",
+   "authors": [
+    "Demo Author N",
+    "Demo Author O"
+   ],
+   "published": "2026-11-12",
+   "doi": null,
+   "url": "articles/jeaph-demo-016.html",
+   "mesh_ids": [
+    "D003924",
+    "D000077203",
+    "D016568",
+    "D003365"
+   ],
+   "ref_ids": [
+    "W4296802076",
+    "W2899764361"
+   ],
+   "cited_by_external": []
+  }
+ ],
+ "references": {
+  "W4211204057": {
+   "id": "W4211204057",
+   "title": "Silicosis",
+   "doi": "https://doi.org/10.1016/s0140-6736(12)60235-9",
+   "year": 2012,
+   "venue": "The Lancet",
+   "first_author": "Chi Chiu Leung",
+   "cited_by_count": 1398
+  },
+  "W2099449365": {
+   "id": "W2099449365",
+   "title": "Multi-ethnic reference values for spirometry for the 3–95-yr age range: the global lung function 2012 equations",
+   "doi": "https://doi.org/10.1183/09031936.00080312",
+   "year": 2012,
+   "venue": "European Respiratory Journal",
+   "first_author": "Philip H. Quanjer",
+   "cited_by_count": 6741
+  },
+  "W2981067716": {
+   "id": "W2981067716",
+   "title": "Standardization of Spirometry 2019 Update. An Official American Thoracic Society and European Respiratory Society Technical Statement",
+   "doi": "https://doi.org/10.1164/rccm.201908-1590st",
+   "year": 2019,
+   "venue": "American Journal of Respiratory and Critical Care Medicine",
+   "first_author": "Brian L. Graham",
+   "cited_by_count": 5341
+  },
+  "W2226878536": {
+   "id": "W2226878536",
+   "title": "Silica, silicosis and tuberculosis.",
+   "doi": null,
+   "year": 2007,
+   "venue": "PubMed",
+   "first_author": "David John Rees",
+   "cited_by_count": 290
+  },
+  "W3033438356": {
+   "id": "W3033438356",
+   "title": "Prevalence and attributable health burden of chronic respiratory diseases, 1990–2017: a systematic analysis for the Global Burden of Disease Study 2017",
+   "doi": "https://doi.org/10.1016/s2213-2600(20)30105-3",
+   "year": 2020,
+   "venue": "The Lancet Respiratory Medicine",
+   "first_author": "Joan Bautista Soriano",
+   "cited_by_count": 2817
+  },
+  "W2943612449": {
+   "id": "W2943612449",
+   "title": "Hypertension screening, awareness, treatment, and control in India: A nationally representative cross-sectional study among individuals aged 15 to 49 years",
+   "doi": "https://doi.org/10.1371/journal.pmed.1002801",
+   "year": 2019,
+   "venue": "PLoS Medicine",
+   "first_author": "Jonas Prenissl",
+   "cited_by_count": 243
+  },
+  "W3193823764": {
+   "id": "W3193823764",
+   "title": "Worldwide trends in hypertension prevalence and progress in treatment and control from 1990 to 2019: a pooled analysis of 1201 population-representative studies with 104 million participants",
+   "doi": "https://doi.org/10.1016/s0140-6736(21)01330-1",
+   "year": 2021,
+   "venue": "The Lancet",
+   "first_author": "Bin Zhou",
+   "cited_by_count": 5500
+  },
+  "W4379741127": {
+   "id": "W4379741127",
+   "title": "Metabolic non-communicable disease health report of India: the ICMR-INDIAB national cross-sectional study (ICMR-INDIAB-17)",
+   "doi": "https://doi.org/10.1016/s2213-8587(23)00119-5",
+   "year": 2023,
+   "venue": "The Lancet Diabetes & Endocrinology",
+   "first_author": "Ranjit Mohan Anjana",
+   "cited_by_count": 1201
+  },
+  "W2756932910": {
+   "id": "W2756932910",
+   "title": "Effect of a Community Health Worker–Led Multicomponent Intervention on Blood Pressure Control in Low-Income Patients in Argentina: A Randomized Clinical Trial",
+   "doi": "https://doi.org/10.1001/jama.2017.11358",
+   "year": 2017,
+   "venue": "JAMA",
+   "first_author": "Jiang He",
+   "cited_by_count": 262
+  },
+  "W4385651485": {
+   "id": "W4385651485",
+   "title": "Nutritional supplementation to prevent tuberculosis incidence in household contacts of patients with pulmonary tuberculosis in India (RATIONS): a field-based, open-label, cluster-randomised, controlled trial",
+   "doi": "https://doi.org/10.1016/s0140-6736(23)01231-x",
+   "year": 2023,
+   "venue": "The Lancet",
+   "first_author": "Anurag Bhargava",
+   "cited_by_count": 231
+  },
+  "W4385651852": {
+   "id": "W4385651852",
+   "title": "Nutritional support for adult patients with microbiologically confirmed pulmonary tuberculosis: outcomes in a programmatic cohort nested within the RATIONS trial in Jharkhand, India",
+   "doi": "https://doi.org/10.1016/s2214-109x(23)00324-8",
+   "year": 2023,
+   "venue": "The Lancet Global Health",
+   "first_author": "Anurag Bhargava",
+   "cited_by_count": 161
+  },
+  "W4296802076": {
+   "id": "W4296802076",
+   "title": "Management of Hyperglycemia in Type 2 Diabetes, 2022. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)",
+   "doi": "https://doi.org/10.2337/dci22-0034",
+   "year": 2022,
+   "venue": "Diabetes Care",
+   "first_author": "Melanie Jane Davies",
+   "cited_by_count": 2732
+  },
+  "W2146264128": {
+   "id": "W2146264128",
+   "title": "Empagliflozin, Cardiovascular Outcomes, and Mortality in Type 2 Diabetes",
+   "doi": "https://doi.org/10.1056/nejmoa1504720",
+   "year": 2015,
+   "venue": "New England Journal of Medicine",
+   "first_author": "Bernard Zinman",
+   "cited_by_count": 13810
+  },
+  "W3088173406": {
+   "id": "W3088173406",
+   "title": "Dapagliflozin in Patients with Chronic Kidney Disease",
+   "doi": "https://doi.org/10.1056/nejmoa2024816",
+   "year": 2020,
+   "venue": "New England Journal of Medicine",
+   "first_author": "Hiddo J.L. Heerspink",
+   "cited_by_count": 6893
+  },
+  "W2939222610": {
+   "id": "W2939222610",
+   "title": "Canagliflozin and Renal Outcomes in Type 2 Diabetes and Nephropathy",
+   "doi": "https://doi.org/10.1056/nejmoa1811744",
+   "year": 2019,
+   "venue": "New England Journal of Medicine",
+   "first_author": "Vlado Perkovic",
+   "cited_by_count": 7019
+  },
+  "W2899764361": {
+   "id": "W2899764361",
+   "title": "SGLT2 inhibitors for primary and secondary prevention of cardiovascular and renal outcomes in type 2 diabetes: a systematic review and meta-analysis of cardiovascular outcome trials",
+   "doi": "https://doi.org/10.1016/s0140-6736(18)32590-x",
+   "year": 2018,
+   "venue": "The Lancet",
+   "first_author": "Thomas A. Zelniker",
+   "cited_by_count": 3198
+  }
+ },
+ "citing_works": {},
+ "mesh": {
+  "D012829": {
+   "term": "Silicosis",
+   "id": "D012829",
+   "trees": [
+    "C08.381.520.702.760",
+    "C24.800.834",
+    "C08.381.483.581.760"
+   ],
+   "branches": [
+    {
+     "code": "C08",
+     "name": "Respiratory Tract Diseases"
+    },
+    {
+     "code": "C24",
+     "name": "Occupational Diseases"
+    }
+   ]
+  },
+  "D016273": {
+   "term": "Occupational Exposure",
+   "id": "D016273",
+   "trees": [
+    "N06.850.460.350.600"
+   ],
+   "branches": [
+    {
+     "code": "N06",
+     "name": "Environment and Public Health"
+    }
+   ]
+  },
+  "D004417": {
+   "term": "Dyspnea",
+   "id": "D004417",
+   "trees": [
+    "C23.888.852.371",
+    "C08.618.326"
+   ],
+   "branches": [
+    {
+     "code": "C08",
+     "name": "Respiratory Tract Diseases"
+    },
+    {
+     "code": "C23",
+     "name": "Pathological Conditions, Signs and Symptoms"
+    }
+   ]
+  },
+  "D007194": {
+   "term": "India",
+   "id": "D007194",
+   "trees": [
+    "Z01.252.245.782.875"
+   ],
+   "branches": [
+    {
+     "code": "Z01",
+     "name": "Geographic Locations"
+    }
+   ]
+  },
+  "D013147": {
+   "term": "Spirometry",
+   "id": "D013147",
+   "trees": [
+    "E01.370.386.700.750"
+   ],
+   "branches": [
+    {
+     "code": "E01",
+     "name": "Diagnosis"
+    }
+   ]
+  },
+  "D015995": {
+   "term": "Prevalence",
+   "id": "D015995",
+   "trees": [
+    "E05.318.308.985.525.750",
+    "N06.850.520.308.985.525.750",
+    "N01.224.935.597.750",
+    "N06.850.505.400.975.525.750"
+   ],
+   "branches": [
+    {
+     "code": "E05",
+     "name": "Investigative Techniques"
+    },
+    {
+     "code": "N01",
+     "name": "Population Characteristics"
+    },
+    {
+     "code": "N06",
+     "name": "Environment and Public Health"
+    }
+   ]
+  },
+  "D003430": {
+   "term": "Cross-Sectional Studies",
+   "id": "D003430",
+   "trees": [
+    "N05.715.360.330.500.875",
+    "E05.318.372.500.875",
+    "N06.850.520.450.500.875"
+   ],
+   "branches": [
+    {
+     "code": "E05",
+     "name": "Investigative Techniques"
+    },
+    {
+     "code": "N05",
+     "name": "Health Care Quality, Access, and Evaluation"
+    },
+    {
+     "code": "N06",
+     "name": "Environment and Public Health"
+    }
+   ]
+  },
+  "D012822": {
+   "term": "Silicon Dioxide",
+   "id": "D012822",
+   "trees": [
+    "D01.578.750",
+    "D01.650.550.825",
+    "D01.837.725"
+   ],
+   "branches": [
+    {
+     "code": "D01",
+     "name": "Inorganic Chemicals"
+    }
+   ]
+  },
+  "D004391": {
+   "term": "Dust",
+   "id": "D004391",
+   "trees": [
+    "D20.633.222"
+   ],
+   "branches": [
+    {
+     "code": "D20",
+     "name": "Complex Mixtures"
+    }
+   ]
+  },
+  "D036301": {
+   "term": "Qualitative Research",
+   "id": "D036301",
+   "trees": [
+    "H01.770.644.241.850"
+   ],
+   "branches": [
+    {
+     "code": "H01",
+     "name": "Natural Science Disciplines"
+    }
+   ]
+  },
+  "D011322": {
+   "term": "Primary Prevention",
+   "id": "D011322",
+   "trees": [
+    "N02.421.726.758",
+    "N06.850.780.680"
+   ],
+   "branches": [
+    {
+     "code": "N02",
+     "name": "Health Care Facilities Workforce and Services"
+    },
+    {
+     "code": "N06",
+     "name": "Environment and Public Health"
+    }
+   ]
+  },
+  "D016272": {
+   "term": "Occupational Health",
+   "id": "D016272",
+   "trees": [
+    "N01.400.525"
+   ],
+   "branches": [
+    {
+     "code": "N01",
+     "name": "Population Characteristics"
+    }
+   ]
+  },
+  "D008403": {
+   "term": "Mass Screening",
+   "id": "D008403",
+   "trees": [
+    "N06.850.520.308.980.438.580",
+    "N02.421.726.233.443",
+    "E05.318.308.980.438.580",
+    "N06.850.780.500",
+    "E01.370.500",
+    "N05.715.360.300.800.438.500"
+   ],
+   "branches": [
+    {
+     "code": "E01",
+     "name": "Diagnosis"
+    },
+    {
+     "code": "E05",
+     "name": "Investigative Techniques"
+    },
+    {
+     "code": "N02",
+     "name": "Health Care Facilities Workforce and Services"
+    },
+    {
+     "code": "N05",
+     "name": "Health Care Quality, Access, and Evaluation"
+    },
+    {
+     "code": "N06",
+     "name": "Environment and Public Health"
+    }
+   ]
+  },
+  "D011320": {
+   "term": "Primary Health Care",
+   "id": "D011320",
+   "trees": [
+    "N04.590.233.727"
+   ],
+   "branches": [
+    {
+     "code": "N04",
+     "name": "Health Services Administration"
+    }
+   ]
+  },
+  "D005240": {
+   "term": "Feasibility Studies",
+   "id": "D005240",
+   "trees": [
+    "N06.850.520.450.550",
+    "N05.715.360.330.550",
+    "E05.337.675",
+    "E05.318.372.550"
+   ],
+   "branches": [
+    {
+     "code": "E05",
+     "name": "Investigative Techniques"
+    },
+    {
+     "code": "N05",
+     "name": "Health Care Quality, Access, and Evaluation"
+    },
+    {
+     "code": "N06",
+     "name": "Environment and Public Health"
+    }
+   ]
+  },
+  "D000077626": {
+   "term": "Implementation Science",
+   "id": "D000077626",
+   "trees": [
+    "L01.143.320.400"
+   ],
+   "branches": [
+    {
+     "code": "L01",
+     "name": "Information Science"
+    }
+   ]
+  },
+  "D006291": {
+   "term": "Health Policy",
+   "id": "D006291",
+   "trees": [
+    "I01.655.500.608.400",
+    "N03.623.500.608.428",
+    "I01.880.604.825.608.400"
+   ],
+   "branches": [
+    {
+     "code": "I01",
+     "name": "Social Sciences"
+    },
+    {
+     "code": "N03",
+     "name": "Health Care Economics and Organizations"
+    }
+   ]
+  },
+  "D003695": {
+   "term": "Delivery of Health Care",
+   "id": "D003695",
+   "trees": [
+    "N05.300",
+    "N04.590.374"
+   ],
+   "branches": [
+    {
+     "code": "N04",
+     "name": "Health Services Administration"
+    },
+    {
+     "code": "N05",
+     "name": "Health Care Quality, Access, and Evaluation"
+    }
+   ]
+  },
+  "D006973": {
+   "term": "Hypertension",
+   "id": "D006973",
+   "trees": [
+    "C14.907.489"
+   ],
+   "branches": [
+    {
+     "code": "C14",
+     "name": "Cardiovascular Diseases"
+    }
+   ]
+  },
+  "D011204": {
+   "term": "Poverty Areas",
+   "id": "D011204",
+   "trees": [
+    "I01.880.853.996.535.550",
+    "N01.824.600.550"
+   ],
+   "branches": [
+    {
+     "code": "I01",
+     "name": "Social Sciences"
+    },
+    {
+     "code": "N01",
+     "name": "Population Characteristics"
+    }
+   ]
+  },
+  "D014505": {
+   "term": "Urban Population",
+   "id": "D014505",
+   "trees": [
+    "N01.600.900"
+   ],
+   "branches": [
+    {
+     "code": "N01",
+     "name": "Population Characteristics"
+    }
+   ]
+  },
+  "D001794": {
+   "term": "Blood Pressure",
+   "id": "D001794",
+   "trees": [
+    "E01.370.600.875.249",
+    "G09.330.380.076"
+   ],
+   "branches": [
+    {
+     "code": "E01",
+     "name": "Diagnosis"
+    },
+    {
+     "code": "G09",
+     "name": "Circulatory and Respiratory Physiological Phenomena"
+    }
+   ]
+  },
+  "D006306": {
+   "term": "Health Surveys",
+   "id": "D006306",
+   "trees": [
+    "E05.318.308.980.438",
+    "N05.715.360.300.800.438",
+    "N06.850.520.308.980.438"
+   ],
+   "branches": [
+    {
+     "code": "E05",
+     "name": "Investigative Techniques"
+    },
+    {
+     "code": "N05",
+     "name": "Health Care Quality, Access, and Evaluation"
+    },
+    {
+     "code": "N06",
+     "name": "Environment and Public Health"
+    }
+   ]
+  },
+  "D055118": {
+   "term": "Medication Adherence",
+   "id": "D055118",
+   "trees": [
+    "N05.300.150.800.500.600.500",
+    "F01.100.150.750.500.600.500",
+    "F01.145.488.887.500.600.500"
+   ],
+   "branches": [
+    {
+     "code": "F01",
+     "name": "Behavior and Behavior Mechanisms"
+    },
+    {
+     "code": "N05",
+     "name": "Health Care Quality, Access, and Evaluation"
+    }
+   ]
+  },
+  "D003150": {
+   "term": "Community Health Workers",
+   "id": "D003150",
+   "trees": [
+    "M01.526.485.067.080",
+    "N02.360.067.080"
+   ],
+   "branches": [
+    {
+     "code": "M01",
+     "name": "Persons"
+    },
+    {
+     "code": "N02",
+     "name": "Health Care Facilities Workforce and Services"
+    }
+   ]
+  },
+  "D014376": {
+   "term": "Tuberculosis",
+   "id": "D014376",
+   "trees": [
+    "C01.150.252.410.040.552.846"
+   ],
+   "branches": [
+    {
+     "code": "C01",
+     "name": "Infections"
+    }
+   ]
+  },
+  "D044342": {
+   "term": "Malnutrition",
+   "id": "D044342",
+   "trees": [
+    "C18.654.521"
+   ],
+   "branches": [
+    {
+     "code": "C18",
+     "name": "Nutritional and Metabolic Diseases"
+    }
+   ]
+  },
+  "D063105": {
+   "term": "Food Assistance",
+   "id": "D063105",
+   "trees": [
+    "I01.880.787.839.500",
+    "N03.219.521.346.506.281"
+   ],
+   "branches": [
+    {
+     "code": "I01",
+     "name": "Social Sciences"
+    },
+    {
+     "code": "N03",
+     "name": "Health Care Economics and Organizations"
+    }
+   ]
+  },
+  "D016896": {
+   "term": "Treatment Outcome",
+   "id": "D016896",
+   "trees": [
+    "E01.789.800",
+    "N04.761.559.590.800",
+    "N05.715.360.575.575.800"
+   ],
+   "branches": [
+    {
+     "code": "E01",
+     "name": "Diagnosis"
+    },
+    {
+     "code": "N04",
+     "name": "Health Services Administration"
+    },
+    {
+     "code": "N05",
+     "name": "Health Care Quality, Access, and Evaluation"
+    }
+   ]
+  },
+  "D015331": {
+   "term": "Cohort Studies",
+   "id": "D015331",
+   "trees": [
+    "N06.850.520.450.500.750",
+    "E05.318.372.500.750",
+    "N05.715.360.330.500.750"
+   ],
+   "branches": [
+    {
+     "code": "E05",
+     "name": "Investigative Techniques"
+    },
+    {
+     "code": "N05",
+     "name": "Health Care Quality, Access, and Evaluation"
+    },
+    {
+     "code": "N06",
+     "name": "Environment and Public Health"
+    }
+   ]
+  },
+  "D003924": {
+   "term": "Diabetes Mellitus, Type 2",
+   "id": "D003924",
+   "trees": [
+    "C19.246.300",
+    "C18.452.394.750.149"
+   ],
+   "branches": [
+    {
+     "code": "C18",
+     "name": "Nutritional and Metabolic Diseases"
+    },
+    {
+     "code": "C19",
+     "name": "Endocrine System Diseases"
+    }
+   ]
+  },
+  "D000077203": {
+   "term": "Sodium-Glucose Transporter 2 Inhibitors",
+   "id": "D000077203",
+   "trees": [
+    "D27.505.519.936",
+    "D27.505.696.422.750"
+   ],
+   "branches": [
+    {
+     "code": "D27",
+     "name": "Chemical Actions and Uses"
+    }
+   ]
+  },
+  "D008687": {
+   "term": "Metformin",
+   "id": "D008687",
+   "trees": [
+    "D02.078.370.141.450"
+   ],
+   "branches": [
+    {
+     "code": "D02",
+     "name": "Organic Chemicals"
+    }
+   ]
+  },
+  "D017410": {
+   "term": "Practice Guidelines as Topic",
+   "id": "D017410",
+   "trees": [
+    "N04.761.700.350.650",
+    "N05.715.360.325.410.258.001",
+    "N06.850.520.445.346.251.001",
+    "E05.318.370.346.251.001",
+    "N05.700.350.650",
+    "E05.581.500.451.251.001"
+   ],
+   "branches": [
+    {
+     "code": "E05",
+     "name": "Investigative Techniques"
+    },
+    {
+     "code": "N04",
+     "name": "Health Services Administration"
+    },
+    {
+     "code": "N05",
+     "name": "Health Care Quality, Access, and Evaluation"
+    },
+    {
+     "code": "N06",
+     "name": "Environment and Public Health"
+    }
+   ]
+  },
+  "D051436": {
+   "term": "Renal Insufficiency, Chronic",
+   "id": "D051436",
+   "trees": [
+    "C23.550.291.500.906",
+    "C12.950.419.780.750",
+    "C12.200.777.419.780.750",
+    "C12.050.351.968.419.780.750"
+   ],
+   "branches": [
+    {
+     "code": "C12",
+     "name": "Urogenital Diseases"
+    },
+    {
+     "code": "C23",
+     "name": "Pathological Conditions, Signs and Symptoms"
+    }
+   ]
+  },
+  "D010818": {
+   "term": "Practice Patterns, Physicians'",
+   "id": "D010818",
+   "trees": [
+    "N05.300.625",
+    "N04.590.374.577"
+   ],
+   "branches": [
+    {
+     "code": "N04",
+     "name": "Health Services Administration"
+    },
+    {
+     "code": "N05",
+     "name": "Health Care Quality, Access, and Evaluation"
+    }
+   ]
+  },
+  "D016568": {
+   "term": "Drugs, Generic",
+   "id": "D016568",
+   "trees": [
+    "D26.360"
+   ],
+   "branches": [
+    {
+     "code": "D26",
+     "name": "Pharmaceutical Preparations"
+    }
+   ]
+  },
+  "D003365": {
+   "term": "Costs and Cost Analysis",
+   "id": "D003365",
+   "trees": [
+    "N03.219.151"
+   ],
+   "branches": [
+    {
+     "code": "N03",
+     "name": "Health Care Economics and Organizations"
+    }
+   ]
+  }
+ },
+ "links": [
+  {
+   "source": "jeaph-demo-001",
+   "target": "mesh:D012829",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-001",
+   "target": "mesh:D016273",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-001",
+   "target": "mesh:D004417",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-001",
+   "target": "mesh:D007194",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-001",
+   "target": "W4211204057",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-002",
+   "target": "mesh:D012829",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-002",
+   "target": "mesh:D013147",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-002",
+   "target": "mesh:D015995",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-002",
+   "target": "mesh:D003430",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-002",
+   "target": "mesh:D016273",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-002",
+   "target": "W2099449365",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-002",
+   "target": "W2981067716",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-002",
+   "target": "W4211204057",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-002",
+   "target": "jeaph-demo-001",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "jeaph-demo-003",
+   "target": "mesh:D012822",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-003",
+   "target": "mesh:D016273",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-003",
+   "target": "mesh:D004391",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-003",
+   "target": "mesh:D036301",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-003",
+   "target": "W2226878536",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-003",
+   "target": "jeaph-demo-002",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "jeaph-demo-004",
+   "target": "mesh:D012829",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-004",
+   "target": "mesh:D011322",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-004",
+   "target": "mesh:D016272",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-004",
+   "target": "mesh:D008403",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-004",
+   "target": "W4211204057",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-004",
+   "target": "W3033438356",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-004",
+   "target": "jeaph-demo-002",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "jeaph-demo-004",
+   "target": "jeaph-demo-003",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "jeaph-demo-005",
+   "target": "mesh:D012829",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-005",
+   "target": "mesh:D013147",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-005",
+   "target": "mesh:D011320",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-005",
+   "target": "mesh:D005240",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-005",
+   "target": "W2981067716",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-005",
+   "target": "jeaph-demo-004",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "jeaph-demo-005",
+   "target": "jeaph-demo-002",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "jeaph-demo-006",
+   "target": "mesh:D012829",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-006",
+   "target": "mesh:D000077626",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-006",
+   "target": "mesh:D006291",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-006",
+   "target": "mesh:D003695",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-006",
+   "target": "jeaph-demo-005",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "jeaph-demo-006",
+   "target": "jeaph-demo-004",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "jeaph-demo-007",
+   "target": "mesh:D006973",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-007",
+   "target": "mesh:D011204",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-007",
+   "target": "mesh:D014505",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-007",
+   "target": "mesh:D007194",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-007",
+   "target": "W2943612449",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-007",
+   "target": "W3193823764",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-008",
+   "target": "mesh:D006973",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-008",
+   "target": "mesh:D001794",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-008",
+   "target": "mesh:D006306",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-008",
+   "target": "mesh:D011204",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-008",
+   "target": "W4379741127",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-008",
+   "target": "jeaph-demo-007",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "jeaph-demo-009",
+   "target": "mesh:D006973",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-009",
+   "target": "mesh:D055118",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-009",
+   "target": "mesh:D003150",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-009",
+   "target": "mesh:D036301",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-009",
+   "target": "W2756932910",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-009",
+   "target": "jeaph-demo-008",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "jeaph-demo-010",
+   "target": "mesh:D006973",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-010",
+   "target": "mesh:D003150",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-010",
+   "target": "mesh:D011320",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-010",
+   "target": "mesh:D000077626",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-010",
+   "target": "jeaph-demo-009",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "jeaph-demo-010",
+   "target": "jeaph-demo-008",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "jeaph-demo-011",
+   "target": "mesh:D014376",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-011",
+   "target": "mesh:D044342",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-011",
+   "target": "mesh:D063105",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-011",
+   "target": "mesh:D007194",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-011",
+   "target": "W4385651485",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-012",
+   "target": "mesh:D014376",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-012",
+   "target": "mesh:D063105",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-012",
+   "target": "mesh:D016896",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-012",
+   "target": "mesh:D015331",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-012",
+   "target": "W4385651852",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-012",
+   "target": "jeaph-demo-011",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "jeaph-demo-013",
+   "target": "mesh:D014376",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-013",
+   "target": "mesh:D006291",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-013",
+   "target": "mesh:D063105",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-013",
+   "target": "mesh:D044342",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-013",
+   "target": "jeaph-demo-012",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "jeaph-demo-013",
+   "target": "jeaph-demo-011",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "jeaph-demo-014",
+   "target": "mesh:D003924",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-014",
+   "target": "mesh:D000077203",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-014",
+   "target": "mesh:D008687",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-014",
+   "target": "mesh:D017410",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-014",
+   "target": "W4296802076",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-014",
+   "target": "W2146264128",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-015",
+   "target": "mesh:D003924",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-015",
+   "target": "mesh:D051436",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-015",
+   "target": "mesh:D000077203",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-015",
+   "target": "mesh:D010818",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-015",
+   "target": "W3088173406",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-015",
+   "target": "W2939222610",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-015",
+   "target": "jeaph-demo-014",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "jeaph-demo-016",
+   "target": "mesh:D003924",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-016",
+   "target": "mesh:D000077203",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-016",
+   "target": "mesh:D016568",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-016",
+   "target": "mesh:D003365",
+   "kind": "mesh"
+  },
+  {
+   "source": "jeaph-demo-016",
+   "target": "W4296802076",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-016",
+   "target": "W2899764361",
+   "kind": "cites-external"
+  },
+  {
+   "source": "jeaph-demo-016",
+   "target": "jeaph-demo-015",
+   "kind": "cites-gjph"
+  },
+  {
+   "source": "jeaph-demo-016",
+   "target": "jeaph-demo-014",
+   "kind": "cites-gjph"
+  }
+ ]
+}

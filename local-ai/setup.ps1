@@ -5,7 +5,8 @@ param(
   [string]$Root = "D:\epinava-local-ai",
   [string]$Model = "qwen2.5:7b",
   [string]$At = "07:00",
-  [switch]$WithBrowser
+  [switch]$WithBrowser,
+  [string]$Installer = ""   # an OllamaSetup.exe you already downloaded, e.g. -Installer "D:\Downloads\OllamaSetup.exe"
 )
 $ErrorActionPreference = "Stop"
 $App = Join-Path $Root "ollama"          # the Ollama program
@@ -22,12 +23,15 @@ $env:OLLAMA_MODELS = $Models
 Write-Host "2/5  Ollama"
 $exe = Join-Path $App "ollama.exe"
 if (-not (Test-Path $exe)) {
-  $setup = Join-Path $Root "OllamaSetup.exe"
-  Write-Host "     Downloading the Ollama installer from ollama.com (about 1 GB)..."
-  Invoke-WebRequest "https://ollama.com/download/OllamaSetup.exe" -OutFile $setup -UseBasicParsing
+  if ($Installer -and (Test-Path $Installer)) { $setup = $Installer } else {
+    $setup = Join-Path $Root "OllamaSetup.exe"
+    Write-Host "     Downloading the Ollama installer from ollama.com (about 1 GB)..."
+    Invoke-WebRequest "https://ollama.com/download/OllamaSetup.exe" -OutFile $setup -UseBasicParsing
+  }
   Write-Host "     Installing into $App (an installer window may open; accept it)..."
-  Start-Process $setup -ArgumentList "/DIR=`"$App`"", "/SILENT" -Wait
-  Remove-Item $setup -Force
+  # wait for the installer only: it starts Ollama's tray app, which keeps running (Start-Process -Wait would wait for it too)
+  (Start-Process $setup -ArgumentList "/DIR=`"$App`"", "/SILENT" -PassThru).WaitForExit()
+  if ($setup -ne $Installer) { Remove-Item $setup -Force }
 }
 if (-not (Test-Path $exe)) { throw "Ollama was not installed in $App. Run the installer again, or pass -Root with another folder." }
 # start the Ollama server with the model folder on D (the tray app may have started with the old setting)

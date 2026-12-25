@@ -1,0 +1,914 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Continuous publication at JEAPH: when an article goes online, how its DOI is assigned, what happens before publication (preprints, accepted manuscripts, proofs) and after it (corrections, comments, retractions, versions).">
+
+<title>How publishing works – JEAPH</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./brand/jeaph-mark.svg" rel="icon" type="image/svg+xml">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-6a013efee2e51a24b684de80b89e00c7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="gjph.css">
+<meta property="og:title" content="How publishing works – JEAPH">
+<meta property="og:description" content="Continuous publication at JEAPH: when an article goes online, how its DOI is assigned, what happens before publication (preprints, accepted manuscripts, proofs) and after it (corrections, comments, retractions, versions).">
+<meta property="og:site_name" content="JEAPH">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./brand/jeaph-logo-compact-white.svg" alt="Journal of Evidence and Action in Public Health" class="navbar-logo light-content">
+    <img src="./brand/jeaph-logo-compact-white.svg" alt="Journal of Evidence and Action in Public Health" class="navbar-logo dark-content">
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-articles" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Articles</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-articles">    
+        <li>
+    <a class="dropdown-item" href="./issues.html">
+ <span class="dropdown-text">Current issue</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./archive.html">
+ <span class="dropdown-text">All articles</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./network.html">
+ <span class="dropdown-text">Evidence network</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./topics.html">
+ <span class="dropdown-text">Topic explorer</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-authors" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Authors</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-authors">    
+        <li>
+    <a class="dropdown-item" href="./call-for-papers.html">
+ <span class="dropdown-text">Call for manuscripts</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./for-authors.html">
+ <span class="dropdown-text">Instructions for authors</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./path.html">
+ <span class="dropdown-text">Where does my article fit?</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./submit.html">
+ <span class="dropdown-text">Submit a manuscript</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./publishing.html">
+ <span class="dropdown-text">How publishing works</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./portal.html">
+ <span class="dropdown-text">My journal: follow and revise</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./status.html">
+ <span class="dropdown-text">Track your manuscript</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-reviewers" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Reviewers</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-reviewers">    
+        <li>
+    <a class="dropdown-item" href="./portal.html#reviewer">
+ <span class="dropdown-text">My reviews (sign in)</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./for-reviewers.html">
+ <span class="dropdown-text">Guidelines for reviewers</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./join.html">
+ <span class="dropdown-text">Become a reviewer or editor</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-about" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">About</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-about">    
+        <li>
+    <a class="dropdown-item" href="./about.html">
+ <span class="dropdown-text">About the journal</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./editorial-board.html">
+ <span class="dropdown-text">Editorial board</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./policies.html">
+ <span class="dropdown-text">Editorial policies</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./editorial-workflow.html">
+ <span class="dropdown-text">How the journal works</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./../index.html"> 
+<span class="menu-text">← Epinava</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./portal.html"> 
+<span class="menu-text">My journal</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./submit.html"> 
+<span class="menu-text">Submit</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-page-left">
+      <h1 class="title">How publishing works</h1>
+                  <div>
+        <div class="description">
+          Continuous publication at JEAPH: when an article goes online, how its DOI is assigned, what happens before publication (preprints, accepted manuscripts, proofs) and after it (corrections, comments, retractions, versions).
+        </div>
+      </div>
+                </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta column-page-left">
+
+      
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#the-path-from-acceptance-to-publication" id="toc-the-path-from-acceptance-to-publication" class="nav-link active" data-scroll-target="#the-path-from-acceptance-to-publication">The path from acceptance to publication</a></li>
+  <li><a href="#how-an-article-is-cited" id="toc-how-an-article-is-cited" class="nav-link" data-scroll-target="#how-an-article-is-cited">How an article is cited</a></li>
+  <li><a href="#how-dois-work-at-jeaph" id="toc-how-dois-work-at-jeaph" class="nav-link" data-scroll-target="#how-dois-work-at-jeaph">How DOIs work at JEAPH</a></li>
+  <li><a href="#before-publication" id="toc-before-publication" class="nav-link" data-scroll-target="#before-publication">Before publication</a></li>
+  <li><a href="#after-publication" id="toc-after-publication" class="nav-link" data-scroll-target="#after-publication">After publication</a></li>
+  <li><a href="#what-jeaph-must-have-in-place-before-the-first-article" id="toc-what-jeaph-must-have-in-place-before-the-first-article" class="nav-link" data-scroll-target="#what-jeaph-must-have-in-place-before-the-first-article">What JEAPH must have in place before the first article</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content">
+
+
+
+
+
+<p>JEAPH uses <strong>continuous publication</strong>. Each article goes online, in its final form, as soon as the author approves the proofs. Nobody waits for an issue to fill up. Every three months the articles published in that quarter are collected into an issue.</p>
+<section id="the-path-from-acceptance-to-publication" class="level2">
+<h2 class="anchored" data-anchor-id="the-path-from-acceptance-to-publication">The path from acceptance to publication</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Step</th>
+<th>What happens</th>
+<th>Who</th>
+<th>Typical time</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Acceptance</td>
+<td>The editor accepts the manuscript. The article number and <strong>DOI are reserved</strong> and sent to the author in the acceptance letter. The DOI does not work yet.</td>
+<td>Handling editor, editorial office</td>
+<td>Day 0</td>
+</tr>
+<tr class="even">
+<td>Publication fee or waiver</td>
+<td>The fee is paid or a waiver is confirmed.</td>
+<td>Author, editorial office</td>
+<td>Up to 7 days</td>
+</tr>
+<tr class="odd">
+<td>Typesetting</td>
+<td>The accepted files become a JEAPH article (web page and PDF), with the DOI printed on it.</td>
+<td>Typesetter</td>
+<td>Up to 7 days</td>
+</tr>
+<tr class="even">
+<td>Proofs</td>
+<td>The author checks the proofs once and corrects errors only. New results or text need the editor’s approval.</td>
+<td>Corresponding author</td>
+<td>3 days</td>
+</tr>
+<tr class="odd">
+<td><strong>Publication</strong></td>
+<td>The article goes online. The DOI is <strong>registered</strong> the same day, so it starts working. This is the article’s date of publication and its version of record.</td>
+<td>Production editor</td>
+<td>On proof approval</td>
+</tr>
+<tr class="even">
+<td>Issue</td>
+<td>At the end of the quarter, the article is listed in that quarter’s issue. Nothing about the article changes.</td>
+<td>Managing editor</td>
+<td>March, June, September, December</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="how-an-article-is-cited" class="level2">
+<h2 class="anchored" data-anchor-id="how-an-article-is-cited">How an article is cited</h2>
+<p>Continuous publication has no page numbers. Each article has a fixed <strong>article number</strong> instead, given at acceptance:</p>
+<blockquote class="blockquote">
+<p>Author A, Author B. Title of the article. J Evid Action Public Health. 2027;1:e0001. doi:10.XXXXX/jeaph.2027.0001</p>
+</blockquote>
+<ul>
+<li><strong>Volume</strong> = the year (Volume 1 = 2027).</li>
+<li><strong>Issue</strong> = the quarter in which the article was published (Issue 1 = January to March).</li>
+<li><strong>e-number</strong> = the article number. It never changes, even when the article is later listed in an issue.</li>
+</ul>
+<p>The citation is final on the day of publication. Readers and indexes never see the citation change.</p>
+</section>
+<section id="how-dois-work-at-jeaph" class="level2">
+<h2 class="anchored" data-anchor-id="how-dois-work-at-jeaph">How DOIs work at JEAPH</h2>
+<p>A DOI (digital object identifier) is a permanent link to an article. Readers, indexes and reference managers use it, and it keeps working even if the website moves.</p>
+<p><strong>Where JEAPH’s DOIs come from.</strong> JEAPH registers its DOIs with <strong><a href="https://www.crossref.org/">Crossref</a></strong>, the DOI agency for scholarly journals. Crossref gives the journal a prefix (<code>10.XXXXX</code>), and JEAPH adds a suffix for each article.</p>
+<p><strong>The pattern.</strong> The suffix follows the manuscript number, so it is easy to trace:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>DOI</th>
+<th>Web address</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Article</td>
+<td><code>10.XXXXX/jeaph.2027.0001</code></td>
+<td>epinava.org/jeaph/articles/jeaph-2027-0001.html</td>
+</tr>
+<tr class="even">
+<td>Correction to that article</td>
+<td><code>10.XXXXX/jeaph.2027.0001.c1</code></td>
+<td>the correction notice</td>
+</tr>
+<tr class="odd">
+<td>Retraction notice</td>
+<td><code>10.XXXXX/jeaph.2027.0001.r</code></td>
+<td>the retraction notice</td>
+</tr>
+</tbody>
+</table>
+<p><strong>When it happens.</strong></p>
+<ol type="1">
+<li><strong>Reserved at acceptance.</strong> The editorial office writes the DOI into the tracker and the acceptance letter, so the author can quote it in grant reports straight away, marked “in press”.</li>
+<li><strong>Printed on the proofs.</strong> The typesetter puts it in the article header and the citation.</li>
+<li><strong>Registered on publication day.</strong> The production editor sends the article’s metadata (title, authors with ORCID iDs, abstract, references, licence, funding) to Crossref. The DOI starts working within minutes.</li>
+<li><strong>Never reused, never deleted.</strong> If an article is retracted, its DOI stays and leads to the article marked as retracted.</li>
+</ol>
+<p><strong>What registration also does.</strong> Crossref passes the metadata on to indexes (OpenAlex, Google Scholar, Dimensions and others). If authors connected their ORCID records to Crossref, the article is added to their ORCID records automatically.</p>
+<p><strong>Archive copy.</strong> After publication the PDF is also deposited in <a href="https://zenodo.org/">Zenodo</a> for long-term preservation. The Zenodo record links back to the JEAPH DOI as the version of record, so the article has only one DOI to cite.</p>
+</section>
+<section id="before-publication" class="level2">
+<h2 class="anchored" data-anchor-id="before-publication">Before publication</h2>
+<p><strong>Preprints are welcome.</strong> Authors may post the submitted manuscript on a preprint server such as medRxiv, Research Square, SSRN or Zenodo, before or during review. Please tell us the link on the submission form. After publication, add a link from the preprint to the JEAPH article.</p>
+<p><strong>Accepted manuscripts.</strong> Once accepted, authors may share their accepted manuscript anywhere, at any time: there is no embargo. Please mark it as accepted by JEAPH and link to the DOI.</p>
+<p><strong>Confidentiality.</strong> Before publication, editors and reviewers keep the manuscript confidential. Authors may talk about their work at conferences and with the media at any time.</p>
+<p><strong>What we do not do.</strong> JEAPH does not post unedited “just accepted” versions. The article appears once, in its final form, so there is only one version to cite.</p>
+</section>
+<section id="after-publication" class="level2">
+<h2 class="anchored" data-anchor-id="after-publication">After publication</h2>
+<p>The published article is the <strong>version of record</strong>. It is not edited quietly. Any change after publication is visible, dated and linked.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Situation</th>
+<th>What JEAPH does</th>
+<th>Standard</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A small error (a typo, an affiliation, a figure label) that does not change the findings</td>
+<td>A <strong>correction</strong> notice with its own DOI. The article is corrected and shows a dated note linking to it.</td>
+<td><a href="https://publicationethics.org/">COPE</a>, ICMJE</td>
+</tr>
+<tr class="even">
+<td>An error that changes the findings, but the work is still sound</td>
+<td>A <strong>correction</strong>. The authors explain what changed and why.</td>
+<td>ICMJE</td>
+</tr>
+<tr class="odd">
+<td>Serious doubt about the work while an inquiry is under way</td>
+<td>An <strong>expression of concern</strong>, linked to the article</td>
+<td>COPE</td>
+</tr>
+<tr class="even">
+<td>Findings that cannot be relied on (major error, fabrication, plagiarism, duplicate publication)</td>
+<td>A <strong>retraction</strong>. The article stays online, clearly marked “Retracted”, with a retraction notice that has its own DOI.</td>
+<td><a href="https://publicationethics.org/retraction-guidelines">COPE retraction guidelines</a></td>
+</tr>
+<tr class="odd">
+<td>Readers want to discuss or question the work</td>
+<td>A <strong>letter to the editor</strong>. The authors are invited to reply, and both are published, linked to the article.</td>
+<td>ICMJE</td>
+</tr>
+<tr class="even">
+<td>New data extend the work</td>
+<td>A <strong>new article</strong> that cites the first. The evidence network links the two, so the article’s thread moves along the path.</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Legal reasons (for example a court order, or a risk to someone’s privacy or safety)</td>
+<td>Rare <strong>removal</strong> of the content. The page and DOI stay, with a notice explaining why.</td>
+<td>COPE</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Version history.</strong> Each article’s “Article history” line lists the dates of submission, acceptance, publication and any correction, so readers can see what changed and when.</p>
+<p><strong>Who to contact.</strong> Readers who spot a problem in a published article can write to office.jeaph@epinava.org or use the “Report a mistake” button on the article. The editors acknowledge every report within 7 days.</p>
+</section>
+<section id="what-jeaph-must-have-in-place-before-the-first-article" class="level2">
+<h2 class="anchored" data-anchor-id="what-jeaph-must-have-in-place-before-the-first-article">What JEAPH must have in place before the first article</h2>
+<ul>
+<li><strong>Crossref membership.</strong> Apply at <a href="https://www.crossref.org/membership/">crossref.org</a> in the name of the publisher (Epinava). There is an annual fee plus a small fee for each DOI registered, so check the current fees on Crossref’s website. Applying takes a few weeks, so start before the first article is accepted.</li>
+<li><strong>The DOI prefix</strong> in the article template and the tracker’s settings.</li>
+<li><strong>Crossmark</strong> (optional, from Crossref): a button on each article that tells readers whether it has been corrected or retracted.</li>
+</ul>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<script>
+(function () {  // "Report a mistake" button (report.js at the main website root, one level above the journal)
+  var m = document.querySelector('meta[name="quarto:offset"]');
+  var s = document.createElement('script');
+  s.src = (m ? m.content : './') + '../report.js'; s.defer = true;
+  document.body.appendChild(s);
+  // account button in the top bar (account.js at the main website root)
+  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + '../account.js?v=6'; ac.defer = true; document.body.appendChild(ac);
+  // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
+  if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {
+    if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = '/site.webmanifest'; document.head.appendChild(mf); }
+    if (!document.querySelector('meta[name=theme-color]')) { var tc = document.createElement('meta'); tc.name = 'theme-color'; tc.content = '#0b2f2a'; document.head.appendChild(tc); }
+    if ('serviceWorker' in navigator && !location.pathname.startsWith('/calc/')) navigator.serviceWorker.register('/site-sw.js', {scope: '/'}).catch(function () {});
+  }
+})();
+</script>
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/epinava\.org\/jeaph");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p><strong>Journal of Evidence and Action in Public Health</strong> · <em>Path to Action</em><br> Open access (CC BY 4.0) · Free to submit; fee only after acceptance, waivers on request · Online ISSN applied for</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="./about.html">
+<p>About</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./policies.html">
+<p>Policies</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./about.html#contact">
+<p>Contact</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

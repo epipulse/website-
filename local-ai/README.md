@@ -40,6 +40,7 @@ Options:
 - `-Model "qwen2.5:3b"` uses a smaller model: twice as fast, but it misses more.
 - `-At "13:00"` changes the time.
 - `-WithBrowser` adds a hidden browser for pages built by scripts (about 300 MB, also on D).
+- `-Installer "D:\Downloads\OllamaSetup.exe"` uses an Ollama installer you already downloaded, instead of downloading it again. Do not double-click the installer yourself: on its own it installs to drive C.
 
 ## Using it
 
