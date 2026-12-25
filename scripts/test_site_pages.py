@@ -57,12 +57,12 @@ for f in S.files():
 ok("lists() leaves the pages alone", same())
 
 # --- text
-r, = do({"t": "text", "p": "transparency.qmd", "was": next(b["t"] for b in S.blocks(start["transparency.qmd"], "") if "To be inserted" in (b.get("t") or "")), "i": 0,
+r, = do({"t": "text", "p": "about.qmd", "was": next(b["t"] for b in S.blocks(start["about.qmd"], "") if "Country Focus" in (b.get("t") or "")), "i": 0,
          "to": "- Entity Type: Section 8 Company\n- Registered Office State: Andhra Pradesh & <b>x</b>"})
-ok("text changed", r["s"] == "done" and "Andhra Pradesh & &#60;b&#62;x&#60;/b&#62;" in S.read("transparency.qmd"), r)
+ok("text changed", r["s"] == "done" and "Andhra Pradesh & &#60;b&#62;x&#60;/b&#62;" in S.read("about.qmd"), r)
 u, = do({"t": "undo", "of": r["id"]}); ok("undone exactly", u["s"] == "done" and same(), u)
 u2, = do({"t": "undo", "of": r["id"]}); ok("undone once only", u2["s"] == "no" and same())
-u3, = do({"t": "undo", "of": u["id"]}); ok("the undo can be undone", u3["s"] == "done" and "Andhra" in S.read("transparency.qmd"))
+u3, = do({"t": "undo", "of": u["id"]}); ok("the undo can be undone", u3["s"] == "done" and "Andhra" in S.read("about.qmd"))
 do({"t": "undo", "of": u3["id"]}); ok("back again", same())
 r, = do({"t": "text", "p": "about.qmd", "was": "not there", "to": "x"}); ok("stale text is refused", r["s"] == "no" and "changed since" in r["say"] and same())
 r, = do({"t": "text", "p": "about.qmd", "was": "Mission", "to": "Our mission", "i": 3}); ok("heading keeps its level", "### Our mission\n" in S.read("about.qmd"), r)
@@ -96,7 +96,7 @@ r, = do({"t": "hide", "p": "support_us.qmd"}); ok("the button on the right too",
 # --- menu
 base = menu(); want = json.loads(json.dumps(base)); want[0]["items"].reverse(); want[0]["text"] = "About Epinava"; want[1]["items"].pop(0)
 h, r = do({"t": "hide", "p": "programs.qmd"}, {"t": "menu", "menu": want, "base": base})
-ok("menu changed, the page hidden before it stays out", r["s"] == "done" and menu()[0]["text"] == "About Epinava" and not where("programs.qmd") and menu()[0]["items"][0]["f"] == "transparency.qmd" and not where("services.qmd") and not menu()[1]["items"][0].get("line"), menu()[:2])
+ok("menu changed, the page hidden before it stays out", r["s"] == "done" and menu()[0]["text"] == "About Epinava" and not where("programs.qmd") and menu()[0]["items"][0]["f"] == "impact.qmd" and not where("services.qmd") and not menu()[1]["items"][0].get("line"), menu()[:2])
 do({"t": "undo", "of": r["id"]}, {"t": "undo", "of": h["id"]}); ok("menu undone", same(), S.read("_menu.yml")[:900])
 for bad in ([], [{"text": "x", "items": [{"f": "about.qmd", "text": "x"}]}], base + [{"f": "https://evil.example", "text": "x"}], base + [{"f": "about.qmd", "text": "twice"}], base + [{"f": "admin.qmd", "text": "x"}], ["x"], [{"text": "a", "items": "zz"}], {"a": 1}):
     r, = do({"t": "menu", "menu": bad, "base": base}); ok("a broken menu is refused", r["s"] == "no" and same(), (bad, r))

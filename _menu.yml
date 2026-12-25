@@ -15,8 +15,6 @@ website:
             text: "Programmes"
           - href: impact.qmd
             text: "Impact"
-          - href: transparency.qmd
-            text: "Transparency"
       - text: "What we do"
         menu:
           - href: services.qmd

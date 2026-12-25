@@ -98,14 +98,10 @@ website:
       **Epinava** · Evidence · Equity · Action<br>
       Not-for-profit public health organisation, India (registration in progress)
     center:
-      - href: transparency.qmd
-        text: Transparency
       - href: contact.qmd
         text: Contact
       - href: jeaph/index.html
         text: JEAPH journal
-      - href: railway_setup.qmd
-        text: Technical documentation
     right:
       - icon: github
         href: https://github.com/epipulse/website-
