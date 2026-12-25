@@ -1,7 +1,7 @@
 {
  "icmr": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "c3e63f64af6ad819",
   "calls": [
    {
@@ -212,7 +212,7 @@
  },
  "birac": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "3c980448181fbb15",
   "calls": [
    {
@@ -339,13 +339,13 @@
  },
  "anrf": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "32e0bae1a82fe710",
   "calls": []
  },
  "ihf": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "f6edd61991e39231",
   "calls": [
    {
@@ -384,17 +384,17 @@
   ]
  },
  "azimpremji": {
-  "fails": 2
+  "fails": 3
  },
  "nie": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
-  "mark": "fab0157929915c5f",
+  "last_ok": "2026-12-25T23:14+00:00",
+  "mark": "285609e57280aa04",
   "calls": []
  },
  "wellcome": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "54d630ce4bdfa998",
   "calls": [
    {
@@ -587,13 +587,13 @@
  },
  "gc": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "d82751efb0ee3ca9",
   "calls": []
  },
  "gcnetwork": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "65ed47cef7692bff",
   "calls": [
    {
@@ -668,19 +668,19 @@
  },
  "idrc": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "788bb83ec80f4434",
   "calls": []
  },
  "fogarty": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "f7da63d4ac53dad9",
   "calls": []
  },
  "cheyork": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "c41fcd736785e645",
   "calls": [
    {
@@ -756,7 +756,7 @@
  },
  "who": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "e758762a9d0fbdcc",
   "calls": [
    {
@@ -824,13 +824,13 @@
  },
  "iapsm": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
-  "mark": "69cd5650192664c6",
+  "last_ok": "2026-12-25T23:14+00:00",
+  "mark": "fe6fc4f7e41ff1fa",
   "calls": []
  },
  "iea": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "046f26082d792b0b",
   "calls": [
    {
@@ -869,7 +869,7 @@
  },
  "apha": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "9ca590d793185548",
   "calls": [
    {
@@ -1069,7 +1069,7 @@
  },
  "eupha": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "88966a3f8b522fa0",
   "calls": [
    {
@@ -1106,7 +1106,7 @@
  },
  "cugh": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "4975be9ab28ca703",
   "calls": [
    {
@@ -1145,7 +1145,7 @@
  },
  "tephinet": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "5ac73e4467fe7e86",
   "calls": [
    {
@@ -1212,7 +1212,7 @@
  },
  "cochrane": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "43da6b2a5f7a90ae",
   "calls": [
    {
@@ -1509,7 +1509,7 @@
  },
  "escmid": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "167ae161e88173f6",
   "calls": [
    {
@@ -1614,61 +1614,28 @@
  },
  "dhrportal": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
-  "mark": "1674ab4fd1808396",
-  "calls": [
-   {
-    "title": "NORTH EASTERN REGION FELLOWSHIPS/GRANTS FOR THE YEAR 2026-27",
-    "org": "Department of Health Research (DHR), schemes portal",
-    "type": "Fellowship / scholarship",
-    "areas": [
-     "All areas"
-    ],
-    "region": "India",
-    "place": "India",
-    "open_to": "India",
-    "open_countries": "India",
-    "audience": [],
-    "supports": [
-     "Fellowship or degree"
-    ],
-    "govt_college": "",
-    "amount": "",
-    "note": "Financial support for research fellowships and grants in the North Eastern Region.",
-    "url": "https://schemes.dhr.gov.in/uploads/advertisement/extension_of_the_call_24-12-2026.pdf",
-    "source_page": "https://schemes.dhr.gov.in/",
-    "deadline_date": "2026-12-24",
-    "rolling": false,
-    "event_start": "",
-    "event_end": "",
-    "abstract_date": "",
-    "source": "Latest call",
-    "direct": true,
-    "original": true,
-    "hold": true,
-    "listed": true,
-    "date": "2026-12-23T23:33+00:00"
-   }
-  ]
+  "last_ok": "2026-12-25T23:14+00:00",
+  "mark": "66eb988e029c07fd",
+  "calls": []
  },
  "ahpsr": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "ab1efbb13f1c4bc1",
   "calls": []
  },
  "icgeb": {
-  "fails": 2
+  "fails": 3
  },
  "twas": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
-  "mark": "a9cd96edf2c6f717",
+  "last_ok": "2026-12-25T23:14+00:00",
+  "mark": "779bfd1d7b0667a5",
   "calls": []
  },
  "ghit": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "0c6fc14fdac22171",
   "calls": [
    {
@@ -1704,14 +1671,14 @@
   ]
  },
  "uicc": {
-  "fails": 0,
+  "fails": 1,
   "last_ok": "2026-12-24T23:16+00:00",
   "mark": "87e3d68834f435cf",
   "calls": []
  },
  "thrasher": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "e4bcad5f61976c28",
   "calls": [
    {
@@ -1750,7 +1717,7 @@
  },
  "gdn": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "ad9fa2826cfc35cb",
   "calls": [
    {
@@ -1787,31 +1754,31 @@
  },
  "cfhf": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "b6a8780a71fd14e6",
   "calls": []
  },
  "belmont": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "b370534171536e71",
   "calls": []
  },
  "rstmh": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "fd1da2ff59271280",
   "calls": []
  },
  "akdn": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "e1ab6603e51df318",
   "calls": []
  },
  "icmrjobs": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "fec89374d2d338aa",
   "calls": [
    {
@@ -1982,19 +1949,19 @@
  },
  "niejobs": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
-  "mark": "cc67b007de398bb8",
+  "last_ok": "2026-12-25T23:14+00:00",
+  "mark": "e65f7a6badfab4c6",
   "calls": []
  },
  "nihjobs": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
-  "mark": "1d4b0720705db7c9",
+  "last_ok": "2026-12-25T23:14+00:00",
+  "mark": "846694e27c362154",
   "calls": []
  },
  "tephinetjobs": {
   "fails": 0,
-  "last_ok": "2026-12-24T23:16+00:00",
+  "last_ok": "2026-12-25T23:14+00:00",
   "mark": "ddf3067cb0ed0db2",
   "calls": []
  },
