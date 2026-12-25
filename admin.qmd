@@ -22,6 +22,7 @@ include-in-header:
 <script src="admin-pages.js?v=261225"></script>
 <script src="consortium-api.js?v=2"></script>
 <script src="admin-mentors.js"></script>
+<script src="admin-tasks.js?v=1"></script>
 <script src="admin-videos.js?v=4"></script>
 <script src="admin-map.js?v=1"></script>
 <div id="adm" class="adm">
@@ -64,6 +65,7 @@ include-in-header:
       <button type="button" data-in="site" data-deck="stats" data-part="site" hidden>Visits</button>
       <button type="button" data-in="site" data-deck="videos" hidden>Listen</button>
       <button type="button" data-in="people" data-deck="team" data-part="assign" hidden>Who reviews what <b id="c-team"></b></button>
+      <button type="button" data-in="people" data-deck="tasks" data-part="give" hidden>Tasks <b id="c-tasks"></b></button>
       <button type="button" data-in="people" data-deck="mentors" hidden>Teams <b id="c-mentors"></b></button>
       <button type="button" data-in="people" data-deck="team" data-part="invite" hidden>Invite</button>
       <button type="button" data-in="people" data-deck="team" data-part="awards" hidden>Awards</button>
@@ -75,6 +77,7 @@ include-in-header:
       <button type="button" data-in="setup" data-deck="status" data-part="runs">Robots</button>
       <button type="button" data-in="setup" data-deck="status" data-part="links">Links</button>
       <button type="button" data-in="setup" data-deck="map" data-builder hidden>Website builder ›</button>
+      <button type="button" data-in="me" data-deck="tasks" data-part="mine" hidden>My tasks <b id="c-mytasks"></b></button>
       <button type="button" data-in="me" data-deck="me" data-part="awards">Badges &amp; certificates</button>
       <button type="button" data-in="me" data-deck="me" data-part="done">My reviews</button>
       <button type="button" data-in="me" data-deck="me" data-part="profile">My profile</button>
@@ -280,6 +283,7 @@ include-in-header:
     <section id="site" hidden></section>
 
     <section id="mentors" hidden></section>
+    <section id="tasks" hidden></section>
     <section id="videos" hidden></section>
     <section id="sitemap" hidden></section>
 
@@ -491,6 +495,12 @@ body.rv-full{overflow:hidden}body.rv-full #quarto-header{visibility:hidden}
 #mentors{max-width:46rem;overflow-wrap:anywhere}#mentors .mt-in{padding:.2rem 1rem 1rem}#mentors dl{margin:.2rem 0 .6rem}#mentors dt{font-size:.82rem;font-weight:600;color:#5f6f69;margin-top:.45rem}#mentors dd{margin:0}#mentors fieldset{border:0;padding:0;margin:.6rem 0}#mentors legend{font-size:.92rem;font-weight:600;float:none;margin:0}#mentors fieldset label{display:flex;gap:.4rem;align-items:center;min-height:40px}#mentors fieldset input{width:1.2rem;height:1.2rem;accent-color:#0e6b61}
 #mentors .mt-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:.5rem}#mentors .adm-btn{min-height:44px;width:auto;margin:0}#mentors .mt-p{display:block}#mentors .mt-p small{display:block;color:#5f6f69}#mentors select,#mentors input:not([type=checkbox]){min-height:44px;font-size:1rem;padding:.4rem .7rem;border:1px solid #b7c4bf;border-radius:8px;max-width:100%}#mentors .mt-in>label,#mentors .mt-in div>label{display:grid;gap:.2rem;max-width:22rem;margin:.6rem 0;font-weight:600}
 #mentors .mt-ctl{margin-top:.6rem;border-top:1px solid #dde6e2}#mentors .mt-ctl summary{cursor:pointer;font-weight:600;color:#0e6b61;min-height:44px;padding:.6rem 0}#mentors .mt-team{padding-left:1.1rem;margin:.2rem 0 .6rem}#mentors .mt-team li{margin:.5rem 0}#mentors .mt-ask{display:grid;gap:.25rem;margin:.6rem 0;font-weight:600}#mentors textarea{font:inherit;font-weight:400;font-size:1rem;width:100%;padding:.5rem .7rem;border:1px solid #b7c4bf;border-radius:8px}#mentors .mt-says{white-space:pre-line;margin:.5rem 0}#mentors .mt-why{flex:1 1 100%}
+#tasks{max-width:46rem;overflow-wrap:anywhere}#tasks .tq{border:1px solid #dde6e2;border-left:4px solid #0e6b61;border-radius:10px;padding:.7rem .9rem;margin:.6rem 0;background:#fff}#tasks .tq.late{border-left-color:#b42318}#tasks .tq.check{border-left-color:#b54708}#tasks .tq.ok{border-left-color:#2e7d32}#tasks .tq.back{border-left-color:#7a5af8}#tasks .tq.off{opacity:.6}
+#tasks .tq-h{display:flex;gap:.6rem;justify-content:space-between;align-items:flex-start}#tasks .tq-st{font-size:.8rem;font-weight:700;padding:.1rem .55rem;border-radius:99px;background:#e6f2ef;color:#0e6b61;white-space:nowrap}#tasks .tq-st.late{background:#fde8e7;color:#b42318}#tasks .tq-st.check{background:#fef0c7;color:#93370d}#tasks .tq-st.ok{background:#e3f4e4;color:#1e5e22}#tasks .tq-st.back{background:#efeafe;color:#5925dc}
+#tasks .tq-d{white-space:pre-line;margin:.3rem 0}#tasks .tq-r{background:#f4f8f6;border-radius:8px;padding:.4rem .7rem;margin:.5rem 0}#tasks .tq-r.c{background:#f5f3ff}#tasks .tq-r small{font-weight:600;color:#5f6f69}#tasks .tq-r p{margin:.15rem 0;white-space:pre-line}
+#tasks .tq-a{display:flex;flex-wrap:wrap;gap:.5rem;align-items:flex-start;margin-top:.5rem}#tasks .adm-btn{min-height:44px;width:auto;margin:0}#tasks details>summary{list-style:none;display:inline-flex;align-items:center;cursor:pointer}#tasks details>summary::-webkit-details-marker{display:none}#tasks details[open]{flex:1 1 100%}
+#tasks form{display:grid;gap:.6rem;margin:.6rem 0}#tasks form label{display:grid;gap:.2rem;font-weight:600}#tasks input,#tasks select,#tasks textarea{font:inherit;font-weight:400;font-size:1rem;min-height:44px;padding:.4rem .7rem;border:1px solid #b7c4bf;border-radius:8px;max-width:100%;width:100%}
+#tasks .tq-tabs{display:flex;gap:.4rem;flex-wrap:wrap;margin:1rem 0 .3rem}#tasks .tq-tabs button{min-height:40px;border:1px solid #b7c4bf;background:#fff;border-radius:99px;padding:.3rem .9rem;font:inherit;cursor:pointer}#tasks .tq-tabs button.on{background:#0e6b61;color:#fff;border-color:#0e6b61}#tasks .tq-tabs b{font-size:.85rem}#tasks .tq-said{color:#0e6b61;font-weight:600}#tasks .tq-new{margin:.6rem 0}
 #mentors .mt-err,#mentors .mt-ok{display:block;font-size:.9rem;font-weight:600;margin-top:.3rem}#mentors .mt-err{color:#9f1d1d}#mentors .mt-ok,#mentors .mt-said{color:#0e6b61}#mentors .mt-said{font-weight:600}#mentors .mt-err:empty,#mentors .mt-ok:empty,#mentors .mt-said:empty{display:none}#mentors .mt-no{color:#5f6f69}
 details.tm{display:block;padding:0}details.tm summary{cursor:pointer;padding:.75rem 1rem;min-height:48px}details.tm summary small{display:block;color:#5f6f69;margin-left:1.1rem}
 .tm-in{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;padding:.2rem 1rem .9rem}
@@ -723,10 +733,10 @@ onAuthStateChanged(auth, async user => {
     $('adm-main').hidden = false; deck = 'me'; showTabs(); draw();
     return;
   }
-  if (!owner && !allowed.length) msg('You are a volunteer, but no review decks are assigned to you yet. The admin will assign them soon. Pages to look up, if you have any, are under Review, Look-ups.');
+  if (!owner && !allowed.length) msg('Welcome! No review cards are given to you yet. Tasks from the team are under <b>Achievements, My tasks</b>; pages to look up, if you have any, are under Review, Look-ups.');
   else msg('');
   $('adm-main').hidden = false;
-  deck = (allowed.concat('history', 'me', 'status', 'looks', 'add', owner ? ['stats', 'team', 'pages', 'menu', 'changes', 'mentors', 'videos', 'map'] : [])).includes(wantDeck) ? wantDeck : (allowed[0] || 'me');
+  deck = (allowed.concat('history', 'me', 'status', 'looks', 'add', 'tasks', owner ? ['stats', 'team', 'pages', 'menu', 'changes', 'mentors', 'videos', 'map'] : [])).includes(wantDeck) ? wantDeck : (allowed[0] || 'me');
   showTabs();
   if (allowed.includes('reports')) unsubR = onSnapshot(query(collection(db, 'reports'), where('status', '==', 'new')), snap => {
     reports = snap.docs.map(d => { const r = d.data(); return {kind: 'report', id: d.id, title: r.reason, item: r.item, page: r.page, details: r.details, email: r.email, date: r.at && r.at.toDate ? r.at.toDate() : ''}; })
@@ -740,6 +750,8 @@ onAuthStateChanged(auth, async user => {
     save: (id, c) => setDoc(siteRef, {changes: {[id]: c}}, {merge: true}),
     drop: ids => updateDoc(siteRef, Object.fromEntries(ids.map(id => ['changes.' + id, deleteField()])))});
   if (owner) AdminMentors.start({counts});
+  AdminTasks.start({api: () => SITE_API, token: () => auth.currentUser.getIdToken(), uid: () => me.uid, isOwner: () => owner, people: () => people, teamName,
+    changed: () => { counts(); if (deck === 'me') drawMe(); if (owner && pruned && !tasksCounted) { tasksCounted = true; saveStats().then(ok => ok && sendRoster()); } }});
   if (owner) AdminVideos.start({db, doc, setDoc, onSnapshot, serverTimestamp});
   if (owner) { loadTeam(); setDoc(ref, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); setDoc(addedRef, {updated: serverTimestamp()}, {merge: true}).catch(() => {}); }   // creates the shared documents on first use
   onSnapshot(addedRef, snap => { if (addedReady) toSheet(); extra = snap.data() || {}; added = extra.items || {}; pairs = extra.pairs || {}; addedReady = true; buildOpps(); showTabs(); fillAddKinds(); if (owner) { prune(); if (!autoAI.done) { autoAI.done = true; autoAI(); } } if (deck === 'add') drawAddList(); else if (deck === 'looks') { if (!$('looks').contains(document.activeElement) || !/INPUT|SELECT/.test(document.activeElement.tagName)) draw(); } else if (!document.querySelector('.card')) draw(); else counts(); }, () => {});
@@ -748,14 +760,14 @@ onAuthStateChanged(auth, async user => {
 });
 
 const tabs = () => [...document.querySelectorAll('.adm-tabs [data-deck]')];
-const AREA = {team: 'people', mentors: 'people', me: 'me', add: 'add', pages: 'site', menu: 'site', changes: 'site', videos: 'site', map: 'site', status: 'setup'};
+const AREA = {team: 'people', mentors: 'people', tasks: 'me', me: 'me', add: 'add', pages: 'site', menu: 'site', changes: 'site', videos: 'site', map: 'site', status: 'setup'};
 const areaNow = () => (tabs().find(b => b.dataset.deck === deck && (b.dataset.part || '') === part) || {dataset: {in: AREA[deck] || 'review'}}).dataset.in;
 const OWNER_PARTS = ['import', 'src', 'rules', 'jobs', 'all'];
 function mayOpen(d, p) {
   return OWNER_PARTS.includes(p) || ['team', 'stats', 'pages', 'menu', 'changes', 'mentors', 'videos', 'map'].includes(d) ? owner : d === 'jobs' ? jobsOn() && allowed.includes('jobs') : d === 'looks' ? looks().some(isMine) : d === 'sums' ? allowed.includes('news') && (deck === 'sums' || !!unseen().length)
     : ['news', 'calls', 'events', 'same', 'reports', 'unsure'].includes(d) ? allowed.includes(d)
     : d === 'add' ? CARDS.some(k => allowed.includes(k)) || looks().some(isMine)
-    : d === 'history' ? !!allowed.length : d === 'status' ? owner : true;
+    : d === 'history' ? !!allowed.length : d === 'status' ? owner : d === 'tasks' ? (p === 'give' ? owner : !owner && me && me.role === 'volunteer' && !me.resigned) : true;
 }
 let allTabs = false;
 // the tabs of the open area; in Review, those with nothing waiting stay behind one button
@@ -961,7 +973,7 @@ $('a-list').addEventListener('click', async e => {
 
 const credit = () => (me && me.showName !== false && me.publicName) ? me.publicName : 'Epinava volunteer';
 $('me-swipe').addEventListener('change', e => { try { localStorage.setItem('epinava-swipe', e.target.checked ? 'on' : 'off'); } catch (_) { /* private window */ } });
-const work = () => Object.assign({}, decisions, Lookups.asWork(looks()));       // a finished look-up counts like a card
+const work = () => Object.assign({}, decisions, Lookups.asWork(looks()), AdminTasks.asWork());       // a finished look-up counts like a card; an approved NGO task makes its day active
 const myStats = p => Awards.stats(Awards.tally(p.uid, work(), p.days), AW);
 function drawAwards() {
   const st = myStats(me), all = Awards.badges(st, AW), s = Awards.settings(AW), goal = all.filter(b => !b.got).sort((a, b) => (a.need - a.have) - (b.need - b.have))[0];
@@ -1106,14 +1118,16 @@ $('team-list').addEventListener('change', async e => {
 });
 
 // remove decisions older than 120 days (their items have left the site) to keep the document small
-let pruned = false, addedReady = false;
+let pruned = false, addedReady = false, tasksCounted = false;
+function sendRoster() {          // the volunteer list for certificates: the Sheet checks with Google that this is the owner
+  if (!SITE_API || !auth.currentUser) return;
+  const list = people.map(p => { const st = myStats(p); return {uid: p.uid, name: p.publicName || p.name || '', email: p.email || '', role: p.resigned ? 'removed' : p.role || 'pending', teams: p.teams || [], active: st.active, streak: st.streak, longest: st.longest, cards: st.cards}; });
+  auth.currentUser.getIdToken().then(t => fetch(SITE_API, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify({a: 'roster', t, people: list})})).catch(() => {});
+}
 async function prune() {
   if (pruned || !addedReady || !peopleReady || !Object.keys(decisions).length) return; pruned = true;
   if (!await saveStats()) return;            // volunteers' older days are kept before their decisions go
-  if (SITE_API && auth.currentUser) {          // the volunteer list for certificates: the Sheet checks with Google that this is the owner
-    const list = people.map(p => { const st = myStats(p); return {uid: p.uid, name: p.publicName || p.name || '', email: p.email || '', role: p.resigned ? 'removed' : p.role || 'pending', teams: p.teams || [], active: st.active, streak: st.streak, longest: st.longest, cards: st.cards}; });
-    auth.currentUser.getIdToken().then(t => fetch(SITE_API, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify({a: 'roster', t, people: list})})).catch(() => {});
-  }
+  if (AdminTasks.ready()) tasksCounted = true; sendRoster();
   const answered = Object.keys(extra.ai || {}).filter(k => !(aiWaiting || []).some(p => p.id === k));
   const oldTips = Object.keys(extra.tips || {}).filter(k => !news.some(x => x.id === k)); if (oldTips.length) await updateDoc(addedRef, Object.fromEntries(oldTips.map(k => ['tips.' + k, deleteField()]))).catch(() => {});
   if (aiWaiting && answered.length) await updateDoc(addedRef, Object.fromEntries(answered.map(k => ['ai.' + k, deleteField()]))).catch(() => {});
@@ -1294,6 +1308,7 @@ function counts() {
   const left = {}; CARDS.forEach(d => { left[d] = pending(deckItems(d).filter(inShare)).length; $('c-' + d).textContent = left[d] || ''; });
   shareBar(left);
   if (owner) { $('c-changes').textContent = AdminPages.waiting() || ''; $('c-mentors').textContent = AdminMentors.waiting() || ''; }
+  const taskN = AdminTasks.waiting(); $(owner ? 'c-tasks' : 'c-mytasks').textContent = taskN || '';
   $('c-reports').textContent = pending(reports).length || '';
   $('c-sums').textContent = unseen().length || '';
   const sameN = owner ? asks().length : 0; $('c-same').textContent = sameN || '';
@@ -1301,7 +1316,7 @@ function counts() {
   const lookN = todays().length; $('c-looks').textContent = lookN || '';
   const n = left.news + left.calls + left.events + left.jobs + pending(reports).length + (owner ? unsureN : 0);
   document.title = (n ? `(${n}) ` : '') + 'Epinava admin';
-  $('n-review').textContent = n + lookN + (owner ? sameN : 0) || ''; $('n-people').textContent = owner ? +$('c-team').textContent + AdminMentors.waiting() || '' : ''; $('n-site').textContent = owner ? AdminPages.waiting() || '' : '';
+  $('n-review').textContent = n + lookN + (owner ? sameN : 0) || ''; $('n-people').textContent = owner ? +$('c-team').textContent + AdminMentors.waiting() + taskN || '' : ''; if (!owner) $('n-me').textContent = taskN || ''; $('n-site').textContent = owner ? AdminPages.waiting() || '' : '';
   $('n-setup').textContent = owner ? $('n-site').textContent : '';      // the Website builder opens from Set-up, so its count shows there
   showTabs();
 }
@@ -1514,6 +1529,7 @@ function draw() {
   $('site').hidden = !['pages', 'menu', 'changes'].includes(deck); $('mentors').hidden = deck !== 'mentors';
   if (!$('site').hidden) return AdminPages.show(deck);
   if (!$('mentors').hidden) return AdminMentors.show();
+  $('tasks').hidden = deck !== 'tasks'; if (deck === 'tasks') return AdminTasks.show();
   $('videos').hidden = deck !== 'videos'; if (deck === 'videos') return AdminVideos.show();
   $('sitemap').hidden = deck !== 'map'; if (deck === 'map') return AdminMap.show($('sitemap'), {go, edit: f => { go('pages'); AdminPages.edit(f); }});
   if (deck === 'add') { $('add').hidden = false; return drawAddList(); }

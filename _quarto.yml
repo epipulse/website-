@@ -45,6 +45,8 @@ project:
     - admin-pages.js
     - admin-videos.js
     - admin-map.js
+    - admin-mentors.js
+    - admin-tasks.js
     - data/videos.json
     - visits.js
     - site-decisions.js
