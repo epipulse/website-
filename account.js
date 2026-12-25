@@ -24,7 +24,7 @@
   };
 
   /* ---------- keeping saved posts with the account (Epinava Site Apps Script, see _admin/epinava-site-apps-script) ---------- */
-  const SITE_API = window.EPINAVA_SITE_API || '';   // the web app address goes here once it is deployed
+  const SITE_API = window.EPINAVA_SITE_API || 'https://script.google.com/macros/s/AKfycby4Fb1XNCK_-u1zc5qaVed5puoPg02u3Ui5DrVz4PL7wM_KMs2-OxDWawhY_hCrzmg-/exec';   // Epinava Site web app
   let syncTimer = null;
   async function post(body) { const r = await fetch(SITE_API, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify(body)}).then(x => x.json()); if (!r.ok) throw new Error(r.error || 'failed'); return r; }
   function sync() {
@@ -46,7 +46,7 @@
   /* ---------- who is signed in ---------- */
   async function api() {
     if (window.CONSORTIUM_API) return window.CONSORTIUM_API;
-    await new Promise(ok => { const s = el('script', {src: ROOT + 'consortium-api.js'}); s.onload = s.onerror = ok; document.head.append(s); });
+    await new Promise(ok => { const s = el('script', {src: ROOT + 'consortium-api.js?v=2'}); s.onload = s.onerror = ok; document.head.append(s); });
     return window.CONSORTIUM_API;
   }
   async function fetchMe() {

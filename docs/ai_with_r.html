@@ -341,41 +341,23 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script>
-
 (function () {  // "Report a mistake" button (report.js at the website root)
-
   var m = document.querySelector('meta[name="quarto:offset"]');
-
   var s = document.createElement('script');
-
   s.src = (m ? m.content : './') + 'report.js'; s.defer = true;
-
   document.body.appendChild(s);
-
   // anonymous visit counter, off until its account is set (visits.js)
-
   // account button in the top bar (account.js)
-
-  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=5'; ac.defer = true; document.body.appendChild(ac);
-
+  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=6'; ac.defer = true; document.body.appendChild(ac);
   if (!window.EpinavaVisits) { var v = document.createElement('script'); v.src = (m ? m.content : './') + 'visits.js'; v.defer = true; document.body.appendChild(v); }
-
   // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
-
   if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {
-
     if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = '/site.webmanifest'; document.head.appendChild(mf); }
-
     if (!document.querySelector('meta[name=theme-color]')) { var tc = document.createElement('meta'); tc.name = 'theme-color'; tc.content = '#0b2f2a'; document.head.appendChild(tc); }
-
     if ('serviceWorker' in navigator && !location.pathname.startsWith('/calc/')) navigator.serviceWorker.register('/site-sw.js', {scope: '/'}).catch(function () {});
-
   }
-
 })();
-
 </script>
-
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";

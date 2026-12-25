@@ -344,7 +344,7 @@ document.write('<script src="' + ((document.querySelector('meta[name="quarto:off
 <script src="review-stats.js?v=241224"></script>
 <script src="visits.js?v=241224"></script>
 <script src="admin-pages.js?v=261225"></script>
-<script src="consortium-api.js"></script>
+<script src="consortium-api.js?v=2"></script>
 <script src="admin-mentors.js"></script>
 <script src="admin-videos.js?v=4"></script>
 <script src="admin-map.js?v=1"></script>
@@ -2190,7 +2190,7 @@ document.addEventListener('keydown', e => {
   document.body.appendChild(s);
   // anonymous visit counter, off until its account is set (visits.js)
   // account button in the top bar (account.js)
-  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=5'; ac.defer = true; document.body.appendChild(ac);
+  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=6'; ac.defer = true; document.body.appendChild(ac);
   if (!window.EpinavaVisits) { var v = document.createElement('script'); v.src = (m ? m.content : './') + 'visits.js'; v.defer = true; document.body.appendChild(v); }
   // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
   if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {

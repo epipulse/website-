@@ -20,7 +20,7 @@ include-in-header:
 <script src="review-stats.js?v=241224"></script>
 <script src="visits.js?v=241224"></script>
 <script src="admin-pages.js?v=261225"></script>
-<script src="consortium-api.js"></script>
+<script src="consortium-api.js?v=2"></script>
 <script src="admin-mentors.js"></script>
 <script src="admin-videos.js?v=4"></script>
 <script src="admin-map.js?v=1"></script>

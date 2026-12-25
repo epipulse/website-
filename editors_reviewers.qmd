@@ -15,7 +15,7 @@ toc: false
 ```{=html}
 <div id="rc" class="rc" data-con="edit"></div>
 <noscript><p>Please turn on JavaScript to see the calls.</p></noscript>
-<script src="consortium-api.js"></script>
+<script src="consortium-api.js?v=2"></script>
 <script src="consortium.js?v=5"></script>
 ```
 
