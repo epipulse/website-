@@ -87,7 +87,7 @@ main.content > p{max-width:860px}
 <script src="opp-fields.js?v=241224"></script>
 <script src="site-decisions.js?v=261225"></script>
 <script src="report.js?v=241224"></script>
-<script src="card-feed.js?v=261225"></script>
+<script src="card-feed.js?v=261226"></script>
 <script>
 (function () {
   const listEl = document.getElementById('news-list');

@@ -28,7 +28,7 @@ page-layout: full
 <script src="opp-same.js?v=241224"></script>
 <script src="site-decisions.js?v=261225"></script>
 <script src="report.js?v=241224"></script>
-<script src="card-feed.js?v=261225"></script>
+<script src="card-feed.js?v=261226"></script>
 <div class="fd-bar"><input id="op-search" type="search" placeholder="Search: TB, ICMR, fellowship, workshop" aria-label="Search opportunities"></div>
 <div class="op-wrap">
   <div class="op-filters" id="op-filters" role="search" aria-label="Filters">

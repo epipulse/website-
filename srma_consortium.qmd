@@ -5,7 +5,7 @@ toc: false
 ---
 
 ```{=html}
-<link rel="stylesheet" href="consortium.css?v=7">
+<link rel="stylesheet" href="consortium.css?v=8">
 <style>
 .sc-steps{list-style:none;margin:1rem 0 1.4rem;padding:0}
 .sc-steps>li{display:grid;grid-template-columns:7.5rem 1fr;gap:0 1.2rem;padding:0 0 1.3rem}
@@ -34,7 +34,7 @@ toc: false
 <div id="rc" class="rc" data-con="srma"></div>
 <noscript><p>Please turn on JavaScript to see the projects.</p></noscript>
 <script src="consortium-api.js?v=2"></script>
-<script src="consortium.js?v=5"></script>
+<script src="consortium.js?v=6"></script>
 ```
 
 ## How a review works

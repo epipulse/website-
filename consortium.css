@@ -114,3 +114,4 @@ details.rc-f:last-of-type{border-bottom:1px solid #dde6e2;margin-bottom:1.4rem}
 .rc .row.tools>*{min-width:0}
 .rc select{max-width:100%;text-overflow:ellipsis}
 @media (max-width:600px){.rc .row.tools>select{flex:1 1 100%;width:100%}}
+.rc .item.rc-here{outline:3px solid #f2b632;outline-offset:4px;border-radius:10px;transition:outline-color 1s}

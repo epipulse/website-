@@ -23,6 +23,7 @@
   const css = el('style'); css.textContent = `
   .cf{border:0;padding:0;margin:0;width:100vw;max-width:none;height:100vh;height:100dvh;max-height:none;background:#0b1f1d;color:#fff;font-family:inherit;overflow:hidden}
   .cf::backdrop{background:#0b1f1d}
+  .cf-here{outline:3px solid #f2b632;outline-offset:3px;border-radius:12px;transition:outline-color 1s}
   .cf *{box-sizing:border-box}
   .cf-card p,.cf-card h2,.cf-lines div,.cf-lines b{color:#fff !important}      /* the site's own text colour is dark */
   .cf-scroll{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;overscroll-behavior:contain;outline:none;scrollbar-width:none}
@@ -62,6 +63,14 @@
   function wire(o) {
     let box = null, cards = [], at = 0, pushed = false, from = null, seen = null;
     o.list.classList.add('cf-list');
+    const KEY = 'epinava-feed-at:' + location.pathname + location.search;
+    // coming back to this page in the same tab: once the list is drawn, bring back the card you were reading
+    let want = ''; try { want = sessionStorage.getItem(KEY) || ''; } catch (_) { /* private window */ }
+    if (want && !location.hash) {
+      const find = () => { const t = [...o.list.querySelectorAll(o.title)].find(a => a.textContent.trim().slice(0, 120) === want); if (!t) return false;
+        const row = [...o.list.children].find(k => k.contains(t)); (row || t).scrollIntoView({block: 'center'}); if (row) { row.classList.add('cf-here'); setTimeout(() => row.classList.remove('cf-here'), 2600); } return true; };
+      if (!find()) { const mo = new MutationObserver(() => { if (find()) mo.disconnect(); }); mo.observe(o.list, {childList: true, subtree: true}); setTimeout(() => mo.disconnect(), 12000); }
+    }
 
     function card(x, i, n) {
       const v = o.view(x), [c, pic] = CardFeed.look(v.area), a = el('article', 'cf-card' + ((v.title + (v.text || '')).length > 260 || v.title.length > 120 ? ' long' : ''));
@@ -137,7 +146,9 @@
     function shut() {
       if (!box) return; const b = box; box = null; if (seen) seen.disconnect();
       if (b.d.open) b.d.close(); b.d.remove(); document.documentElement.classList.remove('cf-on');
-      const t = [...o.list.children].filter(k => k.querySelector(o.title))[from]; const l = t && t.querySelector(o.title); if (l) l.focus({preventScroll: true});       // the list has not moved
+      // back in the list at the card you stopped on (not the one you first tapped), and remembered for when you come back
+      const rows = [...o.list.children].filter(k => k.querySelector(o.title)), t = rows[Math.min(at, rows.length - 1)], l = t && t.querySelector(o.title);
+      if (t) { t.scrollIntoView({block: 'center', behavior: 'auto'}); if (l) l.focus({preventScroll: true}); try { sessionStorage.setItem(KEY, l ? l.textContent.trim().slice(0, 120) : ''); } catch (_) { /* private window */ } }
     }
     function close() { if (pushed) { pushed = false; history.back(); } shut(); }
     window.addEventListener('popstate', () => { pushed = false; shut(); });

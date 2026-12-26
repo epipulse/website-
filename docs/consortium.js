@@ -64,7 +64,7 @@ const TEST = window.CONSORTIUM_TEST, SOON = window.CONSORTIUM_OPEN === false, fi
 let ON = !!(API || TEST) && !SOON;   // can people sign in and use the projects here?
 const el = (t, a, ...k) => { const e = document.createElement(t); for (const n in a || {}) { const v = a[n]; if (n.startsWith('on')) e[n] = v; else if (v === true) e.setAttribute(n, ''); else if (v !== false && v != null) e.setAttribute(n, v); } e.append(...k.flat(9).filter(x => x != null && x !== false && x !== '')); return e; };
 const mem = {get(k) { try { return JSON.parse(localStorage.getItem('epinava-rc-' + k)); } catch (e) { return null; } }, set(k, v) { try { v == null ? localStorage.removeItem('epinava-rc-' + k) : localStorage.setItem('epinava-rc-' + k, JSON.stringify(v)); } catch (e) {} }};
-let token = mem.get('token'), me = null, all = [], later = [], con = fixed, view = 'swipe', topic = '', loaded = false, failed = false, again = false, orcidId = '', orcidJoin = false, loadP = null;
+let token = mem.get('token'), me = null, all = [], later = [], con = fixed, view = (() => { try { return sessionStorage.getItem('epinava-rc-view') || 'swipe'; } catch (e) { return 'swipe'; } })(), topic = '', loaded = false, failed = false, again = false, orcidId = '', orcidJoin = false, loadP = null;
 let sw = mem.get('swipes') || {};       // swipes made before signing in stay on this phone
 
 async function call(a, o) {
@@ -92,8 +92,17 @@ const teamLine = p => p.team.length ? 'Team: ' + p.team.map(t => t.name).join(',
 const shown = () => all.filter(p => (con ? p.con === con : p.con !== 'edit') && (!topic || p.topic === topic));
 
 // ---------- page ----------
+let resumed = false;
+// coming back to the page (same tab): once the projects are drawn, scroll the list to the project opened last
+function resume() {
+  if (resumed || !loaded || location.hash.length > 1) return; resumed = true;
+  let id = null; try { id = sessionStorage.getItem('epinava-rc-last'); } catch (e) {}
+  const it = id && root.querySelector('.item[data-id="' + CSS.escape(id) + '"]'); if (!it) return;
+  it.scrollIntoView({block: 'center'}); it.classList.add('rc-here'); setTimeout(() => it.classList.remove('rc-here'), 2600);
+}
 function draw() {
-  const had = document.activeElement && document.activeElement.id;
+  const had = document.activeElement && document.activeElement.id, y = scrollY;
+  setTimeout(() => { if (!resumed) resume(); else if (Math.abs(scrollY - y) > 40) scrollTo(0, y); }, 0);   // a redraw keeps your place
   root.replaceChildren(...[
     ON && SOON && el('div', {class: 'soon'}, el('p', {}, el('b', {}, 'Only you can use this page now. '), 'Sign-ups are still closed for everyone else.')),
     !ON && el('div', {class: 'soon'}, el('p', {}, el('b', {}, 'Sign-ups are not open yet. '), con === 'edit' ? 'When they open, you will post and answer calls here.' : 'When they open, you will create and join projects here.')),
@@ -123,7 +132,7 @@ function calls() {
   if (con && later.includes(con)) { box.append(el('p', {}, 'This consortium opens later.')); return box; }
   if (!loaded) { box.append(el('p', {role: 'status'}, failed ? 'We could not load the projects. ' : 'Loading projects…', failed && el('button', {class: 'plain', onclick: load}, 'Try again'))); return box; }
   const list = shown().sort((a, b) => b.open - a.open);
-  box.append(el('div', {class: 'row tools'}, el('div', {class: 'seg', role: 'group', 'aria-label': 'View'}, [['swipe', 'Swipe'], ['list', 'List'], ['saved', 'Saved']].map(([v, t]) => el('button', {id: 'rc-v-' + v, 'aria-pressed': String(view === v), onclick: () => { view = v; draw(); }}, t))),
+  box.append(el('div', {class: 'row tools'}, el('div', {class: 'seg', role: 'group', 'aria-label': 'View'}, [['swipe', 'Swipe'], ['list', 'List'], ['saved', 'Saved']].map(([v, t]) => el('button', {id: 'rc-v-' + v, 'aria-pressed': String(view === v), onclick: () => { view = v; try { sessionStorage.setItem('epinava-rc-view', v); } catch (e) {} draw(); }}, t))),
     !fixed && el('select', {id: 'rc-type', 'aria-label': 'Type of research', onchange: e => { const c = e.target.value; location.href = PAGE[c] || '#' + (c || 'consortia'); }}, el('option', {value: ''}, 'All types'), Object.keys(CON).map(c => el('option', {value: c, selected: c === con}, CON[c].name))),
     el('select', {id: 'rc-topic', 'aria-label': 'Topic', onchange: e => { topic = e.target.value; draw(); }}, el('option', {value: ''}, 'All topics'), LISTS.topics.map(t => el('option', {value: t, selected: t === topic}, t)))));
   if (view === 'swipe') {
@@ -133,7 +142,7 @@ function calls() {
   } else {
     const l = view === 'saved' ? list.filter(p => choice(p.id) === 1) : list;
     if (!l.length) box.append(el('p', {}, view === 'saved' ? 'You have not saved anything yet. Swipe right on one to save it.' : NONE()));
-    l.forEach(p => box.append(el('div', {class: 'item'}, labels(p), el('h3', {}, p.title), el('p', {}, p.question), el('p', {}, p.open ? wants(p) + '. ' + when(p) : teamLine(p)),
+    l.forEach(p => box.append(el('div', {class: 'item', 'data-id': p.id}, labels(p), el('h3', {}, p.title), el('p', {}, p.question), el('p', {}, p.open ? wants(p) + '. ' + when(p) : teamLine(p)),
       el('div', {class: 'row'}, el('button', {class: view === 'saved' ? 'main' : '', onclick: () => details(p)}, view === 'saved' && p.open ? 'Read and ask to join' : 'Read more'), view === 'saved' && el('button', {class: 'plain', onclick: () => swipe(p, 0)}, 'Remove')))));
   }
   return box;
@@ -378,6 +387,7 @@ function shareBtn(p, cls) {
   return el('span', {}, b, say);
 }
 function details(p) {
+  try { sessionStorage.setItem('epinava-rc-last', p.id); } catch (e) {}     // the list comes back to this project
   const mineP = me && me.projects.find(x => x.id === p.id);
   box(p.title, labels(p), wins(p) && [el('h3', {}, 'What came out of it'), wins(p)], facts(p), benefits(p), people(p), mineP ? el('div', {class: 'row go'}, el('button', {class: 'main', onclick: mine}, mineP.lead ? p.con === 'edit' ? 'This is your call' : 'You lead this project' : 'See it on My page'), shareBtn(p)) :
     el('div', {class: 'row go'}, p.open && free(p).length > 0 && el('button', {class: 'main', onclick: () => start(() => join(p))}, p.con === 'edit' ? 'Offer to help' : 'Ask to join'), choice(p.id) !== 1 && p.open && el('button', {onclick: () => { shut(); swipe(p, 1); }}, 'Save'), shareBtn(p)));
