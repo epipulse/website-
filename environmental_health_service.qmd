@@ -1,115 +1,18 @@
 ---
-title: "Environmental & Occupational Health Support"
-description: "Evidence-based support for environmental and occupational health programs, protecting communities and workers from health hazards."
+title: "Environment and health"
+description: "Household environment assessment, grid-based community surveillance with CareGrid, and the environmental health days."
+toc: false
 ---
 
-# Environmental & Occupational Health Support
-
-Epinava provides comprehensive support for addressing environmental and occupational health challenges in communities and workplaces.
-
-## Environmental Health Services
-
-### Environmental Health Assessment
-- Environmental hazard identification and assessment
-- Water quality evaluation and improvement
-- Sanitation and hygiene system strengthening
-- Air quality monitoring and management
-- Chemical and waste management protocols
-- Climate and health vulnerability assessment
-
-### Communicable Disease & Environment
-- Vector surveillance and control
-- Water-borne disease prevention
-- Contamination monitoring
-- Environmental remediation support
-- Community resilience building
-
-### Environmental Public Health Programs
-- Water, sanitation, and hygiene (WASH) implementation
-- Waste management program design
-- Pollution reduction initiatives
-- Lead screening and mitigation
-- Environmental health education
-
-## Occupational Health Services
-
-### Workplace Health & Safety Assessment
-- Occupational hazard analysis
-- Worker health risk assessment
-- Health and safety audit
-- Safety protocols development
-- Workplace infrastructure evaluation
-
-### Occupational Disease Prevention
-- Occupational disease surveillance
-- Health screening programs
-- Hazard control measures
-- Personal protective equipment (PPE) optimization
-- Worker education and training
-
-### Workplace Health Programs
-- Occupational health and safety management systems
-- Health and safety committee support
-- Accident and incident investigation
-- Medical surveillance frameworks
-- Health promotion at work
-
-### Vulnerable Worker Protection
-- Informal sector health protection
-- Migrant worker health programs
-- Construction worker safety
-- Agricultural worker health
-- Child labor health monitoring
-
-## One Health Approaches
-
-**Integrated Assessment**
-- Human-animal-environment interactions
-- Zoonotic disease prevention
-- Food safety systems
-- Antimicrobial stewardship
-- Emerging infection preparedness
-
-## Implementation Support
-
-- **Risk Assessment**: Comprehensive environmental & occupational hazard analysis
-- **Program Design**: Evidence-based intervention frameworks
-- **Health Worker Training**: Competency building for implementation
-- **Community Engagement**: Participation and ownership
-- **Monitoring Systems**: Real-time surveillance and data
-- **Research**: Operations and implementation research
-
-## Tools & Resources
-
-### Assessment Tools
-- Environmental health assessment checklists
-- Occupational hazard identification tools
-- Worker health screening protocols
-- Monitoring and evaluation frameworks
-
-### Educational Materials
-- Environmental health guidelines
-- Occupational safety protocols
-- Worker education resources
-- Community awareness materials
-
-## Who We Support
-
-- Government health and labor departments
-- NGOs and community organizations
-- Workplace safety committees
-- Informal sector groups
-- Manufacturing and industrial facilities
-- Agricultural communities
-- Construction sector organizations
-
-## Building Healthier Environments
-
-For environmental and occupational health support:
-
-**Email**: {{< var contact.email >}}  
-**Partner With Us**: [Contact](contact.qmd)
-
----
-
-*Creating safer communities and workplaces through evidence-based environmental and occupational health action.*
+```{=html}
+<link rel="stylesheet" href="area.css?v=1">
+<div class="ar">
+<div class="ar-hero"><div class="k">What we do</div><h1>Environment and health</h1><p>Tools to look at where people live: housing, water, sanitation and fuel, and community surveillance in the field.</p></div>
+<h2>Use it now</h2>
+<div class="ar-grid "><a href="calc/#house"><b>Home and environment</b><span>Crowding, water, toilet and cooking fuel for one household.</span></a><a href="caregrid.html"><b>CareGrid</b><span>Free, offline field app for grid-based household and environmental surveillance.</span></a><a href="calc/#ses"><b>Socioeconomic status</b><span>B. G. Prasad and Kuppuswamy, updated with this month’s price index.</span></a></div>
+<h2>Work with us</h2>
+<div class="ar-grid work"><a href="research_consortium.html"><b>Research consortium</b><span>Join or start a mentored team for a survey, cohort, trial or qualitative study.</span></a><a href="volunteer.html"><b>Volunteer</b><span>Give a few hours to field work, analysis or teaching.</span></a><a href="contact.html"><b>Work with us</b><span>Institutions and programmes: tell us what you are working on.</span></a></div>
+<h2>Health days</h2>
+<div class="ar-days"><a href="public_health_days.html#2027-06-05-world-environment-day">World Environment Day</a><a href="public_health_days.html#2027-03-22-world-water-day">World Water Day</a><a href="public_health_days.html#2027-06-07-world-food-safety-day">World Food Safety Day</a><a href="public_health_days.html#2027-07-06-world-zoonoses-day">World Zoonoses Day</a></div>
+</div>
+```

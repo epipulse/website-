@@ -2,24 +2,18 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.10">
+<meta name="generator" content="quarto-1.8.27">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Workforce development through training, mentorship, and practical implementation support for public health professionals.">
+<meta name="description" content="Self-paced learning in research, review, peer review and case taking, and mentoring through the consortium.">
 
-<title>Education &amp; Capacity Building – Epinava</title>
+<title>Learning and mentoring – Epinava</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -40,15 +34,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="./images/epinava-mark.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e9d6394690f9b510ffdb9c3c5d610130.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-e3555e65a4f4a6a9a83076a7f40fb88f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,25 +71,33 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <!-- The colour of the health day (day-colour.js). Loaded before the page is drawn, so it never flashes green first. -->
+
 <script>
+
 document.write('<script src="' + ((document.querySelector('meta[name="quarto:offset"]') || {}).content || './') + 'day-colour.js?v=261227"><\/script>');
+
 </script>
+
 <!-- PH News app (news-app.js): opened from its icon, hide the website menu before the page is drawn -->
+
 <script>
+
 try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.html$/.test(location.pathname) && (matchMedia('(display-mode: standalone)').matches || navigator.standalone) && (/[?&]app=news/.test(location.search) || sessionStorage.getItem('epi-app') === 'news')) { sessionStorage.setItem('epi-app', 'news'); document.documentElement.classList.add('epi-app'); document.write('<style>html.epi-app #quarto-header,html.epi-app footer.footer,html.epi-app .fd-hero,html.epi-app .fd-about{display:none!important}html.epi-app body{padding-top:0!important}</style>'); } } catch (e) {}
+
 </script>
 
 
-<meta property="og:title" content="Education &amp; Capacity Building – Epinava">
-<meta property="og:description" content="Workforce development through training, mentorship, and practical implementation support for public health professionals.">
+
+<meta property="og:title" content="Learning and mentoring – Epinava">
+<meta property="og:description" content="Self-paced learning in research, review, peer review and case taking, and mentoring through the consortium.">
 <meta property="og:site_name" content="Epinava">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed fullcontent quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-xl " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-xl " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -103,7 +105,8 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
     <img src="./images/epinava-logo.svg" alt="Epinava: Evidence, Equity, Action" class="navbar-logo dark-content">
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -242,7 +245,6 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
-            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -250,54 +252,18 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-   
-  <ul>
-  <li><a href="#education-capacity-building" id="toc-education-capacity-building" class="nav-link active" data-scroll-target="#education-capacity-building">Education &amp; Capacity Building</a>
-  <ul class="collapse">
-  <li><a href="#training-programs" id="toc-training-programs" class="nav-link" data-scroll-target="#training-programs">Training Programs</a>
-  <ul class="collapse">
-  <li><a href="#public-health-fundamentals" id="toc-public-health-fundamentals" class="nav-link" data-scroll-target="#public-health-fundamentals">Public Health Fundamentals</a></li>
-  <li><a href="#research-methods" id="toc-research-methods" class="nav-link" data-scroll-target="#research-methods">Research &amp; Methods</a></li>
-  <li><a href="#field-implementation-skills" id="toc-field-implementation-skills" class="nav-link" data-scroll-target="#field-implementation-skills">Field Implementation Skills</a></li>
-  <li><a href="#health-data-digital-skills" id="toc-health-data-digital-skills" class="nav-link" data-scroll-target="#health-data-digital-skills">Health Data &amp; Digital Skills</a></li>
-  </ul></li>
-  <li><a href="#fellowship-mentorship" id="toc-fellowship-mentorship" class="nav-link" data-scroll-target="#fellowship-mentorship">Fellowship &amp; Mentorship</a>
-  <ul class="collapse">
-  <li><a href="#epinava-fellowship-programs" id="toc-epinava-fellowship-programs" class="nav-link" data-scroll-target="#epinava-fellowship-programs">Epinava Fellowship Programs</a></li>
-  <li><a href="#areas-of-focus" id="toc-areas-of-focus" class="nav-link" data-scroll-target="#areas-of-focus">Areas of Focus</a></li>
-  <li><a href="#mentorship-support" id="toc-mentorship-support" class="nav-link" data-scroll-target="#mentorship-support">Mentorship Support</a></li>
-  </ul></li>
-  <li><a href="#capacity-building-services" id="toc-capacity-building-services" class="nav-link" data-scroll-target="#capacity-building-services">Capacity Building Services</a>
-  <ul class="collapse">
-  <li><a href="#for-organizations" id="toc-for-organizations" class="nav-link" data-scroll-target="#for-organizations">For Organizations</a></li>
-  <li><a href="#for-academic-institutions" id="toc-for-academic-institutions" class="nav-link" data-scroll-target="#for-academic-institutions">For Academic Institutions</a></li>
-  <li><a href="#for-health-systems" id="toc-for-health-systems" class="nav-link" data-scroll-target="#for-health-systems">For Health Systems</a></li>
-  </ul></li>
-  <li><a href="#learning-resources" id="toc-learning-resources" class="nav-link" data-scroll-target="#learning-resources">Learning Resources</a>
-  <ul class="collapse">
-  <li><a href="#online-learning-platform" id="toc-online-learning-platform" class="nav-link" data-scroll-target="#online-learning-platform">Online Learning Platform</a></li>
-  <li><a href="#publications-tools" id="toc-publications-tools" class="nav-link" data-scroll-target="#publications-tools">Publications &amp; Tools</a></li>
-  </ul></li>
-  <li><a href="#target-participants" id="toc-target-participants" class="nav-link" data-scroll-target="#target-participants">Target Participants</a></li>
-  <li><a href="#application-enrollment" id="toc-application-enrollment" class="nav-link" data-scroll-target="#application-enrollment">Application &amp; Enrollment</a></li>
-  </ul></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Education &amp; Capacity Building</h1>
+<h1 class="title">Learning and mentoring</h1>
 </div>
 
 <div>
   <div class="description">
-    Workforce development through training, mentorship, and practical implementation support for public health professionals.
+    Self-paced learning in research, review, peer review and case taking, and mentoring through the consortium.
   </div>
 </div>
 
@@ -314,160 +280,16 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
 </header>
 
 
-<section id="education-capacity-building" class="level1">
-<h1>Education &amp; Capacity Building</h1>
-<p>Epinava develops public health workforce capacity through rigorous training, mentorship, and hands-on implementation support.</p>
-<section id="training-programs" class="level2">
-<h2 class="anchored" data-anchor-id="training-programs">Training Programs</h2>
-<section id="public-health-fundamentals" class="level3">
-<h3 class="anchored" data-anchor-id="public-health-fundamentals">Public Health Fundamentals</h3>
-<ul>
-<li>Epidemiology essentials</li>
-<li>Biostatistics and data analysis</li>
-<li>Public health program planning</li>
-<li>Ethics in public health research</li>
-<li>Health policy and systems</li>
-</ul>
-</section>
-<section id="research-methods" class="level3">
-<h3 class="anchored" data-anchor-id="research-methods">Research &amp; Methods</h3>
-<ul>
-<li>Study design and implementation</li>
-<li>Qualitative and quantitative research methods</li>
-<li>Implementation science approaches</li>
-<li>Data analysis using R</li>
-<li>Health systems research</li>
-</ul>
-</section>
-<section id="field-implementation-skills" class="level3">
-<h3 class="anchored" data-anchor-id="field-implementation-skills">Field Implementation Skills</h3>
-<ul>
-<li>Community health worker training</li>
-<li>Care provider competency development</li>
-<li>Supervision and monitoring</li>
-<li>Quality improvement methods</li>
-<li>Documentation and reporting</li>
-</ul>
-</section>
-<section id="health-data-digital-skills" class="level3">
-<h3 class="anchored" data-anchor-id="health-data-digital-skills">Health Data &amp; Digital Skills</h3>
-<ul>
-<li>Health information systems</li>
-<li>Data visualization and dashboards</li>
-<li>R programming for health</li>
-<li>Digital health technologies</li>
-<li>Data security and privacy</li>
-</ul>
-</section>
-</section>
-<section id="fellowship-mentorship" class="level2">
-<h2 class="anchored" data-anchor-id="fellowship-mentorship">Fellowship &amp; Mentorship</h2>
-<section id="epinava-fellowship-programs" class="level3">
-<h3 class="anchored" data-anchor-id="epinava-fellowship-programs">Epinava Fellowship Programs</h3>
-<ul>
-<li>Short-term placements (1-3 months)</li>
-<li>Specialized field projects</li>
-<li>Mentored research experience</li>
-<li>Practical problem-solving exposure</li>
-<li>Networking with public health professionals</li>
-</ul>
-</section>
-<section id="areas-of-focus" class="level3">
-<h3 class="anchored" data-anchor-id="areas-of-focus">Areas of Focus</h3>
-<ul>
-<li>Epidemiology and surveillance</li>
-<li>NCD prevention and control</li>
-<li>Maternal and child health</li>
-<li>Environmental and occupational health</li>
-<li>Health systems strengthening</li>
-</ul>
-</section>
-<section id="mentorship-support" class="level3">
-<h3 class="anchored" data-anchor-id="mentorship-support">Mentorship Support</h3>
-<ul>
-<li>Individual career guidance</li>
-<li>Research project mentoring</li>
-<li>Implementation support</li>
-<li>Publication and dissemination help</li>
-</ul>
-</section>
-</section>
-<section id="capacity-building-services" class="level2">
-<h2 class="anchored" data-anchor-id="capacity-building-services">Capacity Building Services</h2>
-<section id="for-organizations" class="level3">
-<h3 class="anchored" data-anchor-id="for-organizations">For Organizations</h3>
-<ul>
-<li>Customized training programs</li>
-<li>Staff competency assessment</li>
-<li>Organizational development</li>
-<li>Systems strengthening</li>
-<li>Performance improvement support</li>
-</ul>
-</section>
-<section id="for-academic-institutions" class="level3">
-<h3 class="anchored" data-anchor-id="for-academic-institutions">For Academic Institutions</h3>
-<ul>
-<li>Curriculum development</li>
-<li>Faculty mentoring</li>
-<li>Student project support</li>
-<li>Research collaboration</li>
-</ul>
-</section>
-<section id="for-health-systems" class="level3">
-<h3 class="anchored" data-anchor-id="for-health-systems">For Health Systems</h3>
-<ul>
-<li>Health worker training</li>
-<li>Quality improvement coaching</li>
-<li>Supervision strengthening</li>
-<li>Data system implementation</li>
-</ul>
-</section>
-</section>
-<section id="learning-resources" class="level2">
-<h2 class="anchored" data-anchor-id="learning-resources">Learning Resources</h2>
-<section id="online-learning-platform" class="level3">
-<h3 class="anchored" data-anchor-id="online-learning-platform">Online Learning Platform</h3>
-<ul>
-<li>Video tutorials</li>
-<li>Case studies</li>
-<li>Implementation guides</li>
-<li>Research methodology resources</li>
-<li>Public health data analysis examples</li>
-</ul>
-</section>
-<section id="publications-tools" class="level3">
-<h3 class="anchored" data-anchor-id="publications-tools">Publications &amp; Tools</h3>
-<ul>
-<li>Practical implementation guides</li>
-<li>Training manuals</li>
-<li>Monitoring and evaluation frameworks</li>
-<li>Quality improvement toolkits</li>
-</ul>
-</section>
-</section>
-<section id="target-participants" class="level2">
-<h2 class="anchored" data-anchor-id="target-participants">Target Participants</h2>
-<ul>
-<li>Public health professionals</li>
-<li>Health system managers</li>
-<li>Community health workers</li>
-<li>Health facility staff</li>
-<li>Academic researchers</li>
-<li>Data analysts</li>
-<li>Program implementers</li>
-</ul>
-</section>
-<section id="application-enrollment" class="level2">
-<h2 class="anchored" data-anchor-id="application-enrollment">Application &amp; Enrollment</h2>
-<p>Interested in our training or fellowship programs?</p>
-<p><strong>Email</strong>: contact@epinava.org<br>
-<strong>Learn More</strong>: <a href="./contact.html">Contact Us</a></p>
-<hr>
-<p><em>Building a skilled, ethical, and evidence-informed public health workforce for healthier communities.</em></p>
+<link rel="stylesheet" href="area.css?v=1">
+<div class="ar">
+<div class="ar-hero"><div class="k">What we do</div><h1>Learning and mentoring</h1><p>Short, self-paced learning for students and early career researchers, and mentors to learn with.</p></div>
+<h2 class="anchored">Use it now</h2>
+<div class="ar-grid "><a href="research_basics.html"><b>Research basics</b><span>How a study is planned, step by step.</span></a><a href="srma_tutorial.html"><b>Systematic review training</b><span>Twelve steps, with practice in Viruvi.</span></a><a href="reviewer_training.html"><b>Reviewer training</b><span>How to peer review a public health article, with a practice review.</span></a><a href="community_medicine/index.html"><b>Case taking</b><span>Every proforma question with its reason and viva questions.</span></a><a href="public_health_days.html"><b>Health days explained</b><span>What each day is for, with checked facts and sources.</span></a><a href="opportunities.html"><b>Funding, calls and workshops</b><span>Courses, fellowships and grants from other organisations, updated daily.</span></a></div>
+<h2 class="anchored">Work with us</h2>
+<div class="ar-grid work"><a href="srma_consortium.html"><b>SRMA consortium</b><span>Small mentored teams doing systematic reviews and meta-analyses together.</span></a><a href="research_consortium.html"><b>Research consortium</b><span>Join or start a mentored team for a survey, cohort, trial or qualitative study.</span></a><a href="volunteer.html"><b>Volunteer</b><span>Give a few hours to field work, analysis or teaching.</span></a></div>
+</div>
 
 
-</section>
-</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
 <script>
@@ -568,30 +390,11 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/epinava\.org");
-      const newWindowLabel = "(opens in a new tab)";
-      const newWindowNoteId = "quarto-ext-newwindow-label";
-      // Links reference one hidden label through aria-describedby, so the
-      // announcement never changes their accessible name.
-      var describeNewWindow = (link) => {
-        if (!window.document.getElementById(newWindowNoteId)) {
-          var newWindowNote = window.document.createElement("span");
-          newWindowNote.id = newWindowNoteId;
-          newWindowNote.hidden = true;
-          newWindowNote.textContent = newWindowLabel;
-          window.document.body.appendChild(newWindowNote);
-        }
-        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
-        if (!describedBy.includes(newWindowNoteId)) {
-          describedBy.push(newWindowNoteId);
-          link.setAttribute("aria-describedby", describedBy.join(" "));
-        }
-      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-      window.quartoDecorateExternalLinks = function (root) {
-     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -605,70 +408,8 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
-            describeNewWindow(link);
-          if (!link.classList.contains('no-external-icon')) {
-          }
         }
       }
-      };
-      window.quartoDecorateExternalLinks(window.document);
-    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
-    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
-    const hideOnEscAndFocusOut = {
-      name: 'hideOnEscAndFocusOut',
-      defaultValue: true,
-      fn(instance) {
-        const dismiss = () => {
-          // A show scheduled by the trigger delay would otherwise reopen it
-          instance.clearDelayTimeouts();
-          instance.hide();
-        };
-        const onKeyDown = (event) => {
-          if (event.key !== 'Escape') {
-            return;
-          }
-          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
-          // except an open reveal.js slide menu, which Esc should close too.
-          // The menu handles keys only when its keyboard option is on.
-          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
-            window.Reveal.getConfig().menu?.keyboard !== false;
-          if (!menuHandlesEsc) {
-            event.stopPropagation();
-          }
-          if (instance.popper.contains(window.document.activeElement)) {
-            // Disabled while refocusing so the focus trigger does not reopen it
-            instance.disable();
-            instance.reference.focus();
-            instance.enable();
-          }
-          dismiss();
-        };
-        const onFocusOut = (event) => {
-          const target = event.relatedTarget;
-          if (target && !instance.reference.contains(target) &&
-              !instance.popper.contains(target)) {
-            dismiss();
-          }
-        };
-        // On the trigger too: a click trigger (code-annotations: select) has no
-        // blur handling. Attached for the instance's lifetime so leaving the
-        // trigger also cancels a show still pending on the trigger delay.
-        instance.reference.addEventListener('focusout', onFocusOut);
-        return {
-          onShow() {
-            window.document.addEventListener('keydown', onKeyDown, true);
-            instance.popper.addEventListener('focusout', onFocusOut);
-          },
-          onHide() {
-            window.document.removeEventListener('keydown', onKeyDown, true);
-            instance.popper.removeEventListener('focusout', onFocusOut);
-          },
-          onDestroy() {
-            instance.reference.removeEventListener('focusout', onFocusOut);
-          },
-        };
-      },
-    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -682,7 +423,6 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
-        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -845,54 +585,44 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          // Each band is positioned against its own containing block, which is
-          // not the offsetParent of the lines, so place it from client rects.
-          const placeBand = (band, firstEl, lastEl, codeBlock) => {
-            const container = band.offsetParent;
-            if (container === null) {
-              return;
-            }
-            const containerRect = container.getBoundingClientRect();
-            // Reveal.js scales slides with a transform, so convert client
-            // pixels back to the CSS pixels of the container.
-            const scale = containerRect.height / container.offsetHeight || 1;
-            const firstRect = firstEl.getBoundingClientRect();
-            const lastRect = lastEl.getBoundingClientRect();
-            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
-            const height = (lastRect.bottom - firstRect.top) / scale;
-            band.style.top = top - 2 + "px";
-            band.style.height = height + 4 + "px";
-            if (codeBlock) {
-              // Without the copy button wrapper, the containing block is wider
-              // than the code block, so span the code block explicitly.
-              const blockRect = codeBlock.getBoundingClientRect();
-              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
-              band.style.width = blockRect.width / scale + "px";
-            }
-          };
+          let top = null;
+          let height = null;
+          let parent = null;
           if (lineIds.length > 0) {
-            const el = window.document.getElementById(lineIds[0]);
-            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const parent = el.parentElement.parentElement;
-            // cook up a div (if necessary) and position it
-            let div = window.document.getElementById("code-annotation-line-highlight");
-            if (div === null) {
-              div = window.document.createElement("div");
-              div.setAttribute("id", "code-annotation-line-highlight");
-              div.style.position = 'absolute';
-              parent.appendChild(div);
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
             }
-            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
-            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-            if (gutterDiv === null) {
-              gutterDiv = window.document.createElement("div");
-              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-              gutterDiv.style.position = 'absolute';
-              const codeCell = window.document.getElementById(targetCell);
-              const gutter = codeCell.querySelector('.code-annotation-gutter');
-              gutter.appendChild(gutterDiv);
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
             }
-            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -990,9 +720,6 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
       }
     }
   });
-  </script>
-  <script type="application/javascript">
-  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

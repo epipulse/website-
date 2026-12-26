@@ -1,117 +1,16 @@
 ---
-title: "Education & Capacity Building"
-description: "Workforce development through training, mentorship, and practical implementation support for public health professionals."
+title: "Learning and mentoring"
+description: "Self-paced learning in research, review, peer review and case taking, and mentoring through the consortium."
+toc: false
 ---
 
-# Education & Capacity Building
-
-Epinava develops public health workforce capacity through rigorous training, mentorship, and hands-on implementation support.
-
-## Training Programs
-
-### Public Health Fundamentals
-- Epidemiology essentials
-- Biostatistics and data analysis
-- Public health program planning
-- Ethics in public health research
-- Health policy and systems
-
-### Research & Methods
-- Study design and implementation
-- Qualitative and quantitative research methods
-- Implementation science approaches
-- Data analysis using R
-- Health systems research
-
-### Field Implementation Skills
-- Community health worker training
-- Care provider competency development
-- Supervision and monitoring
-- Quality improvement methods
-- Documentation and reporting
-
-### Health Data & Digital Skills
-- Health information systems
-- Data visualization and dashboards
-- R programming for health
-- Digital health technologies
-- Data security and privacy
-
-## Fellowship & Mentorship
-
-### Epinava Fellowship Programs
-- Short-term placements (1-3 months)
-- Specialized field projects
-- Mentored research experience
-- Practical problem-solving exposure
-- Networking with public health professionals
-
-### Areas of Focus
-- Epidemiology and surveillance
-- NCD prevention and control
-- Maternal and child health
-- Environmental and occupational health
-- Health systems strengthening
-
-### Mentorship Support
-- Individual career guidance
-- Research project mentoring
-- Implementation support
-- Publication and dissemination help
-
-## Capacity Building Services
-
-### For Organizations
-- Customized training programs
-- Staff competency assessment
-- Organizational development
-- Systems strengthening
-- Performance improvement support
-
-### For Academic Institutions
-- Curriculum development
-- Faculty mentoring
-- Student project support
-- Research collaboration
-
-### For Health Systems
-- Health worker training
-- Quality improvement coaching
-- Supervision strengthening
-- Data system implementation
-
-## Learning Resources
-
-### Online Learning Platform
-- Video tutorials
-- Case studies
-- Implementation guides
-- Research methodology resources
-- Public health data analysis examples
-
-### Publications & Tools
-- Practical implementation guides
-- Training manuals
-- Monitoring and evaluation frameworks
-- Quality improvement toolkits
-
-## Target Participants
-
-- Public health professionals
-- Health system managers
-- Community health workers
-- Health facility staff
-- Academic researchers
-- Data analysts
-- Program implementers
-
-## Application & Enrollment
-
-Interested in our training or fellowship programs?
-
-**Email**: {{< var contact.email >}}  
-**Learn More**: [Contact Us](contact.qmd)
-
----
-
-*Building a skilled, ethical, and evidence-informed public health workforce for healthier communities.*
+```{=html}
+<link rel="stylesheet" href="area.css?v=1">
+<div class="ar">
+<div class="ar-hero"><div class="k">What we do</div><h1>Learning and mentoring</h1><p>Short, self-paced learning for students and early career researchers, and mentors to learn with.</p></div>
+<h2>Use it now</h2>
+<div class="ar-grid "><a href="research_basics.html"><b>Research basics</b><span>How a study is planned, step by step.</span></a><a href="srma_tutorial.html"><b>Systematic review training</b><span>Twelve steps, with practice in Viruvi.</span></a><a href="reviewer_training.html"><b>Reviewer training</b><span>How to peer review a public health article, with a practice review.</span></a><a href="community_medicine/index.html"><b>Case taking</b><span>Every proforma question with its reason and viva questions.</span></a><a href="public_health_days.html"><b>Health days explained</b><span>What each day is for, with checked facts and sources.</span></a><a href="opportunities.html"><b>Funding, calls and workshops</b><span>Courses, fellowships and grants from other organisations, updated daily.</span></a></div>
+<h2>Work with us</h2>
+<div class="ar-grid work"><a href="srma_consortium.html"><b>SRMA consortium</b><span>Small mentored teams doing systematic reviews and meta-analyses together.</span></a><a href="research_consortium.html"><b>Research consortium</b><span>Join or start a mentored team for a survey, cohort, trial or qualitative study.</span></a><a href="volunteer.html"><b>Volunteer</b><span>Give a few hours to field work, analysis or teaching.</span></a></div>
+</div>
+```

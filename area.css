@@ -1,0 +1,17 @@
+/* The five "What we do" pages: one short layout */
+#title-block-header, .quarto-title-block { display: none !important; }
+.ar-hero { background: linear-gradient(120deg, #0b2f2a, #0e4c45); color: #fff; border-radius: 1.2rem; padding: 2rem 2rem 1.8rem; margin: 1rem 0 2rem; }
+.ar-hero .k { font: 700 .78rem/1 Inter, sans-serif; letter-spacing: .2em; text-transform: uppercase; color: #F2B632; }
+.ar-hero h1 { color: #fff; margin: .6rem 0 .6rem; font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1.12; }
+.ar-hero p { color: #d7ebe4; font-size: 1.08rem; margin: 0; max-width: 46rem; }
+.ar h2 { font-size: 1.35rem; margin: 2rem 0 .9rem; }
+.ar-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: .9rem; }
+.ar-grid a { display: block; text-decoration: none; color: inherit; background: #fff; border: 1px solid #e3ebe8; border-radius: .9rem; padding: 1rem 1.1rem; transition: transform .15s, box-shadow .15s, border-color .15s; }
+.ar-grid a:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(11, 47, 42, .09); border-color: #b9d6cd; }
+.ar-grid b { display: block; color: #0b2f2a; font-size: 1.02rem; margin-bottom: .2rem; }
+.ar-grid span { color: #4b5a55; font-size: .92rem; line-height: 1.4; }
+.ar-grid.work a { background: #f3f7f5; }
+.ar-days { display: flex; flex-wrap: wrap; gap: .5rem; }
+.ar-days a { border: 1px solid #cfe0da; border-radius: 999px; padding: .35rem .8rem; font-size: .9rem; text-decoration: none; font-weight: 600; }
+.ar-note { color: #5f6f69; font-size: .92rem; margin-top: 2rem; border-top: 1px solid #e3ebe8; padding-top: 1rem; }
+@media (max-width: 600px) { .ar-hero { padding: 1.5rem 1.2rem; border-radius: 1rem; } }

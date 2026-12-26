@@ -112,11 +112,20 @@ toc: false
   .ep-dots { right: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) { .ep-phone { transform: none; transition: none; } .ep-screen { transition: none; } .ep-screen .hero svg { animation: none; } }
+.ep-grid.five { grid-template-columns: repeat(5, 1fr); }
+a.ep-area { text-decoration: none; color: inherit; }
+a.ep-area .more { font-weight: 700; color: #0e6b61; }
+.ep-cons { background: linear-gradient(120deg, #0b2f2a, #0e4c45); color: #fff; }
+.ep-cons h2 { color: #fff; } .ep-cons .ep-sub { color: #d7ebe4; }
+.ep-cons .ep-card { background: rgba(255,255,255,.07); border-color: rgba(255,255,255,.18); box-shadow: none; }
+.ep-cons .ep-card h3 { color: #fff; } .ep-cons .ep-card p { color: #d7ebe4; } .ep-cons a.ep-area .more { color: #F2B632; }
+.ep-cons-more { margin: 1.4rem 0 0; color: #d7ebe4; } .ep-cons-more a { color: #fff; font-weight: 700; }
+@media (max-width: 1100px) { .ep-grid.five { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 1100px) { .ep-grid { grid-template-columns: repeat(2, 1fr); } .ep-div { grid-template-columns: repeat(2, 1fr); } }
 /* phones: grid columns may shrink below their longest word, so the page never gets wider than the screen */
 .ep-grid > *, .ep-div > *, .ep-two > *, .ep-strip .ep-wrap > *, .ep-hero-grid > *, .ep-card { min-width: 0; overflow-wrap: anywhere; }
 @media (max-width: 520px) { .ep-grid, .ep-div { grid-template-columns: 1fr !important; } }
-@media (max-width: 800px) { .ep-hero-grid, .ep-two, .ep-journal, .ep-grid.three { grid-template-columns: 1fr; } .ep-grid, .ep-strip .ep-wrap { grid-template-columns: 1fr 1fr; } .ep-panel { display: none; } }
+@media (max-width: 800px) { .ep-hero-grid, .ep-two, .ep-journal, .ep-grid.three, .ep-grid.five { grid-template-columns: 1fr; } .ep-grid, .ep-strip .ep-wrap { grid-template-columns: 1fr 1fr; } .ep-panel { display: none; } }
 </style>
 
 <section class="ep-hero">
@@ -180,18 +189,28 @@ toc: false
 <section class="ep-sec">
   <div class="ep-wrap">
     <h2>What we do</h2>
-    <p class="ep-sub">Five areas of work, each linking research to practice in community and institutional settings.</p>
-    <div class="ep-grid" data-fx-group>
-      <div class="ep-card"><div class="ic" style="background:#e3f1ec">📊</div><h3>Health data analysis and research</h3><p>Study design, statistical analysis, systematic reviews and evidence synthesis for programmes and researchers.</p><a class="more" href="health_data_analysis_service.html">Learn more →</a></div>
-      <div class="ep-card"><div class="ic" style="background:#fdf0dc">❤️</div><h3>NCD prevention and management</h3><p>Screening, risk-factor reduction and care pathways for hypertension, diabetes and other NCDs.</p><a class="more" href="ncd_support_service.html">Learn more →</a></div>
-      <div class="ep-card"><div class="ic" style="background:#fbe7ea">👶</div><h3>Maternal, child and adolescent health</h3><p>Support for antenatal care, child growth and nutrition, immunisation and adolescent health.</p><a class="more" href="mcah_support_service.html">Learn more →</a></div>
-      <div class="ep-card"><div class="ic" style="background:#e4eef7">🌿</div><h3>Environmental and occupational health</h3><p>Air, water, heat and workplace hazards, with a One Health approach.</p><a class="more" href="environmental_health_service.html">Learn more →</a></div>
+    <p class="ep-sub">Practical tools, learning and research teams, in five areas.</p>
+    <div class="ep-grid five" data-fx-group>
+      <a class="ep-card ep-area" href="health_data_analysis_service.html"><div class="ic" style="background:#e3f1ec">📊</div><h3>Research and data</h3><p>Plan, analyse and publish a study, with a help desk and mentored teams.</p><span class="more">7 tools →</span></a>
+      <a class="ep-card ep-area" href="ncd_support_service.html"><div class="ic" style="background:#fdf0dc">❤️</div><h3>Non-communicable diseases</h3><p>Screening for diabetes risk, BMI, tobacco, alcohol and mood, with case-taking guides.</p><span class="more">8 tools →</span></a>
+      <a class="ep-card ep-area" href="mcah_support_service.html"><div class="ic" style="background:#fbe7ea">👶</div><h3>Mothers and children</h3><p>Pregnancy dates, vaccines due, child growth and nutrition.</p><span class="more">7 tools →</span></a>
+      <a class="ep-card ep-area" href="environmental_health_service.html"><div class="ic" style="background:#e4eef7">🌿</div><h3>Environment and health</h3><p>Household environment, and field surveillance with CareGrid.</p><span class="more">3 tools →</span></a>
+      <a class="ep-card ep-area" href="education_capacity_service.html"><div class="ic" style="background:#ece8f7">🎓</div><h3>Learning and mentoring</h3><p>Self-paced courses in research, reviews, peer review and case taking.</p><span class="more">6 courses →</span></a>
     </div>
-    <div class="ep-grid three" data-fx-group style="margin-top:1.2rem">
-      <div class="ep-card"><div class="ic" style="background:#ece8f7">🎓</div><h3>Education and capacity building</h3><p>Workshops, mentoring and fellowships for students and health workers.</p><a class="more" href="education_capacity_service.html">Learn more →</a></div>
-      <div class="ep-card"><div class="ic" style="background:#e3f1ec">📋</div><h3>Clinico-social case taking</h3><p>Proformas, references and viva questions for community medicine postings.</p><a class="more" href="community_medicine/index.html">Open the guide →</a></div>
-      <div class="ep-card"><div class="ic" style="background:#fdf0dc">🗓️</div><h3>Health calendar 2027</h3><p>Every major health day and campaign, with one-click links to add them to your Google Calendar.</p><a class="more" href="public_health_calendar.html">Open the calendar →</a></div>
+  </div>
+</section>
+
+<section class="ep-sec ep-cons">
+  <div class="ep-wrap">
+    <div class="ep-kicker">Research consortium</div>
+    <h2>Do research in a team, with a mentor.</h2>
+    <p class="ep-sub">For students and early career researchers: join a team or start one, learn on a real study, and publish it together.</p>
+    <div class="ep-grid three" data-fx-group>
+      <a class="ep-card ep-area" href="srma_consortium.html"><h3>SRMA consortium</h3><p>Small teams doing a systematic review and meta-analysis, from protocol and PROSPERO registration to the paper.</p><span class="more">See open reviews →</span></a>
+      <a class="ep-card ep-area" href="research_consortium.html"><h3>Research consortium</h3><p>Surveys, cohort studies, trials and qualitative research, each team with a mentor.</p><span class="more">Find a team →</span></a>
+      <a class="ep-card ep-area" href="research_help.html"><h3>Research help desk</h3><p>Stuck on a protocol, a sample size or an analysis? Ask, and a volunteer researcher answers.</p><span class="more">Ask a question →</span></a>
     </div>
+    <p class="ep-cons-more">Experienced in research? <a href="research_consortium.html">Mentor a team</a> or <a href="editors_reviewers.html">join as an editor or reviewer</a>.</p>
   </div>
 </section>
 
@@ -216,26 +235,9 @@ toc: false
       <div>
         <div class="ep-kicker">Published by Epinava</div>
         <h3>Journal of Evidence and Action in Public Health</h3>
-        <p>Open access, double-blind peer review, free to submit; fee waivers on request. Now accepting submissions, reviewers and founding editors.</p>
+        <p>Open access, double-blind peer review, free to submit; fee waivers on request. Now accepting submissions.</p>
       </div>
       <div class="ep-cta" style="margin:0"><a class="p" href="jeaph/call-for-papers.html">Call for manuscripts</a><a class="g" href="jeaph/index.html">Visit the journal</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="ep-sec alt">
-  <div class="ep-wrap">
-    <h2>How we are organised</h2>
-    <p class="ep-sub">Eight divisions, so that research, operations, governance, education and funding grow together rather than in silos.</p>
-    <div class="ep-div" data-fx-group>
-      <div><span>01</span>Research and evidence</div>
-      <div><span>02</span>Public health implementation</div>
-      <div><span>03</span>Collaboration and partnerships</div>
-      <div><span>04</span>Accounts and legal compliance</div>
-      <div><span>05</span>Software and systems</div>
-      <div><span>06</span>Education and fellowship</div>
-      <div><span>07</span>Monitoring, evaluation, impact and ethics</div>
-      <div><span>08</span>Grants, funding and resource mobilisation</div>
     </div>
   </div>
 </section>

@@ -1,102 +1,19 @@
 ---
-title: "Maternal, Child & Adolescent Health Support"
-description: "Support for maternal, child, and adolescent health programs through evidence-based interventions and health systems strengthening."
+title: "Mothers and children"
+description: "Tools for pregnancy dates, vaccines, child growth and nutrition, with case-taking guides and research teams."
+toc: false
 ---
 
-# Maternal, Child & Adolescent Health Support
-
-Epinava provides comprehensive support for improving maternal, child, and adolescent health outcomes through research-backed implementation.
-
-## Service Areas
-
-### Maternal Health Programs
-
-**Antenatal Care Enhancement**
-- Care protocol development
-- Health worker training
-- Pregnant woman risk screening
-- Nutrition and counseling support
-- Complication identification and referral
-
-**Maternal Mortality & Morbidity Reduction**
-- Cause of death audits
-- Quality improvement initiatives
-- Emergency obstetric care strengthening
-- Institutional delivery promotion
-- Postpartum care protocols
-
-**Maternal Mental Health**
-- Perinatal depression screening
-- Mental health support integration
-- Psychosocial counseling frameworks
-
-### Child Health Programs
-
-**Newborn Care**
-- Facility-based newborn care strengthening
-- Home-based newborn care protocols
-- Infection prevention measures
-- Breastfeeding support
-- Early detection of complications
-
-**Childhood Illness Management**
-- Integrated Management of Neonatal and Childhood Illness (IMNCI) training
-- Common illness protocols
-- Malnutrition screening and management
-- Immunization strengthening
-
-**Child Health Surveillance**
-- Growth and development monitoring
-- Nutrition assessment tools
-- Health facility capacity assessment
-- Mortality data review and action
-
-### Adolescent Health
-
-**Comprehensive Adolescent Health**
-- Reproductive health education
-- Menstrual health and hygiene
-- Mental health and substance use prevention
-- School health program support
-- Life skills training
-
-**Youth Engagement**
-- Peer education models
-- Youth leadership development
-- Community participation frameworks
-
-## Implementation Support
-
-- **Program Design**: Evidence-based frameworks
-- **Health Worker Training**: Competency-based training
-- **Facility Strengthening**: Supply chains, equipment, infrastructure
-- **Community Engagement**: Local ownership and participation
-- **Monitoring & Evaluation**: Real-time data for improvements
-- **Research**: Field studies and implementation science
-
-## Focus on Equity
-
-- Urban slum health initiatives
-- Tribal and rural populations
-- Marginalized communities
-- Gender equity in health access
-
-## Who We Work With
-
-- Government health departments
-- Primary health centers
-- Private health providers
-- Community-based organizations
-- Schools and educational institutions
-- Adolescent groups
-
-## Getting Support
-
-For maternal, child, and adolescent health program support:
-
-**Email**: {{< var contact.email >}}  
-**Contact**: [Let's Collaborate](contact.qmd)
-
----
-
-*Our approach is evidence-based, community-centered, and focused on strengthening health systems for lasting impact.*
+```{=html}
+<link rel="stylesheet" href="area.css?v=1">
+<div class="ar">
+<div class="ar-hero"><div class="k">What we do</div><h1>Mothers and children</h1><p>Tools for antenatal care, vaccines, child growth and nutrition, and case-taking guides for students.</p></div>
+<h2>Use it now</h2>
+<div class="ar-grid "><a href="calc/#pregnancy"><b>Pregnancy dates</b><span>Weeks, due date and the antenatal visits.</span></a><a href="calc/#vaccines"><b>Vaccines due</b><span>The national schedule from the date of birth.</span></a><a href="calc/#growth"><b>Child growth</b><span>WHO and IAP charts, for one child or a whole class from a CSV file.</span></a><a href="calc/#muac"><b>Arm circumference</b><span>MUAC for children of 6 months to 5 years.</span></a><a href="calc/#diet"><b>24-hour diet</b><span>Calories and protein against need.</span></a><a href="community_medicine/anc_pnc.html"><b>Antenatal and postnatal case taking</b><span>The proforma, the reasons and viva questions.</span></a><a href="community_medicine/under5_pem.html"><b>Under-five and malnutrition case taking</b><span>Growth, feeding and illness history.</span></a></div>
+<h2>Work with us</h2>
+<div class="ar-grid work"><a href="research_consortium.html"><b>Research consortium</b><span>Join or start a mentored team for a survey, cohort, trial or qualitative study.</span></a><a href="research_help.html"><b>Research help desk</b><span>Ask volunteer researchers about your protocol, sample size or analysis.</span></a><a href="volunteer.html"><b>Volunteer</b><span>Give a few hours to field work, analysis or teaching.</span></a></div>
+<h2>Health days</h2>
+<div class="ar-days"><a href="public_health_days.html#2027-04-24-world-immunization-week">World Immunization Week</a><a href="public_health_days.html#2027-08-01-world-breastfeeding-week">World Breastfeeding Week</a><a href="public_health_days.html#2027-09-01-national-nutrition-week">National Nutrition Week</a><a href="public_health_days.html#2027-07-29-ors-day">ORS Day</a><a href="public_health_days.html#2027-02-10-national-deworming-day-round-1">National Deworming Day</a></div>
+<p class="ar-note">For an anganwadi or school survey, turn on Survey mode in the calculators’ Help, or load a whole class into Child growth as a CSV file.</p>
+</div>
+```
