@@ -205,11 +205,20 @@ dialog.ht-sheet { margin-top: auto; max-width: 560px; margin-left: auto; margin-
 .ht-gap > * + * { margin-top: 1rem; }
 .ht-ladder li span { text-align: right; }
 
-/* survey mode: the line above the answer, the + Survey button and the list */
-.ht-bar-fixed { flex-wrap: wrap; }
-.ht-bar-fixed .ht-sline { flex: 1 0 100%; order: -1; border: 0; border-radius: 8px; background: #e8f3ef; color: #0b5d4e; font-size: .85rem; font-weight: 600; text-align: left; padding: .35rem .6rem; }
-.ht-bar-fixed .ht-sline.left { background: #fff4d6; color: #7a4b00; }
+/* survey mode: + Survey and a small count badge that opens the list; the bar stays one row */
 .ht-bar-fixed button.ht-sadd { background: #f2b632; border-color: #d99a12; color: #1d1d1d; font-weight: 700; }
+.ht-bar-fixed button.ht-sline { min-width: 2.4rem; padding: .45rem .55rem; border-radius: 999px; background: #e8f3ef; border: 1.5px solid #0e6b61; color: #0b5d4e; font-weight: 800; }
+.ht-bar-fixed button.ht-sline.left { background: #fff4d6; border-color: #b7791f; color: #7a4b00; }
+@media (max-width: 480px) {
+  .ht-bar-fixed { gap: .3rem; padding: .45rem .45rem; }
+  .ht-bar-fixed button:not(.ht-says) { padding: .45rem .55rem; font-size: .9rem; }
+  /* survey on: the answer on one line, the buttons in an even row below it */
+  .ht-bar-fixed.has-s { flex-wrap: wrap; row-gap: .35rem; }
+  .ht-bar-fixed.has-s .ht-says { flex: 1 0 100%; display: flex; gap: .5rem; align-items: baseline; white-space: nowrap; overflow: hidden; }
+  .ht-bar-fixed.has-s .ht-says b { flex: none; }
+  .ht-bar-fixed.has-s .ht-says span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .ht-bar-fixed.has-s button:not(.ht-says):not(.ht-sline) { flex: 1 1 0; }
+}
 .ht-survey { max-width: 560px; }
 .ht-slist { max-height: 45vh; overflow: auto; padding-left: 1.4rem; font-size: .9rem; }
 .ht-slist li { display: flex; justify-content: space-between; gap: .6rem; align-items: center; padding: .3rem 0; border-bottom: 1px solid var(--line); }

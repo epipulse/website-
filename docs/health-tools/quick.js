@@ -165,16 +165,21 @@
     // survey mode (switched on in Help): add this person to the calculator's list; the list itself opens from the line above
     const addS = h('button', { type: 'button', class: 'ht-sadd', hidden: true }, '+ Survey');
     const sline = h('button', { type: 'button', class: 'ht-sline', hidden: true });
-    const el = h('div', { class: 'ht-bar-fixed' }, sline, words, live, show, share, addS);
+    const el = h('div', { class: 'ht-bar-fixed' }, words, live, show, share, addS, sline);
     const toolOf = () => { const v = el.closest('section[id^="view-"]'); return v ? v.id.slice(5) : /growth/.test(location.pathname) ? 'growth' : /ses_/.test(location.pathname) ? 'ses' : ''; };
     const S = T.survey;
     function sdraw() {
       const t = toolOf(), on = S && S.on() && S.tools.indexOf(t) >= 0;
       addS.hidden = !on || !report;
+      el.classList.toggle('has-s', !addS.hidden);
       const l = on ? S.list(t) : null, n = l ? l.rows.length : 0, left = l ? n - (l.saved || 0) : 0;
-      sline.hidden = !on || (!n && !report);
-      sline.textContent = n ? n + (n === 1 ? ' person' : ' people') + ' in this survey' + (left ? ' \u00B7 ' + left + ' not downloaded' : ' \u00B7 all downloaded') + ' \u00B7 Open' : 'Survey mode is on: press + Survey after each person';
+      // a small badge with the count; it opens the list (amber while some are not downloaded)
+      sline.hidden = !on || !n;
+      sline.textContent = n;
+      sline.title = n + (n === 1 ? ' person' : ' people') + ' in this survey' + (left ? ', ' + left + ' not downloaded' : ', all downloaded') + '. Open the list';
+      sline.setAttribute('aria-label', sline.title);
       sline.classList.toggle('left', left > 0);
+      addS.title = 'Add this person to the survey list';
     }
     addS.addEventListener('click', () => {
       if (!report) return;
@@ -191,8 +196,8 @@
     share.addEventListener('click', () => report && shareSheet(report()));
     el.set = (a, need) => {
       clearTimeout(timer);
-      report = a && a.report || null; show.hidden = share.hidden = !report; sdraw();
-      el.className = 'ht-bar-fixed ' + (a ? a.tone || 'ok' : 'wait');
+      report = a && a.report || null; show.hidden = share.hidden = !report;
+      el.className = 'ht-bar-fixed ' + (a ? a.tone || 'ok' : 'wait'); sdraw();
       fill(words, a ? [h('b', {}, a.big), a.small ? h('span', {}, a.small) : null] : h('span', {}, need || ''));
       el.hidden = !a && !need; setTimeout(keepClear, 0);
       timer = setTimeout(() => { live.textContent = a ? a.big + '. ' + (a.small || '') : ''; }, 900);
