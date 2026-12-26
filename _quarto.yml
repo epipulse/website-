@@ -71,9 +71,12 @@ project:
     - data/ai_status.json
     - consortium.css
     - health-days.js
+    - scroll-fx.js
+    - scroll-fx.css
     - data/epinava-health-calendar-2027.ics
     - data/festivals-2027.json
     - data/epinava-festivals-2027.ics
+    - data/epinava-health-festivals-2027.ics
     - gjph/*.html
     - journal/*.html
 

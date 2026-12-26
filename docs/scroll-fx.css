@@ -1,0 +1,4 @@
+/* Scroll effects (scroll-fx.js). Without the script, or with reduce motion on, everything simply shows. */
+.fx-on .fx-up { opacity: 0; transform: translate3d(0, 28px, 0); transition: opacity .75s ease var(--fx-d, 0ms), transform .8s cubic-bezier(.2, .8, .2, 1) var(--fx-d, 0ms); }
+.fx-on .fx-up.fx-in { opacity: 1; transform: none; }
+[data-fx-speed] { will-change: transform; }
