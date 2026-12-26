@@ -8,7 +8,7 @@
 
 <meta name="description" content="Your JEAPH desk: follow your submissions and upload revisions, review manuscripts, handle manuscripts as an editor.">
 
-<title>My journal – JEAPH</title>
+<title>Manuscript centre – JEAPH</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-fabc013614b25f4410ad416f3888e433.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-935b2144341dc81847829459ffb59c00.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -79,7 +79,7 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="gjph.css">
-<meta property="og:title" content="My journal – JEAPH">
+<meta property="og:title" content="Manuscript centre – JEAPH">
 <meta property="og:description" content="Your JEAPH desk: follow your submissions and upload revisions, review manuscripts, handle manuscripts as an editor.">
 <meta property="og:site_name" content="JEAPH">
 </head>
@@ -136,7 +136,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
         <li>
     <a class="dropdown-item" href="./portal.html">
- <span class="dropdown-text">My journal: follow and revise</span></a>
+ <span class="dropdown-text">Manuscript centre: follow and revise</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./status.html">
@@ -151,7 +151,7 @@ ul.task-list li input[type="checkbox"] {
     <ul class="dropdown-menu" aria-labelledby="nav-menu-reviewers">    
         <li>
     <a class="dropdown-item" href="./portal.html#reviewer">
- <span class="dropdown-text">My reviews (sign in)</span></a>
+ <span class="dropdown-text">Reviewer centre (sign in)</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./for-reviewers.html">
@@ -177,6 +177,10 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Editorial board</span></a>
   </li>  
         <li>
+    <a class="dropdown-item" href="./team.html">
+ <span class="dropdown-text">Team guides: editors, reviewers, office</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="./policies.html">
  <span class="dropdown-text">Editorial policies</span></a>
   </li>  
@@ -194,7 +198,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="./portal.html" aria-current="page"> 
-<span class="menu-text">My journal</span></a>
+<span class="menu-text">Manuscript centre</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./submit.html"> 
@@ -218,7 +222,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">My journal</h1>
+<h1 class="title">Manuscript centre</h1>
 </div>
 
 <div>
@@ -295,7 +299,7 @@ details.pt-rep{border:1px solid #e1eae6;border-radius:12px;padding:.5rem .8rem;m
   const STEP = [0,1,1,1,2,2,3,3,3,4,5,5,5,6,7,7,7,7,8,4,4];
 
   function signin() {
-    box.innerHTML = `<div class="pt-head"><h1>My journal</h1></div><div class="pt-card"><h3>Sign in to your JEAPH desk</h3>
+    box.innerHTML = `<div class="pt-head"><h1>Manuscript centre</h1></div><div class="pt-card"><h3>Sign in to your JEAPH desk</h3>
       <p>One account for everything: follow and revise your submissions, review manuscripts, and handle manuscripts as an editor. Sign in with your email (we send a one-time code, no password) or with ORCID. Use the same email address the journal writes to.</p>
       <div class="pt-row"><a class="pt-btn" href="../research_consortium.html?signin=1&back=${encodeURIComponent(location.pathname)}">Sign in</a><a class="pt-btn l" href="submit.html">Submit a manuscript</a><a class="pt-btn l" href="status.html">Track without signing in</a></div></div>`;
   }
@@ -304,10 +308,10 @@ details.pt-rep{border:1px solid #e1eae6;border-radius:12px;padding:.5rem .8rem;m
   async function start() {
     if (!token()) return signin();
     try { me = await call('me'); } catch (e) { if (e.message !== 'signin') box.innerHTML = `<div class="pt-empty">${esc(e.message)} Please try again in a minute.</div>`; return; }
-    const R = me.roles, tabs = [['author', 'My submissions', R.author || true], ['reviewer', 'My reviews', R.reviewer], ['editor', 'My editing', R.editor], ['owner', 'Journal office', R.owner]].filter(x => x[2]);
+    const R = me.roles, tabs = [['author', 'Author centre', R.author || true], ['reviewer', 'Reviewer centre', R.reviewer], ['editor', 'Editor centre', R.editor], ['owner', 'Editorial office', R.owner]].filter(x => x[2]);
     const want = (location.hash || '').slice(1);
     tab = tabs.some(t => t[0] === want) ? want : (tabs.find(t => me.waiting[t[0]]) || tabs.find(t => t[0] !== 'author' || R.author) || tabs[0])[0];
-    box.innerHTML = `<div class="pt-head"><div><h1>My journal</h1><div class="pt-who">Signed in as ${esc(me.who.name || me.who.email)}${me.who.orcid ? ' · ORCID ' + esc(me.who.orcid) : ''}</div></div><a class="pt-btn l" href="submit.html">+ New submission</a></div>
+    box.innerHTML = `<div class="pt-head"><div><h1>Manuscript centre</h1><div class="pt-who">Signed in as ${esc(me.who.name || me.who.email)}${me.who.orcid ? ' · ORCID ' + esc(me.who.orcid) : ''}</div></div><a class="pt-btn l" href="submit.html">+ New submission</a></div>
       <div class="pt-tabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" data-tab="${k}" aria-selected="${k === tab}">${l}${me.waiting[k] ? `<b>${me.waiting[k]}</b>` : ''}</button>`).join('')}</div><div id="pt-body"></div>`;
     box.querySelector('.pt-tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (b) show(b.dataset.tab); });
     show(tab);
