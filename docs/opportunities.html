@@ -593,7 +593,7 @@ How to use
     var teamApp = /\/admin\.html$/.test(location.pathname);
     if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = newsApp ? '/news.webmanifest' : teamApp ? '/team.webmanifest' : '/site.webmanifest'; document.head.appendChild(mf); }
     if (teamApp) { window.EpinavaApp = {key: 'team', name: 'Epinava Team', sub: 'Your cards, tasks and badges from your home screen.', icon: '/images/app/admin-192.png', at: '.adm-head'}; var ai = document.createElement('script'); ai.src = '/app-install.js?v=1'; document.body.appendChild(ai); }
-    if (newsApp) { var na = document.createElement('script'); na.src = '/news-app.js?v=5'; document.body.appendChild(na); }
+    if (newsApp) { var na = document.createElement('script'); na.src = '/news-app.js?v=6'; document.body.appendChild(na); }
     if (!document.querySelector('meta[name=theme-color]')) { var tc = document.createElement('meta'); tc.name = 'theme-color'; tc.content = '#0b2f2a'; document.head.appendChild(tc); }
     if ('serviceWorker' in navigator && !location.pathname.startsWith('/calc/')) navigator.serviceWorker.register('/site-sw.js', {scope: '/'}).catch(function () {});
   }

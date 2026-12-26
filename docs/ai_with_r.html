@@ -316,7 +316,7 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
 
     if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = newsApp ? '/news.webmanifest' : '/site.webmanifest'; document.head.appendChild(mf); }
 
-    if (newsApp) { var na = document.createElement('script'); na.src = '/news-app.js?v=5'; document.body.appendChild(na); }
+    if (newsApp) { var na = document.createElement('script'); na.src = '/news-app.js?v=6'; document.body.appendChild(na); }
 
     if (!document.querySelector('meta[name=theme-color]')) { var tc = document.createElement('meta'); tc.name = 'theme-color'; tc.content = '#0b2f2a'; document.head.appendChild(tc); }
 

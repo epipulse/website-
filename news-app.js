@@ -67,7 +67,7 @@
         var b = e.target.closest('button'); if (!b) return;
         if (b.dataset.a === 'reload') location.reload();
         else if (b.dataset.a === 'tour') tour();
-        else if (navigator.share) navigator.share({title: document.title, text: 'Daily public health news, an audio brief and funding calls, free from Epinava. Add it to your home screen:', url: location.href.replace(/[?&]app=news/, '')}).catch(function () {});
+        else if (navigator.share) navigator.share({title: document.title, text: 'Daily public health news, an audio brief and funding calls from Epinava. Add it to your home screen:', url: location.href.replace(/[?&]app=news/, '')}).catch(function () {});
         else if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(function () { b.setAttribute('aria-label', 'Link copied'); });
       });
       document.body.insertBefore(bar, document.body.firstChild);
@@ -127,7 +127,7 @@
     card.className = 'na-install';
     // inside Instagram, WhatsApp, Facebook and similar, installing only works after opening the page in Chrome
     var inApp = /Instagram|FBAN|FBAV|FB_IAB|FBIOS|WhatsApp|Snapchat|LinkedInApp|Line\/|; wv\)/i.test(navigator.userAgent), android = /Android/i.test(navigator.userAgent);
-    card.innerHTML = '<img src="/images/app/news-192.png" alt=""><div><b>' + (inApp ? 'Open in Chrome to install' : 'Get the news app') + '</b><small>' + (inApp ? 'This app\'s browser can\'t add apps to your phone.' : 'Today\'s headlines from your home screen. Free.') + '</small></div>' +
+    card.innerHTML = '<img src="/images/app/news-192.png" alt=""><div><b>' + (inApp ? 'Open in Chrome to install' : 'Get the news app') + '</b><small>' + (inApp ? 'This app\'s browser can\'t add apps to your phone.' : 'Today\'s headlines from your home screen.') + '</small></div>' +
       '<button type="button" class="na-go">' + (inApp ? (android ? 'Chrome' : 'How') : 'Install') + '</button><button type="button" class="na-x" aria-label="Hide">×</button>';
     at.parentNode.insertBefore(card, at.nextSibling);
     var how = null;
