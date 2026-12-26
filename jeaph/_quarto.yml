@@ -34,16 +34,8 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - text: Articles
-        menu:
-          - href: issues.qmd
-            text: Current issue
-          - href: archive.qmd
-            text: All articles
-          - href: network.qmd
-            text: Evidence network
-          - href: topics.qmd
-            text: Topic explorer
+      - href: issues.qmd
+        text: First issue
       - text: Authors
         menu:
           - href: call-for-papers.qmd
@@ -92,7 +84,7 @@ website:
     background: "#0b2f2a"
     left: |
       **Journal of Evidence and Action in Public Health** · *Path to Action*<br>
-      Open access (CC BY 4.0) · Free to submit; fee only after acceptance, waivers on request · Online ISSN applied for
+      Open access (CC BY 4.0) · No fees for manuscripts submitted in 2027 · Online ISSN applied for
     right:
       - text: About
         href: about.qmd

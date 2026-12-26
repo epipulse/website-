@@ -5,16 +5,6 @@ description: "An open-access, double-blind peer-reviewed public health journal, 
 toc: false
 page-layout: custom
 title-block-style: none
-listing:
-  id: latest
-  contents: articles/*.qmd
-  type: grid
-  sort: "date desc"
-  max-items: 6
-  fields: [date, title, author, categories]
-  date-format: "D MMM YYYY"
-  categories: false
-  grid-columns: 3
 ---
 
 ```{=html}
@@ -37,6 +27,7 @@ listing:
 .jh-facts div { padding: 1.1rem 1.2rem; border-right: 1px solid #eef2f0; }
 .jh-facts b { display: block; font: 700 1.05rem "Source Serif 4", Georgia, serif; color: #0b2f2a; }
 .jh-facts span { font-size: .82rem; color: #5f6f69; }
+.jh-first{margin:.6rem 0 1rem;padding-left:1.2rem}.jh-first li{margin:.35rem 0}
 .jh-sec { padding: 3rem 0; }
 .jh-sec.alt { background: #f3f7f5; }
 .jh-sec h2 { margin-top: 0; font-size: 1.9rem; }
@@ -58,8 +49,8 @@ listing:
       <p class="lead">An open-access journal for research that moves a public health problem closer to a solution, from the first signal to measurement, testing, implementation and policy.</p>
       <div class="jh-cta">
         <a class="p" href="submit.html">Submit a manuscript</a>
-        <a class="s" href="issues.html">Read the current issue</a>
-        <a class="g" href="join.html">Join as reviewer or editor</a>
+        <a class="s" href="call-for-papers.html">Call for manuscripts</a>
+        <a class="g" href="for-authors.html">Instructions for authors</a>
       </div>
     </div>
     <div class="jh-card">
@@ -71,7 +62,7 @@ listing:
 
 <div style="background:#fff;border-bottom:1px solid #e3ebe8"><div class="jh-wrap jh-facts" style="border:0">
   <div><b>Open access</b><span>Free to read, CC BY 4.0</span></div>
-  <div><b>No submission fee</b><span>₹3,000 / US$35 only if accepted; waivers on request</span></div>
+  <div><b>No fees in year one</b><span>No publication fee for manuscripts submitted until 31 Dec 2027</span></div>
   <div><b>Double-blind</b><span>At least two peer reviewers</span></div>
   <div><b>Fast</b><span>First decision target: 6 weeks</span></div>
   <div><b>Online ISSN</b><span>Applied for</span></div>
@@ -79,15 +70,14 @@ listing:
 
 <section class="jh-sec">
   <div class="jh-wrap">
-    <h2>Latest articles</h2>
-    <div class="gj-demo">Example articles: demonstration entries that show how published work will look. They are not real publications.</div>
-```
-
-::: {#latest}
-:::
-
-```{=html}
-    <p><a class="gj-btn ghost" href="archive.html">All articles →</a></p>
+    <h2>Our first issue: submissions open</h2>
+    <p class="sub">JEAPH is preparing <b>Volume 1, Issue 1 (2027)</b>. Accepted articles go online one by one as soon as they are ready, each with a DOI, and are gathered into the issue.</p>
+    <ul class="jh-first">
+      <li><b>No fees in our first year.</b> Manuscripts submitted until 31 December 2027 pay nothing to submit, review or publish.</li>
+      <li><b>Anyone can submit:</b> researchers, programme and field staff, teachers, students and residents, from India or abroad.</li>
+      <li><b>Any article type</b>, from a short letter that flags a problem to an implementation or policy study.</li>
+    </ul>
+    <p><a class="gj-btn" href="submit.html">Submit a manuscript</a> &nbsp; <a class="gj-btn ghost" href="call-for-papers.html">Call for manuscripts →</a></p>
   </div>
 </section>
 
@@ -99,15 +89,6 @@ listing:
   </div>
 </section>
 
-<section class="jh-sec">
-  <div class="jh-wrap">
-    <h2>Problem threads and evidence gaps</h2>
-    <p class="sub">Each thread follows one public health problem along the path. <b>Filled cells</b> are steps covered by JEAPH articles; <b>striped cells are evidence gaps</b>, open for submissions.</p>
-    <div id="gj-threads" class="gj-threads"><p>Loading…</p></div>
-    <p class="gj-legend">⚑ Actionable: the article proposes or tests a concrete solution. ★ Policy / practice: the work is linked to an adopted programme, guideline or policy.</p>
-  </div>
-</section>
-
 <section class="jh-sec alt">
   <div class="jh-wrap jh-two">
     <div class="jh-box">
@@ -116,9 +97,9 @@ listing:
       <p><a class="more" href="for-authors.html">Instructions for authors →</a> &nbsp; <a class="more" href="call-for-papers.html">Call for manuscripts →</a></p>
     </div>
     <div class="jh-box">
-      <h3>Explore the evidence</h3>
-      <p>See how articles connect through the papers they cite, the papers that cite them and shared MeSH terms, and how evidence has changed practice.</p>
-      <p><a class="more" href="network.html">Evidence network →</a> &nbsp; <a class="more" href="topics.html">Topic explorer →</a></p>
+      <h3>How it works</h3>
+      <p>Submit online in one step, without an account. Double-blind review by at least two reviewers, a first decision within about 6 weeks, and you can follow your manuscript any time.</p>
+      <p><a class="more" href="publishing.html">How publishing works →</a> &nbsp; <a class="more" href="status.html">Track your manuscript →</a></p>
     </div>
   </div>
 </section>
@@ -127,23 +108,6 @@ listing:
 GJ.load().then(data => {
   const {el, STAGE_COLOR} = GJ;
   document.getElementById('gj-path').replaceChildren(GJ.pathway(data));
-  const threads = data.threads.map(t => {
-    const arts = data.articles.filter(a => a.thread === t.id);
-    if (!arts.length) return null;
-    const cells = data.stages.map(s => {
-      const hit = arts.filter(a => a.stage === s.id);
-      if (!hit.length) return el('a', {class: 'gj-cell gap', href: `submit.html?thread=${t.id}&stage=${s.id}`, title: `Gap: ${s.question} Submit an article for this step`}, `${s.n} · gap`);
-      return el('a', {class: 'gj-cell', style: `background:${STAGE_COLOR[s.id]}`, href: GJ.articleUrl(hit[0]), title: hit.map(a => a.title).join('\n')},
-        `${s.n} · ${s.label}${hit.some(a => a.policy) ? ' ★' : hit.some(a => a.actionable) ? ' ⚑' : ''}`);
-    });
-    const gaps = data.stages.filter(s => !arts.some(a => a.stage === s.id)).map(s => s.label);
-    return el('div', {class: 'gj-thread'},
-      el('h4', {}, t.title), el('div', {class: 'gj-legend'}, t.problem),
-      el('div', {class: 'gj-cover'}, cells),
-      el('div', {class: 'gj-legend'}, `${arts.length} articles · ${gaps.length ? 'Gaps: ' + gaps.join(', ') : 'Every step covered'} · `,
-        el('a', {href: `network.html?thread=${t.id}`}, 'see this thread in the network')));
-  }).filter(Boolean);
-  document.getElementById('gj-threads').replaceChildren(...threads);
 });
 </script>
 ```

@@ -64,6 +64,8 @@ Fields marked * are required. The live preview of your Action Map is shown below
     <label for="f-country">Country</label><input type="text" id="f-country" value="India">
     <div class="fee">
       <b>Publication fee and waiver</b>
+      <p class="fee-y1" id="fee-y1"><b>First-year waiver:</b> every manuscript submitted in our first year, until 31 December 2027, pays no publication fee if accepted. You need not ask: the waiver is applied automatically.</p>
+      <div id="fee-later">
       <ul class="fee-pol">
         <li><b>Free to submit and free to review.</b> A fee is charged <b>only if the manuscript is accepted</b>: ₹3,000 for authors in India, US$35 for authors elsewhere.</li>
         <li><b>Ask for a waiver now.</b> Every request made at submission is considered: full or partial waivers for students and postgraduate residents, unfunded work, and authors in low-income countries.</li>
@@ -76,7 +78,7 @@ Fields marked * are required. The live preview of your Action Map is shown below
       </fieldset>
       <div id="f-wv-more" hidden>
         <label for="f-wv-why">Reason</label>
-        <select id="f-wv-why"><option value="">Choose…</option><option>Student or postgraduate resident</option><option>No funding for this work</option><option>Author in a low-income or lower-middle-income country</option><option>Other</option></select>
+        <select id="f-wv-why"><option value="">Choose…</option><option>Student or postgraduate resident</option><option>No funding for this work</option><option>Author in a low-income or lower-middle-income country</option><option>First-year waiver</option><option>Other</option></select>
         <label for="f-wv-note">Anything the office should know <span class="hint">(optional)</span></label><textarea id="f-wv-note" rows="2"></textarea>
       </div>
       <fieldset class="fee-q"><legend>If accepted, who would pay the fee?</legend>
@@ -87,6 +89,7 @@ Fields marked * are required. The live preview of your Action Map is shown below
       </fieldset>
       <div id="f-pay-fund" hidden><label for="f-funder">Funder</label><input type="text" id="f-funder" placeholder="e.g. ICMR, DBT/Wellcome India Alliance, NIH"><label for="f-grant">Grant number</label><input type="text" id="f-grant"></div>
       <div id="f-pay-inst" hidden><label for="f-payinst">Institution to invoice</label><input type="text" id="f-payinst"></div>
+      </div>
     </div>
     <div style="position:absolute;left:-9999px" aria-hidden="true"><label>Website <input type="text" id="f-website" tabindex="-1" autocomplete="off"></label></div>
   </fieldset>
@@ -191,6 +194,7 @@ Fields marked * are required. The live preview of your Action Map is shown below
 <style>
 .fee{margin-top:1rem;background:#fbf8ef;border:1px solid #eadfbf;border-radius:12px;padding:.8rem .9rem}
 .fee-pol{margin:.4rem 0 .6rem;padding-left:1.1rem;font-size:.9rem}.fee-pol li{margin:.2rem 0}
+.fee-y1{background:#e7f4ee;border-left:4px solid #1f7a5c;padding:.5rem .7rem;border-radius:6px;margin:.4rem 0}
 .fee-q{border:0;padding:0;margin:.5rem 0}.fee-q legend{font-weight:600;font-size:.92rem;margin-bottom:.2rem}.fee-q label{display:inline-flex;align-items:center;gap:.35rem;margin:0 1rem .3rem 0;font-weight:400}
 .af{margin-top:.8rem;background:#f1f7f4;border:1px solid #cfe2da;border-radius:12px;padding:.8rem .9rem}
 .af-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0}.af-b{margin:0}
@@ -213,6 +217,10 @@ GJ.load().then(data => {
   const wv = () => (document.querySelector('[name=f-wv]:checked') || {}).value || 'no', pay = () => (document.querySelector('[name=f-pay]:checked') || {}).value || 'Authors';
   const feeUi = () => { $('f-wv-more').hidden = wv() === 'no'; $('f-pay-fund').hidden = pay() !== 'Funder'; $('f-pay-inst').hidden = pay() !== 'Institution'; };
   document.querySelectorAll('[name=f-wv],[name=f-pay]').forEach(r => r.addEventListener('change', feeUi));
+  // first year: every submission gets a full waiver, so the fee questions are not asked
+  const YEAR1 = Date.now() < Date.parse('2028-01-01T00:00:00+05:30');
+  $('fee-y1').hidden = !YEAR1; $('fee-later').hidden = YEAR1;
+  if (YEAR1) { document.querySelector('[name=f-wv][value=full]').checked = true; $('f-wv-why').value = 'First-year waiver'; }
   const val = id => $(id).value.trim();
 
   function current() {

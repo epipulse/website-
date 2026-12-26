@@ -1,26 +1,19 @@
 ---
-title: "Current issue"
-subtitle: "Volume 1, Issue 1 · March 2027 (in preparation)"
+title: "Volume 1, Issue 1"
+subtitle: "Our first issue, 2027: open for submissions"
 description: "The current issue of the Journal of Evidence and Action in Public Health (JEAPH)."
 title-block-banner: true
-listing:
-  id: current-issue
-  contents: articles/*.qmd
-  type: default
-  sort: "date desc"
-  fields: [date, title, author, categories, description]
-  categories: true
-  sort-ui: true
-  filter-ui: true
-  date-format: "D MMM YYYY"
-  image-placeholder: brand/jeaph-mark.svg
 ---
 
-JEAPH uses continuous publication: each article goes online in its final form as soon as the author approves the proofs, with its DOI, and is then listed in the issue for that quarter. [How publishing works →](publishing.qmd) Volume 1, Issue 1 is open for submissions. [Read the call for manuscripts →](call-for-papers.qmd)
+<!-- When the first article is published: put back the listing in the front matter
+(listing: id: current-issue, contents: articles/*.qmd), add ::: {#current-issue} ::: below,
+and add "All articles", "Evidence network" and "Topic explorer" back to the menu in _quarto.yml. -->
 
-```{=html}
-<div class="gj-demo"><b>Example articles.</b> The articles listed here are demonstration entries that show how published work will look. They are not real publications.</div>
-```
+JEAPH is preparing its **first issue**. It uses continuous publication: each accepted article goes online in its final form as soon as the author approves the proofs, with its DOI, and is then listed here. [How publishing works →](publishing.qmd)
 
-::: {#current-issue}
-:::
+**No articles are published yet.** Yours could be among the first.
+
+- **No fees in our first year:** manuscripts submitted until 31 December 2027 pay nothing to submit, review or publish.
+- **Anyone can submit:** researchers, programme and field staff, teachers, students and residents, from India or abroad.
+
+[Submit a manuscript](submit.qmd){.btn .btn-success} [Call for manuscripts →](call-for-papers.qmd){.btn .btn-outline-success}

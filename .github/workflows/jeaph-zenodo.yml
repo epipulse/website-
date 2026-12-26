@@ -1,0 +1,60 @@
+name: "JEAPH: Zenodo DOI"
+
+# Run by the editorial office from the Actions tab (Run workflow):
+#   reserve  at acceptance: reserves the article's DOI on Zenodo (it works from publication day)
+#   publish  on publication day, after "JEAPH: build the journal site" has finished:
+#            uploads the article PDF to Zenodo and publishes it, so the DOI starts working
+# Needs the repository secret ZENODO_TOKEN. Optional repository variable ZENODO_COMMUNITY (e.g. jeaph).
+
+on:
+  workflow_dispatch:
+    inputs:
+      step:
+        description: "reserve (at acceptance) or publish (on publication day)"
+        type: choice
+        options: [reserve, publish]
+        required: true
+      article:
+        description: "Article id, e.g. jeaph-2027-0001"
+        required: true
+      title:
+        description: "Title (only for reserve, if the article file is not in the repository yet)"
+        required: false
+      sandbox:
+        description: "Practice run on sandbox.zenodo.org (needs ZENODO_SANDBOX_TOKEN)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jeaph-zenodo
+  cancel-in-progress: false
+
+jobs:
+  doi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pyyaml
+      - name: Zenodo
+        env:
+          ZENODO_TOKEN: ${{ inputs.sandbox && secrets.ZENODO_SANDBOX_TOKEN || secrets.ZENODO_TOKEN }}
+          ZENODO_SANDBOX: ${{ inputs.sandbox && '1' || '' }}
+          ZENODO_COMMUNITY: ${{ vars.ZENODO_COMMUNITY }}
+          STEP: ${{ inputs.step }}
+          ARTICLE: ${{ inputs.article }}
+          TITLE: ${{ inputs.title }}
+        run: python scripts/zenodo_doi.py "$STEP" "$ARTICLE" --title "$TITLE"
+      - name: Save the DOI in the article file
+        if: inputs.step == 'reserve' && !inputs.sandbox
+        env:
+          ARTICLE: ${{ inputs.article }}
+        run: |
+          git config user.name "jeaph-zenodo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jeaph/articles
+          git diff --cached --quiet || { git commit -m "JEAPH: DOI reserved for $ARTICLE"; git push; }

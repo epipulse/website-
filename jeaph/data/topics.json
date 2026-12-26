@@ -3107,58 +3107,9 @@
      "source": "W4392551998",
      "target": "W4296802076",
      "kind": "cites"
-    },
-    {
-     "source": "jeaph-demo-014",
-     "target": "W4296802076",
-     "kind": "gjph-cites"
-    },
-    {
-     "source": "jeaph-demo-014",
-     "target": "W2146264128",
-     "kind": "gjph-cites"
-    },
-    {
-     "source": "jeaph-demo-015",
-     "target": "W3088173406",
-     "kind": "gjph-cites"
-    },
-    {
-     "source": "jeaph-demo-015",
-     "target": "W2939222610",
-     "kind": "gjph-cites"
-    },
-    {
-     "source": "jeaph-demo-015",
-     "target": "jeaph-demo-014",
-     "kind": "gjph-cites"
-    },
-    {
-     "source": "jeaph-demo-016",
-     "target": "W4296802076",
-     "kind": "gjph-cites"
-    },
-    {
-     "source": "jeaph-demo-016",
-     "target": "W2899764361",
-     "kind": "gjph-cites"
-    },
-    {
-     "source": "jeaph-demo-016",
-     "target": "jeaph-demo-015",
-     "kind": "gjph-cites"
-    },
-    {
-     "source": "jeaph-demo-016",
-     "target": "jeaph-demo-014",
-     "kind": "gjph-cites"
     }
    ],
-   "jeaph": [
-    "jeaph-demo-014",
-    "jeaph-demo-015",
-    "jeaph-demo-016"
-   ],
+   "jeaph": [],
    "trends": [
     {
      "label": "Metformin as first-line therapy",

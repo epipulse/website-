@@ -23,7 +23,7 @@ JEAPH uses **continuous publication**. Each article goes online, in its final fo
 
 Continuous publication has no page numbers. Each article has a fixed **article number** instead, given at acceptance:
 
-> Author A, Author B. Title of the article. J Evid Action Public Health. 2027;1:e0001. doi:10.XXXXX/jeaph.2027.0001
+> Author A, Author B. Title of the article. J Evid Action Public Health. 2027;1:e001. doi:10.5281/zenodo.1234567
 
 - **Volume** = the year (Volume 1 = 2027).
 - **Issue** = the quarter in which the article was published (Issue 1 = January to March).
@@ -35,26 +35,16 @@ The citation is final on the day of publication. Readers and indexes never see t
 
 A DOI (digital object identifier) is a permanent link to an article. Readers, indexes and reference managers use it, and it keeps working even if the website moves.
 
-**Where JEAPH's DOIs come from.** JEAPH registers its DOIs with **[Crossref](https://www.crossref.org/)**, the DOI agency for scholarly journals. Crossref gives the journal a prefix (`10.XXXXX`), and JEAPH adds a suffix for each article.
-
-**The pattern.** The suffix follows the manuscript number, so it is easy to trace:
-
-| Item | DOI | Web address |
-|---|---|---|
-| Article | `10.XXXXX/jeaph.2027.0001` | epinava.org/jeaph/articles/jeaph-2027-0001.html |
-| Correction to that article | `10.XXXXX/jeaph.2027.0001.c1` | the correction notice |
-| Retraction notice | `10.XXXXX/jeaph.2027.0001.r` | the retraction notice |
+**Where JEAPH's DOIs come from.** JEAPH's DOIs are issued through **[Zenodo](https://zenodo.org/)**, the open repository run by CERN. Zenodo registers them with DataCite, so they are permanent, free, and found by Google Scholar, OpenAlex and ORCID. Each article's DOI looks like `10.5281/zenodo.1234567`.
 
 **When it happens.**
 
-1. **Reserved at acceptance.** The editorial office writes the DOI into the tracker and the acceptance letter, so the author can quote it in grant reports straight away, marked "in press".
+1. **Reserved at acceptance.** The editorial office reserves the DOI on Zenodo and writes it into the tracker and the acceptance letter, so the author can quote it straight away, marked "in press". The DOI does not work yet.
 2. **Printed on the proofs.** The typesetter puts it in the article header and the citation.
-3. **Registered on publication day.** The production editor sends the article's metadata (title, authors with ORCID iDs, abstract, references, licence, funding) to Crossref. The DOI starts working within minutes.
-4. **Never reused, never deleted.** If an article is retracted, its DOI stays and leads to the article marked as retracted.
+3. **Published on publication day.** The office deposits the final PDF and the article's metadata (title, authors with ORCID iDs, abstract, keywords, licence) on Zenodo. The DOI starts working within minutes, and the Zenodo record links to the article page on epinava.org.
+4. **Never reused, never deleted.** If an article is retracted, its DOI stays and leads to the article marked as retracted. A correction gets its own DOI, linked to the article.
 
-**What registration also does.** Crossref passes the metadata on to indexes (OpenAlex, Google Scholar, Dimensions and others). If authors connected their ORCID records to Crossref, the article is added to their ORCID records automatically.
-
-**Archive copy.** After publication the PDF is also deposited in [Zenodo](https://zenodo.org/) for long-term preservation. The Zenodo record links back to the JEAPH DOI as the version of record, so the article has only one DOI to cite.
+**Archive copy.** Because the PDF is deposited on Zenodo, every article also has a long-term archive copy, kept by CERN, independent of this website.
 
 ## Before publication
 
@@ -86,6 +76,6 @@ The published article is the **version of record**. It is not edited quietly. An
 
 ## What JEAPH must have in place before the first article
 
-- **Crossref membership.** Apply at [crossref.org](https://www.crossref.org/membership/) in the name of the publisher (Epinava). There is an annual fee plus a small fee for each DOI registered, so check the current fees on Crossref's website. Applying takes a few weeks, so start before the first article is accepted.
-- **The DOI prefix** in the article template and the tracker's settings.
-- **Crossmark** (optional, from Crossref): a button on each article that tells readers whether it has been corrected or retracted.
+- **A Zenodo account for the journal** (free, sign in at [zenodo.org](https://zenodo.org/)), and a Zenodo community named "jeaph" so all articles are grouped together.
+- **The Zenodo token** saved as the repository secret `ZENODO_TOKEN`, so the office can reserve and publish DOIs from GitHub (Actions → "JEAPH: Zenodo DOI").
+- **Later, optionally: Crossref membership** (paid), if indexes that need a Crossref DOI become important. Articles already published keep their Zenodo DOIs.

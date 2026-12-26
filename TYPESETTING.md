@@ -19,7 +19,7 @@ Do not change fonts, colours or layout in an article. If something looks wrong f
 2. **Create the article file from the template.** Copy [`jeaph/_templates/jeaph-2027-0001.qmd`](jeaph/_templates/jeaph-2027-0001.qmd) and [`jeaph-2027-0001.bib`](jeaph/_templates/jeaph-2027-0001.bib) into `jeaph/articles/`, renamed to the article id in lower case (e.g. `jeaph-2027-0004.qmd` and `.bib`), and change the id inside the file too. Every value to replace is in [square brackets], and every field has a note above it:
    - **title, shorttitle** (running header), **author** (name, affiliation, ORCID, email, `corresponding: true` for the corresponding author);
    - **date** (publication date), **categories** (article type), **abstract** (structured), **keywords** (MeSH);
-   - **bibliography** (the .bib file name), **citation → page** (article number e001, from the office), **doi** (added by the office at publication);
+   - **bibliography** (the .bib file name), **citation → page** (article number e001, from the office), **doi** (the Zenodo DOI `10.5281/zenodo.…` that the office reserved at acceptance and sends with T1; put it under `citation:` as `doi: "10.5281/zenodo.1234567"`);
    - the **jeaph:** block (thread and stage from the office; the six one-line summaries from the abstract; MeSH; key references with DOIs) – it feeds the journal's evidence-to-action map.
 3. **Body text.** Convert the Word file: `quarto pandoc final.docx -t markdown -o body.md`, then paste it below the top part. Use `##` for main headings and `###` for sub-headings. Keep the two `{{< include … >}}` lines that the article file already has.
 4. **Tables:** Markdown tables with a caption line under the table: `: Caption text {#tbl-1}`. Write the caption **without** "Table 1"; the number is added automatically. Refer to it in the text as `@tbl-1`. Large tables can stay as images only if the office agrees.
@@ -68,6 +68,6 @@ The office answers content-change requests with email **T3** (approved or not ap
 
 ## When the author approves
 
-Tell the office and send the final `.qmd`, `.bib` and figures (or open a *pull request* on GitHub). **Do not publish or merge** anything yourself: the office publishes, registers the DOI (Zenodo) and adds it to the article.
+Tell the office and send the final `.qmd`, `.bib` and figures (or open a *pull request* on GitHub). **Do not publish or merge** anything yourself: the office merges the article, and once the journal is rebuilt runs **Actions → "JEAPH: Zenodo DOI" → publish** with the article id. That uploads the PDF to Zenodo and the DOI starts working.
 
 Manuscripts are confidential until they are published. Do not share them or keep copies after the work is done.
