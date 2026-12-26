@@ -72,6 +72,20 @@ def get(url):
         _last[h] = time.time()
 
 
+def _launch(p):
+    """Playwright's own Chromium (the workflow installs it); on the laptop, the Edge or Chrome already installed there.
+    Always hidden and with a new empty profile, so nobody's sign-ins or cookies are used."""
+    try:
+        return p.chromium.launch()
+    except Exception as first:  # noqa: BLE001  (its own browser was not downloaded)
+        for channel in ("msedge", "chrome"):
+            try:
+                return p.chromium.launch(channel=channel, headless=True)
+            except Exception:  # noqa: BLE001
+                continue
+        raise first
+
+
 def rendered(url):
     """The page after its scripts have run, for pages that are empty without them. Needs Playwright (installed only in
     the workflow look-now.yml). robots.txt is respected; a page that refuses us or asks for a human stays closed."""
@@ -81,7 +95,7 @@ def rendered(url):
     from playwright.sync_api import sync_playwright
     time.sleep(pause)
     with sync_playwright() as p:
-        b = p.chromium.launch()
+        b = _launch(p)
         try:
             page = b.new_page(user_agent=UA)
             r = page.goto(url, timeout=40000, wait_until="domcontentloaded")

@@ -48,11 +48,13 @@ if (-not (Test-Path (Join-Path $Site ".git"))) {
   git clone --depth 1 --filter=blob:none --sparse https://github.com/epipulse/website-.git $Site
   git -C $Site sparse-checkout set scripts local-ai data docs/data
 } else { git -C $Site pull -q }
-python -m pip install --quiet --user pypdf
+# pypdf reads PDF calls; playwright drives the Edge or Chrome already on this laptop, hidden and with an empty profile,
+# for pages built by scripts (no browser download)
+python -m pip install --quiet --user pypdf playwright
 if ($WithBrowser) {
+  # only if neither Edge nor Chrome is installed: download Playwright's own Chromium to drive D
   [Environment]::SetEnvironmentVariable("PLAYWRIGHT_BROWSERS_PATH", $Browsers, "User")
   $env:PLAYWRIGHT_BROWSERS_PATH = $Browsers
-  python -m pip install --quiet --user playwright
   python -m playwright install chromium
 }
 
