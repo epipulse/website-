@@ -25,6 +25,7 @@ def ask(prompt):
     """The model's reply as text (JSON was asked for, but is not checked here)."""
     global _down
     if os.environ.get("AI_GEMINI", "").lower() == "off":
+        gemini.note(False, "Gemini is switched off (AI_GEMINI = off)")
         raise Waiting("Gemini is switched off")
     if not gemini.key():
         raise Waiting("no Gemini key")

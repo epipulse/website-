@@ -44,4 +44,4 @@ jobs:
 
       - name: Save the cards
         if: steps.ask.outputs.todo == 'true'
-        run: scripts/commit_data.sh "Look up with AI" data/opportunities.json docs/data/opportunities.json data/source_state.json data/look_results.json docs/data/look_results.json data/ai_waiting.json docs/data/ai_waiting.json
+        run: scripts/commit_data.sh "Look up with AI" data/opportunities.json docs/data/opportunities.json data/source_state.json data/look_results.json docs/data/look_results.json data/ai_waiting.json docs/data/ai_waiting.json data/ai_status.json docs/data/ai_status.json

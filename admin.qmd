@@ -34,6 +34,7 @@ include-in-header:
   <div id="adm-msg" class="adm-msg">Loading…</div>
 
   <div id="adm-main" hidden>
+    <div id="ai-banner" class="ai-banner" role="status" hidden></div>
     <!-- The page has a few areas (bar at the bottom of a phone), and each area has its own row of tabs. A tab opens a
          deck of cards or a section; data-part names the piece of the section. Who sees which tab: showTabs(). -->
     <nav class="adm-areas" id="areas" aria-label="Parts of the admin page">
@@ -359,6 +360,8 @@ body.rv-full{overflow:hidden}body.rv-full #quarto-header{visibility:hidden}
 .rv-full .adm-msg.err{position:fixed;top:3.6rem;left:.8rem;right:.8rem;margin:0;z-index:1200;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 .adm{max-width:1100px;margin:0 auto;padding-bottom:3rem}
 .adm #looks,.adm #stats,.adm #history,.adm #status,.adm #me,.adm #team,.adm #add{max-width:860px;margin-left:auto;margin-right:auto}
+.ai-banner{border:1px solid #f0b429;background:#fff8e6;border-radius:12px;padding:.75rem 1rem;margin:.5rem 0 1rem;font-size:.92rem;line-height:1.45}
+.ai-banner ul{margin:.3rem 0 .5rem 1.1rem;padding:0}.ai-banner .adm-btn{margin-top:.4rem}
 .adm-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
 .adm-head h1{margin:0}
 .adm-user{display:flex;gap:.6rem;align-items:center;font-size:.88rem;color:#475569}
@@ -735,7 +738,7 @@ onAuthStateChanged(auth, async user => {
   }
   if (!owner && !allowed.length) msg('Welcome! No review cards are given to you yet. Tasks from the team are under <b>Achievements, My tasks</b>; pages to look up, if you have any, are under Review, Look-ups.');
   else msg('');
-  $('adm-main').hidden = false;
+  $('adm-main').hidden = false; if (owner) aiBanner();
   deck = (allowed.concat('history', 'me', 'status', 'looks', 'add', 'tasks', owner ? ['stats', 'team', 'pages', 'menu', 'changes', 'mentors', 'videos', 'map'] : [])).includes(wantDeck) ? wantDeck : (allowed[0] || 'me');
   showTabs();
   if (allowed.includes('reports')) unsubR = onSnapshot(query(collection(db, 'reports'), where('status', '==', 'new')), snap => {
@@ -1610,6 +1613,24 @@ let runsLoaded = false, aiWaiting = null;
 fetch('data/ai_waiting.json', {cache: 'no-cache'}).then(r => r.json()).then(d => { aiWaiting = d.pages || []; autoAI(); }).catch(() => {});
 const say = t => { $('ai-say').textContent = t; };
 const runAI = () => LaptopAI.run(aiWaiting || [], Object.keys(extra.ai || {}), (id, reply) => updateDoc(addedRef, {['ai.' + id]: {reply, at: serverTimestamp()}}), say).then(n => { if (n) LaptopAI.remember({on: true}); return n; });
+/* Banner for the owner when Gemini did not work in a robot run (data/ai_status.json, written by scripts/gemini.py):
+   the key is missing, switched off, refused, or its free quota is used up. The laptop's AI can then take over. */
+const AI_JOBS = {fetch_opportunities: ["Funders' pages", 1], look_now: ['Look-ups', 1], suggest: ['Keep or hide suggestions', 1], summarise_news: ['News summaries', 0], make_episode: ['Audio brief', 0]};
+function aiBanner() {
+  fetch('data/ai_status.json', {cache: 'no-cache'}).then(r => r.ok ? r.json() : {}).then(st => {
+    const old = Date.now() - 3 * 864e5, bad = Object.entries(st || {}).filter(([k, v]) => AI_JOBS[k] && v && !v.ok && Date.parse(v.at) > old);
+    const b = $('ai-banner'); b.hidden = !bad.length; if (!bad.length) return;
+    const laptop = bad.some(([k]) => AI_JOBS[k][1]), waitOnly = bad.filter(([k]) => !AI_JOBS[k][1]).map(([k]) => AI_JOBS[k][0]);
+    b.innerHTML = `<strong>⚠ Laptop AI support needed.</strong> Gemini did not work in the latest robot runs:<ul>${bad.map(([k, v]) => `<li>${esc(AI_JOBS[k][0])}: ${esc(v.why || 'no answer')} (${esc(new Date(v.at).toLocaleString('en-IN', {day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit'}))})</li>`).join('')}</ul>`
+      + (laptop ? `On the laptop, start Ollama (or run <code>D:\\epinava-local-ai\\run.cmd</code>) and press the button. A person still checks every answer.<br><button type="button" class="adm-btn" id="ai-banner-run">Use this laptop's AI now</button> <span class="adm-small" id="ai-banner-say"></span>` : '')
+      + (waitOnly.length ? `<p class="adm-small" style="margin:.4rem 0 0">${esc(waitOnly.join(' and '))} wait for Gemini: the laptop does not make ${waitOnly.length > 1 ? 'them' : 'it'}.</p>` : '');
+    const go = $('ai-banner-run'); if (go) go.addEventListener('click', async () => {
+      go.disabled = true; $('ai-banner-say').textContent = 'Working… progress shows under Set-up, Pages the robot reads.';
+      try { const n = await runAI(); await runTips(); $('ai-banner-say').textContent = n || n === 0 ? 'Done ✓ The robot uses the answers in its next run.' : ''; }
+      catch (e) { $('ai-banner-say').textContent = 'Could not run: ' + (e.message || e); } finally { go.disabled = false; }
+    });
+  }).catch(() => {});
+}
 async function autoAI() { if (!owner || !addedReady || !aiWaiting || !LaptopAI.setting().on) return; if (aiWaiting.some(p => !(extra.ai || {})[p.id])) await runAI(); if (newsLeft().some(x => !tip(x))) await runTips(); }     // only on a computer where it was started once by hand
 $('ai-run').addEventListener('click', runAI);
 async function saveRules(text) {

@@ -45,7 +45,7 @@ jobs:
         continue-on-error: true
 
       - name: Save the calls
-        run: scripts/commit_data.sh "Update funding calls and events" data/opportunities.json docs/data/opportunities.json data/source_state.json data/original_links.json data/ai_waiting.json docs/data/ai_waiting.json
+        run: scripts/commit_data.sh "Update funding calls and events" data/opportunities.json docs/data/opportunities.json data/source_state.json data/original_links.json data/ai_waiting.json docs/data/ai_waiting.json data/ai_status.json docs/data/ai_status.json
 
       - name: Summarise news cards with Gemini
         id: summaries
@@ -66,7 +66,7 @@ jobs:
 
       - name: Save the summaries
         if: ${{ !cancelled() }}
-        run: scripts/commit_data.sh "Add summaries to news cards" data/news.json docs/data/news.json data/summary_cache.json data/tips.json docs/data/tips.json
+        run: scripts/commit_data.sh "Add summaries to news cards" data/news.json docs/data/news.json data/summary_cache.json data/tips.json docs/data/tips.json data/ai_status.json docs/data/ai_status.json
 
       - name: Keep the decisions for today's cards (from Firebase and the Sheet)
         if: ${{ !cancelled() }}

@@ -4,10 +4,14 @@ Plain HTTPS calls, no extra packages. Models can be changed without editing code
 setting the GEMINI_TEXT_MODEL / GEMINI_TTS_MODEL environment variables in the workflow.
 """
 
+import atexit
 import base64
 import json
 import os
+import sys
 import time
+from datetime import datetime, timezone
+from pathlib import Path
 import urllib.error
 import urllib.request
 
@@ -18,7 +22,42 @@ VOICES = {"Meera": "Kore", "Arjun": "Puck"}   # host name -> prebuilt Gemini voi
 
 
 def key():
-    return os.environ.get("GEMINI_API_KEY", "").strip()
+    k = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not k:
+        note(False, "no Gemini key")
+    return k
+
+
+# ---- did Gemini work in this run? Saved in data/ai_status.json, read by the admin page, which then asks
+# for the laptop's AI. One entry per robot script (its file name), written when the script ends.
+STATUS = [Path(__file__).resolve().parent.parent / d / "ai_status.json" for d in ("data", "docs/data")]
+_run = {}
+
+
+def note(ok, reason=""):
+    if ok:
+        _run["answered"] = _run.get("answered", 0) + 1
+    else:
+        _run.setdefault("problem", reason)
+
+
+def _why(code):
+    return {429: "Gemini's free quota is used up", 400: "Gemini did not accept the request", 401: "the Gemini key was not accepted",
+            403: "the Gemini key was not accepted", 404: "the Gemini model was not found"}.get(code, f"Gemini did not answer ({code})")
+
+
+@atexit.register
+def _save():
+    if not _run or not os.environ.get("GITHUB_ACTIONS"):         # only the robot's runs count, not tests on a laptop
+        return
+    try:
+        old = json.loads(STATUS[0].read_text(encoding="utf-8")) if STATUS[0].exists() else {}
+        old[Path(sys.argv[0]).stem] = {"at": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+                                       "ok": "problem" not in _run, "why": _run.get("problem", ""), "answered": _run.get("answered", 0)}
+        for f in STATUS:
+            f.write_text(json.dumps(old, ensure_ascii=False, indent=1), encoding="utf-8")
+    except Exception as e:  # the status must never stop a robot
+        print("ai_status not saved:", e)
 
 
 def _post(model, body, timeout=300, tries=3):
@@ -27,12 +66,15 @@ def _post(model, body, timeout=300, tries=3):
     for n in range(tries):
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:
-                return json.loads(r.read())
+                out = json.loads(r.read())
+            note(True)
+            return out
         except urllib.error.HTTPError as e:
             msg = e.read().decode("utf-8", "ignore")[:300]
             if e.code in (429, 500, 502, 503) and n < tries - 1:
                 time.sleep(30 * (n + 1))      # free-tier rate limit or a busy server: wait and retry
                 continue
+            note(False, _why(e.code))
             raise RuntimeError(f"Gemini {e.code}: {msg}") from None
 
 
