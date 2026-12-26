@@ -79,7 +79,7 @@
    "kind": "page",
    "n": 92,
    "by": [
-    "Environment and health",
+    "Environmental and occupational health",
     "Learn and tools"
    ],
    "foot": false,
@@ -258,7 +258,7 @@
    "n": 18,
    "by": [
     "CareGrid",
-    "Environment and health",
+    "Environmental and occupational health",
     "Epinava",
     "Online Consultations",
     "Programs",
@@ -305,11 +305,11 @@
   {
    "f": "environmental_health_service.qmd",
    "u": "environmental_health_service.html",
-   "t": "Environment and health",
-   "d": "Household environment assessment, grid-based community surveillance with CareGrid, and the environmental health days.",
+   "t": "Environmental and occupational health",
+   "d": "Household environment, community surveillance with CareGrid, and occupational health: workplace checklist, noise dose, lifting and the OSH Code in brief.",
    "hid": false,
    "kind": "page",
-   "n": 22,
+   "n": 28,
    "by": [
     "Epinava"
    ],
@@ -425,6 +425,21 @@
    "edit": true
   },
   {
+   "f": "occupational_health.qmd",
+   "u": "occupational_health.html",
+   "t": "Occupational health",
+   "d": "Brief, sourced occupational health for India: tools (workplace checklist, noise dose, lifting), the OSH Code 2020 in brief, occupational hygiene in four steps, and a short self-check.",
+   "hid": false,
+   "kind": "page",
+   "n": 74,
+   "by": [
+    "Environmental and occupational health"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
    "f": "online_consultations.qmd",
    "u": "online_consultations.html",
    "t": "Online Consultations",
@@ -519,7 +534,7 @@
    "n": 1,
    "by": [
     "Learning and mentoring",
-    "Environment and health",
+    "Environmental and occupational health",
     "Epinava",
     "Mothers and children",
     "Non-communicable diseases",
@@ -593,7 +608,7 @@
    "by": [
     "Editors and reviewers",
     "Learning and mentoring",
-    "Environment and health",
+    "Environmental and occupational health",
     "Research and data",
     "Epinava",
     "Mothers and children",
@@ -805,7 +820,7 @@
    "n": 106,
    "by": [
     "Learning and mentoring",
-    "Environment and health",
+    "Environmental and occupational health",
     "Epinava",
     "Mothers and children",
     "Non-communicable diseases",
