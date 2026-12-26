@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-fabc013614b25f4410ad416f3888e433.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-935b2144341dc81847829459ffb59c00.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -105,29 +105,10 @@ ul.task-list li input[type="checkbox"] {
     <a class="nav-link" href="./index.html"> 
 <span class="menu-text">Home</span></a>
   </li>  
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-articles" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Articles</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-articles">    
-        <li>
-    <a class="dropdown-item" href="./issues.html">
- <span class="dropdown-text">Current issue</span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="./issues.html"> 
+<span class="menu-text">First issue</span></a>
   </li>  
-        <li>
-    <a class="dropdown-item" href="./archive.html">
- <span class="dropdown-text">All articles</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./network.html">
- <span class="dropdown-text">Evidence network</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./topics.html">
- <span class="dropdown-text">Topic explorer</span></a>
-  </li>  
-    </ul>
-  </li>
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-authors" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Authors</span>
@@ -335,7 +316,7 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="how-an-article-is-cited">How an article is cited</h2>
 <p>Continuous publication has no page numbers. Each article has a fixed <strong>article number</strong> instead, given at acceptance:</p>
 <blockquote class="blockquote">
-<p>Author A, Author B. Title of the article. J Evid Action Public Health. 2027;1:e0001. doi:10.XXXXX/jeaph.2027.0001</p>
+<p>Author A, Author B. Title of the article. J Evid Action Public Health. 2027;1:e001. doi:10.5281/zenodo.1234567</p>
 </blockquote>
 <ul>
 <li><strong>Volume</strong> = the year (Volume 1 = 2027).</li>
@@ -347,48 +328,15 @@ ul.task-list li input[type="checkbox"] {
 <section id="how-dois-work-at-jeaph" class="level2">
 <h2 class="anchored" data-anchor-id="how-dois-work-at-jeaph">How DOIs work at JEAPH</h2>
 <p>A DOI (digital object identifier) is a permanent link to an article. Readers, indexes and reference managers use it, and it keeps working even if the website moves.</p>
-<p><strong>Where JEAPH’s DOIs come from.</strong> JEAPH registers its DOIs with <strong><a href="https://www.crossref.org/">Crossref</a></strong>, the DOI agency for scholarly journals. Crossref gives the journal a prefix (<code>10.XXXXX</code>), and JEAPH adds a suffix for each article.</p>
-<p><strong>The pattern.</strong> The suffix follows the manuscript number, so it is easy to trace:</p>
-<table class="caption-top table">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Item</th>
-<th>DOI</th>
-<th>Web address</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Article</td>
-<td><code>10.XXXXX/jeaph.2027.0001</code></td>
-<td>epinava.org/jeaph/articles/jeaph-2027-0001.html</td>
-</tr>
-<tr class="even">
-<td>Correction to that article</td>
-<td><code>10.XXXXX/jeaph.2027.0001.c1</code></td>
-<td>the correction notice</td>
-</tr>
-<tr class="odd">
-<td>Retraction notice</td>
-<td><code>10.XXXXX/jeaph.2027.0001.r</code></td>
-<td>the retraction notice</td>
-</tr>
-</tbody>
-</table>
+<p><strong>Where JEAPH’s DOIs come from.</strong> JEAPH’s DOIs are issued through <strong><a href="https://zenodo.org/">Zenodo</a></strong>, the open repository run by CERN. Zenodo registers them with DataCite, so they are permanent, free, and found by Google Scholar, OpenAlex and ORCID. Each article’s DOI looks like <code>10.5281/zenodo.1234567</code>.</p>
 <p><strong>When it happens.</strong></p>
 <ol type="1">
-<li><strong>Reserved at acceptance.</strong> The editorial office writes the DOI into the tracker and the acceptance letter, so the author can quote it in grant reports straight away, marked “in press”.</li>
+<li><strong>Reserved at acceptance.</strong> The editorial office reserves the DOI on Zenodo and writes it into the tracker and the acceptance letter, so the author can quote it straight away, marked “in press”. The DOI does not work yet.</li>
 <li><strong>Printed on the proofs.</strong> The typesetter puts it in the article header and the citation.</li>
-<li><strong>Registered on publication day.</strong> The production editor sends the article’s metadata (title, authors with ORCID iDs, abstract, references, licence, funding) to Crossref. The DOI starts working within minutes.</li>
-<li><strong>Never reused, never deleted.</strong> If an article is retracted, its DOI stays and leads to the article marked as retracted.</li>
+<li><strong>Published on publication day.</strong> The office deposits the final PDF and the article’s metadata (title, authors with ORCID iDs, abstract, keywords, licence) on Zenodo. The DOI starts working within minutes, and the Zenodo record links to the article page on epinava.org.</li>
+<li><strong>Never reused, never deleted.</strong> If an article is retracted, its DOI stays and leads to the article marked as retracted. A correction gets its own DOI, linked to the article.</li>
 </ol>
-<p><strong>What registration also does.</strong> Crossref passes the metadata on to indexes (OpenAlex, Google Scholar, Dimensions and others). If authors connected their ORCID records to Crossref, the article is added to their ORCID records automatically.</p>
-<p><strong>Archive copy.</strong> After publication the PDF is also deposited in <a href="https://zenodo.org/">Zenodo</a> for long-term preservation. The Zenodo record links back to the JEAPH DOI as the version of record, so the article has only one DOI to cite.</p>
+<p><strong>Archive copy.</strong> Because the PDF is deposited on Zenodo, every article also has a long-term archive copy, kept by CERN, independent of this website.</p>
 </section>
 <section id="before-publication" class="level2">
 <h2 class="anchored" data-anchor-id="before-publication">Before publication</h2>
@@ -452,9 +400,9 @@ ul.task-list li input[type="checkbox"] {
 <section id="what-jeaph-must-have-in-place-before-the-first-article" class="level2">
 <h2 class="anchored" data-anchor-id="what-jeaph-must-have-in-place-before-the-first-article">What JEAPH must have in place before the first article</h2>
 <ul>
-<li><strong>Crossref membership.</strong> Apply at <a href="https://www.crossref.org/membership/">crossref.org</a> in the name of the publisher (Epinava). There is an annual fee plus a small fee for each DOI registered, so check the current fees on Crossref’s website. Applying takes a few weeks, so start before the first article is accepted.</li>
-<li><strong>The DOI prefix</strong> in the article template and the tracker’s settings.</li>
-<li><strong>Crossmark</strong> (optional, from Crossref): a button on each article that tells readers whether it has been corrected or retracted.</li>
+<li><strong>A Zenodo account for the journal</strong> (free, sign in at <a href="https://zenodo.org/">zenodo.org</a>), and a Zenodo community named “jeaph” so all articles are grouped together.</li>
+<li><strong>The Zenodo token</strong> saved as the repository secret <code>ZENODO_TOKEN</code>, so the office can reserve and publish DOIs from GitHub (Actions → “JEAPH: Zenodo DOI”).</li>
+<li><strong>Later, optionally: Crossref membership</strong> (paid), if indexes that need a Crossref DOI become important. Articles already published keep their Zenodo DOIs.</li>
 </ul>
 
 
@@ -981,7 +929,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p><strong>Journal of Evidence and Action in Public Health</strong> · <em>Path to Action</em><br> Open access (CC BY 4.0) · Free to submit; fee only after acceptance, waivers on request · Online ISSN applied for</p>
+<p><strong>Journal of Evidence and Action in Public Health</strong> · <em>Path to Action</em><br> Open access (CC BY 4.0) · No fees for manuscripts submitted in 2027 · Online ISSN applied for</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
