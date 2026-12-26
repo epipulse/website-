@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:16+00:00",
+ "updated": "2026-12-26T22:31+00:00",
  "standing": [
   {
    "title": "Extramural research grants and task-force projects",
@@ -921,9 +921,9 @@
  ],
  "latest": [
   {
-   "title": "IPHACON 2027: 71st Annual National Conference of the Indian Public Health Association",
-   "org": "Indian Public Health Association",
-   "type": "National conference (India)",
+   "title": "Cochrane South Asian Conclave 2027",
+   "org": "Cochrane",
+   "type": "International conference",
    "areas": [
     "All areas"
    ],
@@ -931,20 +931,12 @@
    "place": "India",
    "open_to": "",
    "open_countries": "",
-   "audience": [
-    "Students (UG, PG)",
-    "Medical college faculty",
-    "Researchers & scientists",
-    "Health workers & clinicians",
-    "NGOs & non-profits",
-    "Government & institutions",
-    "Start-ups & innovators"
-   ],
+   "audience": [],
    "supports": [],
    "govt_college": "",
    "quals": [],
-   "url": "https://www.iphacon2027.com/index.php",
-   "date": "2026-12-23T07:57:13.893Z",
+   "url": "https://cochranesouthasianconclave2027.com/",
+   "date": "2026-12-23T08:55:40.185Z",
    "original": true,
    "note": "",
    "amount": "",
@@ -954,9 +946,8 @@
    "source": "Latest call",
    "checked": true,
    "added_by": "epinava",
-   "event_start": "2027-03-12",
-   "event_end": "2027-03-14",
-   "abstract_date": "2026-12-31"
+   "event_start": "2027-02-03",
+   "event_end": "2027-02-05"
   },
   {
    "title": "ASTMH Annual Meeting 2027",
@@ -1018,9 +1009,9 @@
    "abstract_date": "2027-05-01"
   },
   {
-   "title": "Cochrane South Asian Conclave 2027",
-   "org": "Cochrane",
-   "type": "International conference",
+   "title": "IPHACON 2027: 71st Annual National Conference of the Indian Public Health Association",
+   "org": "Indian Public Health Association",
+   "type": "National conference (India)",
    "areas": [
     "All areas"
    ],
@@ -1028,12 +1019,20 @@
    "place": "India",
    "open_to": "",
    "open_countries": "",
-   "audience": [],
+   "audience": [
+    "Students (UG, PG)",
+    "Medical college faculty",
+    "Researchers & scientists",
+    "Health workers & clinicians",
+    "NGOs & non-profits",
+    "Government & institutions",
+    "Start-ups & innovators"
+   ],
    "supports": [],
    "govt_college": "",
    "quals": [],
-   "url": "https://cochranesouthasianconclave2027.com/",
-   "date": "2026-12-23T08:55:40.185Z",
+   "url": "https://www.iphacon2027.com/index.php",
+   "date": "2026-12-23T07:57:13.893Z",
    "original": true,
    "note": "",
    "amount": "",
@@ -1043,8 +1042,9 @@
    "source": "Latest call",
    "checked": true,
    "added_by": "epinava",
-   "event_start": "2027-02-03",
-   "event_end": "2027-02-05"
+   "event_start": "2027-03-12",
+   "event_end": "2027-03-14",
+   "abstract_date": "2026-12-31"
   },
   {
    "title": "Invitation of EoI for Transfer of Technologies",
@@ -2630,32 +2630,6 @@
    "deadline": "Closes 31 Dec 2026"
   },
   {
-   "title": "SAYMHA 2027 Emerging Leaders in Youth Mental Health Fellowship in South Africa: Apply Now",
-   "org": "Global South Opportunities",
-   "type": "Fellowship / scholarship",
-   "areas": [
-    "Mental health"
-   ],
-   "region": "Global",
-   "place": "South Africa",
-   "open_to": "",
-   "supports": [
-    "Fellowship or degree"
-   ],
-   "govt_college": "",
-   "audience": [
-    "Students (UG, PG)"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aU3pVMnA1VUw4LVBNTkRmTjd2cWw3cUR6dXhDeDVtb0ladGhmT3pqOWpHektvTlhUQlJucE1XSm9sY2xKSVpYYTc1SnNSNnhZQXdQM2JlQzFhVldObmhvZEJGekxOT3ItMzcweEF3?oc=5",
-   "date": "2026-12-25T13:48:53+00:00",
-   "deadline": "Not stated in the headline",
-   "source": "Latest call",
-   "deadline_date": "",
-   "unconfirmed": true,
-   "why": "no page of the organiser was confirmed",
-   "hold": true
-  },
-  {
    "title": "Applications Open for LRI Flagship Grant for Leprosy Research",
    "org": "Leprosy Research Initiative (LRI)",
    "type": "Funding / call for proposals",
@@ -2682,6 +2656,208 @@
    "hold": true,
    "checked": true,
    "added_by": "epinava"
+  },
+  {
+   "title": "youthink Adolescent Health Innovation Fellowship 2027: $5,000 Stipend for Young Adults in the United States",
+   "org": "Global South Opportunities",
+   "type": "Fellowship / scholarship",
+   "areas": [
+    "Maternal & child health",
+    "Digital health & AI"
+   ],
+   "region": "Global",
+   "place": "United States",
+   "open_to": "",
+   "supports": [
+    "Fellowship or degree",
+    "Innovation & product"
+   ],
+   "govt_college": "",
+   "audience": [],
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Wa01JUmJaeWJfZlNJVUdSZVpsVllqblhmTUEyTXllQ05UYV80Vm1zTU1LYi1wd2lvaHZ0MWtSRlc4U2xjUjRzZ0JUd2tUNE1jX1NtekdCWFZOcHFlSTJtdkxCRlFKTzNBV0g4SWxuRQ?oc=5",
+   "date": "2026-12-26T20:18:43+00:00",
+   "deadline": "Not stated in the headline",
+   "source": "Latest call",
+   "deadline_date": "",
+   "unconfirmed": true,
+   "why": "no page of the organiser was confirmed",
+   "hold": true
+  },
+  {
+   "title": "2027 Africa Climate Mobility Academy: Call for Applications for Emerging African Researchers",
+   "org": "Global South Opportunities",
+   "type": "Fellowship / scholarship",
+   "areas": [
+    "Environmental health & climate"
+   ],
+   "region": "Global",
+   "place": "",
+   "open_to": "Africa",
+   "supports": [],
+   "govt_college": "",
+   "audience": [
+    "Researchers & scientists"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6UGwxazQ2SEtsVDk3NEI3Wjh4QWE5MzVTcS1mTk1tbFJZTTkzUzdPUjhDZ3NuSnR3WHR4eFRSVXh4ZlZSb0dNTS1QdTV5T09kV0U1eDZ0WW5CN2tZN19qdjNna3RaQjVydjNzRWgxUlIyZw?oc=5",
+   "date": "2026-12-26T20:13:55+00:00",
+   "deadline": "Not stated in the headline",
+   "source": "Latest call",
+   "deadline_date": "",
+   "unconfirmed": true,
+   "why": "no page of the organiser was confirmed",
+   "hold": true
+  },
+  {
+   "title": "AFENET PHEPRR Fellowship 2027: Fully Supported Six-Month Public Health Emergency Preparedness Programme for West African Professionals",
+   "org": "Global South Opportunities",
+   "type": "Fellowship / scholarship",
+   "areas": [
+    "All areas"
+   ],
+   "region": "Global",
+   "place": "",
+   "open_to": "Africa",
+   "supports": [
+    "Fellowship or degree"
+   ],
+   "govt_college": "",
+   "audience": [],
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSYV91SlBOM2VCdlBDZ1ZvM0RQS1paWjRielZDWlB1UzM5REl4TTZiazdUdFZFRlJCV2FvMDdqX1BqMlpoRE9nRWZZc2ticnJCLU1GaENnTUVWZGtBVlVJc1ZWWDdub1ZyNUVqMGt6RWdQYzdHd2c?oc=5",
+   "date": "2026-12-26T14:23:54+00:00",
+   "deadline": "Not stated in the headline",
+   "source": "Latest call",
+   "deadline_date": "",
+   "unconfirmed": true,
+   "why": "the page could not be read (HTTPError)",
+   "hold": true
+  },
+  {
+   "title": "The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health professionals (Fully Funded)",
+   "org": "Opportunities For Africans",
+   "type": "Fellowship / scholarship",
+   "areas": [
+    "All areas"
+   ],
+   "region": "Global",
+   "place": "",
+   "open_to": "",
+   "supports": [
+    "Fellowship or degree"
+   ],
+   "govt_college": "",
+   "audience": [],
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTkZTNXJjVE9Hdjl2VHJCWEdmNmliekdjS1JLdmVYRWlFVnRFV1JsRmR6SDZvWl8ycExNRW9ETV9OTDdwa1lQQko2aDRVMVlBNTUtQ0pvZlZndXVURDNuQ1hQODVkZVIzWlBNSGJwS2ROdGVOQ1Frb28tYTFWU3R5MDE0R1V4SUt4LXlrRGFTc3A5blhkc1RzMXdqajROTVFfSmttU1BQaWNmc3c2ckI2MUs4N1hsVGNFMkZ0VFVlZDlMTTAxNmZ5OGowZzIza2xl?oc=5",
+   "date": "2026-12-26T11:46:55+00:00",
+   "deadline": "Not stated in the headline",
+   "source": "Latest call",
+   "deadline_date": "",
+   "unconfirmed": true,
+   "why": "the page could not be read (HTTPError)",
+   "hold": true
+  },
+  {
+   "title": "Call for Proposals: Research Grants on University Ecosystems",
+   "org": "fundsforNGOs",
+   "type": "Funding / call for proposals",
+   "areas": [
+    "All areas"
+   ],
+   "region": "Global",
+   "place": "",
+   "open_to": "",
+   "supports": [
+    "Research project"
+   ],
+   "govt_college": "",
+   "audience": [
+    "Researchers & scientists"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZTA4RHN3ZGtuZFIyWUJDQkhKVElVSGx5U2RNaFFPVE5yLW9aLUtfZmE0UTBUVEw4TWU5YjhOLVpMbmYtaVhEX2VPMFpadlhUblljajVYUS1YVlNKRGE2dG1ZQTJJcUhad2d1aEZic01NRjZvYjkyY2Z3bHBPWmJ6c3VMa3NCMG5peTgwY3pCdFZzaEw2amtPVE8xMkdpb19BQXlIc9IBqgFBVV95cUxPWldtTGJGcFNjRDduUDRxYVVsaWNkbXFUN0hCV1lHbmdleG00cjl5ZXhZMUsydVhyQlppOXJPME5RUy1RdXhvUW91U3FJUkE2LUFoQ3lxdkJLYzdvaFZDenR2R0JlU3BzdDZjdzJ2YmZxSU1YWk9zY0Via1Z1VFg3S2kyRVJ3MDJxZ3pTLWhhd1Y3SGl0UUEzVm0zOUhZd0lJY1BNWkxvRi1lQQ?oc=5",
+   "date": "2026-12-26T10:15:32+00:00",
+   "deadline": "Not stated in the headline",
+   "source": "Latest call",
+   "deadline_date": "",
+   "unconfirmed": true,
+   "why": "the page could not be read (NotAllowed)",
+   "hold": true
+  },
+  {
+   "title": "SAYMHA 2027 Emerging Leaders in Youth Mental Health Fellowship in South Africa: Apply Now",
+   "org": "Global South Opportunities",
+   "type": "Fellowship / scholarship",
+   "areas": [
+    "Mental health"
+   ],
+   "region": "Global",
+   "place": "South Africa",
+   "open_to": "",
+   "supports": [
+    "Fellowship or degree"
+   ],
+   "govt_college": "",
+   "audience": [
+    "Students (UG, PG)"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aU3pVMnA1VUw4LVBNTkRmTjd2cWw3cUR6dXhDeDVtb0ladGhmT3pqOWpHektvTlhUQlJucE1XSm9sY2xKSVpYYTc1SnNSNnhZQXdQM2JlQzFhVldObmhvZEJGekxOT3ItMzcweEF3?oc=5",
+   "date": "2026-12-25T13:48:53+00:00",
+   "deadline": "Not stated in the headline",
+   "source": "Latest call",
+   "deadline_date": "",
+   "unconfirmed": true,
+   "why": "no page of the organiser was confirmed",
+   "hold": true
+  },
+  {
+   "title": "Lance Scholarship opens doors for Montana Tech computer science student; applications open",
+   "org": "NewsBreak: Local News & Alerts",
+   "type": "Fellowship / scholarship",
+   "areas": [
+    "All areas"
+   ],
+   "region": "Global",
+   "place": "",
+   "open_to": "",
+   "supports": [
+    "Fellowship or degree"
+   ],
+   "govt_college": "",
+   "audience": [
+    "Students (UG, PG)"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHVNUmgtcHBvTnYyMXN2a3drb3U5OW92YldiODhvdjNwTWtmRk9aUjVTV2dhS1p6S2NvNnF5SHBRTTJNbV9uUDZtNERQV2RIVTRweDRLeGdhZ1V2bjUyaVNmcTZFQk9mQmtUZFVQOV9abWV2am83TUpFVk1RdC1zUlE3V0pKNlpKSGVZRDBNQ0tfZHJLOGNCOEE5WFJpMEhzazRxeFFfZ0FKWS1hdnBDeU1wUlhjX3R1WVpGN2tlTnFSNXRKQWFlLVlkbGpDMkU?oc=5",
+   "date": "2026-12-25T13:30:44+00:00",
+   "deadline": "Not stated in the headline",
+   "source": "Latest call",
+   "deadline_date": "",
+   "unconfirmed": true,
+   "why": "the page could not be read (HTTPError)",
+   "hold": true
+  },
+  {
+   "title": "40 Fully Funded AI for Science Master's Scholarships at AIMS South Africa 2027/2028 – Apply Before 8 March 2027",
+   "org": "Global South Opportunities",
+   "type": "Fellowship / scholarship",
+   "areas": [
+    "Digital health & AI"
+   ],
+   "region": "Global",
+   "place": "South Africa",
+   "open_to": "",
+   "supports": [
+    "Fellowship or degree"
+   ],
+   "govt_college": "",
+   "audience": [
+    "Students (UG, PG)"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yeF9ZRmxsRTliVS1GTU5fVW82UW9kSGlXVVhvYnNOczBVSUdTOFV5Z2pVUXpXM3ZEVDlZUlNaaHBMcnBVRlFXZmNRX3dNZWxFdEJobm9Wb2xhWUpsbEVSaXlaTnZzZUplNjVz?oc=5",
+   "date": "2026-12-24T23:32:05+00:00",
+   "deadline": "Closes 8 Mar 2027",
+   "source": "Latest call",
+   "deadline_date": "2027-03-08",
+   "unconfirmed": true,
+   "why": "the page could not be read (HTTPError)",
+   "hold": true
   },
   {
    "title": "Government launches CATCH 2.0, offers grants up to ₹50 lakh for AI cancer solutions",
@@ -2782,55 +2958,25 @@
    "added_by": "epinava"
   },
   {
-   "title": "Small Business Innovation Research Funding",
-   "org": "Centers for Disease Control and Prevention | CDC (.gov)",
-   "type": "Funding / call for proposals",
+   "title": "Accelerate RNA sequencing workflows - SelectScience webinar",
+   "org": "SelectScience",
+   "type": "Webinar / online event",
    "areas": [
-    "Digital health & AI"
+    "All areas"
    ],
    "region": "Global",
-   "place": "",
+   "place": "Online",
    "open_to": "",
-   "supports": [
-    "Research project",
-    "Innovation & product"
-   ],
-   "govt_college": "",
-   "audience": [
-    "Researchers & scientists"
-   ],
-   "url": "https://www.cdc.gov/niosh/extramural-programs/php/funding/sbir.html",
-   "date": "2026-12-14T08:00:00+00:00",
-   "deadline": "Not stated in the headline",
-   "source": "Latest call",
-   "deadline_date": "",
-   "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15NzNHVmFUSjBxLWNleUhrdHB6OE1ONnIzbk1odDBMd0lFUWpSNXNnTF9obDdsT2I0bEZGMFdQcWZhWlZwX0hFdXA1U2FIMnBVOU5pRVV4OWR4WTdZY2E0dEIwZGtFZ3RLczQwTFVvTWN6U19Cc1E?oc=5",
-   "original": true,
-   "hold": true
-  },
-  {
-   "title": "Food Security & Agriculture: New Grants for Innovation, Nutrition and Rural Development",
-   "org": "fundsforNGOs",
-   "type": "Funding / call for proposals",
-   "areas": [
-    "Nutrition",
-    "Digital health & AI"
-   ],
-   "region": "Global",
-   "place": "",
-   "open_to": "",
-   "supports": [
-    "Innovation & product"
-   ],
+   "supports": [],
    "govt_college": "",
    "audience": [],
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQak1teEE2cFltM0tmVjRDQ05Oanp3MENhX2pTN2dUQl9BT1AzcG1mYWJaQ1VaQjNYazJGR3hXZFNBbWR2YTVKVHN4ZUtnWDU1QVV6ZVRZMzdlZXRUZ1VFUVZiUHp1a1lySVlMSjFENFJwd2lqcV9UTDdrMmtXcHBnN01YOVpsNnY3Tk5NMlRrTFV1dUJTV0piOGloVk9MeHJPdTZNY2FRNk81MGFVTXZHSEFpekN6cUx5cEdsRlc4c9IBxAFBVV95cUxNNURiMXNqNlJoRkRYUXJHZW9vSXQzOUJoaHh4cFhqeXdZd1VzVlF4a2VzMlZIOERqRmdSWHo5M05QQ1ZEV2tQT2hzcExCb3hUUFJSc0R5YUZWT0ZyREdqR0s3cFpYVWpJNHN6R2V3S3BGd2dEN0dQNFJDbHNQejlDeE9EcElsQ0tTU2pkbnM0OFp0Q2tIRGQ1VmdhWmlaR3FmNWM0cmV4eW5KZllhSS1rVEJVNUVZOHlnUzhNS1dwRVF4bDhY?oc=5",
-   "date": "2026-12-11T11:37:02+00:00",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZlZQb3kzVE1JbTE3NFZXYWlva1h5dk83Q1diZ0JBWUJyRGhUVFhVN2pYZzJ0ZS1xb1VJbmlMbDV5T2xHeHlhSmF1OFYyQjJ1OTIxdGxIck11dDJuZUthTW5vb1FWSjdoX0pvaVMtTWc5Y1ptMUhJWWhaX2xTc0lPM19iZFdKOVVWX1JGT0RWU09sZ3lxOTJDR0ZEQmdwSzF1cTJQeGtKX1BhNkgzV1c1dDdQbjFVQQ?oc=5",
+   "date": "2026-12-15T15:00:00+00:00",
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
    "unconfirmed": true,
-   "why": "the page could not be read (NotAllowed)",
+   "why": "no page of the organiser was confirmed",
    "hold": true
   },
   {
@@ -2852,6 +2998,30 @@
    "source": "Latest call",
    "deadline_date": "",
    "news_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLUdGbWh0VjJuUi1WM0J4ZE0yYmN6cWxyak9Xei1VSUhnQURrZUY4Yk9UYmo2elRMUXE1S0VVMTdxTTJBdTdJVENTcXBDSE04aEdBcW5PS1hsN04xcnllZlVGQjgyM0pHSGo4SlQxSllRX3ZrWU1oSE5CSW13R2Nsa1dyOEdBVHpLTTBtaUFLeU9YM1VpYmR4MkFVVlJEZUwtRG95V2FTRDZDS0tWMEt1azZYcTUySUZKSWZTVG9xOF92WTBoeWNxSUV3?oc=5",
+   "original": true,
+   "hold": true
+  },
+  {
+   "title": "Congratulations to Incoming Department of Internal Medicine 2027 Fellowship Matches",
+   "org": "Yale School of Medicine",
+   "type": "Fellowship / scholarship",
+   "areas": [
+    "All areas"
+   ],
+   "region": "Global",
+   "place": "United States",
+   "open_to": "",
+   "supports": [
+    "Fellowship or degree"
+   ],
+   "govt_college": "",
+   "audience": [],
+   "url": "https://medicine.yale.edu/news-article/internal-medicine-2027-fellowship-matches/",
+   "date": "2026-12-08T08:00:00+00:00",
+   "deadline": "Not stated in the headline",
+   "source": "Latest call",
+   "deadline_date": "",
+   "news_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaXl0Y0RUc3pyNE1DYUE4WTVLYUptSzg2Z1Z3OUdhREs2a2ZjMzBhSm5qTW9Zb2JXTTkwNl9RVFFCOU95clNFWWt0QjdMdmExQk9MZmRNcjBvVTE0Z3ZpUFpBZDNLRU92WUJGMkh5SE5QWThRM0dVMkZ4Uk1GaERlUk9jdkx4WGtV?oc=5",
    "original": true,
    "hold": true
   },
@@ -3010,25 +3180,29 @@
    "hold": true
   },
   {
-   "title": "AIIMS Patna Launches Six-Day Training Programme to Strengthen Hospital Emergency Preparedness",
-   "org": "Patna Press",
-   "type": "Workshop / training / course",
+   "title": "Call for Proposals: NVT–ISME Research Grant Program 2026 (India)",
+   "org": "fundsforNGOs",
+   "type": "Funding / call for proposals",
    "areas": [
     "All areas"
    ],
    "region": "India",
    "place": "India",
    "open_to": "",
-   "supports": [],
+   "supports": [
+    "Research project"
+   ],
    "govt_college": "",
-   "audience": [],
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZDdIZk9TX3VlbXdQUjNmcEdmNnhWcmI3NVBLaEUtY0R3dFdMUjktMVJhSFoyc1pnQmVrbFVIZmRPLVJPUk5VcFhUSmVDX0ZDdDNiNFJxUzAwbzhUNmo5UElZQzcxN3JIanVNQnJqVVVBNnVORHBJM3hrSENMLXRld1BfYm9DZk9TS2pqSQ?oc=5",
-   "date": "2026-11-30T13:14:01+00:00",
+   "audience": [
+    "Researchers & scientists"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObzhYRTJUdVRFSzh3c041bjVvTzRaUkdLOFliR1M1Yl9ZUXJZN1BhbU11RGxJdGZ5V0ZRNUxJanVvdWttVkZYNllqTWt3UXNuZVdGdEIzN09HWFptOUNqNnhFQko0RFV6VnQwRnhkLUdpOGhPVUJZaHVhOGh4TjRkNG9TUHhHSW5tNEZ1emVWSXJGZUVJN0JQZHZuSFVJT2xUUV9RbWM4Y9IBrAFBVV95cUxPd0dNZVMtWURfMHpLa2tra3lRYlY0MXRkbk9sVFl3V2NkSmwwTzBrbHFRZUI5dTVIejEwcnZMa2RPSEtpNzVaVXhFa190RkUzbzBpLU1YUjhLT0tkbmd2cTg1U0NzWG9fYk9jRmZKOXRtQ01MX29xMmJvUXpRQ2tjdGxod1B6VmhJX1dLNWVHdEIzYVhvYk0tRzZ5OTJqV0pUMGNkM2NnMWc5UFhx?oc=5",
+   "date": "2026-11-30T08:00:00+00:00",
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
    "unconfirmed": true,
-   "why": "the article has no link to the organiser",
+   "why": "the page could not be read (HTTPError)",
    "hold": true
   },
   {
@@ -3106,60 +3280,6 @@
    "hold": true
   },
   {
-   "title": "The International Agency for Research on Cancer (IARC) Summer School 2027 for researchers and health professionals (Travel scholarships available to Lyon, France)",
-   "org": "Opportunities For Africans",
-   "type": "Fellowship / scholarship",
-   "areas": [
-    "NCDs"
-   ],
-   "region": "Global",
-   "place": "France",
-   "open_to": "",
-   "supports": [
-    "Workshop & training",
-    "Travel & conference"
-   ],
-   "govt_college": "",
-   "audience": [
-    "Researchers & scientists"
-   ],
-   "url": "https://training.iarc.who.int/summer-school-in-lyon-calls/",
-   "date": "2026-11-26T08:00:00+00:00",
-   "deadline": "Not stated in the headline",
-   "source": "Latest call",
-   "deadline_date": "",
-   "news_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVDJTWUFmLTlkWnpSX0NWbi02RmZFaG9oLVdNVVJfbEpqNWlJVmVyQkdPSW1TNF9TZHBiY0EtcC13VFZlVEt3a1F6Q3R6SkFNM19YbHNYNk51dVVNV19jd041Z3k1RkpPQlpjdXlnb2E5cklnbE5VMG1fZlRMb1VZMmNYbUY3TXk2bksyN0ExcnBrbzItTmxhRDgtZkhWYWxJdTMtZklwZFpZUXJ0Wl9LaVFHQQ?oc=5",
-   "original": true,
-   "hold": true
-  },
-  {
-   "title": "The African Research Universities Alliance (ARUA) Early Career Research Fellowship Programme 2027 for early-career African researchers (Fully Funded, plus US$2,000 monthly stipend)",
-   "org": "Opportunities For Africans",
-   "type": "Fellowship / scholarship",
-   "areas": [
-    "All areas"
-   ],
-   "region": "Global",
-   "place": "",
-   "open_to": "Africa",
-   "supports": [
-    "Fellowship or degree"
-   ],
-   "govt_college": "",
-   "audience": [
-    "PhD & early career",
-    "Researchers & scientists"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeGNSUWhhMHBfanJyQW5WM3FJenVaODg1UmdXa2hZcnZlbUtrczItR3ZMV05KMUxDeFF1YTZTWEZTSmp2N2ZxN05faDA2Vm9MazItSmVwbzh3R2Zlcmdad2xpUktibFNPdVZUOS0weV9zRlQ4cUNzUHZEMlJockhvdUFaanZzWnE3ZVdlMkVubFpzQVlTU2c5N3B4bWJJS2ljRFRubFFvejRadXY3Wktod3l6QjZRMzNKbXl2R0pEVy1xTHlYWkNMYXVqbVRha2pSaUg0?oc=5",
-   "date": "2026-11-26T08:00:00+00:00",
-   "deadline": "Not stated in the headline",
-   "source": "Latest call",
-   "deadline_date": "",
-   "unconfirmed": true,
-   "why": "no page of the organiser was confirmed",
-   "hold": true
-  },
-  {
    "title": "Duke Global Mental Health Conference",
    "org": "Duke Global Mental Health",
    "type": "International conference",
@@ -3184,6 +3304,32 @@
    "hold": true,
    "checked": true,
    "added_by": "epinava"
+  },
+  {
+   "title": "Fully Funded IQMR Fellowship 2027 at Syracuse University, USA: Opportunities for African, Latin American and International Researchers",
+   "org": "Global South Opportunities",
+   "type": "Fellowship / scholarship",
+   "areas": [
+    "All areas"
+   ],
+   "region": "Global",
+   "place": "United States",
+   "open_to": "Any country",
+   "supports": [
+    "Fellowship or degree"
+   ],
+   "govt_college": "",
+   "audience": [
+    "Researchers & scientists"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CQUVRems0N1ZTVnduNXFqTGVFbVVMTmk4S1RQYkJtN0ZuV3B5VlNhQnpud1Q4TFNCZGltN2FVZks0NDdKLUVxMlZrVmdoelZoYUY2T2IzTkhaaWtNc0RjSXQ0ZThTai03RjRJ?oc=5",
+   "date": "2026-11-23T08:00:00+00:00",
+   "deadline": "Not stated in the headline",
+   "source": "Latest call",
+   "deadline_date": "",
+   "unconfirmed": true,
+   "why": "the page could not be read (HTTPError)",
+   "hold": true
   },
   {
    "title": "Sreeja Sumangala Devi: EACR 2027 Releases Abstract Submission Guidelines and Research Topics",
@@ -3226,7 +3372,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 6
   },
   {
@@ -3236,7 +3382,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 4
   },
   {
@@ -3246,7 +3392,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 0
   },
   {
@@ -3256,7 +3402,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 1
   },
   {
@@ -3267,7 +3413,7 @@
    "state": "failed",
    "note": "HTTP Error 403: Forbidden",
    "last_ok": "",
-   "days": 3,
+   "days": 4,
    "n": 0
   },
   {
@@ -3277,7 +3423,7 @@
    "kind": "events",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 0
   },
   {
@@ -3287,7 +3433,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 6
   },
   {
@@ -3297,7 +3443,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 0
   },
   {
@@ -3307,7 +3453,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 2
   },
   {
@@ -3317,7 +3463,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 0
   },
   {
@@ -3327,7 +3473,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 0
   },
   {
@@ -3337,7 +3483,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 2
   },
   {
@@ -3347,7 +3493,7 @@
    "kind": "events",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 2
   },
   {
@@ -3357,7 +3503,7 @@
    "kind": "events",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 0
   },
   {
@@ -3367,7 +3513,7 @@
    "kind": "events",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 1
   },
   {
@@ -3377,7 +3523,7 @@
    "kind": "events",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 6
   },
   {
@@ -3387,7 +3533,7 @@
    "kind": "events",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 1
   },
   {
@@ -3397,7 +3543,7 @@
    "kind": "events",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 1
   },
   {
@@ -3407,7 +3553,7 @@
    "kind": "events",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 2
   },
   {
@@ -3417,7 +3563,7 @@
    "kind": "events",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 9
   },
   {
@@ -3427,7 +3573,7 @@
    "kind": "events",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 3
   },
   {
@@ -3435,9 +3581,9 @@
    "name": "Department of Health Research (DHR), schemes portal",
    "url": "https://schemes.dhr.gov.in/",
    "kind": "calls",
-   "state": "check",
-   "note": "the page listed calls before and now none: please have a look",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "state": "ok",
+   "note": "",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 0
   },
   {
@@ -3447,7 +3593,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 0
   },
   {
@@ -3458,7 +3604,7 @@
    "state": "failed",
    "note": "HTTP Error 520: <none>",
    "last_ok": "",
-   "days": 3,
+   "days": 4,
    "n": 0
   },
   {
@@ -3468,7 +3614,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 0
   },
   {
@@ -3478,7 +3624,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 1
   },
   {
@@ -3486,10 +3632,9 @@
    "name": "Union for International Cancer Control (UICC)",
    "url": "https://www.uicc.org/what-we-do/member-benefits/learning-and-development/fellowships",
    "kind": "calls",
-   "state": "failed",
-   "note": "HTTP Error 503: Connection reset by peer",
-   "last_ok": "2026-12-24T23:16+00:00",
-   "days": 1,
+   "state": "ok",
+   "note": "",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 0
   },
   {
@@ -3499,7 +3644,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 1
   },
   {
@@ -3509,7 +3654,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 1
   },
   {
@@ -3519,7 +3664,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 0
   },
   {
@@ -3529,7 +3674,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 0
   },
   {
@@ -3539,7 +3684,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 0
   },
   {
@@ -3549,7 +3694,7 @@
    "kind": "calls",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 0
   },
   {
@@ -3559,7 +3704,7 @@
    "kind": "jobs",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 5
   },
   {
@@ -3569,7 +3714,7 @@
    "kind": "jobs",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 0
   },
   {
@@ -3579,7 +3724,7 @@
    "kind": "jobs",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 0
   },
   {
@@ -3589,7 +3734,7 @@
    "kind": "jobs",
    "state": "ok",
    "note": "",
-   "last_ok": "2026-12-25T23:14+00:00",
+   "last_ok": "2026-12-26T22:29+00:00",
    "n": 0
   }
  ]
