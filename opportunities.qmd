@@ -38,7 +38,7 @@ page-layout: full
     <details class="op-group" data-key><summary>What it pays for</summary><div id="f-pays"></div></details>
     <details class="op-group" id="g-quals" hidden><summary>Jobs: degree asked for</summary><div id="f-quals"></div></details>
     <details class="op-group"><summary>Where it is</summary><div id="f-place"></div></details>
-    <details class="op-group"><summary>Type</summary><div id="f-type"></div></details>
+    <details class="op-group" id="g-type"><summary>Type</summary><div id="f-type"></div></details>
     <details class="op-group"><summary>Time limit</summary><div id="f-limit"></div></details>
     <details class="op-group"><summary>Announced</summary><div id="f-announced"></div></details>
     <details class="op-group"><summary>Show</summary><div id="f-source"></div></details>
@@ -185,7 +185,9 @@ page-layout: full
     const prefs = topics(), liked = x => prefs.size && (x.areas || []).some(a => prefs.has(a));
     const match = all.filter(x => matches(x)), first = match.filter(liked).sort(order), rest = match.filter(x => !liked(x)).sort(order);
     const rows = first.concat(rest);
-    $('op-status').textContent = `${rows.length} of ${all.length} opportunities` + (first.length ? ` · ${first.length} on your topics first` : '') + (updated ? ` · latest calls updated ${fmt(updated)}` : '');
+    // each tab is its own list: count only what is in it, not "n of all"
+    const noun = (PAGE[TAB] || PAGE.all).noun, inPool = all.filter(x => !TAB || TABS[TAB](x.type)).length;
+    $('op-status').textContent = `${rows.length} ${rows.length === 1 ? noun[0] : noun[1]}` + (rows.length < inPool ? ' match your filters' : '') + (first.length ? ` · ${first.length} on your topics first` : '') + (updated ? ` · updated ${fmt(updated)}` : '');
     $('op-pref-sum').textContent = prefs.size ? '· ' + [...prefs].join(', ') : '· all topics';
     drawPrefs(prefs);
     OppShare.wire(rows); shown = rows;
@@ -201,7 +203,7 @@ page-layout: full
         ${x.note ? `<p class="op-note">${esc(x.note)}</p>` : ''}
         <div class="op-meta">${x.source === 'Latest call' ? (x.listed ? 'Listed ' : 'Announced ') + esc(fmt(x.date)) : 'Deadline: ' + esc(x.deadline)} ${OppFields.isJob(x) ? '' : ' · For: ' + esc(OppFields.forText(x))}${x.supports && x.supports.length ? ' · Pays for: ' + esc(x.supports.join('; ')) : ''}</div>
         <div style="display:flex;gap:.8rem;align-items:center">${OppShare.button(x, i)}${EpinavaReport.cardButton(x.title)}<span class="ep-save-slot" data-url="${esc(x.url)}" data-title="${esc(x.title)}" data-kind="${esc(x.type)}" data-source="${esc(x.org)}" data-due="${esc(x.deadline_date || x.abstract_date || x.event_start || '')}"></span></div>
-      </article>`).map((h, i) => (first.length && i === 0 ? `<div class="news-sep">Your topics · ${first.length}</div>` : '') + (first.length && rest.length && i === first.length ? `<div class="news-sep">All other calls and events · ${rest.length}</div>` : '') + h).join('') || '<p>No opportunities match these filters.</p>';
+      </article>`).map((h, i) => (first.length && i === 0 ? `<div class="news-sep">Your topics · ${first.length}</div>` : '') + (first.length && rest.length && i === first.length ? `<div class="news-sep">All other ${(PAGE[TAB] || PAGE.all).noun[1]} · ${rest.length}</div>` : '') + h).join('') || '<p>No opportunities match these filters.</p>';
   }
   // topics to show first: shared with the news page (same saved list)
   const PREF = 'epinava-news-domains';
@@ -217,13 +219,25 @@ page-layout: full
   }
   // the first date that matters, in words
   const dueText = x => { const t = document.createElement('div'); t.innerHTML = dueBadge(x); const b = t.querySelector('.op-due'); return b && !b.classList.contains('none') ? b.textContent : ''; };
-  CardFeed.wire({list: $('op-list'), title: 'a.t', items: () => shown, what: () => 'this list of calls and events', more: {text: 'See public health news', href: 'public_health_news.html'},
+  CardFeed.wire({list: $('op-list'), title: 'a.t', items: () => shown, what: () => 'this list of ' + (PAGE[TAB] || PAGE.all).noun[1], more: {text: 'See public health news', href: 'public_health_news.html'},
     view: x => { const m = OppShare.message(x); return {area: (x.areas || [])[0], tags: [x.type, x.place, ...(x.areas || []).filter(a => a !== 'All areas').slice(0, 2)], due: dueText(x), title: x.title, org: x.org, text: x.note,
       lines: [['Open to', OppFields.openText(x)], ['For', OppFields.isJob(x) ? '' : OppFields.forText(x)], ['Asks for', (x.quals || []).join('; ')], ['Pays for', (x.supports || []).join('; ')], ['Amount', x.amount], ['Deadline', x.source === 'Latest call' ? '' : x.deadline]],
       by: x.checked && x.source === 'Latest call' ? x.added_by || 'Epinava' : '', url: x.url, action: 'Open the official page', share: {title: m.title, text: m.text}}; }});
   // tabs at the top: calls and funding, workshops and courses, conferences
+  let TAB = null;
   const TABS = {calls: t => /funding|fellowship|csr|grant|job/i.test(t), workshops: t => /workshop|course|webinar|training/i.test(t), conferences: t => /conference/i.test(t)};
+  // each tab works as a page of its own: its own heading, words and count
+  const PAGE = {
+    all: {h: 'Funding, courses and events', p: 'Grants, fellowships, CSR funding, workshops, courses and conferences for public health, checked by our team and refreshed every morning.', noun: ['opportunity', 'opportunities']},
+    calls: {h: 'Funding and grants', p: 'Grants, fellowships and CSR funding for public health work and research, checked by our team every morning.', noun: ['funding call', 'funding calls']},
+    workshops: {h: 'Courses and workshops', p: 'Workshops, courses, webinars and training in public health and research methods, many of them free.', noun: ['course or workshop', 'courses and workshops']},
+    conferences: {h: 'Conferences and events', p: 'Public health conferences and events in India and abroad, with their dates and closing dates for abstracts.', noun: ['conference or event', 'conferences and events']}};
   function setTab(tab, push) {
+    TAB = TABS[tab] ? tab : null;
+    const pg = PAGE[TAB] || PAGE.all, hero = document.querySelector('.fd-hero');
+    if (hero) { hero.querySelector('h1').textContent = pg.h; hero.querySelector('p').textContent = pg.p; }
+    document.title = pg.h + ' – Epinava';
+    $('g-type').hidden = !!TAB;                                                // the tab already picks the type
     chosen.type.clear();
     if (TABS[tab]) [...new Set(all.map(x => x.type))].filter(TABS[tab]).forEach(t => chosen.type.add(t));
     document.querySelectorAll('.fd-tabs a[data-tab]').forEach(a => a.dataset.tab === 'news' || (a.getAttribute('aria-current') === 'page' ? a.removeAttribute('aria-current') : 0));
@@ -232,7 +246,8 @@ page-layout: full
     const ngo = document.getElementById('op-ngo'); if (ngo) ngo.hidden = tab === 'workshops' || tab === 'conferences';   // NGO and grant advice only with funding, not courses or events
     redraw();
   }
-  document.querySelectorAll('.fd-tabs a[data-tab]').forEach(a => a.dataset.tab !== 'news' && a.addEventListener('click', e => { if (!all.length) return; e.preventDefault(); setTab(a.dataset.tab, true); }));
+  // only Funding, Courses and Events switch inside this page; News, Listen and Calendar are links to their own pages
+  document.querySelectorAll('.fd-tabs a[data-tab]').forEach(a => TABS[a.dataset.tab] && a.addEventListener('click', e => { if (!all.length) return; e.preventDefault(); setTab(a.dataset.tab, true); scrollTo({top: 0}); }));
   // phones: the filters open as a sheet from the bottom
   const sheet = $('op-filters'), fbtn = $('op-filter-btn'); let shade = null;
   function openSheet(open) {
@@ -260,7 +275,7 @@ page-layout: full
   document.addEventListener('change', e => { const k = e.target.dataset && e.target.dataset.k; if (!k) return; e.target.checked ? chosen[k].add(e.target.value) : chosen[k].delete(e.target.value); remember(); redraw(); });
   $('op-search').addEventListener('input', redraw);
   $('op-sort').addEventListener('change', drawList);
-  $('op-reset').addEventListener('click', () => { FACETS.forEach(f => chosen[f[0]].clear()); $('op-search').value = ''; remember(); redraw(); });
+  $('op-reset').addEventListener('click', () => { FACETS.forEach(f => chosen[f[0]].clear()); $('op-search').value = ''; remember(); if (TAB) setTab(TAB); else redraw(); });
 
   fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).then(async d => {
     d.latest = (await EpinavaDecisions.applyOpportunities(d.latest || [])).filter(x => !OppFields.isRoundup(x.title));   // a list of calls is split by the team first
