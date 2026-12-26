@@ -1,0 +1,24 @@
+{
+  "id": "/jeaph-app",
+  "name": "JEAPH: Journal of Evidence and Action in Public Health",
+  "short_name": "JEAPH",
+  "description": "Submit and track manuscripts, review and edit for JEAPH, the open-access journal of Epinava.",
+  "lang": "en-IN",
+  "start_url": "/jeaph/?app=jeaph",
+  "scope": "/jeaph/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#0b2f2a",
+  "categories": ["education", "health", "books"],
+  "icons": [
+    { "src": "/images/app/jeaph-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/images/app/jeaph-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/images/app/jeaph-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Submit a manuscript", "short_name": "Submit", "url": "/jeaph/submit.html?app=jeaph", "icons": [{ "src": "/images/app/jeaph-192.png", "sizes": "192x192" }] },
+    { "name": "Manuscript portal", "short_name": "Portal", "url": "/jeaph/portal.html?app=jeaph", "icons": [{ "src": "/images/app/jeaph-192.png", "sizes": "192x192" }] },
+    { "name": "Manuscript status", "short_name": "Status", "url": "/jeaph/status.html?app=jeaph", "icons": [{ "src": "/images/app/jeaph-192.png", "sizes": "192x192" }] }
+  ]
+}

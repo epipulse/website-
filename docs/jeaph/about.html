@@ -369,6 +369,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a></main> <!-- /main -->
+<!-- journal app: jeaph.webmanifest, app-install.js -->
 <script>
 (function () {  // "Report a mistake" button (report.js at the main website root, one level above the journal)
   var m = document.querySelector('meta[name="quarto:offset"]');
@@ -379,7 +380,9 @@ ul.task-list li input[type="checkbox"] {
   var ac = document.createElement('script'); ac.src = (m ? m.content : './') + '../account.js?v=6'; ac.defer = true; document.body.appendChild(ac);
   // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
   if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {
-    if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = '/site.webmanifest'; document.head.appendChild(mf); }
+    if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = '/jeaph/jeaph.webmanifest'; document.head.appendChild(mf); }
+    // the journal installs as its own "JEAPH" app (jeaph.webmanifest); the card shows on the home, submit, portal and status pages
+    if (/\/jeaph\/(index\.html)?$|\/jeaph\/(submit|portal|status)\.html$/.test(location.pathname)) { window.EpinavaApp = {key: 'jeaph', name: 'JEAPH', sub: 'Submit, track and review manuscripts from your home screen.', icon: '/images/app/jeaph-192.png', at: '.jh-hero, #title-block-header'}; var ai = document.createElement('script'); ai.src = '/app-install.js?v=1'; document.body.appendChild(ai); }
     if (!document.querySelector('meta[name=theme-color]')) { var tc = document.createElement('meta'); tc.name = 'theme-color'; tc.content = '#0b2f2a'; document.head.appendChild(tc); }
     if ('serviceWorker' in navigator && !location.pathname.startsWith('/calc/')) navigator.serviceWorker.register('/site-sw.js', {scope: '/'}).catch(function () {});
   }
