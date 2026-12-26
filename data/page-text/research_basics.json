@@ -71,7 +71,17 @@
   {
    "k": "p",
    "lab": "Text",
-   "t": "This village has 96 houses and you can visit 24. Try each way of choosing them."
+   "t": "**Why a sample size?** You rarely study everyone, so you study some people and use them to estimate what is true for all."
+  },
+  {
+   "k": "l",
+   "lab": "List",
+   "t": "- **Too few people:** the estimate is imprecise (a wide confidence interval), and a real difference can be missed (low power).\n- **Too many:** time, money and participants' effort are spent for little extra precision. Ethics committees ask you to justify the number.\n- **So decide it before you collect data,** from the value you expect, the precision you need (or the difference you want to detect), and the confidence and power you choose."
+  },
+  {
+   "k": "-",
+   "lab": "Text",
+   "say": "This village has 96 houses and you can visit 24. Try each way of choosing them, then work "
   },
   {
    "k": "l",

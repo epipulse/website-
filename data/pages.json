@@ -498,8 +498,24 @@
     "Epinava",
     "Listen and watch",
     "Funding, Calls & Workshops",
+    "Health days explained",
     "Public Health News & Updates",
     "Learn and tools"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "public_health_days.qmd",
+   "u": "public_health_days.html",
+   "t": "Health days explained",
+   "d": "Every public health day of 2027, explained: what each day is for, facts from official sources, and what you can do.",
+   "hid": false,
+   "kind": "page",
+   "n": 1,
+   "by": [
+    "Health Calendar 2027"
    ],
    "foot": false,
    "keep": "",
@@ -547,7 +563,7 @@
    "d": "The basics of health research in ten one-minute stops to tap and try: question, design, sample, bias, ethics in India, risk, chance, tests, reporting and authorship, each with its standard reference.",
    "hid": false,
    "kind": "page",
-   "n": 50,
+   "n": 51,
    "by": [
     "Learn and tools"
    ],
@@ -817,6 +833,10 @@
     {
      "f": "public_health_calendar.qmd",
      "text": "Health calendar 2027"
+    },
+    {
+     "f": "public_health_days.qmd",
+     "text": "Health days explained"
     },
     {
      "f": "viruvi.qmd",
