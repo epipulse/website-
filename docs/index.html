@@ -302,7 +302,7 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
 .ep-strip div div { padding: 1.2rem 1.2rem 1.2rem 0; }
 .ep-strip b { display: block; font: 700 1.1rem "Source Serif 4", Georgia, serif; color: #0b2f2a; }
 .ep-strip span { font-size: .85rem; color: #5f6f69; }
-.ep-sec { padding: 3.5rem 0; } .ep-sec.alt { background: #f3f7f5; }
+.ep-sec { padding: 3.5rem 0; scroll-margin-top: 60px; } .ep-sec.alt { background: #f3f7f5; }
 .ep-sec h2 { margin-top: 0; font-size: 2rem; }
 .ep-sub { color: #5f6f69; max-width: 52rem; margin-bottom: 1.8rem; font-size: 1.05rem; }
 .ep-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
@@ -407,9 +407,8 @@ a.ep-area .more { font-weight: 700; color: #0e6b61; }
       <h1>Public health that moves from evidence to action.</h1>
       <p class="lead">Epinava is a not-for-profit public health organisation in India. We bring research, community programmes, education and open publishing together, so that what we learn reaches the people who need it.</p>
       <div class="ep-cta">
-        <a class="p" href="programs.html">Our programmes</a>
-        <a class="s" href="jeaph/index.html">JEAPH journal</a>
-        <a class="g" href="volunteer.html">Volunteer with us</a>
+        <a class="p" href="#what-we-do">What we do</a>
+        <a class="g" href="consortium.html">Join the consortium</a>
       </div>
     </div>
     <div class="ep-panel" data-fx-speed=".08">
@@ -427,7 +426,7 @@ a.ep-area .more { font-weight: 700; color: #0e6b61; }
   <div><b>Research</b><span>Epidemiology, data analysis, evidence reviews</span></div>
   <div><b>Programmes</b><span>NCDs, maternal and child health, environment</span></div>
   <div><b>Education</b><span>Training, case-taking guides, open resources</span></div>
-  <div><b>Publishing</b><span>JEAPH: open access, free to submit</span></div>
+  <div><b>Publishing</b><span>JEAPH, an open-access journal</span></div>
 </div></div>
 
 <section class="ep-scene fx-scene" data-step="0" aria-label="Tools you can use today">
@@ -461,7 +460,7 @@ a.ep-area .more { font-weight: 700; color: #0e6b61; }
   </div>
 </section>
 
-<section class="ep-sec">
+<section class="ep-sec" id="what-we-do">
   <div class="ep-wrap">
     <h2>What we do</h2>
     <p class="ep-sub">Practical tools, learning and research teams, in five areas.</p>
@@ -498,7 +497,7 @@ a.ep-area .more { font-weight: 700; color: #0e6b61; }
         <h3>Journal of Evidence and Action in Public Health</h3>
         <p>Open access, double-blind peer review, free to submit; fee waivers on request. Now accepting submissions.</p>
       </div>
-      <div class="ep-cta" style="margin:0"><a class="p" href="jeaph/call-for-papers.html">Call for manuscripts</a><a class="g" href="jeaph/index.html">Visit the journal</a></div>
+      <div class="ep-cta" style="margin:0"><a class="p" href="jeaph/call-for-papers.html">Call for manuscripts</a></div>
     </div>
   </div>
 </section>
@@ -524,8 +523,8 @@ a.ep-area .more { font-weight: 700; color: #0e6b61; }
     const t = new Date(), today = `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`;
     const next = cal.events.filter(e => (e.end || e.start) >= today).slice(0, 5);
     document.getElementById('ep-days').innerHTML = (next.length ? next : cal.events.slice(0, 5)).map(e =>
-      `<li><div class="d">${new Date(e.start + 'T00:00').toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric'})}</div><a href="public_health_calendar.html#${e.id}">${esc(e.title)}</a></li>`).join('');
-  } catch (e) { document.getElementById('ep-days').innerHTML = '<li><a href="public_health_calendar.html">Open the calendar</a></li>'; }
+      `<li><div class="d">${new Date(e.start + 'T00:00').toLocaleDateString('en-IN', {day: 'numeric', month: 'short', year: 'numeric'})}</div><a href="public_health_days.html#${e.id}">${esc(e.title)}</a></li>`).join('');
+  } catch (e) { document.getElementById('ep-days').innerHTML = '<li>Could not load the days just now.</li>'; }
   try {
     const news = await fetch('data/news.json', {cache: 'no-cache'}).then(r => r.json());
     const items = (await EpinavaDecisions.applyNews(news.items || news)).slice(0, 5);
