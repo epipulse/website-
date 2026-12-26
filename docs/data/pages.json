@@ -79,7 +79,7 @@
    "kind": "page",
    "n": 92,
    "by": [
-    "Resources"
+    "Learn and tools"
    ],
    "foot": false,
    "keep": "",
@@ -109,14 +109,7 @@
    "hid": false,
    "kind": "guide",
    "n": 96,
-   "by": [
-    "General Clinico-Social Proforma",
-    "Geriatric Case Proforma",
-    "Clinico-Social Case Taking",
-    "NCD (Hypertension & Diabetes) Proforma",
-    "Tuberculosis Case Proforma",
-    "Under-Five Child / Malnutrition Proforma"
-   ],
+   "by": [],
    "foot": false,
    "keep": "",
    "edit": true
@@ -129,14 +122,7 @@
    "hid": false,
    "kind": "guide",
    "n": 196,
-   "by": [
-    "ANC / PNC Clinico-Social Proforma",
-    "Geriatric Case Proforma",
-    "Clinico-Social Case Taking",
-    "NCD (Hypertension & Diabetes) Proforma",
-    "Tuberculosis Case Proforma",
-    "Under-Five Child / Malnutrition Proforma"
-   ],
+   "by": [],
    "foot": false,
    "keep": "",
    "edit": true
@@ -149,14 +135,7 @@
    "hid": false,
    "kind": "guide",
    "n": 44,
-   "by": [
-    "ANC / PNC Clinico-Social Proforma",
-    "General Clinico-Social Proforma",
-    "Clinico-Social Case Taking",
-    "NCD (Hypertension & Diabetes) Proforma",
-    "Tuberculosis Case Proforma",
-    "Under-Five Child / Malnutrition Proforma"
-   ],
+   "by": [],
    "foot": false,
    "keep": "",
    "edit": true
@@ -169,17 +148,7 @@
    "hid": false,
    "kind": "guide",
    "n": 30,
-   "by": [
-    "ANC / PNC Clinico-Social Proforma",
-    "General Clinico-Social Proforma",
-    "Geriatric Case Proforma",
-    "NCD (Hypertension & Diabetes) Proforma",
-    "Tuberculosis Case Proforma",
-    "Under-Five Child / Malnutrition Proforma",
-    "Epinava",
-    "Public Health News & Updates",
-    "Resources"
-   ],
+   "by": [],
    "foot": false,
    "keep": "",
    "edit": true
@@ -192,14 +161,7 @@
    "hid": false,
    "kind": "guide",
    "n": 60,
-   "by": [
-    "ANC / PNC Clinico-Social Proforma",
-    "General Clinico-Social Proforma",
-    "Geriatric Case Proforma",
-    "Clinico-Social Case Taking",
-    "Tuberculosis Case Proforma",
-    "Under-Five Child / Malnutrition Proforma"
-   ],
+   "by": [],
    "foot": false,
    "keep": "",
    "edit": true
@@ -212,14 +174,7 @@
    "hid": false,
    "kind": "guide",
    "n": 54,
-   "by": [
-    "ANC / PNC Clinico-Social Proforma",
-    "General Clinico-Social Proforma",
-    "Geriatric Case Proforma",
-    "Clinico-Social Case Taking",
-    "NCD (Hypertension & Diabetes) Proforma",
-    "Under-Five Child / Malnutrition Proforma"
-   ],
+   "by": [],
    "foot": false,
    "keep": "",
    "edit": true
@@ -232,14 +187,7 @@
    "hid": false,
    "kind": "guide",
    "n": 78,
-   "by": [
-    "ANC / PNC Clinico-Social Proforma",
-    "General Clinico-Social Proforma",
-    "Geriatric Case Proforma",
-    "Clinico-Social Case Taking",
-    "NCD (Hypertension & Diabetes) Proforma",
-    "Tuberculosis Case Proforma"
-   ],
+   "by": [],
    "foot": false,
    "keep": "",
    "edit": true
@@ -383,9 +331,10 @@
    "d": "The Epinava daily public health brief: a short audio discussion of the stories our team kept, and video briefs on YouTube.",
    "hid": false,
    "kind": "page",
-   "n": 10,
+   "n": 11,
    "by": [
     "Funding, Calls & Workshops",
+    "Health Calendar 2027",
     "Public Health News & Updates"
    ],
    "foot": false,
@@ -444,11 +393,12 @@
    "d": "Calls for proposals, research grants, fellowships, CSR and NGO grants, workshops, courses and conferences in public health, filtered by who can apply, place and area of interest, and refreshed every day.",
    "hid": false,
    "kind": "tool",
-   "n": 21,
+   "n": 22,
    "by": [
     "Epinava",
     "Listen and watch",
     "My profile",
+    "Health Calendar 2027",
     "Public Health News & Updates",
     "Research hub",
     "Volunteer with Epinava"
@@ -492,10 +442,13 @@
    "d": "Global and Indian public health days and campaigns for 2027, with one-click links to add any day, or the whole calendar, to Google Calendar, Outlook or Apple Calendar. Indian festivals and national holidays can be shown or hidden.",
    "hid": false,
    "kind": "tool",
-   "n": 11,
+   "n": 17,
    "by": [
     "Epinava",
-    "Funding, Calls & Workshops"
+    "Listen and watch",
+    "Funding, Calls & Workshops",
+    "Public Health News & Updates",
+    "Learn and tools"
    ],
    "foot": false,
    "keep": "",
@@ -508,12 +461,13 @@
    "d": "Public health headlines from WHO, CDC, ECDC, PIB/MoHFW and Indian news, gathered automatically every day.",
    "hid": false,
    "kind": "tool",
-   "n": 15,
+   "n": 14,
    "by": [
     "Epinava",
     "Listen and watch",
     "Funding, Calls & Workshops",
     "My profile",
+    "Health Calendar 2027",
     "Volunteer with Epinava"
    ],
    "foot": false,
@@ -529,7 +483,7 @@
    "kind": "page",
    "n": 31,
    "by": [
-    "Resources"
+    "Learn and tools"
    ],
    "foot": false,
    "keep": "",
@@ -544,7 +498,7 @@
    "kind": "page",
    "n": 50,
    "by": [
-    "Resources"
+    "Learn and tools"
    ],
    "foot": false,
    "keep": "",
@@ -595,7 +549,7 @@
    "n": 31,
    "by": [
     "Programs",
-    "Resources"
+    "Learn and tools"
    ],
    "foot": false,
    "keep": "",
@@ -604,11 +558,11 @@
   {
    "f": "resources.qmd",
    "u": "resources.html",
-   "t": "Resources",
-   "d": "Free tools from Epinava: one app with all the calculators, case taking, the Viruvi review app, the CareGrid field app, and a short guide to R and maps.",
+   "t": "Learn and tools",
+   "d": "Free learning and tools from Epinava: research basics, one app with all the calculators, the 2027 health calendar, case taking, the Viruvi review app, the CareGrid field app, and a short guide to R and maps.",
    "hid": false,
    "kind": "page",
-   "n": 12,
+   "n": 13,
    "by": [
     "Programs",
     "Research hub"
@@ -738,7 +692,7 @@
    "n": 13,
    "by": [
     "R and maps",
-    "Resources",
+    "Learn and tools",
     "Systematic review training"
    ],
    "foot": false,
@@ -781,54 +735,11 @@
    ]
   },
   {
-   "text": "What we do",
-   "items": [
-    {
-     "f": "services.qmd",
-     "text": "All services"
-    },
-    {
-     "line": 1
-    },
-    {
-     "f": "health_data_analysis_service.qmd",
-     "text": "Health data analysis and research"
-    },
-    {
-     "f": "ncd_support_service.qmd",
-     "text": "NCD prevention and management"
-    },
-    {
-     "f": "mcah_support_service.qmd",
-     "text": "Maternal, child and adolescent health"
-    },
-    {
-     "f": "environmental_health_service.qmd",
-     "text": "Environmental and occupational health"
-    },
-    {
-     "f": "education_capacity_service.qmd",
-     "text": "Education and capacity building"
-    },
-    {
-     "line": 1
-    },
-    {
-     "f": "book_appointment.qmd",
-     "text": "Book an appointment"
-    },
-    {
-     "f": "online_consultations.qmd",
-     "text": "Online consultations"
-    }
-   ]
-  },
-  {
-   "text": "Resources",
+   "text": "Learn and tools",
    "items": [
     {
      "f": "resources.qmd",
-     "text": "All resources"
+     "text": "All learning and tools"
     },
     {
      "line": 1
@@ -842,6 +753,10 @@
      "text": "Case taking"
     },
     {
+     "f": "r_guide.qmd",
+     "text": "R and maps"
+    },
+    {
      "line": 1
     },
     {
@@ -849,7 +764,8 @@
      "text": "Calculators"
     },
     {
-     "line": 1
+     "f": "public_health_calendar.qmd",
+     "text": "Health calendar 2027"
     },
     {
      "f": "viruvi.qmd",
@@ -858,13 +774,6 @@
     {
      "f": "caregrid.qmd",
      "text": "CareGrid app"
-    },
-    {
-     "line": 1
-    },
-    {
-     "f": "r_guide.qmd",
-     "text": "R and maps"
     }
    ]
   },
@@ -904,25 +813,8 @@
    ]
   },
   {
-   "text": "News and opportunities",
-   "items": [
-    {
-     "f": "public_health_news.qmd",
-     "text": "Public health news"
-    },
-    {
-     "f": "listen.qmd",
-     "text": "Listen and watch: daily brief"
-    },
-    {
-     "f": "opportunities.qmd",
-     "text": "Funding, calls and workshops"
-    },
-    {
-     "f": "public_health_calendar.qmd",
-     "text": "Health calendar 2027"
-    }
-   ]
+   "f": "public_health_news.qmd",
+   "text": "News and opportunities"
   },
   {
    "f": "jeaph/index.html",

@@ -100,6 +100,8 @@
   function place() {
     const nav = document.querySelector('#quarto-header .navbar-container, #quarto-header nav .container-fluid, #quarto-header nav');
     if (!nav) return false;
+    // a dark top bar (the journal) gets a dark menu panel
+    try { const c = (getComputedStyle(nav.closest('nav') || nav).backgroundColor.match(/\d+/g) || []).map(Number); if (c.length >= 3 && (c[3] === undefined || c[3] > 0) && c[0] * .3 + c[1] * .59 + c[2] * .11 < 110) document.documentElement.classList.add('ep-dark-nav'); } catch (e) { /* keep the light panel */ }
     box = el('div', {class: 'ep-acct'});
     const tools = nav.querySelector('.quarto-navbar-tools, #quarto-search');
     const toggler = nav.querySelector('.navbar-toggler');
@@ -142,6 +144,17 @@
 #quarto-header #navbarCollapse .dropdown-header,#quarto-header #navbarCollapse .dropdown-divider{margin-inline:.85rem}
 #quarto-header #navbarCollapse .navbar-nav.ms-auto .nav-item{border:0}
 #quarto-header #navbarCollapse .navbar-nav.ms-auto .nav-link{justify-content:center;margin:1rem 0 0!important;min-height:50px;border-radius:12px;font-size:1.02rem}
+#quarto-header .navbar-toggler{border:0;box-shadow:none}
+html.ep-dark-nav #quarto-header #navbarCollapse{background:#0b2f2a;border-top-color:rgba(255,255,255,.14)}
+html.ep-dark-nav #quarto-header #navbarCollapse .nav-item{border-bottom-color:rgba(255,255,255,.12)}
+html.ep-dark-nav #quarto-header #navbarCollapse .nav-link{color:#eef6f2!important}
+html.ep-dark-nav #quarto-header #navbarCollapse .dropdown-toggle::after{border-color:#9fc3b8}
+html.ep-dark-nav #quarto-header #navbarCollapse .dropdown-toggle.show,html.ep-dark-nav #quarto-header #navbarCollapse .nav-link:hover{color:#F2B632!important}
+html.ep-dark-nav #quarto-header #navbarCollapse .dropdown-toggle.show::after{border-color:#F2B632}
+html.ep-dark-nav #quarto-header #navbarCollapse .dropdown-menu{background:rgba(255,255,255,.07)}
+html.ep-dark-nav #quarto-header #navbarCollapse .dropdown-item{color:#e3efea}
+html.ep-dark-nav #quarto-header #navbarCollapse .dropdown-item:hover{background:rgba(255,255,255,.1);color:#fff}
+html.ep-dark-nav #quarto-header .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E")!important}
 #quarto-header .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b2f2a' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E")}
 }`;
 

@@ -15,46 +15,26 @@ website:
             text: "Programmes"
           - href: impact.qmd
             text: "Impact"
-      - text: "What we do"
-        menu:
-          - href: services.qmd
-            text: "All services"
-          - text: "---"
-          - href: health_data_analysis_service.qmd
-            text: "Health data analysis and research"
-          - href: ncd_support_service.qmd
-            text: "NCD prevention and management"
-          - href: mcah_support_service.qmd
-            text: "Maternal, child and adolescent health"
-          - href: environmental_health_service.qmd
-            text: "Environmental and occupational health"
-          - href: education_capacity_service.qmd
-            text: "Education and capacity building"
-          - text: "---"
-          - href: book_appointment.qmd
-            text: "Book an appointment"
-          - href: online_consultations.qmd
-            text: "Online consultations"
-      - text: "Resources"
+      - text: "Learn and tools"
         menu:
           - href: resources.qmd
-            text: "All resources"
+            text: "All learning and tools"
           - text: "---"
           - href: research_basics.qmd
             text: "Research basics"
           - href: community_medicine/index.qmd
             text: "Case taking"
+          - href: r_guide.qmd
+            text: "R and maps"
           - text: "---"
           - href: calc/index.html
             text: "Calculators"
-          - text: "---"
+          - href: public_health_calendar.qmd
+            text: "Health calendar 2027"
           - href: viruvi.qmd
             text: "Viruvi review app"
           - href: caregrid.qmd
             text: "CareGrid app"
-          - text: "---"
-          - href: r_guide.qmd
-            text: "R and maps"
       - text: "Research hub"
         menu:
           - href: research_hub.qmd
@@ -71,16 +51,8 @@ website:
             text: "Research consortium"
           - href: research_help.qmd
             text: "Research help desk"
-      - text: "News and opportunities"
-        menu:
-          - href: public_health_news.qmd
-            text: "Public health news"
-          - href: listen.qmd
-            text: "Listen and watch: daily brief"
-          - href: opportunities.qmd
-            text: "Funding, calls and workshops"
-          - href: public_health_calendar.qmd
-            text: "Health calendar 2027"
+      - href: public_health_news.qmd
+        text: "News and opportunities"
       - href: jeaph/index.html
         text: "Journal (JEAPH)"
       - text: "Get involved"

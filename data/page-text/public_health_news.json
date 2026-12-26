@@ -37,6 +37,11 @@
    "t": "Events"
   },
   {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Calendar"
+  },
+  {
    "k": "-",
    "lab": "Ready-made part",
    "say": "How this page works"
@@ -50,16 +55,6 @@
    "k": "-",
    "lab": "Ready-made part",
    "say": ":::"
-  },
-  {
-   "k": "x",
-   "lab": "Short text",
-   "t": "Today's audio brief"
-  },
-  {
-   "k": "x",
-   "lab": "Short text",
-   "t": "Listen ›"
   },
   {
    "k": "x",

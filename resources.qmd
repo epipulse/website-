@@ -1,6 +1,6 @@
 ---
-title: "Resources"
-description: "Free tools from Epinava: one app with all the calculators, case taking, the Viruvi review app, the CareGrid field app, and a short guide to R and maps."
+title: "Learn and tools"
+description: "Free learning and tools from Epinava: research basics, one app with all the calculators, the 2027 health calendar, case taking, the Viruvi review app, the CareGrid field app, and a short guide to R and maps."
 toc: false
 ---
 
@@ -8,7 +8,7 @@ toc: false
 <link rel="stylesheet" href="learn.css?v=3">
 ```
 
-# Resources
+# Learn and tools
 
 ```{=html}
 <div class="block" id="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13C17 4 14 4.400 12 6zM12 6v13"/></svg><h2>Learn</h2></div>
@@ -26,6 +26,8 @@ toc: false
 
 ::: {.rs-tools}
 [**Calculators** Growth, socioeconomic status, pregnancy dates, 24-hour diet, vaccines, risk scores and study tools in one app](calc/index.html)
+
+[**Health calendar 2027** Every health day and campaign, to add to your phone calendar](public_health_calendar.qmd)
 :::
 
 ```{=html}

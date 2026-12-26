@@ -1,18 +1,18 @@
 /* Epinava Public Health News as its own phone/computer app (news.webmanifest).
-   Pages: public_health_news.html, listen.html, opportunities.html (the five round tabs).
+   Pages: public_health_news.html, listen.html, opportunities.html, public_health_calendar.html (the six round tabs).
    - In a browser: an "Install the news app" card on the news page (Chrome's install prompt, or short steps).
    - Opened from the app icon: no website menu or footer; an app bar on top and the five tabs fixed at the
      bottom, like an Android app. The app always starts on the news page (start_url in news.webmanifest).
    The main website app (site.webmanifest) is unchanged on every other page. */
 (function () {
-  var NEWS = /\/(public_health_news|listen|opportunities)\.html$/;
+  var NEWS = /\/(public_health_news|listen|opportunities|public_health_calendar)\.html$/;
   if (!NEWS.test(location.pathname)) return;
   var q = new URLSearchParams(location.search);
   var store = function (k, v) { try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) { return null; } };
   var standalone = function () { return matchMedia('(display-mode: standalone)').matches || matchMedia('(display-mode: minimal-ui)').matches || navigator.standalone === true; };
   if (q.get('app') === 'news') store('epi-app', 'news');
   var inApp = standalone() && store('epi-app') === 'news';
-  var page = /listen/.test(location.pathname) ? 'Listen' : /opportunities/.test(location.pathname) ? 'Calls & events' : 'PH News';
+  var page = /listen/.test(location.pathname) ? 'Listen' : /opportunities/.test(location.pathname) ? 'Calls & events' : /calendar/.test(location.pathname) ? 'Calendar' : 'PH News';
 
   var css = document.createElement('style');
   css.textContent = [
@@ -86,7 +86,7 @@
         [function () { return $('#news-prefs'); }, 'Your topics first', 'Open Preferences and pick topics such as NCDs or maternal health. They come to the top, and the choice stays on this phone.'],
         [function () { return $('.news-card'); }, 'Read and swipe', 'Tap a card to read it full screen, then swipe for the next one. Each card links to the original source.'],
         [function () { return $('.fd-tabs a[data-tab=listen]'); }, 'Listen', 'A short audio brief of the day\'s stories, for the bus or the ward round.'],
-        [function () { return $('.fd-tabs a[data-tab=calls]'); }, 'Funding, courses and events', 'Grants, fellowships, workshops and conferences, with their closing dates.'],
+        [function () { return $('.fd-tabs a[data-tab=calls]'); }, 'Funding, courses and events', 'Grants, fellowships, workshops and conferences, with their closing dates. Calendar has every health day of 2027.'],
         [function () { return $('.na-bar [data-a=share]'); }, 'Share with colleagues', 'Send a story, or this app, on WhatsApp. Tap refresh for the latest news.']
       ];
       var i = 0, lit = null;
@@ -123,20 +123,23 @@
     var at = document.querySelector('.fd-tabs'); if (!at) return;
     var card = document.createElement('div');
     card.className = 'na-install';
-    card.innerHTML = '<img src="/images/app/news-192.png" alt=""><div><b>Get the news app</b><small>Today\'s headlines from your home screen. Free.</small></div>' +
-      '<button type="button" class="na-go">Install</button><button type="button" class="na-x" aria-label="Hide">×</button>';
+    // inside Instagram, WhatsApp, Facebook and similar, installing only works after opening the page in Chrome
+    var inApp = /Instagram|FBAN|FBAV|FB_IAB|FBIOS|WhatsApp|Snapchat|LinkedInApp|Line\/|; wv\)/i.test(navigator.userAgent), android = /Android/i.test(navigator.userAgent);
+    card.innerHTML = '<img src="/images/app/news-192.png" alt=""><div><b>' + (inApp ? 'Open in Chrome to install' : 'Get the news app') + '</b><small>' + (inApp ? 'This app\'s browser can\'t add apps to your phone.' : 'Today\'s headlines from your home screen. Free.') + '</small></div>' +
+      '<button type="button" class="na-go">' + (inApp ? (android ? 'Chrome' : 'How') : 'Install') + '</button><button type="button" class="na-x" aria-label="Hide">×</button>';
     at.parentNode.insertBefore(card, at.nextSibling);
     var how = null;
     card.querySelector('.na-x').onclick = function () { card.remove(); if (how) how.remove(); try { localStorage.setItem('na-hide', Date.now()); } catch (e) {} };
     card.querySelector('.na-go').onclick = function () {
+      if (inApp && android) { location.href = 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(location.href) + ';end'; return; }
       if (ask) { ask.prompt(); ask.userChoice.then(function (r) { if (r.outcome === 'accepted') card.remove(); ask = null; }); return; }
       if (how) { how.remove(); how = null; return; }
       how = document.createElement('div');
       how.className = 'na-how';
-      how.innerHTML = '<p><b>Android (Chrome):</b> tap the menu <b>⋮</b> at the top right, then <b>Add to home screen</b> → <b>Install</b>.</p>' +
+      how.innerHTML = (inApp ? '<p><b>First open this page in your phone\'s browser:</b> tap the menu (<b>⋮</b> or <b>•••</b>) of this app and choose <b>Open in Chrome</b> (on iPhone, <b>Open in Safari</b>). Then:</p>' : '') + '<p><b>Android (Chrome):</b> tap the menu <b>⋮</b> at the top right, then <b>Add to home screen</b> → <b>Install</b>.</p>' +
         '<p><b>iPhone (Safari):</b> tap <b>Share</b>, then <b>Add to Home Screen</b>.</p>' +
         '<p><b>Computer (Chrome or Edge):</b> click the install icon at the right end of the address bar, or menu <b>⋮</b> → <b>Cast, save and share</b> → <b>Install page as app</b>.</p>' +
-        '<p>The app opens on this news page every time, with Listen, Funding, Courses and Events at the bottom.</p>';
+        '<p>The app opens on this news page every time, with Listen, Funding, Courses, Events and the health calendar at the bottom.</p>';
       card.parentNode.insertBefore(how, card.nextSibling);
     };
     addEventListener('appinstalled', function () { card.remove(); if (how) how.remove(); });

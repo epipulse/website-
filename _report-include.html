@@ -6,14 +6,14 @@
   document.body.appendChild(s);
   // anonymous visit counter, off until its account is set (visits.js)
   // account button in the top bar (account.js)
-  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=6'; ac.defer = true; document.body.appendChild(ac);
+  var ac = document.createElement('script'); ac.src = (m ? m.content : './') + 'account.js?v=7'; ac.defer = true; document.body.appendChild(ac);
   if (!window.EpinavaVisits) { var v = document.createElement('script'); v.src = (m ? m.content : './') + 'visits.js'; v.defer = true; document.body.appendChild(v); }
   // install as an app (site.webmanifest, site-sw.js); only on the live site and local preview
   if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {
     // the news, listen and calls pages install as their own "PH News" app (news.webmanifest, news-app.js)
-    var newsApp = /\/(public_health_news|listen|opportunities)\.html$/.test(location.pathname);
+    var newsApp = /\/(public_health_news|listen|opportunities|public_health_calendar)\.html$/.test(location.pathname);
     if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = newsApp ? '/news.webmanifest' : '/site.webmanifest'; document.head.appendChild(mf); }
-    if (newsApp) { var na = document.createElement('script'); na.src = '/news-app.js?v=3'; document.body.appendChild(na); }
+    if (newsApp) { var na = document.createElement('script'); na.src = '/news-app.js?v=4'; document.body.appendChild(na); }
     if (!document.querySelector('meta[name=theme-color]')) { var tc = document.createElement('meta'); tc.name = 'theme-color'; tc.content = '#0b2f2a'; document.head.appendChild(tc); }
     if ('serviceWorker' in navigator && !location.pathname.startsWith('/calc/')) navigator.serviceWorker.register('/site-sw.js', {scope: '/'}).catch(function () {});
   }

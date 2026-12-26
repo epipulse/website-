@@ -98,10 +98,22 @@
   // ---- home screen ----
   const installed = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
   let ask = null;
-  function installState() { $('app-install').hidden = installed() || !ask; $('app-kept').hidden = !installed(); $('app-how').hidden = installed(); }
+  // opened inside Instagram, WhatsApp, Facebook and similar: their browser can't install, so send people to Chrome first
+  const inApp = /Instagram|FBAN|FBAV|FB_IAB|FBIOS|WhatsApp|Snapchat|LinkedInApp|Line\/|; wv\)/i.test(navigator.userAgent);
+  const android = /Android/i.test(navigator.userAgent);
+  const toChrome = () => { location.href = 'intent://' + location.host + location.pathname + location.search + '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(location.href) + ';end'; };
+  function installState() {
+    const b = $('app-install');
+    if (inApp && !installed()) { b.hidden = false; b.textContent = android ? 'Open in Chrome' : 'How to install'; }
+    else { b.hidden = installed() || !ask; b.textContent = 'Install'; }
+    $('app-kept').hidden = !installed(); $('app-how').hidden = installed();
+  }
   addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); ask = e; installState(); });
   addEventListener('appinstalled', () => { ask = null; installState(); });
-  $('app-install').addEventListener('click', () => { if (!ask) return; const a = ask; ask = null; a.prompt(); a.userChoice.then(installState, installState); });
+  $('app-install').addEventListener('click', () => {
+    if (inApp && !installed()) { if (android) toChrome(); else location.hash = '#more'; return; }
+    if (!ask) return; const a = ask; ask = null; a.prompt(); a.userChoice.then(installState, installState);
+  });
   installState();
 
   // ---- the tour: once, on the first visit to the home page, and again from Help ----
