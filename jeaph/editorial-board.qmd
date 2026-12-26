@@ -25,6 +25,12 @@ The founding editorial board is being formed. Every manuscript is handled by an 
 ```{=html}
 <div class="gj-demo"><b>Positions open.</b> The roles below are being filled. Each appointment is published here once accepted. <a href="join.html?role=editor">Apply for the editorial board →</a></div>
 
+<!--
+HOW TO ADD AN EDITOR: replace an "open" card with a filled one, like this (remove the word "open"):
+  <div class="eb-card"><div class="r">Associate editor · Noncommunicable diseases</div><h4>Dr Full Name</h4><p>Position, Department, Institution, City</p><p><a href="https://orcid.org/0000-0000-0000-0000">ORCID</a></p></div>
+HOW TO REMOVE: put the open card back (<div class="eb-card open"> … <h4>To be appointed</h4> …), or delete the line.
+To hide the whole page from the menu: delete the "Editorial board" lines under About in jeaph/_quarto.yml; put them back to show it.
+-->
 <h2>Editor-in-Chief</h2>
 <div class="eb-grid">
   <div class="eb-card open"><div class="r">Editor-in-Chief</div><h4>To be appointed</h4><p>Overall editorial responsibility, final decisions on appeals, journal policy.</p></div>
