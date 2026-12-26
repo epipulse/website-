@@ -71,13 +71,21 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <!-- The colour of the health day (day-colour.js). Loaded before the page is drawn, so it never flashes green first. -->
+
 <script>
+
 document.write('<script src="' + ((document.querySelector('meta[name="quarto:offset"]') || {}).content || './') + 'day-colour.js?v=261227"><\/script>');
+
 </script>
+
 <!-- PH News app (news-app.js): opened from its icon, hide the website menu before the page is drawn -->
+
 <script>
+
 try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.html$/.test(location.pathname) && (matchMedia('(display-mode: standalone)').matches || navigator.standalone) && (/[?&]app=news/.test(location.search) || sessionStorage.getItem('epi-app') === 'news')) { sessionStorage.setItem('epi-app', 'news'); document.documentElement.classList.add('epi-app'); document.write('<style>html.epi-app #quarto-header,html.epi-app footer.footer,html.epi-app .fd-hero,html.epi-app .fd-about{display:none!important}html.epi-app body{padding-top:0!important}</style>'); } } catch (e) {}
+
 </script>
+
 <meta http-equiv="refresh" content="0; url=r_guide.html">
 <meta name="robots" content="noindex">
 
@@ -91,7 +99,7 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-xl " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-xl " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -99,7 +107,8 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
     <img src="./images/epinava-logo.svg" alt="Epinava: Evidence, Equity, Action" class="navbar-logo dark-content">
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -188,12 +197,8 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
-    <a class="dropdown-item" href="./srma_consortium.html">
- <span class="dropdown-text">SRMA consortium</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./research_consortium.html">
- <span class="dropdown-text">Research consortium</span></a>
+    <a class="dropdown-item" href="./consortium.html">
+ <span class="dropdown-text">Consortium: all four</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./research_help.html">
@@ -238,7 +243,6 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
-            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>

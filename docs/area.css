@@ -29,3 +29,12 @@
 .oh-quiz details p { margin: 0; padding: 0 1rem .9rem 3.3rem; color: #33413c; }
 @media (max-width: 700px) { .oh-dl { grid-template-columns: 1fr; } .oh-dl dd { border-top: 0; padding-top: 0; } }
 .oh-cites { font-size: .88rem; color: #4b5a55; padding-left: 1.3rem; } .oh-cites li { margin: .3rem 0; }
+.cs-jump { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1.4rem; }
+.cs-jump a { border: 1px solid #cfe0da; border-radius: 999px; padding: .4rem .9rem; font-weight: 600; text-decoration: none; font-size: .92rem; }
+.cs { display: grid; grid-template-columns: 3rem 1fr; gap: 1rem; padding: 1.4rem 0; border-top: 1px solid #e3ebe8; scroll-margin-top: 80px; }
+.cs-n { width: 2.6rem; height: 2.6rem; border-radius: 50%; background: #0e6b61; color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 1.1rem; }
+.cs h2 { margin: .2rem 0 .5rem !important; }
+.cs p { color: #33413c; margin: 0 0 .6rem; } .cs ul { color: #33413c; padding-left: 1.1rem; margin: 0 0 .8rem; } .cs li { margin: .2rem 0; }
+.cs-go { display: flex; flex-wrap: wrap; gap: .9rem; align-items: center; }
+.cs-btn { background: #0e6b61; color: #fff !important; border-radius: .6rem; padding: .55rem 1rem; font-weight: 700; text-decoration: none; }
+@media (max-width: 600px) { .cs { grid-template-columns: 1fr; gap: .5rem; } }

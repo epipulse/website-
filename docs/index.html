@@ -192,12 +192,8 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
   </li>  
         <li><hr class="dropdown-divider"></li>
         <li>
-    <a class="dropdown-item" href="./srma_consortium.html">
- <span class="dropdown-text">SRMA consortium</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="./research_consortium.html">
- <span class="dropdown-text">Research consortium</span></a>
+    <a class="dropdown-item" href="./consortium.html">
+ <span class="dropdown-text">Consortium: all four</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./research_help.html">
@@ -342,7 +338,7 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
 .ep-phone::before { content: ""; position: absolute; top: 20px; left: 50%; width: 70px; height: 18px; margin-left: -35px; border-radius: 10px; background: #10201c; z-index: 3; }
 .ep-screen { position: absolute; inset: 12px; border-radius: 31px; overflow: hidden; background: #fff; padding: 46px 14px 14px; display: flex; flex-direction: column; gap: 9px; font-size: 12px; color: #1c2624;
   opacity: 0; transform: translate3d(0, 22px, 0) scale(.97); transition: opacity .45s ease, transform .55s cubic-bezier(.2, .8, .2, 1); }
-.fx-scene[data-step="0"] .s0, .fx-scene[data-step="1"] .s1, .fx-scene[data-step="2"] .s2, .fx-scene[data-step="3"] .s3 { opacity: 1; transform: none; }
+.fx-scene[data-step="0"] .s0, .fx-scene[data-step="1"] .s1, .fx-scene[data-step="2"] .s2, .fx-scene[data-step="3"] .s3, .fx-scene[data-step="4"] .s4 { opacity: 1; transform: none; }
 .ep-screen .top { margin: -46px -14px 2px; padding: 42px 14px 10px; background: #0e6b61; color: #fff; font-weight: 700; font-size: 13px; }
 .ep-screen .f { border: 1px solid #d5e1dc; border-radius: 10px; padding: 6px 9px; }
 .ep-screen .f small, .ep-screen .res small { display: block; color: #5f6f69; font-size: 10px; }
@@ -363,13 +359,14 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
 .ep-screen .card em { font-style: normal; font-weight: 700; font-size: 10px; color: #0e6b61; letter-spacing: .05em; }
 .ep-screen .card i { display: block; height: 7px; border-radius: 4px; background: #e6ecea; }
 .ep-screen .card i + i { width: 70%; }
-.ep-screen.s3 { background: linear-gradient(160deg, #0b2f2a, #0e4c45); color: #fff; justify-content: center; text-align: center; gap: 12px; }
-.ep-screen.s3 .jn { font: 700 34px/1 "Source Serif 4", Georgia, serif; letter-spacing: .04em; }
-.ep-screen.s3 p { margin: 0; color: #d7ebe4; font-size: 11.5px; }
-.ep-screen.s3 .btn { align-self: center; background: #F2B632; color: #0b2f2a; border-radius: 8px; padding: 7px 12px; font-weight: 700; }
+.ep-screen .card b { font-size: 12px; }
+.ep-screen.s4 { background: linear-gradient(160deg, #0b2f2a, #0e4c45); color: #fff; justify-content: center; text-align: center; gap: 12px; }
+.ep-screen.s4 .jn { font: 700 34px/1 "Source Serif 4", Georgia, serif; letter-spacing: .04em; }
+.ep-screen.s4 p { margin: 0; color: #d7ebe4; font-size: 11.5px; }
+.ep-screen.s4 .btn { align-self: center; background: #F2B632; color: #0b2f2a; border-radius: 8px; padding: 7px 12px; font-weight: 700; }
 .ep-dots { position: absolute; right: 0; top: 50%; transform: translateY(-50%); display: grid; gap: 10px; }
 .ep-dots button { width: 12px; height: 12px; padding: 0; border-radius: 50%; border: 2px solid #0e6b61; background: transparent; cursor: pointer; }
-.fx-scene[data-step="0"] .ep-dots [data-fx-go="0"], .fx-scene[data-step="1"] .ep-dots [data-fx-go="1"], .fx-scene[data-step="2"] .ep-dots [data-fx-go="2"], .fx-scene[data-step="3"] .ep-dots [data-fx-go="3"] { background: #0e6b61; }
+.fx-scene[data-step="0"] .ep-dots [data-fx-go="0"], .fx-scene[data-step="1"] .ep-dots [data-fx-go="1"], .fx-scene[data-step="2"] .ep-dots [data-fx-go="2"], .fx-scene[data-step="3"] .ep-dots [data-fx-go="3"], .fx-scene[data-step="4"] .ep-dots [data-fx-go="4"] { background: #0e6b61; }
 .fx-on .ep-card.fx-in:hover { transform: translateY(-3px); }
 @media (max-width: 800px) {
   .ep-scene-grid { grid-template-columns: 1fr; gap: 0; }
@@ -435,7 +432,8 @@ a.ep-area .more { font-weight: 700; color: #0e6b61; }
       <div class="fx-step is-on"><span class="n">01</span><h3>Calculators for the clinic and the field</h3><p>BMI, child growth, socioeconomic class, vaccines due and more. Type the numbers, see the answer and where it comes from. It works without internet once opened.</p><a href="calc/">Open the calculators →</a></div>
       <div class="fx-step"><span class="n">02</span><h3>Every health day, explained</h3><p>All 79 days of 2027: what each one is for, checked facts with their sources, and what you can do.</p><a href="public_health_days.html">See the health days →</a></div>
       <div class="fx-step"><span class="n">03</span><h3>The public health bulletin</h3><p>News from WHO, the Ministry of Health and the journals, gathered each morning, with funding calls and opportunities.</p><a href="public_health_news.html">Read the bulletin →</a></div>
-      <div class="fx-step"><span class="n">04</span><h3>An open-access journal</h3><p>The Journal of Evidence and Action in Public Health publishes double-blind peer-reviewed research that leads to action.</p><a href="jeaph/index.html">Visit the journal →</a></div>
+      <div class="fx-step"><span class="n">04</span><h3>A consortium to learn in</h3><p>Four ways to take part: systematic review teams, research teams, editors and reviewers, and volunteers who help learners. Review and research teams work with a mentor.</p><a href="consortium.html">See the consortium →</a></div>
+      <div class="fx-step"><span class="n">05</span><h3>An open-access journal</h3><p>The Journal of Evidence and Action in Public Health publishes double-blind peer-reviewed research that leads to action.</p><a href="jeaph/index.html">Visit the journal →</a></div>
     </div>
     <div class="fx-stage" aria-hidden="true">
       <div class="ep-phone">
@@ -448,9 +446,11 @@ a.ep-area .more { font-weight: 700; color: #0e6b61; }
           <div class="fact">Fact 1<span>Tap to reveal</span></div><div class="fact">Fact 2<span>Tap to reveal</span></div></div>
         <div class="ep-screen s2"><div class="top">Public health bulletin</div>
           <div class="card"><em>WHO</em><i></i><i></i></div><div class="card"><em>MINISTRY OF HEALTH</em><i></i><i></i></div><div class="card"><em>JOURNALS</em><i></i><i></i></div><div class="card"><em>FUNDING CALLS</em><i></i><i></i></div></div>
-        <div class="ep-screen s3"><div class="jn">JEAPH</div><p>Journal of Evidence and Action<br>in Public Health</p><p>Double-blind peer review · Open access</p><div class="btn">Call for manuscripts</div></div>
+        <div class="ep-screen s3 cs-scr"><div class="top">Consortium</div>
+          <div class="card"><em>1 · SRMA</em><b>Review teams with a mentor</b></div><div class="card"><em>2 · RESEARCH</em><b>Surveys, cohorts, trials</b></div><div class="card"><em>3 · EDITORS AND REVIEWERS</em><b>Calls from journals</b></div><div class="card"><em>4 · VOLUNTEERS AND LEARNERS</em><b>Ask, answer, teach</b></div></div>
+        <div class="ep-screen s4"><div class="jn">JEAPH</div><p>Journal of Evidence and Action<br>in Public Health</p><p>Double-blind peer review · Open access</p><div class="btn">Call for manuscripts</div></div>
       </div>
-      <div class="ep-dots"><button type="button" data-fx-go="0" tabindex="-1"></button><button type="button" data-fx-go="1" tabindex="-1"></button><button type="button" data-fx-go="2" tabindex="-1"></button><button type="button" data-fx-go="3" tabindex="-1"></button></div>
+      <div class="ep-dots"><button type="button" data-fx-go="0" tabindex="-1"></button><button type="button" data-fx-go="1" tabindex="-1"></button><button type="button" data-fx-go="2" tabindex="-1"></button><button type="button" data-fx-go="3" tabindex="-1"></button><button type="button" data-fx-go="4" tabindex="-1"></button></div>
     </div>
   </div>
 </section>
@@ -466,20 +466,6 @@ a.ep-area .more { font-weight: 700; color: #0e6b61; }
       <a class="ep-card ep-area" href="environmental_health_service.html"><div class="ic" style="background:#e4eef7">🌿</div><h3>Environmental and occupational health</h3><p>Home environment and CareGrid; workplace checklist, noise, lifting and the OSH Code.</p><span class="more">6 tools →</span></a>
       <a class="ep-card ep-area" href="education_capacity_service.html"><div class="ic" style="background:#ece8f7">🎓</div><h3>Learning and mentoring</h3><p>Self-paced courses in research, reviews, peer review and case taking.</p><span class="more">6 courses →</span></a>
     </div>
-  </div>
-</section>
-
-<section class="ep-sec ep-cons">
-  <div class="ep-wrap">
-    <div class="ep-kicker">Research consortium</div>
-    <h2>Do research in a team, with a mentor.</h2>
-    <p class="ep-sub">For students and early career researchers: join a team or start one, learn on a real study, and publish it together.</p>
-    <div class="ep-grid three" data-fx-group="">
-      <a class="ep-card ep-area" href="srma_consortium.html"><h3>SRMA consortium</h3><p>Small teams doing a systematic review and meta-analysis, from protocol and PROSPERO registration to the paper.</p><span class="more">See open reviews →</span></a>
-      <a class="ep-card ep-area" href="research_consortium.html"><h3>Research consortium</h3><p>Surveys, cohort studies, trials and qualitative research, each team with a mentor.</p><span class="more">Find a team →</span></a>
-      <a class="ep-card ep-area" href="research_help.html"><h3>Research help desk</h3><p>Stuck on a protocol, a sample size or an analysis? Ask, and a volunteer researcher answers.</p><span class="more">Ask a question →</span></a>
-    </div>
-    <p class="ep-cons-more">Experienced in research? <a href="research_consortium.html">Mentor a team</a> or <a href="editors_reviewers.html">join as an editor or reviewer</a>.</p>
   </div>
 </section>
 

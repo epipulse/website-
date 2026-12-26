@@ -47,10 +47,8 @@ website:
           - href: srma_tutorial.qmd
             text: "Systematic review training"
           - text: "---"
-          - href: srma_consortium.qmd
-            text: "SRMA consortium"
-          - href: research_consortium.qmd
-            text: "Research consortium"
+          - href: consortium.qmd
+            text: "Consortium: all four"
           - href: research_help.qmd
             text: "Research help desk"
       - href: public_health_news.qmd
