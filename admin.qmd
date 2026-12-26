@@ -449,7 +449,7 @@ body.rv-full{overflow:hidden}body.rv-full #quarto-header{visibility:hidden}
 .hrow .main{flex:1}.hrow small{color:#5f6f69}
 .flag{font-size:.72rem;font-weight:700;border-radius:6px;padding:.05rem .45rem;margin-right:.35rem}
 .flag.unsure{background:#dbeafe;color:#1e40af}
-.flag.approved{background:#dcfce7;color:#166534}.flag.hidden{background:#fde2e2;color:#9f1239}.flag.pinned{background:#fef3c7;color:#92400e}
+.tm .wl{margin:.6rem 0}.tm .wl .adm-btn{display:inline-block;text-decoration:none}.flag.approved{background:#dcfce7;color:#166534}.flag.hidden{background:#fde2e2;color:#9f1239}.flag.pinned{background:#fef3c7;color:#92400e}
 .hrow button{border:1px solid #b7c4bf;background:#fff;border-radius:999px;padding:.2rem .7rem;font-size:.8rem}
 .hrow button.rm{border-color:#e0a3a3;color:#b42318}
 #runs table{width:100%;border-collapse:collapse;font-size:.9rem}
@@ -1028,8 +1028,19 @@ function drawTeam() {
       <div class="grp"><b>What it pays for</b><div class="decks">${labelBoxes(SUP, p.supports, 'data-supbox')}</div></div>
       ${(p.wants || []).length || p.resigned ? `<div class="wants">${p.resigned ? '<b>Resigned</b>' + (p.resigned.toDate ? ' on ' + esc(p.resigned.toDate().toLocaleDateString('en-IN')) : '') : `<b>Asked for:</b> ${esc(p.wants.map(teamName).join(', '))}${p.wantNote ? '<br>“' + esc(p.wantNote) + '”' : ''}`}</div>` : ''}
       <div class="grp"><b>Roles accepted</b><div class="decks">${TEAMS.map(([k, n, , live]) => `<label><input type="checkbox" data-teambox="${k}" ${(p.teams || []).includes(k) ? 'checked' : ''}> ${esc(n)}${live ? '' : ' (soon)'}</label>`).join('')}</div></div>
+      ${p.role === 'volunteer' && p.email ? `<p class="wl"><a class="adm-btn light" href="${welcomeMail(p)}">✉ Email the welcome and app link</a> <small class="adm-small">Opens your email app with the message ready; you press Send.</small></p>` : ''}
       ${p.role === 'volunteer' ? taskBox(p) : ''}
     </div></details>`).join('') || '<p class="adm-small">Nobody has signed in to help yet. Send the message in step 2.</p>';
+}
+// welcome email for an accepted volunteer: the admin's own email app opens with it ready (nothing is sent automatically)
+function welcomeMail(p) {
+  const first = String(p.name || '').split(' ')[0] || 'there', roles = (p.teams || []).map(teamName).join(', ');
+  const body = `Dear ${first},\n\nWelcome to the Epinava team! You have been accepted${roles ? ' for: ' + roles : ''}.\n\n`
+    + `1. Install the Epinava Team app on your phone (one tap in Chrome):\nhttps://epinava.org/admin.html?install\n`
+    + `   Android: open the link in Chrome and tap Install (or menu ⋮ → Add to home screen → Install).\n   iPhone: open it in Safari, tap Share → Add to Home Screen.\n\n`
+    + `2. Open the app and sign in with this Google account (${p.email}). Your cards and tasks appear there, each with a due time.\n\n`
+    + `3. Active days and streaks earn badges and certificates.\n\nThank you for helping,\nThe Epinava team\nepinava.org`;
+  return 'mailto:' + encodeURIComponent(p.email) + '?subject=' + encodeURIComponent('Welcome to the Epinava team: your app link') + '&body=' + encodeURIComponent(body);
 }
 function taskBox(p) {
   const t = taskStats(p.uid), decks = DECKS.filter(d => CARDS.includes(d[0]) && (p.decks || []).includes(d[0]));
