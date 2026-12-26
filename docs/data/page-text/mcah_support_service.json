@@ -2,173 +2,164 @@
  "f": "mcah_support_service.qmd",
  "blocks": [
   {
-   "k": "h",
+   "k": "x",
+   "lab": "Short text",
+   "t": "What we do"
+  },
+  {
+   "k": "x",
    "lab": "Heading",
-   "lv": 1,
-   "t": "Maternal, Child & Adolescent Health Support"
+   "t": "Mothers and children"
   },
   {
-   "k": "p",
+   "k": "x",
    "lab": "Text",
-   "t": "Epinava provides comprehensive support for improving maternal, child, and adolescent health outcomes through research-backed implementation."
+   "t": "Tools for antenatal care, vaccines, child growth and nutrition, and case-taking guides for students."
   },
   {
-   "k": "h",
+   "k": "x",
    "lab": "Heading",
-   "lv": 2,
-   "t": "Service Areas"
+   "t": "Use it now"
   },
   {
-   "k": "h",
+   "k": "x",
+   "lab": "Short text",
+   "t": "Pregnancy dates"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Weeks, due date and the antenatal visits."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Vaccines due"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "The national schedule from the date of birth."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Child growth"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "WHO and IAP charts, for one child or a whole class from a CSV file."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Arm circumference"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "MUAC for children of 6 months to 5 years."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "24-hour diet"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Calories and protein against need."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Antenatal and postnatal case taking"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "The proforma, the reasons and viva questions."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Under-five and malnutrition case taking"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Growth, feeding and illness history."
+  },
+  {
+   "k": "x",
    "lab": "Heading",
-   "lv": 3,
-   "t": "Maternal Health Programs"
+   "t": "Work with us"
   },
   {
-   "k": "p",
-   "lab": "Text",
-   "t": "**Antenatal Care Enhancement**"
+   "k": "x",
+   "lab": "Short text",
+   "t": "Research consortium"
   },
   {
-   "k": "l",
-   "lab": "List",
-   "t": "- Care protocol development\n- Health worker training\n- Pregnant woman risk screening\n- Nutrition and counseling support\n- Complication identification and referral"
+   "k": "x",
+   "lab": "Short text",
+   "t": "Join or start a mentored team for a survey, cohort, trial or qualitative study."
   },
   {
-   "k": "p",
-   "lab": "Text",
-   "t": "**Maternal Mortality & Morbidity Reduction**"
+   "k": "x",
+   "lab": "Short text",
+   "t": "Research help desk"
   },
   {
-   "k": "l",
-   "lab": "List",
-   "t": "- Cause of death audits\n- Quality improvement initiatives\n- Emergency obstetric care strengthening\n- Institutional delivery promotion\n- Postpartum care protocols"
+   "k": "x",
+   "lab": "Short text",
+   "t": "Ask volunteer researchers about your protocol, sample size or analysis."
   },
   {
-   "k": "p",
-   "lab": "Text",
-   "t": "**Maternal Mental Health**"
+   "k": "x",
+   "lab": "Short text",
+   "t": "Volunteer"
   },
   {
-   "k": "l",
-   "lab": "List",
-   "t": "- Perinatal depression screening\n- Mental health support integration\n- Psychosocial counseling frameworks"
+   "k": "x",
+   "lab": "Short text",
+   "t": "Give a few hours to field work, analysis or teaching."
   },
   {
-   "k": "h",
+   "k": "x",
    "lab": "Heading",
-   "lv": 3,
-   "t": "Child Health Programs"
+   "t": "Health days"
   },
   {
-   "k": "p",
+   "k": "x",
+   "lab": "Link or button",
+   "t": "World Immunization Week"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "World Breastfeeding Week"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "National Nutrition Week"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "ORS Day"
+  },
+  {
+   "k": "x",
+   "lab": "Link or button",
+   "t": "National Deworming Day"
+  },
+  {
+   "k": "x",
    "lab": "Text",
-   "t": "**Newborn Care**"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Facility-based newborn care strengthening\n- Home-based newborn care protocols\n- Infection prevention measures\n- Breastfeeding support\n- Early detection of complications"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**Childhood Illness Management**"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Integrated Management of Neonatal and Childhood Illness (IMNCI) training\n- Common illness protocols\n- Malnutrition screening and management\n- Immunization strengthening"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**Child Health Surveillance**"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Growth and development monitoring\n- Nutrition assessment tools\n- Health facility capacity assessment\n- Mortality data review and action"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Adolescent Health"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**Comprehensive Adolescent Health**"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Reproductive health education\n- Menstrual health and hygiene\n- Mental health and substance use prevention\n- School health program support\n- Life skills training"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**Youth Engagement**"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Peer education models\n- Youth leadership development\n- Community participation frameworks"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Implementation Support"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- **Program Design**: Evidence-based frameworks\n- **Health Worker Training**: Competency-based training\n- **Facility Strengthening**: Supply chains, equipment, infrastructure\n- **Community Engagement**: Local ownership and participation\n- **Monitoring & Evaluation**: Real-time data for improvements\n- **Research**: Field studies and implementation science"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Focus on Equity"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Urban slum health initiatives\n- Tribal and rural populations\n- Marginalized communities\n- Gender equity in health access"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Who We Work With"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Government health departments\n- Primary health centers\n- Private health providers\n- Community-based organizations\n- Schools and educational institutions\n- Adolescent groups"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Getting Support"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "For maternal, child, and adolescent health program support:"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**Email**: [[contact.email]]\n**Contact**: [Let's Collaborate](contact.qmd)"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "*Our approach is evidence-based, community-centered, and focused on strengthening health systems for lasting impact.*"
+   "t": "For an anganwadi or school survey, turn on Survey mode in the calculators’ Help, or load a whole class into Child growth as a CSV file."
   }
  ]
 }

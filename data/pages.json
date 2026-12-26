@@ -79,6 +79,7 @@
    "kind": "page",
    "n": 92,
    "by": [
+    "Environment and health",
     "Learn and tools"
    ],
    "foot": false,
@@ -115,7 +116,8 @@
     "Clinico-Social Case Taking",
     "NCD (Hypertension & Diabetes) Proforma",
     "Tuberculosis Case Proforma",
-    "Under-Five Child / Malnutrition Proforma"
+    "Under-Five Child / Malnutrition Proforma",
+    "Mothers and children"
    ],
    "foot": false,
    "keep": "",
@@ -155,7 +157,8 @@
     "Clinico-Social Case Taking",
     "NCD (Hypertension & Diabetes) Proforma",
     "Tuberculosis Case Proforma",
-    "Under-Five Child / Malnutrition Proforma"
+    "Under-Five Child / Malnutrition Proforma",
+    "Non-communicable diseases"
    ],
    "foot": false,
    "keep": "",
@@ -176,7 +179,7 @@
     "NCD (Hypertension & Diabetes) Proforma",
     "Tuberculosis Case Proforma",
     "Under-Five Child / Malnutrition Proforma",
-    "Epinava",
+    "Learning and mentoring",
     "Learn and tools"
    ],
    "foot": false,
@@ -197,7 +200,8 @@
     "Geriatric Case Proforma",
     "Clinico-Social Case Taking",
     "Tuberculosis Case Proforma",
-    "Under-Five Child / Malnutrition Proforma"
+    "Under-Five Child / Malnutrition Proforma",
+    "Non-communicable diseases"
    ],
    "foot": false,
    "keep": "",
@@ -237,7 +241,8 @@
     "Geriatric Case Proforma",
     "Clinico-Social Case Taking",
     "NCD (Hypertension & Diabetes) Proforma",
-    "Tuberculosis Case Proforma"
+    "Tuberculosis Case Proforma",
+    "Mothers and children"
    ],
    "foot": false,
    "keep": "",
@@ -253,12 +258,8 @@
    "n": 18,
    "by": [
     "CareGrid",
-    "Education & Capacity Building",
-    "Environmental & Occupational Health Support",
-    "Health Data Analysis & Research Support",
+    "Environment and health",
     "Epinava",
-    "Maternal, Child & Adolescent Health Support",
-    "NCD Prevention & Management Support",
     "Online Consultations",
     "Programs",
     "Health Calendar 2027",
@@ -278,6 +279,7 @@
    "kind": "page",
    "n": 21,
    "by": [
+    "Epinava",
     "Research hub",
     "Reviewer training"
    ],
@@ -288,11 +290,11 @@
   {
    "f": "education_capacity_service.qmd",
    "u": "education_capacity_service.html",
-   "t": "Education & Capacity Building",
-   "d": "Workforce development through training, mentorship, and practical implementation support for public health professionals.",
+   "t": "Learning and mentoring",
+   "d": "Self-paced learning in research, review, peer review and case taking, and mentoring through the consortium.",
    "hid": false,
    "kind": "page",
-   "n": 36,
+   "n": 23,
    "by": [
     "Epinava"
    ],
@@ -303,11 +305,11 @@
   {
    "f": "environmental_health_service.qmd",
    "u": "environmental_health_service.html",
-   "t": "Environmental & Occupational Health Support",
-   "d": "Evidence-based support for environmental and occupational health programs, protecting communities and workers from health hazards.",
+   "t": "Environment and health",
+   "d": "Household environment assessment, grid-based community surveillance with CareGrid, and the environmental health days.",
    "hid": false,
    "kind": "page",
-   "n": 34,
+   "n": 22,
    "by": [
     "Epinava"
    ],
@@ -334,11 +336,11 @@
   {
    "f": "health_data_analysis_service.qmd",
    "u": "health_data_analysis_service.html",
-   "t": "Health Data Analysis & Research Support",
-   "d": "Leverage high-quality health data analysis and research methodologies for evidence-based decision-making in public health programs.",
+   "t": "Research and data",
+   "d": "Help to plan, analyse and publish public health research, mainly for students and early career researchers in India.",
    "hid": false,
    "kind": "page",
-   "n": 26,
+   "n": 27,
    "by": [
     "Epinava",
     "Research hub"
@@ -367,7 +369,7 @@
    "d": "Epinava is a not-for-profit public health organisation in India that turns evidence into action: research, programmes, education and the JEAPH journal.",
    "hid": false,
    "kind": "page",
-   "n": 92,
+   "n": 98,
    "by": [
     "Services"
    ],
@@ -395,8 +397,8 @@
   {
    "f": "mcah_support_service.qmd",
    "u": "mcah_support_service.html",
-   "t": "Maternal, Child & Adolescent Health Support",
-   "d": "Support for maternal, child, and adolescent health programs through evidence-based interventions and health systems strengthening.",
+   "t": "Mothers and children",
+   "d": "Tools for pregnancy dates, vaccines, child growth and nutrition, with case-taking guides and research teams.",
    "hid": false,
    "kind": "page",
    "n": 32,
@@ -410,11 +412,11 @@
   {
    "f": "ncd_support_service.qmd",
    "u": "ncd_support_service.html",
-   "t": "NCD Prevention & Management Support",
-   "d": "Evidence-based non-communicable disease prevention and chronic disease management support for health systems and communities.",
+   "t": "Non-communicable diseases",
+   "d": "Screening tools, case-taking guides and research teams for hypertension, diabetes, tobacco, alcohol, mental health and ageing.",
    "hid": false,
    "kind": "page",
-   "n": 26,
+   "n": 35,
    "by": [
     "Epinava"
    ],
@@ -446,6 +448,7 @@
    "kind": "tool",
    "n": 22,
    "by": [
+    "Learning and mentoring",
     "Epinava",
     "Listen and watch",
     "My profile",
@@ -515,7 +518,11 @@
    "kind": "page",
    "n": 1,
    "by": [
+    "Learning and mentoring",
+    "Environment and health",
     "Epinava",
+    "Mothers and children",
+    "Non-communicable diseases",
     "Health Calendar 2027"
    ],
    "foot": false,
@@ -551,6 +558,7 @@
    "kind": "page",
    "n": 31,
    "by": [
+    "Research and data",
     "Learn and tools"
    ],
    "foot": false,
@@ -566,6 +574,8 @@
    "kind": "page",
    "n": 51,
    "by": [
+    "Learning and mentoring",
+    "Research and data",
     "Learn and tools"
    ],
    "foot": false,
@@ -582,6 +592,12 @@
    "n": 71,
    "by": [
     "Editors and reviewers",
+    "Learning and mentoring",
+    "Environment and health",
+    "Research and data",
+    "Epinava",
+    "Mothers and children",
+    "Non-communicable diseases",
     "My profile",
     "Research basics",
     "Research help desk",
@@ -601,6 +617,10 @@
    "kind": "page",
    "n": 0,
    "by": [
+    "Research and data",
+    "Epinava",
+    "Mothers and children",
+    "Non-communicable diseases",
     "Volunteer with Epinava"
    ],
    "foot": false,
@@ -648,6 +668,7 @@
    "kind": "page",
    "n": 38,
    "by": [
+    "Research and data",
     "Research hub",
     "Systematic review training"
    ],
@@ -664,7 +685,8 @@
    "kind": "page",
    "n": 135,
    "by": [
-    "Editors and reviewers"
+    "Editors and reviewers",
+    "Learning and mentoring"
    ],
    "foot": false,
    "keep": "",
@@ -708,6 +730,9 @@
    "kind": "page",
    "n": 78,
    "by": [
+    "Learning and mentoring",
+    "Research and data",
+    "Epinava",
     "Research hub",
     "Systematic review training"
    ],
@@ -724,6 +749,8 @@
    "kind": "page",
    "n": 57,
    "by": [
+    "Learning and mentoring",
+    "Research and data",
     "R and maps",
     "Research basics",
     "Research hub",
@@ -759,6 +786,7 @@
    "kind": "page",
    "n": 13,
    "by": [
+    "Research and data",
     "R and maps",
     "Learn and tools",
     "Systematic review training"
@@ -776,7 +804,11 @@
    "kind": "page",
    "n": 106,
    "by": [
+    "Learning and mentoring",
+    "Environment and health",
     "Epinava",
+    "Mothers and children",
+    "Non-communicable diseases",
     "Support Us"
    ],
    "foot": false,

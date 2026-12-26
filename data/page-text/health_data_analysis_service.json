@@ -2,146 +2,139 @@
  "f": "health_data_analysis_service.qmd",
  "blocks": [
   {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 1,
-   "t": "Health Data Analysis & Research Support"
+   "k": "x",
+   "lab": "Short text",
+   "t": "What we do"
   },
   {
-   "k": "p",
+   "k": "x",
+   "lab": "Heading",
+   "t": "Research and data"
+  },
+  {
+   "k": "x",
    "lab": "Text",
-   "t": "Epinava provides comprehensive health data analysis and research support services to strengthen public health evidence generation and implementation."
+   "t": "Help to plan, run, analyse and publish a study, for students and early career researchers above all."
   },
   {
-   "k": "h",
+   "k": "x",
    "lab": "Heading",
-   "lv": 2,
-   "t": "Our Approach"
+   "t": "Use it now"
   },
   {
-   "k": "p",
-   "lab": "Text",
-   "t": "We combine rigorous scientific methods with practical implementation tools to help organizations and communities access actionable health intelligence."
+   "k": "x",
+   "lab": "Short text",
+   "t": "Research basics"
   },
   {
-   "k": "h",
+   "k": "x",
+   "lab": "Short text",
+   "t": "From a question to a protocol: design, bias, sample and analysis, in plain steps."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Sample size calculator"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "For a survey or for comparing two groups, with the reasoning shown."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Which review do I need?"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Narrative, scoping, systematic or rapid: choose before you start."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Systematic review training"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Twelve short steps, based on the Cochrane Handbook and PRISMA 2020."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Viruvi review app"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Protocol, screening, extraction, meta-analysis and the PRISMA report."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "R and maps"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Which free tools to use, and how to use AI for code without sharing patient data."
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Test accuracy and risk"
+  },
+  {
+   "k": "x",
+   "lab": "Short text",
+   "t": "Sensitivity, predictive values, odds and risk ratios from a 2 × 2 table."
+  },
+  {
+   "k": "x",
    "lab": "Heading",
-   "lv": 2,
-   "t": "Services Offered"
+   "t": "Work with us"
   },
   {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Epidemiological Data Analysis"
+   "k": "x",
+   "lab": "Short text",
+   "t": "Research help desk"
   },
   {
-   "k": "l",
-   "lab": "List",
-   "t": "- Disease surveillance and trend analysis\n- Risk factor identification and quantification\n- Outbreak investigation and response support\n- Population health needs assessment\n- Communicable and non-communicable disease analysis"
+   "k": "x",
+   "lab": "Short text",
+   "t": "Ask volunteer researchers about your protocol, sample size or analysis."
   },
   {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Research Methodology Support"
+   "k": "x",
+   "lab": "Short text",
+   "t": "Research consortium"
   },
   {
-   "k": "l",
-   "lab": "List",
-   "t": "- Study design and protocol development\n- Sample size calculation and statistical planning\n- Data collection tool design\n- Ethical research frameworks\n- Implementation research guidance"
+   "k": "x",
+   "lab": "Short text",
+   "t": "Join or start a mentored team for a survey, cohort, trial or qualitative study."
   },
   {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Data Visualization & Dashboards"
+   "k": "x",
+   "lab": "Short text",
+   "t": "SRMA consortium"
   },
   {
-   "k": "l",
-   "lab": "List",
-   "t": "- Interactive health dashboards\n- Disease surveillance dashboards\n- Program monitoring dashboards\n- Custom analytics visualizations\n- Real-time health data tracking"
+   "k": "x",
+   "lab": "Short text",
+   "t": "Small mentored teams doing systematic reviews and meta-analyses together."
   },
   {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Health Information Systems"
+   "k": "x",
+   "lab": "Short text",
+   "t": "Publish in JEAPH"
   },
   {
-   "k": "l",
-   "lab": "List",
-   "t": "- Data quality assurance and improvement\n- Health management information systems (HMIS) optimization\n- Data standardization and interoperability\n- Health data security and privacy compliance\n- Digital health system implementation"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Tools & Resources"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "R-based Analytics Platform"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Access our interactive health data analysis platform for:"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Disease burden estimation\n- Risk prediction modeling\n- Intervention impact assessment\n- Health equity analysis"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "[Explore Data Analysis Tool](https://drpkepipulse1.shinyapps.io/iapgrowthr/)"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 3,
-   "t": "Educational Resources"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Statistical methods tutorials\n- Public health data analysis guides\n- R programming for health professionals\n- Data visualization best practices"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Who Can Benefit?"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- **Public Health Departments**: Disease surveillance, program monitoring\n- **NGOs & CSOs**: Program evaluation and impact assessment\n- **Academic Institutions**: Research methodology support\n- **Health Facilities**: Health management information systems\n- **Community Organizations**: Data-driven decision making"
-  },
-  {
-   "k": "h",
-   "lab": "Heading",
-   "lv": 2,
-   "t": "Getting Started"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "Contact us for:"
-  },
-  {
-   "k": "l",
-   "lab": "List",
-   "t": "- Consultation on your data analysis needs\n- Custom research methodology design\n- Health data system implementation support\n- Training and capacity building"
-  },
-  {
-   "k": "p",
-   "lab": "Text",
-   "t": "**Email**: [[contact.email]]\n**Connect**: [Contact Us](contact.qmd)"
+   "k": "x",
+   "lab": "Short text",
+   "t": "Our open-access, double-blind peer-reviewed journal."
   }
  ]
 }
