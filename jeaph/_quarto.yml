@@ -43,7 +43,7 @@ website:
           - href: for-authors.qmd
             text: Instructions for authors
           - href: path.qmd
-            text: Where does my article fit?
+            text: Article levels and scope
           - href: submit.qmd
             text: Submit a manuscript
           - href: publishing.qmd
@@ -51,15 +51,15 @@ website:
           - href: portal.qmd
             text: "Manuscript centre: follow and revise"
           - href: status.qmd
-            text: Track your manuscript
+            text: Manuscript status
       - text: Reviewers
         menu:
           - href: portal.qmd#reviewer
             text: "Reviewer centre (sign in)"
           - href: for-reviewers.qmd
-            text: Guidelines for reviewers
+            text: Reviewer guidelines
           - href: join.qmd
-            text: Become a reviewer or editor
+            text: Join the editorial team
       - text: About
         menu:
           - href: about.qmd
@@ -67,7 +67,7 @@ website:
           - href: editorial-board.qmd
             text: Editorial board
           - href: team.qmd
-            text: "Team guides: editors, reviewers, office"
+            text: "Editorial team handbook"
           - href: policies.qmd
             text: Editorial policies
           - href: editorial-workflow.qmd
