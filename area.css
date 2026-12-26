@@ -15,3 +15,17 @@
 .ar-days a { border: 1px solid #cfe0da; border-radius: 999px; padding: .35rem .8rem; font-size: .9rem; text-decoration: none; font-weight: 600; }
 .ar-note { color: #5f6f69; font-size: .92rem; margin-top: 2rem; border-top: 1px solid #e3ebe8; padding-top: 1rem; }
 @media (max-width: 600px) { .ar-hero { padding: 1.5rem 1.2rem; border-radius: 1rem; } }
+.oh-dl { display: grid; grid-template-columns: 15rem 1fr; gap: .2rem 1.2rem; margin: 0; }
+.oh-dl dt { font-weight: 700; color: #0b2f2a; padding: .55rem 0; border-top: 1px solid #e3ebe8; }
+.oh-dl dd { margin: 0; padding: .55rem 0; border-top: 1px solid #e3ebe8; color: #33413c; }
+.oh-src { font-size: .82rem; font-weight: 600; white-space: nowrap; }
+.oh-steps { padding-left: 1.3rem; } .oh-steps li { margin: .35rem 0; }
+.oh-quiz { display: grid; gap: .6rem; }
+.oh-quiz details { border: 1px solid #e3ebe8; border-radius: .8rem; background: #fff; }
+.oh-quiz summary { cursor: pointer; padding: .8rem 1rem; font-weight: 600; display: flex; gap: .7rem; align-items: baseline; list-style: none; }
+.oh-quiz summary::-webkit-details-marker { display: none; }
+.oh-quiz summary span { flex: none; width: 1.6rem; height: 1.6rem; border-radius: 50%; background: #e3f1ec; color: #0e6b61; display: grid; place-items: center; font-size: .85rem; }
+.oh-quiz details[open] summary { color: #0e6b61; }
+.oh-quiz details p { margin: 0; padding: 0 1rem .9rem 3.3rem; color: #33413c; }
+@media (max-width: 700px) { .oh-dl { grid-template-columns: 1fr; } .oh-dl dd { border-top: 0; padding-top: 0; } }
+.oh-cites { font-size: .88rem; color: #4b5a55; padding-left: 1.3rem; } .oh-cites li { margin: .3rem 0; }

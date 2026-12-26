@@ -4,9 +4,9 @@
   const $ = (id) => document.getElementById(id), T = window.HealthTools, { h, fill } = T;
   const TOOLS = [{ id: 'growth', name: 'Child growth', hint: 'IAP and WHO charts', group: 'Mother and child', words: 'weight height bmi stunting wasting underweight percentile z score ciaf double burden who iap', icon: 'M4 20V4M4 20h16M7 16c4-1 8-4 12-10' },
     { id: 'ses', name: 'Socioeconomic status', hint: 'B.G. Prasad, Kuppuswamy, MPI', group: 'Food and home', words: 'ses class income poverty udai pareek cpi', icon: 'M7 5h10M7 9h10M7 5c7 0 7 8 0 8l7 7' }].concat(T.tools || []);
-  const GROUPS = ['Mother and child', 'Adult health', 'Mind and ageing', 'Food and home', 'Community and studies'];
+  const GROUPS = ['Mother and child', 'Adult health', 'Mind and ageing', 'Food and home', 'Work and safety', 'Community and studies'];
   // Names short enough for the bar at the bottom
-  const SHORT = { growth: 'Growth', ses: 'SES', pregnancy: 'Pregnancy', vaccines: 'Vaccines', muac: 'MUAC', bmi: 'BMI', idrs: 'Diabetes', cbac: 'NCD risk', phq9: 'Depression', gds15: 'Low mood', katz: 'Activities', diet: 'Diet', house: 'House', sample: 'Sample', twobytwo: 'Accuracy', rates: 'Rates' };
+  const SHORT = { work: 'Workplace', noise: 'Noise', lift: 'Lifting', growth: 'Growth', ses: 'SES', pregnancy: 'Pregnancy', vaccines: 'Vaccines', muac: 'MUAC', bmi: 'BMI', idrs: 'Diabetes', cbac: 'NCD risk', phq9: 'Depression', gds15: 'Low mood', katz: 'Activities', diet: 'Diet', house: 'House', sample: 'Sample', twobytwo: 'Accuracy', rates: 'Rates' };
   const mem = {}; // for a browser that does not let pages save anything
   const keep = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { if (v === undefined) return mem[k] || null; mem[k] = v; } };
   const find = (id) => TOOLS.find((t) => t.id === id);
@@ -126,7 +126,7 @@
     touring = true; keep(TOURED, '1');
     const w = work(), said = h('p', { 'aria-live': 'polite' });
     const steps = [
-      [() => search.parentNode, 'Find it by typing', ['Type a word such as EDD, sugar or gutkha. Or scroll: everything is in five groups.']],
+      [() => search.parentNode, 'Find it by typing', ['Type a word such as EDD, sugar or gutkha. Or scroll: everything is in six groups.']],
       [() => $('app-mine'), 'Yours come first', w ? [w[0] + ' calculators are at the top, and the first two are also at the bottom. The ones you use move up by themselves, so there is nothing to set.'] : ['The ones you use most move to the top by themselves. To start with your own work, tap it:', workChips((n) => { said.textContent = n ? n + ' calculators are now at the top, and the first two are at the bottom.' : ''; paint(); }), said]],
       [null, 'The answer stays in view', ['It appears at the bottom while you type.', h('div', { class: 'app-demo', 'aria-hidden': 'true' }, h('span', {}, h('b', {}, '29 weeks 3 days'), ' due 8 Mar 2027'), h('i', {}, 'Show'), h('i', {}, 'Share')), h('span', {}, h('b', {}, 'Show'), ' fills the screen for the patient. ', h('b', {}, 'Share'), ' sends the chart and values, on WhatsApp too.')]],
       [() => document.querySelector('.app-nav a[href="#more"]'), 'Keep it on your phone', [installed() ? 'It is on your home screen already, and works without internet.' : 'Add it to the home screen and it opens like an app, even without internet. Help shows how.', 'What you enter about a patient is never saved.']]

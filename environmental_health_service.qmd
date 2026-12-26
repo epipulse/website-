@@ -1,15 +1,15 @@
 ---
-title: "Environment and health"
-description: "Household environment assessment, grid-based community surveillance with CareGrid, and the environmental health days."
+title: "Environmental and occupational health"
+description: "Household environment, community surveillance with CareGrid, and occupational health: workplace checklist, noise dose, lifting and the OSH Code in brief."
 toc: false
 ---
 
 ```{=html}
-<link rel="stylesheet" href="area.css?v=1">
+<link rel="stylesheet" href="area.css?v=2">
 <div class="ar">
-<div class="ar-hero"><div class="k">What we do</div><h1>Environment and health</h1><p>Tools to look at where people live: housing, water, sanitation and fuel, and community surveillance in the field.</p></div>
+<div class="ar-hero"><div class="k">What we do</div><h1>Environmental and occupational health</h1><p>Where people live and where they work: housing, water and fuel at home; noise, lifting and safety at work.</p></div>
 <h2>Use it now</h2>
-<div class="ar-grid "><a href="calc/#house"><b>Home and environment</b><span>Crowding, water, toilet and cooking fuel for one household.</span></a><a href="caregrid.html"><b>CareGrid</b><span>Free, offline field app for grid-based household and environmental surveillance.</span></a><a href="calc/#ses"><b>Socioeconomic status</b><span>B. G. Prasad and Kuppuswamy, updated with this month’s price index.</span></a></div>
+<div class="ar-grid "><a href="occupational_health.html"><b>Occupational health, in brief</b><span>The OSH Code 2020, occupational hygiene in four steps, and a short self-check.</span></a><a href="calc/#work"><b>Workplace checklist</b><span>16 points for a walk-through, with what to fix first.</span></a><a href="calc/#noise"><b>Noise dose</b><span>Daily dose and 8-hour average, by India’s Model Factories Rules or NIOSH.</span></a><a href="calc/#lift"><b>Lifting</b><span>The safe weight for a lift, by the revised NIOSH equation.</span></a><a href="calc/#house"><b>Home and environment</b><span>Crowding, water, toilet and cooking fuel for one household.</span></a><a href="caregrid.html"><b>CareGrid</b><span>Free, offline field app for grid-based household and environmental surveillance.</span></a></div>
 <h2>Work with us</h2>
 <div class="ar-grid work"><a href="research_consortium.html"><b>Research consortium</b><span>Join or start a mentored team for a survey, cohort, trial or qualitative study.</span></a><a href="volunteer.html"><b>Volunteer</b><span>Give a few hours to field work, analysis or teaching.</span></a><a href="contact.html"><b>Work with us</b><span>Institutions and programmes: tell us what you are working on.</span></a></div>
 <h2>Health days</h2>

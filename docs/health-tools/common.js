@@ -270,7 +270,7 @@ window.HealthTools = (function () {
   const sload = () => { try { return JSON.parse(localStorage.getItem(SKEY)) || { on: false, lists: {} }; } catch (e) { return smem.d || { on: false, lists: {} }; } };
   const ssave = (d) => { smem.d = d; try { localStorage.setItem(SKEY, JSON.stringify(d)); return true; } catch (e) { return false; } };
   // Calculators where each result is one person in a survey (not EDD, sample size, rates or test accuracy)
-  const SURVEY_TOOLS = ['growth', 'muac', 'bmi', 'ses', 'idrs', 'cbac', 'phq9', 'gds15', 'katz', 'audit', 'ftnd', 'diet', 'house', 'vaccines'];
+  const SURVEY_TOOLS = ['growth', 'muac', 'bmi', 'ses', 'idrs', 'cbac', 'phq9', 'gds15', 'katz', 'audit', 'ftnd', 'diet', 'house', 'vaccines', 'work', 'noise', 'lift'];
   const survey = {
     tools: SURVEY_TOOLS,
     on: () => !!sload().on,
