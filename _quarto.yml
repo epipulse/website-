@@ -41,6 +41,8 @@ project:
     - site.webmanifest
     - news.webmanifest
     - news-app.js
+    - team.webmanifest
+    - app-install.js
     - images/app/*
     - site-sw.js
     - offline.html

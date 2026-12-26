@@ -511,7 +511,10 @@ Growth calculator
   if (/(^|\.)epinava\.org$|^localhost$|^127\.0\.0\.1$/.test(location.hostname)) {
     // the news, listen and calls pages install as their own "PH News" app (news.webmanifest, news-app.js)
     var newsApp = /\/(public_health_news|listen|opportunities|public_health_calendar)\.html$/.test(location.pathname);
-    if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = newsApp ? '/news.webmanifest' : '/site.webmanifest'; document.head.appendChild(mf); }
+    // the admin desk (admins and volunteers) and the volunteer page install as the "Epinava Team" app (team.webmanifest, app-install.js)
+    var teamApp = /\/(admin|volunteer)\.html$/.test(location.pathname);
+    if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = newsApp ? '/news.webmanifest' : teamApp ? '/team.webmanifest' : '/site.webmanifest'; document.head.appendChild(mf); }
+    if (teamApp) { window.EpinavaApp = {key: 'team', name: 'Epinava Team', sub: 'Your cards, tasks and badges from your home screen.', icon: '/images/app/admin-192.png', at: /volunteer/.test(location.pathname) ? '.vl-cta' : '.adm-head'}; var ai = document.createElement('script'); ai.src = '/app-install.js?v=1'; document.body.appendChild(ai); }
     if (newsApp) { var na = document.createElement('script'); na.src = '/news-app.js?v=5'; document.body.appendChild(na); }
     if (!document.querySelector('meta[name=theme-color]')) { var tc = document.createElement('meta'); tc.name = 'theme-color'; tc.content = '#0b2f2a'; document.head.appendChild(tc); }
     if ('serviceWorker' in navigator && !location.pathname.startsWith('/calc/')) navigator.serviceWorker.register('/site-sw.js', {scope: '/'}).catch(function () {});
