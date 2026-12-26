@@ -559,6 +559,7 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
         <div data-part="src">
         <h2 class="anchored">Pages the robot reads</h2>
         <p class="adm-small">The robot reads these pages every morning. Untick one to stop reading it. Red means it failed or changed, so look at the page yourself.</p>
+        <p class="adm-small"><label>Who reads funders' pages and suggests keep or hide: <select id="ai-mode"><option value="">Gemini, with this laptop as backup</option><option value="laptop">Only this laptop's AI (Gemini not used)</option></select></label> <span id="ai-mode-ok"></span><br>With the laptop only, its daily task (7:00) or the button below does this work; nothing is read on days the laptop stays off. News summaries and the audio brief always use Gemini.</p>
         <p id="ai-say" class="adm-small"></p>
         <button type="button" class="adm-btn ghost" id="ai-run" hidden="">Use this laptop's AI</button>
         <div id="src-list"></div>
@@ -1887,7 +1888,8 @@ function aiBanner() {
     const old = Date.now() - 3 * 864e5, bad = Object.entries(st || {}).filter(([k, v]) => AI_JOBS[k] && v && !v.ok && Date.parse(v.at) > old);
     const b = $('ai-banner'); b.hidden = !bad.length; if (!bad.length) return;
     const laptop = bad.some(([k]) => AI_JOBS[k][1]), waitOnly = bad.filter(([k]) => !AI_JOBS[k][1]).map(([k]) => AI_JOBS[k][0]);
-    b.innerHTML = `<strong>⚠ Laptop AI support needed.</strong> Gemini did not work in the latest robot runs:<ul>${bad.map(([k, v]) => `<li>${esc(AI_JOBS[k][0])}: ${esc(v.why || 'no answer')} (${esc(new Date(v.at).toLocaleString('en-IN', {day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit'}))})</li>`).join('')}</ul>`
+    const chose = bad.some(([, v]) => /set to the laptop/.test(v.why || ''));
+    b.innerHTML = `<strong>⚠ Laptop AI support needed.</strong> ${chose ? 'You set the robot to use the laptop. Waiting for it:' : 'Gemini did not work in the latest robot runs:'}<ul>${bad.map(([k, v]) => `<li>${esc(AI_JOBS[k][0])}: ${esc(v.why || 'no answer')} (${esc(new Date(v.at).toLocaleString('en-IN', {day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit'}))})</li>`).join('')}</ul>`
       + (laptop ? `On the laptop, start Ollama (or run <code>D:\\epinava-local-ai\\run.cmd</code>) and press the button. A person still checks every answer.<br><button type="button" class="adm-btn" id="ai-banner-run">Use this laptop's AI now</button> <span class="adm-small" id="ai-banner-say"></span>` : '')
       + (waitOnly.length ? `<p class="adm-small" style="margin:.4rem 0 0">${esc(waitOnly.join(' and '))} wait for Gemini: the laptop does not make ${waitOnly.length > 1 ? 'them' : 'it'}.</p>` : '');
     const go = $('ai-banner-run'); if (go) go.addEventListener('click', async () => {
@@ -1903,10 +1905,16 @@ async function saveRules(text) {
   try { await updateDoc(addedRef, {rules: text || deleteField()}); extra.rules = text; $('rules').value = text || rulesText; $('rules-ok').textContent = 'Saved ✓ Used for the next headlines.'; }
   catch (err) { $('rules-ok').textContent = 'Could not save: ' + (err.code || err.message); }
 }
+$('ai-mode').addEventListener('change', async e => {
+  const v = e.target.value;
+  try { await updateDoc(addedRef, {aiMode: v || deleteField()}); extra.aiMode = v; $('ai-mode-ok').textContent = v ? 'Saved ✓ From tomorrow morning the robot leaves this to the laptop.' : 'Saved ✓ Gemini first again from tomorrow morning.'; }
+  catch (err) { e.target.value = extra.aiMode || ''; $('ai-mode-ok').textContent = 'Could not save: ' + (err.code || err.message); }
+});
 $('rules-save').addEventListener('click', () => saveRules($('rules').value.trim()));
 $('rules-reset').addEventListener('click', () => saveRules(''));
 function drawSources() {
   if (document.activeElement !== $('rules')) $('rules').value = extra.rules || rulesText;
+  if (document.activeElement !== $('ai-mode')) $('ai-mode').value = extra.aiMode === 'laptop' ? 'laptop' : '';
   $('src').hidden = !owner; if (!owner) return;
   const mine = extra.sources || {}, list = (oppData.sources || []).slice();
   Object.entries(mine).forEach(([id, x]) => { if (x.url && !list.some(s => s.id === id)) list.push({id, name: x.name, url: x.url, state: 'new', note: 'will be read tomorrow morning'}); });

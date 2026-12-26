@@ -19,6 +19,18 @@ class Waiting(Exception):
 
 
 _down = ""       # after a quota or key error, do not ask again in this run
+_laptop = None   # the owner's switch on the admin page (Set-up, Pages the robot reads): "laptop" = Gemini is not asked
+
+
+def laptop_only():
+    global _laptop
+    if _laptop is None:
+        try:
+            import decisions
+            _laptop = decisions.load_extra("aiMode") == "laptop"
+        except Exception:  # Firebase not reachable: Gemini as usual
+            _laptop = False
+    return _laptop
 
 
 def ask(prompt):
@@ -27,6 +39,9 @@ def ask(prompt):
     if os.environ.get("AI_GEMINI", "").lower() == "off":
         gemini.note(False, "Gemini is switched off (AI_GEMINI = off)")
         raise Waiting("Gemini is switched off")
+    if laptop_only():
+        gemini.note(False, "the admin page is set to the laptop's AI")
+        raise Waiting("the admin page is set to the laptop's AI")
     if not gemini.key():
         raise Waiting("no Gemini key")
     if _down:
