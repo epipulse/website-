@@ -1,0 +1,237 @@
+---
+title: "Team guides"
+subtitle: "Welcome to JEAPH: your role, your tools, your first week"
+description: "How editors, the managing editor, reviewers and typesetters use the JEAPH journal system: roles, responsibilities, links and step-by-step instructions."
+title-block-banner: true
+toc: true
+toc-title: "Your role"
+---
+
+```{=html}
+<style>
+.tg-pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:.6rem;margin:1rem 0 1.4rem}
+.tg-pick a{display:block;text-decoration:none;border:1px solid #cfe0da;border-radius:.9rem;padding:.75rem .9rem;background:#f6faf8;color:#0b2f2a}
+.tg-pick a b{display:block;font-size:1.02rem}.tg-pick a small{color:#4a625c}
+.tg-pick a:hover{border-color:#1f7a5c;background:#eaf5f0}
+.tg-tools{display:flex;flex-wrap:wrap;gap:.45rem;margin:.4rem 0 1rem}
+.tg-tools a{display:inline-block;padding:.45rem .8rem;border-radius:999px;background:#0f4c45;color:#fff !important;text-decoration:none;font-size:.9rem;font-weight:600}
+.tg-tools a.l{background:#fff;color:#0f4c45 !important;border:1px solid #0f4c45}
+.tg-box{border-left:4px solid #1f7a5c;background:#eef7f3;padding:.6rem .85rem;border-radius:.4rem;margin:.8rem 0}
+.tg-msg{position:relative;background:#fbfaf6;border:1px dashed #b9a98a;border-radius:.7rem;padding:.8rem .9rem .8rem;margin:.6rem 0 1.2rem;white-space:pre-wrap;font-size:.92rem}
+.tg-copy{float:right;margin:0 0 .4rem .6rem;font:inherit;font-size:.82rem;font-weight:600;border:1px solid #0f4c45;color:#0f4c45;background:#fff;border-radius:999px;padding:.25rem .7rem;cursor:pointer}
+</style>
+```
+
+Pick your role. Each section says what you do, which links you use, and what to do in your first week. Everything is on your phone or computer: no software to install (except for typesetters).
+
+```{=html}
+<div class="tg-pick">
+  <a href="#editor"><b>Handling editor</b><small>Associate, section or statistical editor</small></a>
+  <a href="#reviewer"><b>Reviewer</b><small>Peer review of manuscripts</small></a>
+  <a href="#managing-editor"><b>Managing editor</b><small>The editorial office</small></a>
+  <a href="#editor-in-chief"><b>Editor-in-Chief</b><small>Overall responsibility</small></a>
+  <a href="#typesetter"><b>Typesetter</b><small>Turns accepted files into articles</small></a>
+  <a href="#welcome-messages"><b>Editorial office</b><small>Messages to send new members</small></a>
+</div>
+```
+
+## Before anything: your Epinava account {#account}
+
+Every role uses one account. Open **Manuscript centre**, press *Sign in*, and use **the same email address the journal office has on record for you** (or ORCID). We email you a one-time code; there is no password. Once you are signed in, the tabs you need appear by themselves: *Reviewer centre* for reviewers, *Editor centre* for editors.
+
+```{=html}
+<div class="tg-tools"><a href="portal.html">Open Manuscript centre</a><a class="l" href="../profile.html">Your Epinava profile</a></div>
+```
+
+::: {.tg-box}
+**Confidentiality, for every role.** Manuscripts under review are confidential. Do not share them, keep copies after your work is done, or upload them (or your report) to AI tools, chatbots or online translators. Declare any competing interest before you start.
+:::
+
+## Handling editor {#editor}
+
+**Who:** associate editors, section editors and the statistical / methods editor. You look after a manuscript from the moment the office gives it to you until the decision.
+
+**Your responsibilities**
+
+- Read the manuscript within **7 days** and decide: send it for review, or return it to the authors with reasons (desk decision).
+- Suggest 3–4 suitable reviewers with no conflicts, including someone from practice or programme work where possible. The office sends the invitations.
+- When the reports are in, read them, weigh them, and send your **recommendation** (accept, minor revision, major revision, or reject) with a short note for the authors, within **7 days**.
+- Check revised versions against the reviewers' comments (send them back to reviewers if needed).
+- Check the **Action Map**: is the level on the evidence-to-action path right, and is any action or policy claim supported?
+- Never handle a paper by yourself, your department or close collaborators: tell the office straight away.
+
+**Your tools**
+
+```{=html}
+<div class="tg-tools"><a href="portal.html#editor">Editor centre</a><a class="l" href="for-reviewers.html">What reviewers assess</a><a class="l" href="path.html">The evidence-to-action path</a><a class="l" href="policies.html">Editorial policies</a></div>
+```
+
+**How it works, step by step**
+
+1. You get an email from the office (**E1**) with the manuscript number and a view-only Drive folder with the files.
+2. Open **Manuscript centre → Editor centre**. Each manuscript shows its status, the reviewers, their due dates and recommendations.
+3. Press **Read and recommend**. Read the blinded manuscript and the reviewers' reports (they open inside the card), write your recommendation and the note for the authors. You can save a draft and come back.
+4. Press send. The office turns your recommendation into the decision letter and sends it. You do not email authors yourself.
+5. For a revision, the manuscript comes back to *Editor centre* as version 2, with the authors' response.
+
+**Your first week:** sign in to Manuscript centre, read [what reviewers assess](for-reviewers.html) and the [editorial policies](policies.html), and tell the office the topics you can handle and any months you are away.
+
+## Reviewer {#reviewer}
+
+**Your responsibilities**
+
+- Reply to an invitation within **3 days** (accept or decline, and say why if you decline, for example a conflict of interest).
+- Send your review within **21 days**. If you need more time, tell the office early.
+- Assess the science and the Action Map, and be specific and constructive. Recommend accept, minor revision, major revision or reject; the editor decides.
+
+**Your tools**
+
+```{=html}
+<div class="tg-tools"><a href="portal.html#reviewer">Reviewer centre</a><a class="l" href="for-reviewers.html">Guidelines for reviewers</a><a class="l" href="../reviewer_training.html">Free reviewer training</a></div>
+```
+
+**How it works, step by step**
+
+1. You get an invitation email (**R1**) with the title and abstract, but no author names (the review is double-blind).
+2. Open **Manuscript centre → Reviewer centre** and press **Accept** or **Decline**.
+3. After you accept, press **Start review**. The review form shows the blinded manuscript link and the questions: summary, major issues, minor issues, the Action Map, confidential comments for the editor, and your recommendation.
+4. Your answers are saved as a draft as you go. Press **Submit review** when you are done. You get a thank-you email (**R5**) and, later, the outcome.
+5. Your review certificates are on the [reviewer guidelines page](for-reviewers.html#recognition), and you can choose to be thanked by name.
+
+**Your first review:** if you are new to peer review, take the free [reviewer training](../reviewer_training.html) (eight short modules). A mentor can pair with you for your first reviews: ask the office.
+
+## Managing editor (editorial office) {#managing-editor}
+
+You run the journal's day-to-day work. Everything happens in the **JEAPH tracker**, a private Google Sheet the Editor-in-Chief shares with you, through its **JEAPH** menu. Each menu item does one step and drafts or sends the right email; the codes (A2, E1, R1, D1, T1, P3 …) match the email templates.
+
+**Your responsibilities**
+
+- New submissions: check completeness, blinding, ethics, scope and similarity within **7 days**.
+- Give each manuscript a handling editor, invite reviewers, chase late reports, and send decisions once the editor has recommended.
+- Production: licence and final files, copyediting, the typesetter, proofs, publication and the DOI.
+- Fees: record waiver decisions. In the first year every manuscript submitted until 31 December 2027 has a full waiver.
+
+**Your tools**
+
+```{=html}
+<div class="tg-tools"><a href="portal.html">Manuscript centre</a><a class="l" href="editorial-workflow.html">How the journal works</a><a class="l" href="publishing.html">How publishing works</a><a class="l" href="https://github.com/epipulse/website-/actions/workflows/jeaph-zenodo.yml" target="_blank" rel="noopener">Zenodo DOI button</a></div>
+```
+
+**The tracker, step by step** (always select the manuscript's row first)
+
+| Stage | In the JEAPH menu | What it does |
+|---|---|---|
+| New submission | *Check mailbox for new submissions now* | Adds new submissions to the tracker (it also runs by itself) |
+| Checks | *Manuscript → A2 Ask for missing files*, *Similarity check: record result* | Emails the author, records the check |
+| Editor | *Suggest editors and reviewers*, then *Manuscript → E1 Assign handling editor* | Shares the folder with the editor and emails them |
+| Reviewers | On the *Reviewers* tab: *R1 Invite*, *R2 Accepted: send files*, *R5 Report received* | Invites, sends the blinded files, thanks |
+| Decision | *Decision → D1–D5* (drafts), then *Decision sent: start the clock* and *R6 Tell reviewers* | Drafts the letter from the editor's recommendation |
+| Revision | *Decision → D7 Revision received* | Starts the next round |
+| Acceptance | Reserve the DOI: **Zenodo DOI button → reserve** with the article id | Gives the DOI for the acceptance letter |
+| Production | *Production → P1*, *Final files received*, *T1 Send to typesetter*, *Proofs approved* | Final files, typesetter, proofs |
+| Publication | Merge the article on GitHub, then **Zenodo DOI button → publish**, then *P3 Published* | The article goes online and the DOI starts working |
+
+Reminders to editors and reviewers go out by themselves every day (*Run daily reminders now* forces it).
+
+**Your first week:** open the tracker from the link you were sent, run nothing yet, and read the *Settings* tab and the [workflow](editorial-workflow.html). Ask the Editor-in-Chief for a walk-through of one practice manuscript.
+
+## Editor-in-Chief {#editor-in-chief}
+
+**Your responsibilities**
+
+- Overall editorial responsibility and the journal's policies.
+- Choose the handling editor for each manuscript (the office sends E1 for you), and handle papers where other editors have a conflict.
+- Final decisions on appeals and complaints; corrections, expressions of concern and retractions, following COPE.
+- Approve new reviewers and editors: applications appear in **Manuscript centre → Editorial office**, where you can also change anyone's role or switch them off.
+
+```{=html}
+<div class="tg-tools"><a href="portal.html#owner">Editorial office</a><a class="l" href="policies.html">Editorial policies</a><a class="l" href="editorial-board.html">Editorial board</a></div>
+```
+
+## Typesetter {#typesetter}
+
+You turn an accepted, copyedited manuscript into a JEAPH article (web page and PDF). The layout, fonts, citation and reference style are automatic: you fill in one template file.
+
+**Your responsibilities**
+
+- Make the article file within **7 days** of the office's email (**T1**).
+- Send the proof PDF to the author, copying the office, and make error corrections only. Content changes need the editor's approval (ask the office).
+- When the author approves, send the final files to the office. **You never publish anything or handle the DOI**: the office does.
+
+```{=html}
+<div class="tg-tools"><a href="https://github.com/epipulse/website-/blob/main/TYPESETTING.md" target="_blank" rel="noopener">Typesetting guide</a><a class="l" href="https://github.com/epipulse/website-/blob/main/jeaph/_templates/jeaph-2027-0001.qmd" target="_blank" rel="noopener">Article template</a><a class="l" href="https://quarto.org/docs/get-started/" target="_blank" rel="noopener">Install Quarto (free)</a></div>
+```
+
+**In short:** copy the template, fill in every [bracketed] value (the DOI comes in the T1 email), paste the body text, add tables, figures and the reference file, preview with `quarto render`, and send the proof. The [typesetting guide](https://github.com/epipulse/website-/blob/main/TYPESETTING.md) has every step and four ready email templates.
+
+## Welcome messages for new members {#welcome-messages}
+
+For the journal office: when someone joins, first add them in **Manuscript centre → Editorial office** (name, email, role), then copy their message below and send it from the journal's email. Each message links straight to their section of this page.
+
+```{=html}
+<div class="tg-msg" id="m-editor"><button class="tg-copy" data-c="m-editor">Copy</button>Subject: Welcome to the JEAPH editorial board
+
+Dear [name],
+
+Welcome to the Journal of Evidence and Action in Public Health as [associate editor, topic]. Thank you for joining us.
+
+Everything you need is in one place: https://epinava.org/jeaph/team.html#editor
+1. Sign in at https://epinava.org/jeaph/portal.html with this email address (a one-time code, no password). Your "Editor centre" tab will show the manuscripts we give you.
+2. When we assign a manuscript, you get an email with a view-only folder. Press "Read and recommend" on Editor centre to read it and send your recommendation.
+3. Please reply with the topics you can handle and any months you are away.
+
+With regards,
+JEAPH Editorial Office</div>
+
+<div class="tg-msg" id="m-reviewer"><button class="tg-copy" data-c="m-reviewer">Copy</button>Subject: Welcome to the JEAPH reviewer pool
+
+Dear [name],
+
+Thank you for joining the JEAPH reviewer pool.
+
+How it works: https://epinava.org/jeaph/team.html#reviewer
+1. When we invite you, you get an email with the title and abstract. Sign in at https://epinava.org/jeaph/portal.html with this email address and press Accept or Decline under "Reviewer centre" within 3 days.
+2. Press "Start review": the form and the blinded manuscript open there. Your review is due within 21 days.
+3. New to peer review? Our free training takes about an hour: https://epinava.org/reviewer_training.html
+
+Each completed review earns a certificate. Thank you for helping public health evidence move to action.
+
+With regards,
+JEAPH Editorial Office</div>
+
+<div class="tg-msg" id="m-manager"><button class="tg-copy" data-c="m-manager">Copy</button>Subject: Welcome to the JEAPH editorial office
+
+Dear [name],
+
+Welcome to JEAPH as managing editor.
+
+Your guide: https://epinava.org/jeaph/team.html#managing-editor
+1. I have shared the JEAPH tracker (Google Sheet) with you: [tracker link]. All steps run from its JEAPH menu; select a manuscript's row first.
+2. Please sign in at https://epinava.org/jeaph/portal.html with this email address.
+3. Before running anything, read the workflow (https://epinava.org/jeaph/editorial-workflow.html). Let's go through one practice manuscript together this week.
+
+With regards,
+[your name], Editor-in-Chief, JEAPH</div>
+
+<div class="tg-msg" id="m-typesetter"><button class="tg-copy" data-c="m-typesetter">Copy</button>Subject: Welcome to JEAPH typesetting
+
+Dear [name],
+
+Thank you for typesetting for JEAPH.
+
+Your guide: https://epinava.org/jeaph/team.html#typesetter
+1. Install Quarto (free): https://quarto.org/docs/get-started/
+2. Read the typesetting guide: https://github.com/epipulse/website-/blob/main/TYPESETTING.md. It has every step and the email templates.
+3. For each article we send an email (T1) with a view-only folder, the article number and its DOI. You make the article file from the template, send the proof to the author (copying us), and send us the final files when the author approves. We publish and activate the DOI.
+
+With regards,
+JEAPH Editorial Office</div>
+<script>
+document.querySelectorAll('.tg-copy').forEach(b => b.addEventListener('click', () => {
+  const t = document.getElementById(b.dataset.c).innerText.replace(/^Copy\s*/, '');
+  navigator.clipboard.writeText(t).then(() => { b.textContent = 'Copied ✓'; setTimeout(() => b.textContent = 'Copy', 1800); });
+}));
+</script>
+```
+
+Questions about any role: write to {{< var contact.email >}}.
