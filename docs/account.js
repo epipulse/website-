@@ -125,7 +125,25 @@
 .ep-acct-who small{color:#52665f}.ep-acct-who span{color:#52665f;font-size:.82rem}
 .ep-save{display:inline-flex;align-items:center;gap:.3rem;min-height:36px;padding:.2rem .7rem;border:1px solid #cfe0da;border-radius:999px;background:#fff;color:#0e6b61;font:600 .82rem/1 Inter,Roboto,system-ui,sans-serif;cursor:pointer}
 .ep-save[aria-pressed="true"]{background:#0e6b61;color:#fff;border-color:#0e6b61}
-@media (max-width:600px){.ep-acct-tx{display:none}.ep-acct-btn{padding:.25rem}.ep-acct{margin:0 .15rem}#quarto-header .navbar-container{flex-wrap:nowrap;min-width:0}#quarto-header .navbar-brand-container{margin-left:0!important;margin-right:auto!important;min-width:0}#quarto-header #quarto-search{margin-left:0!important}}`;
+@media (max-width:600px){.ep-acct-tx{display:none}.ep-acct-btn{padding:.25rem}.ep-acct{margin:0 .15rem}#quarto-header .navbar-container{flex-wrap:nowrap;min-width:0}#quarto-header .navbar-brand-container{margin-left:0!important;margin-right:auto!important;min-width:0}#quarto-header #quarto-search{margin-left:0!important}}
+/* phones and tablets: the menu opens as a full-width panel under the top bar (computers keep the bar) */
+@media (max-width:1199.98px){
+#quarto-header nav.navbar{position:relative}
+#quarto-header #navbarCollapse{position:absolute;top:100%;left:0;right:0;z-index:1040;background:#fff;border-top:1px solid #e3ebe8;box-shadow:0 0 0 100vmax rgba(11,47,42,.42);clip-path:inset(0 0 -100vmax 0);max-height:calc(100dvh - 62px);overflow-y:auto;overscroll-behavior:contain;padding:.35rem 1rem 1.1rem}
+#quarto-header #navbarCollapse .navbar-nav{max-height:none;overflow:visible;width:100%;margin:0!important}
+#quarto-header #navbarCollapse .nav-item{border-bottom:1px solid #edf2f0}
+#quarto-header #navbarCollapse .nav-link{display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:.55rem .35rem!important;font-size:1.02rem}
+#quarto-header #navbarCollapse .dropdown-toggle::after{border:0;width:9px;height:9px;margin-left:.8rem;border-right:2px solid #6b7d77;border-bottom:2px solid #6b7d77;transform:rotate(45deg) translateY(-3px);transition:transform .2s}
+#quarto-header #navbarCollapse .dropdown-toggle.show{color:#0e6b61!important}
+#quarto-header #navbarCollapse .dropdown-toggle.show::after{transform:rotate(-135deg) translateY(-2px);border-color:#0e6b61}
+#quarto-header #navbarCollapse .dropdown-menu{position:static!important;transform:none!important;inset:auto!important;box-shadow:none;border:0;background:#f2f7f5;border-radius:12px;padding:.3rem;margin:0 0 .7rem}
+#quarto-header #navbarCollapse .dropdown-item{padding:.7rem .85rem;font-size:.96rem;white-space:normal;color:#17302c;border-radius:9px}
+#quarto-header #navbarCollapse .dropdown-item:hover,#quarto-header #navbarCollapse .dropdown-item:active{background:#e2efea;color:#0e6b61}
+#quarto-header #navbarCollapse .dropdown-header,#quarto-header #navbarCollapse .dropdown-divider{margin-inline:.85rem}
+#quarto-header #navbarCollapse .navbar-nav.ms-auto .nav-item{border:0}
+#quarto-header #navbarCollapse .navbar-nav.ms-auto .nav-link{justify-content:center;margin:1rem 0 0!important;min-height:50px;border-radius:12px;font-size:1.02rem}
+#quarto-header .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b2f2a' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E")}
+}`;
 
   /* save buttons on any card that has a link: pages call EpinavaAccount.saveButton(item) */
   function saveButton(item) {
