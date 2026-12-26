@@ -890,7 +890,7 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
     // the news, listen and calls pages install as their own "PH News" app (news.webmanifest, news-app.js)
     var newsApp = /\/(public_health_news|listen|opportunities|public_health_calendar)\.html$/.test(location.pathname);
     if (!document.querySelector('link[rel=manifest]')) { var mf = document.createElement('link'); mf.rel = 'manifest'; mf.href = newsApp ? '/news.webmanifest' : '/site.webmanifest'; document.head.appendChild(mf); }
-    if (newsApp) { var na = document.createElement('script'); na.src = '/news-app.js?v=4'; document.body.appendChild(na); }
+    if (newsApp) { var na = document.createElement('script'); na.src = '/news-app.js?v=5'; document.body.appendChild(na); }
     if (!document.querySelector('meta[name=theme-color]')) { var tc = document.createElement('meta'); tc.name = 'theme-color'; tc.content = '#0b2f2a'; document.head.appendChild(tc); }
     if ('serviceWorker' in navigator && !location.pathname.startsWith('/calc/')) navigator.serviceWorker.register('/site-sw.js', {scope: '/'}).catch(function () {});
   }

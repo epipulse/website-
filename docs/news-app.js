@@ -18,6 +18,7 @@
   css.textContent = [
     /* install card (browser) */
     '.na-install{position:relative;display:flex;align-items:center;gap:.7rem;margin:.7rem 0 .2rem;padding:.75rem 2rem .75rem .8rem;border:1px solid #d5e0dc;border-radius:16px;background:#f6faf8}',
+    '.na-install.na-want{border:2px solid #f2b632;box-shadow:0 0 0 6px rgba(242,182,50,.25);animation:naPulse 1.6s ease-in-out 3}@keyframes naPulse{50%{box-shadow:0 0 0 12px rgba(242,182,50,.08)}}',
     '.na-install img{width:42px;height:42px;flex:none}',
     '.na-install div{flex:1;min-width:0;line-height:1.25}.na-install b{display:block;color:#0b2f2a;font-size:.95rem;white-space:nowrap}.na-install small{display:block;color:#4a5a55;font-size:.8rem}',
     '.na-install button{flex:none;min-height:42px;padding:.2rem .9rem;font-size:.92rem!important;border:0;border-radius:999px;background:#0e6b61;color:#fff;font:inherit;font-weight:700}',
@@ -116,7 +117,8 @@
 
   /* In a browser: offer the app on the news page */
   if (!/public_health_news/.test(location.pathname) || standalone()) return;
-  try { if (Date.now() - (+localStorage.getItem('na-hide') || 0) < 30 * 864e5) return; } catch (e) {}
+  var wantInstall = q.has('install');   // links in posts: epinava.org/public_health_news.html?install
+  try { if (!wantInstall && Date.now() - (+localStorage.getItem('na-hide') || 0) < 30 * 864e5) return; } catch (e) {}
   var ask = null;
   addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); ask = e; });
   var show = function () {
@@ -143,6 +145,7 @@
       card.parentNode.insertBefore(how, card.nextSibling);
     };
     addEventListener('appinstalled', function () { card.remove(); if (how) how.remove(); });
+    if (wantInstall) { card.classList.add('na-want'); setTimeout(function () { card.scrollIntoView({block: 'center', behavior: 'smooth'}); }, 400); }
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', show); else show();
 })();

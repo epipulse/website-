@@ -88,7 +88,7 @@
     if (id === 'home') { search.value = ''; home(); }
     if (id === 'more') say();
     scrollTo(0, at[id] || 0);
-    if (id === 'home' && !keep(TOURED)) setTimeout(tour, 300);
+    if (id === 'home' && !keep(TOURED) && !location.search.includes('install')) setTimeout(tour, 300);
   }
 
   const box = (e) => e.target.matches && e.target.matches('input:not([type=checkbox]):not([type=file])');
@@ -115,6 +115,9 @@
     if (!ask) return; const a = ask; ask = null; a.prompt(); a.userChoice.then(installState, installState);
   });
   installState();
+  // links in posts: epinava.org/calc/?install highlights the Install button (and skips the tour)
+  const WANT_INSTALL = new URLSearchParams(location.search).has('install');
+  if (WANT_INSTALL) { const b = $('app-install'); b.style.boxShadow = '0 0 0 4px #f2b632'; b.style.animation = 'none'; setTimeout(() => b.scrollIntoView({block: 'center'}), 300); }
 
   // ---- the tour: once, on the first visit to the home page, and again from Help ----
   let touring = false;
