@@ -102,7 +102,7 @@ Fields marked * are required. The live preview of your Action Map is shown below
     <select id="f-type">
       <option>Letter</option><option>Editorial / commentary</option><option>Narrative review</option><option>Systematic review / meta-analysis</option>
       <option>Original research</option><option>Qualitative / mixed-methods study</option><option>Trial / intervention study</option>
-      <option>Implementation / operational research</option><option>Health systems research</option><option>Policy analysis</option><option>Case report / field report</option>
+      <option>Implementation / operational research</option><option>Health systems research</option><option>Policy analysis</option><option>Study protocol</option><option>Case report / short field report</option>
     </select>
   </fieldset>
 
