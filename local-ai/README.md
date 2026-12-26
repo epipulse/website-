@@ -1,6 +1,6 @@
 # Free AI on the admin's laptop
 
-`check_cards.py` uses **Ollama** (a free AI that runs on the laptop, with no paid service and no API key). Every day it:
+`check_cards.py` uses **Ollama** (a free AI that runs on the laptop, with no paid service and no API key). Each time you run it, it:
 
 1. **Reads the pages that wait for an AI** (`data/ai_waiting.json`): funders' pages that Gemini couldn't read. The robot uses these answers in its next morning run.
 2. **Opens the page of every card on the website**, including PDF calls (and, with the hidden browser, pages built by scripts). It notes for the reviewer:
@@ -33,7 +33,7 @@ The script:
 - downloads Ollama from ollama.com and installs it into `D:\epinava-local-ai\ollama`;
 - downloads the model `qwen2.5:7b`;
 - makes the copy of the website;
-- adds a Windows task, **Epinava laptop AI**, that runs every day at 7:00, or as soon as the laptop is on after that.
+- adds a Windows task, **Epinava laptop AI**, that can run every day at 7:00. On the admin's laptop it is **switched off** (December 2026): run it by hand when needed, as below. To switch the daily run back on: `Enable-ScheduledTask -TaskName "Epinava laptop AI"` in PowerShell.
 
 Options:
 - `-Root "E:\somewhere"` puts everything on another drive.

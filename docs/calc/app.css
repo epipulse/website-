@@ -60,3 +60,5 @@ dialog.app-tour.dark::backdrop { background: rgba(8, 30, 27, .66); }
   body.typing { --below: .3rem; }
   body.typing .app-nav { display: none; }
 }
+.app-switch { display: inline-flex; align-items: center; gap: .6rem; font-weight: 700; min-height: 44px; cursor: pointer; }
+.app-switch input { width: 1.3rem; height: 1.3rem; accent-color: #0e6b61; }

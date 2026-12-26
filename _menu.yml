@@ -31,6 +31,8 @@ website:
             text: "Calculators"
           - href: public_health_calendar.qmd
             text: "Health calendar 2027"
+          - href: public_health_days.qmd
+            text: "Health days explained"
           - href: viruvi.qmd
             text: "Viruvi review app"
           - href: caregrid.qmd

@@ -157,6 +157,13 @@
   fill($('app-first'), workChips(say), chosen); say();
   fill($('app-send'), Object.keys(WORK).map((k) => h('li', {}, h('span', {}, h('b', {}, WORK[k][0]), h('small', {}, 'epinava.org/calc/#' + k)), h('a', { 'aria-label': 'Send the ' + WORK[k][0] + ' link on WhatsApp', target: '_blank', rel: 'noopener', href: 'https://wa.me/?text=' + encodeURIComponent('Epinava calculators for ' + WORK[k][0].toLowerCase() + '. Free, and they work without internet: ' + SITE + k) }, 'Send'))));
 
+  // Help: survey mode on or off (health-tools/common.js keeps the lists)
+  if (T.survey) {
+    const sw = h('input', { type: 'checkbox', id: 'app-survey-on', onchange: () => { T.survey.set(sw.checked); sstate(); } }), said = h('p', { role: 'status', class: 'ht-note' });
+    const sstate = () => { sw.checked = T.survey.on(); const n = T.survey.unsaved(); said.textContent = (sw.checked ? 'Survey mode is on.' : 'Survey mode is off.') + (n ? ' ' + n + ' people are not downloaded yet: open the calculator and its survey line to download them.' : ''); };
+    fill($('app-survey'), h('label', { class: 'app-switch', for: 'app-survey-on' }, sw, h('span', {}, 'Survey mode')), said); sstate();
+    document.addEventListener('ht-survey', sstate);
+  }
   addEventListener('hashchange', show); show();
 
   // ---- working offline, and never on an old copy when the site can be reached (sw.js) ----

@@ -1,0 +1,84 @@
+---
+title: "Health days explained"
+description: "Every public health day of 2027, explained: what each day is for, facts from official sources, and what you can do."
+title-block-banner: true
+page-layout: full
+toc: false
+---
+
+```{=html}
+<style>
+#hd-app { max-width: 1180px; margin: 0 auto; }
+.hd-lead { max-width: 760px; color: #4b5d57; }
+.hd-tools { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 1rem 0 .4rem; }
+.hd-tools input[type=search], .hd-tools select { border: 1px solid #cfdcd7; border-radius: .6rem; padding: .55rem .8rem; font-size: .95rem; min-height: 44px; }
+.hd-tools input[type=search] { flex: 1 1 240px; }
+.hd-tools label { display: flex; gap: .4rem; align-items: center; font-weight: 600; font-size: .92rem; min-height: 44px; }
+.hd-tools label input { width: 1.15rem; height: 1.15rem; accent-color: #0e6b61; }
+.hd-next { font-size: .95rem; margin: .2rem 0 0; }
+.hd-month { font-size: 1.15rem; margin: 1.6rem 0 .7rem; color: #0b2f2a; border: 0; }
+.hd-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: .8rem; }
+.hd-card { display: flex; gap: .8rem; align-items: center; text-align: left; background: #fff; border: 1px solid #e3ebe8; border-left: 5px solid var(--c); border-radius: .9rem; padding: .8rem; cursor: pointer; transition: transform .2s, box-shadow .2s; font: inherit; color: inherit; min-height: 76px; }
+.hd-card:hover, .hd-card:focus-visible { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(11,47,42,.12); }
+.hd-ico { flex: none; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: color-mix(in srgb, var(--c) 14%, #fff); }
+.hd-ico svg, .hd-badge svg { width: 26px; height: 26px; fill: none; stroke: var(--c); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.hd-card:hover .hd-ico svg { animation: hd-pop .5s; }
+.hd-ct b { display: block; font-size: .95rem; line-height: 1.25; }
+.hd-ct small { color: #5f6f69; }
+/* one day */
+.hd-dlg { width: min(680px, 100vw - 24px); max-height: calc(100vh - 24px); padding: 0; border: 0; border-radius: 1.2rem; box-shadow: 0 30px 80px rgba(0,0,0,.3); overflow: auto; }
+.hd-dlg::backdrop { background: rgba(8,30,27,.55); }
+.hd-top { position: relative; padding: 1rem 1.2rem .8rem; background: linear-gradient(160deg, color-mix(in srgb, var(--c) 22%, #fff), #fff); }
+.hd-stage { position: relative; height: 150px; display: flex; justify-content: center; }
+.hd-scene { height: 150px; width: auto; }
+.hd-badge { position: absolute; right: 14%; top: 10px; width: 64px; height: 64px; border-radius: 50%; background: #fff; display: grid; place-items: center; box-shadow: 0 6px 18px rgba(0,0,0,.12); }
+.hd-badge svg { width: 36px; height: 36px; }
+.hd-x { position: absolute; top: .6rem; right: .7rem; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255,255,255,.85); font-size: 1.6rem; line-height: 1; cursor: pointer; }
+.hd-when { margin: .3rem 0 0; color: #4b5d57; font-size: .9rem; }
+.hd-top h2 { margin: .1rem 0 0; font-size: 1.45rem; border: 0; }
+.hd-body { padding: .2rem 1.2rem 1.2rem; }
+.hd-body h3 { font-size: 1rem; margin: 1rem 0 .5rem; }
+.hd-about { font-size: 1.05rem; }
+.hd-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: .6rem; }
+.hd-fact { position: relative; min-height: 130px; border: 0; border-radius: .9rem; padding: 0; background: none; perspective: 900px; cursor: pointer; font: inherit; text-align: left; }
+.hd-front, .hd-back { position: absolute; inset: 0; border-radius: .9rem; padding: .8rem; backface-visibility: hidden; transition: transform .55s cubic-bezier(.2,.8,.2,1); display: flex; flex-direction: column; justify-content: center; }
+.hd-front { background: var(--c); color: #fff; font-weight: 800; font-size: 1.1rem; align-items: center; }
+.hd-front::after { content: 'Tap to reveal'; font-weight: 500; font-size: .8rem; opacity: .85; margin-top: .3rem; }
+.hd-back { background: #fff; border: 2px solid var(--c); transform: rotateY(180deg); font-size: .92rem; overflow: auto; }
+.hd-back small { display: block; margin-top: .4rem; color: #5f6f69; font-size: .75rem; }
+.hd-fact[aria-expanded=true] .hd-front { transform: rotateY(-180deg); }
+.hd-fact[aria-expanded=true] .hd-back { transform: rotateY(0); }
+.hd-do { padding-left: 1.2rem; }
+.hd-do li { margin: .25rem 0; }
+.hd-links { display: flex; flex-wrap: wrap; gap: .5rem; margin: .9rem 0 0; }
+.hd-btn { display: inline-flex; align-items: center; min-height: 44px; padding: .5rem 1rem; border-radius: 999px; border: 1px solid #0e6b61; color: #0e6b61; background: #fff; font-weight: 700; font-size: .9rem; text-decoration: none; cursor: pointer; }
+.hd-btn.p { background: #0e6b61; color: #fff; }
+.hd-small { color: #5f6f69; font-size: .82rem; }
+/* the characters act when a day opens */
+.hd-stage.go .hd-arm { transform-origin: 68px 62px; animation: hd-wave 1.2s ease-in-out 2; }
+.hd-stage.go .hd-scene > g { animation: hd-rise .6s cubic-bezier(.2,.8,.2,1) both; }
+.hd-stage.go .hd-scene > g:nth-of-type(2) { animation-delay: .1s; } .hd-stage.go .hd-scene > g:nth-of-type(3) { animation-delay: .2s; }
+.hd-stage.go .hd-fly svg { animation: hd-fly 2.4s ease-in-out infinite; }
+.hd-stage.go .hd-spin svg { animation: hd-spin 8s linear infinite; }
+.hd-stage.go .hd-beat svg { animation: hd-beat 1.1s ease-in-out infinite; }
+.hd-stage.go .hd-fall svg { animation: hd-fall 1.6s ease-in infinite; }
+.hd-stage.go .hd-breathe svg { animation: hd-breathe 3s ease-in-out infinite; }
+.hd-stage.go .hd-push svg { animation: hd-push 1.8s ease-in-out infinite; }
+.hd-stage.go .hd-sway svg, .hd-stage.go .hd-bob svg, .hd-stage.go .hd-float svg { animation: hd-float 2.6s ease-in-out infinite; }
+@keyframes hd-wave { 0%,100% { transform: rotate(0) } 25% { transform: rotate(-18deg) } 75% { transform: rotate(12deg) } }
+@keyframes hd-rise { from { transform: translateY(30px); opacity: 0 } }
+@keyframes hd-fly { 0%,100% { transform: translate(0,0) rotate(0) } 25% { transform: translate(6px,-6px) rotate(8deg) } 50% { transform: translate(-4px,-2px) rotate(-6deg) } 75% { transform: translate(4px,4px) rotate(4deg) } }
+@keyframes hd-spin { to { transform: rotate(360deg) } }
+@keyframes hd-beat { 0%,100% { transform: scale(1) } 15% { transform: scale(1.18) } 30% { transform: scale(1) } 45% { transform: scale(1.12) } }
+@keyframes hd-fall { 0% { transform: translateY(-8px); opacity: 0 } 30% { opacity: 1 } 80% { transform: translateY(3px) } 100% { transform: translateY(3px); opacity: 0 } }
+@keyframes hd-breathe { 0%,100% { transform: scale(.92) } 50% { transform: scale(1.08) } }
+@keyframes hd-push { 0%,100% { transform: translate(0,0) } 50% { transform: translate(-4px,4px) } }
+@keyframes hd-float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-5px) } }
+@keyframes hd-pop { 50% { transform: scale(1.2) rotate(-6deg) } }
+@media (prefers-reduced-motion: reduce) { .hd-card, .hd-front, .hd-back { transition: none } .hd-stage *, .hd-card svg { animation: none !important } }
+@media (max-width: 480px) { .hd-cards { grid-template-columns: 1fr; } .hd-dlg { width: 100vw; max-height: 100vh; border-radius: 1rem 1rem 0 0; margin-bottom: 0; } }
+</style>
+<p class="hd-lead">Every public health day of 2027, in one place. Tap a day to see what it is for, facts from WHO, the UN, the Ministry of Health and other official sources (each with its reference), and what you can do. Dates and themes can change, so check the organiser's announcement too. <a href="public_health_calendar.html">Add the days to your calendar</a>.</p>
+<div id="hd-app"><p>Loading the health days…</p></div>
+<script src="health-days.js?v=1"></script>
+```

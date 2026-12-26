@@ -67,6 +67,10 @@ project:
     - firebase-config.json
     - CNAME
     - data/calendar-2027.json
+    - data/health-days-2027.json
+    - data/ai_status.json
+    - consortium.css
+    - health-days.js
     - data/epinava-health-calendar-2027.ics
     - data/festivals-2027.json
     - data/epinava-festivals-2027.ics

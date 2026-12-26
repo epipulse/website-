@@ -188,7 +188,7 @@
   const inIndia = (d, o) => new Date(d + 'T00:00Z').toLocaleDateString('en-IN', Object.assign({timeZone: 'UTC', day: 'numeric', month: 'long'}, o));
   const contrast = (a, b) => (Math.max(a, b) + .05) / (Math.min(a, b) + .05);
   function strip() {
-    const meta = document.querySelector('meta[name="quarto:offset"]'), base = (meta ? meta.content : './') + 'public_health_calendar.html#';
+    const meta = document.querySelector('meta[name="quarto:offset"]'), base = (meta ? meta.content : './') + 'public_health_days.html#';
     const el = (tag, text, more) => Object.assign(document.createElement(tag), {textContent: text}, more);
     const box = el('div', '', {id: 'epinava-day', className: quiet ? 'quiet' : ''}), long = day[2] !== day[3];
     box.setAttribute('role', 'note');
@@ -198,7 +198,7 @@
     const p = el('p', long ? '' : 'Today is ');
     p.append(el('a', day[1].replace(/ \(.*\)$/, ''), {href: base + day[0]}));
     if (long) p.append(` is on until ${inIndia(day[3])}`);
-    p.append(quiet ? '. The site is in quiet colours for it.' : `, so the site is ${/^(WHO|iodine)/.test(day[5]) ? 'in ' + day[5] : day[5]}.`);
+    p.append('.');
     // On a quiet day only other one-day events are named, not the week or month around it
     const also = on.slice(1).filter(d => !quiet || length(d) <= length(day)).map(d => el('a', d[1].replace(/ \(.*\)$/, ''), {href: base + d[0]}));
     if (also.length) {
@@ -232,6 +232,39 @@
       else if (n.nodeName === 'LINK' && /stylesheet/i.test(n.rel)) n.addEventListener('load', all);
     }
   }).observe(document.documentElement, {childList: true, subtree: true});
+  /* ---- once a day, a small card that opens the day's explainer (Health days explained) ----
+     Shown once per reader per day, easy to close, never on the explainer page itself or in the installed apps. */
+  const GLAD = /Doctors|Nurses|Women's Day|Youth Day|Science Day|Yoga|Sports Day|Girl Child|Women and Girls in Science|Older Persons/;
+  function popup() {
+    if (/public_health_days|\/calc\//.test(location.pathname) || matchMedia('(display-mode: standalone)').matches) return;
+    const KEY = 'epinava-day-card', seen = (() => { try { return localStorage.getItem(KEY); } catch (e) { return today + day[0]; } })();
+    if (!asked && seen === today + day[0]) return;
+    if (!asked) try { localStorage.setItem(KEY, today + day[0]); } catch (e) { /* private window: shown again next time */ }
+    const meta = document.querySelector('meta[name="quarto:offset"]'), name = day[1].replace(/ \(.*\)$/, '');
+    const card = document.createElement('div'); card.id = 'epinava-day-card'; card.setAttribute('role', 'dialog'); card.setAttribute('aria-label', name);
+    card.style.setProperty('--b', day[4]);
+    const long = day[2] !== day[3];
+    card.innerHTML = `<button type="button" aria-label="Close">\u00D7</button><b></b><span></span><a></a>`;
+    card.querySelector('b').textContent = GLAD.test(name) ? 'Happy ' + name + '!' : (long ? name + ' is on' : 'Today is ' + name);
+    card.querySelector('span').textContent = 'What it is for, the key facts, and what you can do.';
+    const a = card.querySelector('a'); a.textContent = 'See it explained \u2192'; a.href = (meta ? meta.content : './') + 'public_health_days.html#' + day[0];
+    const shut = () => { card.classList.remove('in'); setTimeout(() => card.remove(), 300); };
+    card.querySelector('button').onclick = shut;
+    addEventListener('keydown', e => { if (e.key === 'Escape') shut(); });
+    document.body.append(card); requestAnimationFrame(() => card.classList.add('in'));
+    setTimeout(() => { if (card.isConnected && !card.matches(':hover,:focus-within')) shut(); }, 20000);
+  }
+  const pcss = document.createElement('style');
+  pcss.textContent = `#epinava-day-card{position:fixed;z-index:1050;right:16px;bottom:16px;width:min(340px,calc(100vw - 32px));background:#fff;border-radius:16px;border-top:6px solid var(--b);box-shadow:0 18px 50px rgba(0,0,0,.25);padding:14px 16px 16px;display:grid;gap:6px;font-size:.95rem;transform:translateY(130%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+#epinava-day-card.in{transform:none}
+#epinava-day-card b{font-size:1.08rem;padding-right:34px;color:#10201c}
+#epinava-day-card span{color:#4b5d57}
+#epinava-day-card a{justify-self:start;margin-top:4px;background:#0e6b61;color:#fff;border-radius:999px;padding:.5rem 1rem;font-weight:700;text-decoration:none}
+#epinava-day-card button{position:absolute;top:6px;right:8px;width:40px;height:40px;border:0;background:none;font-size:1.5rem;line-height:1;cursor:pointer;color:#4b5d57}
+@media (prefers-reduced-motion: reduce){#epinava-day-card{transition:none}}
+@media print{#epinava-day-card{display:none}}`;
+  document.head.append(pcss);
+  document.addEventListener('DOMContentLoaded', () => setTimeout(popup, 1500));
   document.addEventListener('DOMContentLoaded', () => { place(); all(); });
   window.addEventListener('load', all);
   window.EpinavaDay = {today, day, shade, contrast, lum, rgbOf, swap};      // for the tests

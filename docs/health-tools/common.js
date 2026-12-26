@@ -262,6 +262,46 @@ window.HealthTools = (function () {
   // Same made-up numbers every time
   function seeded(s) { return () => { s = (s * 1664525 + 1013904223) % 4294967296; return s / 4294967296; }; }
 
-  const api = { h, add, clear, fill, field, select, number, tabs, num, dayNumber, parseCsv, toCsv, saveButtons, filePanel, preview, table, bars, chart, chartScale, ticks, saveFile, ordinal, pctText, rupees, signed, seeded };
+  /* ---- survey mode: many people, one after another, then one CSV ----
+     Switched on in the app's Help. Each person's result is added to that calculator's list, which is kept on this device
+     (localStorage) after every entry, so a reload or a closed tab loses nothing. The list stays until the person clears it,
+     and leaving the page with people not yet downloaded asks first. Nothing is sent to Epinava. */
+  const SKEY = 'epinava-survey-v1', smem = {};
+  const sload = () => { try { return JSON.parse(localStorage.getItem(SKEY)) || { on: false, lists: {} }; } catch (e) { return smem.d || { on: false, lists: {} }; } };
+  const ssave = (d) => { smem.d = d; try { localStorage.setItem(SKEY, JSON.stringify(d)); return true; } catch (e) { return false; } };
+  // Calculators where each result is one person in a survey (not EDD, sample size, rates or test accuracy)
+  const SURVEY_TOOLS = ['growth', 'muac', 'bmi', 'ses', 'idrs', 'cbac', 'phq9', 'gds15', 'katz', 'audit', 'ftnd', 'diet', 'house', 'vaccines'];
+  const survey = {
+    tools: SURVEY_TOOLS,
+    on: () => !!sload().on,
+    set: (v) => { const d = sload(); d.on = !!v; ssave(d); document.dispatchEvent(new CustomEvent('ht-survey')); },
+    list: (tool) => sload().lists[tool] || { name: tool, rows: [], saved: 0 },
+    // rep: the calculator's report ({ title, who, date, rows: [{ name, value, score, word, plain }] })
+    // fields: [[label, value]] typed or chosen on the screen (the measurements), saved before the results
+    add(tool, rep, fields) {
+      const d = sload(), l = d.lists[tool] || { name: rep.title || tool, rows: [], saved: 0 }, now = new Date();
+      const cells = [['Date', now.toLocaleDateString('en-CA')], ['Time', now.toTimeString().slice(0, 5)]].concat(fields || []);
+      if (rep.who) cells.push(['Person', rep.who]);
+      (rep.rows || []).forEach((r) => { cells.push([r.name, [r.value, r.score].filter((x) => x !== undefined && x !== null && x !== '').join(' ')]); if (r.plain || r.word) cells.push([r.name + ': result', r.plain || r.word]); });
+      l.rows.push(cells); d.lists[tool] = l;
+      const ok = ssave(d); document.dispatchEvent(new CustomEvent('ht-survey'));
+      return ok ? l.rows.length : -1;
+    },
+    remove(tool, i) { const d = sload(), l = d.lists[tool]; if (!l) return; l.rows.splice(i, 1); l.saved = Math.min(l.saved, l.rows.length); ssave(d); document.dispatchEvent(new CustomEvent('ht-survey')); },
+    clear(tool) { const d = sload(); delete d.lists[tool]; ssave(d); document.dispatchEvent(new CustomEvent('ht-survey')); },
+    unsaved: () => Object.values(sload().lists).reduce((n, l) => n + l.rows.length - (l.saved || 0), 0),
+    csv(tool) {
+      const l = survey.list(tool), names = [];
+      l.rows.forEach((r) => r.forEach((c) => { if (names.indexOf(c[0]) < 0) names.push(c[0]); }));
+      return toCsv(names, l.rows.map((r) => names.map((n) => { const c = r.find((x) => x[0] === n); return c ? c[1] : ''; })));
+    },
+    download(tool) {
+      const l = survey.list(tool), name = 'epinava-survey-' + String(l.name || tool).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '-' + new Date().toLocaleDateString('en-CA') + '.csv';
+      return saveCsv(name, survey.csv(tool)).then(() => { const d = sload(); if (d.lists[tool]) { d.lists[tool].saved = d.lists[tool].rows.length; ssave(d); } document.dispatchEvent(new CustomEvent('ht-survey')); });
+    }
+  };
+  addEventListener('beforeunload', (e) => { if (survey.unsaved() > 0) { e.preventDefault(); e.returnValue = ''; } });
+
+  const api = { h, add, clear, fill, field, select, number, tabs, num, dayNumber, parseCsv, toCsv, saveButtons, filePanel, preview, table, bars, chart, chartScale, ticks, saveFile, ordinal, pctText, rupees, signed, seeded, survey, saveCsv };
   return api;
 })();

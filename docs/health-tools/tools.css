@@ -204,3 +204,13 @@ dialog.ht-sheet { margin-top: auto; max-width: 560px; margin-left: auto; margin-
 .ht-out:empty { display: none; }
 .ht-gap > * + * { margin-top: 1rem; }
 .ht-ladder li span { text-align: right; }
+
+/* survey mode: the line above the answer, the + Survey button and the list */
+.ht-bar-fixed { flex-wrap: wrap; }
+.ht-bar-fixed .ht-sline { flex: 1 0 100%; order: -1; border: 0; border-radius: 8px; background: #e8f3ef; color: #0b5d4e; font-size: .85rem; font-weight: 600; text-align: left; padding: .35rem .6rem; }
+.ht-bar-fixed .ht-sline.left { background: #fff4d6; color: #7a4b00; }
+.ht-bar-fixed button.ht-sadd { background: #f2b632; border-color: #d99a12; color: #1d1d1d; font-weight: 700; }
+.ht-survey { max-width: 560px; }
+.ht-slist { max-height: 45vh; overflow: auto; padding-left: 1.4rem; font-size: .9rem; }
+.ht-slist li { display: flex; justify-content: space-between; gap: .6rem; align-items: center; padding: .3rem 0; border-bottom: 1px solid var(--line); }
+.ht-slist li span { min-width: 0; overflow-wrap: anywhere; }

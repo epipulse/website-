@@ -47,7 +47,13 @@ Sources: [CDC Principles of Epidemiology, Lesson 1 Section 7](https://archive.cd
 
 ## Pick a fair sample {#sample}
 
-This village has 96 houses and you can visit 24. Try each way of choosing them.
+**Why a sample size?** You rarely study everyone, so you study some people and use them to estimate what is true for all.
+
+- **Too few people:** the estimate is imprecise (a wide confidence interval), and a real difference can be missed (low power).
+- **Too many:** time, money and participants' effort are spent for little extra precision. Ethics committees ask you to justify the number.
+- **So decide it before you collect data,** from the value you expect, the precision you need (or the difference you want to detect), and the confidence and power you choose.
+
+This village has 96 houses and you can visit 24. Try each way of choosing them, then work out the number below. For comparing groups, case-control or cohort studies, use the [sample size calculator](calc/#sample).
 
 ::: {#rb-sample .rb-try}
 - **Simple random:** every house has the same chance.

@@ -118,13 +118,72 @@
     return el;
   }
 
+  // What is typed or chosen on the screen now: [[label, value]], visible fields only (not the other tab, not the bar)
+  function inputsOf(root) {
+    const out = [], seen = (el) => el.getClientRects().length > 0 && !el.closest('.ht-bar-fixed');
+    const labelOf = (i) => (i.getAttribute('aria-label') || (i.labels && i.labels[0] && i.labels[0].textContent) || (i.closest('label') && i.closest('label').textContent) || (i.closest('.ht-field') && (i.closest('.ht-field').querySelector('.ht-label') || {}).textContent) || '').trim().replace(/\s+/g, ' ').slice(0, 80);
+    root.querySelectorAll('.ht-seg, input, select, textarea').forEach((i) => {
+      if (!seen(i)) return;
+      if (i.classList.contains('ht-seg')) { const on = i.querySelector('[aria-checked="true"]'); out.push([i.getAttribute('aria-label') || 'Choice', on ? on.textContent.trim() : '']); return; }
+      if (/^(file|search|hidden|button|submit)$/.test(i.type) || (i.type === 'radio' && !i.checked)) return;
+      const label = labelOf(i); if (!label) return;
+      out.push([label, i.type === 'checkbox' ? (i.checked ? 'Yes' : 'No') : i.tagName === 'SELECT' ? ((i.selectedOptions[0] || {}).textContent || '').trim() : i.value]);
+    });
+    return out;
+  }
+
+  // ---- the survey list: who is in it, download, clear ----
+  function surveySheet(tool) {
+    const S = T.survey, body = h('div');
+    function draw() {
+      const l = S.list(tool), n = l.rows.length, left = n - (l.saved || 0);
+      const val = (r, k) => { const c = r.find((x) => x[0] === k); return c ? c[1] : ''; };
+      fill(body, h('h2', {}, 'Survey: ' + (l.name || tool)),
+        h('p', { class: left ? 'ht-warn' : 'ht-note' }, n ? n + (n === 1 ? ' person' : ' people') + (left ? ', ' + left + ' not downloaded yet. Download before you clear the list or change phones.' : ', all downloaded.') : 'No one yet. After each person, press + Survey on the answer bar.'),
+        n ? h('ol', { class: 'ht-slist' }, l.rows.map((r, i) => h('li', {}, h('span', {}, val(r, 'Date') + ' ' + val(r, 'Time') + ' \u00B7 ' + r.filter((c) => !/^(Date|Time)$/.test(c[0])).slice(0, 3).map((c) => c[1]).join(' \u00B7 ')),
+          h('button', { type: 'button', class: 'ht-link', 'aria-label': 'Remove person ' + (i + 1), onclick: () => { if (confirm('Remove this person from the survey?')) { S.remove(tool, i); draw(); } } }, 'Remove')))) : null,
+        h('div', { class: 'ht-actions' },
+          h('button', { type: 'button', class: 'ht-main', disabled: !n, onclick: () => S.download(tool).then(draw) }, 'Download CSV'),
+          h('button', { type: 'button', disabled: !n, onclick: () => {
+            const l2 = S.list(tool), left2 = l2.rows.length - (l2.saved || 0);
+            if (left2 && !confirm(left2 + ' people are not downloaded. Clearing deletes them from this phone for good. Clear anyway?')) return;
+            if (!left2 && !confirm('Clear the list? You have downloaded it.')) return;
+            S.clear(tool); draw();
+          } }, 'Clear the list'),
+          h('button', { type: 'button', onclick: () => d.close() }, 'Close')),
+        h('p', { class: 'ht-note' }, 'The list is kept only on this phone or computer, and is not sent to Epinava. It stays after a reload, until you clear it.'));
+    }
+    const d = dialog('ht-survey', 'Survey list', body); draw();
+  }
+
   // ---- the answer, always in view ----
   // set({ big, small, tone, report }) or set(null, 'what is still needed')
   function answerBar(goTo) {
     const words = h('button', { type: 'button', class: 'ht-says', onclick: () => { if (document.activeElement) document.activeElement.blur(); setTimeout(goTo, 60); } });
     const live = h('span', { class: 'ht-hidden', 'aria-live': 'polite' });
     const show = h('button', { type: 'button', class: 'ht-main' }, 'Show'), share = h('button', { type: 'button' }, 'Share');
-    const el = h('div', { class: 'ht-bar-fixed' }, words, live, show, share);
+    // survey mode (switched on in Help): add this person to the calculator's list; the list itself opens from the line above
+    const addS = h('button', { type: 'button', class: 'ht-sadd', hidden: true }, '+ Survey');
+    const sline = h('button', { type: 'button', class: 'ht-sline', hidden: true });
+    const el = h('div', { class: 'ht-bar-fixed' }, sline, words, live, show, share, addS);
+    const toolOf = () => { const v = el.closest('section[id^="view-"]'); return v ? v.id.slice(5) : /growth/.test(location.pathname) ? 'growth' : /ses_/.test(location.pathname) ? 'ses' : ''; };
+    const S = T.survey;
+    function sdraw() {
+      const t = toolOf(), on = S && S.on() && S.tools.indexOf(t) >= 0;
+      addS.hidden = !on || !report;
+      const l = on ? S.list(t) : null, n = l ? l.rows.length : 0, left = l ? n - (l.saved || 0) : 0;
+      sline.hidden = !on || (!n && !report);
+      sline.textContent = n ? n + (n === 1 ? ' person' : ' people') + ' in this survey' + (left ? ' \u00B7 ' + left + ' not downloaded' : ' \u00B7 all downloaded') + ' \u00B7 Open' : 'Survey mode is on: press + Survey after each person';
+      sline.classList.toggle('left', left > 0);
+    }
+    addS.addEventListener('click', () => {
+      if (!report) return;
+      const n = S.add(toolOf(), report(), inputsOf(el.closest('section[id^="view-"]') || el.closest('.ht-panel') || el.parentNode));
+      addS.textContent = n < 0 ? 'Not saved!' : 'Added \u2713'; setTimeout(() => { addS.textContent = '+ Survey'; }, 1400);
+      if (n < 0) alert('This phone did not allow saving. Download the survey now so nothing is lost.');
+    });
+    sline.addEventListener('click', () => surveySheet(toolOf()));
+    document.addEventListener('ht-survey', sdraw);
     // A tap here must not close the keyboard first, or the bar moves away from under the finger
     el.addEventListener('mousedown', (e) => e.preventDefault());
     let report = null, timer;
@@ -132,7 +191,7 @@
     share.addEventListener('click', () => report && shareSheet(report()));
     el.set = (a, need) => {
       clearTimeout(timer);
-      report = a && a.report || null; show.hidden = share.hidden = !report;
+      report = a && a.report || null; show.hidden = share.hidden = !report; sdraw();
       el.className = 'ht-bar-fixed ' + (a ? a.tone || 'ok' : 'wait');
       fill(words, a ? [h('b', {}, a.big), a.small ? h('span', {}, a.small) : null] : h('span', {}, need || ''));
       el.hidden = !a && !need; setTimeout(keepClear, 0);
