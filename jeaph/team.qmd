@@ -37,10 +37,10 @@ Pick your role. Each section says what you do, which links you use, and what to 
 
 ## Before anything: your Epinava account {#account}
 
-Every role uses one account. Open **Manuscript centre**, press *Sign in*, and use **the same email address the journal office has on record for you** (or ORCID). We email you a one-time code; there is no password. Once you are signed in, the tabs you need appear by themselves: *Reviewer centre* for reviewers, *Editor centre* for editors.
+Every role uses one account. Open **Manuscript portal**, press *Sign in*, and use **the same email address the journal office has on record for you** (or ORCID). We email you a one-time code; there is no password. Once you are signed in, the tabs you need appear by themselves: *Reviewer dashboard* for reviewers, *Editor dashboard* for editors.
 
 ```{=html}
-<div class="tg-tools"><a href="portal.html">Open Manuscript centre</a><a class="l" href="../profile.html">Your Epinava profile</a></div>
+<div class="tg-tools"><a href="portal.html">Open Manuscript portal</a><a class="l" href="../profile.html">Your Epinava profile</a></div>
 ```
 
 ::: {.tg-box}
@@ -63,18 +63,18 @@ Every role uses one account. Open **Manuscript centre**, press *Sign in*, and us
 **Your tools**
 
 ```{=html}
-<div class="tg-tools"><a href="portal.html#editor">Editor centre</a><a class="l" href="for-reviewers.html">What reviewers assess</a><a class="l" href="path.html">The evidence-to-action path</a><a class="l" href="policies.html">Editorial policies</a></div>
+<div class="tg-tools"><a href="portal.html#editor">Editor dashboard</a><a class="l" href="for-reviewers.html">What reviewers assess</a><a class="l" href="path.html">The evidence-to-action path</a><a class="l" href="policies.html">Editorial policies</a></div>
 ```
 
 **How it works, step by step**
 
 1. You get an email from the office (**E1**) with the manuscript number and a view-only Drive folder with the files.
-2. Open **Manuscript centre → Editor centre**. Each manuscript shows its status, the reviewers, their due dates and recommendations.
+2. Open **Manuscript portal → Editor dashboard**. Each manuscript shows its status, the reviewers, their due dates and recommendations.
 3. Press **Read and recommend**. Read the blinded manuscript and the reviewers' reports (they open inside the card), write your recommendation and the note for the authors. You can save a draft and come back.
 4. Press send. The office turns your recommendation into the decision letter and sends it. You do not email authors yourself.
-5. For a revision, the manuscript comes back to *Editor centre* as version 2, with the authors' response.
+5. For a revision, the manuscript comes back to *Editor dashboard* as version 2, with the authors' response.
 
-**Your first week:** sign in to Manuscript centre, read [what reviewers assess](for-reviewers.html) and the [editorial policies](policies.html), and tell the office the topics you can handle and any months you are away.
+**Your first week:** sign in to Manuscript portal, read [what reviewers assess](for-reviewers.html) and the [editorial policies](policies.html), and tell the office the topics you can handle and any months you are away.
 
 ## Reviewer {#reviewer}
 
@@ -87,13 +87,13 @@ Every role uses one account. Open **Manuscript centre**, press *Sign in*, and us
 **Your tools**
 
 ```{=html}
-<div class="tg-tools"><a href="portal.html#reviewer">Reviewer centre</a><a class="l" href="for-reviewers.html">Reviewer guidelines</a><a class="l" href="../reviewer_training.html">Free reviewer training</a></div>
+<div class="tg-tools"><a href="portal.html#reviewer">Reviewer dashboard</a><a class="l" href="for-reviewers.html">Reviewer guidelines</a><a class="l" href="../reviewer_training.html">Free reviewer training</a></div>
 ```
 
 **How it works, step by step**
 
 1. You get an invitation email (**R1**) with the title and abstract, but no author names (the review is double-blind).
-2. Open **Manuscript centre → Reviewer centre** and press **Accept** or **Decline**.
+2. Open **Manuscript portal → Reviewer dashboard** and press **Accept** or **Decline**.
 3. After you accept, press **Start review**. The review form shows the blinded manuscript link and the questions: summary, major issues, minor issues, the Action Map, confidential comments for the editor, and your recommendation.
 4. Your answers are saved as a draft as you go. Press **Submit review** when you are done. You get a thank-you email (**R5**) and, later, the outcome.
 5. Your review certificates are on the [reviewer guidelines page](for-reviewers.html#recognition), and you can choose to be thanked by name.
@@ -114,7 +114,7 @@ You run the journal's day-to-day work. Everything happens in the **JEAPH tracker
 **Your tools**
 
 ```{=html}
-<div class="tg-tools"><a href="portal.html">Manuscript centre</a><a class="l" href="editorial-workflow.html">How the journal works</a><a class="l" href="publishing.html">How publishing works</a><a class="l" href="https://github.com/epipulse/website-/actions/workflows/jeaph-zenodo.yml" target="_blank" rel="noopener">Zenodo DOI button</a></div>
+<div class="tg-tools"><a href="portal.html">Manuscript portal</a><a class="l" href="editorial-workflow.html">How the journal works</a><a class="l" href="publishing.html">How publishing works</a><a class="l" href="https://github.com/epipulse/website-/actions/workflows/jeaph-zenodo.yml" target="_blank" rel="noopener">Zenodo DOI button</a></div>
 ```
 
 **The tracker, step by step** (always select the manuscript's row first)
@@ -142,7 +142,7 @@ Reminders to editors and reviewers go out by themselves every day (*Run daily re
 - Overall editorial responsibility and the journal's policies.
 - Choose the handling editor for each manuscript (the office sends E1 for you), and handle papers where other editors have a conflict.
 - Final decisions on appeals and complaints; corrections, expressions of concern and retractions, following COPE.
-- Approve new reviewers and editors: applications appear in **Manuscript centre → Editorial office**, where you can also change anyone's role or switch them off.
+- Approve new reviewers and editors: applications appear in **Manuscript portal → Editorial office**, where you can also change anyone's role or switch them off.
 
 ```{=html}
 <div class="tg-tools"><a href="portal.html#owner">Editorial office</a><a class="l" href="policies.html">Editorial policies</a><a class="l" href="editorial-board.html">Editorial board</a></div>
@@ -166,7 +166,7 @@ You turn an accepted, copyedited manuscript into a JEAPH article (web page and P
 
 ## Welcome messages for new members {#welcome-messages}
 
-For the journal office: when someone joins, first add them in **Manuscript centre → Editorial office** (name, email, role), then copy their message below and send it from the journal's email. Each message links straight to their section of this page.
+For the journal office: when someone joins, first add them in **Manuscript portal → Editorial office** (name, email, role), then copy their message below and send it from the journal's email. Each message links straight to their section of this page.
 
 ```{=html}
 <div class="tg-msg" id="m-editor"><button class="tg-copy" data-c="m-editor">Copy</button>Subject: Welcome to the JEAPH editorial board
@@ -176,8 +176,8 @@ Dear [name],
 Welcome to the Journal of Evidence and Action in Public Health as [associate editor, topic]. Thank you for joining us.
 
 Everything you need is in one place: https://epinava.org/jeaph/team.html#editor
-1. Sign in at https://epinava.org/jeaph/portal.html with this email address (a one-time code, no password). Your "Editor centre" tab will show the manuscripts we give you.
-2. When we assign a manuscript, you get an email with a view-only folder. Press "Read and recommend" on Editor centre to read it and send your recommendation.
+1. Sign in at https://epinava.org/jeaph/portal.html with this email address (a one-time code, no password). Your "Editor dashboard" tab will show the manuscripts we give you.
+2. When we assign a manuscript, you get an email with a view-only folder. Press "Read and recommend" on Editor dashboard to read it and send your recommendation.
 3. Please reply with the topics you can handle and any months you are away.
 
 With regards,
@@ -190,7 +190,7 @@ Dear [name],
 Thank you for joining the JEAPH reviewer pool.
 
 How it works: https://epinava.org/jeaph/team.html#reviewer
-1. When we invite you, you get an email with the title and abstract. Sign in at https://epinava.org/jeaph/portal.html with this email address and press Accept or Decline under "Reviewer centre" within 3 days.
+1. When we invite you, you get an email with the title and abstract. Sign in at https://epinava.org/jeaph/portal.html with this email address and press Accept or Decline under "Reviewer dashboard" within 3 days.
 2. Press "Start review": the form and the blinded manuscript open there. Your review is due within 21 days.
 3. New to peer review? Our free training takes about an hour: https://epinava.org/reviewer_training.html
 

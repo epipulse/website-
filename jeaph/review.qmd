@@ -70,13 +70,13 @@ main.content{max-width:none!important;padding:0 .6rem!important;margin:0!importa
   let info = null, rep = {lines: [], general: {}, recommendation: '', confidential: '', closing: ''}, pages = [], dirty = false, side = 'lines';
 
   if (!token()) { root.innerHTML = `<div class="rv-empty" style="margin:2rem auto;max-width:560px">Please <a href="../research_consortium.html?signin=1&back=${encodeURIComponent(location.pathname + location.search)}">sign in</a> first.</div>`; return; }
-  if (!ROW && !MID) { root.innerHTML = '<div class="rv-empty">Open this page from <a href="portal.html">Manuscript centre</a>.</div>'; return; }
+  if (!ROW && !MID) { root.innerHTML = '<div class="rv-empty">Open this page from <a href="portal.html">Manuscript portal</a>.</div>'; return; }
 
   async function start() {
     try {
       if (EDITOR) { const d = await call('editing'); info = d.manuscripts.find(m => m.id === MID); if (!info) throw new Error('This manuscript is not assigned to you.'); }
-      else { const d = await call('reviews'); info = d.reviews.find(r => r.row === ROW); if (!info) throw new Error('This review is not in your account.'); if (info.status !== 'Accepted') throw new Error(info.status === 'Report received' ? 'You have already submitted this review. Thank you!' : 'Accept the invitation first, on Manuscript centre.'); }
-    } catch (e) { root.innerHTML = `<div class="rv-empty" style="margin:2rem auto;max-width:560px">${esc(e.message)} <a href="portal.html">Back to Manuscript centre</a></div>`; return; }
+      else { const d = await call('reviews'); info = d.reviews.find(r => r.row === ROW); if (!info) throw new Error('This review is not in your account.'); if (info.status !== 'Accepted') throw new Error(info.status === 'Report received' ? 'You have already submitted this review. Thank you!' : 'Accept the invitation first, on Manuscript portal.'); }
+    } catch (e) { root.innerHTML = `<div class="rv-empty" style="margin:2rem auto;max-width:560px">${esc(e.message)} <a href="portal.html">Back to Manuscript portal</a></div>`; return; }
     let local = null; try { local = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
     const server = info.draft; rep = Object.assign(rep, (local && (!server || (local.saved || 0) >= (server.saved || 0))) ? local : server || {});
     rep.lines = rep.lines || []; rep.general = rep.general || {};
@@ -219,7 +219,7 @@ main.content{max-width:none!important;padding:0 .6rem!important;margin:0!importa
     try {
       const r = await call(EDITOR ? 'edreport' : 'report', Object.assign(EDITOR ? {id: MID} : {row: ROW}, {report: rep, submit: !!submit}));
       dirty = false;
-      if (submit) { try { localStorage.removeItem(KEY); } catch (e) {} root.innerHTML = `<div class="rv-empty" style="margin:2rem auto;max-width:560px;font-size:1rem"><b>${esc(r.message)}</b><br><br><a class="rv-b p" href="portal.html${EDITOR ? '#editor' : '#reviewer'}">Back to Manuscript centre</a></div>`; return; }
+      if (submit) { try { localStorage.removeItem(KEY); } catch (e) {} root.innerHTML = `<div class="rv-empty" style="margin:2rem auto;max-width:560px;font-size:1rem"><b>${esc(r.message)}</b><br><br><a class="rv-b p" href="portal.html${EDITOR ? '#editor' : '#reviewer'}">Back to Manuscript portal</a></div>`; return; }
       if (!quiet) { if (msg) say('ok', 'Draft saved.'); else { btn.textContent = 'Saved ✓'; setTimeout(() => { btn.textContent = 'Save draft'; }, 2000); } }
     } catch (e) { if (!quiet) say('bad', e.signIn ? 'Please sign in again (your draft is kept on this device).' : e.message); }
     if (btn) btn.disabled = false;

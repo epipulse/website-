@@ -49,13 +49,13 @@ website:
           - href: publishing.qmd
             text: How publishing works
           - href: portal.qmd
-            text: "Manuscript centre: follow and revise"
+            text: "Manuscript portal: follow and revise"
           - href: status.qmd
             text: Manuscript status
       - text: Reviewers
         menu:
           - href: portal.qmd#reviewer
-            text: "Reviewer centre (sign in)"
+            text: "Reviewer dashboard (sign in)"
           - href: for-reviewers.qmd
             text: Reviewer guidelines
           - href: join.qmd
@@ -77,8 +77,8 @@ website:
         text: "← Epinava"
         aria-label: Back to the Epinava website
       - href: portal.qmd
-        text: Manuscript centre
-        aria-label: "Manuscript centre: submissions, reviews and editing"
+        text: Manuscript portal
+        aria-label: "Manuscript portal: submissions, reviews and editing"
       - href: submit.qmd
         text: Submit
         aria-label: Submit a manuscript

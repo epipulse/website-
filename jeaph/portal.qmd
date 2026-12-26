@@ -1,5 +1,5 @@
 ---
-title: "Manuscript centre"
+title: "Manuscript portal"
 description: "Your JEAPH desk: follow your submissions and upload revisions, review manuscripts, handle manuscripts as an editor."
 toc: false
 page-layout: full
@@ -61,7 +61,7 @@ details.pt-rep{border:1px solid #e1eae6;border-radius:12px;padding:.5rem .8rem;m
   const STEP = [0,1,1,1,2,2,3,3,3,4,5,5,5,6,7,7,7,7,8,4,4];
 
   function signin() {
-    box.innerHTML = `<div class="pt-head"><h1>Manuscript centre</h1></div><div class="pt-card"><h3>Sign in to your JEAPH desk</h3>
+    box.innerHTML = `<div class="pt-head"><h1>Manuscript portal</h1></div><div class="pt-card"><h3>Sign in to your JEAPH desk</h3>
       <p>One account for everything: follow and revise your submissions, review manuscripts, and handle manuscripts as an editor. Sign in with your email (we send a one-time code, no password) or with ORCID. Use the same email address the journal writes to.</p>
       <div class="pt-row"><a class="pt-btn" href="../research_consortium.html?signin=1&back=${encodeURIComponent(location.pathname)}">Sign in</a><a class="pt-btn l" href="submit.html">Submit a manuscript</a><a class="pt-btn l" href="status.html">Track without signing in</a></div></div>`;
   }
@@ -70,10 +70,10 @@ details.pt-rep{border:1px solid #e1eae6;border-radius:12px;padding:.5rem .8rem;m
   async function start() {
     if (!token()) return signin();
     try { me = await call('me'); } catch (e) { if (e.message !== 'signin') box.innerHTML = `<div class="pt-empty">${esc(e.message)} Please try again in a minute.</div>`; return; }
-    const R = me.roles, tabs = [['author', 'Author centre', R.author || true], ['reviewer', 'Reviewer centre', R.reviewer], ['editor', 'Editor centre', R.editor], ['owner', 'Editorial office', R.owner]].filter(x => x[2]);
+    const R = me.roles, tabs = [['author', 'Author dashboard', R.author || true], ['reviewer', 'Reviewer dashboard', R.reviewer], ['editor', 'Editor dashboard', R.editor], ['owner', 'Editorial office', R.owner]].filter(x => x[2]);
     const want = (location.hash || '').slice(1);
     tab = tabs.some(t => t[0] === want) ? want : (tabs.find(t => me.waiting[t[0]]) || tabs.find(t => t[0] !== 'author' || R.author) || tabs[0])[0];
-    box.innerHTML = `<div class="pt-head"><div><h1>Manuscript centre</h1><div class="pt-who">Signed in as ${esc(me.who.name || me.who.email)}${me.who.orcid ? ' · ORCID ' + esc(me.who.orcid) : ''}</div></div><a class="pt-btn l" href="submit.html">+ New submission</a></div>
+    box.innerHTML = `<div class="pt-head"><div><h1>Manuscript portal</h1><div class="pt-who">Signed in as ${esc(me.who.name || me.who.email)}${me.who.orcid ? ' · ORCID ' + esc(me.who.orcid) : ''}</div></div><a class="pt-btn l" href="submit.html">+ New submission</a></div>
       <div class="pt-tabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" data-tab="${k}" aria-selected="${k === tab}">${l}${me.waiting[k] ? `<b>${me.waiting[k]}</b>` : ''}</button>`).join('')}</div><div id="pt-body"></div>`;
     box.querySelector('.pt-tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (b) show(b.dataset.tab); });
     show(tab);
