@@ -44,12 +44,12 @@
   {
    "k": "-",
    "lab": "Ready-made part",
-   "say": "How this list works"
+   "say": "How to use"
   },
   {
-   "k": "p",
-   "lab": "Text",
-   "t": "Calls for proposals, grants, fellowships, CSR and NGO funding, workshops, courses and conferences for public health, in one place. **Standing programmes** are funders and training providers we have checked by hand; **latest calls** are new announcements gathered every morning from funders' and organisers' own pages and shown once a person on our team has checked them. Choose where you are applying from to see the calls you can use. Calls are removed automatically after their closing date; where a headline does not state the date, the card says so and you can filter by how recently the call was announced. Always confirm eligibility and deadlines on the official page before applying. Epinava is not affiliated with these organisations. See also [Public health news](public_health_news.qmd) and the [Health calendar](public_health_calendar.qmd)."
+   "k": "l",
+   "lab": "List",
+   "t": "- **Choose a tab:** Funding, Courses or Events.\n- **Filters:** set where you are applying from and your area, so you only see calls you can use.\n- **Closing dates** are on every card, and calls go away after their date. Always check the official page before applying.\n- **New calls** are added every morning after our team checks them."
   },
   {
    "k": "-",

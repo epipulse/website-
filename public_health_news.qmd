@@ -6,15 +6,19 @@ page-layout: full
 ---
 
 ```{=html}
-<link rel="stylesheet" href="feeds.css?v=4">
+<link rel="stylesheet" href="feeds.css?v=5">
 <div class="fd-hero"><h1>Public health news</h1><p>Headlines from WHO, CDC, ECDC, the Ministry of Health and Indian news, refreshed every morning and checked by our team.</p></div>
 <nav class="fd-tabs" aria-label="News and opportunities"><a href="public_health_news.html" data-tab="news" aria-current="page" title="Public health news" aria-label="Public health news"><span class="fd-ic"><svg viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 13h7M7 17h4"/></svg></span><span class="fd-lb">News</span></a><a href="listen.html" data-tab="listen" title="Listen and watch" aria-label="Listen and watch"><span class="fd-ic"><svg viewBox="0 0 24 24"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="5" height="7" rx="2"/><rect x="16" y="14" width="5" height="7" rx="2"/></svg></span><span class="fd-lb">Listen</span></a><a href="opportunities.html?tab=calls" data-tab="calls" title="Calls and funding" aria-label="Calls and funding"><span class="fd-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v10M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.6-.6-3-1.6"/></svg></span><span class="fd-lb">Funding</span></a><a href="opportunities.html?tab=workshops" data-tab="workshops" title="Workshops and courses" aria-label="Workshops and courses"><span class="fd-ic"><svg viewBox="0 0 24 24"><path d="M3 9l9-4 9 4-9 4z"/><path d="M7 11v4c0 1.5 2.2 3 5 3s5-1.5 5-3v-4"/></svg></span><span class="fd-lb">Courses</span></a><a href="opportunities.html?tab=conferences" data-tab="conferences" title="Conferences" aria-label="Conferences"><span class="fd-ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 2.7-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.5c2.6 0 4.5 1.6 4.5 4.5"/></svg></span><span class="fd-lb">Events</span></a><a href="public_health_calendar.html" data-tab="calendar" title="Health calendar 2027" aria-label="Health calendar 2027"><span class="fd-ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span class="fd-lb">Calendar</span></a></nav>
 ```
 
 ::: {.fd-about}
-<details><summary>How this page works</summary>
+<details><summary>How to use</summary>
 
-Headlines from **WHO, CDC, ECDC, PIB / Ministry of Health and leading Indian news outlets**, refreshed automatically every morning (06:00 IST). Tap a card to read it full screen, then swipe for the next one; each card links to the original source. Open **Preferences** to pick the topics you follow, such as NCDs or environmental health: those stories come first, and all other news follows below. **Policy updates** (in Preferences) show government and WHO decisions of the last three months. Your choice stays on this device. Looking for grants, fellowships or workshops? See [Funding, calls and workshops](opportunities.qmd). For how these updates connect to exam topics, see the [Clinico-Social Case Taking wiki](community_medicine/index.qmd).
+- **Read:** tap a story to open it full screen, then swipe up for the next one. Each story links to its source.
+- **Your topics first:** open **Preferences** and pick topics such as NCDs or maternal health. They come to the top, and the choice stays on this phone.
+- **Search:** type a word such as TB, dengue or vaccine.
+- **New headlines** arrive every morning by about 6 am IST, from WHO, CDC, ECDC, the Ministry of Health and Indian news.
+- **Listen** to the day's audio brief from the round icon above; it is ready each evening.
 
 </details>
 :::

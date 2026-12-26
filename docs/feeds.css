@@ -21,6 +21,7 @@ main.content :is(h1, h2, h3, h4, p, li, span, label, div, a, button, input, sele
 .fd-about { border: 1px solid #d5e0dc; border-radius: 14px; padding: 0 1rem; margin: .2rem 0 1rem; background: #fff; font-size: .94rem; color: #33413d; }
 .fd-about summary { cursor: pointer; font-weight: 600; color: #0e6b61; min-height: 40px; display: flex; align-items: center; }
 .fd-about p { margin: .2rem 0 .8rem; }
+.fd-about ul { margin: .2rem 0 .7rem; padding-left: 1.1rem; } .fd-about li { margin: .3rem 0; }
 .fd-about details:not([open]) > :not(summary) { display: none; }
 .fd-about > :last-child, .fd-about details > p:last-child { margin-bottom: .6rem; }
 

@@ -44,12 +44,12 @@
   {
    "k": "-",
    "lab": "Ready-made part",
-   "say": "How this page works"
+   "say": "How to use"
   },
   {
-   "k": "p",
-   "lab": "Text",
-   "t": "Headlines from **WHO, CDC, ECDC, PIB / Ministry of Health and leading Indian news outlets**, refreshed automatically every morning (06:00 IST). Tap a card to read it full screen, then swipe for the next one; each card links to the original source. Open **Preferences** to pick the topics you follow, such as NCDs or environmental health: those stories come first, and all other news follows below. **Policy updates** (in Preferences) show government and WHO decisions of the last three months. Your choice stays on this device. Looking for grants, fellowships or workshops? See [Funding, calls and workshops](opportunities.qmd). For how these updates connect to exam topics, see the [Clinico-Social Case Taking wiki](community_medicine/index.qmd)."
+   "k": "l",
+   "lab": "List",
+   "t": "- **Read:** tap a story to open it full screen, then swipe up for the next one. Each story links to its source.\n- **Your topics first:** open **Preferences** and pick topics such as NCDs or maternal health. They come to the top, and the choice stays on this phone.\n- **Search:** type a word such as TB, dengue or vaccine.\n- **New headlines** arrive every morning by about 6 am IST, from WHO, CDC, ECDC, the Ministry of Health and Indian news.\n- **Listen** to the day's audio brief from the round icon above; it is ready each evening."
   },
   {
    "k": "-",
