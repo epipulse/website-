@@ -249,6 +249,21 @@
    "edit": true
   },
   {
+   "f": "consortium.qmd",
+   "u": "consortium.html",
+   "t": "Consortium",
+   "d": "Epinava's four consortiums in one place: systematic reviews, research teams, editors and reviewers, and volunteers and learners. Teams with mentors, and every member verified.",
+   "hid": false,
+   "kind": "page",
+   "n": 33,
+   "by": [
+    "Epinava"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
    "f": "contact.qmd",
    "u": "contact.html",
    "t": "Contact and Get Involved",
@@ -279,7 +294,7 @@
    "kind": "page",
    "n": 21,
    "by": [
-    "Epinava",
+    "Consortium",
     "Research hub",
     "Reviewer training"
    ],
@@ -369,7 +384,7 @@
    "d": "Epinava is a not-for-profit public health organisation in India that turns evidence into action: research, programmes, education and the JEAPH journal.",
    "hid": false,
    "kind": "page",
-   "n": 98,
+   "n": 92,
    "by": [
     "Services"
    ],
@@ -589,6 +604,7 @@
    "kind": "page",
    "n": 51,
    "by": [
+    "Consortium",
     "Learning and mentoring",
     "Research and data",
     "Learn and tools"
@@ -606,11 +622,11 @@
    "kind": "page",
    "n": 71,
    "by": [
+    "Consortium",
     "Editors and reviewers",
     "Learning and mentoring",
     "Environmental and occupational health",
     "Research and data",
-    "Epinava",
     "Mothers and children",
     "Non-communicable diseases",
     "My profile",
@@ -632,8 +648,8 @@
    "kind": "page",
    "n": 0,
    "by": [
+    "Consortium",
     "Research and data",
-    "Epinava",
     "Mothers and children",
     "Non-communicable diseases",
     "Volunteer with Epinava"
@@ -700,6 +716,7 @@
    "kind": "page",
    "n": 135,
    "by": [
+    "Consortium",
     "Editors and reviewers",
     "Learning and mentoring"
    ],
@@ -745,9 +762,9 @@
    "kind": "page",
    "n": 78,
    "by": [
+    "Consortium",
     "Learning and mentoring",
     "Research and data",
-    "Epinava",
     "Research hub",
     "Systematic review training"
    ],
@@ -764,6 +781,7 @@
    "kind": "page",
    "n": 57,
    "by": [
+    "Consortium",
     "Learning and mentoring",
     "Research and data",
     "R and maps",
@@ -819,6 +837,7 @@
    "kind": "page",
    "n": 106,
    "by": [
+    "Consortium",
     "Learning and mentoring",
     "Environmental and occupational health",
     "Epinava",
@@ -918,12 +937,8 @@
      "line": 1
     },
     {
-     "f": "srma_consortium.qmd",
-     "text": "SRMA consortium"
-    },
-    {
-     "f": "research_consortium.qmd",
-     "text": "Research consortium"
+     "f": "consortium.qmd",
+     "text": "Consortium: all four"
     },
     {
      "f": "research_help.qmd",
