@@ -136,7 +136,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
         <li>
     <a class="dropdown-item" href="./portal.html">
- <span class="dropdown-text">Manuscript centre: follow and revise</span></a>
+ <span class="dropdown-text">Manuscript portal: follow and revise</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./status.html">
@@ -151,7 +151,7 @@ ul.task-list li input[type="checkbox"] {
     <ul class="dropdown-menu" aria-labelledby="nav-menu-reviewers">    
         <li>
     <a class="dropdown-item" href="./portal.html#reviewer">
- <span class="dropdown-text">Reviewer centre (sign in)</span></a>
+ <span class="dropdown-text">Reviewer dashboard (sign in)</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./for-reviewers.html">
@@ -198,7 +198,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./portal.html"> 
-<span class="menu-text">Manuscript centre</span></a>
+<span class="menu-text">Manuscript portal</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="./submit.html" aria-current="page"> 
@@ -246,13 +246,13 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="gjph.js"></script>
-<p>Submit online in one step: attach your files, fill in the form and press <strong>Submit manuscript</strong>. You receive your manuscript number on screen and by email straight away. No account is needed, but if you <a href="./portal.html">sign in</a> your details are filled in, and you can follow the manuscript and upload revisions on <strong>Manuscript centre</strong>.</p>
+<p>Submit online in one step: attach your files, fill in the form and press <strong>Submit manuscript</strong>. You receive your manuscript number on screen and by email straight away. No account is needed, but if you <a href="./portal.html">sign in</a> your details are filled in, and you can follow the manuscript and upload revisions on <strong>Manuscript portal</strong>.</p>
 <p>Part of the form is the <strong>Action Map</strong>, a short summary that places your work on the evidence-to-action path. Not sure which step your article belongs to? See <strong><a href="./path.html">Article levels and scope</a></strong>.</p>
 <section id="the-process" class="level2">
 <h2 class="anchored" data-anchor-id="the-process">The process</h2>
 <ol class="gj-flow">
   <li><b>Prepare</b>: an <b>anonymised manuscript</b> (no author names or affiliations; Vancouver references), a separate <b>title page</b> (authors, affiliations, corresponding author, declarations), and any figures or supplementary files. See the <a href="./for-authors.html">instructions for authors</a>.</li>
-  <li><b>Submit</b>: fill in the form below and attach the files. You get a manuscript number (JEAPH-YYYY-NNNN) at once, and an acknowledgement email. Follow it any time on <a href="portal.html">Manuscript centre</a> (sign in), or on the <a href="status.html">status page</a> with the number and your email.</li>
+  <li><b>Submit</b>: fill in the form below and attach the files. You get a manuscript number (JEAPH-YYYY-NNNN) at once, and an acknowledgement email. Follow it any time on <a href="portal.html">Manuscript portal</a> (sign in), or on the <a href="status.html">status page</a> with the number and your email.</li>
   <li><b>Editorial check</b>: scope, ethics, plagiarism screening, and an <b>Action Map check</b>: is the problem clear, is the step on the path right, and is the action or implementation claim supported?</li>
   <li><b>Peer review</b>: double-blind review by at least two reviewers, including someone from practice or programme implementation where possible.</li>
   <li><b>Revision and decision.</b></li>
@@ -562,7 +562,7 @@ GJ.load().then(data => {
       if (!res.ok) throw new Error(res.message || 'The submission was not accepted.');
       say('ok', res.held
         ? '<b>Thank you, your submission has been received.</b> It looks similar to a recent submission, so the editorial office will check it and email you your manuscript number.'
-        : `<b>Thank you, your manuscript has been submitted.</b><br>Your manuscript number is <b>${res.id}</b>. An acknowledgement has been emailed to ${val('f-email')}. You can follow it, and upload revisions, on <a href="portal.html">Manuscript centre</a>, or on the <a href="status.html">status page</a> with this number and your email address.`);
+        : `<b>Thank you, your manuscript has been submitted.</b><br>Your manuscript number is <b>${res.id}</b>. An acknowledgement has been emailed to ${val('f-email')}. You can follow it, and upload revisions, on <a href="portal.html">Manuscript portal</a>, or on the <a href="status.html">status page</a> with this number and your email address.`);
       $('gj-form').reset(); btn.style.display = 'none';
     } catch (e) {
       say('err', e.message || String(e)); btn.disabled = false;

@@ -136,7 +136,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
         <li>
     <a class="dropdown-item" href="./portal.html">
- <span class="dropdown-text">Manuscript centre: follow and revise</span></a>
+ <span class="dropdown-text">Manuscript portal: follow and revise</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./status.html">
@@ -151,7 +151,7 @@ ul.task-list li input[type="checkbox"] {
     <ul class="dropdown-menu" aria-labelledby="nav-menu-reviewers">    
         <li>
     <a class="dropdown-item" href="./portal.html#reviewer">
- <span class="dropdown-text">Reviewer centre (sign in)</span></a>
+ <span class="dropdown-text">Reviewer dashboard (sign in)</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./for-reviewers.html">
@@ -198,7 +198,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./portal.html"> 
-<span class="menu-text">Manuscript centre</span></a>
+<span class="menu-text">Manuscript portal</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./submit.html"> 
@@ -501,7 +501,7 @@ ul.task-list li input[type="checkbox"] {
       const r = await fetch(GJ.SUBMIT_URL, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify({a: 'apply', t, f, website: $('j-website').value})}).then(x => x.json());
       if (r.ok) {
         $('jn-form').querySelectorAll('fieldset').forEach(x => x.hidden = true); btn.hidden = true; $('j-copy').hidden = true;
-        $('j-ok').innerHTML = `<b>Thank you, your application has reached the journal office.</b> We reply to every application within 14 days, at ${v('j-email').replace(/[<>&"]/g, '')}.` + (t ? ' Once you are added, your reviews and certificates appear on <a href="portal.html">Manuscript centre</a>.' : ' Sign in to Epinava with the same email (or ORCID) to see your reviews on <a href="portal.html">Manuscript centre</a> once you are added.');
+        $('j-ok').innerHTML = `<b>Thank you, your application has reached the journal office.</b> We reply to every application within 14 days, at ${v('j-email').replace(/[<>&"]/g, '')}.` + (t ? ' Once you are added, your reviews and certificates appear on <a href="portal.html">Manuscript portal</a>.' : ' Sign in to Epinava with the same email (or ORCID) to see your reviews on <a href="portal.html">Manuscript portal</a> once you are added.');
         $('j-ok').style.display = 'block'; $('j-ok').scrollIntoView({block: 'center', behavior: 'smooth'}); return;
       }
       if (r.signIn || /unknown request/i.test(r.message || '')) return byMail();   // the office script is older
