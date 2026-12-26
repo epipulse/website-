@@ -24,6 +24,13 @@ import time
 import urllib.error
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
+
+# the log is a file in Windows' own code page: write it as UTF-8 so titles with ₹, “quotes” or Hindi don't stop the run
+for _s in (sys.stdout, sys.stderr):
+    try:
+        _s.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent

@@ -62,6 +62,7 @@ $run = Join-Path $Root "run.cmd"
 @echo off
 rem Epinava laptop AI: started by Windows Task Scheduler. The log is in $Root\last-run.txt
 set OLLAMA_MODELS=$Models
+set PYTHONIOENCODING=utf-8
 set EPINAVA_MODEL=$Model
 set PLAYWRIGHT_BROWSERS_PATH=$Browsers
 tasklist /fi "imagename eq ollama.exe" | find /i "ollama.exe" >nul || start "" /b "$exe" serve
