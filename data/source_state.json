@@ -2019,14 +2019,16 @@
     "place": "",
     "open_to": "Any country",
     "open_countries": "",
-    "audience": [],
+    "audience": [
+     "Researchers & scientists"
+    ],
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "The World Congress of Epidemiology in Medellín, Colombia, invites researchers to share findings and connect globally.",
+    "note": "Attend the World Congress of Epidemiology in Medellín, Colombia, to connect with global researchers and share findings.",
     "url": "https://wcepidemiology.org/submissions",
     "source_page": "https://wcepidemiology.org/",
-    "deadline_date": "2027-01-18",
+    "deadline_date": "",
     "rolling": false,
     "event_start": "",
     "event_end": "",
@@ -2039,7 +2041,7 @@
     "date": "2026-12-24T08:58+00:00"
    }
   ],
-  "last_ok": "2026-12-24T08:58+00:00"
+  "last_ok": "2026-12-27T16:20+00:00"
  },
  "look:tephinetconf": {
   "calls": [
@@ -2056,13 +2058,12 @@
     "open_countries": "",
     "audience": [
      "Researchers & scientists",
-     "Health workers & clinicians",
      "Government & institutions"
     ],
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "Join the 12th TEPHINET Global Scientific Conference in Antalya, Türkiye, combining field epidemiology training and global partnerships.",
+    "note": "Join the 12th TEPHINET Global Scientific Conference and pre-conference workshops in Antalya, Türkiye, celebrating field epidemiology and TEPHINET's 30th anniversary.",
     "url": "https://tephinet30thanniversary.mytevents.com/",
     "source_page": "https://www.tephinet.org/events/announcing-12th-tephinet-global-scientific-conference",
     "deadline_date": "",
@@ -2078,7 +2079,7 @@
     "date": "2026-12-24T08:58+00:00"
    }
   ],
-  "last_ok": "2026-12-24T08:58+00:00"
+  "last_ok": "2026-12-27T16:20+00:00"
  },
  "look:takemi": {
   "calls": [
@@ -2116,5 +2117,9 @@
    }
   ],
   "last_ok": "2026-12-24T08:58+00:00"
+ },
+ "look:akdnisp": {
+  "calls": [],
+  "last_ok": "2026-12-27T16:20+00:00"
  }
 }
