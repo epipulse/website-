@@ -374,7 +374,7 @@ details.pt-rep{border:1px solid #e1eae6;border-radius:12px;padding:.5rem .8rem;m
       <div class="pt-row">${r.status === 'Invited' ? `<button class="pt-btn" data-acc="${r.row}">Accept (${d.days} days)</button><button class="pt-btn l" data-dec="${r.row}">Decline</button>`
         : r.status === 'Accepted' ? `<a class="pt-btn" href="review.html?row=${r.row}">${r.draft ? 'Continue review' : 'Start review'}</a>` : ''}</div><p class="pt-msg" role="status"></p></div>`;
     body.innerHTML = (open.length ? open.map(card).join('') : '<div class="pt-empty">Nothing waiting. Thank you for your reviews!</div>') + (rest.length ? `<h3 style="margin:1.2rem 0 .5rem;font-size:1rem">Earlier</h3>${rest.map(card).join('')}` : '')
-      + '<p class="pt-meta">Your certificates and the journal\'s thank-you list are on the <a href="for-reviewers.html#recognition">reviewer guidelines page</a>.</p>';
+      + '<p class="pt-meta">Request your certificate, or join the thank-you list, in the <a href="team.html#reviewer-certificate">team handbook</a>.</p>';
     body.onclick = async e => {
       const b = e.target.closest('[data-acc],[data-dec]'); if (!b) return;
       const msg = b.closest('.pt-card').querySelector('.pt-msg'), acc = !!b.dataset.acc;
