@@ -48,12 +48,12 @@
       : `<p class="rc-note">No one is listed yet. ${who === 'editors' ? 'Editors' : 'Reviewers'} can choose to appear here with the form below.</p>`;
   }
   function form(box, who) {
-    box.innerHTML = `<form class="rc-form" novalidate><h3>${who === 'editors' ? 'Editors: your certificate and listing' : 'Reviewers: your certificate and listing'}</h3>
+    box.innerHTML = `<form class="rc-form" novalidate><h3>${who === 'editors' ? 'Editors: your certificate' : 'Reviewers: your certificate and listing'}</h3>
       <p>Type the email address you use with the journal. We email your certificate${who === 'editors' ? ' of editorial service' : ' (all your completed reviews)'} to that address only. No manuscript is named.</p>
       <div class="rc-row"><input type="email" name="email" inputmode="email" autocomplete="email" placeholder="you@institution.org" required aria-label="Your email address"></div>
-      <div class="rc-acts"><button type="submit" class="p" value="cert">Email my certificate</button><button type="submit" value="share">Show my name and numbers here</button><button type="submit" value="stop">Stop showing my name</button></div>
+      <div class="rc-acts"><button type="submit" class="p" value="cert">Email my certificate</button>${who === 'editors' ? '' : '<button type="submit" value="share">Show my name and numbers here</button><button type="submit" value="stop">Stop showing my name</button>'}</div>
       <p class="rc-msg" role="status" aria-live="polite"></p>
-      <p class="rc-note">"Show my name" lists your name with your number of ${who === 'editors' ? 'manuscripts handled and median days to first decision' : 'reviews and median days to return a review'}, after you confirm from the email we send. You can stop at any time.</p></form>`;
+      ${who === 'editors' ? '' : `<p class="rc-note">"Show my name" lists your name with your number of ${who === 'editors' ? 'manuscripts handled and median days to first decision' : 'reviews and median days to return a review'}, after you confirm from the email we send. You can stop at any time.</p>`}</form>`;
     const f = box.querySelector('form'), msg = f.querySelector('.rc-msg');
     f.addEventListener('submit', async e => {
       e.preventDefault();
