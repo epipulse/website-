@@ -123,7 +123,7 @@ Request your certificate of editorial service at any time.
 
 ```{=html}
 <div data-recognition="form:editors"></div>
-<script src="recognition.js?v=2"></script>
+<script src="recognition.js?v=3"></script>
 ```
 
 ## Reviewer {#reviewer}
@@ -149,6 +149,14 @@ Request your certificate of editorial service at any time.
 5. Your review certificates are on the [reviewer guidelines page](for-reviewers.html#recognition), and you can choose to be thanked by name.
 
 **Your first review:** if you are new to peer review, take the free [reviewer training](../reviewer_training.html) (eight short modules). A mentor can pair with you for your first reviews: ask the office.
+
+### Your certificate and the thank-you list {#reviewer-certificate}
+
+Request a certificate for all your completed reviews at any time. You can also choose to be thanked by name on the [reviewer guidelines page](for-reviewers.qmd#recognition), or leave that list.
+
+```{=html}
+<div data-recognition="form:reviewers"></div>
+```
 
 ## Managing editor (editorial office) {#managing-editor}
 

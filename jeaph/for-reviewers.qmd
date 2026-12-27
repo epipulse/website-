@@ -56,7 +56,7 @@ JEAPH is about moving from evidence to action, so please also check the Action M
 
 ## Recognition {#recognition}
 
-- A **certificate** for each completed review, emailed with our thank-you, and a combined certificate any time from the form below.
+- A **certificate** for each completed review, emailed with our thank-you, and a combined certificate any time from your team handbook (sign in through the [manuscript portal](portal.qmd)).
 - Recognition on your **ORCID** record.
 - An annual **list of reviewers** published on the website (if you agree).
 - Excellent reviewers may be invited to join the [editorial board](editorial-board.qmd).
@@ -69,12 +69,11 @@ JEAPH is about moving from evidence to action, so please also check the Action M
 
 ### Thank you to our reviewers
 
-These reviewers chose to be thanked by name, with their number of reviews and median days to return a review.
+These reviewers chose to be thanked by name, with their number of reviews and median days to return a review. Reviewers can join or leave this list from their team handbook.
 
 ```{=html}
 <div data-recognition="list:reviewers"></div>
-<div data-recognition="form:reviewers"></div>
-<script src="recognition.js?v=2"></script>
+<script src="recognition.js?v=3"></script>
 ```
 
 ## New reviewers
