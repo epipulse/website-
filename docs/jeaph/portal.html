@@ -177,10 +177,6 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Editorial board</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="./team.html">
- <span class="dropdown-text">Editorial team handbook</span></a>
-  </li>  
-        <li>
     <a class="dropdown-item" href="./policies.html">
  <span class="dropdown-text">Editorial policies</span></a>
   </li>  
@@ -311,7 +307,7 @@ details.pt-rep{border:1px solid #e1eae6;border-radius:12px;padding:.5rem .8rem;m
     const R = me.roles, tabs = [['author', 'Author dashboard', R.author || true], ['reviewer', 'Reviewer dashboard', R.reviewer], ['editor', 'Editor dashboard', R.editor], ['owner', 'Editorial office', R.owner]].filter(x => x[2]);
     const want = (location.hash || '').slice(1);
     tab = tabs.some(t => t[0] === want) ? want : (tabs.find(t => me.waiting[t[0]]) || tabs.find(t => t[0] !== 'author' || R.author) || tabs[0])[0];
-    box.innerHTML = `<div class="pt-head"><div><h1>Manuscript portal</h1><div class="pt-who">Signed in as ${esc(me.who.name || me.who.email)}${me.who.orcid ? ' · ORCID ' + esc(me.who.orcid) : ''}</div></div><a class="pt-btn l" href="submit.html">+ New submission</a></div>
+    box.innerHTML = `<div class="pt-head"><div><h1>Manuscript portal</h1><div class="pt-who">Signed in as ${esc(me.who.name || me.who.email)}${me.who.orcid ? ' · ORCID ' + esc(me.who.orcid) : ''}</div></div><div class="pt-row" style="margin:0">${R.owner || R.editor || R.reviewer || R.typesetter ? '<a class="pt-btn l" href="team.html">Team handbook</a>' : ''}<a class="pt-btn l" href="submit.html">+ New submission</a></div></div>
       <div class="pt-tabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" data-tab="${k}" aria-selected="${k === tab}">${l}${me.waiting[k] ? `<b>${me.waiting[k]}</b>` : ''}</button>`).join('')}</div><div id="pt-body"></div>`;
     box.querySelector('.pt-tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (b) show(b.dataset.tab); });
     show(tab);
