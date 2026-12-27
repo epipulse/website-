@@ -23,7 +23,7 @@ on:
         type: choice
         options: ["Original research", "Implementation study", "Systematic review", "Narrative review", "Policy analysis", "Study protocol", "Short report", "Letter", "Editorial"]
       stage:
-        description: "Step on the evidence-to-action path"
+        description: "Step on the 5D Path"
         type: choice
         options: ["signal", "measure", "understand", "solution", "test", "implement", "policy"]
       thread:

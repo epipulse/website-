@@ -1,5 +1,5 @@
 {
- "_note": "Levels (ICMR-style: detection and diagnosis (gap identification), descriptive, discovery, development, delivery), the stages under them, and problem threads of the evidence-to-action path. Articles live in jeaph/articles/*.qmd (front matter `jeaph:` block); scripts/build_journal_network.py combines them into network.json.",
+ "_note": "Levels (ICMR-style: detection and diagnosis (gap identification), descriptive, discovery, development, delivery), the stages under them, and problem threads of the 5D Path. Articles live in jeaph/articles/*.qmd (front matter `jeaph:` block); scripts/build_journal_network.py combines them into network.json.",
  "levels": [
   {
    "n": 1,

@@ -13,7 +13,7 @@ page-layout: full
 
 
 
-Each **coloured circle** is a JEAPH article, coloured by its step on the [evidence-to-action path](index.qmd#the-evidence-to-action-path). **Gold rings** mark articles that lead to an action or a policy. Grey circles are the real papers they cite (sized by how often they have been cited worldwide). Diamonds are **MeSH terms** that link articles on related topics. Drag to rearrange, scroll to zoom, and click anything for details.
+Each **coloured circle** is a JEAPH article, coloured by its step on the [5D Path](index.qmd#the-evidence-to-action-path). **Gold rings** mark articles that lead to an action or a policy. Grey circles are the real papers they cite (sized by how often they have been cited worldwide). Diamonds are **MeSH terms** that link articles on related topics. Drag to rearrange, scroll to zoom, and click anything for details.
 
 ```{=html}
 <div class="gj-demo"><b>Prototype:</b> JEAPH articles shown are demonstration entries. Cited papers, citation counts and MeSH terms are real (OpenAlex, NLM).</div>
