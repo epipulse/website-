@@ -58,6 +58,8 @@ def stories():
         story = dict(by_id[id_])
         if isinstance(d.get("sx"), str):      # the reviewer's own summary
             story["summary"] = d["sx"]
+        if isinstance(d.get("tn"), str) and d["tn"].strip():      # the reviewer's own title
+            story["title"] = d["tn"].strip()[:200]
         picked.append((d.get("s") == "pinned", at, story))
     picked.sort(key=lambda p: (not p[0], -p[1].timestamp()))     # pinned first, then newest
     return [p[2] for p in picked[:MAX_STORIES]]

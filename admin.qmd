@@ -441,7 +441,7 @@ body.rv-full{overflow:hidden}body.rv-full #quarto-header{visibility:hidden}
 .adm-small{text-align:left}
 .adm-search{width:100%;padding:.5rem .9rem;border:1px solid #b7c4bf;border-radius:999px;font:inherit;margin-bottom:.6rem}
 .card .pair{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.card .side{border:1px solid #dfe8e4;border-radius:10px;padding:.6rem;min-width:0}.card .side h3{font-size:1rem;overflow-wrap:anywhere}
-.tip{font-size:.88rem;border-radius:8px;padding:.3rem .6rem;margin:.4rem 0;background:#ecfdf5;color:#065f46}.tip.hide{background:#f5f5f4;color:#57534e}.tag.pick{display:inline-flex;gap:.25rem;align-items:center;background:#eef4ff}
+.tip{font-size:.88rem;border-radius:8px;padding:.3rem .6rem;margin:.4rem 0;background:#ecfdf5;color:#065f46}.tip.hide{background:#f5f5f4;color:#57534e}.tag.pick{display:inline-flex;gap:.25rem;align-items:center;background:#eef4ff}.tag-add{font-size:.78rem;border:1px dashed #94a3b8;border-radius:999px;padding:.05rem .5rem;background:#fff;color:#334155;max-width:12rem}.tag-add:disabled{opacity:.45}.tn-edit{margin:.2rem 0 .4rem;font-size:.85rem}.tn-edit summary{cursor:pointer;color:#0e6b61;font-weight:600}.tn-edit input{width:100%;margin-top:.3rem;padding:.35rem .5rem;border:1px solid #cbd5e1;border-radius:6px;font:inherit}
 #tip-bar{margin:.3rem 0 .6rem}#tip-box .hrow{cursor:pointer}
 .card .yn{display:flex;gap:.6rem;margin-top:.8rem}.card .yn button{flex:1}
 .card .nolink{font-size:.88rem;background:#fff7ed;border-radius:8px;padding:.5rem .6rem;margin:.4rem 0}.card .nolink input{width:100%;margin-top:.3rem;padding:.4rem .6rem;border:1px solid #b7c4bf;border-radius:8px;font:inherit}.card .nolink.ask{outline:2px solid #c2410c}
@@ -1188,7 +1188,11 @@ async function decide(item, status, redraw = true) {
   if (item.kind === 'report') return decideReport(item, status === 'approved' ? 'fixed' : 'dismissed');
   if (item.kind === 'sum') return saveSum(item, status === 'hidden' ? '' : sumOf(item), redraw);
   const d = {k: item.kind, s: status, t: item.title.slice(0, 140), at: serverTimestamp(), by: me.uid, bn: credit()};
-  if (item.kind === 'news' && ['approved', 'pinned'].includes(status)) { const tg = [...document.querySelectorAll(`.card[data-id="${item.id}"] [data-tg]:checked`)].map(b => b.dataset.tg); if (tg.length) d.tg = tg; }
+  if (item.kind === 'news' && ['approved', 'pinned'].includes(status)) { const tg = [...document.querySelectorAll(`.card[data-id="${item.id}"] [data-tg]:checked`)].map(b => b.dataset.tg).slice(0, 3); if (tg.length) d.tg = tg; }
+  if (['news', 'opportunity'].includes(item.kind) && status !== 'hidden') {       // a title the reviewer rewrote (the card keeps its first title as its key)
+    const f = document.querySelector(`.card[data-id="${item.id}"] [data-tn]`), v = f ? f.value.replace(/\s+/g, ' ').trim() : '';
+    if (v && v !== item.title) d.tn = v.slice(0, 200);
+  }
   const text = sumOf(item);
   if (item.kind === 'news' && text) d.sm = true;          // the summary was on the card when it was reviewed
   if (status !== 'hidden' && (text !== (item.summary || '') || item.edited)) { d.sx = text; if (item.ai) d.sa = true; }     // written or changed by the reviewer; sa: the AI wrote the first version
@@ -1431,11 +1435,13 @@ function cardHtml0(x) {
     <span class="stamp keep">KEEP</span><span class="stamp hide">HIDE</span><span class="stamp unsure">NOT SURE</span><span class="stamp pin">PIN</span>
     ${isUnsure(x) ? `<span class="from">Not sure: ${esc(decisions[x.id].bn || 'a volunteer')} asked you to decide</span>` : ''}
     <div class="tags"><span class="tag t">${esc(x.label || '')}</span><span class="tag r">${esc(x.lane)}</span></div>
-    <h3>${esc(x.title)}</h3>
+    <h3>${esc(((decisions[x.id] || {}).tn) || x.title)}</h3>
+    <details class="tn-edit"><summary>Edit title</summary><input type="text" data-tn maxlength="200" value="${esc(((decisions[x.id] || {}).tn) || x.title)}" aria-label="Title shown to readers"><span class="meta">Readers see this title. Clear it to go back to the original.</span></details>
     <div class="meta">${esc(x.org || '')} · ${esc(day(x.date))}</div>
     ${x.job ? qualNote(x) : ''}
     ${x.from ? `<div class="meta">From the list: ${esc(x.from)}. Check the details on the funder's page.</div>` : ''}${x.amount ? `<div class="meta">Amount: ${esc(x.amount)}</div>` : ''}
-    ${tp ? `<p class="tip ${tp.s}"><b>${tp.s === 'keep' ? 'Suggest keep' : 'Suggest hide'}</b>${tp.w ? ': ' + esc(tp.w) : ''}</p><div class="tags">${tp.t.map(t => `<label class="tag pick"><input type="checkbox" data-tg="${esc(t)}" checked> ${esc(t)}</label>`).join('')}</div>` : ''}
+    ${tp ? `<p class="tip ${tp.s}"><b>${tp.s === 'keep' ? 'Suggest keep' : 'Suggest hide'}</b>${tp.w ? ': ' + esc(tp.w) : ''}</p>` : ''}
+    ${x.kind === 'news' ? tagPick(x, tp) : ''}
     ${sumHtml(x)}
     ${isOpp ? lapNote(x) : ''}
     ${isOpp && stale(x) ? `<p class="ask-msg"><b>Changed since it was kept:</b> ${esc(Object.entries(x.changed.what).map(([f, v]) => `${({deadline_date: 'closing date', event_start: 'start date', event_end: 'end date', abstract_date: 'abstracts due', open_to: 'open to', open_countries: 'countries'})[f] || f} ${v[0] || 'not stated'} → ${v[1]}`).join('; '))}</p>` : ''}
@@ -1444,6 +1450,23 @@ function cardHtml0(x) {
     ${isOpp ? (x.job ? jobFields(x) : whoFields(x)) + dateFields(x) : ''}
   </article>`;
 }
+// ---------- tags on a news card: the AI's suggestions start ticked; the reviewer can untick them or add others (up to 3)
+const NEWS_TAGS = ['Outbreak', 'Policy', 'Programme', 'Research', 'Vaccines', 'Data & reports', ...OppFields.AREAS.filter(a => a !== 'All areas')];
+const tagChip = (t, on) => `<label class="tag pick"><input type="checkbox" data-tg="${esc(t)}"${on ? ' checked' : ''} onchange="tagLimit(this)"> ${esc(t)}</label>`;
+function tagPick(x, tp) {
+  const had = ((decisions[x.id] || {}).tg) || (tp && tp.t) || [], rest = NEWS_TAGS.filter(t => !had.includes(t));
+  return `<div class="tags tag-box" data-tags>${had.map(t => tagChip(t, true)).join('')}<select class="tag-add" aria-label="Add a tag" onchange="tagAdd(this)"><option value="">+ Add a tag</option>${rest.map(t => `<option>${esc(t)}</option>`).join('')}</select></div><div class="meta">Tags show on the website (up to 3).</div>`;
+}
+window.tagAdd = (sel) => {
+  const t = sel.value; if (!t) return; const box = sel.closest('[data-tags]');
+  sel.insertAdjacentHTML('beforebegin', tagChip(t, true)); [...sel.options].find(o => o.value === t)?.remove(); sel.value = '';
+  tagLimit(box.querySelector(`[data-tg="${CSS.escape(t)}"]`));
+};
+window.tagLimit = (box) => {
+  const wrap = box.closest('[data-tags]'), on = wrap.querySelectorAll('[data-tg]:checked');
+  if (on.length > 3 && box.checked) { box.checked = false; alert('Up to 3 tags: untick one first.'); }
+  wrap.querySelector('.tag-add').disabled = wrap.querySelectorAll('[data-tg]:checked').length >= 3;
+};
 // ---------- find by word, hide all matches ----------
 let lastBulk = null;
 const kwWords = () => $('kw').value.toLowerCase().split(',').map(w => w.trim()).filter(Boolean);

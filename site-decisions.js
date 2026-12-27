@@ -67,6 +67,7 @@
       if (d && d.bn) it.added_by = d.bn;
       if (d && typeof d.sx === 'string') { it.summary = d.sx; it.ai_summary = !!d.sa && !!d.sx; it.edited = true; }      // the reviewer's own words
       if (d && Array.isArray(d.tg)) it.tags = d.tg.map(String).slice(0, 3);     // tags the reviewer left on the card
+      if (d && typeof d.tn === 'string' && d.tn.trim()) it.title = d.tn.trim().slice(0, 200);     // title edited by the reviewer (shown only; the card is still found by its first title)
       out.push(it);
     });
     return out.filter(x => x.pinned).concat(out.filter(x => !x.pinned));
@@ -89,6 +90,7 @@
       x.checked = true;
       if (d.bn) x.added_by = d.bn;
       if (typeof d.sx === 'string') x.note = d.sx;      // the reviewer's own words
+      if (typeof d.tn === 'string' && d.tn.trim()) x.title = d.tn.trim().slice(0, 200);     // title edited by the reviewer
       if (/^https:\/\//.test(d.ln || '')) x.url = d.ln;
       if (d.pl) x.place = d.pl;                   // corrected by the reviewer
       if (d.op) x.open_to = d.op;
