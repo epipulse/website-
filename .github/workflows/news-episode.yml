@@ -5,7 +5,7 @@ name: Daily news discussion
 # (outside the repository), the transcript to data/episodes.json and data/archive/.
 on:
   schedule:
-    - cron: "30 14 * * *"   # 20:00 IST every day
+    - cron: "30 9 * * *"    # asked for 15:00 IST: GitHub starts scheduled jobs 4-6 hours late (it ran at 00:28-01:35 IST when set to 20:00), so this lands near 20:00
   workflow_dispatch:
 
 permissions:
