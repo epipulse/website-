@@ -6,7 +6,7 @@ name: "JEAPH: build the journal site"
 on:
   push:
     branches: [main]
-    paths: ["jeaph/**", "scripts/build_journal_network.py"]
+    paths: ["jeaph/**", "scripts/build_journal_network.py", ".github/workflows/jeaph-build.yml"]
   workflow_dispatch:
 
 permissions:
@@ -36,4 +36,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add jeaph/data docs/jeaph
           git diff --cached --quiet || git commit -m "Build JEAPH journal site"
-          git push
+          # other workflows also push to main; retry on a race
+          for i in 1 2 3 4 5; do git push && break; git pull --rebase -X theirs origin main || git rebase --abort; sleep $((i*5)); done
