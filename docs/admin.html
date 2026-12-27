@@ -284,7 +284,7 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
 <script src="lookups.js?v=241224b"></script>
 <script src="health-tools/ses-calc.js"></script>
 <script src="review-stats.js?v=241224"></script>
-<script src="visits.js?v=241224"></script>
+<script src="visits.js?v=261227"></script>
 <script src="admin-pages.js?v=261225"></script>
 <script src="consortium-api.js?v=2"></script>
 <script src="admin-mentors.js"></script>
@@ -433,6 +433,7 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
       <div data-part="site">
       <h3 class="anchored">Visits to the website</h3>
       <div id="s-visits"></div>
+      <label class="adm-small"><input type="checkbox" id="s-nocount"> Don't count my visits from this browser (tick it in each phone or laptop browser you use; the video recorder is already left out)</label>
       <h3 class="anchored">What readers see now</h3>
       <div id="s-live"></div>
       </div>
@@ -2093,6 +2094,7 @@ async function drawAnalytics() {
   if (+$('s-days').value === days) $('s-visits').innerHTML = line(`${visits[days][0][1].toLocaleString('en-IN')} visits`, visits[days].slice(1).map(([n, c]) => `${n} ${c.toLocaleString('en-IN')}`).join(' · ')) + `<p class="adm-small"><a href="${esc(EpinavaVisits.link)}" target="_blank" rel="noopener">See all pages ↗</a></p>`;
 }
 $('s-days').addEventListener('change', drawAnalytics);
+if (window.EpinavaVisits && EpinavaVisits.mine) { $('s-nocount').checked = EpinavaVisits.mine(); $('s-nocount').addEventListener('change', (e) => EpinavaVisits.setMine(e.target.checked)); } else $('s-nocount').parentNode.hidden = true;
 function drawStatus() {
   drawSources(); $('jobs-on').value = extra.jobs || '';
   if (runsLoaded) return; runsLoaded = true;
