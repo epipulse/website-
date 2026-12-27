@@ -8,6 +8,7 @@ import atexit
 import base64
 import json
 import os
+import re
 import sys
 import time
 from datetime import datetime, timezone
@@ -17,6 +18,8 @@ import urllib.request
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 TEXT_MODEL = os.environ.get("GEMINI_TEXT_MODEL") or "gemini-3.5-flash-lite"
+# used when the main model stays busy (503) or out of quota (429) after its retries
+TEXT_FALLBACK = os.environ.get("GEMINI_TEXT_FALLBACK") or "gemini-2.5-flash"
 TTS_MODEL = os.environ.get("GEMINI_TTS_MODEL") or "gemini-3.8-flash-tts"
 VOICES = {"Meera": "Kore", "Arjun": "Puck"}   # host name -> prebuilt Gemini voice
 
@@ -60,7 +63,7 @@ def _save():
         print("ai_status not saved:", e)
 
 
-def _post(model, body, timeout=300, tries=3):
+def _post(model, body, timeout=300, tries=3, last=True):
     req = urllib.request.Request(API.format(model=model), data=json.dumps(body).encode(),
                                  headers={"x-goog-api-key": key(), "Content-Type": "application/json"})
     for n in range(tries):
@@ -74,7 +77,8 @@ def _post(model, body, timeout=300, tries=3):
             if e.code in (429, 500, 502, 503) and n < tries - 1:
                 time.sleep(30 * (n + 1))      # free-tier rate limit or a busy server: wait and retry
                 continue
-            note(False, _why(e.code))
+            if last or e.code not in (429, 500, 502, 503):
+                note(False, _why(e.code))
             raise RuntimeError(f"Gemini {e.code}: {msg}") from None
 
 
@@ -83,7 +87,14 @@ def text(prompt, as_json=False, temperature=0.4):
     cfg = {"temperature": temperature}
     if as_json:
         cfg["responseMimeType"] = "application/json"
-    out = _post(TEXT_MODEL, {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": cfg})
+    body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}], "generationConfig": cfg}
+    try:
+        out = _post(TEXT_MODEL, body, last=TEXT_FALLBACK == TEXT_MODEL)
+    except RuntimeError as e:
+        if TEXT_FALLBACK == TEXT_MODEL or not re.match(r"Gemini (429|50[023])", str(e)):
+            raise
+        print(f"{TEXT_MODEL} busy, trying {TEXT_FALLBACK}")
+        out = _post(TEXT_FALLBACK, body)
     reply = "".join(p.get("text", "") for p in out["candidates"][0]["content"]["parts"])
     return json.loads(reply) if as_json else reply
 
