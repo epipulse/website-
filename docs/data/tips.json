@@ -66,14 +66,6 @@
 "Infectious diseases"
 ]
 },
-"n3c9a9a60": {
-"s": "keep",
-"w": "Menopausal health care and awareness",
-"t": [
-"NCDs",
-"Equity & gender"
-]
-},
 "nc3ca2534": {
 "s": "keep",
 "w": "Dengue outbreak rise during monsoon",
@@ -81,15 +73,6 @@
 "Outbreak",
 "Infectious diseases",
 "Environmental health & climate"
-]
-},
-"n30fff3d0": {
-"s": "keep",
-"w": "India chairs BRICS health priorities",
-"t": [
-"Policy",
-"Mental health",
-"Health systems & policy"
 ]
 },
 "nedac8668": {
@@ -107,24 +90,6 @@
 "t": [
 "Outbreak",
 "Infectious diseases"
-]
-},
-"nb173edde": {
-"s": "keep",
-"w": "ICMR funding increase and staffing data",
-"t": [
-"Research",
-"Data & reports",
-"Health systems & policy"
-]
-},
-"nf672aa3d": {
-"s": "keep",
-"w": "Aid cuts impact and India health role",
-"t": [
-"Infectious diseases",
-"Health systems & policy",
-"Equity & gender"
 ]
 },
 "n720de9e4": {
@@ -149,14 +114,6 @@
 "t": [
 "Data & reports",
 "Nutrition"
-]
-},
-"n9aeea5ec": {
-"s": "keep",
-"w": "WHO nitrosamines contamination policy",
-"t": [
-"Policy",
-"Environmental health & climate"
 ]
 },
 "nbe909957": {
@@ -202,26 +159,11 @@
 "Nutrition"
 ]
 },
-"n1ea23a93": {
-"s": "keep",
-"w": "Extreme heat and health actions",
-"t": [
-"Occupational health",
-"Environmental health & climate"
-]
-},
 "n2b2a7c33": {
 "s": "keep",
 "w": "AYUSH in military hospitals",
 "t": [
 "Programme",
-"Health systems & policy"
-]
-},
-"n665d173": {
-"s": "hide",
-"w": "AIIMS Madurai operational milestones",
-"t": [
 "Health systems & policy"
 ]
 },
@@ -233,29 +175,635 @@
 "Mental health"
 ]
 },
-"n6051ee79": {
-"s": "keep",
-"w": "AI integration in Indian healthcare",
-"t": [
-"Health systems & policy",
-"Digital health & AI"
-]
-},
-"n652dcce1": {
-"s": "keep",
-"w": "Significant malaria decline in India",
-"t": [
-"Data & reports",
-"Epidemiology",
-"Infectious diseases"
-]
-},
 "n41f79a03": {
 "s": "keep",
 "w": "WHO partnership for emergency preparedness",
 "t": [
 "Policy",
 "Health systems & policy"
+]
+},
+"n2b70cecc": {
+"s": "keep",
+"w": "Global guidance on respiratory viruses",
+"t": [
+"Research",
+"Infectious diseases"
+],
+"by": "laptop"
+},
+"na0ecb053": {
+"s": "hide",
+"w": "State healthcare screening",
+"t": [
+"Programme"
+],
+"by": "laptop"
+},
+"nf0ac6e3a": {
+"s": "keep",
+"w": "Mexico measles update",
+"t": [
+"Outbreak",
+"Infectious diseases"
+],
+"by": "laptop"
+},
+"n86dca79c": {
+"s": "hide",
+"w": "Drug cases in Telangana",
+"t": [
+"Equity & gender"
+],
+"by": "laptop"
+},
+"nb0a700ad": {
+"s": "keep",
+"w": "National Strategic Plan for TB",
+"t": [
+"Policy",
+"Programme",
+"Infectious diseases"
+],
+"by": "laptop"
+},
+"n77f02db9": {
+"s": "keep",
+"w": "DOTS coverage in India",
+"t": [
+"Programme",
+"Infectious diseases"
+],
+"by": "laptop"
+},
+"nd9e85c0a": {
+"s": "keep",
+"w": "National Health Accounts estimates",
+"t": [
+"Data & reports",
+"Health systems & policy"
+],
+"by": "laptop"
+},
+"n2d6f9b81": {
+"s": "keep",
+"w": "Maternal mortality reduction",
+"t": [
+"Maternal & child health"
+],
+"by": "laptop"
+},
+"na968b211": {
+"s": "keep",
+"w": "Epidemic preparedness",
+"t": [
+"Epidemiology"
+],
+"by": "laptop"
+},
+"nfa6757b1": {
+"s": "keep",
+"w": "Vitamin B12 deficiency",
+"t": [
+"Nutrition"
+],
+"by": "laptop"
+},
+"n5b3071f3": {
+"s": "keep",
+"w": "HIV infection decline",
+"t": [
+"Infectious diseases"
+],
+"by": "laptop"
+},
+"n4d01fa65": {
+"s": "keep",
+"w": "Monkey fever outbreak",
+"t": [
+"Outbreak"
+],
+"by": "laptop"
+},
+"n22b4daff": {
+"s": "hide",
+"w": "Trade & nutrition concerns",
+"t": [
+"Nutrition"
+],
+"by": "laptop"
+},
+"n50f9cc8b": {
+"s": "keep",
+"w": "Nipah virus alert",
+"t": [
+"Outbreak",
+"Epidemiology"
+],
+"by": "laptop"
+},
+"n8058e39f": {
+"s": "keep",
+"w": "HPV vaccine milestone",
+"t": [
+"Vaccines",
+"NCDs"
+],
+"by": "laptop"
+},
+"n96c5a583": {
+"s": "hide",
+"w": "Anemia survey results",
+"t": [
+"Nutrition"
+],
+"by": "laptop"
+},
+"na952eb20": {
+"s": "keep",
+"w": "HIV/AIDS responses",
+"t": [
+"One Health & AMR"
+],
+"by": "laptop"
+},
+"nffea7960": {
+"s": "keep",
+"w": "Diabetes prevention",
+"t": [
+"NCDs"
+],
+"by": "laptop"
+},
+"n5dc9d079": {
+"s": "keep",
+"w": "Suicide prevention",
+"t": [
+"Mental health"
+],
+"by": "laptop"
+},
+"na676f97e": {
+"s": "hide",
+"w": "Company product launch",
+"t": [
+"Programme"
+],
+"by": "laptop"
+},
+"n3656f8fd": {
+"s": "keep",
+"w": "Rare disease policy update",
+"t": [
+"Policy",
+"Programme"
+],
+"by": "laptop"
+},
+"n838a560a": {
+"s": "hide",
+"w": "Lifestyle tips for diabetes",
+"t": [
+"NCDs"
+],
+"by": "laptop"
+},
+"n8ae63383": {
+"s": "hide",
+"w": "Event inauguration",
+"t": [
+"One Health & AMR"
+],
+"by": "laptop"
+},
+"n206c29a4": {
+"s": "hide",
+"w": "Meeting with political leader",
+"t": [
+"Equity & gender"
+],
+"by": "laptop"
+},
+"n39922dd0": {
+"s": "keep",
+"w": "TB vaccine development",
+"t": [
+"Research",
+"Vaccines"
+],
+"by": "laptop"
+},
+"n7e1e43ce": {
+"s": "keep",
+"w": "Maternal and newborn health",
+"t": [
+"Maternal & child health"
+],
+"by": "laptop"
+},
+"ndf38eb96": {
+"s": "keep",
+"w": "Strengthens drug regulation and tracking",
+"t": [
+"Policy",
+"Health systems & policy"
+]
+},
+"nf0bff6fc": {
+"s": "keep",
+"w": "Explains cardiovascular risk factors",
+"t": [
+"Research",
+"NCDs"
+]
+},
+"nc71f4e31": {
+"s": "keep",
+"w": "Expands health insurance coverage scheme",
+"t": [
+"Policy",
+"Programme",
+"Health systems & policy"
+]
+},
+"ndac3a83f": {
+"s": "keep",
+"w": "Major international respiratory outbreak",
+"t": [
+"Outbreak",
+"Infectious diseases"
+]
+},
+"nbb79e770": {
+"s": "hide",
+"w": "Convocation speech without health news",
+"t": [
+"Health systems & policy"
+]
+},
+"nedfc5f22": {
+"s": "keep",
+"w": "Nipah outbreak status update",
+"t": [
+"Outbreak",
+"Epidemiology",
+"Infectious diseases"
+]
+},
+"n3202394c": {
+"s": "keep",
+"w": "Bhutan achieves malaria-free status",
+"t": [
+"Outbreak",
+"Policy",
+"Infectious diseases"
+]
+},
+"n524f963e": {
+"s": "keep",
+"w": "Nipah surveillance and preparedness",
+"t": [
+"Outbreak",
+"Epidemiology",
+"Infectious diseases"
+]
+},
+"n33573d63": {
+"s": "hide",
+"w": "Political speech on government schemes",
+"t": [
+"Policy"
+]
+},
+"n4284d725": {
+"s": "keep",
+"w": "Expands health insurance policy",
+"t": [
+"Policy",
+"Health systems & policy"
+]
+},
+"n2f878aec": {
+"s": "hide",
+"w": "Political promise on health scheme",
+"t": [
+"Policy"
+]
+},
+"ncd9a3862": {
+"s": "keep",
+"w": "New cancer immunotherapy trials",
+"t": [
+"Research",
+"NCDs"
+]
+},
+"n3eedf54": {
+"s": "keep",
+"w": "Future healthcare trends in India",
+"t": [
+"Health systems & policy",
+"Digital health & AI"
+]
+},
+"n1e2d2daa": {
+"s": "keep",
+"w": "COVID alert and outbreak in Russia",
+"t": [
+"Outbreak",
+"Infectious diseases"
+]
+},
+"n2b81da62": {
+"s": "keep",
+"w": "Measles outbreak mortality data",
+"t": [
+"Outbreak",
+"Infectious diseases",
+"Maternal & child health"
+]
+},
+"n8499adf9": {
+"s": "keep",
+"w": "Nipah outbreak monitoring data",
+"t": [
+"Outbreak",
+"Epidemiology",
+"Infectious diseases"
+]
+},
+"nf6c5ac01": {
+"s": "keep",
+"w": "ICMR survey on vitamin B12",
+"t": [
+"Research",
+"Data & reports",
+"Nutrition"
+]
+},
+"nf0cb4a47": {
+"s": "keep",
+"w": "Review of major health developments",
+"t": [
+"Research",
+"Infectious diseases",
+"Health systems & policy"
+]
+},
+"n75bc8d56": {
+"s": "keep",
+"w": "Flu and COVID surge in Russia",
+"t": [
+"Outbreak",
+"Infectious diseases"
+]
+},
+"n883e5a2f": {
+"s": "keep",
+"w": "Measures to curb counterfeit medicines",
+"t": [
+"Policy",
+"Health systems & policy"
+]
+},
+"n5446ee45": {
+"s": "keep",
+"w": "Nipah preparedness and surveillance",
+"t": [
+"Outbreak",
+"Infectious diseases"
+]
+},
+"ne006ddff": {
+"s": "keep",
+"w": "Nursing personnel statistics in India",
+"t": [
+"Data & reports",
+"Health systems & policy"
+]
+},
+"n6000342": {
+"s": "keep",
+"w": "Influenza surge and school closures",
+"t": [
+"Outbreak",
+"Infectious diseases"
+]
+},
+"nf607e09b": {
+"s": "keep",
+"w": "Nipah surveillance update in AP",
+"t": [
+"Outbreak",
+"Epidemiology",
+"Infectious diseases"
+]
+},
+"nb337af98": {
+"s": "keep",
+"w": "Food safety regulation and policy",
+"t": [
+"Policy",
+"Nutrition"
+]
+},
+"n9ebf9e6b": {
+"s": "keep",
+"w": "Outbreak and death in Karnataka",
+"t": [
+"Outbreak",
+"Epidemiology",
+"Infectious diseases"
+]
+},
+"n206179ab": {
+"s": "keep",
+"w": "International outbreak and alert",
+"t": [
+"Outbreak",
+"Infectious diseases"
+]
+},
+"nfa2ef1d6": {
+"s": "keep",
+"w": "Ayushman Bharat hospital punitive actions",
+"t": [
+"Policy",
+"Health systems & policy"
+]
+},
+"n6123ba94": {
+"s": "keep",
+"w": "Childhood cancer under Ayushman Bharat",
+"t": [
+"NCDs",
+"Maternal & child health"
+]
+},
+"n5fdd4e08": {
+"s": "keep",
+"w": "Monkey fever outbreak in Karnataka",
+"t": [
+"Outbreak",
+"Epidemiology",
+"Infectious diseases"
+]
+},
+"nbdb6bb63": {
+"s": "keep",
+"w": "Healthcare milestones and HPV campaign",
+"t": [
+"Policy",
+"Vaccines",
+"Health systems & policy"
+]
+},
+"n92299f1c": {
+"s": "keep",
+"w": "Nipah virus updates in Telangana",
+"t": [
+"Outbreak",
+"Infectious diseases"
+]
+},
+"n8e13d3a3": {
+"s": "keep",
+"w": "Ayushman Bharat hospital penalties",
+"t": [
+"Policy",
+"Health systems & policy"
+]
+},
+"ne542923e": {
+"s": "keep",
+"w": "Covid and flu surge in Russia",
+"t": [
+"Outbreak",
+"Infectious diseases"
+]
+},
+"nfc75818b": {
+"s": "keep",
+"w": "WHO warning on El Nino risks",
+"t": [
+"Outbreak",
+"Environmental health & climate"
+]
+},
+"n10378259": {
+"s": "keep",
+"w": "India vaccine production capacity",
+"t": [
+"Vaccines",
+"Health systems & policy"
+]
+},
+"n1257eec5": {
+"s": "keep",
+"w": "Human development and health investments",
+"t": [
+"Data & reports",
+"Health systems & policy"
+]
+},
+"n8247869f": {
+"s": "keep",
+"w": "Progress on health MDGs",
+"t": [
+"Data & reports",
+"Health systems & policy"
+]
+},
+"n4426b93": {
+"s": "keep",
+"w": "Eat Right Movement food safety",
+"t": [
+"Programme",
+"Nutrition"
+]
+},
+"n400a2506": {
+"s": "keep",
+"w": "Launch of national health app",
+"t": [
+"Programme",
+"Digital health & AI"
+]
+},
+"n6846ab2e": {
+"s": "keep",
+"w": "World AIDS Day and HIV targets",
+"t": [
+"Programme",
+"Infectious diseases"
+]
+},
+"n9246cc75": {
+"s": "keep",
+"w": "TB incidence decline in India",
+"t": [
+"Data & reports",
+"Infectious diseases"
+]
+},
+"n781415ba": {
+"s": "keep",
+"w": "Homeopathy in Indian healthcare system",
+"t": [
+"Health systems & policy"
+]
+},
+"n57f12a7f": {
+"s": "hide",
+"w": "CSR health camp local event",
+"t": [
+"Health systems & policy"
+]
+},
+"nce66bfe9": {
+"s": "keep",
+"w": "Monkey fever history in Karnataka",
+"t": [
+"Outbreak",
+"Infectious diseases"
+]
+},
+"n29c6a4d5": {
+"s": "keep",
+"w": "Ayushman Bharat admission data",
+"t": [
+"Data & reports",
+"Health systems & policy"
+]
+},
+"n9db2a07d": {
+"s": "keep",
+"w": "Anaemia public health concern",
+"t": [
+"Maternal & child health",
+"Nutrition"
+]
+},
+"n11a040c2": {
+"s": "keep",
+"w": "HPV vaccination coverage data",
+"t": [
+"Vaccines",
+"Data & reports",
+"Maternal & child health"
+]
+},
+"n590fe977": {
+"s": "hide",
+"w": "Structural engineering monitoring not health",
+"t": []
+},
+"n802600f2": {
+"s": "keep",
+"w": "WHO webinar on Ebola preparedness",
+"t": [
+"Outbreak",
+"Infectious diseases"
 ]
 }
 }
