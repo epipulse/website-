@@ -33,7 +33,7 @@ The script:
 - downloads Ollama from ollama.com and installs it into `D:\epinava-local-ai\ollama`;
 - downloads the model `qwen2.5:7b`;
 - makes the copy of the website;
-- adds a Windows task, **Epinava laptop AI**, that can run every day at 7:00. On the admin's laptop it is **switched off** (December 2026): run it by hand when needed, as below. To switch the daily run back on: `Enable-ScheduledTask -TaskName "Epinava laptop AI"` in PowerShell.
+- adds a Windows task, **Epinava laptop AI**, that runs every day at 7:00. If the laptop is off at 7:00, it runs as soon as the laptop is next switched on. It is switched on on the admin's laptop (switched back on 27 December 2026). To pause it: `Disable-ScheduledTask -TaskName "Epinava laptop AI"` in PowerShell; to resume: `Enable-ScheduledTask -TaskName "Epinava laptop AI"`.
 
 Options:
 - `-Root "E:\somewhere"` puts everything on another drive.

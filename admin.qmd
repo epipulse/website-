@@ -293,7 +293,7 @@ include-in-header:
         <div data-part="src">
         <h2>Pages the robot reads</h2>
         <p class="adm-small">The robot reads these pages every morning. Untick one to stop reading it. Red means it failed or changed, so look at the page yourself.</p>
-        <p class="adm-small"><label>Who reads funders' pages and suggests keep or hide: <select id="ai-mode"><option value="">Gemini, with this laptop as backup</option><option value="laptop">Only this laptop's AI (Gemini not used)</option></select></label> <span id="ai-mode-ok"></span><br>With the laptop only, the work is done when you run it on the laptop: <code>D:\epinava-local-ai\run.cmd</code>, or the button below. Nothing is read until then. News summaries and the audio brief always use Gemini.</p>
+        <p class="adm-small"><label>Who reads funders' pages and suggests keep or hide: <select id="ai-mode"><option value="">Gemini, with this laptop as backup</option><option value="laptop">Only this laptop's AI (Gemini not used)</option></select></label> <span id="ai-mode-ok"></span><br>With the laptop only, the work is done by the laptop's daily run at 7:00 (or later that day, when the laptop is next switched on). To run it sooner: <code>D:\epinava-local-ai\run.cmd</code>, or the button below. News summaries and the audio brief always use Gemini.</p>
         <p id="ai-say" class="adm-small"></p>
         <button type="button" class="adm-btn ghost" id="ai-run" hidden>Use this laptop's AI</button>
         <div id="src-list"></div>
