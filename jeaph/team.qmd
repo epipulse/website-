@@ -5,6 +5,9 @@ description: "How editors, the managing editor, reviewers and typesetters use th
 title-block-banner: true
 toc: true
 toc-title: "Your role"
+search: false
+include-in-header:
+  text: '<meta name="robots" content="noindex, nofollow">'
 ---
 
 ```{=html}
@@ -20,6 +23,44 @@ toc-title: "Your role"
 .tg-msg{position:relative;background:#fbfaf6;border:1px dashed #b9a98a;border-radius:.7rem;padding:.8rem .9rem .8rem;margin:.6rem 0 1.2rem;white-space:pre-wrap;font-size:.92rem}
 .tg-copy{float:right;margin:0 0 .4rem .6rem;font:inherit;font-size:.82rem;font-weight:600;border:1px solid #0f4c45;color:#0f4c45;background:#fff;border-radius:999px;padding:.25rem .7rem;cursor:pointer}
 </style>
+```
+
+```{=html}
+<script src="gjph.js"></script>
+<style>
+body.tg-locked main.content > :not(#title-block-header):not(#tg-gate), body.tg-locked #quarto-margin-sidebar, body.tg-locked #TOC{display:none!important}
+#tg-gate{display:none}body.tg-locked #tg-gate{display:block;border:1px solid #cfe0da;border-radius:.9rem;background:#f6faf8;padding:1rem 1.1rem;margin:1rem 0 2rem}
+#tg-gate .tg-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+#tg-gate a{display:inline-block;padding:.45rem .9rem;border-radius:999px;background:#0f4c45;color:#fff!important;text-decoration:none;font-weight:600}
+#tg-gate a.l{background:#fff;color:#0f4c45!important;border:1px solid #0f4c45}
+</style>
+<script>document.body.classList.add('tg-locked');</script>
+<div id="tg-gate" role="status"><p><b>For the JEAPH editorial team.</b> <span id="tg-msg">Checking your sign-in…</span></p><div class="tg-row" id="tg-act"></div></div>
+<script>
+(function () {
+  // The handbook opens for signed-in reviewers, editors, typesetters and the editorial office (roles come from the JEAPH Office web app).
+  var body = document.body, msg = document.getElementById('tg-msg'), act = document.getElementById('tg-act');
+  var open = function () { body.classList.remove('tg-locked'); };
+  var back = encodeURIComponent(location.pathname + location.hash);
+  var show = function (text, signin) {
+    msg.textContent = text;
+    act.innerHTML = (signin ? '<a href="../research_consortium.html?signin=1&back=' + back + '">Sign in</a>' : '') +
+      '<a class="l" href="join.html">Join the editorial team</a><a class="l" href="about.html">About the journal</a>';
+  };
+  var t = null; try { t = JSON.parse(localStorage.getItem('epinava-rc-token')); } catch (e) {}
+  if (!t) return show('Please sign in with the email address the journal writes to.', true);
+  try { if (sessionStorage.getItem('jeaph-team-ok') === JSON.stringify(t).slice(-24)) return open(); } catch (e) {}
+  fetch(GJ.SUBMIT_URL, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify({a: 'me', t: t})})
+    .then(function (r) { return r.json(); })
+    .then(function (r) {
+      var R = (r && r.ok && r.roles) || {};
+      if (R.owner || R.editor || R.reviewer || R.typesetter) { try { sessionStorage.setItem('jeaph-team-ok', JSON.stringify(t).slice(-24)); } catch (e) {} return open(); }
+      if (r && r.signIn) return show('Your sign-in has expired. Please sign in again.', true);
+      show('This handbook is for JEAPH reviewers, editors and typesetters. Your account is not on the editorial team yet.', false);
+    })
+    .catch(function () { show('Could not check your sign-in just now. Please try again in a minute.', false); });
+})();
+</script>
 ```
 
 Pick your role. Each section says what you do, which links you use, and what to do in your first week. Everything is on your phone or computer: no software to install (except for typesetters).
