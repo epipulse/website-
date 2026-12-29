@@ -988,35 +988,6 @@
    "event_end": "2027-11-11"
   },
   {
-   "title": "Cochrane South Asian Conclave 2027",
-   "org": "Cochrane",
-   "type": "International conference",
-   "areas": [
-    "All areas"
-   ],
-   "region": "India",
-   "place": "India",
-   "open_to": "",
-   "open_countries": "",
-   "audience": [],
-   "supports": [],
-   "govt_college": "",
-   "quals": [],
-   "url": "https://cochranesouthasianconclave2027.com/",
-   "date": "2026-12-23T08:55:40.185Z",
-   "original": true,
-   "note": "",
-   "amount": "",
-   "listed": false,
-   "deadline": "Not stated",
-   "deadline_date": "",
-   "source": "Latest call",
-   "checked": true,
-   "added_by": "epinava",
-   "event_start": "2027-02-03",
-   "event_end": "2027-02-05"
-  },
-  {
    "title": "European Public Health Conference 2027, Belgrade",
    "org": "EUPHA",
    "type": "International conference",
@@ -1045,6 +1016,35 @@
    "event_start": "2027-11-16",
    "event_end": "2027-11-19",
    "abstract_date": "2027-05-01"
+  },
+  {
+   "title": "Cochrane South Asian Conclave 2027",
+   "org": "Cochrane",
+   "type": "International conference",
+   "areas": [
+    "All areas"
+   ],
+   "region": "India",
+   "place": "India",
+   "open_to": "",
+   "open_countries": "",
+   "audience": [],
+   "supports": [],
+   "govt_college": "",
+   "quals": [],
+   "url": "https://cochranesouthasianconclave2027.com/",
+   "date": "2026-12-23T08:55:40.185Z",
+   "original": true,
+   "note": "",
+   "amount": "",
+   "listed": false,
+   "deadline": "Not stated",
+   "deadline_date": "",
+   "source": "Latest call",
+   "checked": true,
+   "added_by": "epinava",
+   "event_start": "2027-02-03",
+   "event_end": "2027-02-05"
   },
   {
    "title": "Invitation of EoI for Transfer of Technologies",
@@ -1117,9 +1117,9 @@
    "hold": true,
    "listed": true,
    "date": "2026-12-23T23:33+00:00",
+   "deadline": "Closes 31 Dec 2026",
    "checked": true,
-   "added_by": "epinava",
-   "deadline": "Closes 31 Dec 2026"
+   "added_by": "epinava"
   },
   {
    "title": "Call for Investigator-Initiated Research Proposals for “ICMR Small Extramural Grants” (“ICMR ANVESHAN Extramural Grants”) - 2027",
@@ -1154,9 +1154,9 @@
    "hold": true,
    "listed": true,
    "date": "2026-12-23T23:33+00:00",
+   "deadline": "Closes 20 Jan 2027",
    "checked": true,
-   "added_by": "epinava",
-   "deadline": "Closes 20 Jan 2027"
+   "added_by": "epinava"
   },
   {
    "title": "BIRAC Announces Call for Proposals under BIPP",
@@ -1192,9 +1192,9 @@
    "hold": true,
    "listed": true,
    "date": "2026-12-23T23:33+00:00",
+   "deadline": "Closes 31 Jan 2027",
    "checked": true,
-   "added_by": "epinava",
-   "deadline": "Closes 31 Jan 2027"
+   "added_by": "epinava"
   },
   {
    "title": "BIRAC Announces Call for Proposals under PACE",
@@ -1230,9 +1230,9 @@
    "hold": true,
    "listed": true,
    "date": "2026-12-23T23:33+00:00",
+   "deadline": "Closes 31 Jan 2027",
    "checked": true,
-   "added_by": "epinava",
-   "deadline": "Closes 31 Jan 2027"
+   "added_by": "epinava"
   },
   {
    "title": "BIRAC ANNOUNCES NATIONAL CALL FOR PROPOSAL UNDER BIONEST SCHEME",
@@ -1267,9 +1267,9 @@
    "hold": true,
    "listed": true,
    "date": "2026-12-23T23:33+00:00",
+   "deadline": "Closes 31 Dec 2026",
    "checked": true,
-   "added_by": "epinava",
-   "deadline": "Closes 31 Dec 2026"
+   "added_by": "epinava"
   },
   {
    "title": "Nexa Lighthouse: Climate x Health Innovation - Asia and the Pacific",
@@ -1335,9 +1335,9 @@
    "hold": true,
    "listed": true,
    "date": "2026-12-23T23:33+00:00",
+   "deadline": "Open (no fixed closing date)",
    "checked": true,
-   "added_by": "epinava",
-   "deadline": "Open (no fixed closing date)"
+   "added_by": "epinava"
   },
   {
    "title": "Wellcome Discovery Awards",
@@ -1368,9 +1368,9 @@
    "hold": true,
    "listed": true,
    "date": "2026-12-23T23:33+00:00",
+   "deadline": "Open (no fixed closing date)",
    "checked": true,
-   "added_by": "epinava",
-   "deadline": "Open (no fixed closing date)"
+   "added_by": "epinava"
   },
   {
    "title": "PhD Fellowships for Health Professionals",
@@ -1473,9 +1473,9 @@
    "hold": true,
    "listed": true,
    "date": "2026-12-23T23:33+00:00",
+   "deadline": "Closes 9 Jan 2027",
    "checked": true,
-   "added_by": "epinava",
-   "deadline": "Closes 9 Jan 2027"
+   "added_by": "epinava"
   },
   {
    "title": "Global Health Awards (GHA)",
@@ -1510,9 +1510,9 @@
    "hold": true,
    "listed": true,
    "date": "2026-12-23T23:33+00:00",
+   "deadline": "Open (no fixed closing date)",
    "checked": true,
-   "added_by": "epinava",
-   "deadline": "Open (no fixed closing date)"
+   "added_by": "epinava"
   },
   {
    "title": "CHE PhD studentship opportunity 2027/28",
@@ -2358,9 +2358,9 @@
    "hold": true,
    "listed": true,
    "date": "2026-12-23T23:33+00:00",
+   "deadline": "Closes 30 Aug 2027",
    "checked": true,
-   "added_by": "epinava",
-   "deadline": "Closes 30 Aug 2027"
+   "added_by": "epinava"
   },
   {
    "title": "Advertisement (Advt. No. Recuritment/Staff-Hiring/01/DeliveryResearch/2024-25) for Engagement of Project Research Scientist -III (Medical) at ICMR Hqrs, New Delhi",
@@ -2690,9 +2690,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "the page could not be read (NotAllowed)",
-   "hold": true
+   "why": "the page could not be read (NotAllowed)"
   },
   {
    "title": "Funding for Kenyan NGOs Supporting Refugee and Conflict-Affected Children: Donors and Grant Application Strategies",
@@ -2714,9 +2714,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "the page could not be read (NotAllowed)",
-   "hold": true
+   "why": "the page could not be read (NotAllowed)"
   },
   {
    "title": "Grants for NGOs in Uganda Supporting Refugee and Conflict-Affected Children: Funding Opportunities for Education, Protection and Psychosocial Support",
@@ -2738,9 +2738,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "the page could not be read (NotAllowed)",
-   "hold": true
+   "why": "the page could not be read (NotAllowed)"
   },
   {
    "title": "HIV Science Geneva 2027: International AIDS Society Opens Scholarship Applications",
@@ -2762,9 +2762,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "news_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd2lRQ01saWEzeHRWOGVMcGx2cGQ2VlgtR3RFM0NQQmhCc18yc2RSZ0htOHdrcXIzbkxJQXh0Ty1fSHZxSnYxczdkU091UGNhVEd0eVFPNExMM0VaeFJwWVNIRHZpVU9nU1JyXzhhTUp5REVCT0EyTnBuOElzVFlFSExXVmUyOEQtX2p2NV9KOV9LU3VYN2hzZzdRWTRJc252V1c0ekREQQ?oc=5",
-   "original": true,
-   "hold": true
+   "original": true
   },
   {
    "title": "AFENET Fellowship 2027: Funded Emergency Preparedness Training for West African Health Professionals",
@@ -2786,9 +2786,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "news_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMVZ3cDdVS1ZSNVRKeE1rNlVzbnBTQ0xtWVdadVd2d0Nqa0lVWGN2dy1neWNHQ3hzT2xYd1Z4Z0JGb3Uwenp6YjZyNFdfMmhiN1pYR0lZZmg5dEZEZnZscTZ1X0VnS29fRmR3aGs5R1pzeXktUFN3MUxYbkdJRVI2SnNqeDAyRzhCSjJhTDBlRldzT1FIelhDUjZCLVVLREJESVVSbHh6TkdpV1l1VzRCNnp3?oc=5",
    "original": true,
-   "hold": true,
    "merged": [
     {
      "title": "AFENET PHEPRR Fellowship 2027: Fully Supported Six-Month Public Health Emergency Preparedness Programme for West African Professionals",
@@ -2810,9 +2810,9 @@
      "deadline": "Not stated in the headline",
      "source": "Latest call",
      "deadline_date": "",
+     "hold": true,
      "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSYV91SlBOM2VCdlBDZ1ZvM0RQS1paWjRielZDWlB1UzM5REl4TTZiazdUdFZFRlJCV2FvMDdqX1BqMlpoRE9nRWZZc2ticnJCLU1GaENnTUVWZGtBVlVJc1ZWWDdub1ZyNUVqMGt6RWdQYzdHd2c?oc=5",
-     "original": true,
-     "hold": true
+     "original": true
     },
     {
      "title": "The Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027 for public health professionals (Fully Funded)",
@@ -2834,9 +2834,9 @@
      "deadline": "Not stated in the headline",
      "source": "Latest call",
      "deadline_date": "",
+     "hold": true,
      "news_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTkZTNXJjVE9Hdjl2VHJCWEdmNmliekdjS1JLdmVYRWlFVnRFV1JsRmR6SDZvWl8ycExNRW9ETV9OTDdwa1lQQko2aDRVMVlBNTUtQ0pvZlZndXVURDNuQ1hQODVkZVIzWlBNSGJwS2ROdGVOQ1Frb28tYTFWU3R5MDE0R1V4SUt4LXlrRGFTc3A5blhkc1RzMXdqajROTVFfSmttU1BQaWNmc3c2ckI2MUs4N1hsVGNFMkZ0VFVlZDlMTTAxNmZ5OGowZzIza2xl?oc=5",
-     "original": true,
-     "hold": true
+     "original": true
     }
    ],
    "own": {
@@ -2859,9 +2859,9 @@
     "deadline": "Not stated in the headline",
     "source": "Latest call",
     "deadline_date": "",
+    "hold": true,
     "news_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMVZ3cDdVS1ZSNVRKeE1rNlVzbnBTQ0xtWVdadVd2d0Nqa0lVWGN2dy1neWNHQ3hzT2xYd1Z4Z0JGb3Uwenp6YjZyNFdfMmhiN1pYR0lZZmg5dEZEZnZscTZ1X0VnS29fRmR3aGs5R1pzeXktUFN3MUxYbkdJRVI2SnNqeDAyRzhCSjJhTDBlRldzT1FIelhDUjZCLVVLREJESVVSbHh6TkdpV1l1VzRCNnp3?oc=5",
-    "original": true,
-    "hold": true
+    "original": true
    }
   },
   {
@@ -2884,9 +2884,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "no page of the organiser was confirmed",
-   "hold": true
+   "why": "no page of the organiser was confirmed"
   },
   {
    "title": "Jacobs CIFAR Research Fellowship 2027: Apply for CHF 150,000 Funding for Child and Youth Development Research",
@@ -2912,9 +2912,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "no page of the organiser was confirmed",
-   "hold": true
+   "why": "no page of the organiser was confirmed"
   },
   {
    "title": "Government launches CATCH 2.0, offers grants up to ₹50 lakh for AI cancer solutions",
@@ -2935,9 +2935,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "news_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdTh4VnZwTlZJcGhFMEl6ZlhUSDByY1lFQ2x5NEhlOV93YW5MWnh3ZXpEZV9TUUV6UjFmXzhNb0xOdEVuWFBRSU01UGVRTGEzQk53Z3BrQ1JwTzMzUmZNOTZTZXZkYW5NR3pQZldiWGJadmVOVHp5LVkxXzFSb19TU3BHNDhKV0hUYXp0N3RIa3RWLUhtdUhpbzd5U0VzU3ZVVldqUFJWTDVNcERqa2dILUtBbEJDSUE?oc=5",
-   "original": true,
-   "hold": true
+   "original": true
   },
   {
    "title": "2027 Africa Climate Mobility Academy: Call for Applications for Emerging African Researchers",
@@ -2959,9 +2959,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "no page of the organiser was confirmed",
-   "hold": true
+   "why": "no page of the organiser was confirmed"
   },
   {
    "title": "youthink Adolescent Health Innovation Fellowship 2027: $5,000 Stipend for Young Adults in the United States",
@@ -2985,9 +2985,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "no page of the organiser was confirmed",
-   "hold": true
+   "why": "no page of the organiser was confirmed"
   },
   {
    "title": "Centre for Humanitarian Action Policy Fellowship 2027 in Germany: €1,920–€2,760 Monthly Grant for Pre-Doctoral and Postdoctoral Researchers",
@@ -3012,9 +3012,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0Y2xkaXk0V0JYN05pcVpFUUdVZmhtSkhLRWE5VWtScXNTcWtESGdOV0YxUzVaR2dOMVc3QlNtR2dvbDdyV2d3SXFVM1E1cWhGVU14dEg5THdNOTBRMG5zRWlVenNVMkJOdVhQQkZ4OA?oc=5",
-   "original": true,
-   "hold": true
+   "original": true
   },
   {
    "title": "Call for Proposals: IndiaAI–NCG Cancer AI and Technology Challenge – CATCH 2.0 (India)",
@@ -3035,9 +3035,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "the page could not be read (NotAllowed)",
-   "hold": true
+   "why": "the page could not be read (NotAllowed)"
   },
   {
    "title": "TALENT-2 Programme MSc Scholarships 2027 for Female Graduates in Public Health Epidemiology and Epidemic Preparedness",
@@ -3059,9 +3059,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "no page of the organiser was confirmed",
-   "hold": true
+   "why": "no page of the organiser was confirmed"
   },
   {
    "title": "Call For Applications: University of Global Health Equity (UGHE) Mastercard",
@@ -3081,9 +3081,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "news_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQSUxpQkRsSEpKOE9kUDRodG9XV1FDOGJ4WFZuOWExeFdSTlo5eWcyYWVrZG0ybE5iT3BkUEQzVW5YSkloTEE5cnZxNndtTFJNbEY1bnNoalFXQUE5LXJjbkNjcXBsTTJOUGdTWEdOUmhwdlZSU2xFNzVKQmlmWllScERobkRUMUFocS1UM29mT3IzSVlkdjFORTlwZ3J1bzlLbkw4eTdaUWFQSjREeVdvSnNkS01HWXk1bHZRXzRlR1RPX214MmttR3YtMEdWb1l4eWpLRzJ6WHl6ZGh2N2tmRjE0VG5WaGhGM19aQlc5THM3OFdkUjFZNXZ1cXV0OTRwNXc2QWdGbDBsX1ctMVB6UjRUTQ?oc=5",
-   "original": true,
-   "hold": true
+   "original": true
   },
   {
    "title": "Apply for Research Grant – Clinical and Economic Burden of Laboratory-Confirmed RSV-ARI in India",
@@ -3108,9 +3108,9 @@
    "deadline": "Closes 31 Jan 2027",
    "source": "Latest call",
    "deadline_date": "2027-01-31",
+   "hold": true,
    "unconfirmed": true,
    "why": "The article's only official link is a PDF on Pfizer's own file server (cdn.pfizer.com/pfizercom/2026-12/GMG_2027VACINBurdenofRSVDiseaseinIndiaRES.pdf); not opened because it is a file download, so not",
-   "hold": true,
    "checked": true,
    "added_by": "epinava"
   },
@@ -3132,11 +3132,11 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "news_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeEJCa0xiaEUxS3lqc2pWbTNDSzBEZy1RbUItZEE5RGtSNEU3Y3EwaUJkUW5rZGZyNlhQWEx2dWw2Yl9Hc0tTZ1BWUGxQeXY2RkE3TDhwSWNQR0pyemFwVVVvQUFySnV6QTJ2cGw0STVMdUZnTndpOVZqMVlubmExQzZIcXFXNFQ0ejJTMTFBbjVGdw?oc=5",
    "original": true,
    "event_start": "2027-04-23",
    "event_end": "2027-04-23",
-   "hold": true,
    "checked": true,
    "added_by": "epinava"
   },
@@ -3158,9 +3158,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "no page of the organiser was confirmed",
-   "hold": true
+   "why": "no page of the organiser was confirmed"
   },
   {
    "title": "Small Business Innovation Research Funding",
@@ -3185,9 +3185,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15NzNHVmFUSjBxLWNleUhrdHB6OE1ONnIzbk1odDBMd0lFUWpSNXNnTF9obDdsT2I0bEZGMFdQcWZhWlZwX0hFdXA1U2FIMnBVOU5pRVV4OWR4WTdZY2E0dEIwZGtFZ3RLczQwTFVvTWN6U19Cc1E?oc=5",
-   "original": true,
-   "hold": true
+   "original": true
   },
   {
    "title": "Obesity Emerging as Major Public Health Challenge in India, Jitendra Singh Calls for Collective Action",
@@ -3207,9 +3207,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "no page of the organiser was confirmed",
-   "hold": true
+   "why": "no page of the organiser was confirmed"
   },
   {
    "title": "Humboldt Residency Programme 2027: Applications Open for International Researchers, Artists and Civil Society Professionals",
@@ -3233,9 +3233,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "no page of the organiser was confirmed",
-   "hold": true
+   "why": "no page of the organiser was confirmed"
   },
   {
    "title": "Congratulations to Incoming Department of Internal Medicine 2027 Fellowship Matches",
@@ -3257,9 +3257,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "news_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaXl0Y0RUc3pyNE1DYUE4WTVLYUptSzg2Z1Z3OUdhREs2a2ZjMzBhSm5qTW9Zb2JXTTkwNl9RVFFCOU95clNFWWt0QjdMdmExQk9MZmRNcjBvVTE0Z3ZpUFpBZDNLRU92WUJGMkh5SE5QWThRM0dVMkZ4Uk1GaERlUk9jdkx4WGtV?oc=5",
-   "original": true,
-   "hold": true
+   "original": true
   },
   {
    "title": "Call for Applications: KEMRI LEA-WH Fellowship for African Women’s Health Researchers and Innovators 2027",
@@ -3285,9 +3285,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "no page of the organiser was confirmed",
-   "hold": true
+   "why": "no page of the organiser was confirmed"
   },
   {
    "title": "The CoRE-MH African Migration & Health Policy Dialogue and Training Workshop 2027 for early-career researchers (Fully Funded to Addis Ababa, Ethiopia)",
@@ -3310,9 +3310,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "news_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbFRzcUFBQjdJRHNBa2NndGV3M0NRWmFYMmhfTTg5OThDZ19jZGQ3QmtIVnJxSTEtbUI1QzllSFd2dzlFMlJlLU40eHNWeU9WSVJXckJGUU5zc2pmMV9kUjk0aHR3OWo2SVVqWUtwS0htRXBLNTNWU1EzaE5oVHktZDVLWlRLam95bktIa2syUmxoZm80UGdRVV9YRnozamNmejZGY0hjNFJaUkVIWjFPSnNkZXp6RGVmc3RtckRR?oc=5",
-   "original": true,
-   "hold": true
+   "original": true
   },
   {
    "title": "CATCH 2.0 Launched: AI Grants for Cancer Care in India",
@@ -3335,9 +3335,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "the article has no link to the organiser",
-   "hold": true
+   "why": "the article has no link to the organiser"
   },
   {
    "title": "The AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships for young Leaders worldwide (Funded to AFS Youth Assembly in New York, USA and Geneva, Switzerland)",
@@ -3361,9 +3361,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "news_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNejRZeXVfY0JXd1QyRWdvUTRLcUVmYlRHTndwZUdGaHJpTDY1am5yb2pjTmwxY3YxZS00VU82S2dvNDFia0VSWGRSNFdyQkh0N0RQQ3VEQjFMVnBLNGFfQUZYT1lENV9Nak1uQTZ1cTBZX1U0YlFrbFBTTHR2SWppMEZnUUFwc091LU5WSW9hcHJlaV8tUmFXSktQekV3eGstMThGNUxlMjdwcldMM21DU1ZfUDBXM0xa?oc=5",
-   "original": true,
-   "hold": true
+   "original": true
   },
   {
    "title": "Gavi seeks Sh28bn grant to expand malaria vaccination in Africa",
@@ -3383,9 +3383,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "the page could not be read (HTTPError)",
-   "hold": true
+   "why": "the page could not be read (HTTPError)"
   },
   {
    "title": "Call for Proposals: NVT–ISME Research Grant Program 2026 (India)",
@@ -3409,9 +3409,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "the page could not be read (NotAllowed)",
-   "hold": true
+   "why": "the page could not be read (NotAllowed)"
   },
   {
    "title": "From India To Dubai! University Of Birmingham Invites Applications For AI And Computer Science Course",
@@ -3431,9 +3431,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "the article has no link to the organiser",
-   "hold": true
+   "why": "the article has no link to the organiser"
   },
   {
    "title": "Duke Global Mental Health Conference",
@@ -3453,11 +3453,11 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wMlpZdGZGLUczTURQa3dRVW1nbTNBcTA2M2ROUmIzMGtpVko2WkVrcFZVdEdERFh0bXJQWmF4U214SjNhN3JtMjNPYnpWMXc1Sng1emhtbzRGTzlSS0M1dGlGUllRS0gyeld1QVVLS0s?oc=5",
    "original": true,
    "event_start": "2027-02-19",
    "event_end": "2027-02-19",
-   "hold": true,
    "checked": true,
    "added_by": "epinava"
   },
@@ -3483,9 +3483,9 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "unconfirmed": true,
-   "why": "no page of the organiser was confirmed",
-   "hold": true
+   "why": "no page of the organiser was confirmed"
   },
   {
    "title": "Sreeja Sumangala Devi: EACR 2027 Releases Abstract Submission Guidelines and Research Topics",
@@ -3507,12 +3507,12 @@
    "deadline": "Not stated in the headline",
    "source": "Latest call",
    "deadline_date": "",
+   "hold": true,
    "news_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6cUlTaGdnd3NpSTZBRGROS2loVkFCWFhiN0FoUWlRZjNNR0JNbjBRdUFGR09IZ1Y1M1VWR3haN3NDeEFkNjJYSDBGVDYxaFdTX1JpMDNVVWlxQ3R3UUZPQi1lcy1ZYU9v?oc=5",
    "original": true,
    "event_start": "2027-06-14",
    "event_end": "2027-06-17",
    "abstract_date": "2027-03-02",
-   "hold": true,
    "checked": true,
    "added_by": "epinava"
   }
