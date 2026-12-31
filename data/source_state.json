@@ -1,8 +1,8 @@
 {
  "icmr": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
-  "mark": "7658390429abe2ee",
+  "last_ok": "2026-12-31T23:55+00:00",
+  "mark": "c79b67846e960616",
   "calls": [
    {
     "title": "Invitation of EoI for Transfer of Technologies",
@@ -19,7 +19,7 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "Invitation of Expression of Interest for the transfer of technologies.",
+    "note": "Invitation for expressions of interest regarding the transfer of technologies.",
     "url": "https://www.icmr.gov.in/post/invitation-of-eoi-for-transfer-of-technologies-last-date-january-4-2027",
     "source_page": "https://www.icmr.gov.in/call-for-proposals",
     "deadline_date": "2027-01-04",
@@ -33,36 +33,6 @@
     "hold": true,
     "listed": true,
     "date": "2026-12-24T23:16+00:00"
-   },
-   {
-    "title": "Call for Expression of Interest (EoI) under ICMR Intramural - Centre for Collaborative Research (CCR) Scheme: 2026",
-    "org": "Indian Council of Medical Research (ICMR)",
-    "type": "Funding / call for proposals",
-    "areas": [
-     "All areas"
-    ],
-    "region": "India",
-    "place": "India",
-    "open_to": "India",
-    "open_countries": "",
-    "audience": [],
-    "supports": [],
-    "govt_college": "",
-    "amount": "",
-    "note": "Call for Expression of Interest under the ICMR Intramural Centre for Collaborative Research Scheme.",
-    "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1796888859_ccr_2026_callfinaladvt_v1_10122026.pdf",
-    "source_page": "https://www.icmr.gov.in/call-for-proposals",
-    "deadline_date": "2026-12-31",
-    "rolling": false,
-    "event_start": "",
-    "event_end": "",
-    "abstract_date": "",
-    "source": "Latest call",
-    "direct": true,
-    "original": true,
-    "hold": true,
-    "listed": true,
-    "date": "2026-12-23T23:33+00:00"
    },
    {
     "title": "Call for Investigator-Initiated Research Proposals for “ICMR Small Extramural Grants” (“ICMR ANVESHAN Extramural Grants”) - 2027",
@@ -83,7 +53,7 @@
     ],
     "govt_college": "",
     "amount": "",
-    "note": "",
+    "note": "Call for investigator-initiated small extramural research grants for 2027.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793963029_1_smallanveshangrants2027.pdf",
     "source_page": "https://www.icmr.gov.in/call-for-proposals",
     "deadline_date": "2027-01-20",
@@ -117,7 +87,7 @@
     ],
     "govt_college": "",
     "amount": "",
-    "note": "",
+    "note": "Call for follow-on small extramural research grants for 2027.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793962863_2_smallanveshanfollowongrants2027.pdf",
     "source_page": "https://www.icmr.gov.in/call-for-proposals",
     "deadline_date": "2027-01-20",
@@ -151,7 +121,7 @@
     ],
     "govt_college": "",
     "amount": "",
-    "note": "",
+    "note": "Call for intermediate extramural research grants for 2027.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793962811_3_intermediatenischayakanveshangrants2027.pdf",
     "source_page": "https://www.icmr.gov.in/call-for-proposals",
     "deadline_date": "2027-01-20",
@@ -185,7 +155,7 @@
     ],
     "govt_college": "",
     "amount": "",
-    "note": "",
+    "note": "Call for follow-on intermediate extramural research grants for 2027.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793962653_4_intermediatenischayakanveshanfollowongrants2027.pdf",
     "source_page": "https://www.icmr.gov.in/call-for-proposals",
     "deadline_date": "2027-01-20",
@@ -204,8 +174,8 @@
  },
  "birac": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
-  "mark": "3c980448181fbb15",
+  "last_ok": "2026-12-31T23:55+00:00",
+  "mark": "a25e0f15d947d165",
   "calls": [
    {
     "title": "BIRAC Announces Call for Proposals under BIPP",
@@ -252,7 +222,7 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "This call invites proposals under the PACE scheme to accelerate the commercialization of biotech innovations.",
+    "note": "This call seeks proposals under the PACE scheme to help bridge the gap in product development and commercialization.",
     "url": "https://birac.nic.in/cfp_view.php?id=102&scheme_type=3",
     "source_page": "https://birac.nic.in/cfp.php",
     "deadline_date": "2027-01-31",
@@ -282,7 +252,7 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "This call invites proposals under the SBIRI scheme supporting early-stage industry-academia collaborative research.",
+    "note": "This call invites collaborative research and development proposals under the SBIRI scheme for early-stage innovation.",
     "url": "https://birac.nic.in/cfp_view.php?id=58&scheme_type=2",
     "source_page": "https://birac.nic.in/cfp.php",
     "deadline_date": "2027-01-31",
@@ -312,7 +282,7 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "This call invites national proposals under the BioNEST scheme for establishing biotechnology incubators.",
+    "note": "This national call invites proposals under the BioNEST scheme to establish biotechnology incubation facilities and infrastructure.",
     "url": "https://birac.nic.in/cfp_view.php?id=121&scheme_type=9",
     "source_page": "https://birac.nic.in/cfp.php",
     "deadline_date": "2026-12-31",
@@ -331,13 +301,13 @@
  },
  "anrf": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "32e0bae1a82fe710",
   "calls": []
  },
  "ihf": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "f6edd61991e39231",
   "calls": [
    {
@@ -376,18 +346,18 @@
   ]
  },
  "azimpremji": {
-  "fails": 8
+  "fails": 9
  },
  "nie": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "285609e57280aa04",
   "calls": []
  },
  "wellcome": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
-  "mark": "54d630ce4bdfa998",
+  "last_ok": "2026-12-31T23:55+00:00",
+  "mark": "42a877f7c12ab270",
   "calls": [
    {
     "title": "Wellcome Early-Career Awards",
@@ -405,8 +375,8 @@
     ],
     "supports": [],
     "govt_college": "",
-    "amount": "Your salary and up to £400,000 for research expenses.",
-    "note": "Funding for early-career researchers to develop their research identity and deliver shifts in understanding related to health and wellbeing.",
+    "amount": "Your salary and up to £400,000 for research expenses",
+    "note": "Funding for early-career researchers ready to develop their research identity and deliver shifts in understanding related to human life and health.",
     "url": "https://wellcome.org/research-funding/schemes/wellcome-early-career-awards",
     "source_page": "https://wellcome.org/research-funding/schemes",
     "deadline_date": "",
@@ -435,8 +405,8 @@
     "audience": [],
     "supports": [],
     "govt_college": "",
-    "amount": "Usually below £250,000 per year excluding applicant's salary.",
-    "note": "Funding for mid-career researchers with potential to be international research leaders driving innovative programmes of work.",
+    "amount": "Usually below £250,000 per year excluding applicant's salary",
+    "note": "Funding for mid-career researchers to become international research leaders and drive innovative programmes of work.",
     "url": "https://wellcome.org/research-funding/schemes/wellcome-career-development-awards",
     "source_page": "https://wellcome.org/research-funding/schemes",
     "deadline_date": "",
@@ -465,46 +435,12 @@
     "audience": [],
     "supports": [],
     "govt_college": "",
-    "amount": "Average size is £3.5 million.",
-    "note": "Funding for established researchers and teams pursuing bold and creative research ideas for significant shifts in understanding.",
+    "amount": "Average size is £3.5 million",
+    "note": "Funding for established researchers and teams pursuing bold and creative research ideas for health and wellbeing.",
     "url": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
     "source_page": "https://wellcome.org/research-funding/schemes",
     "deadline_date": "",
     "rolling": true,
-    "event_start": "",
-    "event_end": "",
-    "abstract_date": "",
-    "source": "Latest call",
-    "direct": true,
-    "original": true,
-    "hold": true,
-    "listed": true,
-    "date": "2026-12-23T23:33+00:00"
-   },
-   {
-    "title": "PhD Fellowships for Health Professionals",
-    "org": "Wellcome",
-    "type": "Fellowship / scholarship",
-    "areas": [
-     "All areas"
-    ],
-    "region": "Global",
-    "place": "",
-    "open_to": "Europe",
-    "open_countries": "UK",
-    "audience": [
-     "PhD & early career"
-    ],
-    "supports": [
-     "Fellowship or degree"
-    ],
-    "govt_college": "",
-    "amount": "",
-    "note": "",
-    "url": "https://wellcome.org/research-funding/schemes/phd-fellowships-health-professionals",
-    "source_page": "https://wellcome.org/research-funding/schemes",
-    "deadline_date": "",
-    "rolling": false,
     "event_start": "",
     "event_end": "",
     "abstract_date": "",
@@ -579,13 +515,13 @@
  },
  "gc": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "d82751efb0ee3ca9",
   "calls": []
  },
  "gcnetwork": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "65ed47cef7692bff",
   "calls": [
    {
@@ -660,19 +596,19 @@
  },
  "idrc": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "788bb83ec80f4434",
   "calls": []
  },
  "fogarty": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "f7da63d4ac53dad9",
   "calls": []
  },
  "cheyork": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "c41fcd736785e645",
   "calls": [
    {
@@ -748,19 +684,19 @@
  },
  "who": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "3281f97317283c21",
   "calls": []
  },
  "iapsm": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "fe6fc4f7e41ff1fa",
   "calls": []
  },
  "iea": {
-  "fails": 1,
-  "last_ok": "2026-12-29T23:57+00:00",
+  "fails": 0,
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "046f26082d792b0b",
   "calls": [
    {
@@ -799,7 +735,7 @@
  },
  "apha": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "9ca590d793185548",
   "calls": [
    {
@@ -999,7 +935,7 @@
  },
  "eupha": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "88966a3f8b522fa0",
   "calls": [
    {
@@ -1036,7 +972,7 @@
  },
  "cugh": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "4975be9ab28ca703",
   "calls": [
    {
@@ -1075,7 +1011,7 @@
  },
  "tephinet": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "5ac73e4467fe7e86",
   "calls": [
    {
@@ -1142,7 +1078,7 @@
  },
  "cochrane": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "43da6b2a5f7a90ae",
   "calls": [
    {
@@ -1439,7 +1375,7 @@
  },
  "escmid": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "167ae161e88173f6",
   "calls": [
    {
@@ -1544,28 +1480,28 @@
  },
  "dhrportal": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "66eb988e029c07fd",
   "calls": []
  },
  "ahpsr": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "ab1efbb13f1c4bc1",
   "calls": []
  },
  "icgeb": {
-  "fails": 8
+  "fails": 9
  },
  "twas": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "779bfd1d7b0667a5",
   "calls": []
  },
  "ghit": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "0c6fc14fdac22171",
   "calls": [
    {
@@ -1602,13 +1538,13 @@
  },
  "uicc": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "87e3d68834f435cf",
   "calls": []
  },
  "thrasher": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "e4bcad5f61976c28",
   "calls": [
    {
@@ -1647,7 +1583,7 @@
  },
  "gdn": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "ad9fa2826cfc35cb",
   "calls": [
    {
@@ -1684,32 +1620,32 @@
  },
  "cfhf": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "b6a8780a71fd14e6",
   "calls": []
  },
  "belmont": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "191864be83542135",
   "calls": []
  },
  "rstmh": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "fd1da2ff59271280",
   "calls": []
  },
  "akdn": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "e1ab6603e51df318",
   "calls": []
  },
  "icmrjobs": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
-  "mark": "4fff148cf45c3e3b",
+  "last_ok": "2026-12-31T23:55+00:00",
+  "mark": "047b1dca3af0917a",
   "calls": [
    {
     "title": "Advertisement (Advt. No. Recuritment/Staff-Hiring/01/DeliveryResearch/2024-25) for Engagement of Project Research Scientist -III (Medical) at ICMR Hqrs, New Delhi",
@@ -1726,7 +1662,7 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "This is a temporary opening for a medical project research scientist III position at ICMR Headquarters in New Delhi.",
+    "note": "This is a temporary medical research scientist post at ICMR Headquarters in New Delhi requiring a medical background.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798455165_advertisementprs_iiimedical-english.pdf",
     "source_page": "https://www.icmr.gov.in/employment-opportunities",
     "deadline_date": "2027-01-12",
@@ -1763,7 +1699,7 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "ICMR-NITHR in Jabalpur invites applications for various temporary project positions closing in January 2027.",
+    "note": "ICMR-NITHR in Jabalpur invites applications for various temporary project positions.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798087745_advt07english.PDF",
     "source_page": "https://www.icmr.gov.in/employment-opportunities",
     "deadline_date": "2027-01-09",
@@ -1795,7 +1731,7 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "ICMR-NIRDH in New Delhi is seeking a temporary scientific-medical consultant.",
+    "note": "ICMR-NIRDH in New Delhi seeks a scientific-medical consultant for a temporary role.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797933456_advertisement1.PDF",
     "source_page": "https://www.icmr.gov.in/employment-opportunities",
     "deadline_date": "2027-01-11",
@@ -1827,7 +1763,7 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "ICMR has advertised temporary consultant openings within the TSA-Hybrid Cell at the headquarters in New Delhi.",
+    "note": "ICMR is engaging consultants for the TSA-Hybrid Cell at its headquarters in New Delhi.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797934652_advertisement_consultant_pfms-tsa.pdf",
     "source_page": "https://www.icmr.gov.in/employment-opportunities",
     "deadline_date": "2027-01-06",
@@ -1845,7 +1781,7 @@
     "advert": "scan"
    },
    {
-    "title": "Advertisement No. ICMR/Rectt/CHAMP/01/2026-RPCell - Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Public Health Research (ICMR-CHAMP)",
+    "title": "Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High Altitude Medicine and Publi",
     "org": "ICMR and its institutes: posts",
     "type": "Job / post",
     "areas": [
@@ -1859,7 +1795,7 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "ICMR-CHAMP in Keylong offers permanent Scientist-C positions including one medical role focusing on public health research.",
+    "note": "ICMR-CHAMP in Keylong is recruiting permanent Scientist-C positions including one medical role.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf",
     "source_page": "https://www.icmr.gov.in/employment-opportunities",
     "deadline_date": "2027-01-04",
@@ -1872,46 +1808,11 @@
     "original": true,
     "hold": true,
     "listed": true,
-    "date": "2026-12-29T02:06+00:00",
+    "date": "2026-12-31T23:55+00:00",
     "quals": [
      "MPH or public health degree",
      "PhD / postdoctoral",
      "MBBS or medical degree"
-    ],
-    "advert": "read"
-   },
-   {
-    "title": "Advertisement No. ICMR/Rectt/Sc-D/02/2026-RPCell - Scientist-D (Non-Medical) at ICMR-NIRBI, Kolkata (The online application portal (https://recruitment.icmr.org.in) for this advertisement shall be liv",
-    "org": "ICMR and its institutes: posts",
-    "type": "Job / post",
-    "areas": [
-     "All areas"
-    ],
-    "region": "India",
-    "place": "India",
-    "open_to": "India",
-    "open_countries": "",
-    "audience": [],
-    "supports": [],
-    "govt_college": "",
-    "amount": "",
-    "note": "A permanent Scientist-D non-medical position is open at ICMR-NIRBI in Kolkata with applications closing on December 31, 2026.",
-    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1795166694_finaladvertisement_sci_d.pdf",
-    "source_page": "https://www.icmr.gov.in/employment-opportunities",
-    "deadline_date": "2026-12-31",
-    "rolling": false,
-    "event_start": "",
-    "event_end": "",
-    "abstract_date": "",
-    "source": "Latest call",
-    "direct": true,
-    "original": true,
-    "hold": true,
-    "listed": true,
-    "date": "2026-12-29T02:06+00:00",
-    "quals": [
-     "MPH or public health degree",
-     "PhD / postdoctoral"
     ],
     "advert": "read"
    }
@@ -1919,19 +1820,19 @@
  },
  "niejobs": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "e65f7a6badfab4c6",
   "calls": []
  },
  "nihjobs": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
-  "mark": "1d4cd57e37e51772",
+  "last_ok": "2026-12-31T23:55+00:00",
+  "mark": "a2f751a57c2a7447",
   "calls": []
  },
  "tephinetjobs": {
   "fails": 0,
-  "last_ok": "2026-12-31T00:07+00:00",
+  "last_ok": "2026-12-31T23:55+00:00",
   "mark": "ddf3067cb0ed0db2",
   "calls": []
  },
