@@ -1,0 +1,23 @@
+---
+title: "Linear regression"
+description: "Simple linear regression by hand: slope, intercept, residuals, SE of the slope, R², and the matrix form b = (XᵀX)⁻¹Xᵀy."
+toc: false
+title-block-banner: false
+---
+
+<link rel="stylesheet" href="biostats/biostats.css?v=1">
+<style>:root{--bc:#7c3aed;--bt:#f1ebfd}</style>
+
+```{=html}
+<div class="bio-hero"><div class="bio-crumb"><a href="biostats.html">Biostatistics, step by step</a> · Lesson 10</div><h1>Linear regression</h1><p>The least-squares line: first with sums, then with matrices. Read when and why, reveal the worked example one step at a time, then solve fresh problems yourself: every in-between value is checked.</p></div>
+<div class="bio" data-bio="linreg,linmat"></div>
+<nav class="bio-nav"><a href="biostats-correlation.html">← Correlation</a><a href="biostats-multiple.html">Multiple regression →</a></nav>
+
+<section class="bio-note" style="margin-top:2rem"><b>References</b><ol><li>Indrayan A. <i>Medical Biostatistics</i>. 4th ed. Boca Raton: CRC Press; 2018. Simple linear regression pp. 434–441.</li><li>Kirkwood BR, Sterne JAC. <i>Essential Medical Statistics</i>. 2nd ed. Oxford: Blackwell Science; 2003. Linear regression pp. 88–97.</li></ol><p>Worked examples use made-up numbers. Methods follow these textbooks; where books differ, the lesson says so.</p></section>
+
+```
+
+<script src="biostats/stats.js?v=1"></script>
+<script src="biostats/engine.js?v=1"></script>
+<script src="biostats/l-relate.js?v=1"></script>
+<script src="biostats/l-regress.js?v=1"></script>

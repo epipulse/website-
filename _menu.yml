@@ -22,6 +22,8 @@ website:
           - text: "---"
           - href: research_basics.qmd
             text: "Research basics"
+          - href: biostats.qmd
+            text: "Biostatistics, step by step"
           - href: community_medicine/index.qmd
             text: "Case taking"
           - href: r_guide.qmd

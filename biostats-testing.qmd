@@ -1,0 +1,22 @@
+---
+title: "How a hypothesis test works"
+description: "Null hypothesis, alpha, p-value, type I and II errors, power, and the one-sample t-test worked by hand."
+toc: false
+title-block-banner: false
+---
+
+<link rel="stylesheet" href="biostats/biostats.css?v=1">
+<style>:root{--bc:#4f46e5;--bt:#eeedfd}</style>
+
+```{=html}
+<div class="bio-hero"><div class="bio-crumb"><a href="biostats.html">Biostatistics, step by step</a> · Lesson 3</div><h1>How a hypothesis test works</h1><p>The five steps behind every test, then your first full test. Read when and why, reveal the worked example one step at a time, then solve fresh problems yourself: every in-between value is checked.</p></div>
+<div class="bio" data-bio="logic,onet"></div>
+<nav class="bio-nav"><a href="biostats-normal.html">← The normal curve and confidence intervals</a><a href="biostats-proportions.html">Proportions →</a></nav>
+
+<section class="bio-note" style="margin-top:2rem"><b>References</b><ol><li>Indrayan A. <i>Medical Biostatistics</i>. 4th ed. Boca Raton: CRC Press; 2018. Hypotheses, α, β and critical values pp. 278–279.</li><li>Kirkwood BR, Sterne JAC. <i>Essential Medical Statistics</i>. 2nd ed. Oxford: Blackwell Science; 2003. P-values and significance pp. 62, 73.</li></ol><p>Worked examples use made-up numbers. Methods follow these textbooks; where books differ, the lesson says so.</p></section>
+
+```
+
+<script src="biostats/stats.js?v=1"></script>
+<script src="biostats/engine.js?v=1"></script>
+<script src="biostats/l-basics.js?v=1"></script>

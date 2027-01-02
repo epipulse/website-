@@ -1,0 +1,22 @@
+---
+title: "Multiple regression"
+description: "Multiple linear regression by hand with matrices: XᵀX, determinant, cofactors, adjugate and the coefficients."
+toc: false
+title-block-banner: false
+---
+
+<link rel="stylesheet" href="biostats/biostats.css?v=1">
+<style>:root{--bc:#a21caf;--bt:#f8e9fb}</style>
+
+```{=html}
+<div class="bio-hero"><div class="bio-crumb"><a href="biostats.html">Biostatistics, step by step</a> · Lesson 11</div><h1>Multiple regression</h1><p>Two predictors at once, with a 3×3 matrix worked by hand. Read when and why, reveal the worked example one step at a time, then solve fresh problems yourself: every in-between value is checked.</p></div>
+<div class="bio" data-bio="multreg"></div>
+<nav class="bio-nav"><a href="biostats-regression.html">← Linear regression</a><a href="biostats-logistic.html">Logistic regression →</a></nav>
+
+<section class="bio-note" style="margin-top:2rem"><b>References</b><ol><li>Indrayan A. <i>Medical Biostatistics</i>. 4th ed. Boca Raton: CRC Press; 2018. Multiple regression pp. 436–440.</li><li>Kirkwood BR, Sterne JAC. <i>Essential Medical Statistics</i>. 2nd ed. Oxford: Blackwell Science; 2003. Multiple regression, chapter 11.</li></ol><p>Worked examples use made-up numbers. Methods follow these textbooks; where books differ, the lesson says so.</p></section>
+
+```
+
+<script src="biostats/stats.js?v=1"></script>
+<script src="biostats/engine.js?v=1"></script>
+<script src="biostats/l-regress.js?v=1"></script>

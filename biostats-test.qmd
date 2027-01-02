@@ -1,0 +1,26 @@
+---
+title: "Final test: mixed problems"
+description: "Mixed biostatistics problems: choose the right test and why, then calculate it by hand with step-by-step checking."
+toc: false
+title-block-banner: false
+---
+
+<link rel="stylesheet" href="biostats/biostats.css?v=1">
+<style>:root{--bc:#dc2626;--bt:#fdecec}</style>
+
+```{=html}
+<div class="bio-hero"><div class="bio-crumb"><a href="biostats.html">Biostatistics, step by step</a> · Lesson test</div><h1>Final test: mixed problems</h1><p>Choose the right method, then solve it step by step. Read when and why, reveal the worked example one step at a time, then solve fresh problems yourself: every in-between value is checked.</p></div>
+<div class="bio" data-bio="exam"></div>
+<nav class="bio-nav"><a href="biostats-logistic.html">← Logistic regression</a><a href="biostats-tables.html">Statistical tables →</a></nav>
+
+<section class="bio-note" style="margin-top:2rem"><b>References</b><ol><li>Indrayan A. <i>Medical Biostatistics</i>. 4th ed. Boca Raton: CRC Press; 2018.</li><li>Kirkwood BR, Sterne JAC. <i>Essential Medical Statistics</i>. 2nd ed. Oxford: Blackwell Science; 2003.</li><li>Celentano DD, Szklo M. <i>Gordis Epidemiology</i>. 6th ed. Philadelphia: Elsevier; 2019.</li></ol><p>Worked examples use made-up numbers. Methods follow these textbooks; where books differ, the lesson says so.</p></section>
+
+```
+
+<script src="biostats/stats.js?v=1"></script>
+<script src="biostats/engine.js?v=1"></script>
+<script src="biostats/l-basics.js?v=1"></script>
+<script src="biostats/l-compare.js?v=1"></script>
+<script src="biostats/l-relate.js?v=1"></script>
+<script src="biostats/l-regress.js?v=1"></script>
+<script src="biostats/hub.js?v=1"></script>

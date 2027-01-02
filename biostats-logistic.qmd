@@ -1,0 +1,22 @@
+---
+title: "Logistic regression"
+description: "Logistic regression step by step: odds, log-odds, odds ratio and its CI, and one Newton-Raphson step by hand."
+toc: false
+title-block-banner: false
+---
+
+<link rel="stylesheet" href="biostats/biostats.css?v=1">
+<style>:root{--bc:#1d4ed8;--bt:#e8eefc}</style>
+
+```{=html}
+<div class="bio-hero"><div class="bio-crumb"><a href="biostats.html">Biostatistics, step by step</a> · Lesson 12</div><h1>Logistic regression</h1><p>Yes/no outcomes: log-odds, odds ratios and how the computer fits the model. Read when and why, reveal the worked example one step at a time, then solve fresh problems yourself: every in-between value is checked.</p></div>
+<div class="bio" data-bio="logistic,newton"></div>
+<nav class="bio-nav"><a href="biostats-multiple.html">← Multiple regression</a><a href="biostats-test.html">Final test: mixed problems →</a></nav>
+
+<section class="bio-note" style="margin-top:2rem"><b>References</b><ol><li>Indrayan A. <i>Medical Biostatistics</i>. 4th ed. Boca Raton: CRC Press; 2018. OR and its CI p. 360; logistic regression pp. 470–481.</li><li>Kirkwood BR, Sterne JAC. <i>Essential Medical Statistics</i>. 2nd ed. Oxford: Blackwell Science; 2003. Woolf's formula pp. 163–164; logistic regression chapter 19.</li><li>Celentano DD, Szklo M. <i>Gordis Epidemiology</i>. 6th ed. Philadelphia: Elsevier; 2019. Odds ratio and relative risk pp. 243–248.</li></ol><p>Worked examples use made-up numbers. Methods follow these textbooks; where books differ, the lesson says so.</p></section>
+
+```
+
+<script src="biostats/stats.js?v=1"></script>
+<script src="biostats/engine.js?v=1"></script>
+<script src="biostats/l-regress.js?v=1"></script>

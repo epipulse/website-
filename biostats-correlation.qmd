@@ -1,0 +1,22 @@
+---
+title: "Correlation"
+description: "Pearson correlation coefficient with its t-test, and Spearman rank correlation, by hand."
+toc: false
+title-block-banner: false
+---
+
+<link rel="stylesheet" href="biostats/biostats.css?v=1">
+<style>:root{--bc:#0891b2;--bt:#e6f5f9}</style>
+
+```{=html}
+<div class="bio-hero"><div class="bio-crumb"><a href="biostats.html">Biostatistics, step by step</a> · Lesson 9</div><h1>Correlation</h1><p>How strongly do two variables go together? Read when and why, reveal the worked example one step at a time, then solve fresh problems yourself: every in-between value is checked.</p></div>
+<div class="bio" data-bio="pearson,spearman"></div>
+<nav class="bio-nav"><a href="biostats-rank.html">← Rank (non-parametric) tests</a><a href="biostats-regression.html">Linear regression →</a></nav>
+
+<section class="bio-note" style="margin-top:2rem"><b>References</b><ol><li>Indrayan A. <i>Medical Biostatistics</i>. 4th ed. Boca Raton: CRC Press; 2018. Correlation.</li><li>Kirkwood BR, Sterne JAC. <i>Essential Medical Statistics</i>. 2nd ed. Oxford: Blackwell Science; 2003. Correlation p. 97.</li></ol><p>Worked examples use made-up numbers. Methods follow these textbooks; where books differ, the lesson says so.</p></section>
+
+```
+
+<script src="biostats/stats.js?v=1"></script>
+<script src="biostats/engine.js?v=1"></script>
+<script src="biostats/l-relate.js?v=1"></script>

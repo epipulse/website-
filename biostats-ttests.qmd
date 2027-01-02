@@ -1,0 +1,22 @@
+---
+title: "t-tests"
+description: "Independent (pooled) t-test, Welch t-test and paired t-test worked step by step."
+toc: false
+title-block-banner: false
+---
+
+<link rel="stylesheet" href="biostats/biostats.css?v=1">
+<style>:root{--bc:#16a34a;--bt:#e9f7ee}</style>
+
+```{=html}
+<div class="bio-hero"><div class="bio-crumb"><a href="biostats.html">Biostatistics, step by step</a> · Lesson 6</div><h1>t-tests</h1><p>Comparing two means: independent groups or the same people twice. Read when and why, reveal the worked example one step at a time, then solve fresh problems yourself: every in-between value is checked.</p></div>
+<div class="bio" data-bio="tind,welch,paired"></div>
+<nav class="bio-nav"><a href="biostats-chisquare.html">← The chi-square family</a><a href="biostats-anova.html">One-way ANOVA →</a></nav>
+
+<section class="bio-note" style="margin-top:2rem"><b>References</b><ol><li>Indrayan A. <i>Medical Biostatistics</i>. 4th ed. Boca Raton: CRC Press; 2018. t-tests, including unequal variances, pp. 381–382.</li><li>Kirkwood BR, Sterne JAC. <i>Essential Medical Statistics</i>. 2nd ed. Oxford: Blackwell Science; 2003. p. 67.</li></ol><p>Worked examples use made-up numbers. Methods follow these textbooks; where books differ, the lesson says so.</p></section>
+
+```
+
+<script src="biostats/stats.js?v=1"></script>
+<script src="biostats/engine.js?v=1"></script>
+<script src="biostats/l-compare.js?v=1"></script>

@@ -1,0 +1,22 @@
+---
+title: "Describing data"
+description: "Learn mean, median, mode, variance, SD, quartiles and IQR step by step, with practice problems checked as you go."
+toc: false
+title-block-banner: false
+---
+
+<link rel="stylesheet" href="biostats/biostats.css?v=1">
+<style>:root{--bc:#0d9488;--bt:#e6f6f4}</style>
+
+```{=html}
+<div class="bio-hero"><div class="bio-crumb"><a href="biostats.html">Biostatistics, step by step</a> · Lesson 1</div><h1>Describing data</h1><p>Centre and spread: the first numbers in any results table. Read when and why, reveal the worked example one step at a time, then solve fresh problems yourself: every in-between value is checked.</p></div>
+<div class="bio" data-bio="centre,spread"></div>
+<nav class="bio-nav"><a href="biostats.html">← Course home</a><a href="biostats-normal.html">The normal curve and confidence intervals →</a></nav>
+
+<section class="bio-note" style="margin-top:2rem"><b>References</b><ol><li>Indrayan A. <i>Medical Biostatistics</i>. 4th ed. Boca Raton: CRC Press; 2018. Quantiles p. 123; variance and SD p. 126.</li><li>Kirkwood BR, Sterne JAC. <i>Essential Medical Statistics</i>. 2nd ed. Oxford: Blackwell Science; 2003. Median and quartiles pp. 22–25; SD p. 35.</li></ol><p>Worked examples use made-up numbers. Methods follow these textbooks; where books differ, the lesson says so.</p></section>
+
+```
+
+<script src="biostats/stats.js?v=1"></script>
+<script src="biostats/engine.js?v=1"></script>
+<script src="biostats/l-basics.js?v=1"></script>

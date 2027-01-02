@@ -1,0 +1,22 @@
+---
+title: "Rank (non-parametric) tests"
+description: "Mann-Whitney U, Wilcoxon signed-rank and Kruskal-Wallis tests, with ranking step by step."
+toc: false
+title-block-banner: false
+---
+
+<link rel="stylesheet" href="biostats/biostats.css?v=1">
+<style>:root{--bc:#b45309;--bt:#fbf1e4}</style>
+
+```{=html}
+<div class="bio-hero"><div class="bio-crumb"><a href="biostats.html">Biostatistics, step by step</a> · Lesson 8</div><h1>Rank (non-parametric) tests</h1><p>When data are skewed or samples are small: work with ranks. Read when and why, reveal the worked example one step at a time, then solve fresh problems yourself: every in-between value is checked.</p></div>
+<div class="bio" data-bio="mw,wilcoxon,kruskal"></div>
+<nav class="bio-nav"><a href="biostats-anova.html">← One-way ANOVA</a><a href="biostats-correlation.html">Correlation →</a></nav>
+
+<section class="bio-note" style="margin-top:2rem"><b>References</b><ol><li>Indrayan A. <i>Medical Biostatistics</i>. 4th ed. Boca Raton: CRC Press; 2018. Signed-rank, rank-sum and Kruskal-Wallis pp. 402–407.</li><li>Kirkwood BR, Sterne JAC. <i>Essential Medical Statistics</i>. 2nd ed. Oxford: Blackwell Science; 2003. Rank methods pp. 345–348.</li></ol><p>Worked examples use made-up numbers. Methods follow these textbooks; where books differ, the lesson says so.</p></section>
+
+```
+
+<script src="biostats/stats.js?v=1"></script>
+<script src="biostats/engine.js?v=1"></script>
+<script src="biostats/l-relate.js?v=1"></script>

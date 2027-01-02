@@ -1,0 +1,22 @@
+---
+title: "The chi-square family"
+description: "Chi-square test for 2×2 and larger tables, Yates correction, Fisher exact test and McNemar test, by hand."
+toc: false
+title-block-banner: false
+---
+
+<link rel="stylesheet" href="biostats/biostats.css?v=1">
+<style>:root{--bc:#ea580c;--bt:#fdf0e7}</style>
+
+```{=html}
+<div class="bio-hero"><div class="bio-crumb"><a href="biostats.html">Biostatistics, step by step</a> · Lesson 5</div><h1>The chi-square family</h1><p>Tests for counts in tables: the everyday tools of epidemiology. Read when and why, reveal the worked example one step at a time, then solve fresh problems yourself: every in-between value is checked.</p></div>
+<div class="bio" data-bio="chi2,chirc,fisher,mcnemar"></div>
+<nav class="bio-nav"><a href="biostats-proportions.html">← Proportions</a><a href="biostats-ttests.html">t-tests →</a></nav>
+
+<section class="bio-note" style="margin-top:2rem"><b>References</b><ol><li>Indrayan A. <i>Medical Biostatistics</i>. 4th ed. Boca Raton: CRC Press; 2018. Chi-square pp. 313, 319–320, 331–332; Fisher p. 327; McNemar p. 328.</li><li>Kirkwood BR, Sterne JAC. <i>Essential Medical Statistics</i>. 2nd ed. Oxford: Blackwell Science; 2003. Chi-square and Yates pp. 167–171; McNemar p. 218.</li><li>Celentano DD, Szklo M. <i>Gordis Epidemiology</i>. 6th ed. Philadelphia: Elsevier; 2019. 2×2 table layout and matched-pairs OR pp. 243–252.</li></ol><p>Worked examples use made-up numbers. Methods follow these textbooks; where books differ, the lesson says so.</p></section>
+
+```
+
+<script src="biostats/stats.js?v=1"></script>
+<script src="biostats/engine.js?v=1"></script>
+<script src="biostats/l-compare.js?v=1"></script>

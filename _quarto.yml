@@ -60,6 +60,8 @@ project:
     - health-tools/tools.css
     - research-basics/*.js
     - research-basics/basics.css
+    - biostats/*.js
+    - biostats/*.css
     - calc/*
     - report.js
     - card-feed.js
