@@ -1,0 +1,178 @@
+{
+  "id": "epi-14",
+  "book": "gordis",
+  "n": 14,
+  "title": "From Association to Causation: Deriving Inferences From Epidemiologic Studies",
+  "summary": "How epidemiologists move from an observed association to a causal conclusion: study approaches, real versus spurious associations, types of causal relationships, the nine guidelines for judging causation, worked examples and evidence-grading schemes such as the USPSTF.",
+  "news": ["causation", "bradford hill", "helicobacter pylori", "tobacco", "air pollution", "evidence grading", "uspstf", "alcohol"],
+  "pages": "PDF pages 283–302",
+  "sections": [
+    {
+      "h": "Approaches for Studying Disease Etiology",
+      "id": "approaches-etiology",
+      "intro": "Causes can be studied in animals, in cells and in people. Each approach has strengths. Human epidemiologic studies give direct evidence in the right species but under less controlled conditions.",
+      "points": [
+        "<b>Animal studies:</b> exposure is controlled, but doses are often huge and species differ from humans.",
+        "<b>In vitro / lab studies:</b> show mechanisms but far removed from real life.",
+        "<b>Human studies:</b> relevant species and real-life doses, but we cannot usually assign exposure (except in trials).",
+        "Evidence from all three approaches together gives the strongest case for causation.",
+        "Human studies range from clinical observations and existing data to case-control, cohort and randomized trials."
+      ],
+      "cards": [
+        {"f": "Main limitation of animal studies for human causation?", "b": "Species differences and unrealistically high doses."},
+        {"f": "Main limitation of human observational studies?", "b": "Exposure is not assigned, so confounding and bias are possible."}
+      ],
+      "quiz": [
+        {"q": "Why can't we rely on animal data alone for human causation?", "o": ["Animals never get cancer", "Results may not transfer across species and doses", "Animal studies are always biased", "They are too cheap"], "a": 1, "why": "Metabolism and dose differ between animals and people."}
+      ]
+    },
+    {
+      "h": "Approaches to Etiology in Human Populations",
+      "id": "approaches-human",
+      "intro": "Human epidemiology often works in two steps. First, a study finds an association. Then we ask whether that association reflects cause and effect.",
+      "points": [
+        "Step 1: detect an association using clinical observations, existing data, case-control, cohort or trial designs.",
+        "Step 2: judge whether the association is causal.",
+        "Study designs form a rough hierarchy of strength: randomized trials > cohort > case-control > cross-sectional > ecologic > case reports.",
+        "Even strong designs can mislead if bias or confounding is present."
+      ],
+      "cards": [
+        {"f": "Two steps in deriving causation?", "b": "Find an association, then judge whether it is causal."}
+      ],
+      "order": {"q": "Rank study designs from weakest to strongest evidence for causation (typical hierarchy)", "items": ["Case report", "Ecologic study", "Case-control study", "Cohort study", "Randomized trial"]},
+      "quiz": [
+        {"q": "Which design generally provides the strongest evidence for causation?", "o": ["Ecologic", "Case-control", "Cohort", "Randomized trial"], "a": 3, "why": "Random allocation minimises confounding and selection bias."}
+      ]
+    },
+    {
+      "h": "Types of Associations",
+      "id": "types-associations",
+      "intro": "An association may be real or spurious. A spurious one comes from bias or chance in how the study was done. A real one may still be non-causal, produced by a confounder.",
+      "points": [
+        "<b>Spurious association:</b> an artefact of selection bias, information bias or chance.",
+        "<b>Real association:</b> exists in the population, not just in the study.",
+        "A real association may be <b>causal</b> (exposure → disease) or <b>non-causal</b> (due to a third factor linked to both).",
+        "Example: coffee drinking and CHD appeared linked, but smoking (common among coffee drinkers) is the real cause—coffee is a non-causal association.",
+        "Always ask: chance? bias? confounding? Only then consider cause."
+      ],
+      "cards": [
+        {"f": "What makes an association spurious?", "b": "It results from bias (selection, information) or chance in the study."},
+        {"f": "A real but non-causal association arises from…?", "b": "Confounding by a factor linked to both exposure and disease."},
+        {"f": "Coffee and CHD: why is the link non-causal?", "b": "Coffee drinkers smoke more; smoking causes CHD."}
+      ],
+      "match": {"q": "Classify the association", "pairs": [["Recall bias inflates an OR", "Spurious"], ["Yellow fingers linked to lung cancer", "Real but non-causal (smoking confounds)"], ["Smoking linked to lung cancer", "Real and causal"], ["A p = 0.04 result in one small study", "Possibly chance"]]},
+      "quiz": [
+        {"q": "Carrying matchboxes is associated with lung cancer. This is best described as:", "o": ["Causal", "Real but non-causal due to smoking", "Spurious due to selection bias", "Reverse causation"], "a": 1, "why": "Smoking is linked to both matches and lung cancer."}
+      ]
+    },
+    {
+      "h": "Types of Causal Relationships",
+      "id": "types-causal",
+      "intro": "A cause can be necessary, sufficient, both or neither. Most causes of chronic disease are neither necessary nor sufficient. They are components that act together.",
+      "points": [
+        "<b>Necessary and sufficient:</b> the factor alone always causes the disease, and the disease never occurs without it—very rare.",
+        "<b>Necessary but not sufficient:</b> the factor must be present, but other factors are also needed (e.g. <i>M. tuberculosis</i> for TB: many infected never develop TB).",
+        "<b>Sufficient but not necessary:</b> the factor alone can cause disease, but so can other factors (e.g. radiation or benzene alone can cause leukaemia)—also uncommon.",
+        "<b>Neither sufficient nor necessary:</b> the factor raises risk but is neither required nor enough on its own—typical of chronic disease risk factors (e.g. smoking and CHD).",
+        "Direct vs indirect causes: a factor may act through intermediate steps."
+      ],
+      "cards": [
+        {"f": "TB bacillus is which type of cause for tuberculosis?", "b": "Necessary but not sufficient."},
+        {"f": "Most common type of causal relationship in chronic disease?", "b": "Neither sufficient nor necessary."},
+        {"f": "Why is 'necessary and sufficient' rare?", "b": "Almost every disease needs several factors together and can arise from more than one pathway."}
+      ],
+      "match": {"q": "Match the example to the type of cause", "pairs": [["M. tuberculosis and TB disease", "Necessary, not sufficient"], ["Smoking and CHD", "Neither necessary nor sufficient"], ["High-dose radiation and leukaemia", "Sufficient, not necessary"]]},
+      "quiz": [
+        {"q": "Many people carry HPV without developing cervical cancer, but almost all cervical cancers have HPV. HPV is:", "o": ["Sufficient not necessary", "Necessary but not sufficient", "Neither", "Necessary and sufficient"], "a": 1, "why": "It is required for nearly all cases but not enough by itself."}
+      ]
+    },
+    {
+      "h": "Evidence for a Causal Relationship",
+      "id": "evidence-causal",
+      "intro": "The Henle–Koch postulates worked for some infections but fail for chronic diseases with many causes. Modern causal inference uses judgement guided by a set of criteria.",
+      "points": [
+        "Koch's postulates required the organism in every case, isolation in culture, reproduction of disease, and re-isolation.",
+        "They fail for multifactorial diseases, carriers, and organisms that cannot be cultured.",
+        "The US Surgeon General's 1964 report on smoking and lung cancer used a set of criteria to judge causation.",
+        "Causal inference is a <b>judgement</b> based on all available evidence, not a checklist that gives a yes/no answer."
+      ],
+      "cards": [
+        {"f": "Why are Koch's postulates inadequate today?", "b": "They don't handle multifactorial diseases, carriers or unculturable agents."},
+        {"f": "Landmark report that applied causal criteria to smoking?", "b": "US Surgeon General's report, 1964."}
+      ],
+      "quiz": [
+        {"q": "Causal inference in epidemiology is best described as:", "o": ["A strict checklist", "A judgement weighing all evidence", "A single statistical test", "Only lab proof"], "a": 1, "why": "No single criterion proves causation; evidence is weighed."}
+      ]
+    },
+    {
+      "h": "Guidelines for Judging Whether an Observed Association Is Causal",
+      "id": "guidelines",
+      "intro": "Nine guidelines help decide whether an association is causal. Only one—temporal relationship—is essential. The others add weight when present.",
+      "points": [
+        "<b>1. Temporal relationship:</b> exposure must come before disease (the only essential criterion).",
+        "<b>2. Strength:</b> larger RR/OR makes causation more likely.",
+        "<b>3. Dose–response:</b> risk rises with dose or duration of exposure.",
+        "<b>4. Replication:</b> similar findings in different studies, populations and designs.",
+        "<b>5. Biologic plausibility:</b> fits known biology (but depends on current knowledge).",
+        "<b>6. Consideration of alternate explanations:</b> confounding and bias ruled out.",
+        "<b>7. Cessation of exposure:</b> risk falls when exposure stops (e.g. lung cancer risk drops after quitting smoking).",
+        "<b>8. Consistency with other knowledge:</b> fits trends over time, geography, etc.",
+        "<b>9. Specificity:</b> one cause → one disease; weakest criterion, since smoking causes many diseases."
+      ],
+      "cards": [
+        {"f": "Which causal guideline is essential?", "b": "Temporal relationship—cause must precede effect."},
+        {"f": "Which guideline is weakest?", "b": "Specificity (many exposures cause several diseases)."},
+        {"f": "Example of cessation of exposure?", "b": "Lung cancer risk declines in ex-smokers with years since quitting."},
+        {"f": "Dose–response example?", "b": "More cigarettes per day → higher lung cancer risk."}
+      ],
+      "order": {"q": "Arrange the nine guidelines in the order listed in the book", "items": ["Temporal relationship", "Strength of the association", "Dose–response relationship", "Replication of the findings", "Biologic plausibility", "Consideration of alternate explanations", "Cessation of exposure", "Consistency with other knowledge", "Specificity of the association"]},
+      "match": {"q": "Match the evidence to the guideline", "pairs": [["Risk rises with pack-years", "Dose–response"], ["RR of 20", "Strength"], ["Same result in India, UK, and Japan", "Replication"], ["Exposure measured years before disease", "Temporal relationship"], ["Risk drops after quitting", "Cessation of exposure"]]},
+      "quiz": [
+        {"q": "Which criterion must be satisfied for causation?", "o": ["Strength", "Specificity", "Temporality", "Biologic plausibility"], "a": 2, "why": "If disease precedes exposure, the exposure cannot be its cause."},
+        {"q": "Smoking causes lung cancer, CHD, COPD and more. This weakens which criterion?", "o": ["Strength", "Specificity", "Temporality", "Dose–response"], "a": 1, "why": "One exposure with many effects lacks specificity, yet it is still causal."}
+      ]
+    },
+    {
+      "h": "Deriving Causal Inferences: Two Examples",
+      "id": "two-examples",
+      "intro": "Two examples show the guidelines in action. <i>Helicobacter pylori</i> overturned the belief that ulcers were due to stress and acid alone. Early drinking age was linked to later alcohol dependence.",
+      "points": [
+        "<b><i>H. pylori</i> and peptic ulcer:</b> Marshall and Warren linked the bacterium to gastritis and ulcers in the 1980s.",
+        "Evidence: strong association, temporality, biologic plausibility, and—crucially—<b>cessation</b>: eradicating the bacterium prevents ulcer recurrence.",
+        "<i>H. pylori</i> was also linked to gastric cancer and is now classed as a carcinogen.",
+        "<b>Age at first alcohol use and lifetime alcohol dependence:</b> a US national survey showed dependence fell steadily as age at first drink rose.",
+        "That finding showed a dose–response-like gradient, but alternative explanations (e.g. underlying personality or family factors) needed consideration.",
+        "Relevant to India, where <i>H. pylori</i> infection is very common yet ulcers affect only a minority—showing necessary-but-not-sufficient causation."
+      ],
+      "cards": [
+        {"f": "Who showed <i>H. pylori</i> causes peptic ulcer?", "b": "Barry Marshall and Robin Warren (Nobel Prize 2005)."},
+        {"f": "Strongest evidence that <i>H. pylori</i> causes ulcers?", "b": "Eradicating it sharply reduces ulcer recurrence (cessation of exposure)."},
+        {"f": "Alcohol example: what was the pattern?", "b": "The younger the age at first drink, the higher the lifetime prevalence of alcohol dependence."}
+      ],
+      "quiz": [
+        {"q": "Antibiotics that clear <i>H. pylori</i> prevent ulcer relapse. Which guideline does this support most?", "o": ["Specificity", "Cessation of exposure", "Replication", "Strength"], "a": 1, "why": "Removing the exposure reduces the outcome."}
+      ]
+    },
+    {
+      "h": "Modifications of the Guidelines",
+      "id": "modifications",
+      "intro": "Guideline panels have refined how evidence is graded. The US Preventive Services Task Force first ranks the quality of studies, then judges net benefit and gives a letter grade.",
+      "points": [
+        "<b>Stage I:</b> categorise evidence by quality of its source—trials at the top (randomized, double-blind, well-powered best), then cohort/case-control, then time-series, then expert opinion.",
+        "<b>Stage II:</b> evaluate the evidence using causal guidelines.",
+        "USPSTF grades: <b>A</b> (high certainty of substantial net benefit—offer), <b>B</b> (moderate-to-substantial benefit—offer), <b>C</b> (small benefit—offer selectively), <b>D</b> (no net benefit or harms outweigh—discourage), <b>I</b> (insufficient evidence).",
+        "Grades combine certainty of evidence with magnitude of net benefit.",
+        "India's ICMR and the National Health Systems Resource Centre use similar evidence grading (e.g. GRADE) for guidelines."
+      ],
+      "cards": [
+        {"f": "USPSTF grade A means?", "b": "Recommended; high certainty that net benefit is substantial."},
+        {"f": "USPSTF grade D means?", "b": "Recommended against; no net benefit or harms outweigh benefits."},
+        {"f": "USPSTF grade I means?", "b": "Insufficient evidence to weigh benefits and harms."}
+      ],
+      "match": {"q": "Match USPSTF grade to practice suggestion", "pairs": [["A", "Offer the service (substantial benefit)"], ["B", "Offer the service (moderate benefit)"], ["C", "Offer selectively to some patients"], ["D", "Discourage the service"], ["I", "Evidence insufficient"]]},
+      "quiz": [
+        {"q": "A screening test where harms outweigh benefits would receive USPSTF grade:", "o": ["A", "B", "C", "D"], "a": 3, "why": "Grade D is a recommendation against the service."}
+      ]
+    }
+  ]
+}

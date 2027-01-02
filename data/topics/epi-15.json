@@ -1,0 +1,146 @@
+{
+  "id": "epi-15",
+  "book": "gordis",
+  "n": 15,
+  "title": "More on Causal Inference: Bias, Confounding, and Interaction",
+  "summary": "Selection and information bias, how confounding distorts associations and how to handle it by matching, stratification and adjustment (including the Mantel–Haenszel approach), and interaction judged against additive and multiplicative models.",
+  "news": ["bias", "confounding", "interaction", "asbestos", "smoking", "alcohol", "oral cancer", "radon", "study design"],
+  "pages": "PDF pages 303–320",
+  "sections": [
+    {
+      "h": "Bias",
+      "id": "bias",
+      "intro": "Bias is a systematic mistake in how a study is planned or carried out, which pushes the estimated association away from the truth. Unlike chance, it does not shrink with larger samples. It must be prevented by good design.",
+      "points": [
+        "Bias = systematic error leading to an incorrect estimate of association between exposure and disease.",
+        "Two main types: <b>selection bias</b> and <b>information bias</b>.",
+        "Bias can push estimates away from or toward the null.",
+        "Bigger sample size does <b>not</b> fix bias; it only reduces random error.",
+        "Bias is best avoided at the design stage; it is hard to correct afterwards."
+      ],
+      "cards": [
+        {"f": "Define bias.", "b": "Systematic error in design or conduct producing a wrong estimate of association."},
+        {"f": "Does increasing sample size reduce bias?", "b": "No, it reduces only random error."},
+        {"f": "Two main categories of bias?", "b": "Selection bias and information bias."}
+      ],
+      "quiz": [
+        {"q": "A study of 100,000 people has biased exposure measurement. Increasing to 1,000,000 will:", "o": ["Remove the bias", "Leave the bias unchanged", "Double the bias", "Convert it to confounding"], "a": 1, "why": "Bias is systematic and independent of sample size."}
+      ]
+    },
+    {
+      "h": "Selection Bias",
+      "id": "selection-bias",
+      "intro": "Selection bias happens when the way people enter a study is linked to both exposure and disease. Cases or controls end up unrepresentative. A classic example involves reserpine and breast cancer.",
+      "points": [
+        "Occurs when selection of participants depends on both exposure and outcome.",
+        "Example: an early case-control study linked reserpine (an antihypertensive) with breast cancer, but people with cardiovascular conditions were excluded from the controls only, not from the cases—so reserpine use looked artificially rare in controls.", "A later replication (Horwitz and Feinstein) found OR ≈ 1.1 using all controls, but ≈ 2.5 when the same exclusion was applied—showing the bias directly.",
+        "Sources: non-response, self-selection (volunteers), referral patterns, choice of hospital controls.",
+        "Prevention: use well-defined source populations, high response rates, population-based sampling.",
+        "Selection bias can be quantified by comparing the true OR with the observed OR under different selection scenarios."
+      ],
+      "cards": [
+        {"f": "When does selection bias occur?", "b": "When inclusion in the study relates to both exposure and disease."},
+        {"f": "What went wrong in the reserpine–breast cancer study?", "b": "Controls with cardiovascular conditions (likely reserpine users) were excluded, making exposure seem rarer in controls."}
+      ],
+      "quiz": [
+        {"q": "Excluding controls with hypertension in a study of an antihypertensive drug and cancer will likely:", "o": ["Underestimate OR", "Overestimate OR", "Have no effect", "Remove confounding"], "a": 1, "why": "Fewer controls exposed to the drug makes the OR falsely large."}
+      ]
+    },
+    {
+      "h": "Information Bias",
+      "id": "information-bias",
+      "intro": "Information bias arises from errors in measuring exposure or outcome. When the error differs between groups, it can create or hide associations.",
+      "points": [
+        "Sources: bias in abstracting records, in interviewing, from surrogate (proxy) interviews, surveillance bias, recall bias, reporting bias.",
+        "<b>Surveillance bias:</b> exposed people are watched more closely, so disease is detected more often (e.g. women on oral contraceptives get more check-ups).",
+        "<b>Reporting bias:</b> people under-report sensitive exposures (alcohol, abortion, sexual behaviour); reporting can vary by region or interview setting.",
+        "<b>Differential misclassification:</b> error differs between groups; can bias in either direction.",
+        "<b>Non-differential misclassification:</b> error same in both groups; usually biases toward the null (for a binary exposure).",
+        "Example: women with breast cancer may report prior induced abortions more fully than controls, exaggerating an association."
+      ],
+      "cards": [
+        {"f": "What is surveillance bias?", "b": "Closer monitoring of exposed people leads to more disease being detected in them."},
+        {"f": "Non-differential misclassification usually biases results…?", "b": "Toward the null (RR/OR toward 1)."},
+        {"f": "Name three sources of information bias.", "b": "Recall bias, interviewer bias, reporting bias (also surrogate interviews, record abstraction, surveillance bias)."}
+      ],
+      "match": {"q": "Match the scenario to the bias", "pairs": [["Interviewer probes cases more deeply", "Interviewing bias"], ["Spouse answers for a deceased case", "Surrogate interview bias"], ["Women on the pill get more Pap tests and more diagnoses", "Surveillance bias"], ["Controls under-report alcohol use", "Reporting bias"]]},
+      "quiz": [
+        {"q": "Exposure is measured with equal error in cases and controls. The OR will most likely be:", "o": ["Biased away from 1", "Biased toward 1", "Unbiased", "Negative"], "a": 1, "why": "Non-differential misclassification dilutes the association."}
+      ]
+    },
+    {
+      "h": "Confounding",
+      "id": "confounding",
+      "intro": "A confounder is a third factor that is linked to the exposure and, independently, is a risk factor for the disease. It creates a false association or hides a true one. Age is the most common confounder.",
+      "points": [
+        "Criteria: a confounder is (1) associated with the exposure, (2) an independent risk factor for the disease, and (3) not an intermediate step between exposure and disease.",
+        "Example: coffee appeared linked to pancreatic cancer or CHD, but smoking was associated with both coffee drinking and the disease.",
+        "Worked book example: in a case-control study, cases were older than controls and older people were more often exposed—age confounded the crude OR.",
+        "When stratified by age, the exposure–disease OR in each age group was about 1: the crude association vanished.",
+        "Confounding can exaggerate, reduce or even reverse an association.",
+        "Confounding is a real phenomenon in the population, not a study error—but it must be controlled to find the true effect."
+      ],
+      "cards": [
+        {"f": "Three criteria for a confounder?", "b": "Associated with exposure; independent risk factor for disease; not on the causal pathway."},
+        {"f": "Is a factor on the causal pathway a confounder?", "b": "No—it is an intermediate (mediator), and adjusting for it would remove part of the real effect."},
+        {"f": "How do you detect confounding?", "b": "Crude and stratum-specific (or adjusted) estimates differ materially."}
+      ],
+      "quiz": [
+        {"q": "Alcohol appears linked to lung cancer. Smokers drink more and smoking causes lung cancer. Smoking is a:", "o": ["Effect modifier", "Confounder", "Mediator", "Outcome"], "a": 1, "why": "It is tied to the exposure and independently causes the disease."},
+        {"q": "Crude OR = 3.0; age-stratified ORs are 1.0 and 1.1. Conclusion?", "o": ["Age is an effect modifier", "Age confounded the crude association", "Strong causal link", "Information bias"], "a": 1, "why": "The association disappears when age is held constant."}
+      ]
+    },
+    {
+      "h": "Approaches to Handling Confounding",
+      "id": "handling-confounding",
+      "intro": "Confounding can be tackled at two stages. In design, we match. In analysis, we stratify or adjust. Randomization, in trials, handles known and unknown confounders.",
+      "points": [
+        "<b>Design stage:</b> individual matching; group (frequency) matching; restriction (e.g. study only non-smokers); randomization in trials.",
+        "<b>Analysis stage:</b> stratification (examine the association within each level of the confounder).",
+        "<b>Adjustment:</b> combine stratum-specific estimates into one summary, e.g. Mantel–Haenszel OR, age standardisation, or multivariable regression.",
+        "Mantel–Haenszel OR = Σ(a<sub>i</sub>d<sub>i</sub>/n<sub>i</sub>) ÷ Σ(b<sub>i</sub>c<sub>i</sub>/n<sub>i</sub>) across strata.",
+        "Stratification also reveals whether the association differs across strata (interaction).",
+        "Unmeasured confounders cannot be adjusted for—only randomization deals with them."
+      ],
+      "cards": [
+        {"f": "Two design methods to handle confounding?", "b": "Matching (individual or group) and restriction; randomization in trials."},
+        {"f": "Two analysis methods?", "b": "Stratification and adjustment (e.g. Mantel–Haenszel, regression)."},
+        {"f": "Mantel–Haenszel OR formula?", "b": "Σ(ad/n) ÷ Σ(bc/n) over strata."},
+        {"f": "Which method controls unknown confounders?", "b": "Randomization."}
+      ],
+      "match": {"q": "Design or analysis stage?", "pairs": [["Individual matching", "Design"], ["Stratification", "Analysis"], ["Restriction to non-smokers", "Design"], ["Mantel–Haenszel adjustment", "Analysis"]]},
+      "order": {"q": "Order the steps to check and control confounding by stratification", "items": ["Calculate the crude OR", "Split data into strata of the suspected confounder", "Calculate the OR in each stratum", "Compare stratum ORs with each other and with the crude OR", "If stratum ORs are similar, pool with Mantel–Haenszel"]},
+      "quiz": [
+        {"q": "Stratum 1: a = 10, b = 20, c = 5, d = 40 (n = 75). Stratum 2: a = 30, b = 10, c = 15, d = 20 (n = 75). MH OR?", "o": ["About 4.0", "About 2.0", "About 1.0", "About 8.0"], "a": 0, "why": "Σad/n = (400 + 600)/75 = 13.33; Σbc/n = (100 + 150)/75 = 3.33; OR = 4.0."}
+      ],
+      "lesson": "mh"
+    },
+    {
+      "h": "Interaction",
+      "id": "interaction",
+      "intro": "Interaction means the effect of one exposure depends on the level of another. Two exposures together may cause more disease (synergism) or less (antagonism) than expected. 'Expected' depends on the model used: additive or multiplicative.",
+      "points": [
+        "<b>Interaction (effect modification):</b> the effect of one factor differs by the level of another.",
+        "<b>Additive model:</b> expected joint excess risk = excess from A + excess from B (using attributable risks).",
+        "<b>Multiplicative model:</b> expected joint RR = RR<sub>A</sub> × RR<sub>B</sub>.",
+        "Observed joint effect greater than expected = <b>positive interaction (synergism)</b>; less = negative interaction (antagonism).",
+        "Examples: <b>smoking and asbestos</b> for lung cancer (joint risk far more than additive, near multiplicative); <b>alcohol and smoking</b> for oral/oesophageal cancer; <b>smoking and radiation</b> in uranium miners.",
+        "Interaction is a finding to <b>report</b>, not to adjust away, unlike confounding.",
+        "Indian relevance: tobacco chewing plus alcohol sharply multiplies oral cancer risk."
+      ],
+      "cards": [
+        {"f": "Expected joint RR under a multiplicative model?", "b": "RR<sub>A</sub> × RR<sub>B</sub>."},
+        {"f": "Expected joint excess risk under an additive model?", "b": "AR<sub>A</sub> + AR<sub>B</sub> (joint incidence = background + both excesses)."},
+        {"f": "Confounding vs interaction—what do you do with each?", "b": "Control (remove) confounding; describe and report interaction."},
+        {"f": "Worked: background 10; A alone 30; B alone 20 (per 1,000). Additive expected for A+B?", "b": "10 + 20 + 10 = 40 per 1,000."},
+        {"f": "Same data, multiplicative expected?", "b": "RR<sub>A</sub> = 3, RR<sub>B</sub> = 2 → joint RR 6 → 60 per 1,000."}
+      ],
+      "table": {"head": ["Exposure", "Incidence per 1,000 (illustrative)", "RR", "Excess risk"], "rows": [["Neither", "10", "1.0", "0"], ["A only", "30", "3.0", "20"], ["B only", "20", "2.0", "10"], ["Additive expectation for both", "40", "4.0", "30"], ["Multiplicative expectation for both", "60", "6.0", "50"]]},
+      "match": {"q": "Match observed joint effect to interpretation (using additive model)", "pairs": [["Equal to sum of excess risks", "No interaction"], ["Greater than sum", "Positive interaction (synergism)"], ["Less than sum", "Negative interaction (antagonism)"]]},
+      "quiz": [
+        {"q": "RR for smoking alone 10, asbestos alone 5, both together 50. This fits:", "o": ["Additive model", "Multiplicative model", "No interaction at all", "Antagonism"], "a": 1, "why": "10 × 5 = 50, exactly the multiplicative expectation (and far above additive)."},
+        {"q": "The OR for an exposure is 4 in men and 1 in women. This indicates:", "o": ["Confounding by sex", "Interaction (effect modification) by sex", "Selection bias", "Recall bias"], "a": 1, "why": "The effect genuinely differs across strata of sex."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "spm-13", "book": "park", "n": 13,
+  "title": "Tribal Health in India",
+  "summary": "India's Scheduled Tribes carry a heavier burden of illness with fewer services; this chapter sets out who they are, their health gaps, the triple burden of disease and how the health system is trying to close the gap.",
+  "news": ["tribal", "scheduled tribe", "adivasi", "sickle cell", "pvtg", "malaria", "tuberculosis", "north-east", "anaemia", "g6pd", "snakebite"],
+  "pages": "PDF pages 825–828",
+  "sections": [
+    {
+      "h": "Scheduled Tribes and their demographic profile", "id": "profile",
+      "intro": "The Constitution, not anthropology, decides who is a Scheduled Tribe: the President notifies the list for each State or UT under Article 342, so a group listed in one State may not be listed in another. Tribal people are a large minority who have long stayed on the margins, far from roads, schools and clinics.",
+      "points": [
+        "About 104 million people in 705 tribes, roughly 8.6% of India's population (Census 2011).",
+        "Nine in ten live in villages, mostly in hills and forests.",
+        "By number, Madhya Pradesh has the most tribal people, then Maharashtra, Odisha and Rajasthan; by share of the population, the North-Eastern States lead.",
+        "Sex ratio among STs was 990 in 2011, better than the national 943; the child (0–6 years) sex ratio fell from 972 to 957 between 2001 and 2011 but stays above the national 914.",
+        "ST literacy rose from 47% (2001) to 59% (2011); female literacy was still under half (49%).",
+        "Life expectancy at birth is about 64 years for STs against about 67 for everyone (per Park 27th ed.; check current data)."
+      ],
+      "cards": [
+        {"f": "Which Article lets the President notify Scheduled Tribes?", "b": "Article 342 (Article 366(25) gives the definition)."},
+        {"f": "Share of India's population that is tribal", "b": "About 8.6% (Census 2011)."},
+        {"f": "State with the largest tribal population by number", "b": "Madhya Pradesh."},
+        {"f": "Is the ST list the same in every State?", "b": "No. It is notified State by State."}
+      ],
+      "quiz": [
+        {"q": "Compared with the national figure, the sex ratio among Scheduled Tribes in 2011 was:", "o": ["Much lower", "About the same", "Higher (990 vs 943)", "Not recorded"], "a": 2, "why": "Tribal communities have had a more favourable sex ratio than the general population."}
+      ]
+    },
+    {
+      "h": "RMNCH+A among tribal people", "id": "rmncha",
+      "intro": "Mothers and children in tribal areas still get less care than others. Early marriage, early first birth, thinness and anaemia raise the risk for mothers, and fewer births happen in health facilities.",
+      "points": [
+        "No separate maternal mortality estimate exists for tribal women.",
+        "Institutional delivery about 68% against about 79% nationally; post-natal care within 48 hours of a home birth reached only about a third of women.",
+        "NFHS-5 (ST): IMR about 42, neonatal mortality about 29 and under-five mortality about 50 per 1000 live births. All are falling, but still above the national average (per Park 27th ed.; check current data).",
+        "Full immunisation coverage lags behind the whole population.",
+        "Stunting, wasting and underweight have declined, but under-nutrition and micronutrient deficiency remain more common than in other children."
+      ],
+      "cards": [
+        {"f": "Four factors behind high maternal risk in tribal women", "b": "Early marriage, early childbirth, low BMI and anaemia."},
+        {"f": "ST under-five mortality (NFHS-5)", "b": "About 50 per 1000 live births."}
+      ],
+      "quiz": [
+        {"q": "Which statement about tribal child health (NFHS-5) is correct?", "o": ["Mortality is lower than the national average", "Mortality is falling but still higher than the national average", "Malnutrition has been eliminated", "Immunisation coverage is higher than the national average"], "a": 1, "why": "The trend is improving, but the gap with the rest of India persists."}
+      ]
+    },
+    {
+      "h": "The burden of disease in tribal communities", "id": "burden",
+      "intro": "Tribal areas face a <b>triple burden</b>: old problems (malnutrition, infections) have not gone, new ones (non-communicable diseases) are rising with changing lifestyles, and a third burden of mental illness and addiction sits on top.",
+      "points": [
+        "<b>Tuberculosis:</b> pulmonary TB prevalence was estimated at about 703 per 100,000 in tribal people against 256 in the rest of the country.",
+        "The TB programme adds extra TB units and microscopy centres, transport support for patients, higher pay for staff in tribal postings, active door-to-door case finding and mobile TB diagnostic vans with X-ray and sputum testing.",
+        "<b>Leprosy:</b> almost one in five new cases (2016–17) was in a Scheduled Tribe member; NGOs are funded for awareness, deformity prevention and follow-up in tribal areas.",
+        "<b>Malaria:</b> tribal people are about 8% of the population but about 30% of malaria cases, over 60% of falciparum cases and about half of malaria deaths.",
+        "Vector control gives focused attention to the North-East and tribal belts of central and eastern India; the North-Eastern States get full central funding for the programme (per Park 27th ed.; check current guidelines)."
+      ],
+      "cards": [
+        {"f": "What is the 'triple burden' in tribal areas?", "b": "1. Malnutrition and infections; 2. rising non-communicable diseases; 3. mental illness and addictions."},
+        {"f": "Tribal share of India's malaria deaths", "b": "About half, though tribal people are only about 8% of the population."},
+        {"f": "What is an MTDV?", "b": "A Mobile TB Diagnostic Van with X-ray and sputum microscopy, taking TB testing to the doorstep in remote tribal districts."}
+      ],
+      "match": {"q": "Match the disease to the tribal burden", "pairs": [["Malaria", "≈30% of cases, >60% of P. falciparum"], ["Pulmonary TB", "≈703 per 100,000 prevalence"], ["Leprosy", "≈1 in 5 new cases"], ["Hypertension", "≈1 in 4 adults"]]},
+      "quiz": [
+        {"q": "Tribal people make up about 8% of India's population. Roughly what share of P. falciparum malaria do they carry?", "o": ["8%", "15%", "30%", "More than 60%"], "a": 3, "why": "Forest and hilly habitats, poor access and poverty concentrate falciparum malaria in tribal areas."}
+      ]
+    },
+    {
+      "h": "Non-communicable diseases, genetic disorders and addictions", "id": "ncd-genetic",
+      "intro": "An early epidemiological transition is under way in tribal areas. Alongside infections, blood pressure, inherited blood disorders, tobacco and alcohol now cause much ill health.",
+      "points": [
+        "About one tribal adult in four has hypertension, and most do not know it: only about 5% of affected men and 9% of affected women knew their status.",
+        "Eye care: the blindness programme funds eye units, mobile ophthalmic units and eye staff in the tribal-majority North-East and hill States.",
+        "<b>Sickle cell disease and thalassaemia</b> (trait plus disease) affect 1–40% in different tribal groups, mostly as carriers; sickle cell anaemia occurs in about 1 in 86 births among tribes of central India.",
+        "<b>G6PD deficiency</b> is common too, about 1–16% in tribal groups with a high sickle gene frequency. Remember this before giving primaquine for malaria.",
+        "About 72% of tribal men aged 15–54 use tobacco (vs 56% of non-tribal men), and about half drink alcohol.",
+        "Snake, dog and scorpion bites, and violence in conflict areas, add to the burden."
+      ],
+      "cards": [
+        {"f": "Sickle cell anaemia frequency in tribes of central India", "b": "About 1 in 86 births."},
+        {"f": "Why does G6PD deficiency matter in tribal malaria control?", "b": "Primaquine can cause haemolysis in G6PD-deficient people."},
+        {"f": "Tobacco use among tribal men 15–54 years", "b": "About 72%."}
+      ],
+      "quiz": [
+        {"q": "Most of the high sickle cell prevalence in tribal groups is due to:", "o": ["Homozygous disease", "The heterozygous carrier state (trait)", "Thalassaemia major", "Nutritional anaemia"], "a": 1, "why": "Carriers far outnumber people with sickle cell anaemia, which is why screening and counselling matter."}
+      ]
+    },
+    {
+      "h": "Health care infrastructure and tribal development", "id": "infrastructure",
+      "intro": "Remote, scattered villages need more health facilities per head. The tribal sub-plan, now the Scheduled Tribe Component, has been used since the Fifth Five-Year Plan to steer extra funds to tribal development.",
+      "points": [
+        "Relaxed norms for tribal and hilly areas: one sub-centre per 3,000 people, one PHC per 20,000 and one CHC per 80,000 (plains: 5,000 / 30,000 / 1,20,000).",
+        "In about half the States studied, tribal areas were short of the required sub-centres, PHCs and CHCs by roughly 27–40%.",
+        "Staff shortages are worse than building shortages: isolation, poor living conditions, little career growth and weak HR policies keep doctors away. Compulsory rural service bonds are often not enforced.",
+        "The Ministry of Tribal Affairs and MoHFW run education, infrastructure and livelihood schemes, but human development gaps persist."
+      ],
+      "table": {"head": ["Facility", "Tribal and hilly areas", "Plains"], "rows": [["Sub-centre", "3,000", "5,000"], ["PHC", "20,000", "30,000"], ["CHC", "80,000", "1,20,000"]]},
+      "cards": [
+        {"f": "Population norm for a PHC in tribal areas", "b": "20,000 (30,000 in plains)."},
+        {"f": "Population norm for a sub-centre in tribal areas", "b": "3,000 (5,000 in plains)."},
+        {"f": "What is the Scheduled Tribe Component?", "b": "The renamed tribal sub-plan: a share of plan funds kept for tribal development, begun in the Fifth Five-Year Plan."}
+      ],
+      "quiz": [
+        {"q": "What population does one CHC serve in a tribal area?", "o": ["30,000", "50,000", "80,000", "1,20,000"], "a": 2, "why": "Tribal and hilly areas use lower norms because the population is scattered."}
+      ]
+    },
+    {
+      "h": "Expert Committee on Tribal Health: human resources", "id": "bang-committee",
+      "intro": "In 2013 MoHFW and the Ministry of Tribal Affairs set up an expert committee on tribal health chaired by Dr Abhay Bang. Its central idea: health care for tribal people works best when it is given by tribal people, close to the community.",
+      "points": [
+        "Train and employ local tribal people as health workers, reversing the present pattern of outsiders.",
+        "Shift the 'centre of gravity' of the workforce from specialists at the top towards workers in the community.",
+        "Give tribal ASHAs a wider role: eight kinds of functions and about four hours of work a day.",
+        "Create mid-level care providers through bridge courses and post them at sub-centres.",
+        "Pay medical officers in tribal areas substantially more.",
+        "Open dedicated medical colleges in tribal districts for tribal students from scheduled areas."
+      ],
+      "cards": [
+        {"f": "Who chaired the Expert Committee on Tribal Health (2013)?", "b": "Dr Abhay Bang."},
+        {"f": "The committee's core workforce idea", "b": "Health workers for tribal areas should, as far as possible, be local tribal people."},
+        {"f": "Expected workload of a tribal ASHA", "b": "Eight types of function, about 4 hours a day."}
+      ],
+      "quiz": [
+        {"q": "Which was NOT a recommendation of the Expert Committee on Tribal Health?", "o": ["Train local tribal people as health workers", "Mid-level providers at sub-centres", "Medical colleges in tribal districts for tribal students", "Close sub-centres and centralise care at district hospitals"], "a": 3, "why": "The committee wanted care moved closer to communities, not further away."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "id": "epi-16",
+  "book": "gordis",
+  "n": 16,
+  "title": "Identifying the Roles of Genetic and Environmental Factors in Disease Causation",
+  "summary": "How epidemiology separates genetic from environmental causes: Mendelian and complex diseases, twin, adoption, time-trend and migrant studies, linkage and genome-wide association studies, gene–environment interaction, and precision medicine.",
+  "news": ["genomics", "gwas", "sickle cell", "thalassemia", "genome india", "precision medicine", "newborn screening", "genetic testing", "twin study"],
+  "pages": "PDF pages 321–346",
+  "sections": [
+    {
+      "h": "Traditional Genetics",
+      "id": "traditional-genetics",
+      "intro": "Classical genetics deals with diseases caused by a single gene following Mendel's laws. Such conditions run in families in predictable patterns. They are individually rare but important.",
+      "points": [
+        "<b>Autosomal dominant:</b> one copy of the faulty gene causes disease; affected parent → 50% chance per child (e.g. Huntington disease).",
+        "<b>Autosomal recessive:</b> two copies needed; carrier parents → 25% chance per child (e.g. sickle cell disease, thalassaemia, cystic fibrosis).",
+        "<b>Sex-linked (X-linked):</b> genes on the X chromosome; mostly affects males (e.g. haemophilia, G6PD deficiency).",
+        "Single-gene disorders show clear family patterns and high penetrance.",
+        "India: thalassaemia and sickle cell disease are major recessive disorders; the National Sickle Cell Anaemia Elimination Mission (2023) screens tribal populations."
+      ],
+      "cards": [
+        {"f": "Risk to each child when both parents are carriers of a recessive disease?", "b": "25% affected, 50% carriers, 25% unaffected non-carriers."},
+        {"f": "Risk to each child with one affected parent (autosomal dominant)?", "b": "50%."},
+        {"f": "Why do X-linked recessive disorders mostly affect males?", "b": "Males have only one X chromosome, so one faulty copy causes disease."}
+      ],
+      "match": {"q": "Match the disorder to its inheritance", "pairs": [["Huntington disease", "Autosomal dominant"], ["Beta-thalassaemia", "Autosomal recessive"], ["Haemophilia A", "X-linked recessive"], ["Sickle cell disease", "Autosomal recessive"]]},
+      "quiz": [
+        {"q": "Two thalassaemia carriers plan a child. Chance the child has thalassaemia major?", "o": ["0%", "25%", "50%", "100%"], "a": 1, "why": "Each parent passes the faulty gene with probability ½; ½ × ½ = ¼."}
+      ]
+    },
+    {
+      "h": "Complex Diseases",
+      "id": "complex-diseases",
+      "intro": "Most common diseases—diabetes, heart disease, cancers, mental illness—are complex. Many genes each add a little risk, and they act together with environment and lifestyle.",
+      "points": [
+        "Complex (multifactorial) diseases result from many genes of small effect plus environmental factors.",
+        "They cluster in families but do not follow simple Mendelian patterns.",
+        "<b>Heritability:</b> proportion of variation in a trait in a population explained by genetic differences.",
+        "Family history is a useful but crude marker of shared genes and shared environment.",
+        "Epidemiologic designs help separate the genetic and environmental parts."
+      ],
+      "cards": [
+        {"f": "What is a complex disease?", "b": "A disease caused by many genes of small effect interacting with environmental factors."},
+        {"f": "Why can family history be misleading about genes?", "b": "Families share environment and habits as well as genes."}
+      ],
+      "quiz": [
+        {"q": "Type 2 diabetes clustering in families proves it is purely genetic. True?", "o": ["Yes", "No, families also share diet and lifestyle", "Only in India", "Only in twins"], "a": 1, "why": "Shared environment can also explain family clustering."}
+      ]
+    },
+    {
+      "h": "Twin Studies",
+      "id": "twin-studies",
+      "intro": "Identical (monozygotic) twins share all their genes; fraternal (dizygotic) twins share about half. If a disease is much more concordant in MZ than DZ twins, genes likely play a role.",
+      "points": [
+        "<b>Concordance:</b> both twins have the disease; <b>discordance:</b> only one does.",
+        "MZ twins share ~100% of genes; DZ twins ~50%, like ordinary siblings.",
+        "Higher MZ than DZ concordance suggests a genetic contribution.",
+        "MZ concordance below 100% shows environment also matters.",
+        "Limitation: MZ twins may share a more similar environment than DZ twins.",
+        "Example: alcoholism and type 1 diabetes show higher MZ:DZ concordance ratios."
+      ],
+      "cards": [
+        {"f": "What does MZ concordance much higher than DZ suggest?", "b": "A genetic contribution to the disease."},
+        {"f": "What does MZ concordance under 100% show?", "b": "Non-genetic (environmental) factors also play a role."},
+        {"f": "Main criticism of twin studies?", "b": "MZ twins may share environments more closely than DZ twins."}
+      ],
+      "quiz": [
+        {"q": "Concordance: MZ 60%, DZ 10%. Best interpretation?", "o": ["Purely environmental", "Strong genetic component, with environment also involved", "Purely genetic", "No conclusion possible"], "a": 1, "why": "Much higher MZ concordance suggests genes; 60% (not 100%) shows environment matters."}
+      ]
+    },
+    {
+      "h": "Adoption Studies",
+      "id": "adoption-studies",
+      "intro": "Adopted children carry their biological parents' genes but grow up in their adoptive parents' environment. Comparing them with both sets of parents helps separate nature from nurture.",
+      "points": [
+        "If the adoptee resembles biological parents more, genes are implicated.",
+        "If the adoptee resembles adoptive parents more, environment is implicated.",
+        "Example: correlations in body mass index or blood pressure are stronger with biological than adoptive relatives.",
+        "Limitations: adoption is not random, contact with birth family may occur, and prenatal environment is shared with the biological mother."
+      ],
+      "cards": [
+        {"f": "Adoptee resembles biological parents more—suggests?", "b": "Genetic influence."},
+        {"f": "One limitation of adoption studies?", "b": "Selective placement and shared prenatal environment with the birth mother."}
+      ],
+      "quiz": [
+        {"q": "Adopted children's BMI correlates strongly with biological parents but not adoptive parents. This supports:", "o": ["Environmental cause", "Genetic influence on BMI", "No association", "Confounding by adoption"], "a": 1, "why": "Shared genes, not shared household, track with BMI."}
+      ]
+    },
+    {
+      "h": "Time Trends in Disease Incidence",
+      "id": "time-trends",
+      "intro": "The gene pool of a population changes very slowly. So when disease rates change quickly over a few decades, environment or lifestyle must be the reason.",
+      "points": [
+        "Rapid changes in incidence cannot be due to genes, which change over many generations.",
+        "Examples: rising obesity and type 2 diabetes in India over 30 years; falling stomach cancer in many countries.",
+        "Time trends point toward changing exposures such as diet, activity, smoking or infections.",
+        "Changes in diagnosis and reporting must be ruled out first."
+      ],
+      "cards": [
+        {"f": "Why do rapid time trends imply environmental causes?", "b": "The gene pool cannot change quickly enough to explain them."}
+      ],
+      "quiz": [
+        {"q": "Diabetes prevalence in urban India rose sharply since 1990. The most likely cause is:", "o": ["New gene mutations", "Changes in diet, activity and obesity", "Twin births", "Adoption"], "a": 1, "why": "Genes cannot shift in one generation; lifestyle can."}
+      ]
+    },
+    {
+      "h": "Migrant Studies",
+      "id": "migrant-studies",
+      "intro": "Migrants carry their genes to a new environment. If their disease rates shift toward those of the new country, environment matters. If rates stay like the home country, genes (or retained habits) matter.",
+      "points": [
+        "Classic example: Japanese migrants to Hawaii and California—stomach cancer fell and colon cancer rose toward US levels, especially in later generations.",
+        "Multiple sclerosis: risk depends on where a person lived in childhood; migrating before adolescence carries the new area's risk.",
+        "Age at migration helps identify critical periods of exposure.",
+        "Limitations: migrants are selected (healthier or different), and they may keep home habits.",
+        "South Asian migrants to the UK show high diabetes and CHD rates, suggesting both genetic susceptibility and environmental triggers."
+      ],
+      "cards": [
+        {"f": "What happened to stomach cancer among Japanese migrants to the US?", "b": "Rates fell toward US levels, especially in the next generations—pointing to environment."},
+        {"f": "What did migrant studies of MS show?", "b": "Risk follows the place of residence before about adolescence."},
+        {"f": "Main limitation of migrant studies?", "b": "Migrants are a selected group and may retain original lifestyles."}
+      ],
+      "quiz": [
+        {"q": "Rates of a cancer in migrants become similar to the host country within one generation. This suggests:", "o": ["Genetic cause", "Environmental cause", "Reporting error only", "No cause"], "a": 1, "why": "Genes did not change, but the environment did."}
+      ]
+    },
+    {
+      "h": "How Genetic Markers Are Used to Map Genes",
+      "id": "mapping-genes",
+      "intro": "To find which genes matter, researchers use markers—known DNA variants at known positions. Linkage studies follow markers through families. Association studies compare marker frequencies in cases and controls.",
+      "points": [
+        "<b>Linkage analysis:</b> in families with many affected members, look for markers inherited together with the disease; works well for single-gene disorders.",
+        "<b>Association studies:</b> compare frequency of a genetic variant in unrelated cases vs controls (a case-control design).",
+        "<b>Candidate gene studies</b> test genes chosen for biological reasons.",
+        "<b>Genome-wide association studies (GWAS):</b> test hundreds of thousands of SNPs across the genome without prior hypothesis.",
+        "GWAS need very large samples and strict significance thresholds (e.g. p < 5 × 10<sup>−8</sup>) because of multiple testing.",
+        "More than 2,000 replicated gene–disease associations have been found; most have small effects.",
+        "Population stratification (ancestry differences between cases and controls) can confound association studies."
+      ],
+      "cards": [
+        {"f": "What is linkage analysis?", "b": "Tracking whether a genetic marker travels with the disease through generations of a family."},
+        {"f": "What is a GWAS?", "b": "A case-control scan of many SNPs across the genome to find variants associated with disease."},
+        {"f": "Why do GWAS use very small p-value cut-offs?", "b": "To avoid false positives from testing hundreds of thousands of markers."},
+        {"f": "What is population stratification?", "b": "Confounding when cases and controls differ in ancestry, and ancestry affects both allele frequency and disease risk."}
+      ],
+      "match": {"q": "Match the method to its typical use", "pairs": [["Linkage analysis", "Families with Mendelian disease"], ["Candidate gene study", "Testing a gene with known biology"], ["GWAS", "Hypothesis-free scan in complex disease"]]},
+      "quiz": [
+        {"q": "A GWAS is essentially which epidemiologic design?", "o": ["Cohort", "Case-control", "RCT", "Ecologic"], "a": 1, "why": "It compares variant frequencies in cases and controls."}
+      ]
+    },
+    {
+      "h": "Interaction Between Genetic and Environmental Risk Factors",
+      "id": "gene-environment",
+      "intro": "Genes and environment often act together. A genetic variant may matter only in the presence of an exposure, or the exposure may be far more harmful in carriers.",
+      "points": [
+        "Gene–environment interaction: the effect of an exposure differs by genotype (or vice versa).",
+        "<b>Factor V Leiden and smoking:</b> in young women, the combination raised MI risk far more than either alone.",
+        "<b>Family history and early drinking:</b> earlier age at first drink was linked to higher lifetime alcohol dependence in both groups, but prevalence was higher with a positive family history.",
+        "Detecting interaction needs large samples and replication across populations.",
+        "Statistical interaction may not equal biological interaction.",
+        "Classic example: G6PD-deficient people develop haemolysis only after exposure to certain drugs (e.g. primaquine) or fava beans—relevant to malaria treatment in India."
+      ],
+      "cards": [
+        {"f": "Define gene–environment interaction.", "b": "When the effect of an environmental exposure depends on a person's genotype."},
+        {"f": "G6PD deficiency + primaquine is an example of…?", "b": "Gene–environment interaction (haemolysis occurs only with the drug trigger)."},
+        {"f": "Why are G×E studies difficult?", "b": "They need very large samples and replication."}
+      ],
+      "quiz": [
+        {"q": "Smoking alone doubles MI risk, factor V Leiden alone doubles it, together risk rises 30-fold. This indicates:", "o": ["No interaction", "Gene–environment interaction (synergy)", "Confounding", "Selection bias"], "a": 1, "why": "The joint effect far exceeds what either factor predicts."}
+      ]
+    },
+    {
+      "h": "Precision Medicine",
+      "id": "precision-medicine",
+      "intro": "Precision medicine tailors prevention and treatment to a person's genes, environment and lifestyle. Pharmacogenomics is its most practical early use.",
+      "points": [
+        "Uses genetic and other biomarker information to guide diagnosis and therapy.",
+        "<b>Pharmacogenomics:</b> genes affect drug response, e.g. HLA-B*1502 and carbamazepine skin reactions (common in some Asian populations), CYP2C19 and clopidogrel.",
+        "Cancer therapy increasingly targets tumour mutations (e.g. EGFR in lung cancer, HER2 in breast cancer).",
+        "'Precision prevention' applies the same idea to public health.",
+        "India's GenomeIndia project has sequenced 10,000 genomes to map Indian genetic diversity."
+      ],
+      "cards": [
+        {"f": "What is pharmacogenomics?", "b": "Study of how genetic variation affects response to drugs."},
+        {"f": "Give one example of precision oncology.", "b": "HER2-positive breast cancer treated with trastuzumab."}
+      ],
+      "quiz": [
+        {"q": "Testing for HLA-B*1502 before starting carbamazepine is an example of:", "o": ["Newborn screening", "Pharmacogenomics", "Linkage analysis", "Twin study"], "a": 1, "why": "A genetic test predicts drug toxicity."}
+      ]
+    },
+    {
+      "h": "Prospects for the Future",
+      "id": "prospects",
+      "intro": "Genetic tools are growing fast, but epidemiology remains essential. Good study design, replication and attention to bias apply to genetic studies just as to any other.",
+      "points": [
+        "Genetic findings need the same rigour: proper controls, avoidance of confounding, replication.",
+        "Most complex-disease variants have small effects; environment remains a key target for prevention.",
+        "Ethical issues: privacy, discrimination, informed consent, incidental findings.",
+        "Integrating genetic data with exposure data is the next frontier ('exposome')."
+      ],
+      "cards": [
+        {"f": "Why does epidemiologic method still matter in genomics?", "b": "Genetic associations are prone to the same biases, chance findings and confounding."}
+      ],
+      "quiz": [
+        {"q": "Which remains the main lever for preventing most common diseases?", "o": ["Gene editing", "Modifying environmental and behavioural factors", "Avoiding twins", "Adoption"], "a": 1, "why": "Most complex-disease risk variants have small effects; environment is modifiable."}
+      ]
+    }
+  ]
+}

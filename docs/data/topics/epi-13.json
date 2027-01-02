@@ -1,0 +1,119 @@
+{
+  "id": "epi-13",
+  "book": "gordis",
+  "n": 13,
+  "title": "More on Risk: Estimating the Potential for Prevention",
+  "summary": "Attributable risk in the exposed and in the total population, attributable risk percent, population attributable risk (including Levin's formula), and why relative risk and attributable risk answer different questions.",
+  "news": ["attributable risk", "tobacco control", "prevention", "risk factor", "population health", "cotpa", "hypertension control"],
+  "pages": "PDF pages 273–282",
+  "sections": [
+    {
+      "h": "Attributable Risk",
+      "id": "attributable-risk",
+      "intro": "Relative risk tells us how strongly an exposure is linked to disease. Attributable risk tells us how much disease we could prevent by removing it. It is the question public-health planners ask.",
+      "points": [
+        "Attributable risk asks: how much of the disease is due to the exposure?",
+        "It assumes the exposure causes the disease and that all other factors are equal.",
+        "Background risk: even unexposed people get the disease (e.g. non-smokers get lung cancer).",
+        "Attributable risk is the <b>excess</b> risk above this background.",
+        "Also called the <b>risk difference</b>."
+      ],
+      "cards": [
+        {"f": "What question does attributable risk answer?", "b": "How much disease could be prevented if the exposure were removed?"},
+        {"f": "What is background risk?", "b": "The risk of disease among unexposed people."}
+      ],
+      "quiz": [
+        {"q": "Attributable risk is mainly useful for:", "o": ["Proving causation", "Estimating the potential for prevention", "Measuring test validity", "Calculating prevalence"], "a": 1, "why": "It quantifies how much disease is due to the exposure."}
+      ]
+    },
+    {
+      "h": "Attributable Risk for the Exposed Group",
+      "id": "ar-exposed",
+      "intro": "Among exposed people, how much of their disease is due to the exposure? Subtract the background risk from their total risk. Expressed as a share, this is the attributable risk percent.",
+      "points": [
+        "<b>AR (exposed)</b> = incidence in exposed − incidence in unexposed.",
+        "<b>AR% (exposed)</b> = (incidence exposed − incidence unexposed) ÷ incidence exposed × 100.",
+        "AR% can also be written as (RR − 1) ÷ RR × 100.",
+        "Meaning of AR%: the proportion of disease in exposed people that would be prevented if their exposure were removed.",
+        "Example (British doctors, per 100,000): lung cancer deaths 140 in smokers vs 10 in non-smokers → AR = 130; AR% ≈ 93%."
+      ],
+      "cards": [
+        {"f": "AR (exposed) formula?", "b": "Incidence exposed − incidence unexposed."},
+        {"f": "AR% (exposed) formula?", "b": "(I<sub>e</sub> − I<sub>u</sub>)/I<sub>e</sub> × 100, or (RR − 1)/RR × 100."},
+        {"f": "Worked: incidence 40/1,000 in tobacco chewers, 10/1,000 in non-chewers. AR and AR%?", "b": "AR = 30/1,000; AR% = 30/40 = 75%."},
+        {"f": "Worked: RR = 5. AR%?", "b": "(5 − 1)/5 = 80%."}
+      ],
+      "order": {"q": "Order the steps to calculate AR% in the exposed", "items": ["Find incidence in the exposed", "Find incidence in the unexposed", "Subtract to get attributable risk", "Divide by incidence in the exposed", "Multiply by 100"]},
+      "quiz": [
+        {"q": "Incidence of CHD: 24 per 1,000 in smokers, 12 per 1,000 in non-smokers. AR% among smokers?", "o": ["12%", "50%", "100%", "200%"], "a": 1, "why": "(24 − 12)/24 = 50%."},
+        {"q": "An AR% of 90% among workers exposed to silica means:", "o": ["90% of all workers will get silicosis", "90% of disease in exposed workers is due to silica", "RR = 90", "10% are unexposed"], "a": 1, "why": "AR% is the share of disease in the exposed attributable to the exposure."}
+      ],
+      "lesson": "cohort"
+    },
+    {
+      "h": "Attributable Risk for the Total Population",
+      "id": "ar-population",
+      "intro": "A community contains both exposed and unexposed people. How much of all disease in the community is due to the exposure? That depends on both the strength of the link and how common the exposure is.",
+      "points": [
+        "<b>PAR</b> = incidence in total population − incidence in unexposed.",
+        "<b>PAR%</b> = (incidence total − incidence unexposed) ÷ incidence total × 100.",
+        "Incidence in total population can be computed as: (I<sub>e</sub> × p) + (I<sub>u</sub> × (1 − p)), where p = proportion exposed.",
+        "PAR% rises with both RR and the prevalence of exposure.",
+        "A moderate risk factor that is very common (e.g. high BP) can cause more population disease than a strong but rare one."
+      ],
+      "cards": [
+        {"f": "PAR formula?", "b": "Incidence in total population − incidence in unexposed."},
+        {"f": "PAR% formula?", "b": "(I<sub>total</sub> − I<sub>u</sub>)/I<sub>total</sub> × 100."},
+        {"f": "Two factors that determine PAR%?", "b": "Strength of association (RR) and prevalence of exposure."},
+        {"f": "Worked: I<sub>e</sub> = 30, I<sub>u</sub> = 10 per 1,000; 25% exposed. I<sub>total</sub>?", "b": "30 × 0.25 + 10 × 0.75 = 7.5 + 7.5 = 15 per 1,000; PAR% = (15 − 10)/15 = 33%."}
+      ],
+      "quiz": [
+        {"q": "Which factor does NOT affect PAR%?", "o": ["Relative risk", "Prevalence of exposure", "Incidence in unexposed", "Sensitivity of a screening test"], "a": 3, "why": "PAR% depends on risks and exposure prevalence, not test accuracy."},
+        {"q": "I<sub>total</sub> = 20 per 1,000; I<sub>u</sub> = 15 per 1,000. PAR%?", "o": ["25%", "75%", "5%", "33%"], "a": 0, "why": "(20 − 15)/20 = 25%."}
+      ],
+      "lesson": "cohort"
+    },
+    {
+      "h": "Levin's Formula",
+      "id": "levin",
+      "intro": "If we know the relative risk and the proportion of the population exposed, we can get PAR% directly. This is Levin's formula, useful when only RR from a case-control study is available.",
+      "points": [
+        "<b>PAR% = p(RR − 1) ÷ [p(RR − 1) + 1] × 100</b>, where p = proportion of population exposed.",
+        "The OR can stand in for RR when the disease is rare.",
+        "Lets us estimate population impact from a case-control study plus survey data on exposure prevalence.",
+        "Example: RR 3, exposure prevalence 30% → 0.3 × 2 = 0.6; PAR% = 0.6/1.6 = 37.5%."
+      ],
+      "cards": [
+        {"f": "Levin's formula?", "b": "PAR% = p(RR − 1)/[p(RR − 1) + 1]."},
+        {"f": "Worked: RR = 2, p = 0.5. PAR%?", "b": "0.5 × 1 = 0.5; 0.5/1.5 = 33%."},
+        {"f": "Worked: RR = 10, p = 0.02. PAR%?", "b": "0.02 × 9 = 0.18; 0.18/1.18 ≈ 15%."}
+      ],
+      "quiz": [
+        {"q": "RR = 4 and 10% of people are exposed. PAR% by Levin's formula?", "o": ["10%", "23%", "30%", "40%"], "a": 1, "why": "0.1 × 3 = 0.3; 0.3/1.3 ≈ 23%."}
+      ],
+      "lesson": "cohort"
+    },
+    {
+      "h": "Comparison of Relative Risk and Attributable Risk",
+      "id": "rr-vs-ar",
+      "intro": "Relative risk and attributable risk answer different questions. RR speaks to whether the exposure causes disease. AR speaks to how much disease we can prevent. A policy maker needs both.",
+      "points": [
+        "<b>RR</b> measures strength of association → evidence for <b>causation</b> (aetiology).",
+        "<b>AR</b> measures excess disease → potential for <b>prevention</b> (public-health impact).",
+        "British doctors data: RR for lung cancer ≈ 14 vs ≈ 1.6 for CHD, yet excess deaths per 100,000 smokers were 130 for lung cancer and 256 for CHD, since CHD is so common.",
+        "So stopping smoking prevents more CHD deaths than lung cancer deaths in absolute numbers.",
+        "Clinicians counselling an individual use RR; planners allocating resources use AR and PAR."
+      ],
+      "cards": [
+        {"f": "RR informs which question?", "b": "Is the exposure a cause? (strength of association)."},
+        {"f": "AR informs which question?", "b": "How much disease could be prevented?"},
+        {"f": "Smoking: higher RR for which disease, higher AR for which?", "b": "Higher RR for lung cancer; higher AR for coronary heart disease."}
+      ],
+      "match": {"q": "Match the measure to its main use", "pairs": [["Relative risk", "Aetiology / causal inference"], ["Attributable risk (exposed)", "Benefit to exposed people if exposure removed"], ["Population attributable risk", "Community-wide prevention planning"], ["Levin's formula", "PAR% from RR and exposure prevalence"]]},
+      "quiz": [
+        {"q": "Exposure X: RR 10 for a rare disease. Exposure Y: RR 2 for a common disease. Which likely causes more cases in the community?", "o": ["Always X", "Possibly Y, because disease and exposure are common", "Neither", "Cannot ever tell"], "a": 1, "why": "Impact depends on baseline incidence and prevalence of exposure, not just RR."},
+        {"q": "A health secretary deciding where to spend on prevention should focus mainly on:", "o": ["Relative risk", "Population attributable risk", "Odds ratio", "Kappa"], "a": 1, "why": "PAR estimates how much community disease could be prevented."}
+      ]
+    }
+  ]
+}

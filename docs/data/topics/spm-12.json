@@ -1,0 +1,858 @@
+{
+  "id": "spm-12",
+  "book": "park",
+  "n": 12,
+  "title": "Medicine and Social Sciences",
+  "summary": "Why a doctor needs sociology, psychology and economics: how family, culture, social class, income and institutions shape who falls ill, who seeks care and who recovers.",
+  "news": ["social determinants of health", "poverty", "global hunger index", "socio-economic status", "kuppuswamy scale", "wealth index", "nfhs", "consumer protection act", "patient rights", "medical ethics", "drug abuse", "alcohol", "dowry", "disability", "panchayati raj", "social security", "health inequality", "ageing india", "operational research", "family medicine"],
+  "pages": "PDF pages 788–824",
+  "sections": [
+    {
+      "h": "Social context of medicine",
+      "id": "social-context",
+      "intro": "Illness never happens in a vacuum. Income, schooling, housing, jobs and cultural habits affect who gets sick and how well they recover, often as much as drugs and vaccines do. Park therefore treats psychology and sociology as basic sciences of medicine, on par with anatomy and physiology.",
+      "points": [
+        "Social sciences = anthropology, economics, political science, psychology, sociology; the two most relevant to medicine are <b>psychology</b> and <b>sociology</b>.",
+        "Poverty, undernutrition, poor sanitation, illiteracy, bad housing, unemployment and unsafe work all predispose to disease.",
+        "Thinking has moved from 'one germ, one disease' to <b>multiple causation</b>; a good doctor treats people, not just cases.",
+        "Fig. 1 of the chapter: health rests on four groups of variables – the person's own predispositions, ecological predispositions, present circumstances, and the opportunities open to them – which are themselves driven by economic, political, educational and other social systems. Health status in turn feeds back on these.",
+        "<b>Community health</b> asks: why do people who most need a service (immunization, family planning, latrines) use it least?",
+        "<b>Clinical medicine</b> is interested in 'illness behaviour' – why two patients react very differently to the same disease – and in stress-linked chronic disease.",
+        "<b>Epidemiology</b> studies disease against social class, income, occupation, housing, crowding and customs (e.g., CHD, suicide, accidents)."
+      ],
+      "cards": [
+        {"f": "Which two social sciences does Park call basic sciences of medicine?", "b": "Psychology and sociology."},
+        {"f": "What is 'illness behaviour'?", "b": "The different ways people perceive and respond to the same symptoms or treatment – some ignore them, some over-react."},
+        {"f": "Central question of community health according to social scientists?", "b": "Why do people behave the way they do (e.g., refusing a useful service)?"}
+      ],
+      "quiz": [
+        {"q": "In Park's model of social factors and health, which of these is NOT one of the four predisposing variable sets?", "o": ["Individual predispositions", "Ecological predispositions", "Genetic mutation rate", "Opportunities"], "a": 2, "why": "The four groups: individual and ecological predispositions, present circumstances, and opportunities."},
+        {"q": "The idea that a patient is a person with habits, beliefs and a family, not a lab specimen, reflects a shift towards:", "o": ["Germ theory", "Multifactorial causation", "Specific aetiology", "Monocausal thinking"], "a": 1, "why": "Social medicine views disease as arising from many interacting factors."}
+      ]
+    },
+    {
+      "h": "Social and behavioural sciences",
+      "id": "behavioural-sciences",
+      "intro": "The social sciences all study human behaviour scientifically. Three of them – sociology, social psychology and social anthropology – deal with behaviour so directly that they are called the behavioural sciences.",
+      "points": [
+        "<b>Economics</b>: production, distribution, consumption and ownership of scarce goods and services; sociology grew out of it.",
+        "<b>Political science</b>: laws and institutions through which societies are governed; once merged with economics.",
+        "<b>Sociology</b>: human relationships and how others' thoughts and actions affect the individual.",
+        "<b>Social psychology</b>: how the social setting shapes an individual's perception, attitudes, motivation and learning.",
+        "<b>Anthropology</b> (anthropos = man, logos = science): physical (evolution, race, body traits), social (forms of social life) and cultural (way of life of contemporary simple societies).",
+        "<b>Medical anthropology</b> looks at the cultural part of the ecology of health and disease."
+      ],
+      "cards": [
+        {"f": "Which three disciplines are called 'behavioural sciences'?", "b": "Sociology, social psychology and social anthropology."},
+        {"f": "Parent discipline from which sociology emerged?", "b": "Economics."},
+        {"f": "Cultural anthropology studies…", "b": "The whole way of life – thinking, feeling and acting – of contemporary simple (pre-literate) societies."}
+      ],
+      "match": {"q": "Match the discipline to its focus", "pairs": [["Economics", "Scarce goods: production to ownership"], ["Political science", "Laws and government"], ["Social psychology", "Individual attitudes in a group setting"], ["Physical anthropology", "Evolution and inherited body traits"], ["Medical anthropology", "Culture in the ecology of disease"]]},
+      "quiz": [
+        {"q": "Which is NOT classed as a behavioural science?", "o": ["Sociology", "Social psychology", "Economics", "Social anthropology"], "a": 2, "why": "Economics is a social science but not one of the three behavioural sciences."}
+      ]
+    },
+    {
+      "h": "Sociology",
+      "id": "sociology",
+      "intro": "Sociology (Latin socio = society, Greek logos = science) studies people as individuals and as groups within a society. It looks both at relationships between people and at the social causes of behaviour.",
+      "points": [
+        "Two angles: (a) relationships between people and how they vary by place and time (from the family to whole societies); (b) the social determinants of human behaviour.",
+        "Goal: find patterns in human relationships so that individuals can be better off within society.",
+        "Specialities grew after World War II: medical, urban, rural, industrial, educational, religious and hospital sociology, criminology and demography.",
+        "<b>Medical sociology</b> studies health, health behaviour and medical institutions; first proposed by <b>Charles McIntire in 1894</b>.",
+        "It covers the medical profession, medicine's relationship with the public, and social factors in the cause, frequency and interpretation of disease."
+      ],
+      "cards": [
+        {"f": "Who first proposed medical sociology, and when?", "b": "Charles McIntire, 1894."},
+        {"f": "Unit of study: psychology vs sociology?", "b": "Psychology – the individual; sociology – the group."}
+      ],
+      "quiz": [
+        {"q": "Medical sociology as a specialised field was first proposed by:", "o": ["Emile Durkheim", "Charles McIntire", "Talcott Parsons", "John Bowlby"], "a": 1, "why": "Park credits Charles McIntire (1894)."}
+      ]
+    },
+    {
+      "h": "Concepts in sociology",
+      "id": "concepts-sociology",
+      "intro": "Sociologists use a shared vocabulary – society, community, structure, institution, role, socialization, customs, culture – and many of these words have entered epidemiology. Knowing them helps you read social research and plan programmes.",
+      "points": [
+        "<b>Society</b>: an organised system of relationships among people that regulates behaviour by law and custom. A temporary gathering (a crowd at a match) is not a society.",
+        "<b>Community</b> (WHO Expert Committee): a social group defined by geography and/or shared values and interests, whose members know and interact with one another.",
+        "<b>Social structure</b> is like anatomy (pattern of relations); <b>social organization</b> is like physiology (how it works).",
+        "<b>Social institution</b>: an organised pattern of group behaviour with defined rights and duties – family, school, hospital, panchayat, political party.",
+        "<b>Role</b>: ascribed (given by age, sex, birth) or achieved (earned by education, effort). Illness brings the 'sick role'.",
+        "<b>Socialization</b>: how a person picks up a group's culture – schooling for a child, internship for a doctor. <b>Social control</b>: formal laws and informal pressure using reward and punishment.",
+        "<b>Customs</b>: folkways (less vital ways of doing things) and mores (strict customs the public enforces); all start from convention.",
+        "<b>Culture</b>: learned, socially acquired behaviour passed between generations. <b>Acculturation</b>: two-way culture contact via trade, industry, religion, education and conquest."
+      ],
+      "cards": [
+        {"f": "Folkways vs mores?", "b": "Folkways: customary ways in less important matters. Mores: strongly held customs whose breach the public actively punishes."},
+        {"f": "Ascribed vs achieved role?", "b": "Ascribed – given by birth, age or sex. Achieved – acquired by education or effort."},
+        {"f": "Five routes of acculturation?", "b": "Trade and commerce, industrialization, spread of religion, education, conquest."},
+        {"f": "Socialism vs capitalism (Park's mottos)?", "b": "Socialism: 'all for all, each for all' – social ownership. Capitalism: private ownership and profit ('all for each, each for each')."},
+        {"f": "Example of culture linked to disease in India?", "b": "Pan chewing and oral cancer."}
+      ],
+      "match": {"q": "Match the concept to its example", "pairs": [["Socialization", "Internship teaching a doctor how to act as one"], ["Social institution", "Panchayat"], ["Acculturation", "Orthodox families taking up meat eating"], ["Social control mechanism", "Cash incentive for sterilization"], ["Ascribed role", "Eldest son"]]},
+      "quiz": [
+        {"q": "The study of social structure is compared by Park to the study of:", "o": ["Physiology", "Anatomy", "Pathology", "Pharmacology"], "a": 1, "why": "Structure = anatomy; social organization = physiology."},
+        {"q": "Culture is best defined as:", "o": ["Inherited instinct", "Learned behaviour acquired socially", "Legal code of a state", "Economic status"], "a": 1, "why": "Culture is learned and transmitted socially, not biologically."}
+      ]
+    },
+    {
+      "h": "Dynamics of social change",
+      "id": "social-change",
+      "intro": "Standard of living, social change and social stress are linked. Rising income does not always bring health in the same way everywhere, and fast change in transitional societies creates stress that feeds chronic disease.",
+      "points": [
+        "<b>Standard of living</b> = usual scale of spending, goods and services used (food, dress, house, amusements). It depends on national income, output of goods and services, population size, education, price level and how income is shared; compared across countries using per capita income.",
+        "In 19th-century Western Europe, the Industrial Revolution's rising wealth came with falling birth and death rates – but this pattern is not universal (Asia saw falling rates with modest income gains; Africa lagged).",
+        "Traditional societies: children expect lives like their parents'. Modern societies: they expect lives very different. Transitional societies: youth straddle both cultures.",
+        "<b>Social stress</b> sources: rural–urban migration with loss of family support, exposure to alien ideas through media, tourism, new skill demands, and unrealistic commercial aspirations.",
+        "Stress plus weak social support contributes to almost all disease, with direct links to hypertension and coronary heart disease."
+      ],
+      "cards": [
+        {"f": "Six determinants of a country's standard of living?", "b": "National income, total goods and services produced, population size, education level, general price level, distribution of national income."},
+        {"f": "Two diseases most directly linked to psychosocial stress in this section?", "b": "Hypertension and coronary heart disease."}
+      ],
+      "quiz": [
+        {"q": "Young people caught between a parental traditional culture and a media-driven modern one are typical of:", "o": ["Traditional societies", "Transitional societies", "Modern societies", "Closed-class societies"], "a": 1, "why": "Transitional societies expose youth to both value systems at once."}
+      ]
+    },
+    {
+      "h": "Social pathology and social surveys",
+      "id": "social-pathology",
+      "intro": "When a personal difficulty affects enough people to threaten the group, it becomes a social problem. Social pathology links disease to social conditions, and social surveys, case studies and field studies are the tools that uncover it.",
+      "points": [
+        "Common social problems: poverty, crime, disease. Alcoholism, STDs, mental illness and narcotic addiction are both social and public health problems.",
+        "<b>Social pathology</b>: originally poverty, crime, delinquency, vagrancy; now also the social background of accidents, diabetes, CVD, cancer and chronic bronchitis.",
+        "<b>Social survey</b>: Chadwick's survey led to Britain's General Board of Health (1848). Social + epidemiological survey = <b>social epidemiology</b>.",
+        "<b>Case study</b>: lots of information on few units (person, family, institution); survey = a little information on many units. Weakness: one case may not represent the population.",
+        "<b>Field study</b> gives depth by observing people in their own setting; surveys give breadth.",
+        "<b>Communication</b> aims to change behaviour. <b>Social defence</b>: preventive, curative and rehabilitative services protecting society from criminal or deviant conduct; the Central Bureau of Correctional Services became the National Institute of Social Defence in 1975."
+      ],
+      "cards": [
+        {"f": "Case study vs survey?", "b": "Case study: depth – much data on few units. Survey: breadth – little data on many units."},
+        {"f": "Which survey led to the General Board of Health (1848)?", "b": "Edwin Chadwick's sanitary survey."},
+        {"f": "What is social epidemiology?", "b": "Research where social and epidemiological surveys merge to study social factors in the causes of disease."}
+      ],
+      "quiz": [
+        {"q": "Which method gathers deep, detailed data on only a few units?", "o": ["Social survey", "Case study", "Census", "Cohort study"], "a": 1, "why": "Case studies trade representativeness for depth."},
+        {"q": "The National Institute of Social Defence was created (renamed) in:", "o": ["1948", "1965", "1975", "1986"], "a": 2, "why": "Renamed from the Central Bureau of Correctional Services in 1975."}
+      ]
+    },
+    {
+      "h": "Psychology",
+      "id": "psychology",
+      "intro": "Psychology studies how and why individuals behave as they do. Behaviour comes from body and mind interacting and is always a response to some stimulus, inner or outer.",
+      "points": [
+        "Branches: normal, abnormal, educational, social, child, applied psychology, psychoanalysis; medical psychology deals with mental disorders.",
+        "Behaviour = total reactions open to outside observation; thought is implicit behaviour inferred from actions.",
+        "<b>Health behaviour</b>: steps to avoid disease or detect it early (e.g., condoms, screening). <b>Illness behaviour</b>: how people react to symptoms (wait, ask friends, then seek care). <b>Treatment behaviour</b>: actions to cure and restore health (taking drugs as advised, follow-up).",
+        "No personality type or group has been shown to be reliably more compliant than another.",
+        "Responses: physical (habits, skills), organic (emotions, tension), intellectual (perception, reasoning).",
+        "Causes of behaviour: environmental stimuli via the cortex, emotions (thalamus, under cortical control), needs, motivation, intellectual perception; plus adjustment and unconscious behaviour."
+      ],
+      "cards": [
+        {"f": "Health vs illness vs treatment behaviour?", "b": "Health: prevention and early detection. Illness: reaction to symptoms. Treatment: actions taken to cure and recover."},
+        {"f": "Seat of primary emotions?", "b": "Thalamus, controlled by the cerebral cortex."},
+        {"f": "Why do ten witnesses give ten different accounts of an accident?", "b": "Unconscious forces – perceptions, prejudices, notions – colour what each person perceives."}
+      ],
+      "match": {"q": "Match the response type", "pairs": [["Physical response", "Habits and skills"], ["Organic response", "Emotions and tension"], ["Intellectual response", "Perception and reasoning"]]},
+      "quiz": [
+        {"q": "A woman notices a breast lump and waits a month to see if it goes, then asks a neighbour. This is:", "o": ["Health behaviour", "Illness behaviour", "Treatment behaviour", "Sick role"], "a": 1, "why": "Illness behaviour is how people react to symptoms before seeking care."}
+      ]
+    },
+    {
+      "h": "Emotions",
+      "id": "emotions",
+      "intro": "An emotion is an intense feeling involving the whole body. It shows outwardly (face, posture) and inwardly (pulse, BP, breathing). Emotions can block doctor–patient communication, so understanding them is a clinical skill.",
+      "points": [
+        "Major emotions include fear, anger, love, joy, jealousy, moodiness, hate, sorrow, sympathy, pity, lust, grief.",
+        "<b>Fear</b> is the commonest; exaggerated fear = phobia. <b>Anger</b> is offensive and destructive. <b>Anxiety</b> gives fast pulse, sweating, tremor, dry mouth, diarrhoea; hospital patients are anxious and need reassurance. <b>Love</b> is attachment.",
+        "Emotional disorder reduces efficiency: poor concentration, appetite and sleep, palpitation, more accidents; in children – tantrums, tics, abdominal pain, aggression.",
+        "<b>Psychosocial (psychosomatic) diseases</b>: essential hypertension, peptic ulcer, asthma, ulcerative colitis.",
+        "Control: hobbies, reading, a life philosophy, knowing one's limits, a sense of humour; love for children, a happy family life for adults."
+      ],
+      "cards": [
+        {"f": "Exaggerated, unnecessary fear is called…", "b": "Phobia."},
+        {"f": "Four examples of psychosocial diseases?", "b": "Essential hypertension, peptic ulcer, bronchial asthma, ulcerative colitis."},
+        {"f": "Desirable emotional qualities in a doctor?", "b": "Cheerfulness and an even temperament (not moody or easily upset)."}
+      ],
+      "quiz": [
+        {"q": "Which is the most common emotion of man according to Park?", "o": ["Anger", "Love", "Fear", "Jealousy"], "a": 2, "why": "Fear is described as the commonest emotion."}
+      ]
+    },
+    {
+      "h": "Motivation",
+      "id": "motivation",
+      "intro": "Motivation is the inner drive that pushes a person to act; without it behaviour does not change. Incentives and, where needed, legislation help create and sustain it in community health work.",
+      "points": [
+        "Positive (carrot) motivation usually works better than negative (stick). Motivation is not manipulation – the person acts willingly and knowingly.",
+        "Needs: <b>biological</b> (food, water, sleep, medicine), <b>social</b> (company, love, recognition, education), <b>economic</b> (security from want), <b>ego-integrative</b> (prestige, power, self-respect).",
+        "Motivation spreads from person to person; used to win eligible couples to the small-family norm.",
+        "<b>Incentives</b>: intrinsic (benefit of solving one's own problem) vs extrinsic (unrelated reward, e.g., cash for sterilization); material vs psychological.",
+        "<b>Legislation</b> can support community action but must suit the country's political, cultural, social and economic setting, or it alienates people."
+      ],
+      "cards": [
+        {"f": "Four kinds of needs?", "b": "Biological, social, economic and ego-integrative."},
+        {"f": "Cash paid for sterilization is which type of incentive?", "b": "Extrinsic (and material)."}
+      ],
+      "match": {"q": "Match the need to its category", "pairs": [["Food and sleep", "Biological"], ["Recognition and affection", "Social"], ["Job security", "Economic"], ["Prestige and self-respect", "Ego-integrative"]]},
+      "quiz": [
+        {"q": "The satisfaction and self-esteem gained from adopting a healthy practice is a:", "o": ["Material incentive", "Psychological incentive", "Legal sanction", "Extrinsic reward"], "a": 1, "why": "Psychological incentives include satisfaction, self-esteem and new capabilities."}
+      ]
+    },
+    {
+      "h": "Observation",
+      "id": "observation",
+      "intro": "Good clinical work rests on accurate observation – Hippocrates built medicine on it. Observation needs perception and attention; errors of perception are common in mental illness.",
+      "points": [
+        "Observation uses all senses and leads to correct thinking, reasoning and learning.",
+        "<b>Attention</b> = closer observation; moving, large, unusual and brightly coloured objects attract more. <b>Concentration</b> = sustained attention.",
+        "Perception = observation + recognition + discrimination (visual, auditory, olfactory, muscular).",
+        "Disorders: <b>imperception</b> (cannot recognise, e.g., anaesthesia), <b>illusion</b> (false perception of a real object – rope seen as snake), <b>hallucination</b> (perception without any object)."
+      ],
+      "cards": [
+        {"f": "Illusion vs hallucination?", "b": "Illusion: a real stimulus misperceived. Hallucination: perception with no stimulus at all."},
+        {"f": "Concentration is defined as…", "b": "Sustained attention focused on one object to the exclusion of others."}
+      ],
+      "quiz": [
+        {"q": "Mistaking a rope for a snake in dim light is:", "o": ["Hallucination", "Illusion", "Delusion", "Imperception"], "a": 1, "why": "A real object is misperceived – an illusion."}
+      ]
+    },
+    {
+      "h": "Attitudes",
+      "id": "attitudes",
+      "intro": "Attitudes are fairly lasting, learned ways of thinking, feeling and acting towards something. Along with opinions, beliefs and interests, they decide how people receive health messages.",
+      "points": [
+        "Three components: <b>cognitive</b> (knowledge), <b>affective</b> (feeling), <b>behavioural</b> (tendency to act).",
+        "Attitudes come from social interaction, not textbooks – 'caught, not taught' – and are hard to change once formed.",
+        "<b>Opinions</b>: temporary views on disputed points, based on current evidence; easily dropped when facts change.",
+        "<b>Beliefs</b>: stable, accepted without proof, usually from parents and elders; may be harmful, helpful or neutral, and resist change.",
+        "<b>Interests</b> (personal security, pleasure, self-esteem; then group, regional and national interests) filter which messages we attend to."
+      ],
+      "cards": [
+        {"f": "Three components of an attitude?", "b": "Cognitive (knowing), affective (feeling), and a tendency to action."},
+        {"f": "Which changes most easily: opinion, attitude or belief?", "b": "Opinion – it is provisional; attitudes and beliefs resist change."}
+      ],
+      "quiz": [
+        {"q": "'Attitudes are caught, not taught' means they are mainly acquired through:", "o": ["Formal lectures", "Social interaction", "Heredity", "Legislation"], "a": 1, "why": "Attitudes form through living and mixing with others."}
+      ]
+    },
+    {
+      "h": "Learning",
+      "id": "learning",
+      "intro": "Learning is a relatively permanent change in behaviour produced by practice or experience. It covers knowledge, skills, habits and perception and depends on intelligence, age, setting, motivation and mental health.",
+      "points": [
+        "Conditions: intelligence (low IQ = poor learner), age (peak 22–25 years, sharp fall after 30), learning situation (teachers, books, AV aids), motivation (praise, reward, success), mental health (worry blocks learning).",
+        "Three domains: <b>cognitive</b> (knowledge), <b>affective</b> (attitudes), <b>psychomotor</b> (skills).",
+        "Theories/methods: conditioned reflex (Pavlov's bell), trial and error, observation and imitation, learning by doing, remembering, insight, demonstration, field experience, problem solving.",
+        "Humans learn by a mix of methods; learning is measured by performance – MCQs, essays, projects, practicals, orals."
+      ],
+      "cards": [
+        {"f": "Age at which the learning curve peaks (Park)?", "b": "22–25 years, with a sharp fall after 30."},
+        {"f": "Who described the conditioned reflex?", "b": "Pavlov – dogs salivated to a bell previously paired with food."},
+        {"f": "Bed-making and bandaging are learnt mainly by…", "b": "Learning by doing (psychomotor)."}
+      ],
+      "match": {"q": "Match the learning domain", "pairs": [["Cognitive", "Knowledge"], ["Affective", "Attitudes"], ["Psychomotor", "Skills"]]},
+      "quiz": [
+        {"q": "A child learning language by copying parents is an example of:", "o": ["Trial and error", "Observation and imitation", "Insight", "Conditioned reflex"], "a": 1, "why": "Language, gestures and walking are learnt by watching and copying."},
+        {"q": "Which type of learning is described as slow, laborious and primitive?", "o": ["Insight", "Trial and error", "Demonstration", "Problem solving"], "a": 1, "why": "Trial and error reaches the answer by chance after many attempts."}
+      ]
+    },
+    {
+      "h": "Habits",
+      "id": "habits",
+      "intro": "A habit is a customary way of doing something, done almost without thinking – handwashing before eating is a health example. Habits build personality and, over generations, become customs.",
+      "points": [
+        "Three features: acquired by repetition, automatic, performed only in similar circumstances.",
+        "Habits accumulate into customs, and customs in turn create habits.",
+        "Rules of habit formation: start early in childhood; repeat often; allow time; use a strong emotional stimulus (vow, reward, recognition); replace bad habits with good ones.",
+        "Good habits protect health; bad ones (drugs, smoking) ruin it. A person should master habits, not be mastered by them."
+      ],
+      "cards": [
+        {"f": "Three characteristics of habits?", "b": "Acquired by repetition; automatic; performed under similar circumstances."},
+        {"f": "Best way to break a bad habit?", "b": "Cultivate a good habit in its place – good habits drive out bad ones."}
+      ],
+      "quiz": [
+        {"q": "According to Park, habit formation should ideally begin:", "o": ["In adolescence", "In early childhood", "After marriage", "At school leaving"], "a": 1, "why": "Young children have no fixed habits and are receptive to influence."}
+      ]
+    },
+    {
+      "h": "Frustrations and conflicts",
+      "id": "frustration-defence",
+      "intro": "When needs go unmet we feel frustrated; when we must choose between competing options we feel conflict. People cope using defence mechanisms – face-saving devices that a mentally healthy person relies on little.",
+      "points": [
+        "Frustration sources: external (unemployment, failure) or internal (ill health, low ability). It may spur greater effort or, if prolonged, cause anger, withdrawal, drug use or suicide attempts.",
+        "Conflict is a tug of war between options (choosing a job or partner); resolve it promptly to avoid emotional disturbance.",
+        "<b>Rationalization</b>: excuses ('sour grapes'). <b>Projection</b>: blaming others ('the teacher disliked me').",
+        "<b>Compensation</b>: excelling elsewhere (weak student becomes a sports star). <b>Escape</b>: feigning illness before exams, or alcohol.",
+        "<b>Displacement</b>: clerk scolded by boss shouts at family. <b>Regression</b>: reverting to childish behaviour such as weeping."
+      ],
+      "cards": [
+        {"f": "The fox calling unreachable grapes sour shows…", "b": "Rationalization."},
+        {"f": "Student fails and says the examiner was biased – mechanism?", "b": "Projection."},
+        {"f": "Boss scolds a clerk who then yells at his children – mechanism?", "b": "Displacement."}
+      ],
+      "match": {"q": "Match the defence mechanism to the example", "pairs": [["Rationalization", "Sour grapes"], ["Projection", "Blaming the teacher for poor marks"], ["Compensation", "Poor student shines at music"], ["Escape", "Pretending illness to skip an exam"], ["Displacement", "Taking office anger out at home"], ["Regression", "Adult weeping like a child"]]},
+      "quiz": [
+        {"q": "A student weak in studies wins laurels in dramatics. This is:", "o": ["Projection", "Compensation", "Regression", "Rationalization"], "a": 1, "why": "Compensation raises self-esteem by excelling in another field."}
+      ]
+    },
+    {
+      "h": "Personality",
+      "id": "personality",
+      "intro": "Personality is the set of physical and mental traits typical of a person, which shapes how they behave and adjust. A doctor's personality itself affects patient well-being.",
+      "points": [
+        "Four components: <b>physical</b>, <b>emotional</b>, <b>intelligence</b>, <b>behaviour</b>.",
+        "A trait is a tendency to act consistently across situations; basic traits are set by about <b>6 years</b>. Desired traits in a doctor: kindliness, honesty, patience, tolerance, perseverance, thoroughness, initiative.",
+        "Carl Jung: <b>extrovert</b> (outgoing, active, mixes easily) vs <b>introvert</b> (reserved, shy); most people are a blend.",
+        "Stages: infancy (first year, total dependence), pre-school, school age (5–15; by 8 years mental powers and brain size near adult), adolescence (turbulent, seeks independence), adulthood, old age (memory loss, rigidity, withdrawal).",
+        "Puberty: about 11 years in girls, 13 in boys (Park).",
+        "Character (moral worth) and will (determination) differ from personality; character can change while personality stays the same."
+      ],
+      "cards": [
+        {"f": "Four components of personality?", "b": "Physical, emotional, intellectual, behavioural."},
+        {"f": "By what age are basic personality traits established?", "b": "About 6 years."},
+        {"f": "Who classified personalities as extrovert and introvert?", "b": "Carl Jung, Swiss psychiatrist."}
+      ],
+      "order": {"q": "Put the stages of personality development in order", "items": ["Infancy", "Pre-school child", "School age", "Adolescence", "Adulthood", "Old age"]},
+      "quiz": [
+        {"q": "Extrovert and introvert personality types were described by:", "o": ["Freud", "Jung", "Pavlov", "Binet"], "a": 1, "why": "Carl Jung (1875–1961) proposed these two types."}
+      ]
+    },
+    {
+      "h": "Thinking",
+      "id": "thinking",
+      "intro": "Thinking is an active mental process combining perception, memory, imagination and reasoning, based in the cerebral cortex. Education should teach people to think, not only to memorise.",
+      "points": [
+        "Imaginative thinking works without the original stimulus – day-dreaming, planning ahead.",
+        "Creative thinking (an artist painting) is the highest form and drives invention and discovery.",
+        "Problem solving is seen as the top stage of human learning.",
+        "Reasoning steps: gather information → arrange data → note implications → draw conclusions → test conclusions. Reasoning can still contain fallacies."
+      ],
+      "cards": [
+        {"f": "Highest form of thinking?", "b": "Creative thinking."},
+        {"f": "Anatomical basis of thinking?", "b": "Cerebral cortex."}
+      ],
+      "order": {"q": "Order the steps of reasoning", "items": ["Collect information", "Arrange the data", "Observe implications", "Draw conclusions", "Test the conclusions"]},
+      "quiz": [
+        {"q": "Day-dreaming about the future is an example of:", "o": ["Creative thinking", "Imaginative thinking", "Reasoning", "Perception"], "a": 1, "why": "Imaginative thinking happens without the original sensory stimulus."}
+      ]
+    },
+    {
+      "h": "Intelligence",
+      "id": "intelligence",
+      "intro": "Intelligence – the capacity to grasp meaningful links between things – results from heredity and environment together. It is measured as mental age and intelligence quotient (IQ), which you should be able to calculate.",
+      "points": [
+        "Binet and Simon devised the first tests and the idea of <b>mental age</b>; Terman revised them; Gesell described four sectors: motor, adaptive, language and personal–social behaviour.",
+        "<b>IQ = (Mental age ÷ Chronological age) × 100</b>. Equal ages give 100. Worked example: a 10-year-old performing at the 5-year level has IQ = 5/10 × 100 = 50.",
+        "About 80% of people score at or near 100.",
+        "Thurstone's components of adult intelligence: space, number, verbal comprehension, word fluency (expression), memory, induction, deduction, flexibility/quickness of thought.",
+        "Tests: group (fixed time, like an exam) vs individual; performance tests need minimal language – useful for young, illiterate or foreign-language subjects.",
+        "IQ stays fairly constant in a child with average opportunities. Uses: special education for low and high IQ, school entry timing, college selection, guidance, therapy.",
+        "Disability measurement: Wing's Handicaps, Behaviour and Skills schedule (HBS, research) and its short service version, the Disability Assessment Schedule (DAS).",
+        "The old IQ labels below (idiot, imbecile, moron) are now considered stigmatising; current practice uses mild/moderate/severe/profound intellectual disability (check current guidelines)."
+      ],
+      "table": {"head": ["IQ range", "Park's label"], "rows": [["0–24", "Idiot"], ["25–49", "Imbecile"], ["50–69", "Moron"], ["70–79", "Borderline"], ["80–89", "Low normal"], ["90–109", "Normal"], ["110–119", "Superior"], ["120–139", "Very superior"], ["140 and above", "Near genius"]]},
+      "cards": [
+        {"f": "Formula for IQ?", "b": "Mental age ÷ chronological age × 100."},
+        {"f": "A 12-year-old with mental age 15 – IQ?", "b": "15/12 × 100 = 125 (very superior range)."},
+        {"f": "Who introduced the concept of mental age?", "b": "Binet and Simon."},
+        {"f": "Normal IQ range per Park?", "b": "90–109."}
+      ],
+      "quiz": [
+        {"q": "An 8-year-old child has a mental age of 6 years. IQ is:", "o": ["48", "75", "133", "86"], "a": 1, "why": "6 ÷ 8 × 100 = 75 (borderline range 70–79)."},
+        {"q": "Performance tests of intelligence are most useful for:", "o": ["University entrance", "Illiterate or very young subjects", "Measuring memory only", "Assessing personality"], "a": 1, "why": "They need little language, so they suit those without literacy or a shared language."}
+      ]
+    },
+    {
+      "h": "Social psychology",
+      "id": "social-psychology",
+      "intro": "Social psychology studies how the individual behaves in groups – crowds, mobs, audiences – and how they develop attitudes towards social values. It explains why group work can solve community problems.",
+      "points": [
+        "Group behaviour = social behaviour; culture (customs, laws, art, science, institutions) shapes it from birth.",
+        "Interaction: inter-personal (parents, teachers, friends) and inter-group (following caste or community rules, e.g., marrying within caste).",
+        "Through interaction and learning, a person becomes an accepted member – socialization – and acquires shared social attitudes (e.g., to family planning, child marriage).",
+        "Group morale depends on leaders; group discussion is a route to reach and change a group."
+      ],
+      "cards": [
+        {"f": "Definition of social psychology?", "b": "Science of the individual's behaviour in society and in groups."},
+        {"f": "Marrying only within one's caste because the group demands it is which interaction?", "b": "Person-to-group (inter-group) interaction."}
+      ],
+      "quiz": [
+        {"q": "Who is mainly responsible for group solidarity and morale?", "o": ["The state", "Group leaders", "Outsiders", "Mass media"], "a": 1, "why": "Park names leaders as responsible for group morale."}
+      ]
+    },
+    {
+      "h": "The individual",
+      "id": "individual-rights",
+      "intro": "Sociology sees illness as a social as well as a medical problem. Health is now a recognised human right, but it also depends on individual effort and on the State's duties.",
+      "points": [
+        "Universal Declaration of Human Rights, UN General Assembly <b>1948</b>, 30 articles – includes a right to living standards good enough for health (food, clothing, housing, medical care, social security). Declaration of the Rights of the Child: 1959.",
+        "WHO Constitution: the highest attainable standard of health is a fundamental right of every human being regardless of race, religion, politics or economic status.",
+        "Park lists 7 categories of fundamental rights in India's Constitution, including the right to property (per Park 27th ed.; the right to property ceased to be a fundamental right in 1978 – check current Constitution).",
+        "Individual responsibility: diet, dental and skin care, exercise, immunization, early reporting of illness, proper use of services.",
+        "State responsibility: Russia first gave a constitutional right to all health services. India's Directive Principles ask the State to protect workers and children, provide work, education and public assistance, just working conditions and maternity relief, and to raise nutrition, living standards and public health."
+      ],
+      "cards": [
+        {"f": "Year of the Universal Declaration of Human Rights?", "b": "1948 (UN General Assembly); 30 articles."},
+        {"f": "First country to give a constitutional right to all health services?", "b": "Russia (USSR)."},
+        {"f": "Where in the Indian Constitution is improving public health a primary duty of the State?", "b": "Directive Principles of State Policy."}
+      ],
+      "quiz": [
+        {"q": "The UN adopted its Declaration on children's rights in:", "o": ["1948", "1959", "1978", "1989"], "a": 1, "why": "Park gives 1959 for the Declaration (the later Convention came in 1989)."}
+      ]
+    },
+    {
+      "h": "Social organization",
+      "id": "social-organization",
+      "intro": "People need different groups for different purposes – family, caste, religion, village, town, state, and functional bodies like panchayats and clubs. Together these make up social organization, and understanding it helps in planning health services.",
+      "points": [
+        "<b>Family</b>: basic unit of all societies and the strongest example of social cohesion.",
+        "<b>Caste</b>: a 'closed class' with no mobility; rules on endogamy, food and ritual purity; hereditary services (carpenter, barber, potter). Less rigid in towns.",
+        "<b>Temporary groups</b>: crowd (no leader, no organisation), mob (a crowd with a leader and emotion, often a symbol), herd (crowd that obeys a leader without question, e.g., tourists with a guide).",
+        "<b>Permanent spatial groups</b>: band (few families, e.g., gypsies), village (6,40,867 in 2011; average about 550 people), towns and cities (7,935 in 2011; a city has over 1 lakh people), the state.",
+        "Forms of government: democracy, autocracy, monarchy, socialist, oligarchy (Park's country examples are dated; check current status).",
+        "Capitalist countries: state, insurance, charity and private medicine co-exist and care is bought and sold. Socialist countries: medicine is a free public function – socialized medicine."
+      ],
+      "cards": [
+        {"f": "Crowd vs mob vs herd?", "b": "Crowd: no leader. Mob: leader plus emotion, acts together. Herd: follows the leader's orders without question."},
+        {"f": "Number of villages in India (2011 census)?", "b": "6,40,867; average population about 550."},
+        {"f": "Population threshold for a 'city'?", "b": "More than 100,000."}
+      ],
+      "match": {"q": "Match the group to its feature", "pairs": [["Crowd", "Temporary, no leader"], ["Mob", "Emotional, led by a leader"], ["Herd", "Unquestioning obedience to a guide"], ["Band", "A few families living together"], ["Caste", "Closed class with endogamy"]]},
+      "quiz": [
+        {"q": "A tourist group following its guide's instructions without question is a:", "o": ["Crowd", "Mob", "Herd", "Band"], "a": 2, "why": "A herd is a crowd that follows a leader unquestioningly."}
+      ]
+    },
+    {
+      "h": "The Family",
+      "id": "family",
+      "intro": "A family is a group of blood relatives living together and eating from one kitchen (a household may include non-relatives like servants). It is simultaneously a biological, social, cultural and epidemiological unit – the natural unit for care.",
+      "points": [
+        "Family of origin (born into) vs family of procreation (set up after marriage).",
+        "<b>Family life cycle</b> (six phases): formation → extension → complete extension → contraction → completed contraction → dissolution. The model fits low-mortality settings; 'leaving home' is mainly a Western event.",
+        "Stress rises at transitional crises (first child, loss of spouse) and at critical periods – adolescence, first pregnancy, menopause, retirement.",
+        "India's 60+ population was projected to rise from 8% (2010) to 19% (2050), about 323 million, and to carry nearly 45% of the disease burden by 2030 (per Park 27th ed.).",
+        "<b>Nuclear family</b>: couple + dependent children; closer marital bond but more child-rearing burden. 'New families' = under 10 years' duration.",
+        "<b>Joint family</b>: several married couples, common property and purse, authority with the senior male, family ties above marital ties; gives social security to the old and jobless. <b>Three-generation family</b>: grandparents, parents and children by direct descent, common in the West when housing is short.",
+        "Functions: residence (patrilocal/matrilocal), division of labour, reproduction and child rearing, socialization, economic, social care (status, protection, regulating marriage and sex via incest taboo)."
+      ],
+      "table": {"head": ["Phase", "Starts with", "Ends with"], "rows": [["I Formation", "Marriage", "First child born"], ["II Extension", "First child born", "Last child born"], ["III Complete extension", "Last child born", "First child leaves home"], ["IV Contraction", "First child leaves", "Last child leaves"], ["V Completed contraction", "Last child has left", "First spouse dies"], ["VI Dissolution", "First spouse dies", "Survivor dies"]]},
+      "order": {"q": "Arrange the phases of the family life cycle", "items": ["Formation", "Extension", "Complete extension", "Contraction", "Completed contraction", "Dissolution"]},
+      "cards": [
+        {"f": "Family vs household?", "b": "Family = blood relatives with a common kitchen; a household can include non-relatives such as servants."},
+        {"f": "Patrilocal vs matrilocal residence?", "b": "Patrilocal: wife moves to husband's home. Matrilocal: husband moves to wife's home."},
+        {"f": "Four features of a joint family?", "b": "Several married couples together; common property and purse; authority with the senior male; family bonds override marital bonds."}
+      ],
+      "quiz": [
+        {"q": "The family life-cycle phase that begins with the birth of the last child is:", "o": ["Extension", "Complete extension", "Contraction", "Formation"], "a": 1, "why": "Complete extension runs from the last birth until the first child leaves home."},
+        {"q": "A family of fewer than 10 years' duration consisting of parents and children is called a:", "o": ["Joint family", "New family", "Three-generation family", "Broken family"], "a": 1, "why": "Park uses 'new families' for these, relevant to family planning studies."}
+      ]
+    },
+    {
+      "h": "Family in health and disease",
+      "id": "family-health",
+      "intro": "Whoever practises medicine or public health ends up working with families. The family rears children, shapes personality, nurses the sick, absorbs stress and shares both genes and germs.",
+      "points": [
+        "<b>Child rearing</b>: feeding, hygiene, sleep, discipline patterns pass down generations; Eastern care is more permissive (feeding on demand), Western more rule-bound.",
+        "<b>Socialization</b> and <b>personality formation</b>: the family acts like a 'placenta', filtering outside influences and laying the base of the child's health.",
+        "<b>Care of dependent adults</b>: the sick (the family does more nursing than hospitals), pregnant women, the aged and handicapped.",
+        "<b>Stabilizing adult personality</b>: the family is a 'shock absorber'; stress diseases include peptic ulcer, colitis, hypertension.",
+        "<b>Familial susceptibility</b>: shared genes (haemophilia, colour blindness, diabetes, schizophrenia) and shared environment (TB, scabies, measles, diarrhoea); more malformations in consanguineous marriages.",
+        "<b>Broken family</b>: parents separated or dead; Bowlby described deprivation as a major danger to child development.",
+        "<b>Problem families</b>: far below accepted living standards, unable to meet children's needs; more common in lower classes; a problem of social pathology."
+      ],
+      "cards": [
+        {"f": "Who highlighted maternal/parental deprivation as a pathogenic factor?", "b": "John Bowlby."},
+        {"f": "Florence Nightingale's line quoted at the chapter head is about…", "b": "National health being rooted in people's homes."},
+        {"f": "Problem family – definition?", "b": "A family lagging far behind community living standards, unable to meet its children's physical and emotional needs."}
+      ],
+      "quiz": [
+        {"q": "Which statement about the family's nursing role is correct per Park?", "o": ["Hospitals do most nursing in developed countries", "Families do more nursing than hospitals even in developed countries", "Families nurse only in joint family systems", "Nursing is a state function"], "a": 1, "why": "Studies cited show the family provides more nursing than hospitals."}
+      ]
+    },
+    {
+      "h": "Cultural factors in health and disease",
+      "id": "cultural-factors",
+      "intro": "Every community has beliefs and practices about sickness. Some are useful, some neutral, some harmful; resistance is highest when a programme asks people to change behaviour. Knowing local culture is essential for field work in India.",
+      "points": [
+        "<b>Supernatural causes</b> believed: wrath of gods (chickenpox as 'Chhoti Mata' – cases hidden, drugs refused), breach of taboo (VD), past sins (leprosy, TB), evil eye (children; amulets), spirit intrusion (hysteria, epilepsy).",
+        "<b>Physical causes</b> believed: weather (loo – treated with oil on soles, raw-mango drink), impure water, 'impure blood' (boils, scabies – neem).",
+        "<b>Sanitation</b>: open-field defecation seen as harmless; waste water and refuse left near homes; wells used for bathing and washing animals; drinking 'holy' river water → cholera; step-wells → guinea worm. Rural houses damp, dark, no windows, animals inside.",
+        "<b>Food habits</b>: religious taboos, hot/cold food beliefs, milk adulteration belief, fasting, women eating last.",
+        "<b>MCH customs</b>: good – prolonged breastfeeding, oil bath, massage, sun exposure; bad – food taboos in pregnancy, unsafe dai delivery, branding, opium, purgatives; uncertain – kajal (linked to trachoma).",
+        "<b>Personal hygiene</b>: neem twig toothbrush, oil baths, unsterile barber shaving, hookah sharing (TB), reverse smoking in Andhra Pradesh (oral cancer), purdah (TB, less sunlight), barefoot walking (hookworm), circumcision.",
+        "<b>Sex and marriage</b>: menstrual taboos affect family planning; early, near-universal marriage; Park gives mean marriage age 24 (men) and 21 (women)."
+      ],
+      "match": {"q": "Match the cultural practice to its health effect", "pairs": [["Drinking 'holy' river water", "Cholera and gastroenteritis"], ["Step-wells", "Guinea worm"], ["Walking barefoot", "Hookworm"], ["Reverse smoking (Andhra Pradesh)", "Oral cancer"], ["Kajal on eyelids", "Possible trachoma spread"], ["Purdah", "Higher TB, less sunlight"]]},
+      "cards": [
+        {"f": "Which disease is called 'Chhoti Mata' and why does that matter?", "b": "Chickenpox; seen as divine wrath, so cases are hidden and medicines refused."},
+        {"f": "Three 'good' MCH customs?", "b": "Prolonged breastfeeding, oil bath and massage, exposure to sun."},
+        {"f": "An 'uncertain' custom in MCH?", "b": "Applying kajal to the eyes."}
+      ],
+      "quiz": [
+        {"q": "Guinea worm disease in India was culturally linked to:", "o": ["Hookah smoking", "Step-wells", "Purdah", "Kajal"], "a": 1, "why": "People stepped into step-wells to draw water, releasing larvae."},
+        {"q": "Prolonged breastfeeding is classed by Park as a:", "o": ["Bad custom", "Good custom", "Uncertain custom", "Unimportant custom"], "a": 1, "why": "It is listed among good MCH customs."}
+      ]
+    },
+    {
+      "h": "The Community",
+      "id": "community",
+      "intro": "A community is a web of human relationships in a shared area where people live, cooperate and run common institutions. In India it is structured by caste, income and occupation, and differs sharply between village and city.",
+      "points": [
+        "Features: contiguous area, people living together, cooperation for basic needs, common organisations (markets, schools, hospitals).",
+        "Structure: caste (sub-castes, rules on food, marriage, ritual), income classes (upper, middle, lower), occupation (no satisfactory Indian occupational class system).",
+        "<b>Rural</b>: 690 of every 1,000 Indians live in villages (2011); about 550 people or 100 families per village; agriculture-based, fairly self-sufficient.",
+        "<b>Urban</b>: 7,935 towns and cities (2011); occupational diversity, impersonal social life, melting pot of cultures, source of new ideas.",
+        "<b>Social mobility</b>: India described as a 'closed-class' society (caste fixed); 'open-class' societies allow movement by achievement and are more progressive."
+      ],
+      "cards": [
+        {"f": "Share of India's population living in villages (2011)?", "b": "About 69% (690 per 1,000)."},
+        {"f": "Closed vs open class society?", "b": "Closed: position fixed by birth (caste). Open: people move up or down by achievement or wealth."}
+      ],
+      "quiz": [
+        {"q": "A society where people can climb the social ladder through achievement is called:", "o": ["Closed-class", "Open-class", "Caste society", "Feudal"], "a": 1, "why": "Open-class societies allow mobility based on ability."}
+      ]
+    },
+    {
+      "h": "Social class",
+      "id": "social-class",
+      "intro": "Social class ties together income, education, lifestyle, attitudes and stress, and shapes the resources people have to handle illness. Occupation is the commonest yardstick, but it has limits, so other measures are also used.",
+      "points": [
+        "Occupation determines economic reward, authority, obligations, status and values/lifestyle.",
+        "<b>ISCO-08</b> (International Standard Classification of Occupations 2008, replacing ISCO-88): 4 levels – 10 major groups, 43 sub-major, 130 minor and 436 unit groups, grouped by skill level and specialisation.",
+        "Limits of occupation-based class: each class is a mixed bag of jobs; people change jobs and jobs change rank over time; men and women are hard to classify alike (a 'secretary' can mean very different jobs).",
+        "Other measures: education, income (people under-report), purchasing power, religion (IMR lowest in Christians, higher in Hindus, highest in Muslims per Park), rural vs urban residence.",
+        "Each measure has a snag – choose according to the question being studied."
+      ],
+      "order": {"q": "Arrange the 10 ISCO-08 major groups in their official order (1 to 10)", "items": ["Managers", "Professionals", "Technicians and associate professionals", "Clerical support workers", "Service and sales workers", "Skilled agricultural, forestry and fishery workers", "Craft and related trades workers", "Plant and machine operators and assemblers", "Elementary occupations", "Armed forces occupations"]},
+      "cards": [
+        {"f": "How many unit groups does ISCO-08 have?", "b": "436 (in 130 minor, 43 sub-major and 10 major groups)."},
+        {"f": "Three limitations of occupational class?", "b": "Heterogeneous groups, occupational mobility, difficulty classifying women alongside men."}
+      ],
+      "quiz": [
+        {"q": "ISCO-08 has how many major groups?", "o": ["7", "9", "10", "12"], "a": 2, "why": "Ten major groups, from Managers to Armed forces occupations."}
+      ]
+    },
+    {
+      "h": "Socio-economic status scale",
+      "id": "ses-scales",
+      "intro": "Socio-economic status (SES) is a family's position relative to the community average in cultural and material possessions, income and group participation. Scales combine a few variables into one score – a favourite exam calculation.",
+      "points": [
+        "Hollingshead (USA): education, occupation, residential address.",
+        "<b>Kuppuswamy (urban India)</b>: education + occupation + monthly family income. Maximum score 29. Pareek and Kulshrestha made rural/urban scales.",
+        "Income bands must be updated with the Consumer Price Index for industrial workers; Park shows the 2007 revision (base year 2001), where the top band is Rs 19,575 or more a month. These rupee bands are long out of date – use the latest CPI-updated version (per Park 27th ed.; check current guidelines).",
+        "How to score: add the three scores, then classify – Upper (I) = 26 to 29; Upper middle (II) = 16 to 25; Lower middle (III) = 11 to 15; Upper lower (IV) = 5 to 10; Lower (V) = under 5.",
+        "Worked example: graduate (6) + clerk/shop-owner (5) + income in 2nd band (10) = 21 → Upper middle (II).",
+        "<b>Wealth index</b> (NFHS): household assets and housing features (electricity, toilet, water source, floor, roof, fuel, TV, fridge, vehicle, etc.) weighted by principal components analysis, standardised (mean 0, SD 1), summed, and people divided into five equal <b>quintiles</b>.",
+        "NFHS-5 (2019–21): 45.5% of urban vs 8.1% of rural people are in the highest quintile; Bihar and Jharkhand have the largest shares in the lowest quintile."
+      ],
+      "table": {"head": ["Component", "Category", "Score"], "rows": [["Education", "Profession or honours", "7"], ["Education", "Graduate or postgraduate", "6"], ["Education", "Intermediate / post-high-school diploma", "5"], ["Education", "High school certificate", "4"], ["Education", "Middle school certificate", "3"], ["Education", "Primary school certificate", "2"], ["Education", "Illiterate", "1"], ["Occupation", "Profession", "10"], ["Occupation", "Semi-profession", "6"], ["Occupation", "Clerical, shop-owner, farmer", "5"], ["Occupation", "Skilled worker", "4"], ["Occupation", "Semi-skilled worker", "3"], ["Occupation", "Unskilled worker", "2"], ["Occupation", "Unemployed", "1"], ["Income (7 bands)", "Highest to lowest band", "12, 10, 6, 4, 3, 2, 1"]]},
+      "cards": [
+        {"f": "Three components of the Kuppuswamy scale?", "b": "Education, occupation and monthly family income."},
+        {"f": "Total score 14 on Kuppuswamy – class?", "b": "Lower middle (III) – range 11–15."},
+        {"f": "Maximum Kuppuswamy score?", "b": "29 (7 + 10 + 12)."},
+        {"f": "What statistical method gives the wealth index asset weights?", "b": "Principal components analysis."}
+      ],
+      "quiz": [
+        {"q": "A family scores 7 (education) + 10 (occupation) + 10 (income). Kuppuswamy class?", "o": ["Upper (I)", "Upper middle (II)", "Lower middle (III)", "Upper lower (IV)"], "a": 0, "why": "Total 27 falls in 26–29 = Upper (I)."},
+        {"q": "The NFHS wealth index divides the population into:", "o": ["Tertiles", "Quartiles", "Quintiles", "Deciles"], "a": 2, "why": "Five equal groups – quintiles."}
+      ],
+      "tool": {"href": "ses_calculator.html", "text": "Socio-economic status calculator (Kuppuswamy, BG Prasad, etc.)"}
+    },
+    {
+      "h": "Social class and health",
+      "id": "class-health",
+      "intro": "Income, occupation and education each correlate with health, so social class is a strong predictor of disease and death. Upper classes live longer, but some 'diseases of affluence' show the opposite gradient.",
+      "points": [
+        "Upper classes: longer life, lower mortality, better nutrition.",
+        "CHD, hypertension and diabetes were found highest in social class I, falling down the classes; skin, eye and ear disease and diarrhoea are higher in lower classes (poor environment).",
+        "Lower classes: bigger families, earlier marriage, less use of hospitals and preventive care (antenatal care, immunization).",
+        "Reasons for differences: physical environment, unequal services (undoctored areas), material resources, genetic endowment (marriage within class), education, attitudes to illness.",
+        "Preventive medicine should aim to narrow class differences in health."
+      ],
+      "table": {"head": ["Wealth quintile", "NMR", "IMR", "U5MR"], "rows": [["Lowest", "33.8", "48.0", "59.0"], ["Second", "29.8", "40.9", "48.0"], ["Middle", "23.2", "33.7", "39.1"], ["Fourth", "19.9", "28.5", "32.7"], ["Highest", "12.2", "17.0", "20.1"]]},
+      "cards": [
+        {"f": "IMR in the lowest vs highest wealth quintile, NFHS-5?", "b": "48.0 vs 17.0 per 1,000 live births – almost three times higher among the poorest."},
+        {"f": "Six factors behind class differences in health?", "b": "Physical environment, services available, material resources, genetic endowment, education, attitude to disease."}
+      ],
+      "quiz": [
+        {"q": "According to Park, which condition showed highest incidence in social class I?", "o": ["Diarrhoea", "Scabies", "Coronary heart disease", "Trachoma"], "a": 2, "why": "CHD, hypertension and diabetes were highest in upper classes in the studies cited."}
+      ]
+    },
+    {
+      "h": "Hospital sociology",
+      "id": "hospital-sociology",
+      "intro": "The modern hospital is a complex social system with many goals and workers and a fine division of labour, all centred on the patient. Sociologists also study the medical profession, medicine as an industry and the effects of specialisation.",
+      "points": [
+        "Historically a refuge where the poor went to die; today a place of active cure for all classes – plus teaching and research. Teaching should come before research in teaching hospitals.",
+        "The hospital combines hotel, school, laboratory and treatment theatre; departments are semi-autonomous, so coordination is the big challenge. Each hospital has its own 'personality' and atmosphere.",
+        "Medical profession: licensing by law; the Indian Medical Council Act 1933, revised 1956 (All India Medical Register); State Medical Councils control practice and discipline (per Park 27th ed.; the National Medical Commission Act 2019 has replaced the MCI – check current guidelines).",
+        "Medical care now resembles a big industry: capital-intensive equipment, team work, insurance and prepayment replace solo fee-for-service practice.",
+        "Specialisation (20+ specialities): a specialist 'knows more and more about less and less', has weaker continuing ties with patients, fuels turf disputes and depersonalisation, and can unbalance health services."
+      ],
+      "cards": [
+        {"f": "Indian Medical Council Act – year and revision?", "b": "1933, revised 1956 (now replaced by the NMC Act 2019)."},
+        {"f": "Two harms of over-specialisation for the doctor–patient relationship?", "b": "Loss of continuing personal relationship and emotional support; depersonalised care."}
+      ],
+      "quiz": [
+        {"q": "In a teaching hospital, Park says priority should be:", "o": ["Research over teaching", "Teaching over research", "Only patient care", "Only research"], "a": 1, "why": "Park ranks teaching ahead of research in such hospitals."}
+      ]
+    },
+    {
+      "h": "Doctor-patient relationship",
+      "id": "doctor-patient",
+      "intro": "The patient comes voluntarily and agrees to follow advice, giving the doctor authority – but success depends on communication. Park describes three planes of communication, the doctor–nurse relationship and the sick role.",
+      "points": [
+        "<b>Emotional plane</b>: listen sympathetically to patient and relatives to build quick rapport (why folk healers are popular).",
+        "<b>Cultural plane</b>: understand local beliefs; frame advice within them (e.g., calling a drug 'hot' for a 'cold' illness) instead of attacking them.",
+        "<b>Intellectual plane</b>: reduce the 'social distance' between an educated doctor and illiterate patients. Humour is the best icebreaker.",
+        "Reputation is damaged by greed, rich–poor discrimination and an unfriendly manner.",
+        "Doctor = 'cure' (diagnosis, treatment); nurse = 'care' (helping, comforting, guiding); an autocratic doctor leaves patients' psychosocial needs unmet.",
+        "<b>Sick role</b> (four aspects): exempt from normal duties (by severity); needs care; illness seen as a misfortune; obliged to seek competent care and cooperate. Usually temporary; some prolong it to avoid responsibilities."
+      ],
+      "cards": [
+        {"f": "Three planes of doctor–patient communication?", "b": "Emotional, cultural and intellectual."},
+        {"f": "Four aspects of the sick role?", "b": "Exemption from normal responsibilities; need to be cared for; regarded as misfortune; duty to seek and cooperate with competent care."},
+        {"f": "Cure vs care?", "b": "Cure – medicine's role (diagnosis and treatment). Care – nursing's role (caring, helping, comforting, guiding)."}
+      ],
+      "quiz": [
+        {"q": "Telling a patient who believes in hot/cold illness that the medicine is 'hot' works on which plane?", "o": ["Emotional", "Cultural", "Intellectual", "Legal"], "a": 1, "why": "Fitting advice into existing cultural patterns is the cultural plane."},
+        {"q": "Which is an obligation (not a right) of the sick role?", "o": ["Exemption from work", "Being cared for", "Seeking competent help and cooperating", "Being seen as a victim of misfortune"], "a": 2, "why": "The sick person must seek proper care and cooperate in getting well."}
+      ]
+    },
+    {
+      "h": "Medical social work",
+      "id": "medical-social-work",
+      "intro": "Medical social work uncovers the social background of illness so the doctor can make a social diagnosis and plan rehabilitation. It began with the hospital 'Almoner' in London.",
+      "points": [
+        "Started in <b>1895</b> with an Almoner at the Royal Free Hospital, London; expanded as medical social work in the USA.",
+        "Main technique: <b>case work</b> – helping the sick individual by individual using their own capacities and community resources.",
+        "The medical social worker is trained in case work and interviewing; works in hospitals, TB, family planning, cancer, mental health, MCH and school health services.",
+        "Visits families, collects social history, links the institution with the community, mobilises help, and rehabilitates in chronic disabling disease (TB, leprosy, polio).",
+        "The social worker is to social medicine what the nurse is to clinical medicine."
+      ],
+      "cards": [
+        {"f": "Where and when did medical social work begin?", "b": "Royal Free Hospital, London, 1895 (the Almoner)."},
+        {"f": "Main technique of medical social work?", "b": "Social case work."}
+      ],
+      "quiz": [
+        {"q": "The first medical social worker was known as the:", "o": ["Health visitor", "Almoner", "Sanitary inspector", "Dai"], "a": 1, "why": "The Almoner began work at London's Royal Free Hospital in 1895."}
+      ]
+    },
+    {
+      "h": "From medical ethics to social ethics",
+      "id": "ethics-consumer",
+      "intro": "Classical codes (Hippocratic, Indian, Chinese) put the patient's good first, decided by the doctor. Modern ethics adds justice, social good, patient autonomy and consumer rights, enforced in India through the Consumer Protection Act.",
+      "points": [
+        "'Health for All' expresses social justice and fair sharing of resources – an ethical as well as social goal.",
+        "Drivers of change: biotechnology (transplants, assisted reproduction, life support, genetics) and the rise of human rights and autonomy.",
+        "Policy-makers ration limited resources, so individual and social good can clash. Patients exercise informed consent over treatment, research, data use, truth-telling, organ donation and life support.",
+        "Research ethics: beneficence, avoiding harm, justice – protect deprived groups from exploitation.",
+        "<b>Consumer Protection Act 1986</b> brought medical services under consumer courts: no court fee, self-representation, decision expected in 3–6 months; six consumer rights – safety, information, choice, being heard, redressal, consumer education. ESI hospitals were later included.",
+        "The Medical Council has only ethical jurisdiction (can suspend/cancel registration); consumer courts award compensation only.",
+        "Park's pecuniary limits: District up to Rs 20 lakh, State Rs 20 lakh–1 crore, National above 1 crore (per Park 27th ed.; the Act was replaced by the Consumer Protection Act 2019 with revised limits – check current guidelines).",
+        "Patient rights listed: information, knowing who treats you, safety, confidentiality, emergency care, copies of records, informed consent, refusing research, knowing hospital rules, second opinion, complaint and compensation."
+      ],
+      "table": {"head": ["Forum (per Park)", "Compensation claimed"], "rows": [["District Consumer Court", "Up to Rs 20 lakh"], ["State Commission", "Rs 20 lakh to Rs 1 crore"], ["National Commission", "Above Rs 1 crore"]]},
+      "cards": [
+        {"f": "Six consumer rights under COPRA?", "b": "Safety, to be informed, to choose, to be heard, to seek redressal, consumer education."},
+        {"f": "Can the Medical Council award compensation?", "b": "No – it only has ethical jurisdiction (suspend or cancel registration). Consumer courts award compensation."},
+        {"f": "What must a consumer complaint against a doctor include?", "b": "Full case details, an expert opinion from the same speciality that the complaint is prima facie valid, and the compensation sought."}
+      ],
+      "quiz": [
+        {"q": "Under the 1986 Act as given in Park, a claim of Rs 50 lakh goes to the:", "o": ["District forum", "State commission", "National commission", "Medical Council"], "a": 1, "why": "Rs 20 lakh–1 crore lay with the State Commission (limits have since changed)."},
+        {"q": "Which is NOT one of the six consumer rights in COPRA?", "o": ["Right to safety", "Right to choose", "Right to free treatment", "Right to be heard"], "a": 2, "why": "Free treatment is not among the six rights."}
+      ]
+    },
+    {
+      "h": "The art of interviewing",
+      "id": "interviewing",
+      "intro": "The interview is the social scientist's test tube – a research instrument for uncovering the social and psychological side of disease. It is both an art and a science with a definite sequence.",
+      "points": [
+        "Aims: get a face-to-face portrait of the whole personality, form a hypothesis, collect personal data for counting, and gather data from secondary informants.",
+        "<b>Structured (direct)</b>: fixed schedule of questions, wording unchanged. <b>Unstructured (non-directive)</b>: free narration, no preset questions.",
+        "<b>Focussed</b>: reactions to a specific experience, e.g., a film or radio programme. <b>Repetitive</b>: repeated to track gradual change over time.",
+        "Keep note-taking minimal so conversation flows; praise must sound genuine, not flattering; never end abruptly; write the report immediately."
+      ],
+      "order": {"q": "Put the steps of conducting an interview in order", "items": ["Establishing contact", "Starting the interview", "Securing rapport", "Recall", "Probe questions", "Encouragement", "Guiding the interview", "Recording", "Closing the interview", "Report"]},
+      "match": {"q": "Match the interview type", "pairs": [["Structured", "Fixed schedule of questions"], ["Non-directive", "Free narration in own words"], ["Focussed", "Reaction to a film or broadcast"], ["Repetitive", "Tracks change over time"]]},
+      "cards": [
+        {"f": "Four kinds of interview?", "b": "Structured (direct), unstructured (non-directive), focussed, repetitive."},
+        {"f": "When should the interview report be written?", "b": "Immediately after, while memory is fresh."}
+      ],
+      "quiz": [
+        {"q": "Studying audience reaction to a health film is best done with a:", "o": ["Structured interview", "Focussed interview", "Repetitive interview", "Census"], "a": 1, "why": "Focussed interviews explore responses to a specific concrete experience."}
+      ]
+    },
+    {
+      "h": "Operational research",
+      "id": "operational-research",
+      "intro": "Operational research applies scientific methods to complex human organisations and services to get the best use of men, money and material. The term began in World War II with radar.",
+      "points": [
+        "Unlike pure or applied research, it deals with groups of people and aims to induce beneficial change – a sociological science.",
+        "Minimum team in social medicine: public health administrator, epidemiologist, statistician, social scientist (plus support staff), led by a director.",
+        "Health examples: population a midwife or health unit should cover, best vehicle for field staff, hospital design, OPD queues and waiting lists, bed occupancy, length of stay, programme effectiveness (malaria, family planning), quality of care, outbreak investigation.",
+        "Whenever social medicine moves from observing to recommending action, it is doing operational research."
+      ],
+      "order": {"q": "Order the phases of operational research", "items": ["Formulate the problem", "Collect relevant data (sample if needed)", "Analyse data and form a hypothesis", "Derive solutions from the model", "Choose the optimal solution and forecast results", "Test the solution (pilot project)", "Implement in the whole system"]},
+      "cards": [
+        {"f": "Origin of the term 'operational research'?", "b": "World War II – best use of the newly invented radar."},
+        {"f": "Minimum OR team in social medicine?", "b": "Public health administrator, epidemiologist, statistician and social scientist."}
+      ],
+      "quiz": [
+        {"q": "Reducing patient waiting time in an OPD is a classic problem for:", "o": ["Pure research", "Operational research", "Basic science research", "Clinical trial"], "a": 1, "why": "Queuing problems in health services are a standard OR topic."}
+      ]
+    },
+    {
+      "h": "Social problems",
+      "id": "social-problems",
+      "intro": "Alcoholism, drug dependence, STDs, vagrancy, delinquency, prostitution and dowry are social problems with medical dimensions. They need social legislation and welfare, not just treatment.",
+      "points": [
+        "<b>Prostitution</b>: causes include family breakdown, lack of affection, easy money, poverty, low IQ. Suppression of Immoral Traffic Act 1956, amended as the Immoral Traffic (Prevention) Act 1986 (covers both sexes).",
+        "<b>Delinquency</b>: offending behaviour from maladjustment, poverty, broken homes, addiction; Children Act 1960 with juvenile courts, remand homes, certified schools (per Park 27th ed.; now Juvenile Justice Act 2015 – check current law).",
+        "<b>Dowry</b>: Dowry Prohibition (Amendment) Act 1986 – minimum 5 years' imprisonment and Rs 15,000 fine.",
+        "<b>Drug addiction</b> criteria: psychological dependence, physical dependence (withdrawal), tolerance. Management: identify and motivate → detoxify (hospital) → counselling and follow-up → rehabilitation, with change of environment and psychotherapy. NDPS Act 1985.",
+        "<b>Alcohol</b>: earlier and heavier drinking; consequences span crime, family neglect, malnutrition, cirrhosis, accidents, debt; prevention needs public education plus welfare services.",
+        "<b>Handicapped</b> (2011): orthopaedic 5.43 million, hearing 5.07 million, blind 5.03 million, multiple 2.11 million, speech 1.99 million, mentally retarded 1.50 million, mental illness 0.72 million. Services: medical care, special education, vocational training, sheltered workshops, pensions and scholarships."
+      ],
+      "order": {"q": "Order the steps in managing drug addiction", "items": ["Identify addicts and motivate them", "Detoxification in hospital", "Counselling and follow-up", "Rehabilitation"]},
+      "cards": [
+        {"f": "Three criteria to label a drug addict?", "b": "Psychological dependence, physical dependence (withdrawal symptoms), tolerance."},
+        {"f": "Year of the NDPS Act?", "b": "1985."},
+        {"f": "Minimum penalty under the Dowry Prohibition (Amendment) Act 1986?", "b": "5 years' imprisonment and Rs 15,000 fine."}
+      ],
+      "quiz": [
+        {"q": "Needing ever larger doses for the same effect is:", "o": ["Psychological dependence", "Tolerance", "Withdrawal", "Relapse"], "a": 1, "why": "Tolerance means the dose has to rise."},
+        {"q": "The Immoral Traffic (Prevention) Act got that title in:", "o": ["1956", "1971", "1986", "2006"], "a": 2, "why": "The 1956 Act was amended and renamed in 1986."}
+      ]
+    },
+    {
+      "h": "Social agencies",
+      "id": "social-agencies",
+      "intro": "Voluntary social welfare is part of India's tradition; thousands of voluntary organisations work alongside government. The Central Social Welfare Board channels government support to them, especially for women.",
+      "points": [
+        "Planning Commission estimated about 10,000 voluntary welfare organisations soon after Independence; many more now.",
+        "Coordinated by the Ministry of Social Welfare (per Park; ministry names have changed – check current structure).",
+        "The autonomous <b>Central Social Welfare Board</b> runs programmes for women via voluntary bodies: welfare, training, health care, working women's hostels, legal aid.",
+        "Examples: All India Women's Conference, National Council of Women, Centre of Science for Villages (Wardha)."
+      ],
+      "cards": [
+        {"f": "Main agency that funds voluntary women's programmes?", "b": "Central Social Welfare Board (autonomous)."},
+        {"f": "One national women's voluntary organisation named by Park?", "b": "All India Women's Conference."}
+      ],
+      "quiz": [
+        {"q": "The Central Social Welfare Board mainly supports programmes for:", "o": ["Industrial workers", "Women, through voluntary agencies", "Armed forces", "Tribal land rights"], "a": 1, "why": "It implements women's programmes through the voluntary sector."}
+      ]
+    },
+    {
+      "h": "Community services",
+      "id": "community-services",
+      "intro": "To organise health care you must know how the country is governed – Centre, State and local bodies – and which laws, cooperatives, schools and cultural services exist.",
+      "points": [
+        "Park: the Union has 29 States and 7 Union Territories, Telangana formed 2 June 2014 (per Park 27th ed.; since 2019–20 it is 28 States and 8 UTs – check current figures). Constitution in force 26 January 1950.",
+        "Parliament = President + Rajya Sabha + Lok Sabha; Lok Sabha term 5 years. State: Governor (appointed by President, 5 years), Chief Minister and council, Vidhan Sabha, and in some States a Vidhan Parishad.",
+        "Urban local bodies: Corporations (elected Mayor; executive power with Commissioner) and Municipal Councils.",
+        "<b>Panchayati Raj</b> – democratic decentralisation, 3 tiers: Gram Panchayat (village), Panchayat Samiti (block), Zilla Parishad (district). Gram Panchayat (9–15 members) is elected by the Gram Sabha (all adults). Nyaya Panchayats give speedy justice.",
+        "Key health laws listed: Prevention of Food Adulteration Act 1954 (now replaced by the Food Safety and Standards Act 2006 – check current), MTP Act 1971, ESI Act 1948, Factories Act 1948, Maternity Benefit Act 1961, Children Act 1960, Registration of Births and Deaths Act 1969, Epidemic Diseases Act 1897, Juvenile Justice Act 1986.",
+        "Education: free and compulsory to 14 years; target 6% of national income. Literacy 2011: 74.04% (men 82.14%, women 65.46%).",
+        "Cooperatives give farmers credit; three National Academies promote art, music and dance."
+      ],
+      "match": {"q": "Match the Panchayati Raj tier to its level", "pairs": [["Gram Panchayat", "Village"], ["Panchayat Samiti", "Block"], ["Zilla Parishad", "District"], ["Gram Sabha", "All adults of the village"]]},
+      "cards": [
+        {"f": "Three tiers of Panchayati Raj?", "b": "Gram Panchayat (village), Panchayat Samiti (block), Zilla Parishad (district)."},
+        {"f": "India's literacy rate, 2011 census?", "b": "74.04% – males 82.14%, females 65.46%."},
+        {"f": "Year of the Epidemic Diseases Act?", "b": "1897."}
+      ],
+      "quiz": [
+        {"q": "Who elects the Gram Panchayat?", "o": ["Zilla Parishad", "Gram Sabha", "Block Development Officer", "State Legislature"], "a": 1, "why": "The Gram Sabha, made up of all adult villagers, elects the panchayat."}
+      ]
+    },
+    {
+      "h": "Economics",
+      "id": "economics",
+      "intro": "Economics ('house-keeping') deals with producing, distributing and consuming resources. A country's resources, occupations and industrial growth shape its health problems.",
+      "points": [
+        "Resources (per Park): agriculture – about 44% of national income and 70% of jobs (this share is long outdated; agriculture now contributes under a fifth of GDP – check current data); forests 19.4% of land; fisheries; minerals; manpower.",
+        "Population 1,210.1 million (2011): about 16% of the world's people on 2.4% of its land.",
+        "Occupation is a basis of social differentiation and reflects income and living standard.",
+        "Industrialization brings rural–urban shift, slums, pollution, accidents, TB, STDs, delinquency, neurosis, alcoholism, drugs, crime.",
+        "Three stages of health problems in industrialised countries: (1) infections, malnutrition, bad housing; (2) chronic disease (CVD, cancer) with costly hospital care; (3) social and environmental pathology (toxins, violence, drugs). Developing countries face all three at once."
+      ],
+      "order": {"q": "Order the evolutionary stages of health problems in industrialised countries", "items": ["Infections, malnutrition and poor housing", "Chronic diseases and costly specialised care", "Social and environmental pathology"]},
+      "cards": [
+        {"f": "India's share of world population vs land (2011)?", "b": "About 16% of population on 2.4% of land area."},
+        {"f": "Why do developing countries face a harder task than industrialised ones did?", "b": "They must tackle all three stages of health problems at once with far fewer resources."}
+      ],
+      "quiz": [
+        {"q": "The 'third stage' of health problems in industrialised countries is dominated by:", "o": ["Infectious disease", "Chronic disease", "Social and environmental pathology", "Famine"], "a": 2, "why": "Environmental toxins, violence, alcohol and drugs define the third stage."}
+      ]
+    },
+    {
+      "h": "Economic levels",
+      "id": "economic-levels",
+      "intro": "A nation's economic strength is summarised by aggregates like GNP/GNI and GDP; divided by population they give per capita figures that correlate with many health indicators. Know the definitions – they are short-answer favourites.",
+      "points": [
+        "<b>GNI</b> (formerly GNP): income generated within the country plus net income from abroad. At <b>constant prices</b> removes inflation (real change); at <b>current prices</b> is better for comparing countries in the same year.",
+        "GNI per capita in US$ uses the World Bank Atlas method (3-year average exchange rate).",
+        "<b>GDP</b>: income generated within the country only (excludes net income from abroad).",
+        "<b>NNP</b> = GNP − depreciation (capital consumed). <b>NDP</b> = GDP − depreciation.",
+        "Market price = factor cost + indirect taxes − subsidies.",
+        "<b>PPP</b>: units of local currency needed to buy what 1 US dollar buys in the USA. India's per capita GNI (PPP) in 2019 was about US$ 6,920 (per Park).",
+        "Per capita income (2012–13) Rs 68,748 at current prices (per Park 27th ed.; check current figures). <b>Gross domestic savings</b> = current income minus current expenditure."
+      ],
+      "match": {"q": "Match the economic term", "pairs": [["GNI", "Domestic income plus net income from abroad"], ["GDP", "Income generated within borders only"], ["NNP", "GNP minus depreciation"], ["Market price", "Factor cost + indirect taxes − subsidies"], ["PPP", "Local currency needed to buy one US dollar's worth in the USA"]]},
+      "cards": [
+        {"f": "GNP vs GDP?", "b": "GNP/GNI adds net factor income from abroad; GDP counts only what is produced inside the country."},
+        {"f": "Why use constant prices?", "b": "They strip out inflation after the base year, showing real change."}
+      ],
+      "quiz": [
+        {"q": "NNP is obtained from GNP by subtracting:", "o": ["Indirect taxes", "Subsidies", "Depreciation", "Net income from abroad"], "a": 2, "why": "NNP = GNP minus capital consumed (depreciation)."},
+        {"q": "GDP at market price equals GDP at factor cost:", "o": ["+ subsidies − indirect taxes", "+ indirect taxes − subsidies", "− depreciation", "+ net income from abroad"], "a": 1, "why": "Market price adds indirect taxes and removes subsidies."}
+      ]
+    },
+    {
+      "h": "Poverty and Global Hunger Index",
+      "id": "poverty-ghi",
+      "intro": "Poverty harms health from conception to death: unvaccinated children, unsafe water, low birth weight, maternal deaths, disability, mental illness. The Global Hunger Index tracks hunger, and hidden hunger reminds us that undernutrition is not only about calories.",
+      "points": [
+        "About 19% of the world lived on under US$1 a day in 2005 (per Park). When a breadwinner falls ill, the family works harder and eats less, harming everyone's health.",
+        "SEAR 2019 (Park's Table 6): India per capita GNI (PPP) $6,920, life expectancy 70.8, IMR 28; Sri Lanka IMR 6; Maldives 7; Thailand 8.",
+        "<b>GHI</b> (IFPRI, yearly) in Park: three equal indicators – undernourishment, child underweight, under-5 mortality (%). GHI = (PUN + CUW + CM) ÷ 3, on a 0 (best) to 100 (worst) scale.",
+        "Worked example (India 2014): (17.0 + 30.7 + 5.6) ÷ 3 = 53.3 ÷ 3 = <b>17.8</b>. (The GHI formula has since changed to use stunting and wasting with different weights – per Park 27th ed.; check current GHI methods.)",
+        "Definitions: undernourishment = chronic intake below 1,800 kcal/day; micronutrient deficiency = <b>hidden hunger</b> (iron, iodine, zinc, vitamin A), affecting over 2 billion people (FAO 2013), critical in the first 1,000 days.",
+        "<b>Triple burden</b> of malnutrition: undernourishment, micronutrient deficiency and obesity; an obese child can still have hidden hunger.",
+        "Reproductive health reduces poverty by meeting family planning needs, serving adolescents and empowering women.",
+        "India's poverty line: expenditure for 2,400 kcal/day (rural) and 2,100 (urban); about 22% (270 million) poor in 2011–12 (per Park 27th ed.; check current estimates)."
+      ],
+      "cards": [
+        {"f": "Three components of the GHI in Park?", "b": "Proportion undernourished, proportion of under-5 children underweight, under-5 mortality rate."},
+        {"f": "Calculate GHI if undernourished 15%, underweight 30%, U5 mortality 6%.", "b": "(15 + 30 + 6) ÷ 3 = 17.0."},
+        {"f": "Calorie basis of India's poverty line?", "b": "2,400 kcal/person/day rural; 2,100 urban."},
+        {"f": "What is the 'triple burden' of malnutrition?", "b": "Undernourishment, micronutrient deficiency and obesity existing together."}
+      ],
+      "quiz": [
+        {"q": "Using Park's formula, a country with 20% undernourished, 24% underweight children and 4% under-5 mortality has a GHI of:", "o": ["12", "16", "24", "48"], "a": 1, "why": "(20 + 24 + 4) ÷ 3 = 48 ÷ 3 = 16."},
+        {"q": "Undernourishment in GHI terms means chronic intake below:", "o": ["1,200 kcal", "1,800 kcal", "2,100 kcal", "2,400 kcal"], "a": 1, "why": "Park defines it as under 1,800 kcal per day."}
+      ]
+    },
+    {
+      "h": "Social security",
+      "id": "social-security",
+      "intro": "Social security is protection that society organises against risks its members face – sickness, invalidity, maternity, old age and death. It includes social insurance and social assistance.",
+      "points": [
+        "Industrial workers: Workmen's Compensation Act 1923, Maternity Benefit Act 1961, ESI Act 1948, Family Pension Scheme 1971 (per Park; many of these are now merged into the Code on Social Security 2020 – check current law).",
+        "Civil servants: pension, gratuity, provident fund, family pension; Central Government Health Scheme (started in Delhi, extended to other cities).",
+        "General public: LIC insurance schemes, public provident fund, ESI."
+      ],
+      "cards": [
+        {"f": "Five risks covered by social security?", "b": "Sickness, invalidity, maternity, old age and death."},
+        {"f": "Health scheme for central government employees?", "b": "Central Government Health Scheme (CGHS)."}
+      ],
+      "quiz": [
+        {"q": "Which is the oldest social security law for industrial workers listed by Park?", "o": ["ESI Act", "Maternity Benefit Act", "Workmen's Compensation Act", "Family Pension Scheme"], "a": 2, "why": "The Workmen's Compensation Act dates from 1923."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "id": "spm-06",
+  "book": "park",
+  "n": 6,
+  "title": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+  "summary": "How heart disease, high blood pressure, stroke, rheumatic heart disease, cancer, diabetes, obesity, blindness, oral disease and injuries arise, how big the problem is in India, and how each can be prevented at population and individual level.",
+  "news": ["non-communicable diseases", "heart disease", "hypertension", "stroke", "rheumatic heart disease", "cancer", "cervical cancer", "breast cancer", "oral cancer", "diabetes", "obesity", "blindness", "cataract", "oral health", "road traffic accidents", "drowning", "burns", "snake bite", "tobacco", "salt reduction", "trans fat", "hpv vaccine"],
+  "pages": "PDF pages 418–476",
+  "sections": [
+    {
+      "h": "Chronic Non-communicable Diseases: Introduction",
+      "id": "ncd-introduction",
+      "intro": "Chronic diseases last a long time, often leave lasting damage and need long follow-up. There is no single agreed time cut-off, but many experts call a condition chronic once it has lasted about 3 months. NCDs now cause most deaths in India and the world, and they share a small set of risk factors that can be changed.",
+      "points": [
+        "Globally NCDs caused about 41 million of 55.4 million deaths in 2019; roughly three quarters of these happened in low- and middle-income countries.",
+        "The big four killers are cardiovascular disease (largest share), cancers, chronic respiratory disease and diabetes.",
+        "Four behaviours drive most NCDs: <b>tobacco</b>, <b>unhealthy diet</b>, <b>physical inactivity</b> and <b>harmful alcohol use</b>. The metabolic risk factors are obesity, raised BP, raised blood glucose and raised cholesterol.",
+        "In India NCDs account for roughly 63% of deaths; a 30-year-old has about a 23% chance of dying of one of the big four before 70 (per Park 27th ed.; check current figures).",
+        "<b>Epidemiological transition ratio</b> = DALYs from communicable, maternal, neonatal and nutritional diseases ÷ DALYs from NCDs and injuries. Below 1 means NCDs and injuries dominate (Kerala 0.16, Bihar 0.74 in 2016).",
+        "Gaps in natural history make NCDs hard to study: no single known agent, many causes acting together, a long latent period and an onset that is hard to date.",
+        "WHO <b>STEPS</b> survey collects risk-factor data in three steps: questionnaire, physical measurements, then blood tests.",
+        "WHO Global Action Plan 2013–2020 set 9 targets, headed by a 25% relative fall in premature deaths from the big four by 2025; SDG target 3.4 asks for a one-third fall in premature NCD deaths by 2030."
+      ],
+      "cards": [
+        {"f": "Four shared behavioural risk factors of NCDs?", "b": "Tobacco use, unhealthy diet, physical inactivity, harmful use of alcohol."},
+        {"f": "What does an epidemiological transition ratio below 1 mean?", "b": "The state loses more DALYs to NCDs and injuries than to communicable, maternal, neonatal and nutritional conditions."},
+        {"f": "Three steps of WHO STEPS?", "b": "Step 1 questionnaire, Step 2 physical measurements (BP, weight, waist), Step 3 biochemical tests (glucose, lipids)."},
+        {"f": "SDG target 3.4?", "b": "Cut premature NCD deaths by one third by 2030 (and promote mental health)."},
+        {"f": "Recommended activity for adults?", "b": "150–300 min of moderate or 75–150 min of vigorous aerobic activity a week, plus muscle strengthening."}
+      ],
+      "order": {"q": "Put the WHO STEPS survey stages in order", "items": ["Questionnaire on behaviour and background", "Physical measurements such as BP, height, weight, waist", "Biochemical measurements such as blood glucose and cholesterol"]},
+      "match": {"q": "Match the Global Action Plan target to its size", "pairs": [["Premature mortality from the big four NCDs", "25% relative reduction"], ["Current tobacco use (15+ years)", "30% relative reduction"], ["Mean salt/sodium intake", "10% relative reduction"], ["Raised blood pressure", "25% relative reduction"], ["Diabetes and obesity", "Halt the rise"]]},
+      "quiz": [
+        {"q": "Which of these is a metabolic, not behavioural, NCD risk factor?", "o": ["Tobacco use", "Raised blood glucose", "Physical inactivity", "Harmful alcohol use"], "a": 1, "why": "Raised glucose, BP, cholesterol and obesity are the metabolic risk factors; the other three are behaviours."},
+        {"q": "The WHO free-sugar advice for adults and children is below what share of energy intake?", "o": ["25%", "20%", "10%", "2%"], "a": 2, "why": "Free sugars should be under 10% of energy, with extra benefit below 5%."}
+      ]
+    },
+    {
+      "h": "Cardiovascular Diseases",
+      "id": "cardiovascular-diseases",
+      "intro": "CVD covers diseases of the heart and blood vessels: ischaemic heart disease, hypertension, stroke, congenital heart disease and, in poorer countries, rheumatic heart disease. It is the leading cause of death worldwide. Rich countries are past their peak thanks mainly to primary prevention, while India is in the rising phase.",
+      "points": [
+        "About 17.9 million CVD deaths in 2019, about 32% of all deaths; over 80% occur in low- and middle-income countries.",
+        "India: about 2.59 million CVD deaths in 2016, and the largest loss of productive life years (ages 35–64) from CVD of any country.",
+        "Urban prevalence in India is 2–3 times the rural rate, reflecting more tobacco, fast food, inactivity and obesity in towns.",
+        "<b>Lag-time effect</b>: today's deaths reflect risk exposures from years earlier. Underlying drivers ('causes of the causes') are globalisation, urbanisation and ageing, plus poverty and stress.",
+        "Heart attack warning: central chest pain spreading to arm, shoulder, jaw or back, with breathlessness, sweating and nausea. Stroke warning: sudden one-sided weakness or numbness, speech or vision trouble.",
+        "Primary prevention combines population measures (tobacco control, taxing foods high in fat, sugar and salt, cycle paths, school meals) with targeting people at high <i>total</i> CV risk.",
+        "Secondary prevention in established disease: aspirin, beta-blockers, ACE inhibitors and statins; together with stopping smoking these can prevent about three quarters of repeat events."
+      ],
+      "cards": [
+        {"f": "Four drugs for secondary prevention of CVD?", "b": "Aspirin, beta-blocker, ACE inhibitor, statin."},
+        {"f": "What is the 'lag-time' effect?", "b": "Current CVD death rates are the result of risk-factor exposure that occurred years earlier."},
+        {"f": "Why target total CV risk rather than single risk factors?", "b": "It is more cost-effective and can be delivered in primary care, even by non-physician workers."},
+        {"f": "Share of global deaths due to CVD (2019)?", "b": "About 32% (17.9 million)."}
+      ],
+      "quiz": [
+        {"q": "Which is a population-wide (not individual) CVD intervention?", "o": ["Statin for a high-risk patient", "Taxing foods high in salt, sugar and fat", "Beta-blocker after infarction", "Coronary bypass"], "a": 1, "why": "Taxes and policies act on the whole population; the others target individual patients."},
+        {"q": "Compared with rural India, CVD prevalence in urban India is about:", "o": ["Half", "The same", "2–3 times higher", "10 times higher"], "a": 2, "why": "Urban prevalence is reported 2–3 times higher, in line with lifestyle risk factors."}
+      ]
+    },
+    {
+      "h": "Coronary Heart Disease",
+      "id": "coronary-heart-disease",
+      "intro": "CHD (ischaemic heart disease) is heart damage from too little blood flow through narrowed coronary arteries. WHO calls it a modern epidemic: a disease of populations, not an unavoidable part of ageing. It shows up as angina, infarction, arrhythmia, heart failure or sudden death.",
+      "points": [
+        "Ways to measure burden: proportional mortality, loss of life expectancy, incidence (fatal + non-fatal attacks), age-specific death rates and prevalence from ECG surveys.",
+        "India: pooled prevalence about 6.4% urban vs 2.5% rural; about 16 lakh CHD deaths in 2016 (crude rate 121.5 per lakh).",
+        "Non-modifiable risks: age, male sex, family history, genes, personality. Modifiable: smoking, high BP, high cholesterol, diabetes, obesity, inactivity, stress.",
+        "Smoking acts with BP and cholesterol <b>synergistically</b> (more than additive). Filter cigarettes do not protect.",
+        "Cholesterol: populations with common CHD have mean levels above 200 mg/dl. LDL is most closely linked to CHD; HDL protects (keep above 40 mg/dl); total cholesterol/HDL ratio goal below 3.5.",
+        "Other factors: Type A personality, alcohol 75 g/day or more, oral contraceptives (worse with smoking), diabetes.",
+        "WHO strategies: <b>population strategy</b> (shift the whole risk distribution; includes primordial prevention), <b>high-risk strategy</b>, and <b>secondary prevention</b>. The population strategy has the greatest potential.",
+        "Diet advice for high-risk populations: fat 20–30% of energy, saturated fat under 10%, cholesterol under 100 mg per 1000 kcal, more complex carbohydrate, salt 5 g/day or less."
+      ],
+      "cards": [
+        {"f": "Which CHD manifestation is specific to CHD?", "b": "Myocardial infarction (angina and sudden death are not specific)."},
+        {"f": "Recommended total cholesterol/HDL ratio?", "b": "Below 3.5."},
+        {"f": "What is primordial prevention in CHD?", "b": "Stopping risk factors such as unhealthy diet and smoking from appearing in a population at all."},
+        {"f": "North Karelia Project?", "b": "Community-wide risk-factor programme in Finland from 1972; CHD deaths fell about twice as fast as in the rest of Finland, taking about 10 years to show."},
+        {"f": "Why did MRFIT fail to show a significant benefit?", "b": "The control group also changed their lifestyle a lot, shrinking the difference between groups."},
+        {"f": "Single most effective step after a heart attack?", "b": "Stopping smoking; it cuts risk of fatal re-infarction or sudden death by 20–50%."}
+      ],
+      "table": {"head": ["Trial", "Place and design", "Key lesson"], "rows": [
+        ["Stanford Three Community Study", "USA, mass media in intervention towns", "Total CV risk fell 23–28% vs control town"],
+        ["North Karelia Project", "Finland, community action from 1972", "Big fall in smoking, BP, cholesterol and CHD deaths"],
+        ["MRFIT", "USA, 12,866 high-risk men 35–57 years, randomised", "22% lower IHD deaths, not significant (controls changed too)"],
+        ["Oslo diet/smoking study", "Norway, 1,232 high-risk men 40–49 years", "Lipid lowering and quitting smoking reduced first CHD events"]
+      ]},
+      "match": {"q": "Match the CHD prevention strategy to its description", "pairs": [["Population strategy", "Shift the whole community's risk factor distribution"], ["Primordial prevention", "Prevent risk factors from emerging"], ["High-risk strategy", "Find and treat individuals with high risk"], ["Secondary prevention", "Prevent recurrence after an attack"]]},
+      "quiz": [
+        {"q": "Which lipoprotein is protective against CHD?", "o": ["LDL", "VLDL", "HDL", "Chylomicrons"], "a": 2, "why": "Higher HDL levels go with lower infarction rates."},
+        {"q": "A limitation of the high-risk strategy is that:", "o": ["It costs nothing", "Over half of CHD cases arise in people not at special risk", "It changes social norms", "It needs no screening"], "a": 1, "why": "Many cases come from the large low- and moderate-risk majority, whom the high-risk approach misses."},
+        {"q": "Smoking combined with high BP and cholesterol raises CHD risk in which way?", "o": ["Less than additive", "Simply additive", "Synergistic (more than additive)", "No interaction"], "a": 2, "why": "The combined effect is greater than the sum of single effects."}
+      ],
+      "lesson": "cohort"
+    },
+    {
+      "h": "Hypertension",
+      "id": "hypertension",
+      "intro": "Blood pressure in a population forms a smooth bell curve, so the line between normal and high is drawn for practical reasons. The higher the pressure, the higher the risk of stroke and heart attack. About 90% of hypertension is essential (no known cause) and about 10% is secondary.",
+      "points": [
+        "Classification (ESH 2018 as given in Park): optimal below 120/80; normal below 130/85; high normal 130–139/85–89; grade 1 140–159/90–99; grade 2 160+/100+; crisis 180+/110+. Isolated systolic: 140+ with diastolic below 90.",
+        "In India, hypertension means BP of 140/90 or more, or taking BP medicine. NFHS-5: about 21% of women and a higher share of men aged 15+ had hypertension (per Park 27th ed.; check current figures).",
+        "<b>Rule of halves</b>: only half of hypertensives know, half of those are treated, and half of the treated are adequately controlled.",
+        "<b>Tracking</b>: children with BP high in the distribution tend to stay high as adults, which helps pick children at risk.",
+        "Non-modifiable risks: age, sex, genes (polygenic; about 3% risk with two normotensive parents vs 45% with two hypertensive parents), ethnicity. Modifiable: obesity, salt, saturated fat, low fibre, alcohol, inactivity, stress.",
+        "Primary prevention uses a population strategy (diet, weight control, exercise, behaviour change, health education, self-care with home BP log) plus a high-risk strategy for those with family history or tracking.",
+        "Secondary prevention: early detection (screen only where follow-up care exists) and treatment aiming below 140/90, ideally about 120/80.",
+        "Treatment compliance is the main challenge; controlling BP cuts stroke, heart failure and kidney failure."
+      ],
+      "cards": [
+        {"f": "Rule of halves?", "b": "½ of hypertensives are diagnosed, ½ of them treated, ½ of the treated well controlled."},
+        {"f": "Define isolated systolic hypertension.", "b": "Systolic 140 mm Hg or more with diastolic below 90 mm Hg."},
+        {"f": "What is BP tracking?", "b": "People keep their rank in the BP distribution from childhood into adult life."},
+        {"f": "Salt intake linked to rising BP?", "b": "About 7–8 g a day or more; societies eating very little sodium have almost no hypertension."},
+        {"f": "Which mineral counters sodium's effect on BP?", "b": "Potassium."}
+      ],
+      "table": {"head": ["Category", "Systolic (mm Hg)", "Diastolic (mm Hg)"], "rows": [
+        ["Optimal", "below 120", "below 80"],
+        ["Normal", "below 130", "below 85"],
+        ["High normal", "130–139", "85–89"],
+        ["Grade 1", "140–159", "90–99"],
+        ["Grade 2", "160 or more", "100 or more"],
+        ["Crisis", "180 or more", "110 or more"],
+        ["Isolated systolic", "140 or more", "below 90"]
+      ]},
+      "order": {"q": "Order the 'rule of halves' from the whole group to the smallest subgroup", "items": ["All people with hypertension", "Those who are aware (diagnosed)", "Those diagnosed who are treated", "Those treated who are adequately controlled"]},
+      "quiz": [
+        {"q": "A man has BP 150/86. He is classed as:", "o": ["High normal", "Grade 1 hypertension (isolated systolic)", "Grade 2 hypertension", "Normal"], "a": 1, "why": "Systolic 140–159 with diastolic below 90 is isolated systolic hypertension in the grade 1 range; use the higher category."},
+        {"q": "Essential hypertension makes up about what share of cases?", "o": ["10%", "50%", "90%", "99%"], "a": 2, "why": "About 90% have no identifiable cause."}
+      ],
+      "tool": {"href": "calculators.html", "text": "Check a BP reading in the health calculators"}
+    },
+    {
+      "h": "Stroke",
+      "id": "stroke",
+      "intro": "WHO defines stroke as rapidly developing signs of focal brain dysfunction lasting over 24 hours or causing death, with a vascular cause. Shorter episodes are transient ischaemic attacks (TIA). Strokes are ischaemic (lacunar, carotid or vertebro-basilar) or haemorrhagic (intracerebral, subarachnoid, aneurysm, AV malformation).",
+      "points": [
+        "Hemiplegia is the main deficit in about 90% of patients.",
+        "India: about 7 lakh stroke deaths in 2016, crude death rate about 54 per lakh.",
+        "About one fifth of strokes in India occur before age 40 ('stroke in the young'), linked to RHD, peripartum strokes and after CNS infections.",
+        "<b>Hypertension</b> is the main risk factor for both thrombosis and haemorrhage; others are heart disease, diabetes, high lipids, obesity, smoking and oral contraceptives.",
+        "TIA: sudden, focal, fully reversible deficit lasting less than 24 hours, usually from micro-emboli, and a warning of stroke.",
+        "Incidence rises steeply with age and is higher in men; about three quarters of stroke patients have coexisting vascular disease or diabetes.",
+        "Stroke control programmes give first priority to controlling hypertension in the community."
+      ],
+      "cards": [
+        {"f": "Time cut-off separating stroke from TIA?", "b": "24 hours."},
+        {"f": "Main risk factor for stroke?", "b": "Hypertension."},
+        {"f": "What share of Indian strokes occur under 40?", "b": "About one fifth."},
+        {"f": "Two main types of stroke?", "b": "Ischaemic and haemorrhagic."}
+      ],
+      "quiz": [
+        {"q": "A sudden arm weakness that fully recovers in 3 hours is best called:", "o": ["Completed stroke", "TIA", "Lacunar infarct", "Subarachnoid haemorrhage"], "a": 1, "why": "Focal deficit resolving within 24 hours is a TIA."},
+        {"q": "Which is NOT part of the WHO stroke definition?", "o": ["Rapid onset", "Focal loss of brain function", "Lasting more than 24 hours or fatal", "Caused by a brain tumour"], "a": 3, "why": "Tumours, trauma, poisoning and subdural bleeds are excluded; the cause must be vascular."}
+      ]
+    },
+    {
+      "h": "Rheumatic Heart Disease",
+      "id": "rheumatic-heart-disease",
+      "intro": "Rheumatic fever (RF) follows throat infection by group A beta-haemolytic streptococci, and repeated attacks scar the heart valves (RHD). It is a disease of poverty, crowding and poor housing. Because only carditis leaves permanent damage, the aim is to stop the first and, especially, repeat attacks.",
+      "points": [
+        "India: RHD prevalence about 5–7 per 1000 children aged 5–15; around 1 million cases; 20–30% of CVD hospital admissions.",
+        "RF follows about 1–3% of untreated streptococcal throat infections; M type 5 is often implicated. All group A streptococci remain penicillin-sensitive, but many serotypes make a vaccine hard.",
+        "Typical age 5–15 years; both sexes equally affected, prognosis worse in females. India has early, fast-progressing 'juvenile mitral stenosis'.",
+        "Diagnosis uses the <b>2015 revised Jones criteria</b>, with separate low-risk and moderate/high-risk population rules; echocardiography can detect subclinical carditis.",
+        "Primary prevention: detect and treat streptococcal sore throat with penicillin, focusing on school children. Hard to achieve at scale.",
+        "<b>Secondary prevention</b> (most practical): benzathine penicillin IM every 3 weeks: 1.2 million units adults, 6 lakh units children.",
+        "Duration: at least 5 years or until age 21, whichever is later; with mild or healed carditis, 10 years after last attack or until 40, whichever is longer; severe valve disease or after surgery, lifelong.",
+        "Evaluation: RHD prevalence in school-children aged 6–14, surveyed by school samples every 5 years."
+      ],
+      "cards": [
+        {"f": "Dose of benzathine penicillin for RF prophylaxis?", "b": "1.2 million units (adults) or 6 lakh units (children) IM every 3 weeks."},
+        {"f": "Prophylaxis duration without carditis?", "b": "At least 5 years or till age 21, whichever is later."},
+        {"f": "Best indicator to evaluate an RF/RHD programme?", "b": "Prevalence of RHD in school children (6–14 years) from periodic sample surveys."},
+        {"f": "Which RF manifestation causes permanent damage?", "b": "Carditis only; arthritis, chorea, nodules and rash resolve."}
+      ],
+      "match": {"q": "Match the patient to the duration of penicillin prophylaxis", "pairs": [["RF without carditis", "5 years or till 21, whichever later"], ["Mild or healed carditis", "10 years after last attack or till 40, whichever longer"], ["Severe valve disease", "Lifelong"], ["After valve surgery", "Lifelong"]]},
+      "quiz": [
+        {"q": "The most practical RF control approach in developing countries is:", "o": ["Vaccination", "Treating every sore throat", "Secondary prophylaxis of known RF cases", "Tonsillectomy"], "a": 2, "why": "Regular benzathine penicillin for known cases is feasible, cheap and cost-effective."},
+        {"q": "Interval between benzathine penicillin injections in secondary prophylaxis (as per Park):", "o": ["1 week", "3 weeks", "3 months", "6 months"], "a": 1, "why": "One IM injection every 3 weeks."}
+      ]
+    },
+    {
+      "h": "Cancer",
+      "id": "cancer",
+      "intro": "Cancer is a group of diseases with uncontrolled cell growth and spread. Its pattern changes as countries develop: infection-linked cancers (cervix, stomach) fall while breast, prostate and bowel cancers rise. At least one third of cancers are preventable and many more are curable if found early.",
+      "points": [
+        "India 2020: about 13.2 lakh new cases and 8.5 lakh deaths; top sites in men are lip/oral cavity, lung, stomach; in women breast, cervix, ovary (per Park 27th ed.; check latest registry data).",
+        "National Cancer Registry Programme (ICMR) collects data from population- and hospital-based registries. More than two thirds of Indian patients present at an advanced stage.",
+        "Causes: environmental (tobacco, alcohol, diet, occupation, radiation, infections such as HPV, HBV and H. pylori, air pollution) and genetic factors.",
+        "Primary prevention: tobacco and alcohol control, personal hygiene, limiting radiation, occupational protection, HBV and HPV vaccination, testing foods and drugs, treating precancerous lesions, legislation and cancer education.",
+        "Secondary prevention: early diagnosis and treatment, cancer registration, hospital treatment and pain relief; freedom from cancer pain is a patient's right.",
+        "<b>Cancer screening</b> is the search for unrecognised cancer with quick tests. Types: comprehensive mass screening, single-site mass screening, and selective screening of high-risk groups.",
+        "Cervix: Pap smear from 30 years then every 3 years; in India, <b>VIA</b> with 5% acetic acid by trained health workers, with single-visit follow-up; WHO now favours HPV testing.",
+        "Breast: clinical exam and mammography; no routine mammograms under 35 unless symptomatic or strong family history. Lung: X-ray and sputum screening not recommended."
+      ],
+      "cards": [
+        {"f": "What share of cancers are preventable?", "b": "At least one third."},
+        {"f": "Strength of acetic acid in VIA?", "b": "5% (freshly prepared)."},
+        {"f": "Three methods of cancer screening?", "b": "Comprehensive mass examination, mass screening of a single site, selective screening of high-risk groups."},
+        {"f": "Why is cancer screening possible?", "b": "Many cancers have precursor lesions, start localised, and about 75% occur in accessible sites."},
+        {"f": "Leading cancer in Indian women (2020)?", "b": "Breast cancer, followed by cervix."}
+      ],
+      "quiz": [
+        {"q": "Which is the alternative cervical screening test promoted for low-resource settings in India?", "o": ["Mammography", "VIA with 5% acetic acid", "CA-125", "Chest X-ray"], "a": 1, "why": "VIA is cheap, needs little equipment and has sensitivity similar to cytology."},
+        {"q": "HPV vaccination prevents cancer of the:", "o": ["Stomach", "Liver", "Cervix", "Lung"], "a": 2, "why": "HPV is the necessary cause of cervical cancer; HBV vaccine protects against liver cancer."}
+      ],
+      "lesson": "screen"
+    },
+    {
+      "h": "Epidemiology of Selected Cancers",
+      "id": "selected-cancers",
+      "intro": "Park reviews five cancers important for India: oral, cervix, breast, lung and stomach. Each has clear risk factors and an obvious prevention route. Learn the key risk factor and the preventive step for each.",
+      "points": [
+        "<b>Oral cancer</b>: about 90% in South-East Asia linked to chewing or smoking tobacco; usually preceded by precancerous lesions (leukoplakia, erythroplakia); tumour tends to arise where the quid is kept. Alcohol acts with tobacco.",
+        "<b>Cervix</b>: HPV is a necessary cause and is found in over 95% of cancers; progresses dysplasia → carcinoma in situ → invasive over many years (15–20 years, or 5–10 with untreated HIV). Risks: early marriage, many pregnancies, multiple partners, poor genital hygiene, low income.",
+        "<b>Breast</b>: now the top cancer in India (about 1.78 lakh new cases in 2020). Risks include female sex, age, family history, early menarche, late menopause, late first birth, few children, short breastfeeding, obesity and alcohol.",
+        "Breast cancer prevention: long breastfeeding, activity, weight control, avoiding alcohol, tobacco smoke and long hormone use. Even full control lowers risk by at most about 30%.",
+        "<b>Lung</b>: smoking causes about 90% of lung cancer deaths where smoking is common; Indian studies show about 8.6 times risk in cigarette smokers; bidi smoke may be worse; filters give no protection. Primary prevention is the answer.",
+        "<b>Stomach</b>: falling in rich countries with better food preservation and fresh produce; risks include salted, cured foods and H. pylori; mostly found late."
+      ],
+      "cards": [
+        {"f": "Proportion of oral cancers in SE Asia linked to tobacco?", "b": "About 90%."},
+        {"f": "Necessary cause of cervical cancer?", "b": "Human papillomavirus (HPV)."},
+        {"f": "Risk of lung cancer in Indian cigarette smokers vs non-smokers?", "b": "About 8.6 times."},
+        {"f": "Strongest risk factor for breast cancer?", "b": "Female sex (only 0.5–1% occur in men)."}
+      ],
+      "match": {"q": "Match the cancer to its key risk factor", "pairs": [["Oral cancer", "Tobacco chewing"], ["Cervical cancer", "HPV infection"], ["Lung cancer", "Cigarette and bidi smoking"], ["Stomach cancer", "Salted, cured food and H. pylori"], ["Liver cancer", "Hepatitis B infection"]]},
+      "quiz": [
+        {"q": "Natural history of cervical cancer, in correct sequence:", "o": ["Invasive → dysplasia → CIS", "Dysplasia → carcinoma in situ → invasive", "CIS → dysplasia → invasive", "Invasive → CIS → dysplasia"], "a": 1, "why": "Normal epithelium goes through dysplasia and carcinoma in situ before invasion."},
+        {"q": "Why is routine population screening for lung cancer not advised?", "o": ["Lung cancer is rare", "Chest X-ray and sputum tests have not been shown to cut deaths enough", "It is fully curable", "Smoking is not a cause"], "a": 1, "why": "Screening is costly and offers less benefit than primary prevention."}
+      ]
+    },
+    {
+      "h": "Diabetes Mellitus",
+      "id": "diabetes-mellitus",
+      "intro": "Diabetes is a group of metabolic disorders marked by high blood glucose from defective insulin secretion, action or both. Long-term it damages eyes, kidneys and nerves and raises heart, stroke and TB risk. India has one of the largest diabetic populations in the world.",
+      "points": [
+        "WHO 2019 classes: type 1 (beta-cell destruction, usually immune), type 2 (most common; insulin resistance and beta-cell dysfunction), hybrid forms, other specific types, hyperglycaemia first found in pregnancy, and unclassified.",
+        "Type 1: abrupt onset, usually under 30, prone to ketosis, needs insulin. Type 2: gradual, middle age onwards, often found by chance, linked to obesity.",
+        "India: about 77 million diabetics (second to China); national survey 2019 prevalence about 11.8% (per Park 27th ed.; check current figures). Indian migrants abroad have higher rates than local people.",
+        "Host factors: age, sex, genes, immune mechanisms, obesity (especially central), maternal diabetes, low birth weight. Environment: inactivity, high saturated fat, low fibre, malnutrition, alcohol, stress, viral infections.",
+        "WHO diagnostic cut-offs: fasting plasma glucose 7.0 mmol/L (126 mg/dl) or more; 2-hour post-75 g load 11.1 mmol/L (200 mg/dl) or more; random 200 mg/dl or more with symptoms; HbA1c 6.5% or more.",
+        "Screen high-risk groups, not the whole population: age 40+, family history, obese, women with a baby over 4.5 kg, excess weight gain in pregnancy, premature atherosclerosis.",
+        "Primary prevention: population strategy (healthy weight, fibre-rich diet, activity) plus high-risk strategy. Lifestyle change cuts type 2 incidence by 35–58%, metformin by 25–31%.",
+        "Secondary and tertiary: good glucose and BP control, annual eye checks (cut serious vision loss by 60–70%), foot care (50–60% less serious foot disease), diabetic clinics and registries."
+      ],
+      "cards": [
+        {"f": "Fasting plasma glucose cut-off for diabetes?", "b": "126 mg/dl (7.0 mmol/L) or more."},
+        {"f": "2-hour OGTT cut-off (venous plasma)?", "b": "200 mg/dl (11.1 mmol/L) or more."},
+        {"f": "HbA1c cut-off for diabetes?", "b": "6.5% (48 mmol/mol)."},
+        {"f": "Minimum daily dietary fibre advised?", "b": "About 20 g."},
+        {"f": "What is insulin resistance syndrome (Syndrome X)?", "b": "Clustering of high glucose, high insulin, dyslipidaemia and hypertension that leads to CHD and stroke."}
+      ],
+      "table": {"head": ["Test", "Diabetes cut-off"], "rows": [
+        ["Fasting plasma glucose (8–14 h fast)", "7.0 mmol/L (126 mg/dl) or above"],
+        ["2-h post-load, venous plasma", "11.1 mmol/L (200 mg/dl) or above"],
+        ["2-h post-load, capillary plasma", "12.2 mmol/L (220 mg/dl) or above"],
+        ["Random plasma glucose (with symptoms)", "11.1 mmol/L (200 mg/dl) or above"],
+        ["HbA1c", "6.5% (48 mmol/mol) or above"]
+      ]},
+      "quiz": [
+        {"q": "Which group is NOT a recommended high-risk target for diabetes screening?", "o": ["Age 40 and above", "Obese people", "Women who had a 4.5 kg+ baby", "Healthy children aged 5"], "a": 3, "why": "Screening is aimed at high-risk adults, not the general child population."},
+        {"q": "Lifestyle intervention in high-risk people reduces type 2 diabetes incidence by about:", "o": ["5%", "10–15%", "35–58%", "90%"], "a": 2, "why": "Trials show a 35–58% fall with diet, weight loss and exercise."}
+      ]
+    },
+    {
+      "h": "Obesity",
+      "id": "obesity",
+      "intro": "Obesity is too much body fat, enough to harm health. It is now the most common form of malnutrition and is rising fast in Indian cities and among children. Where the fat sits matters: central (android) fat is more dangerous than peripheral (gynoid) fat.",
+      "points": [
+        "Worldwide obesity more than doubled since 1980; in 2016 over 1.9 billion adults were overweight and over 650 million obese. Excess weight ranks fifth among global risks for death.",
+        "Causes: age, sex (women more obese), genes (about 50% heritability of fat distribution), physical inactivity, eating habits, psychosocial factors, familial tendency, endocrine causes, alcohol, education and income.",
+        "Obesity in infancy can be <b>hyperplastic</b> (more fat cells) and is very hard to treat later; about one third of obese adults were obese as children.",
+        "BMI = weight (kg) ÷ height (m)². WHO: under 18.5 underweight; 18.5–24.99 normal; 25–29.99 pre-obese; 30–34.99 obese I; 35–39.99 obese II; 40+ obese III.",
+        "BMI does not separate fat from muscle and the same BMI means different fatness across ethnic groups, ages and sexes.",
+        "Other measures: skinfold thickness (sum of four sites under 40 mm in boys, 50 mm in girls), waist circumference (risk above 102 cm men, 88 cm women), waist–hip ratio (above 0.9 men, 0.85 women).",
+        "Hazards: hypertension, diabetes, gallbladder disease, CHD, some cancers, osteoarthritis, varicose veins, hernia, and higher mortality.",
+        "Management and prevention: reduce energy intake, increase activity, change behaviour; focus on preventing obesity in children."
+      ],
+      "cards": [
+        {"f": "BMI formula?", "b": "Weight in kg divided by height in metres squared."},
+        {"f": "BMI range for obese class I?", "b": "30.0–34.99."},
+        {"f": "Waist circumference cut-offs for metabolic risk (WHO)?", "b": "Above 102 cm in men, above 88 cm in women."},
+        {"f": "High waist–hip ratio?", "b": "Above 0.9 in men, above 0.85 in women."},
+        {"f": "Android vs gynoid obesity?", "b": "Android = abdominal fat (higher risk); gynoid = fat spread peripherally (lower risk)."}
+      ],
+      "table": {"head": ["Class", "BMI", "Risk of co-morbidity"], "rows": [
+        ["Underweight", "below 18.5", "Low, but other problems increase"],
+        ["Normal", "18.5–24.99", "Average"],
+        ["Pre-obese", "25.0–29.99", "Increased"],
+        ["Obese class I", "30.0–34.99", "Moderate"],
+        ["Obese class II", "35.0–39.99", "Severe"],
+        ["Obese class III", "40 or more", "Very severe"]
+      ]},
+      "quiz": [
+        {"q": "A woman weighs 78 kg and is 1.60 m tall. Her BMI class is:", "o": ["Normal", "Pre-obese", "Obese class I", "Obese class II"], "a": 2, "why": "78 ÷ (1.6 × 1.6) = 78 ÷ 2.56 ≈ 30.5, which falls in obese class I."},
+        {"q": "Which measure best reflects intra-abdominal fat simply?", "o": ["Height", "Waist circumference", "Head circumference", "Mid-arm circumference"], "a": 1, "why": "Waist circumference tracks abdominal fat and is unrelated to height."}
+      ],
+      "tool": {"href": "calculators.html", "text": "Calculate BMI in the health calculators"}
+    },
+    {
+      "h": "Visual Impairment and Blindness",
+      "id": "visual-impairment-blindness",
+      "intro": "WHO defines blindness as presenting visual acuity worse than 3/60. India changed its old definition (cannot count fingers at 6 m) to the WHO standard of 3 m, and renamed the programme to include visual impairment. Most blindness in India is avoidable, led by untreated cataract.",
+      "points": [
+        "ICD-11 distance vision impairment: mild worse than 6/12; moderate worse than 6/18; severe worse than 6/60; blindness worse than 3/60. Near: worse than N6 at 40 cm.",
+        "Globally about 2.2 billion have near or distance impairment, and at least 1 billion of these could have been prevented or still need care. About 80% of blindness is avoidable.",
+        "India: blindness prevalence about 1.0% in 2006–07; the 2015–19 survey projected about 0.36% (per Park 27th ed.; check current data).",
+        "Causes in India (2015–19): untreated cataract about 66%, non-trachomatous corneal opacity about 7%, cataract surgical complications about 7%, glaucoma about 5.5%, posterior segment disease about 6%.",
+        "Changing concepts: primary eye care within primary health care, epidemiological approach, team concept using auxiliary workers, and national programmes.",
+        "Prevention: initial assessment, then interventions (primary eye care, secondary care such as cataract surgery, tertiary care), specific programmes (trachoma control, school eye health, vitamin A, occupational eye safety), long-term measures and evaluation.",
+        "Vitamin A prophylaxis in India: 2 lakh IU orally every 6 months for children aged 1–6 years (per Park 27th ed.; check current schedule)."
+      ],
+      "cards": [
+        {"f": "WHO definition of blindness?", "b": "Presenting visual acuity worse than 3/60 in the better eye."},
+        {"f": "Leading cause of blindness in India?", "b": "Untreated cataract (about two thirds)."},
+        {"f": "India's new blindness criterion?", "b": "Cannot count fingers at 3 metres (old: 6 metres)."},
+        {"f": "When was trachoma control merged with the blindness programme?", "b": "1976 (launched 1963)."}
+      ],
+      "match": {"q": "Match the visual acuity to its ICD-11 category", "pairs": [["Worse than 6/12", "Mild impairment"], ["Worse than 6/18", "Moderate impairment"], ["Worse than 6/60", "Severe impairment"], ["Worse than 3/60", "Blindness"]]},
+      "quiz": [
+        {"q": "Presenting acuity 4/60 in the better eye is classed as:", "o": ["Mild", "Moderate", "Severe visual impairment", "Blindness"], "a": 2, "why": "4/60 is worse than 6/60 but not worse than 3/60, so it is severe impairment."},
+        {"q": "About what fraction of blindness is avoidable?", "o": ["20%", "50%", "80%", "100%"], "a": 2, "why": "Around 80% is preventable or treatable."}
+      ]
+    },
+    {
+      "h": "Oral Diseases",
+      "id": "oral-diseases",
+      "intro": "Oral diseases are the most common NCDs and affect people all through life. WHO sees oral health as freedom from mouth and facial pain, oral cancer, infections, gum disease, tooth decay and tooth loss. Almost all are preventable or treatable early.",
+      "points": [
+        "Seven conditions carry most of the burden: dental caries, periodontal disease, oral cancer, oral signs of HIV, injuries to teeth and mouth, clefts of lip or palate, and noma.",
+        "Oral diseases affected about 3.58 billion people in 2016; caries of permanent teeth is the single most common condition.",
+        "Caries: sugars are turned to acid by plaque bacteria; without regular plaque removal and fluoride, cavities form.",
+        "Periodontal disease: bleeding gums (gingivitis) progressing to pockets and loose teeth (periodontitis); main causes are poor hygiene and tobacco.",
+        "Oral cancer is driven by tobacco, alcohol and areca nut; high-risk HPV causes a growing share of oropharyngeal cancers in the West.",
+        "30–80% of people with HIV have oral lesions, oral candidiasis being the commonest and often the first sign.",
+        "Shared risk factors with other NCDs: high sugar intake, tobacco, alcohol. India runs a National Oral Health Programme; oral-health-promoting schools help."
+      ],
+      "cards": [
+        {"f": "Most prevalent oral condition worldwide?", "b": "Dental caries of permanent teeth."},
+        {"f": "Commonest oral lesion in HIV?", "b": "Oral candidiasis."},
+        {"f": "Main causes of periodontal disease?", "b": "Poor oral hygiene and tobacco use."},
+        {"f": "Three leading causes of oral cancer?", "b": "Tobacco, alcohol, areca nut (betel quid)."}
+      ],
+      "quiz": [
+        {"q": "Which is NOT one of the seven major oral conditions listed by WHO?", "o": ["Noma", "Cleft lip and palate", "Oral manifestations of HIV", "Tonsillitis"], "a": 3, "why": "The seven are caries, periodontal disease, oral cancer, HIV lesions, trauma, cleft lip/palate and noma."},
+        {"q": "Bleeding, swollen gums without attachment loss is called:", "o": ["Periodontitis", "Gingivitis", "Caries", "Noma"], "a": 1, "why": "Gingivitis is the early, reversible stage."}
+      ]
+    },
+    {
+      "h": "Accidents and Injuries",
+      "id": "accidents-injuries",
+      "intro": "An accident is an unplanned event that may cause injury. Injuries follow the same agent–host–environment pattern as diseases, cluster by age, time and place, and are largely preventable. Road traffic crashes, drowning, burns, falls, poisoning, snake bite, occupational and railway injuries and violence all belong here.",
+      "points": [
+        "Measures: proportional mortality, deaths per million people, deaths per 1000 (or 10,000) vehicles, deaths per vehicle- or passenger-km. 'Killed' in road crashes means dying within 30 days.",
+        "Road traffic deaths reached about 1.35 million globally in 2016. Key risks: speed, drink-driving, no helmet, no seat belt, no child restraint, distraction.",
+        "Pedestrians hit at 30 km/h or less usually survive; at 45 km/h or more, less than half do. Crash risk rises clearly above blood alcohol 0.04 g/dl; BAC limits of 0.05 g/dl or less work.",
+        "Correct helmet use cuts death risk by about 42% and severe head injury by about 69%; seat belts cut deaths and injuries by about half.",
+        "Prevention package: data collection, safety education, safety measures (belts, helmets, children in rear seats), alcohol and drug control, primary trauma care, removing causes (roads, speed limits), law enforcement, rehabilitation and research.",
+        "Drowning: children and males most at risk; engineering measures (barriers, covered wells, safe water systems) are the most effective.",
+        "Burns first aid: stop burning, cool with running water, cover with a clean cloth. Do not apply ice, paste, oil or haldi, and do not break blisters.",
+        "Snake bite: about 5 million bites a year worldwide; venom is mainly neurotoxic or cytotoxic/haemotoxic. Reassure, immobilise, avoid cuts and tight tourniquets, transfer; 20-minute whole-blood clotting test (20WBCT) guides antivenom."
+      ],
+      "cards": [
+        {"f": "Definition of a road traffic death ('killed')?", "b": "Died at once or within 30 days of the crash."},
+        {"f": "Reduction in death risk with correct helmet use?", "b": "About 42% (severe head injury about 69%)."},
+        {"f": "Most effective drowning prevention strategy?", "b": "Engineering methods that remove exposure to water, e.g. barriers and covered wells."},
+        {"f": "Three things NOT to do in burn first aid?", "b": "Do not apply ice, do not apply paste/oil/haldi, do not burst blisters."},
+        {"f": "Bedside test used to detect venom-induced clotting failure?", "b": "20-minute whole blood clotting test (20WBCT)."},
+        {"f": "Famous saying on injury prevention?", "b": "Education works like a vaccine against accidents."}
+      ],
+      "order": {"q": "Put burn first aid in a sensible sequence", "items": ["Ensure your own safety (switch off current, wear gloves for chemicals)", "Stop the burning: roll on ground or smother flames, remove clothing", "Cool the burn with running water", "Wrap in a clean cloth or sheet", "Transport to the nearest suitable facility"]},
+      "match": {"q": "Match the road safety measure to its approximate benefit", "pairs": [["Seat belts", "About 50% fewer deaths and injuries"], ["Motorcycle helmet", "About 42% lower death risk"], ["Sobriety checkpoints", "About 20% fewer alcohol crashes"], ["30 km/h zones", "Pedestrian survival about 90%"]]},
+      "quiz": [
+        {"q": "Which is the correct burns first aid?", "o": ["Apply ice", "Apply turmeric paste", "Cool with running water", "Burst blisters"], "a": 2, "why": "Cool running water lowers burn temperature; ice deepens injury."},
+        {"q": "Injuries are said to follow the epidemiological triad because:", "o": ["They are infectious", "Agent, host and environment interact to cause them", "They are random", "They only affect the elderly"], "a": 1, "why": "Energy (agent), the person (host) and surroundings (environment) combine, so each can be targeted."}
+      ]
+    }
+  ]
+}

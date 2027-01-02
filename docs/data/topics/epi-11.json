@@ -1,0 +1,216 @@
+{
+  "id": "epi-11",
+  "book": "gordis",
+  "n": 11,
+  "title": "Randomized Trials: Some Further Issues",
+  "summary": "Sample size and errors, ways of expressing trial results (efficacy, NNT), recruitment, generalisability, the four phases of drug testing, comparative effectiveness research, landmark trials, trial registration and ethics.",
+  "news": ["clinical trial", "vaccine efficacy", "ctri", "drug trial phases", "comparative effectiveness", "trial registration", "research ethics", "new drugs and clinical trials rules"],
+  "pages": "PDF pages 230–253",
+  "sections": [
+    {
+      "h": "Sample Size",
+      "id": "sample-size",
+      "intro": "A trial must be large enough to detect a real difference if one exists. Too small, and a useful treatment may be wrongly dismissed. Sample size depends on how big a difference we want to find and how much error we accept.",
+      "points": [
+        "Four possible outcomes when comparing treatments: correctly find a difference, correctly find none, <b>Type I error</b> (false difference), <b>Type II error</b> (missed difference).",
+        "<b>α</b> = probability of Type I error (usually 0.05). <b>β</b> = probability of Type II error (often 0.2).",
+        "<b>Power = 1 − β</b>: chance of detecting a true difference (often 80–90%).",
+        "To estimate sample size you must specify: the expected difference between groups, the outcome rate in one group, α, power, and whether the test is one- or two-sided.",
+        "Smaller differences, lower α, or higher power all need <b>larger</b> samples.",
+        "A 'negative' small trial may just be underpowered—absence of evidence is not evidence of absence.",
+        "Multicentre trials help reach the needed numbers and reveal site-specific biases."
+      ],
+      "cards": [
+        {"f": "Define Type I error.", "b": "Concluding there is a difference when there is none (false positive); probability α."},
+        {"f": "Define Type II error.", "b": "Missing a real difference (false negative); probability β."},
+        {"f": "What is power?", "b": "1 − β: the probability of detecting a true difference of a given size."},
+        {"f": "Effect on sample size of wanting to detect a smaller difference?", "b": "Sample size increases."}
+      ],
+      "match": {"q": "Match the term to its meaning", "pairs": [["α", "Chance of a false-positive finding"], ["β", "Chance of missing a real effect"], ["1 − β", "Power"], ["Effect size", "Difference you want to detect"]]},
+      "quiz": [
+        {"q": "A small trial finds 'no significant difference'. The most important question is:", "o": ["Was it blinded?", "Did it have enough power?", "Was α 0.01?", "Was it multicentre?"], "a": 1, "why": "An underpowered trial can easily miss a real benefit (Type II error)."},
+        {"q": "Which change reduces the required sample size?", "o": ["Increase power from 80% to 90%", "Detect a larger difference", "Lower α to 0.01", "Use a two-sided test"], "a": 1, "why": "Big differences are easier to detect, so fewer subjects are needed."}
+      ]
+    },
+    {
+      "h": "Ways of Expressing the Results of Randomized Trials",
+      "id": "expressing-results",
+      "intro": "Trial results can be expressed as risk in each group, as a ratio, as a difference, or as the number of people we must treat to help one. Each tells a different part of the story.",
+      "points": [
+        "<b>Efficacy</b> (e.g. vaccine) = (rate in placebo − rate in vaccinated) ÷ rate in placebo.",
+        "Equivalently, efficacy = 1 − RR, the <b>relative risk reduction</b>.",
+        "<b>Absolute risk reduction (ARR)</b> = risk in control − risk in treated.",
+        "<b>Number needed to treat (NNT)</b> = 1 ÷ ARR: how many must be treated to prevent one bad outcome.",
+        "Relative measures can look impressive when absolute benefit is small; always report ARR and NNT too.",
+        "<b>Efficacy</b> = effect under ideal trial conditions; <b>effectiveness</b> = effect in real-life use."
+      ],
+      "cards": [
+        {"f": "Vaccine efficacy formula?", "b": "(Rate in unvaccinated − rate in vaccinated) ÷ rate in unvaccinated."},
+        {"f": "NNT formula?", "b": "1 ÷ absolute risk reduction."},
+        {"f": "Worked: stroke 10% on placebo, 6% on drug. ARR, RRR, NNT?", "b": "ARR = 4%; RRR = 4/10 = 40%; NNT = 1/0.04 = 25."},
+        {"f": "Worked: typhoid in 50/1,000 unvaccinated vs 10/1,000 vaccinated. Efficacy?", "b": "(50 − 10)/50 = 80%."}
+      ],
+      "order": {"q": "Steps to compute NNT from trial data", "items": ["Find risk of outcome in control group", "Find risk in treated group", "Subtract to get ARR", "Take the reciprocal of ARR", "Round up to a whole number"]},
+      "quiz": [
+        {"q": "Risk of death: 8% on placebo, 6% on drug. NNT?", "o": ["2", "25", "50", "12.5"], "a": 2, "why": "ARR = 2% = 0.02; NNT = 1/0.02 = 50."},
+        {"q": "Efficacy differs from effectiveness because efficacy is measured:", "o": ["In real-world programmes", "Under ideal trial conditions", "Only in animals", "Only with placebo"], "a": 1, "why": "Effectiveness reflects routine practice with imperfect adherence."}
+      ],
+      "lesson": "rct"
+    },
+    {
+      "h": "Recruitment and Retention of Study Participants",
+      "id": "recruitment",
+      "intro": "Finding enough eligible people and keeping them in the trial is often the hardest practical task. Losses reduce power and can bias results.",
+      "points": [
+        "Recruitment is often slower than planned; estimate eligible numbers realistically.",
+        "Use multiple sites and community engagement to reach targets.",
+        "Retention strategies: regular contact, reminders, convenient visits, reimbursing travel.",
+        "Losses to follow-up that differ by arm can bias results.",
+        "In India, trust-building with communities and ASHAs/ANMs has helped retain participants in vaccine trials."
+      ],
+      "cards": [
+        {"f": "Why does poor retention matter?", "b": "It reduces power and can bias results if losses differ between groups."},
+        {"f": "Name two retention strategies.", "b": "Frequent contact/reminders and making visits convenient (e.g. travel reimbursement)."}
+      ],
+      "quiz": [
+        {"q": "High loss to follow-up in only the treatment arm of a trial mainly threatens:", "o": ["Randomization", "Comparability of groups at the end (bias)", "Masking", "Sample size calculation"], "a": 1, "why": "Differential losses can make the remaining groups non-comparable."}
+      ]
+    },
+    {
+      "h": "Interpreting the Results of Randomized Trials",
+      "id": "interpreting",
+      "intro": "A well-run trial is internally valid. But do its results apply to other patients (external validity)? And what does a group result mean for the patient in front of you?",
+      "points": [
+        "<b>Internal validity:</b> results are correct for the people studied.",
+        "<b>External validity (generalisability):</b> results apply to other populations.",
+        "Participants differ from non-participants: volunteers and those meeting strict criteria may be healthier.",
+        "Results may not transfer across settings, e.g. a trial in urban tertiary hospitals vs rural PHCs.",
+        "A trial gives average effects in groups; an individual patient may respond differently.",
+        "Still, the best guess for an individual similar to trial participants is the trial's average result."
+      ],
+      "cards": [
+        {"f": "Internal vs external validity?", "b": "Internal: correct within the study. External: applicable beyond it."},
+        {"f": "Can a trial tell how one specific patient will respond?", "b": "Not exactly; it gives the average effect, the best available estimate for similar patients."}
+      ],
+      "quiz": [
+        {"q": "A trial in young urban men shows benefit. Applying it to elderly rural women raises concern about:", "o": ["Internal validity", "External validity", "Randomization", "Power"], "a": 1, "why": "The populations differ, so generalisability is uncertain."}
+      ]
+    },
+    {
+      "h": "Four Phases in Testing New Drugs in the United States",
+      "id": "phases",
+      "intro": "New drugs pass through four phases of human testing. Each phase answers a different question, moving from safety in a few people to effectiveness and rare harms in many.",
+      "points": [
+        "<b>Phase I:</b> small numbers (often 20–80, frequently healthy volunteers); pharmacology, safety and dose.",
+        "<b>Phase II:</b> a few hundred patients; early evidence of efficacy and further safety.",
+        "<b>Phase III:</b> large randomized trials (hundreds to thousands); confirm efficacy, compare with standard treatment, monitor side effects. Basis for licensing.",
+        "<b>Phase IV:</b> post-marketing surveillance after approval; detects rare and long-term adverse effects.",
+        "In India, CDSCO regulates trials under the New Drugs and Clinical Trials Rules, 2019; PvPI monitors post-marketing safety."
+      ],
+      "cards": [
+        {"f": "Main purpose of Phase I?", "b": "Safety, pharmacology and dose-finding in a small group."},
+        {"f": "Which phase leads to licensing?", "b": "Phase III."},
+        {"f": "Phase IV is also called…?", "b": "Post-marketing surveillance."}
+      ],
+      "order": {"q": "Order the phases of drug testing", "items": ["Phase I – safety and dose in a small group", "Phase II – early efficacy in patients", "Phase III – large RCT to confirm efficacy", "Phase IV – post-marketing surveillance"]},
+      "quiz": [
+        {"q": "A rare liver toxicity (1 in 20,000) is most likely detected in:", "o": ["Phase I", "Phase II", "Phase III", "Phase IV"], "a": 3, "why": "Only after wide use in very large numbers do rare harms appear."}
+      ]
+    },
+    {
+      "h": "Comparative Effectiveness Research",
+      "id": "cer",
+      "intro": "Comparative effectiveness research compares existing interventions to find out which works best for which patients. It often uses real-world data alongside trials.",
+      "points": [
+        "CER compares two or more established options rather than a new drug vs placebo.",
+        "Aim: decide which intervention works best for a given population or patient.",
+        "Uses trials plus observational data, registries and systematic reviews.",
+        "Helps choose among, for example, two antihypertensive classes in primary care."
+      ],
+      "cards": [
+        {"f": "What does CER compare?", "b": "Existing interventions with each other, to see which works best and for whom."}
+      ],
+      "quiz": [
+        {"q": "A study comparing amlodipine and telmisartan as first-line therapy in Indian primary care is an example of:", "o": ["Phase I trial", "Comparative effectiveness research", "Case-control study", "Ecologic study"], "a": 1, "why": "It compares two established treatments in real settings."}
+      ]
+    },
+    {
+      "h": "Five Major Randomized Trials in the United States",
+      "id": "major-trials",
+      "intro": "Several landmark trials show what trials can (and cannot) tell us. They tested blood pressure control, multiple risk factor reduction and breast cancer prevention.",
+      "points": [
+        "<b>Hypertension Detection and Follow-up Program (HDFP):</b> people with diastolic BP 90–104 mmHg given systematic 'stepped care' had lower mortality than those referred to usual care.",
+        "<b>Multiple Risk Factor Intervention Trial (MRFIT):</b> high-risk men got intensive help to cut BP, cholesterol and smoking; risk factors fell in both arms, and CHD mortality differed little.",
+        "MRFIT lesson: the usual-care group also improved (secular trends), shrinking the difference.",
+        "<b>Breast Cancer Prevention Trial (tamoxifen):</b> tamoxifen markedly reduced invasive breast cancer in high-risk women but raised endometrial cancer and clot risks—benefit must be weighed against harm.",
+        "Smaller European trials did not show the same reduction, underlining the need to weigh all evidence."
+      ],
+      "cards": [
+        {"f": "What did HDFP show?", "b": "Systematic stepped-care treatment of even mild hypertension lowered mortality."},
+        {"f": "Why did MRFIT find little difference?", "b": "The usual-care group also reduced risk factors, narrowing the contrast."},
+        {"f": "Main harm seen with tamoxifen prevention?", "b": "Increased endometrial cancer (and thromboembolism)."}
+      ],
+      "match": {"q": "Match the trial to its lesson", "pairs": [["HDFP", "Treating mild hypertension systematically saves lives"], ["MRFIT", "Control group changes can dilute a trial's contrast"], ["Tamoxifen prevention trial", "Benefits must be weighed against harms"]]},
+      "quiz": [
+        {"q": "In MRFIT, the special-intervention and usual-care groups had similar CHD mortality mainly because:", "o": ["The intervention was harmful", "Usual-care participants also lowered risk factors", "Sample size was too large", "Randomization failed"], "a": 1, "why": "Secular trends improved risk factors in the control group too."}
+      ]
+    },
+    {
+      "h": "Randomized Trials for Evaluating Widely Accepted Interventions",
+      "id": "accepted-interventions",
+      "intro": "Some treatments become standard without rigorous testing. Trials that challenge them can reveal that popular practices do not work. Such trials face ethical and practical objections but are valuable.",
+      "points": [
+        "<b>Arthroscopic knee surgery for osteoarthritis:</b> patients were randomized to débridement, lavage or sham (placebo) surgery; outcomes were no better with real surgery.",
+        "<b>Group psychosocial support in metastatic breast cancer:</b> an earlier small study suggested longer survival; a larger randomized trial found improved mood and pain but no survival benefit.",
+        "Lesson: widely used interventions deserve testing; sham-controlled surgical trials are possible.",
+        "Ethical concern: withholding an accepted treatment—but if benefit was never proven, equipoise exists."
+      ],
+      "cards": [
+        {"f": "What did the sham-controlled knee surgery trial show?", "b": "Arthroscopic surgery was no better than sham surgery for osteoarthritis knee pain and function."},
+        {"f": "What is clinical equipoise?", "b": "Genuine uncertainty about which treatment is better, which makes a trial ethical."}
+      ],
+      "quiz": [
+        {"q": "The key design feature of the knee arthroscopy trial was:", "o": ["Historical controls", "A sham (placebo) surgery arm", "Crossover", "Case-control"], "a": 1, "why": "Sham surgery allowed masking and controlled for placebo effects."}
+      ]
+    },
+    {
+      "h": "Registration of Clinical Trials",
+      "id": "registration",
+      "intro": "If only positive trials are published, the evidence looks better than it is. Registering trials before they start makes all trials visible and discourages changing outcomes afterwards.",
+      "points": [
+        "Registration records design, primary outcome and sample size before enrolment begins.",
+        "Prevents selective publication and outcome switching.",
+        "Major medical journals require prior registration for publication.",
+        "Registries: ClinicalTrials.gov (USA), WHO ICTRP, and CTRI in India (mandatory since 2009)."
+      ],
+      "cards": [
+        {"f": "Why register trials in advance?", "b": "To reduce publication bias and prevent changing outcomes after seeing results."},
+        {"f": "India's trial registry?", "b": "Clinical Trials Registry–India (CTRI), run by ICMR."}
+      ],
+      "quiz": [
+        {"q": "Trial registration mainly combats:", "o": ["Confounding", "Publication and outcome-reporting bias", "Recall bias", "Loss to follow-up"], "a": 1, "why": "It makes every trial and its planned outcomes publicly known."}
+      ]
+    },
+    {
+      "h": "Ethical Considerations",
+      "id": "ethics",
+      "intro": "Trials involve people, so ethics come first. Participants must consent freely and be protected from undue harm. Independent committees watch over trials as results accumulate.",
+      "points": [
+        "<b>Informed consent:</b> participants understand purpose, risks, benefits and their right to withdraw.",
+        "Randomization is ethical only when there is genuine uncertainty (equipoise).",
+        "<b>Data and Safety Monitoring Boards</b> review interim results and can stop trials early for benefit, harm or futility.",
+        "Example: in the Physicians' Health Study (a factorial trial), the monitoring board ended the aspirin arm early because its result was already clear, while the beta-carotene arm carried on.",
+        "Placebo use is ethically problematic when an effective treatment exists.",
+        "In India, ethics committees registered with CDSCO and ICMR's National Ethical Guidelines (2017) govern trials."
+      ],
+      "cards": [
+        {"f": "Role of a Data and Safety Monitoring Board?", "b": "Independently review interim data and recommend stopping for harm, clear benefit or futility."},
+        {"f": "When is a placebo control problematic?", "b": "When a proven effective treatment already exists."},
+        {"f": "Which arm of the Physicians' Health Study was stopped early, and why?", "b": "The aspirin arm, because its benefit for heart disease was already clear; the beta-carotene arm continued."}
+      ],
+      "quiz": [
+        {"q": "Interim analysis shows clear harm in the treatment arm. The DSMB should:", "o": ["Continue to completion", "Recommend stopping the trial", "Increase dose", "Unblind only the sponsor"], "a": 1, "why": "Protecting participants overrides completing the study."}
+      ]
+    }
+  ]
+}

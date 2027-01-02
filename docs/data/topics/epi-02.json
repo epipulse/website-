@@ -1,0 +1,262 @@
+{
+  "id": "epi-02",
+  "book": "gordis",
+  "n": 2,
+  "title": "The Dynamics of Disease Transmission",
+  "summary": "How infections pass from source to host, the spectrum from inapparent to fatal disease, herd immunity, incubation periods, attack rates and the steps of an outbreak investigation.",
+  "news": ["outbreak", "food poisoning", "measles", "herd immunity", "vaccination", "dengue", "nipah", "norovirus", "cholera", "zoonosis", "epidemic", "pandemic", "idsp"],
+  "pages": "PDF pages 34–54",
+  "sections": [
+    {
+      "h": "Modes of Transmission",
+      "id": "modes-of-transmission",
+      "intro": "Disease results from an interaction of agent, host and environment, often pictured as the epidemiologic triangle. An agent must travel from its source to a new host. That route can be direct or indirect.",
+      "points": [
+        "<b>Epidemiologic triad:</b> agent (e.g. virus), host (age, immunity, behaviour), environment (crowding, water, climate). A <b>vector</b> such as a mosquito may link them.",
+        "<b>Direct transmission:</b> person-to-person contact, e.g. touching, kissing, sexual contact, droplet spray at close range.",
+        "<b>Indirect – vehicle-borne:</b> a shared vehicle carries the agent, e.g. contaminated water (cholera), food (typhoid), blood products.",
+        "<b>Indirect – vector-borne:</b> an insect or animal carries it, e.g. <i>Aedes</i> for dengue, <i>Anopheles</i> for malaria, <i>Culex</i> for JE.",
+        "<b>Airborne:</b> tiny droplet nuclei or dust stay suspended and travel far, e.g. measles, TB.",
+        "Agents include bacteria, viruses, fungi, parasites, prions, and also non-living agents such as chemicals and physical agents.",
+        "Host factors (age, nutrition, immunity, genetics) decide whether exposure leads to infection and illness."
+      ],
+      "cards": [
+        {"f": "Three corners of the epidemiologic triangle?", "b": "Agent, host and environment (with a vector sometimes in the centre)."},
+        {"f": "Cholera from a contaminated well is which mode?", "b": "Indirect, vehicle-borne (water)."},
+        {"f": "Measles spreading in a closed room hours after a case left?", "b": "Airborne spread via droplet nuclei."},
+        {"f": "Direct vs indirect transmission?", "b": "Direct: person to person without an intermediary. Indirect: via a vehicle, vector or air."}
+      ],
+      "match": {"q": "Match the disease to its main mode of spread", "pairs": [["Dengue", "Vector-borne (Aedes)"], ["Hepatitis A", "Vehicle-borne (food/water)"], ["Tuberculosis", "Airborne droplet nuclei"], ["Gonorrhoea", "Direct sexual contact"], ["Scrub typhus", "Vector-borne (chigger mite)"]]},
+      "quiz": [
+        {"q": "Malaria spread by <i>Anopheles</i> is an example of:", "o": ["Direct contact", "Vehicle-borne", "Vector-borne", "Airborne"], "a": 2, "why": "The mosquito is a living carrier, i.e. a vector."},
+        {"q": "Which is a host factor?", "o": ["Rainfall", "Virulence of the virus", "Nutritional status", "Housing density"], "a": 2, "why": "Nutrition belongs to the person (host), not the agent or environment."}
+      ]
+    },
+    {
+      "h": "Clinical and Subclinical Disease",
+      "id": "clinical-subclinical",
+      "intro": "Infection does not always mean visible illness. What we see in clinics is only the tip of an iceberg. Many infected people have mild or no symptoms, yet can still matter for spread and immunity.",
+      "points": [
+        "<b>Clinical disease:</b> has signs and symptoms.",
+        "<b>Preclinical disease:</b> not yet apparent but will progress to clinical disease.",
+        "<b>Subclinical disease:</b> never becomes apparent; found only by antibodies or culture.",
+        "<b>Persistent (chronic) infection:</b> the body fails to clear the agent, e.g. hepatitis B carriers.",
+        "<b>Latent infection:</b> agent lies dormant without active multiplication, e.g. herpes viruses, latent TB.",
+        "Infections fall into three classes by severity spectrum: <b>Class A</b> mostly inapparent (TB bacillus); <b>Class B</b> mostly clinical with few deaths (measles); <b>Class C</b> usually fatal (rabies).",
+        "Polio survivors may develop <b>post-polio syndrome</b> decades later, showing that effects can surface long after infection."
+      ],
+      "cards": [
+        {"f": "Preclinical vs subclinical disease?", "b": "Preclinical will progress to clinical disease; subclinical will not become apparent."},
+        {"f": "Example of Class C infection (usually fatal)?", "b": "Rabies."},
+        {"f": "Example of Class A (inapparent infection common)?", "b": "Tubercle bacillus (also polio, hepatitis A in children)."},
+        {"f": "How is subclinical infection detected?", "b": "By serology (antibodies) or culture of the organism."}
+      ],
+      "match": {"q": "Match the infection to its severity class", "pairs": [["Tubercle bacillus", "Class A – mostly inapparent"], ["Measles virus", "Class B – clinical, few deaths"], ["Rabies virus", "Class C – usually fatal"]]},
+      "quiz": [
+        {"q": "A child has antibodies to hepatitis A but never had jaundice. This is:", "o": ["Clinical disease", "Subclinical infection", "Preclinical disease", "Latent TB"], "a": 1, "why": "Infection occurred but never produced illness; only serology shows it."},
+        {"q": "Why do inapparent infections matter to epidemiologists?", "o": ["They never spread", "They can spread infection and build immunity unseen", "They are always fatal", "They are only seen in animals"], "a": 1, "why": "Unseen cases can transmit and also create herd immunity."}
+      ]
+    },
+    {
+      "h": "Carrier Status",
+      "id": "carrier-status",
+      "intro": "A carrier harbours the agent without showing disease but can pass it on. Because carriers feel well, they move freely and spread infection silently. Typhoid Mary is the famous example.",
+      "points": [
+        "<b>Incubatory carrier:</b> sheds the agent during the incubation period, before illness (e.g. measles, diphtheria).",
+        "<b>Convalescent carrier:</b> keeps shedding after recovery (e.g. typhoid, diphtheria).",
+        "<b>Healthy (inapparent) carrier:</b> never has illness but sheds the agent (e.g. polio, meningococcus).",
+        "<b>Chronic carrier:</b> sheds for a long time, months to life (e.g. typhoid gall-bladder carriers, hepatitis B).",
+        "Food handlers who are typhoid carriers can start outbreaks; screening food handlers is a public-health measure in India."
+      ],
+      "cards": [
+        {"f": "What is a carrier?", "b": "A person with no apparent disease who harbours and can transmit the agent."},
+        {"f": "Who was 'Typhoid Mary'?", "b": "A healthy chronic typhoid carrier cook in New York who caused several outbreaks."},
+        {"f": "Chronic carrier of typhoid usually harbours bacteria where?", "b": "In the gall bladder."}
+      ],
+      "match": {"q": "Match carrier type to description", "pairs": [["Incubatory", "Sheds before symptoms begin"], ["Convalescent", "Sheds after recovery"], ["Healthy", "Never ill but sheds"], ["Chronic", "Sheds for months or years"]]},
+      "quiz": [
+        {"q": "A cook recovered from typhoid a year ago still passes <i>Salmonella</i> Typhi in stool. She is a:", "o": ["Incubatory carrier", "Chronic carrier", "Contact", "Case"], "a": 1, "why": "Shedding for over a year after illness makes her a chronic carrier."}
+      ]
+    },
+    {
+      "h": "Endemic, Epidemic, and Pandemic",
+      "id": "endemic-epidemic-pandemic",
+      "intro": "These words describe how much disease is present compared with what is usual. The key reference point is the expected level for that place and time. The same number of cases can be endemic in one place and epidemic in another.",
+      "points": [
+        "<b>Endemic:</b> the usual, constant presence of a disease in an area, e.g. malaria in parts of Odisha.",
+        "<b>Epidemic (outbreak):</b> cases clearly above the expected level for that population and time.",
+        "<b>Pandemic:</b> an epidemic spread across several countries or continents, affecting many people, e.g. influenza 1918, COVID-19.",
+        "Even one case of a long-absent disease (e.g. a smallpox case or a new polio case in India today) counts as an epidemic.",
+        "Epidemics also apply to non-infectious problems, e.g. obesity, diabetes, or opioid overdose.",
+        "Judging an epidemic needs surveillance data to know the baseline."
+      ],
+      "cards": [
+        {"f": "Definition of endemic?", "b": "Habitual presence of a disease in a given area or group."},
+        {"f": "Epidemic compared against what?", "b": "The expected (usual) frequency in that population and time period."},
+        {"f": "Can one case be an epidemic?", "b": "Yes, if the disease is normally absent, e.g. a single wild polio case in India."}
+      ],
+      "quiz": [
+        {"q": "COVID-19 spreading across continents in 2020 was a:", "o": ["Endemic", "Outbreak limited to Wuhan", "Pandemic", "Sporadic cluster"], "a": 2, "why": "Worldwide spread affecting huge numbers defines a pandemic."},
+        {"q": "The word 'epidemic' depends mainly on:", "o": ["The absolute number of cases", "Whether cases exceed the expected level", "Whether deaths occur", "Whether it is infectious"], "a": 1, "why": "An epidemic is any clear excess over the usual level."}
+      ]
+    },
+    {
+      "h": "Immunity and Susceptibility",
+      "id": "immunity-susceptibility",
+      "intro": "How much disease a community has depends on the balance between immune and susceptible people. When susceptibles build up (new births, migration, waning immunity), the stage is set for an outbreak.",
+      "points": [
+        "Immunity comes from past infection or vaccination; susceptibles lack it.",
+        "Births add new susceptibles every year; this is why measles outbreaks recur when coverage slips.",
+        "Movement of susceptible people into an endemic area, or of infected people into a susceptible area, triggers outbreaks.",
+        "Panum's study of measles in the Faroe Islands (1846) showed that older people who had measles in 1781 were protected, evidence of lifelong immunity.",
+        "Waning vaccine immunity (e.g. pertussis) can rebuild the pool of susceptibles."
+      ],
+      "cards": [
+        {"f": "What upsets the immune–susceptible balance?", "b": "New births, migration of susceptibles, waning immunity, or introduction of the agent."},
+        {"f": "What did Panum show in the Faroe Islands?", "b": "Measles infection gives lifelong immunity; those infected decades earlier stayed protected."}
+      ],
+      "quiz": [
+        {"q": "Why do measles outbreaks occur in areas with falling vaccine coverage?", "o": ["The virus mutates", "Susceptibles accumulate", "Carriers increase", "Vectors breed"], "a": 1, "why": "Each unvaccinated birth cohort adds to the pool of susceptibles."}
+      ]
+    },
+    {
+      "h": "Disease Outbreaks",
+      "id": "disease-outbreaks",
+      "intro": "The pattern of an outbreak tells us how people were exposed. A common-vehicle outbreak comes from one shared source. It may involve a single, repeated, or continuous exposure.",
+      "points": [
+        "<b>Common-vehicle exposure:</b> all cases share a source, e.g. a wedding feast or a leaking water pipe.",
+        "Exposure can be <b>single</b> (one meal), <b>multiple</b> (food served several times; intermittent pipe contamination), or <b>continuous</b> (constant leak).",
+        "Single-exposure common-vehicle outbreaks are <b>explosive</b>: cases rise steeply and fall quickly.",
+        "Cases are confined to those who shared the exposure.",
+        "Secondary cases (spread from the first cases) are uncommon in food-borne outbreaks.",
+        "Norovirus is a leading cause of food-borne illness; in India hostel and mid-day-meal outbreaks are frequently reported through IDSP/IHIP."
+      ],
+      "cards": [
+        {"f": "Three features of a single-exposure common-vehicle outbreak?", "b": "Explosive onset, cases limited to the exposed, few secondary cases."},
+        {"f": "A leaking sewer pipe contaminating water intermittently gives which exposure pattern?", "b": "Multiple (intermittent) exposure."}
+      ],
+      "quiz": [
+        {"q": "An epidemic curve with a sharp rise and fall within 2 days after a wedding suggests:", "o": ["Propagated person-to-person outbreak", "Single point-source common-vehicle outbreak", "Continuous source", "Endemic disease"], "a": 1, "why": "One shared exposure gives a tight, explosive curve."}
+      ]
+    },
+    {
+      "h": "Herd Immunity",
+      "id": "herd-immunity",
+      "intro": "When enough people are immune, the chain of transmission breaks and even the unvaccinated are protected. This is herd immunity. It means we need not reach 100% coverage to control a disease.",
+      "points": [
+        "<b>Herd immunity:</b> a group resists spread of an infection because a large share of its members are immune.",
+        "Conditions: agent restricted to <b>one host species</b>; transmission <b>fairly direct</b> person to person; infection or vaccine gives <b>solid immunity</b>.",
+        "It works best when people <b>mix randomly</b>; clusters of unvaccinated people (e.g. a hesitant community) can still have outbreaks.",
+        "No herd immunity for diseases with a non-human reservoir or environmental source, e.g. tetanus.",
+        "Example: polio vaccine prevented more cases than expected from direct protection alone—the gap was the herd effect.",
+        "Herd immunity threshold ≈ 1 − 1/R<sub>0</sub>; for measles (R<sub>0</sub> 12–18) about 92–95% must be immune."
+      ],
+      "cards": [
+        {"f": "Why is there no herd immunity for tetanus?", "b": "Spores live in soil; spread is not person to person."},
+        {"f": "Formula for herd immunity threshold?", "b": "1 − 1/R<sub>0</sub>."},
+        {"f": "Three conditions for herd immunity?", "b": "Single host species, direct transmission, solid immunity (plus random mixing)."},
+        {"f": "HIT if R<sub>0</sub> = 4?", "b": "1 − 1/4 = 0.75, so 75% must be immune."}
+      ],
+      "quiz": [
+        {"q": "Herd immunity will NOT operate well when:", "o": ["Immunity is solid", "The agent has an environmental reservoir", "Transmission is person to person", "Population mixes randomly"], "a": 1, "why": "Other routes of infection bypass the immune 'wall' of people."},
+        {"q": "If R<sub>0</sub> = 5, the herd immunity threshold is:", "o": ["20%", "50%", "80%", "95%"], "a": 2, "why": "1 − 1/5 = 0.8 = 80%."}
+      ],
+      "lesson": "herd"
+    },
+    {
+      "h": "Incubation Period",
+      "id": "incubation-period",
+      "intro": "The incubation period is the time from infection to the first symptom. It varies between people, and its distribution is usually skewed to the right. In a point-source outbreak, the epidemic curve is in fact the distribution of incubation periods.",
+      "points": [
+        "Incubation reflects the time the agent needs to multiply to a level that causes illness.",
+        "Incubation periods differ by disease: hours for staphylococcal food poisoning, days for cholera or dengue, weeks for hepatitis A, months to years for hepatitis B or rabies.",
+        "The distribution is typically <b>log-normal</b>: plotting against log time gives a near-normal curve, making the median easy to find.",
+        "Dose matters: a higher infecting dose often means a shorter incubation and more severe illness (seen in a <i>Salmonella</i> outbreak among conference delegates).",
+        "Knowing incubation helps trace back the exposure time and set quarantine periods.",
+        "MERS (from camels, spread in Saudi Arabia and Korea) showed how travel and hospital spread can carry new agents across borders."
+      ],
+      "cards": [
+        {"f": "Define incubation period.", "b": "Interval from infection (exposure) to onset of clinical illness."},
+        {"f": "Shape of the incubation period distribution?", "b": "Right-skewed; approximately log-normal."},
+        {"f": "In a single-exposure outbreak, the epidemic curve shows…?", "b": "The distribution of incubation periods."}
+      ],
+      "quiz": [
+        {"q": "The best single summary of a skewed incubation distribution is the:", "o": ["Mean", "Median", "Range", "Mode only"], "a": 1, "why": "The median resists distortion by the long right tail."},
+        {"q": "Symptoms began 2–6 hours after a feast. Likely agent?", "o": ["Hepatitis A", "Staphylococcal enterotoxin", "Typhoid", "Cholera"], "a": 1, "why": "Preformed toxin gives a very short incubation of a few hours."}
+      ]
+    },
+    {
+      "h": "Exploring Occurrence of Disease",
+      "id": "exploring-occurrence",
+      "intro": "When disease rises above the usual level, we describe it by three questions: Who? When? Where? This descriptive step produces clues (hypotheses) about causes.",
+      "points": [
+        "<b>Who (person):</b> age, sex, ethnicity, occupation, behaviours such as smoking.",
+        "<b>When (time):</b> secular trends over years, seasonal cycles, and short-term clusters.",
+        "<b>Where (place):</b> regions, urban vs rural, specific buildings or wards.",
+        "Sex differences in reported rates can reflect under-reporting, e.g. women with gonorrhoea are more often asymptomatic.",
+        "A rise in pertussis despite vaccination pointed to waning immunity; seasonal peaks of dengue after monsoon are a 'when' clue in India.",
+        "Three critical outbreak variables: time of exposure, time of onset, incubation period—knowing any two gives the third."
+      ],
+      "cards": [
+        {"f": "Three descriptive questions in exploring disease?", "b": "Who was affected? When? Where?"},
+        {"f": "If onset and incubation period are known, what can you find?", "b": "The likely time of exposure."},
+        {"f": "Example of a 'time' pattern in India?", "b": "Post-monsoon rise of dengue and malaria."}
+      ],
+      "match": {"q": "Match the observation to the descriptive dimension", "pairs": [["More cases in males aged 20–40", "Person"], ["Cases rise every August–October", "Time"], ["Cases cluster around one hand pump", "Place"]]},
+      "quiz": [
+        {"q": "Time of onset is known and the incubation period is known. You can estimate:", "o": ["The agent", "The time of exposure", "The attack rate", "Herd immunity"], "a": 1, "why": "Subtracting incubation from onset gives the exposure time."}
+      ]
+    },
+    {
+      "h": "Attack Rate",
+      "id": "attack-rate",
+      "intro": "The attack rate is the proportion of exposed people who fall ill during an outbreak. Comparing attack rates between those who did and did not eat a food points to the culprit. The secondary attack rate measures spread from the first cases to their contacts.",
+      "points": [
+        "<b>Attack rate</b> = people at risk who develop the illness ÷ total people at risk.",
+        "<b>Food-specific attack rate</b> = ill among those who ate a food ÷ all who ate that food.",
+        "Time is not written into the attack rate because the illness is acute and the period is implied.",
+        "<b>Primary case:</b> infected from the common source. <b>Secondary case:</b> infected by a primary case.",
+        "<b>Secondary attack rate (SAR)</b> = new cases among exposed susceptible contacts ÷ number of susceptible contacts (exclude the primary case).",
+        "SAR tells us how readily infection passes between people, often measured in households; it also helps study family clustering of non-infectious disease."
+      ],
+      "cards": [
+        {"f": "Formula: food-specific attack rate?", "b": "Ill persons who ate the food ÷ all persons who ate the food × 100."},
+        {"f": "Who goes in the SAR denominator?", "b": "Susceptible contacts of the primary case (primary case excluded)."},
+        {"f": "Worked: 120 ate biryani, 84 fell ill. Attack rate?", "b": "84/120 = 70%."},
+        {"f": "Household of 6; 1 primary case; 1 already immune; 2 fall ill. SAR?", "b": "Susceptibles = 6 − 1 − 1 = 4; SAR = 2/4 = 50%."}
+      ],
+      "order": {"q": "Steps to calculate a secondary attack rate", "items": ["Identify the primary case", "List household contacts", "Remove the primary case and immune contacts", "Count new cases among susceptibles within one incubation period", "Divide cases by susceptibles"]},
+      "quiz": [
+        {"q": "At a school lunch, 40 of 50 who ate curd rice fell ill; 5 of 50 who did not eat it fell ill. The most likely source is curd rice because:", "o": ["Many ate it", "The attack rate is far higher in eaters (80%) than non-eaters (10%)", "It was served last", "Non-eaters also fell ill"], "a": 1, "why": "A large difference in food-specific attack rates points to the vehicle."},
+        {"q": "The secondary attack rate mainly measures:", "o": ["Case fatality", "Person-to-person spread", "Incubation period", "Prevalence"], "a": 1, "why": "It captures how often contacts catch the disease from a primary case."}
+      ],
+      "lesson": "rates"
+    },
+    {
+      "h": "Outbreak Investigation",
+      "id": "outbreak-investigation",
+      "intro": "Investigating an outbreak follows a logical set of steps, though the order may flex. The aim is to confirm the outbreak, find the source and stop it. Cross-tabulating food items is a powerful trick for finding the vehicle.",
+      "points": [
+        "Confirm the outbreak: define cases (numerator) and population at risk (denominator); check cases exceed expected; compute attack rates.",
+        "Describe cases by time and place, looking for time–place interactions.",
+        "Look for combinations of variables (e.g. ate food A and food B).",
+        "Form hypotheses from existing knowledge, analogy with known diseases, and outbreak findings.",
+        "Test hypotheses: further analysis, often case-control comparisons; collect more data as needed.",
+        "Recommend control measures for the current outbreak and prevention of future ones.",
+        "Write a report and communicate to policy makers and the public.",
+        "<b>Cross-tabulation</b> example: in a jail sore-throat outbreak, a drink and egg salad both looked suspect; tabulating each combination showed egg salad was the culprit."
+      ],
+      "cards": [
+        {"f": "What is cross-tabulation in an outbreak?", "b": "Tabulating attack rates for each combination of two exposures to see which one explains the illness."},
+        {"f": "First step in outbreak investigation?", "b": "Establish that an outbreak exists (and verify the diagnosis)."},
+        {"f": "Two targets of control measures?", "b": "Stop the current outbreak and prevent similar ones in future."}
+      ],
+      "order": {"q": "Put the steps of outbreak investigation in order", "items": ["Define and confirm the outbreak", "Describe cases by time and place", "Look for combinations of variables", "Develop hypotheses", "Test hypotheses", "Recommend control measures", "Write the report", "Communicate findings"]},
+      "table": {"head": ["Ate salad?", "Ate drink?", "Attack rate pattern (illustrative)"], "rows": [["Yes", "Yes", "High"], ["Yes", "No", "High"], ["No", "Yes", "Low"], ["No", "No", "Low"]]},
+      "quiz": [
+        {"q": "In a cross-tab, attack rate is high whenever the salad was eaten, regardless of the drink. Conclusion?", "o": ["Drink is the vehicle", "Salad is the vehicle", "Both equally", "Neither"], "a": 1, "why": "Illness follows the salad in every stratum of the drink."},
+        {"q": "Which comes right after describing cases by time, place and person?", "o": ["Write report", "Develop hypotheses", "Recommend control", "Close the investigation"], "a": 1, "why": "Descriptive findings generate hypotheses to test."}
+      ]
+    }
+  ]
+}

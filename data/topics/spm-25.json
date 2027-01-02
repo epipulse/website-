@@ -1,0 +1,1204 @@
+{
+  "id": "spm-25",
+  "book": "park",
+  "n": 25,
+  "title": "International Health",
+  "summary": "How international health work grew from quarantine to the World Health Organization, how WHO is built and what it does, and the roles of UN, bilateral and non-governmental agencies that support health in India.",
+  "news": [
+    "world health organization",
+    "who",
+    "world health assembly",
+    "international health regulations",
+    "pandemic agreement",
+    "unicef",
+    "unfpa",
+    "undp",
+    "fao",
+    "ilo",
+    "world bank health",
+    "usaid",
+    "red cross",
+    "global health funding",
+    "searo",
+    "rockefeller foundation",
+    "ngo health",
+    "humanitarian aid",
+    "world health day"
+  ],
+  "pages": "PDF pages 1030–1037",
+  "sections": [
+    {
+      "h": "Introduction: quarantine and the origin of international health work",
+      "id": "intro",
+      "intro": "Diseases ignore borders, so one country's epidemic threatens all others. Plague and cholera historically spread along trade routes. Early efforts to stop them took the form of quarantine, which marks the start of international health work.",
+      "points": [
+        "<b>Paul Russell</b> famously remarked that no earthly thing is as international as disease.",
+        "<b>Quarantine</b> began in <b>14th-century Europe</b> to keep out plague.",
+        "Suspect ships, crews, travellers and goods were held for <b>40 days</b>, on the idea that hidden disease would either show up or die out in that time.",
+        "Countries adopted quarantine but each used its own rules.",
+        "It largely <b>failed</b>, because the cause and spread of disease were not yet understood.",
+        "The long detention hurt <b>trade and travel</b>, which pushed nations towards shared agreements and international conferences."
+      ],
+      "cards": [
+        {
+          "f": "Length of the original quarantine",
+          "b": "40 days (the word comes from the Italian for 'forty')."
+        },
+        {
+          "f": "Century and disease for which quarantine was introduced",
+          "b": "14th century, Europe — against plague."
+        },
+        {
+          "f": "Why did early quarantine fail?",
+          "b": "Lack of scientific knowledge of disease causation and spread; it also obstructed trade and travel."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The original quarantine period was:",
+          "o": [
+            "14 days",
+            "21 days",
+            "40 days",
+            "60 days"
+          ],
+          "a": 2,
+          "why": "Ships and travellers were held for 40 days."
+        }
+      ]
+    },
+    {
+      "h": "Early international health organizations (1851–1946)",
+      "id": "early-organizations",
+      "intro": "Between 1851 and the Second World War, nations held conferences and set up agencies to coordinate disease control. Each was a step towards a single world health body. WHO inherited their work and methods.",
+      "points": [
+        "<b>First International Sanitary Conference, Paris, 1851:</b> mainly European states plus Turkey; aimed to make quarantine uniform. It drafted a 137-article sanitary code on cholera, plague and yellow fever, but only three countries ratified it, so it never came into force. Ten conferences between 1851 and 1902 also failed to agree.",
+        "<b>Pan American Sanitary Bureau (PASB), 1902:</b> the <b>world's first international health agency</b>; Pan American Sanitary Code signed 1924; became PASO in 1947, WHO's regional office for the Americas from 1949, and <b>PAHO</b> in 1958 (headquarters Washington, D.C.).",
+        "<b>Office International d'Hygiène Publique (OIHP), 1907 — 'Paris Office':</b> spread information on communicable diseases and supervised quarantine; about 60 countries including British India joined; it had no field staff; absorbed into WHO by 1950.",
+        "<b>League of Nations Health Organization (1923):</b> went beyond quarantine to nutrition, housing, rural hygiene, training and standardising biologicals; began periodic epidemiological reports; set up the <b>Far Eastern Bureau at Singapore</b>; introduced expert committees. The Weekly Epidemiological Record continued even after the League dissolved in 1939.",
+        "Attempts to merge OIHP, PASB and the League's Health Organization failed; all three ran side by side between the wars.",
+        "<b>UNRRA, 1943:</b> post-war relief; checked typhus, supported malaria control in Greece and Italy and began the Sardinia malaria eradication campaign with the Rockefeller Foundation. Ended in 1946; its health work passed to WHO's Interim Commission."
+      ],
+      "table": {
+        "head": [
+          "Year",
+          "Body / event",
+          "Key point"
+        ],
+        "rows": [
+          [
+            "1851",
+            "First International Sanitary Conference (Paris)",
+            "Tried to standardise quarantine; code never enforced"
+          ],
+          [
+            "1902",
+            "Pan American Sanitary Bureau",
+            "First international health agency; now PAHO"
+          ],
+          [
+            "1907",
+            "OIHP ('Paris Office')",
+            "Disease information and quarantine supervision"
+          ],
+          [
+            "1923",
+            "Health Organization of the League of Nations",
+            "Wider scope; epidemiological reports; Singapore bureau"
+          ],
+          [
+            "1943",
+            "UNRRA",
+            "War relief; typhus and malaria control"
+          ],
+          [
+            "1948",
+            "WHO",
+            "Single world intergovernmental health agency"
+          ]
+        ]
+      },
+      "order": {
+        "q": "Put these milestones of international health in order",
+        "items": [
+          "First International Sanitary Conference",
+          "Pan American Sanitary Bureau",
+          "Office International d'Hygiène Publique",
+          "Health Organization of the League of Nations",
+          "UNRRA",
+          "World Health Organization"
+        ]
+      },
+      "cards": [
+        {
+          "f": "World's first international health agency",
+          "b": "Pan American Sanitary Bureau (1902)."
+        },
+        {
+          "f": "What was the 'Paris Office'?",
+          "b": "Office International d'Hygiène Publique (OIHP), set up in 1907."
+        },
+        {
+          "f": "PASB → ? → ? ",
+          "b": "PASB (1902) → PASO (1947) → WHO regional office for the Americas (1949) → PAHO (1958)."
+        },
+        {
+          "f": "Bureau set up by the League's Health Organization in Asia",
+          "b": "Far Eastern Bureau, Singapore."
+        },
+        {
+          "f": "What happened to UNRRA's health work in 1946?",
+          "b": "Taken over by the Interim Commission of WHO."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The first international sanitary conference was held in 1851 at:",
+          "o": [
+            "Geneva",
+            "London",
+            "Paris",
+            "Vienna"
+          ],
+          "a": 2,
+          "why": "It met in Paris and tried to make quarantine uniform."
+        },
+        {
+          "q": "Which body is regarded as the world's first international health agency?",
+          "o": [
+            "OIHP",
+            "Pan American Sanitary Bureau",
+            "League of Nations Health Organization",
+            "UNRRA"
+          ],
+          "a": 1,
+          "why": "PASB was founded in 1902, before the Paris Office (1907)."
+        }
+      ]
+    },
+    {
+      "h": "Birth of the WHO",
+      "id": "birth-of-who",
+      "intro": "The idea of WHO was raised in 1945, when the United Nations itself was being founded. A constitution was drafted in 1946 and WHO formally came into being in 1948. It brought the scattered earlier efforts under one roof.",
+      "points": [
+        "<b>April 1945, San Francisco</b> (UN founding conference): <b>Brazil and China</b> proposed an international health organization.",
+        "<b>1946, New York:</b> an International Health Conference drew up the constitution and formed an <b>Interim Commission</b>.",
+        "The Interim Commission did urgent work until enough UN member states ratified the constitution.",
+        "Ratifications were complete by <b>7 April 1948</b> — WHO's formal start as a UN specialised agency.",
+        "WHO represents the culmination of efforts to create one worldwide intergovernmental health agency."
+      ],
+      "order": {
+        "q": "Order the steps in the birth of WHO",
+        "items": [
+          "Brazil and China propose a health body at San Francisco (1945)",
+          "Constitution drafted at International Health Conference, New York (1946)",
+          "Interim Commission carries out urgent tasks",
+          "Constitution comes into force; WHO formally exists (7 April 1948)"
+        ]
+      },
+      "cards": [
+        {
+          "f": "Which countries proposed setting up WHO?",
+          "b": "Brazil and China, at the 1945 San Francisco conference."
+        },
+        {
+          "f": "Date WHO formally came into existence",
+          "b": "7 April 1948."
+        },
+        {
+          "f": "Body that bridged 1946–1948",
+          "b": "The Interim Commission."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The proposal to create an international health organization at the 1945 San Francisco conference came from:",
+          "o": [
+            "USA and UK",
+            "Brazil and China",
+            "India and France",
+            "USSR and Canada"
+          ],
+          "a": 1,
+          "why": "Representatives of Brazil and China made the proposal."
+        }
+      ]
+    },
+    {
+      "h": "World Health Organization: Objective",
+      "id": "who-objective",
+      "intro": "WHO is the UN's specialised, non-political health agency, based in Geneva. Its constitution, which came into force on 7 April 1948, opens with the famous definition of health. That date is marked each year as World Health Day.",
+      "points": [
+        "Constitution drafted in 1946 by the <b>Technical Preparatory Committee</b> chaired by <b>René Sand</b>; approved by <b>51 nations</b> in New York.",
+        "<b>World Health Day: 7 April</b>, each year with a theme.",
+        "<b>Objective:</b> attainment by all peoples of the <b>highest possible level of health</b>; operationally, a level that lets people lead a <b>socially and economically productive life</b>.",
+        "<b>Definition of health</b> (preamble): complete physical, mental and social well-being, not merely absence of disease or infirmity.",
+        "Other preamble ideas: health is a <b>fundamental right</b> regardless of race, religion, politics or economic status; health of all is basic to peace and security; unequal development is a shared danger; healthy child development is basic; informed public cooperation matters; <b>governments are responsible</b> for their people's health.",
+        "WHO is <b>unique</b> among UN agencies: its own constitution, governing bodies, membership and budget — part of the UN but <b>not subordinate</b> to it.",
+        "Shaped by <b>Alma-Ata 1978</b> (primary health care, a common charter with UNICEF), <b>Health for All by 2000</b> and the <b>Millennium Development Goals</b> (per Park 27th ed.; MDGs have since been replaced by the Sustainable Development Goals)."
+      ],
+      "cards": [
+        {
+          "f": "WHO headquarters",
+          "b": "Geneva, Switzerland."
+        },
+        {
+          "f": "Chair of the committee that drafted WHO's constitution",
+          "b": "René Sand (Technical Preparatory Committee, 1946)."
+        },
+        {
+          "f": "WHO definition of health",
+          "b": "Complete physical, mental and social well-being — not merely absence of disease or infirmity."
+        },
+        {
+          "f": "Why is WHO 'unique' among UN specialised agencies?",
+          "b": "It has its own constitution, governing bodies, membership and budget; part of, but not subordinate to, the UN."
+        },
+        {
+          "f": "World Health Day",
+          "b": "7 April — the date WHO's constitution came into force (1948)."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "World Health Day is observed on:",
+          "o": [
+            "1 December",
+            "7 April",
+            "31 May",
+            "10 October"
+          ],
+          "a": 1,
+          "why": "It marks the constitution coming into force on 7 April 1948."
+        },
+        {
+          "q": "The WHO constitution was approved in 1946 by an International Health Conference of how many nations?",
+          "o": [
+            "26",
+            "51",
+            "56",
+            "194"
+          ],
+          "a": 1,
+          "why": "51 nations approved it in New York; 56 is WHO's membership in 1948."
+        }
+      ],
+      "tool": {
+        "href": "public_health_days.html",
+        "text": "Public health days explained"
+      }
+    },
+    {
+      "h": "Membership",
+      "id": "membership",
+      "intro": "Any country can join WHO. WHO membership and UN membership overlap but are not identical. Territories that do not run their own foreign affairs can join as associate members.",
+      "points": [
+        "Membership is <b>open to all countries</b>.",
+        "Example of the difference: <b>Switzerland</b> joined WHO long before it joined the UN (Park describes it as a WHO member but not a UN member; Switzerland joined the UN in 2002 — check).",
+        "<b>Associate members</b> take part in discussions but <b>cannot vote</b>.",
+        "Every member pays a yearly contribution and can receive WHO's services and help.",
+        "Growth: <b>56 members in 1948</b> → <b>194 member states and 2 associate members</b> now (per Park 27th ed.; check current figures)."
+      ],
+      "cards": [
+        {
+          "f": "WHO members in 1948",
+          "b": "56."
+        },
+        {
+          "f": "WHO membership now (per Park)",
+          "b": "194 member states and 2 associate members."
+        },
+        {
+          "f": "Can associate members vote?",
+          "b": "No — they participate without a vote."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Associate members of WHO:",
+          "o": [
+            "Vote but do not pay",
+            "Participate without a vote",
+            "Sit on the Executive Board",
+            "Appoint the Director-General"
+          ],
+          "a": 1,
+          "why": "They join deliberations but have no vote."
+        }
+      ]
+    },
+    {
+      "h": "Work of WHO",
+      "id": "work-of-who",
+      "intro": "WHO's first constitutional job is to direct and coordinate international health work. Member states use it to agree priorities, policies, targets and strategies together. It also sets international health standards across eight broad areas.",
+      "points": [
+        "<b>1. Prevention and control of specific diseases:</b> smallpox eradication is the showcase; now leading the fight against polio. Runs surveillance of diseases under the <b>International Health Regulations</b> via the <b>Weekly Epidemiological Record</b>; also covers NCDs, vector biology, drug quality and the <b>Expanded Programme on Immunization</b>.",
+        "The IHR aim for maximum protection against international disease spread with <b>minimum interference with world traffic</b>.",
+        "<b>2. Development of comprehensive health services:</b> WHO's <b>most important single function</b> — national health policy, PHC-based systems, manpower, management and <b>Appropriate Technology for Health</b>.",
+        "<b>3. Family health</b> (since 1970): MCH, human reproduction, nutrition and health education.",
+        "<b>4. Environmental health:</b> air, water and food quality, occupational health, radiation and new technological hazards.",
+        "<b>5. Health statistics:</b> Weekly Epidemiological Record, World Health Statistics publications, and the <b>International Classification of Diseases</b>, revised about every 10 years; ICD-10 effective 1 January 1993 (per Park 27th ed.; ICD-11 has been in effect since 1 January 2022).",
+        "<b>6. Biomedical research:</b> WHO stimulates and coordinates rather than doing research itself — collaborating centres, grants, advisory committees, and the <b>TDR</b> programme, which targets malaria, schistosomiasis, trypanosomiasis, filariasis, leishmaniasis and leprosy.",
+        "<b>7. Health literature and information</b> (WHO library is a MEDLARS satellite centre) and <b>8. Cooperation with other organizations</b>."
+      ],
+      "cards": [
+        {
+          "f": "WHO's first constitutional function",
+          "b": "Directing and coordinating all international health work."
+        },
+        {
+          "f": "WHO's most important single function",
+          "b": "Promoting national health policy and comprehensive national health programmes (development of comprehensive health services)."
+        },
+        {
+          "f": "Six diseases targeted by WHO's tropical diseases research and training programme (TDR)",
+          "b": "Malaria, schistosomiasis, trypanosomiasis, filariasis, leishmaniasis, leprosy."
+        },
+        {
+          "f": "Aim of the International Health Regulations",
+          "b": "Maximum security against international spread of disease with minimum interference with world traffic."
+        },
+        {
+          "f": "Does WHO conduct research itself?",
+          "b": "No — it stimulates and coordinates research through collaborating centres and grants."
+        }
+      ],
+      "match": {
+        "q": "Match the WHO work area to an example",
+        "pairs": [
+          [
+            "Prevention and control of specific diseases",
+            "Smallpox eradication"
+          ],
+          [
+            "Comprehensive health services",
+            "Appropriate Technology for Health"
+          ],
+          [
+            "Health statistics",
+            "International Classification of Diseases"
+          ],
+          [
+            "Biomedical research",
+            "Tropical diseases research programme (TDR)"
+          ],
+          [
+            "Health literature and information",
+            "MEDLARS satellite library"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "Which disease is NOT among the six targeted by the WHO tropical diseases research programme?",
+          "o": [
+            "Leprosy",
+            "Filariasis",
+            "Tuberculosis",
+            "Leishmaniasis"
+          ],
+          "a": 2,
+          "why": "The six are malaria, schistosomiasis, trypanosomiasis, filariasis, leishmaniasis and leprosy."
+        },
+        {
+          "q": "According to Park, the most important single function of WHO is:",
+          "o": [
+            "Publishing ICD",
+            "Developing comprehensive national health services",
+            "Funding hospitals",
+            "Vaccine manufacture"
+          ],
+          "a": 1,
+          "why": "Support for national health policy and programmes is singled out as its most important function."
+        }
+      ]
+    },
+    {
+      "h": "Structure",
+      "id": "structure",
+      "intro": "WHO works through three main organs — the Assembly, the Board and the Secretariat. The Assembly makes policy, the Board puts it into effect, and the Secretariat does the technical work. Learn their composition and meeting times.",
+      "points": [
+        "<b>World Health Assembly</b> — the 'Health Parliament' and <b>supreme governing body</b>; meets <b>every year, usually in May</b>, mostly in Geneva; <b>one vote per member state</b>.",
+        "Assembly functions: set international health policy and programmes; review the past year; <b>approve the budget</b>; elect member states that nominate Board members; <b>appoint the Director-General</b> on the Board's nomination. Technical discussions are held at each Assembly.",
+        "<b>Executive Board</b> — grew from 18 to 24, 30, then 31 (1976, at least three per region); now <b>34 members</b>.",
+        "Board members must be <b>technically qualified in health</b>; designated by, but not representing, their governments; serve 3 years; <b>one-third renewed yearly</b>.",
+        "The Board meets <b>at least twice a year</b> (January and after the May Assembly), carries out Assembly decisions and can act itself in <b>emergencies</b> like epidemics, floods or earthquakes.",
+        "<b>Secretariat</b> — headed by the <b>Director-General</b>, the chief technical and administrative officer; supports members' national health programmes.",
+        "Staff grew from 250 (1948) to 4475 (1985) and about 8000 by 2010; Park lists 5 Assistant Directors-General and 14 divisions as of 1985 (historical; check WHO's current structure)."
+      ],
+      "table": {
+        "head": [
+          "Organ",
+          "Nature",
+          "Meets",
+          "Key facts"
+        ],
+        "rows": [
+          [
+            "World Health Assembly",
+            "Supreme policy body ('Health Parliament')",
+            "Once a year, usually May",
+            "One vote per member; approves budget; appoints DG"
+          ],
+          [
+            "Executive Board",
+            "Executive arm of the Assembly",
+            "At least twice a year",
+            "34 health-qualified members; 1/3 renewed yearly; emergency powers"
+          ],
+          [
+            "Secretariat",
+            "Technical and administrative staff",
+            "Permanent",
+            "Headed by Director-General"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "f": "Supreme governing body of WHO",
+          "b": "The World Health Assembly."
+        },
+        {
+          "f": "Number of Executive Board members now (per Park)",
+          "b": "34."
+        },
+        {
+          "f": "Who appoints the WHO Director-General?",
+          "b": "The World Health Assembly, on nomination by the Executive Board."
+        },
+        {
+          "f": "What fraction of the Executive Board changes each year?",
+          "b": "One-third."
+        },
+        {
+          "f": "Chief technical and administrative officer of WHO",
+          "b": "The Director-General."
+        }
+      ],
+      "match": {
+        "q": "Match the WHO organ to its feature",
+        "pairs": [
+          [
+            "World Health Assembly",
+            "Meets yearly in May, approves budget"
+          ],
+          [
+            "Executive Board",
+            "Can act directly in emergencies"
+          ],
+          [
+            "Secretariat",
+            "Headed by the Director-General"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "The WHO Executive Board currently has how many members?",
+          "o": [
+            "18",
+            "24",
+            "31",
+            "34"
+          ],
+          "a": 3,
+          "why": "It rose from 18 to 24, 30, 31 and now 34."
+        },
+        {
+          "q": "The World Health Assembly usually meets:",
+          "o": [
+            "Every January",
+            "Every May",
+            "Twice a year",
+            "Every two years"
+          ],
+          "a": 1,
+          "why": "It meets annually, usually in May, in Geneva."
+        }
+      ]
+    },
+    {
+      "h": "Regions",
+      "id": "regions",
+      "intro": "WHO works through six regional organisations, each fitted to local health needs. Each has a Regional Director and a Regional Committee of member states that meets once a year. India belongs to the South-East Asia Region, whose office is in New Delhi.",
+      "points": [
+        "Six regions and headquarters — South-East Asia: <b>New Delhi</b>; Africa: <b>Brazzaville</b>; Americas: <b>Washington, D.C.</b>; Europe: <b>Copenhagen</b>; Eastern Mediterranean: <b>Alexandria</b> (per Park; the EMRO office is now in Cairo — check); Western Pacific: <b>Manila</b>.",
+        "Regional offices are an <b>integral part</b> of WHO and help carry out its policies.",
+        "The <b>Regional Committee</b> meets yearly to review and plan regional work; the Director-General merges regional plans into the global plan.",
+        "<b>SEARO</b> sits at World Health House, Indraprastha Estate, New Delhi.",
+        "SEARO has <b>11 members</b> per Park: Bangladesh, Bhutan, India, Indonesia, DPR Korea, Maldives, Myanmar, Nepal, Sri Lanka, Thailand, Timor-Leste (check current guidelines: Indonesia's move to the Western Pacific Region was approved in 2025).",
+        "India joined SEARO in <b>1948</b> (with Myanmar and Sri Lanka); <b>Thailand (1947)</b> was earliest and <b>Timor-Leste (2002)</b> the latest.",
+        "SEARO activities include malaria and TB control, lab services and vaccine production, MCH, nursing, environmental health, nutrition, mental and dental health, drug quality control and medical education."
+      ],
+      "table": {
+        "head": [
+          "WHO region",
+          "Headquarters"
+        ],
+        "rows": [
+          [
+            "South-East Asia (SEARO)",
+            "New Delhi, India"
+          ],
+          [
+            "Africa (AFRO)",
+            "Brazzaville, Congo"
+          ],
+          [
+            "Americas (AMRO/PAHO)",
+            "Washington, D.C., USA"
+          ],
+          [
+            "Europe (EURO)",
+            "Copenhagen, Denmark"
+          ],
+          [
+            "Eastern Mediterranean (EMRO)",
+            "Alexandria, Egypt (per Park; now Cairo)"
+          ],
+          [
+            "Western Pacific (WPRO)",
+            "Manila, Philippines"
+          ]
+        ]
+      },
+      "match": {
+        "q": "Match the WHO region to its headquarters",
+        "pairs": [
+          [
+            "South-East Asia",
+            "New Delhi"
+          ],
+          [
+            "Africa",
+            "Brazzaville"
+          ],
+          [
+            "Americas",
+            "Washington, D.C."
+          ],
+          [
+            "Europe",
+            "Copenhagen"
+          ],
+          [
+            "Eastern Mediterranean",
+            "Alexandria (Park) / Cairo"
+          ],
+          [
+            "Western Pacific",
+            "Manila"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "f": "How many WHO regions?",
+          "b": "Six."
+        },
+        {
+          "f": "Headquarters of WHO SEARO",
+          "b": "New Delhi (World Health House, Indraprastha Estate)."
+        },
+        {
+          "f": "Number of SEARO members per Park",
+          "b": "11 (check current count)."
+        },
+        {
+          "f": "Newest SEARO member",
+          "b": "Timor-Leste (2002)."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The WHO Regional Office for Africa is located at:",
+          "o": [
+            "Nairobi",
+            "Brazzaville",
+            "Cairo",
+            "Addis Ababa"
+          ],
+          "a": 1,
+          "why": "AFRO is in Brazzaville, Congo."
+        },
+        {
+          "q": "Which country is NOT a SEARO member as listed in Park?",
+          "o": [
+            "Bhutan",
+            "Pakistan",
+            "Maldives",
+            "Timor-Leste"
+          ],
+          "a": 1,
+          "why": "Pakistan belongs to the Eastern Mediterranean Region."
+        }
+      ]
+    },
+    {
+      "h": "UNICEF",
+      "id": "unicef",
+      "intro": "UNICEF began in 1946 to help children in war-hit countries and became a permanent fund in 1953. It works closely with WHO on mother and child health. Its GOBI strategy is a favourite exam topic.",
+      "points": [
+        "Founded <b>1946</b> by the UN General Assembly as the <b>UN International Children's Emergency Fund</b>; renamed <b>UN Children's Fund</b> in <b>1953</b>, keeping the initials.",
+        "<b>HQ: New York</b>. Regional office for the South Central Asian region (India and neighbours) in <b>Kathmandu</b>; governed by a <b>36-nation Executive Board</b> (per Park 27th ed., as in 2010; check current details).",
+        "Shifted from single-disease campaigns to the <b>'whole child'</b> approach and <b>country health programming</b>.",
+        "<b>Content of services:</b> (a) child health — vaccines and sera, India's BCG programme, penicillin plant near Pune, rural water supply; (b) child nutrition — low-cost protein foods, applied nutrition with FAO, dairy plants, vitamin A, iodised salt, iron–folate; (c) family and child welfare; (d) formal and non-formal education with UNESCO.",
+        "<b>GOBI:</b> <b>G</b>rowth charts, <b>O</b>ral rehydration, <b>B</b>reast feeding, <b>I</b>mmunization (against measles, diphtheria, polio, pertussis, tetanus, TB).",
+        "<b>Urban Basic Services</b> since <b>1976</b> for children and women in low-income urban areas.",
+        "UNICEF and WHO are full partners in <b>primary health care</b>."
+      ],
+      "cards": [
+        {
+          "f": "UNICEF — year founded and original name",
+          "b": "1946; United Nations International Children's Emergency Fund."
+        },
+        {
+          "f": "Year UNICEF became the 'UN Children's Fund'",
+          "b": "1953."
+        },
+        {
+          "f": "GOBI stands for",
+          "b": "Growth charts, Oral rehydration, Breast feeding, Immunization."
+        },
+        {
+          "f": "UNICEF headquarters",
+          "b": "New York."
+        },
+        {
+          "f": "UNICEF's Urban Basic Services began in",
+          "b": "1976."
+        }
+      ],
+      "match": {
+        "q": "Match each GOBI letter",
+        "pairs": [
+          [
+            "G",
+            "Growth charts"
+          ],
+          [
+            "O",
+            "Oral rehydration"
+          ],
+          [
+            "B",
+            "Breast feeding"
+          ],
+          [
+            "I",
+            "Immunization"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "In the GOBI campaign, 'O' stands for:",
+          "o": [
+            "Obesity control",
+            "Oral rehydration",
+            "Opportunistic infection care",
+            "Oral polio only"
+          ],
+          "a": 1,
+          "why": "O is oral rehydration to treat mild and moderate dehydration."
+        },
+        {
+          "q": "UNICEF's headquarters is at:",
+          "o": [
+            "Geneva",
+            "Rome",
+            "New York",
+            "Paris"
+          ],
+          "a": 2,
+          "why": "UNICEF is based at UN headquarters in New York."
+        }
+      ]
+    },
+    {
+      "h": "UNDP",
+      "id": "undp",
+      "intro": "The UN Development Programme, set up in 1966, is the main source of money for technical assistance. Rich and poor UN members pledge funds to it every year. Health is one of many sectors it supports.",
+      "points": [
+        "Established <b>1966</b>.",
+        "<b>Main source of funds for technical assistance</b> in the UN system.",
+        "Members meet <b>annually</b> to pledge contributions.",
+        "Aim: help poorer countries develop their <b>human and natural resources</b>.",
+        "Projects span agriculture, industry, education, science, health and social welfare."
+      ],
+      "cards": [
+        {
+          "f": "UNDP — year established",
+          "b": "1966."
+        },
+        {
+          "f": "UNDP's distinctive role",
+          "b": "Main source of funds for technical assistance."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The main UN source of funds for technical assistance is:",
+          "o": [
+            "UNICEF",
+            "UNDP",
+            "ILO",
+            "FAO"
+          ],
+          "a": 1,
+          "why": "UNDP funds technical assistance across sectors."
+        }
+      ]
+    },
+    {
+      "h": "UN Fund for Population Activities",
+      "id": "unfpa",
+      "intro": "UNFPA has supported India's health and family welfare work since 1974. It funds national schemes and intensive area projects. (The agency is now called the United Nations Population Fund but keeps the initials UNFPA.)",
+      "points": [
+        "Assisting India since <b>1974</b>.",
+        "<b>Area Projects</b> to strengthen rural health and family welfare infrastructure in <b>11 districts of Bihar and 4 of Rajasthan</b> (per Park 27th ed.; historical).",
+        "Inputs aim to build national capacity to <b>manufacture contraceptives</b>.",
+        "Supports <b>population education</b>, organised-sector projects and better programme management.",
+        "Improves grassroots health worker output and introduces <b>innovative approaches to family planning and MCH</b>."
+      ],
+      "cards": [
+        {
+          "f": "UNFPA assistance to India began in",
+          "b": "1974."
+        },
+        {
+          "f": "Two main UNFPA thrusts in India",
+          "b": "Family planning / contraceptive capacity and MCH services (plus population education)."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "UNFPA's work in India mainly concerns:",
+          "o": [
+            "Labour standards",
+            "Family planning and population activities",
+            "Food production",
+            "Road building loans"
+          ],
+          "a": 1,
+          "why": "UNFPA focuses on population, family planning and MCH."
+        }
+      ]
+    },
+    {
+      "h": "FAO",
+      "id": "fao",
+      "intro": "The Food and Agriculture Organization was set up in 1945 and is based in Rome. It was the first UN specialised agency. Its core concern is producing enough food and making sure it reaches those who need it.",
+      "points": [
+        "Formed <b>1945</b>; <b>HQ Rome</b>; the <b>first UN specialised agency</b> (per Park).",
+        "<b>Aims:</b> raise living standards; improve nutrition worldwide; make farming, forestry and fisheries more efficient; improve rural life — widening opportunity for productive work.",
+        "Prime concern: food production that keeps pace with population growth, and food reaching the needy in the right amount and balance.",
+        "<b>Freedom from Hunger Campaign (FFHC), 1960</b> — fight malnutrition through information and education.",
+        "Partners in <b>Applied Nutrition Programmes</b>; joint <b>WHO/FAO expert committees</b> on nutrition surveys, training and research on brucellosis and other zoonoses."
+      ],
+      "cards": [
+        {
+          "f": "FAO headquarters",
+          "b": "Rome, Italy."
+        },
+        {
+          "f": "FAO campaign launched in 1960",
+          "b": "Freedom from Hunger Campaign (FFHC)."
+        },
+        {
+          "f": "Joint WHO/FAO research area named by Park",
+          "b": "Brucellosis and other zoonoses."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Freedom from Hunger Campaign was launched by:",
+          "o": [
+            "UNICEF",
+            "FAO",
+            "WHO",
+            "World Bank"
+          ],
+          "a": 1,
+          "why": "FAO organised the FFHC in 1960."
+        }
+      ]
+    },
+    {
+      "h": "ILO",
+      "id": "ilo",
+      "intro": "The International Labour Organization dates from 1919, when it was linked to the League of Nations. It works to improve the lives and working conditions of workers worldwide. It is based in Geneva and works closely with WHO on occupational health.",
+      "points": [
+        "Founded <b>1919</b> linked to the League of Nations; <b>HQ Geneva</b>.",
+        "<b>Purposes:</b> lasting peace through <b>social justice</b>; better labour conditions and living standards through international action; economic and social stability.",
+        "<b>International Labour Code:</b> a set of minimum international standards on workers' health, welfare, living and working conditions.",
+        "Assists organisations working for better living and employment standards.",
+        "Close <b>ILO–WHO</b> collaboration on health and labour (occupational health)."
+      ],
+      "cards": [
+        {
+          "f": "ILO — year and headquarters",
+          "b": "1919; Geneva."
+        },
+        {
+          "f": "International Labour Code",
+          "b": "Collection of minimum international standards for workers' health, welfare, living and working conditions."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The ILO was established in:",
+          "o": [
+            "1919",
+            "1945",
+            "1948",
+            "1966"
+          ],
+          "a": 0,
+          "why": "It was created in 1919, after the First World War, linked to the League of Nations."
+        }
+      ]
+    },
+    {
+      "h": "World Bank",
+      "id": "world-bank",
+      "intro": "The World Bank is a UN specialised agency that lends money to less developed countries. Its loans fund projects that drive economic growth. Health and environment components have been added to many of them.",
+      "points": [
+        "Purpose: help less developed countries <b>raise living standards</b>.",
+        "Powers rest with a <b>Board of Governors</b>.",
+        "Gives <b>loans</b> for growth projects — energy, transport, farming, water, schooling and family planning (India's Population Projects are an example).",
+        "Joint WHO–Bank work: water projects, the World Food Programme, population work and the <b>onchocerciasis control programme in West Africa</b>."
+      ],
+      "cards": [
+        {
+          "f": "Who holds the powers of the World Bank?",
+          "b": "Its Board of Governors."
+        },
+        {
+          "f": "Example of WHO–World Bank joint disease programme",
+          "b": "Onchocerciasis control in West Africa."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The World Bank mainly supports development through:",
+          "o": [
+            "Free vaccines",
+            "Loans for projects",
+            "Labour standards",
+            "Emergency food only"
+          ],
+          "a": 1,
+          "why": "It lends for projects that promote economic growth."
+        }
+      ]
+    },
+    {
+      "h": "Health work of bilateral agencies",
+      "id": "bilateral",
+      "intro": "Bilateral agencies are aid bodies of one country helping another directly. Park describes US, Colombo Plan, Swedish and Danish support to India. Several of these links are historical, so check current status.",
+      "points": [
+        "<b>USAID</b> (created <b>1961</b>, successor to the Technical Cooperation Mission) — one of three US aid channels with <b>PL-480 (Food for Peace)</b> and the <b>US Export-Import Bank</b>; mission in New Delhi; grants and loans (per Park 27th ed.; USAID's status and India programme have changed since — check current news).",
+        "USAID-supported areas: malaria eradication, medical, nursing and health education, water and sanitation, communicable disease control, nutrition and family planning.",
+        "<b>Colombo Plan</b> (Commonwealth foreign ministers, Colombo, <b>January 1950</b>): economic cooperation in South and South-East Asia; 20 regional members plus 6 from outside the region — UK, USA, Canada, Australia, New Zealand and Japan (per Park; check current membership).",
+        "Colombo Plan health aid mostly as fellowships; <b>AIIMS New Delhi</b> was set up with <b>New Zealand</b> funds; <b>Canada</b> supplied <b>cobalt therapy units</b>.",
+        "<b>SIDA</b> (Sweden): supports the <b>National TB Control Programme since 1979</b> — X-ray units, microscopes, anti-TB drugs.",
+        "<b>DANIDA</b> (Denmark): supports the <b>National Blindness Control Programme since 1978</b>."
+      ],
+      "match": {
+        "q": "Match the bilateral agency to its Indian contribution",
+        "pairs": [
+          [
+            "SIDA (Sweden)",
+            "National TB Control Programme"
+          ],
+          [
+            "DANIDA (Denmark)",
+            "National Blindness Control Programme"
+          ],
+          [
+            "New Zealand (Colombo Plan)",
+            "Establishment of AIIMS, New Delhi"
+          ],
+          [
+            "Canada (Colombo Plan)",
+            "Cobalt therapy units"
+          ],
+          [
+            "USAID",
+            "Malaria eradication and family planning"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "f": "DANIDA supports which Indian programme?",
+          "b": "National Programme for Control of Blindness (since 1978)."
+        },
+        {
+          "f": "SIDA supports which Indian programme?",
+          "b": "National TB Control Programme (since 1979)."
+        },
+        {
+          "f": "AIIMS New Delhi was established with help from",
+          "b": "New Zealand, under the Colombo Plan."
+        },
+        {
+          "f": "Three US aid channels to India (per Park)",
+          "b": "USAID, PL-480 (Food for Peace), US Export-Import Bank."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "DANIDA is associated in India with:",
+          "o": [
+            "Tuberculosis control",
+            "Blindness control",
+            "Leprosy eradication",
+            "Malaria control"
+          ],
+          "a": 1,
+          "why": "Denmark has supported the National Blindness Control Programme since 1978."
+        },
+        {
+          "q": "The All India Institute of Medical Sciences was established with financial help from:",
+          "o": [
+            "USA",
+            "Canada",
+            "New Zealand",
+            "Sweden"
+          ],
+          "a": 2,
+          "why": "New Zealand funded it under the Colombo Plan."
+        }
+      ]
+    },
+    {
+      "h": "Rockefeller Foundation",
+      "id": "rockefeller",
+      "intro": "The Rockefeller Foundation is a private charity chartered in 1913 by John D. Rockefeller. It started with public health and medical education and later broadened. Its India work began in 1920 with hookworm control.",
+      "points": [
+        "Chartered <b>1913</b>, endowed by <b>John D. Rockefeller</b>; aim: well-being of humankind worldwide.",
+        "Early focus: <b>public health and medical education</b>; later life sciences, social sciences, humanities and agriculture.",
+        "India work began in <b>1920</b> with <b>hookworm control in Madras Presidency</b>.",
+        "Key role in founding <b>AIIH&PH (the public health institute at Kolkata)</b>.",
+        "Supported teacher and researcher training, fellowships, visiting US specialists, medical college libraries, population studies and research institutes such as <b>NIV Pune</b>.",
+        "Helped set up the <b>Ballabhgarh</b> field practice area (PSM, AIIMS); recent support to agriculture, family planning, rural training centres and medical education."
+      ],
+      "cards": [
+        {
+          "f": "Rockefeller Foundation's first project in India",
+          "b": "Hookworm control, Madras Presidency, 1920."
+        },
+        {
+          "f": "Kolkata institute founded largely with Rockefeller help",
+          "b": "AIIH&PH, Kolkata."
+        },
+        {
+          "f": "Field demonstration area linked with AIIMS PSM and Rockefeller",
+          "b": "Ballabhgarh."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Rockefeller Foundation began work in India in 1920 with control of:",
+          "o": [
+            "Malaria",
+            "Hookworm",
+            "Plague",
+            "Cholera"
+          ],
+          "a": 1,
+          "why": "Its first scheme was hookworm control in the Madras Presidency."
+        },
+        {
+          "q": "Which institute was established largely through Rockefeller Foundation cooperation?",
+          "o": [
+            "NIHAE Delhi",
+            "AIIH&PH Kolkata",
+            "Gandhigram pilot project",
+            "Singur centre"
+          ],
+          "a": 1,
+          "why": "NIHAE, Gandhigram and Singur were Ford Foundation projects."
+        }
+      ]
+    },
+    {
+      "h": "Ford Foundation",
+      "id": "ford",
+      "intro": "Where Rockefeller focused on universities and research, the Ford Foundation concentrated on rural health services and family planning. Several well-known Indian training and pilot centres trace back to it. Its projects are frequently tested as a list.",
+      "points": [
+        "<b>Orientation training centres</b> at <b>Singur, Poonamallee and Najafgarh</b> — public health training for medical and paramedical staff.",
+        "<b>Research-cum-action projects</b> in environmental sanitation, e.g. acceptable hand-flush rural latrines.",
+        "<b>Pilot rural health project, Gandhigram (Tamil Nadu)</b> — a coordinated health service model for about 100,000 people.",
+        "<b>NIHAE, Delhi</b> (National Institute of Health Administration and Education) — staff-college-type training for senior health administrators.",
+        "<b>Calcutta water supply and drainage master plan</b>, with other agencies.",
+        "<b>Family planning:</b> research in reproductive biology and fellowships."
+      ],
+      "cards": [
+        {
+          "f": "Ford Foundation orientation training centres",
+          "b": "Singur, Poonamallee, Najafgarh."
+        },
+        {
+          "f": "Ford Foundation rural health pilot project",
+          "b": "Gandhigram, Tamil Nadu."
+        },
+        {
+          "f": "NIHAE stands for",
+          "b": "National Institute of Health Administration and Education, Delhi."
+        },
+        {
+          "f": "Main contrast between Ford and Rockefeller Foundations in India",
+          "b": "Rockefeller: universities, professional education, research. Ford: rural health services and family planning."
+        }
+      ],
+      "match": {
+        "q": "Match the Ford Foundation project to what it did",
+        "pairs": [
+          [
+            "Singur, Poonamallee, Najafgarh",
+            "Orientation training in public health"
+          ],
+          [
+            "Gandhigram",
+            "Pilot rural health service model"
+          ],
+          [
+            "NIHAE, Delhi",
+            "Training of senior health administrators"
+          ],
+          [
+            "Calcutta scheme",
+            "Water supply and drainage master plan"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "Which agency helped establish the orientation training centres at Singur, Poonamallee and Najafgarh?",
+          "o": [
+            "Rockefeller Foundation",
+            "Ford Foundation",
+            "CARE",
+            "UNICEF"
+          ],
+          "a": 1,
+          "why": "These were Ford Foundation projects."
+        }
+      ]
+    },
+    {
+      "h": "CARE",
+      "id": "care",
+      "intro": "CARE is a large, independent, non-profit relief and development organisation founded in North America in 1945. It gives both emergency aid and long-term help. In India its focus moved from child feeding to ICDS, health and income support.",
+      "points": [
+        "<b>CARE = Cooperative for Assistance and Relief Everywhere</b>; founded <b>1945</b>, after the Second World War.",
+        "Non-profit, non-sectarian; provides <b>emergency aid and long-term development</b>.",
+        "Began in India in <b>1950</b>; early aim was <b>food for children aged 6–11 years</b>.",
+        "From the mid-1980s, food support shifted to the <b>ICDS</b> programme plus health and income projects.",
+        "Projects include Integrated Nutrition and Health, Anaemia Control, Child Survival, Women's and Adolescent Girls' Health, Reproductive Health and Family Spacing, and Konkan Integrated Development.",
+        "Works with central and state governments and NGOs in several states (per Park 27th ed.; check current projects)."
+      ],
+      "cards": [
+        {
+          "f": "CARE stands for",
+          "b": "Cooperative for Assistance and Relief Everywhere."
+        },
+        {
+          "f": "CARE — founded / began in India",
+          "b": "Founded 1945; began in India 1950."
+        },
+        {
+          "f": "Indian government programme CARE food support moved into",
+          "b": "ICDS (Integrated Child Development Services)."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "CARE's food support in India from the mid-1980s was channelled mainly through:",
+          "o": [
+            "Mid-day meal in colleges",
+            "ICDS",
+            "PDS only",
+            "Railway canteens"
+          ],
+          "a": 1,
+          "why": "CARE-India focused its food support on the ICDS programme."
+        }
+      ]
+    },
+    {
+      "h": "International Red Cross",
+      "id": "red-cross",
+      "intro": "The Red Cross is a neutral, non-political humanitarian movement that began on a battlefield. Its founder saw wounded soldiers left uncared for and pushed for volunteer societies protected by treaty. Its work has since spread to disasters, health and welfare.",
+      "points": [
+        "Founded by <b>Henry Dunant</b>, a Swiss businessman, after seeing the <b>Battle of Solferino (1859)</b>; he wrote <i>Un Souvenir de Solférino</i>.",
+        "He proposed voluntary national relief societies with a <b>protective emblem</b>, trained workers and treaty protection.",
+        "<b>First Geneva Convention, 1864</b> → birth of the <b>International Committee of the Red Cross (ICRC)</b>, the neutral founding body.",
+        "<b>League of Red Cross Societies, 1919</b>, Geneva, to coordinate national societies — 'more than 90' per Park (now the International Federation of Red Cross and Red Crescent Societies with about 191 societies — check).",
+        "<b>Role widened</b> from war victims to natural disasters, services to armed forces and veterans, first aid, nursing, health education and MCH.",
+        "<b>Indian Red Cross Society</b> — created in <b>1920</b> through legislation; objectives: improve health, prevent disease, mitigate suffering. Runs a home for disabled ex-servicemen in <b>Bangalore</b>, disaster relief and pioneering MCH work.",
+        "<b>Junior Red Cross</b> engages school children in first aid, village uplift and anti-epidemic work.",
+        "Other NGOs named: Oxfam, Save the Children Fund, IPPF, Population Council, Voluntary Health Association of India, Indian Medical Association, TNAI, International Union against Cancer, etc."
+      ],
+      "order": {
+        "q": "Order the events in the history of the Red Cross",
+        "items": [
+          "Battle of Solferino witnessed by Henry Dunant (1859)",
+          "First Geneva Convention; ICRC formed (1864)",
+          "League of Red Cross Societies created (1919)",
+          "Indian Red Cross Society established by Act (1920)"
+        ]
+      },
+      "cards": [
+        {
+          "f": "Founder of the Red Cross",
+          "b": "Henry Dunant (Swiss)."
+        },
+        {
+          "f": "Battle that inspired the Red Cross",
+          "b": "Battle of Solferino, 1859 (North Italy)."
+        },
+        {
+          "f": "Year of the First Geneva Convention",
+          "b": "1864."
+        },
+        {
+          "f": "Three objectives of the Indian Red Cross Society",
+          "b": "Improvement of health, prevention of disease, mitigation of suffering."
+        },
+        {
+          "f": "Indian Red Cross Society established in",
+          "b": "1920, by an Act of the Indian legislature."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Red Cross movement was founded by:",
+          "o": [
+            "Florence Nightingale",
+            "Henry Dunant",
+            "John D. Rockefeller",
+            "René Sand"
+          ],
+          "a": 1,
+          "why": "Henry Dunant, moved by the Battle of Solferino, founded it."
+        },
+        {
+          "q": "The Indian Red Cross Society was established in:",
+          "o": [
+            "1864",
+            "1919",
+            "1920",
+            "1948"
+          ],
+          "a": 2,
+          "why": "An Act of the Indian legislature created it in 1920."
+        }
+      ]
+    }
+  ]
+}

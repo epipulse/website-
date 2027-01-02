@@ -1,0 +1,345 @@
+{
+  "id": "spm-19",
+  "book": "park",
+  "n": 19,
+  "title": "Genetics and Health",
+  "summary": "How chromosomes, genes and inheritance patterns shape disease, and how eugenics, euthenics, genetic counselling, carrier detection, prenatal diagnosis and newborn screening prevent genetic disorders.",
+  "news": ["genetics", "genomics", "thalassaemia", "sickle cell", "haemophilia", "down syndrome", "newborn screening", "genetic counselling", "gene therapy", "prenatal diagnosis", "rare diseases", "consanguineous marriage", "cystic fibrosis", "phenylketonuria", "crispr"],
+  "pages": "PDF pages 952–961",
+  "sections": [
+    {
+      "h": "Introduction",
+      "id": "introduction",
+      "intro": "As infections and infant deaths fall, inherited disease takes up a bigger share of the work of health services. Human genetics is now a core biological science that explains how our inherited make-up (nature) interacts with the environment (nurture).",
+      "points": [
+        "Mendel and Galton laid the foundations of genetics in the late 19th century; progress became rapid only after the role of nucleic acids was understood.",
+        "More than 2,300 inherited diseases are known, and the list grows every year.",
+        "Diseases that are wholly or partly genetic may make up roughly 25–40% of the cases seen by health services.",
+        "Specialised branches have grown up: cytogenetics, clinical, biochemical and population genetics, plus immunogenetics, pharmacogenetics and microbial genetics.",
+        "These advances support preventive and curative action, and open the door to 'genetic engineering' (altering an individual's traits)."
+      ],
+      "cards": [
+        {"f": "Share of health-service cases with a clear genetic component?", "b": "About 25–40% (as quoted by Park)."},
+        {"f": "Number of hereditary diseases identified?", "b": "Over 2,300, and rising."},
+        {"f": "Who laid down the basic principles of genetics?", "b": "Gregor Mendel and Francis Galton, late 1800s."}
+      ],
+      "quiz": [
+        {"q": "Why are genetic disorders becoming relatively more important in medical practice?", "o": ["Mutation rates have fallen", "Communicable diseases and infant deaths are being controlled", "Genetic tests have become cheaper only", "Consanguineous marriages have disappeared"], "a": 1, "why": "As infections and infant deaths decline, the share of illness due to inherited causes rises."}
+      ]
+    },
+    {
+      "h": "Cytologic facts",
+      "id": "cytologic-facts",
+      "intro": "Each human body cell carries 46 chromosomes: 22 pairs of autosomes plus one pair of sex chromosomes. Cells divide by mitosis, while sperms and ova are made by meiosis, which halves the number.",
+      "points": [
+        "Tjio and Levan (1956) established that the normal human count is 46 (XX in females, XY in males).",
+        "Autosomes are numbered by length, pair 1 being the longest; they fall into seven groups A–G. X sits with group C (6–12), Y with group G (21–22).",
+        "Barr body (sex chromatin): a dark-staining mass at the edge of the nucleus in normal female cells, absent in normal males.",
+        "<b>Mitosis</b>: each chromosome splits lengthwise into two chromatids held at the centromere; each daughter cell gets an identical set.",
+        "<b>Meiosis</b> (reduction division): two nuclear divisions but only one chromosome replication, giving gametes with 23 chromosomes (haploid). Pairing and crossing over reshuffle genetic material.",
+        "Fertilisation joins two haploid sets to restore 46 (diploid).",
+        "Chromosomes are made of DNA and carry genes in a linear row; species have fixed counts (fruit fly 8, garden pea 14, potato 48).",
+        "Study methods: buccal smear, blood, marrow, skin, testis. Cultured white cells are arrested in metaphase with colchicine, swollen in hypotonic solution, fixed and stained. Quinacrine gives fluorescent banding."
+      ],
+      "cards": [
+        {"f": "Diploid vs haploid number in humans?", "b": "Diploid 46 (body cells); haploid 23 (gametes)."},
+        {"f": "Which chemical arrests dividing cells in metaphase for karyotyping?", "b": "Colchicine."},
+        {"f": "What is a Barr body?", "b": "Sex chromatin: a dark mass at the nuclear margin seen in normal female cells."},
+        {"f": "X and Y chromosomes belong to which groups?", "b": "X with group C; Y with group G."}
+      ],
+      "match": {"q": "Match the autosome group to its chromosome pairs", "pairs": [["Group A", "1–3"], ["Group B", "4–5"], ["Group C", "6–12"], ["Group D", "13–15"], ["Group E", "16–18"], ["Group F", "19–20"], ["Group G", "21–22"]]},
+      "quiz": [
+        {"q": "Crossing over of genetic material occurs during:", "o": ["Mitosis", "Meiosis", "Fertilisation", "Cell culture"], "a": 1, "why": "Crossing over happens after homologous pairing in meiosis."},
+        {"q": "In karyotyping, hypotonic solution is used to:", "o": ["Stop cell division", "Swell cells and spread chromosomes", "Stain the bands", "Kill bacteria"], "a": 1, "why": "Swelling disperses the chromosomes so they can be counted."}
+      ]
+    },
+    {
+      "h": "Genes",
+      "id": "genes",
+      "intro": "Genes are the units of heredity, each sitting at a fixed locus on a chromosome. Because chromosomes come in pairs, so do genes, and how the two copies interact decides what we see.",
+      "points": [
+        "Park quotes roughly 50,000 genes from each parent (an old estimate; the human genome is now thought to hold about 20,000 protein-coding genes) (per Park 27th ed.; check current sources).",
+        "Known loci: ABO on chromosome 9, MHC (HLA) on chromosome 6, Rh on chromosome 1; Y carries testis-determining genes; X carries genes for haemophilia, red-green colour blindness, G6PD and muscular dystrophy.",
+        "Homozygous = two identical alleles (AA); heterozygous = two different alleles (Aa).",
+        "Dominant gene shows its effect in both states; recessive gene shows only when homozygous.",
+        "Polygenes: several genes jointly control one trait, e.g. skin colour, height, blood pressure.",
+        "Penetrance = how far a genetic condition is actually expressed; incomplete penetrance explains 'skipped' generations.",
+        "Mutation: a normal gene turns abnormal; rate rises with UV, ionising radiation and chemical mutagens.",
+        "<b>Genotype</b> is the fixed genetic make-up; <b>phenotype</b> is its visible, changeable expression (ABO: six genotypes, four phenotypes A, B, AB, O)."
+      ],
+      "cards": [
+        {"f": "Define penetrance.", "b": "The degree to which a genetic condition is expressed in a person who carries the gene."},
+        {"f": "Locus of ABO and of MHC?", "b": "ABO on chromosome 9; MHC on chromosome 6."},
+        {"f": "Genotype vs phenotype?", "b": "Genotype = total genetic constitution (stable). Phenotype = outward expression (can change with age and environment)."},
+        {"f": "What are polygenes?", "b": "Multiple genes acting together on one character, e.g. height."}
+      ],
+      "quiz": [
+        {"q": "A gene that expresses itself only in the homozygous state is:", "o": ["Dominant", "Co-dominant", "Recessive", "Polygenic"], "a": 2, "why": "Recessive genes need two copies to show."},
+        {"q": "'Skipped generations' in a pedigree may be explained by:", "o": ["Lack of penetrance", "Mitosis", "Barr bodies", "Co-dominance"], "a": 0, "why": "If penetrance is incomplete, a carrier may not show the trait."}
+      ]
+    },
+    {
+      "h": "Chromosomal abnormalities",
+      "id": "chromosomal-abnormalities",
+      "intro": "Chromosomes can go wrong in number or in structure. Park lists seven mechanisms, from failure of separation (non-disjunction) to mixtures of cell lines (mosaicism).",
+      "points": [
+        "<b>Non-disjunction</b>: a pair fails to separate, giving cells with 45 or 47 chromosomes. A count that is not an exact multiple of 23 is aneuploidy; three copies = trisomy, one copy = monosomy.",
+        "<b>Translocation</b>: a broken piece attaches to a non-homologous chromosome.",
+        "<b>Deletion</b>: a segment is lost, taking genes with it; large losses may be lethal before birth.",
+        "<b>Duplication</b>: some genes appear twice on the same chromosome.",
+        "<b>Inversion</b>: a segment flips, so gene order is reversed.",
+        "<b>Isochromosome</b>: the centromere splits crosswise instead of lengthwise (misdivision).",
+        "<b>Mosaicism</b>: the body contains two or more genetically different cell lines, from mutation or non-disjunction after conception."
+      ],
+      "cards": [
+        {"f": "Define aneuploidy.", "b": "A total count that is not a whole multiple of 23 (e.g. 45 or 47)."},
+        {"f": "Trisomy vs monosomy?", "b": "Trisomy: three copies of a chromosome. Monosomy: only one copy."},
+        {"f": "What causes an isochromosome?", "b": "Transverse (crosswise) instead of longitudinal division at the centromere."}
+      ],
+      "match": {"q": "Match the abnormality to its description", "pairs": [["Translocation", "Piece moves to a non-homologous chromosome"], ["Deletion", "Piece is lost"], ["Duplication", "Genes repeated on one chromosome"], ["Inversion", "Segment reversed"], ["Mosaicism", "Two or more cell lines in one body"]]},
+      "quiz": [
+        {"q": "A person with both 46,XX and 45,X cell lines shows:", "o": ["Translocation", "Mosaicism", "Inversion", "Duplication"], "a": 1, "why": "Two genetically different cell lines in one person is mosaicism."}
+      ]
+    },
+    {
+      "h": "Laws of inheritance",
+      "id": "laws-of-inheritance",
+      "intro": "Mendel crossed tall and short pea plants and counted the offspring. The ratios he found led to three laws, and to the modern classification of genetic disorders.",
+      "points": [
+        "Tall × short gave an F<sub>1</sub> that was all tall.",
+        "Self-crossing F<sub>1</sub> gave an F<sub>2</sub> of 3 tall : 1 short; genetically 1 pure tall : 2 hybrid tall : 1 pure short.",
+        "<b>Law of unit characters</b>: each trait is controlled by discrete factors (genes).",
+        "<b>Law of dominance</b>: factors come in pairs and one can mask the other.",
+        "<b>Law of segregation</b>: the two factors separate when gametes form, so each gamete carries only one.",
+        "Genetic disorders are classified as (a) chromosomal, (b) unifactorial (single-gene / Mendelian) and (c) multifactorial."
+      ],
+      "cards": [
+        {"f": "F2 phenotypic and genotypic ratio in a monohybrid cross?", "b": "Phenotype 3:1; genotype 1:2:1."},
+        {"f": "Three classes of genetic disorders?", "b": "Chromosomal, single-gene (Mendelian), multifactorial."},
+        {"f": "Law of segregation in one line?", "b": "Each gamete receives only one of the paired factors."}
+      ],
+      "quiz": [
+        {"q": "In Mendel's F2 generation, the proportion of pure-breeding tall plants is:", "o": ["1/4", "1/2", "3/4", "All"], "a": 0, "why": "Genotype ratio 1 TT : 2 Tt : 1 tt, so one quarter are pure tall."}
+      ]
+    },
+    {
+      "h": "Chromosomal disorders",
+      "id": "chromosomal-disorders",
+      "intro": "Over 300 chromosomal aberrations are described, and they explain much early foetal loss. About 5.6 per 1000 live births carry one, but most are not inherited from the parents.",
+      "points": [
+        "Breakdown per 1000 live births: sex aneuploidies 2, autosomal aneuploidies 1.7, translocations 1.9.",
+        "<b>Klinefelter</b> (XXY, XXXY): tall eunuchoid male, small non-functional testes, no sperm, sparse body hair, gynaecomastia, sometimes intellectual disability (older term: mental retardation); about 1 per 1000 male births.",
+        "<b>XYY</b>: very tall (often 6 feet plus), linked to behavioural problems; the link with criminality is unproven; about 1 per 1000 male births.",
+        "<b>Turner</b> (45,XO): probably the commonest chromosomal error at conception, but ~98% miscarry; about 1 in 7,500 live-born girls. Short, infertile, primary amenorrhoea, coarctation of aorta, renal defects.",
+        "<b>'Super females'</b> (XXX to XXXXX): more X chromosomes mean more intellectual disability (older term: mental retardation) and genital underdevelopment.",
+        "<b>Down syndrome</b> (trisomy 21, described by Langdon Down, 1866): short stature, small round head, slanting eyes, broad hands, lax joints, heart defects, gut atresia; about 1 in 900 births in European populations.",
+        "Down risk rises with maternal age (about 1 in 3,000 at 20 and 1 in 50 at 45) and is not affected by the father's age.",
+        "Loss of a whole autosome (monosomy) is rarely compatible with survival."
+      ],
+      "table": {"head": ["Syndrome", "Karyotype", "Key features", "Frequency (Park)"], "rows": [["Klinefelter", "47,XXY (or more X)", "Male, small testes, azoospermia, gynaecomastia", "~1/1000 male births"], ["XYY", "47,XYY", "Tall, behavioural disturbance", "~1/1000 male births"], ["Turner", "45,XO", "Female, short, primary amenorrhoea, coarctation", "~1/7,500 girls born alive"], ["Super female", "XXX–XXXXX", "Intellectual disability rises with X count", "—"], ["Down", "Trisomy 21", "Intellectual disability, heart defects, maternal-age link", "~1/900 births (European)"]]},
+      "cards": [
+        {"f": "Karyotype of Turner syndrome?", "b": "45,XO: one X missing, usually from non-disjunction."},
+        {"f": "Down syndrome risk at maternal age 20 vs 45?", "b": "About 1 in 3,000 vs 1 in 50."},
+        {"f": "Does paternal age affect Down syndrome risk (per Park)?", "b": "No: it rises with maternal age only."},
+        {"f": "Incidence of chromosomal abnormalities at birth?", "b": "About 5.6 per 1000 live births."}
+      ],
+      "match": {"q": "Match the syndrome to its karyotype", "pairs": [["Klinefelter", "XXY"], ["Turner", "XO"], ["Down", "Trisomy 21"], ["Super female", "XXX"]]},
+      "quiz": [
+        {"q": "A tall male with small testes, azoospermia and gynaecomastia most likely has:", "o": ["Turner syndrome", "Klinefelter syndrome", "Down syndrome", "XYY syndrome"], "a": 1, "why": "The XXY male classically shows hypogonadism and gynaecomastia."},
+        {"q": "About what share of Turner conceptions end in spontaneous abortion?", "o": ["10%", "50%", "75%", "98%"], "a": 3, "why": "Only about 2% reach term."}
+      ]
+    },
+    {
+      "h": "Mendelian diseases",
+      "id": "mendelian-diseases",
+      "intro": "Single-gene disorders follow Mendel's rules: autosomal dominant, autosomal recessive or sex-linked. Each is rare, but together they affect about 1% of live births.",
+      "points": [
+        "<b>Autosomal dominant</b>: affected parent × normal parent, each child has a 50% chance; both sexes equally affected.",
+        "<b>Autosomal recessive</b>: both parents are healthy carriers; each child has a 1 in 4 chance of being affected; cases appear sporadically.",
+        "<b>X-linked recessive</b> (e.g. haemophilia): males show the disease because they have no second X. Affected father × normal mother: all daughters carriers, no sons affected.",
+        "Carrier mother × normal father: half of sons affected, half of daughters carriers.",
+        "Point mutation = change confined to one gene; the source of many single-gene diseases.",
+        "Park cites 793 dominant, 629 recessive and 123 sex-linked conditions catalogued (an old count; current databases list many thousands) (per Park 27th ed.; check current sources)."
+      ],
+      "table": {"head": ["Pattern", "Examples (from Park's list)"], "rows": [["Autosomal dominant", "Achondroplasia, Huntington's chorea, neurofibromatosis, familial polyposis coli, Marfan's, retinoblastoma, polycystic kidney, hereditary spherocytosis"], ["Autosomal recessive", "Phenylketonuria, albinism, Tay-Sachs, alkaptonuria, galactosaemia, cystic fibrosis, maple syrup urine disease, haemoglobinopathies"], ["X-linked recessive", "Haemophilia A and B, Duchenne muscular dystrophy, colour blindness, G6PD deficiency, Bruton agammaglobulinaemia"], ["X-linked dominant", "Vitamin D resistant rickets, familial hypophosphataemia, Xg blood group"]]},
+      "cards": [
+        {"f": "Risk to each child when both parents carry an autosomal recessive gene?", "b": "1 in 4 affected (25%); 1 in 2 carriers."},
+        {"f": "Affected haemophilic father, normal mother: outcome?", "b": "All daughters are carriers; sons are unaffected."},
+        {"f": "Carrier mother, normal father (X-linked recessive)?", "b": "50% of sons affected; 50% of daughters carriers."},
+        {"f": "Combined frequency of Mendelian disorders?", "b": "About 1% of live births."}
+      ],
+      "match": {"q": "Match the disease to its inheritance", "pairs": [["Huntington's chorea", "Autosomal dominant"], ["Phenylketonuria", "Autosomal recessive"], ["Duchenne muscular dystrophy", "X-linked recessive"], ["Vitamin D resistant rickets", "X-linked dominant"]]},
+      "quiz": [
+        {"q": "Which of these is X-linked recessive?", "o": ["Marfan's syndrome", "G6PD deficiency", "Albinism", "Achondroplasia"], "a": 1, "why": "G6PD deficiency is carried on the X chromosome."},
+        {"q": "An autosomal dominant disorder in one parent gives each child a risk of:", "o": ["25%", "50%", "75%", "100%"], "a": 1, "why": "Half the gametes of the affected parent carry the mutant gene."}
+      ]
+    },
+    {
+      "h": "Blood groups",
+      "id": "blood-groups",
+      "intro": "Blood groups were among the first human traits studied genetically. ABO and Rh matter most for transfusion, parentage questions and the prevention of haemolytic disease of the newborn.",
+      "points": [
+        "Park mentions 14 blood group systems (far more are now recognised) (per Park 27th ed.; check current sources).",
+        "<b>ABO</b>: O is recessive (no antigen on red cells); A and B are co-dominant, so AB cells carry both antigens.",
+        "Approximate Indian frequencies quoted: O 40%, B 33%, A 22%, AB 5%.",
+        "<b>Rh system</b>: genes C, D, E and alleles c, d, e; D is the most potent antigen, so 'Rh positive' means D present. Rh antigens appear in the foetus by day 38.",
+        "About 93% of Indians are Rh positive, versus about 85% in northern Europe and North America.",
+        "<b>Erythroblastosis foetalis</b>: Rh-negative mother, Rh-positive foetus. Foetal cells sensitise the mother; her small 7S IgG ('albumin') antibodies cross the placenta and destroy foetal red cells, causing death in utero or jaundice, anaemia and oedema at birth.",
+        "Disease links: peptic (duodenal and gastric) ulcer with group O; stomach cancer with group A; also cervical cancer and pernicious anaemia with A, thrombosis with A (greater on oral contraceptives)."
+      ],
+      "cards": [
+        {"f": "Commonest ABO group in India per Park?", "b": "O (about 40%), then B (about 33%)."},
+        {"f": "What does 'Rh positive' mean?", "b": "Red cells carry the D antigen."},
+        {"f": "Which antibodies cross the placenta in Rh disease?", "b": "The small 7S IgG ('weak' or albumin) antibodies."},
+        {"f": "Blood group linked with duodenal ulcer? With stomach cancer?", "b": "O with duodenal ulcer; A with stomach cancer."}
+      ],
+      "quiz": [
+        {"q": "Haemolytic disease of the newborn due to Rh occurs when:", "o": ["Mother Rh+, foetus Rh−", "Mother Rh−, foetus Rh+", "Both Rh−", "Both Rh+"], "a": 1, "why": "An Rh-negative mother makes anti-D against Rh-positive foetal cells."},
+        {"q": "Genes A and B in the ABO system are:", "o": ["Recessive", "Co-dominant", "Sex-linked", "Polygenic"], "a": 1, "why": "Both express when present together, giving group AB."}
+      ]
+    },
+    {
+      "h": "Important single-gene disorders",
+      "id": "single-gene-disorders",
+      "intro": "Park describes five single-gene diseases in detail: sickle cell anaemia, thalassaemias, haemophilia, cystic fibrosis and phenylketonuria. Sickle cell disease and thalassaemia are big public health problems in parts of India.",
+      "points": [
+        "<b>Sickle cell anaemia</b>: autosomal recessive; a point mutation produces HbS. Carriers are healthy; homozygotes have chronic haemolysis. Onset in the first year as HbF falls. Carriers resist falciparum malaria, which is why the gene is common in malarious areas. Prenatal DNA diagnosis and counselling are available.",
+        "<b>Thalassaemias</b>: reduced alpha or beta globin chain synthesis leads to hypochromic microcytic anaemia. Alpha: mainly gene deletions (risk of hydrops foetalis). Beta: mainly point mutations. Signs appear after 6 months when HbF switches to HbA.",
+        "<b>Haemophilia</b>: X-linked clotting factor deficiency in about 15–20 per 100,000 male births; about 420,000 patients worldwide (per Park 27th ed.; check current figures). Joint bleeds lead to arthropathy unless factor is replaced quickly.",
+        "<b>Cystic fibrosis</b>: affects lungs, gut and sweat glands; 2.5–5 per 10,000 births in Europeans, rare in Asians. Gene identified in 1989.",
+        "<b>Phenylketonuria</b>: autosomal recessive lack of phenylalanine hydroxylase (phenylalanine → tyrosine blocked); about 1 in 10,000 births; causes intellectual disability (older term: mental retardation).",
+        "PKU testing: blood phenylalanine is better than urine; test formula-fed babies at least 48 hours after feeding starts and breast-fed babies at about day 7."
+      ],
+      "cards": [
+        {"f": "Why do thalassaemia signs appear only after about 6 months of age?", "b": "That is when haemoglobin production switches from HbF to HbA."},
+        {"f": "Enzyme missing in PKU?", "b": "Phenylalanine hydroxylase (liver)."},
+        {"f": "Survival advantage of sickle cell trait?", "b": "Resistance to falciparum malaria."},
+        {"f": "Usual molecular defect: alpha vs beta thalassaemia?", "b": "Alpha: gene deletion. Beta: point mutations."}
+      ],
+      "match": {"q": "Match the disorder to its defect", "pairs": [["Sickle cell anaemia", "Point mutation giving HbS"], ["Beta thalassaemia", "Reduced beta globin chains"], ["Haemophilia", "Clotting factor deficiency"], ["Phenylketonuria", "Phenylalanine hydroxylase deficiency"], ["Cystic fibrosis", "Lungs, gut and sweat glands affected"]]},
+      "quiz": [
+        {"q": "Sickle cell anaemia is a classic example of disease due to:", "o": ["Gene deletion", "Point mutation", "Trisomy", "Translocation"], "a": 1, "why": "A single base change produces haemoglobin S."},
+        {"q": "A breast-fed baby is best screened for PKU at about:", "o": ["Birth", "24 hours", "Day 7", "6 weeks"], "a": 2, "why": "Breast milk has little protein before about day 5, so testing earlier misses cases."}
+      ]
+    },
+    {
+      "h": "Multifactorial disorders",
+      "id": "multifactorial-disorders",
+      "intro": "Most common adult diseases result from many genes acting together with the environment. These multifactorial conditions are far more frequent than chromosomal or single-gene disorders.",
+      "points": [
+        "Examples: essential hypertension, schizophrenia, intellectual disability (older term: mental retardation), duodenal ulcer, early-onset IHD, diabetes, congenital heart defects.",
+        "A few cancers are clearly inherited (familial polyposis coli, hereditary non-polyposis colon cancer, some thyroid cancers).",
+        "Clues to inherited risk: early onset, affected parents or siblings, disease appearing in the sex that is usually spared (e.g. CHD in women), and high-incidence ethnic groups (spina bifida is about 40 times more common in Caucasians than Asians).",
+        "Environment (smoking, diet, obesity, inactivity) modifies genetic risk; Campbell (1965) noted some genes act only in certain environments.",
+        "Cancer: genetic predisposition may explain 10–25% of breast or colon cancers.",
+        "Diabetes: type 1 concordance is 25–30% in identical twins vs 5–10% in non-identical twins; about 85% of diabetes in developed countries is type 2, which runs strongly in families.",
+        "Alzheimer's disease shows a strong family tendency, with at least four genes implicated."
+      ],
+      "cards": [
+        {"f": "Four clues that a common disease has an inherited predisposition?", "b": "Early onset; affected first-degree relatives; occurrence in the less usually affected sex; high-incidence ethnic group."},
+        {"f": "Type 1 diabetes concordance: identical vs non-identical twins?", "b": "25–30% vs 5–10%."},
+        {"f": "Share of breast or colon cancers with genetic predisposition?", "b": "Perhaps 10–25%."}
+      ],
+      "quiz": [
+        {"q": "Which is a multifactorial disorder?", "o": ["Haemophilia", "Essential hypertension", "Turner syndrome", "Phenylketonuria"], "a": 1, "why": "Hypertension arises from many genes plus environment."},
+        {"q": "Coronary heart disease in a young woman suggests genetic predisposition because:", "o": ["Women are the more commonly affected sex", "Disease in the less commonly affected sex is a clue to inherited risk", "CHD is X-linked", "It is a chromosomal disorder"], "a": 1, "why": "Occurrence in the usually spared sex hints at a stronger genetic load."}
+      ]
+    },
+    {
+      "h": "Application and uses of genomics",
+      "id": "genomics",
+      "intro": "DNA tools now allow definite diagnosis of most genetic conditions, since every cell holds the full genome. Genomics is used in medicine, infectious disease control, agriculture, research and forensics.",
+      "points": [
+        "DNA is easy to obtain from any cell, and genes can be studied whether or not they are active.",
+        "Human genomics: risk assessment (carrier, prenatal, newborn and adult screening), diagnosis, choosing treatment (pharmacogenomics, gene editing, gene therapy) and prognosis.",
+        "Microbial genomics: identifying pathogens, contact tracing, outbreak source finding, mapping transmission chains and designing vaccines.",
+        "Other uses: crop and fish breeding, drug discovery, ancestry and parentage, forensic science.",
+        "<b>Gene therapy</b>: inserting a gene into cells to change their behaviour: correct a mutation (cystic fibrosis), kill a cell (cancer) or alter susceptibility (CAD). Delivered by retrovirus or adenovirus vectors, or lipid/receptor targeting. Somatic gene therapy is broadly accepted as ethical.",
+        "<b>Human Genome Project</b>: aimed to build a single map of the human genome with every coding gene sequenced; coordinating bodies include HUGO, UNESCO, NIH/DoE (USA), MRC (UK) and Genethon (France).",
+        "<b>Human Genome Diversity Project</b> (under HUGO): studies genetic relations between populations; explains local clusters of rare disease by the 'founder effect'."
+      ],
+      "cards": [
+        {"f": "Three aims of gene therapy, with examples?", "b": "Correct a mutation (cystic fibrosis), kill a cell (cancer), modify susceptibility (coronary disease)."},
+        {"f": "What is the founder effect?", "b": "A population grown from few founders inherits their genes unevenly; one carrier founder can create a local cluster of a rare disease."},
+        {"f": "Give two public health uses of microbial genomics.", "b": "Outbreak source investigation and mapping transmission chains (also contact tracing and vaccine design)."}
+      ],
+      "quiz": [
+        {"q": "Vectors commonly used in gene therapy are:", "o": ["Bacteriophages only", "Retroviruses or adenoviruses", "Prions", "Plasmodium"], "a": 1, "why": "Park names retrovirus and adenovirus vectors, plus lipid or receptor targeting."}
+      ]
+    },
+    {
+      "h": "Factors which influence the gene frequencies",
+      "id": "gene-frequencies",
+      "intro": "The Hardy–Weinberg law assumes a static gene pool, but real populations keep changing. Five forces alter gene frequencies in humans.",
+      "points": [
+        "<b>Mutation</b>: new inherited variation; most mutant genes are harmful, some neutral, a few helpful (sickle trait protects against falciparum malaria). Each gene mutates at roughly 10<sup>-4</sup> to 10<sup>-6</sup> per generation; X-rays and chemicals may have raised the rate.",
+        "<b>Natural selection</b>: harmful genes are weeded out and useful ones kept (e.g. DDT-resistant houseflies). Humans blunt this through technology and medical care.",
+        "<b>Population movements</b>: rural–urban and international migration mix genes and create new combinations.",
+        "<b>Breeding structure</b>: mating within groups (religion, class, kin) and assortative mating ('like marries like') move away from random mating.",
+        "<b>Public health measures</b>: saving people with inherited conditions (pyloric stenosis surgery, retinoblastoma surgery, insulin) lets their genes pass on, lowering selection and raising the genetic load."
+      ],
+      "cards": [
+        {"f": "What does the Hardy–Weinberg law assume?", "b": "A stable gene pool: random mating and no mutation, selection or migration."},
+        {"f": "What is assortative mating?", "b": "Choosing partners similar to oneself (e.g. doctors marrying doctors)."},
+        {"f": "How do public health measures increase the genetic burden?", "b": "People with inherited conditions survive and have children, so harmful genes are less often removed."}
+      ],
+      "order": {"q": "List the five factors in the order Park presents them", "items": ["Mutation", "Natural selection", "Population movements", "Breeding structure", "Public health measures"]},
+      "quiz": [
+        {"q": "DDT resistance in houseflies illustrates:", "o": ["Mutation only", "Natural selection", "Assortative mating", "Genetic counselling"], "a": 1, "why": "Resistant flies survived and became the usual form."}
+      ]
+    },
+    {
+      "h": "Preventive and social measures: health promotion",
+      "id": "health-promotion",
+      "intro": "Prevention of genetic disease starts with promotion: eugenics, euthenics, genetic counselling and other measures like avoiding consanguineous and late marriages.",
+      "points": [
+        "<b>Eugenics</b> (term coined by Galton): improving a population's genetic endowment. <i>Negative</i> eugenics discourages reproduction by people with serious hereditary disease; new cases still arise from fresh mutations and unions of hidden carriers. <i>Positive</i> eugenics encourages people with desirable genes to have children; of little practical use because valued traits are multifactorial and we cannot choose which genes we pass on.",
+        "<b>Euthenics</b>: improving the environment so that genes can express their best (e.g. stimulation raised IQ in mildly retarded children); it has wider chances of success than eugenics.",
+        "<b>Genetic counselling</b>: the most immediate practical service genetics offers.",
+        "<i>Prospective</i> counselling screens for heterozygotes before affected children are born and advises against carrier–carrier marriages (e.g. sickle cell, thalassaemia): true prevention.",
+        "<i>Retrospective</i> counselling (most common now) follows a disorder already in the family; options are contraception, termination of pregnancy and sterilisation.",
+        "WHO advises genetic counselling centres where infections and malnutrition are controlled, or where genetic disease is a long-standing problem.",
+        "<b>Consanguineous marriage</b> raises recessive and polygenic disease (albinism, alkaptonuria, PKU) and early death: a Japanese study found 116 vs 55 deaths per 1,000 in the first 8 years.",
+        "<b>Late marriage</b>: Down syndrome is commoner with older mothers, so earlier marriage of women helps prevent it."
+      ],
+      "cards": [
+        {"f": "Eugenics vs euthenics?", "b": "Eugenics improves the genes; euthenics improves the environment in which genes are expressed."},
+        {"f": "Prospective vs retrospective genetic counselling?", "b": "Prospective: identify carriers before any affected child (true prevention). Retrospective: after a disorder has occurred in the family."},
+        {"f": "Three options offered in retrospective counselling?", "b": "Contraception, pregnancy termination, sterilisation."},
+        {"f": "Who coined 'eugenics'?", "b": "Francis Galton."}
+      ],
+      "match": {"q": "Match the term to its meaning", "pairs": [["Negative eugenics", "Discourage reproduction by those with serious hereditary disease"], ["Positive eugenics", "Encourage carriers of desirable genes to reproduce"], ["Euthenics", "Improve the environment for gene expression"], ["Prospective counselling", "Screen carriers before an affected birth"]]},
+      "quiz": [
+        {"q": "Genetic counselling that identifies heterozygotes before marriage is:", "o": ["Retrospective", "Prospective", "Negative eugenics", "Euthenics"], "a": 1, "why": "It acts before any affected child exists, so it is prospective."},
+        {"q": "Which approach has the broader prospects of success according to Park?", "o": ["Positive eugenics", "Negative eugenics", "Euthenics", "Sterilisation"], "a": 2, "why": "Changing the environment works with the interplay of heredity and surroundings."}
+      ]
+    },
+    {
+      "h": "Specific protection, early diagnosis and treatment, rehabilitation",
+      "id": "protection-diagnosis",
+      "intro": "The remaining levels of prevention protect against mutagens, detect carriers and affected foetuses or newborns early, treat what can be treated and rehabilitate the disabled.",
+      "points": [
+        "<b>Specific protection</b>: shield gonads from unnecessary X-rays; avoid X-raying the pregnant uterus; prevent Rh haemolytic disease with anti-D immunoglobulin.",
+        "<b>Carrier detection</b>: e.g. raised serum creatine kinase in about 80% of Duchenne carriers; only some carriers detectable in haemophilia, PKU and galactosaemia; none in alkaptonuria.",
+        "<b>Prenatal diagnosis</b>: amniocentesis at about 14–16 weeks for chromosomal disorders, inborn errors and neural tube defects; also CVS, ultrasound, fetoscopy, maternal serum AFP and hCG.",
+        "Amniocentesis indications (if parents would consider termination): mother aged 35+, previous child with a chromosomal anomaly, parental translocation, previous child with a detectable metabolic or neural tube defect, sex determination for an X-linked disease in the family.",
+        "<b>Newborn screening</b>: heel-prick blood on a Guthrie card at 5–10 days; first used for PKU (1966). Also hypothyroidism, sickle cell (Hb electrophoresis), cystic fibrosis (immunoreactive trypsin), plus clinical check for congenital hip dislocation.",
+        "<b>Pre-clinical cases</b>: phenylalanine tolerance test (PKU carriers), GTT in relatives of diabetics, reduced oxygen tension for sickle trait, blood picture for thalassaemia minor.",
+        "<b>Treatment</b>: low-phenylalanine diet for PKU, factor (antihaemophilic globulin) for haemophilia, surgery for spina bifida.",
+        "<b>Rehabilitation</b>: help the disabled person and family lead a fuller life."
+      ],
+      "table": {"head": ["Indication", "Method"], "rows": [["Older mother, previous chromosomal anomaly, growth delay", "Cytogenetics on amniotic fluid or chorionic villi"], ["Biochemical disorders", "Protein assay, DNA diagnosis"], ["Congenital anomaly", "Ultrasound, fetoscopy"], ["Neural tube defect and trisomy screening", "Maternal serum AFP and hCG"]]},
+      "cards": [
+        {"f": "Timing of amniocentesis per Park?", "b": "About 14–16 weeks of pregnancy."},
+        {"f": "Maternal age indication for amniocentesis?", "b": "35 years or more."},
+        {"f": "Newborn screening sample and timing?", "b": "Heel-prick drops on a Guthrie card at 5–10 days."},
+        {"f": "Carrier test for Duchenne muscular dystrophy?", "b": "Raised serum creatine kinase (detects about 80% of carriers)."}
+      ],
+      "order": {"q": "Order these genetic prevention measures by level of prevention", "items": ["Genetic counselling and avoiding consanguineous marriage", "Anti-D immunoglobulin after delivery", "Newborn screening with a Guthrie card", "Rehabilitation of the disabled child and family"]},
+      "quiz": [
+        {"q": "Neonatal screening for cystic fibrosis measures:", "o": ["Sweat chloride", "Immunoreactive trypsin", "Phenylalanine", "TSH"], "a": 1, "why": "Park notes immunoreactive trypsin in Guthrie blood spots."},
+        {"q": "Rh haemolytic disease of the newborn is prevented by:", "o": ["Folic acid", "Anti-D immunoglobulin", "Amniocentesis", "Rubella vaccine"], "a": 1, "why": "Anti-D given to the Rh-negative mother prevents sensitisation."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,670 @@
+{
+  "id": "spm-11",
+  "book": "park",
+  "n": 11,
+  "title": "Nutrition and Health",
+  "summary": "The nutrients in food and what they do, how much people need, India's main nutritional problems and their control, how to assess nutritional status, food hygiene and food-borne disease, and the country's nutrition programmes.",
+  "news": ["malnutrition", "stunting", "wasting", "anaemia mukt bharat", "poshan abhiyaan", "nutrition", "iodised salt", "vitamin a supplementation", "fortified rice", "millets", "food safety", "fssai", "mid-day meal", "pm poshan", "obesity", "trans fat", "salt intake", "fluorosis", "food adulteration", "icmr rda", "nfhs-5", "severe acute malnutrition", "milk safety", "aflatoxin"],
+  "pages": "PDF pages 728–787",
+  "sections": [
+    {
+      "h": "Classification of foods",
+      "id": "classification",
+      "intro": "Nutrition is the science of food and how it relates to health. Foods can be grouped in several ways: by origin, by chemical make-up, by main function in the body, or by nutritive value.",
+      "points": [
+        "By origin: animal foods and plant foods.",
+        "By chemical composition: proteins, fats, carbohydrates, vitamins, minerals.",
+        "By function: <b>body-building</b> (milk, meat, fish, eggs, pulses, nuts), <b>energy-giving</b> (cereals, sugars, roots, fats and oils), <b>protective</b> (vegetables, fruits, milk).",
+        "By nutritive value: cereals and millets, pulses, vegetables, nuts and oilseeds, fruits, animal foods, fats and oils, sugar and jaggery, condiments and spices, miscellaneous.",
+        "Macronutrients (protein, fat, carbohydrate) are needed in large amounts; micronutrients (vitamins, minerals) in small amounts."
+      ],
+      "cards": [
+        {"f": "Example of a protective food?", "b": "Green leafy vegetables, fruits, milk."},
+        {"f": "Example of a body-building food?", "b": "Pulses, milk, eggs, meat, fish."},
+        {"f": "Macronutrients vs micronutrients?", "b": "Macro: protein, fat, carbohydrate (grams). Micro: vitamins and minerals (mg or mcg)."}
+      ],
+      "match": {"q": "Match each food to its main function", "pairs": [["Rice", "Energy-giving"], ["Dal (pulses)", "Body-building"], ["Spinach", "Protective"], ["Cooking oil", "Energy-giving (concentrated)"]]},
+      "quiz": [
+        {"q": "Which food is classed as both body-building and protective?", "o": ["Sugar", "Milk", "Rice", "Oil"], "a": 1, "why": "Milk gives good protein and also vitamins and calcium."}
+      ]
+    },
+    {
+      "h": "Proteins",
+      "id": "proteins",
+      "intro": "Proteins build and repair tissues and make enzymes, hormones and antibodies. Their value depends on which amino acids they supply and how well the body uses them. Mixing cereals and pulses improves protein quality.",
+      "points": [
+        "Nine essential amino acids must come from food: histidine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan, valine.",
+        "Cereals are short of lysine; pulses are short of methionine: eaten together, they complement each other.",
+        "Egg protein is the reference for quality (highest biological value).",
+        "<b>NPU</b> = nitrogen retained ÷ nitrogen intake × 100 = digestibility × biological value ÷ 100.",
+        "1 g of nitrogen ≈ 6.25 g of protein.",
+        "<b>Protein-energy ratio</b>: % of total dietary energy that comes from protein.",
+        "ICMR (2020) recommends 0.83 g protein per kg body weight per day for adults."
+      ],
+      "cards": [
+        {"f": "Limiting amino acid in cereals?", "b": "Lysine."},
+        {"f": "Limiting amino acid in pulses?", "b": "Methionine (and other sulphur amino acids)."},
+        {"f": "NPU formula?", "b": "Nitrogen retained ÷ nitrogen intake × 100."},
+        {"f": "Adult protein requirement (ICMR 2020)?", "b": "0.83 g/kg body weight per day."},
+        {"f": "Nitrogen to protein conversion factor?", "b": "6.25."}
+      ],
+      "quiz": [
+        {"q": "A 60 kg adult's daily protein need by ICMR 2020 is about:", "o": ["30 g", "50 g", "70 g", "100 g"], "a": 1, "why": "60 × 0.83 ≈ 50 g per day."},
+        {"q": "Why is khichdi (rice + dal) nutritionally sound?", "o": ["Both are rich in fat", "Their amino acids complement each other", "Both lack lysine", "It is low in energy"], "a": 1, "why": "Pulses supply lysine missing in rice; rice supplies methionine."}
+      ]
+    },
+    {
+      "h": "Fats",
+      "id": "fats",
+      "intro": "Fats are concentrated energy (9 kcal per gram), carry fat-soluble vitamins and provide essential fatty acids. The type of fat matters more than the amount for heart health.",
+      "points": [
+        "Fats are solid at 20 °C; oils are liquid at that temperature.",
+        "Saturated fatty acids (animal fats, ghee, coconut oil) raise blood cholesterol.",
+        "Unsaturated fats: MUFA (groundnut, mustard, olive) and PUFA (sunflower, safflower, soybean, fish oils).",
+        "Essential fatty acids: linoleic (omega-6) and alpha-linolenic (omega-3).",
+        "Trans fats from partially hydrogenated oils (vanaspati) are especially harmful.",
+        "Lipoproteins: LDL carries cholesterol to cells (harmful in excess); HDL removes it (protective)."
+      ],
+      "cards": [
+        {"f": "Energy in 1 g of fat?", "b": "9 kcal."},
+        {"f": "Two essential fatty acids?", "b": "Linoleic acid and alpha-linolenic acid."},
+        {"f": "'Good' cholesterol carrier?", "b": "HDL."},
+        {"f": "Main source of trans fats in India?", "b": "Partially hydrogenated vegetable oil (vanaspati)."}
+      ],
+      "quiz": [
+        {"q": "Which oil is richest in saturated fat?", "o": ["Sunflower", "Safflower", "Coconut", "Mustard"], "a": 2, "why": "Coconut oil is mostly saturated fat."}
+      ]
+    },
+    {
+      "h": "Carbohydrates and dietary fibre",
+      "id": "carbohydrates",
+      "intro": "Carbohydrates are the cheapest and main source of energy in Indian diets. Complex carbohydrates and fibre are healthier than refined sugars. Glycaemic index tells how fast a food raises blood sugar.",
+      "points": [
+        "Each gram gives 4 kcal; cereals supply most of the energy in Indian diets.",
+        "Glycaemic index: low 55 or less (most fruits, vegetables, whole grains, pulses), medium 56–69, high 70 or more (white bread, cornflakes, some white rice).",
+        "Dietary fibre is plant material not digested by human enzymes (cellulose, pectins, gums, lignin).",
+        "Fibre adds bulk, prevents constipation, lowers cholesterol, slows sugar absorption and may protect against colon cancer.",
+        "Refined sugar should be limited to reduce obesity, diabetes and dental caries."
+      ],
+      "cards": [
+        {"f": "Energy from 1 g carbohydrate?", "b": "4 kcal."},
+        {"f": "GI range for 'low GI' foods?", "b": "55 or less."},
+        {"f": "One health benefit of fibre?", "b": "Prevents constipation; also lowers cholesterol and slows glucose absorption."}
+      ],
+      "quiz": [
+        {"q": "Which has the lowest glycaemic index?", "o": ["White bread", "Cornflakes", "Lentils", "Baked potato"], "a": 2, "why": "Pulses like lentils are low-GI foods."}
+      ]
+    },
+    {
+      "h": "Vitamin A",
+      "id": "vitamin-a",
+      "intro": "Vitamin A is needed for vision in dim light, healthy skin and mucosa, immunity and growth. It occurs as retinol in animal foods and as beta-carotene in plant foods. Deficiency causes xerophthalmia and raises child deaths.",
+      "points": [
+        "Forms: retinol (preformed, in liver, eggs, milk, fish-liver oils) and beta-carotene (provitamin, in green leafy vegetables, yellow fruits like mango and papaya, carrots).",
+        "1 IU of vitamin A = 0.3 mcg retinol; 1 mcg retinol = 1 retinol equivalent (RE).",
+        "Functions: rhodopsin for night vision, maintenance of epithelium, immunity, growth.",
+        "Earliest symptom of deficiency: night blindness.",
+        "Extra-ocular effects: dry rough skin (follicular hyperkeratosis), more infections, poor growth.",
+        "Excess intake (hypervitaminosis A) is toxic and can cause birth defects in pregnancy."
+      ],
+      "cards": [
+        {"f": "Earliest symptom of vitamin A deficiency?", "b": "Night blindness."},
+        {"f": "Plant form of vitamin A?", "b": "Beta-carotene."},
+        {"f": "1 IU of vitamin A equals?", "b": "0.3 mcg of retinol."}
+      ],
+      "quiz": [
+        {"q": "Which is the richest natural source of preformed vitamin A?", "o": ["Rice", "Fish-liver oil", "Wheat", "Sugar"], "a": 1, "why": "No ordinary food beats fish-liver oil for preformed vitamin A."}
+      ]
+    },
+    {
+      "h": "Vitamin D, E and K",
+      "id": "vitamin-dek",
+      "intro": "The other fat-soluble vitamins each have a distinct job: vitamin D for bones, E as an antioxidant, and K for blood clotting. Sunlight is the main natural source of vitamin D.",
+      "points": [
+        "Vitamin D<sub>3</sub> (cholecalciferol) is made in skin by UV light; D<sub>2</sub> (ergocalciferol) comes from irradiated plant sterol.",
+        "Vitamin D works like a hormone: activated in liver and kidney, it raises calcium absorption.",
+        "Deficiency: rickets in children, osteomalacia in adults.",
+        "Vitamin E (tocopherols; alpha-tocopherol most potent) is an antioxidant; richest in vegetable oils.",
+        "Vitamin K is needed for clotting factors; deficiency causes bleeding, e.g. haemorrhagic disease of the newborn, prevented by vitamin K at birth.",
+        "Prothrombin time tests vitamin K status."
+      ],
+      "cards": [
+        {"f": "Deficiency disease of vitamin D in children?", "b": "Rickets."},
+        {"f": "Vitamin given at birth to prevent bleeding?", "b": "Vitamin K."},
+        {"f": "Main natural source of vitamin D?", "b": "Sunlight on the skin."},
+        {"f": "Most active form of vitamin E?", "b": "Alpha-tocopherol."}
+      ],
+      "match": {"q": "Match the vitamin to its deficiency", "pairs": [["Vitamin A", "Night blindness"], ["Vitamin D", "Rickets"], ["Vitamin K", "Bleeding disorders"], ["Vitamin C", "Scurvy"]]},
+      "quiz": [
+        {"q": "Osteomalacia is caused by deficiency of:", "o": ["Vitamin A", "Vitamin D", "Vitamin E", "Vitamin K"], "a": 1, "why": "Adult vitamin D deficiency softens bones (osteomalacia)."}
+      ]
+    },
+    {
+      "h": "B group of vitamins",
+      "id": "vitamin-b",
+      "intro": "B vitamins are water-soluble and act as co-enzymes in energy and cell metabolism. Deficiencies often occur together in poor diets. Milling and over-washing of rice remove many of them.",
+      "points": [
+        "<b>Thiamine (B<sub>1</sub>)</b>: needed for carbohydrate metabolism; deficiency causes beriberi (dry, wet, infantile) and Wernicke's encephalopathy; linked to polished rice and alcohol.",
+        "<b>Riboflavin (B<sub>2</sub>)</b>: deficiency causes angular stomatitis, cheilosis, glossitis.",
+        "<b>Niacin (B<sub>3</sub>)</b>: deficiency causes pellagra with the 3 Ds: diarrhoea, dermatitis (sun-exposed skin), dementia; seen with maize or jowar diets.",
+        "<b>Pyridoxine (B<sub>6</sub>)</b>: deficiency can occur with isoniazid therapy (peripheral neuritis).",
+        "<b>Pantothenic acid (B<sub>5</sub>)</b>: deficiency linked to 'burning feet'.",
+        "<b>Folate</b>: needed for DNA synthesis; deficiency causes megaloblastic anaemia and neural tube defects.",
+        "<b>Vitamin B<sub>12</sub></b>: found only in animal foods; deficiency causes megaloblastic anaemia and nerve damage; vegans are at risk.",
+        "Parboiling rice helps retain B vitamins."
+      ],
+      "cards": [
+        {"f": "Three Ds of pellagra?", "b": "Diarrhoea, dermatitis, dementia."},
+        {"f": "Deficiency of thiamine causes?", "b": "Beriberi and Wernicke's encephalopathy."},
+        {"f": "Which B vitamin is found only in animal foods?", "b": "Vitamin B12."},
+        {"f": "Drug that causes pyridoxine deficiency?", "b": "Isoniazid."},
+        {"f": "Angular stomatitis points to which deficiency?", "b": "Riboflavin (B2)."}
+      ],
+      "match": {"q": "Match the B vitamin to its deficiency", "pairs": [["Thiamine", "Beriberi"], ["Riboflavin", "Angular stomatitis"], ["Niacin", "Pellagra"], ["Folate", "Neural tube defects"], ["B12", "Megaloblastic anaemia with neuropathy"]]},
+      "quiz": [
+        {"q": "Pellagra is common in people whose staple is:", "o": ["Rice", "Wheat", "Jowar or maize", "Ragi"], "a": 2, "why": "Jowar and maize diets are linked to niacin deficiency."}
+      ]
+    },
+    {
+      "h": "Vitamin C",
+      "id": "vitamin-c",
+      "intro": "Vitamin C (ascorbic acid) is water-soluble and the most heat-sensitive vitamin. Humans cannot make it. It is needed for collagen, wound healing and iron absorption.",
+      "points": [
+        "Functions: antioxidant, collagen formation, iron absorption, wound healing.",
+        "Sources: amla (Indian gooseberry, very rich), guava, citrus fruits, green leafy vegetables, sprouted pulses.",
+        "Deficiency: scurvy, with bleeding gums, skin haemorrhages, poor wound healing and bone pain.",
+        "Easily destroyed by cooking, heat and storage.",
+        "Taking vitamin C with meals boosts absorption of non-haem iron."
+      ],
+      "cards": [
+        {"f": "Richest common Indian source of vitamin C?", "b": "Amla (Indian gooseberry)."},
+        {"f": "Deficiency disease of vitamin C?", "b": "Scurvy."},
+        {"f": "Which mineral's absorption does vitamin C improve?", "b": "Iron."}
+      ],
+      "quiz": [
+        {"q": "Which vitamin is the most sensitive to heat?", "o": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"], "a": 1, "why": "Vitamin C is easily destroyed by heat."}
+      ]
+    },
+    {
+      "h": "Minerals: calcium, phosphorus, sodium, potassium and magnesium",
+      "id": "minerals",
+      "intro": "Minerals build bones and teeth, keep fluid balance and drive nerve and muscle function. Calcium and salt are key public health minerals in India.",
+      "points": [
+        "Calcium: bones and teeth, clotting, nerve and muscle function; sources milk, ragi, green leafy vegetables, small fish.",
+        "Calcium absorption needs vitamin D; phytates and oxalates reduce it.",
+        "Phosphorus works with calcium in bone and in energy metabolism.",
+        "Sodium: fluid balance; high intake raises blood pressure. WHO goal: salt under 5 g a day (Indians eat far more).",
+        "Potassium: fruits and vegetables; helps lower blood pressure.",
+        "Magnesium: enzyme co-factor; deficiency in malnutrition and alcoholism."
+      ],
+      "cards": [
+        {"f": "Millet rich in calcium?", "b": "Ragi (finger millet)."},
+        {"f": "WHO limit for daily salt intake?", "b": "Less than 5 g per day."},
+        {"f": "What reduces calcium absorption?", "b": "Phytates and oxalates in food."}
+      ],
+      "quiz": [
+        {"q": "Which Indian food is a good non-dairy source of calcium?", "o": ["Rice", "Ragi", "Potato", "Sugar"], "a": 1, "why": "Ragi is exceptionally rich in calcium."}
+      ]
+    },
+    {
+      "h": "Iron",
+      "id": "iron",
+      "intro": "Iron is needed for haemoglobin, brain development and muscle work. Indian diets contain iron but little is absorbed, so deficiency is very common, especially in women and children.",
+      "points": [
+        "Adult body has 3–4 g of iron, about two-thirds in haemoglobin; each gram of Hb holds about 3.34 mg iron.",
+        "Haem iron (meat, fish) is absorbed better than non-haem iron (cereals, pulses, greens).",
+        "Absorption is raised by vitamin C and meat; lowered by tea, coffee, phytates, calcium.",
+        "Less than 5% of dietary iron may be absorbed from typical Indian diets.",
+        "Evaluation: haemoglobin (first test), serum ferritin (best index of iron stores), serum iron, transferrin saturation, MCHC.",
+        "Iron deficiency passes through depleted stores, iron-deficient erythropoiesis, then anaemia."
+      ],
+      "cards": [
+        {"f": "Best single test for iron stores?", "b": "Serum ferritin."},
+        {"f": "Iron in 1 g haemoglobin?", "b": "About 3.34 mg."},
+        {"f": "Two inhibitors of iron absorption?", "b": "Tea/coffee (tannins) and phytates (also calcium)."}
+      ],
+      "quiz": [
+        {"q": "Drinking tea with meals affects iron by:", "o": ["Increasing absorption", "Reducing absorption", "No effect", "Converting to haem iron"], "a": 1, "why": "Tannins in tea bind non-haem iron."}
+      ]
+    },
+    {
+      "h": "Iodine",
+      "id": "iodine",
+      "intro": "Iodine is needed to make thyroid hormones, which control growth and brain development. Deficiency harms the foetus most. Iodised salt is the main control measure.",
+      "points": [
+        "Adult requirement: 150 mcg a day; 250 mcg in pregnancy (WHO).",
+        "Sources: seafood and food grown in iodine-rich soil; hill and flood-prone areas have poor soil iodine.",
+        "Goitrogens (e.g. in cabbage, cassava) can worsen deficiency.",
+        "Deficiency effects range from goitre to cretinism, stillbirths and lower IQ (see IDD).",
+        "Urinary iodine excretion measures recent intake in a population."
+      ],
+      "cards": [
+        {"f": "Daily iodine requirement for adults?", "b": "150 mcg."},
+        {"f": "Iodine need in pregnancy (WHO)?", "b": "250 mcg a day."},
+        {"f": "Best indicator of recent iodine intake?", "b": "Urinary iodine excretion."}
+      ],
+      "quiz": [
+        {"q": "The most effective public health measure against iodine deficiency is:", "o": ["Iodine tablets for all", "Universal salt iodisation", "Eating seafood", "Thyroid surgery"], "a": 1, "why": "Salt is eaten by all, so iodised salt reaches everyone cheaply."}
+      ]
+    },
+    {
+      "h": "Fluorine and other trace elements",
+      "id": "fluorine",
+      "intro": "Fluoride protects teeth in small amounts but damages teeth and bones in excess. Other trace elements like zinc, copper and selenium are needed in tiny quantities.",
+      "points": [
+        "Optimal drinking-water fluoride: about 0.5–0.8 mg per litre.",
+        "Too little fluoride (below 0.5 mg/L) favours dental caries.",
+        "Too much (over 1.5 mg/L, and especially 3–5 mg/L) causes dental and skeletal fluorosis.",
+        "Zinc: growth, immunity, wound healing; zinc is given with ORS in childhood diarrhoea.",
+        "Selenium is an antioxidant; copper is needed for iron use and enzymes."
+      ],
+      "cards": [
+        {"f": "Safe fluoride level in drinking water?", "b": "About 0.5–0.8 mg/L."},
+        {"f": "Fluoride level linked to endemic fluorosis?", "b": "About 3–5 mg/L."},
+        {"f": "Trace element given with ORS in diarrhoea?", "b": "Zinc."}
+      ],
+      "quiz": [
+        {"q": "Drinking water with 0.2 mg/L fluoride is associated with:", "o": ["Fluorosis", "Dental caries", "Goitre", "Anaemia"], "a": 1, "why": "Low fluoride increases tooth decay."}
+      ]
+    },
+    {
+      "h": "Nutritional profiles of principal foods",
+      "id": "food-profiles",
+      "intro": "Each food group brings its own strengths and weaknesses. Knowing them helps build a cheap, balanced diet from local foods.",
+      "points": [
+        "<b>Cereals</b> (rice, wheat): main energy source, about 6–12% protein, low in lysine; milling removes B vitamins, parboiling saves them.",
+        "<b>Millets</b> (jowar, bajra, ragi): nutritious, good minerals and fibre; ragi is rich in calcium.",
+        "<b>Pulses</b>: 20–25% protein, rich in lysine; khesari dal (Lathyrus) is toxic in large amounts.",
+        "<b>Vegetables</b>: green leafy vegetables give carotene, iron, calcium, folate and vitamin C.",
+        "<b>Fruits</b>: vitamins and minerals; eaten raw so vitamins are preserved.",
+        "<b>Milk</b>: good protein, calcium and riboflavin, but poor in iron and vitamin C.",
+        "<b>Eggs</b>: complete protein, the reference protein; <b>meat and fish</b>: haem iron, B12, high-quality protein.",
+        "Groundnuts can be contaminated with aflatoxin from Aspergillus flavus if badly stored."
+      ],
+      "cards": [
+        {"f": "Two nutrients milk lacks?", "b": "Iron and vitamin C."},
+        {"f": "Why parboil rice?", "b": "Moves B vitamins into the grain so they are not lost in milling."},
+        {"f": "Protein content of pulses?", "b": "About 20–25%."},
+        {"f": "Fungus that contaminates stored groundnuts?", "b": "Aspergillus flavus (aflatoxin)."}
+      ],
+      "quiz": [
+        {"q": "Which food is a poor source of iron?", "o": ["Green leafy vegetables", "Meat", "Milk", "Jaggery"], "a": 2, "why": "Milk is notably poor in iron."}
+      ]
+    },
+    {
+      "h": "Nutritional requirements",
+      "id": "requirements",
+      "intro": "Nutrient needs depend on age, sex, body weight, activity and physiological state. ICMR sets Recommended Dietary Allowances for Indians using reference body weights.",
+      "points": [
+        "ICMR 2020 reference man: 19–39 years, 65 kg; reference woman: 19–39 years, 55 kg, 1.62 m tall.",
+        "Energy requirement: intake that balances expenditure at a healthy body size, composition and activity level, plus growth, pregnancy or lactation needs.",
+        "Energy needs are grouped by activity: sedentary, moderate and heavy work.",
+        "Protein: 0.83 g/kg/day for adults, more for pregnancy, lactation and growing children.",
+        "Energy values: protein 4, carbohydrate 4, fat 9 kcal per gram.",
+        "RDAs include a safety margin so they cover nearly all healthy people."
+      ],
+      "cards": [
+        {"f": "ICMR reference man weight?", "b": "65 kg (age 19–39)."},
+        {"f": "ICMR reference woman weight?", "b": "55 kg (age 19–39)."},
+        {"f": "What is an RDA?", "b": "Intake level that meets the needs of nearly all healthy people in a group."}
+      ],
+      "quiz": [
+        {"q": "A diet gives 60 g protein, 300 g carbohydrate and 50 g fat. Total energy?", "o": ["1,890 kcal", "2,010 kcal", "2,250 kcal", "2,500 kcal"], "a": 0, "why": "(60 × 4) + (300 × 4) + (50 × 9) = 240 + 1200 + 450 = 1,890 kcal."}
+      ]
+    },
+    {
+      "h": "Balanced diet",
+      "id": "balanced-diet",
+      "intro": "A balanced diet supplies all nutrients in the right amounts from a variety of foods, with a small reserve for short lean periods. It is built around local, affordable foods.",
+      "points": [
+        "It contains a variety of foods in proportions that meet needs for energy, protein, vitamins and minerals.",
+        "Start by meeting protein needs, then make up energy, then add protective foods.",
+        "Roughly: energy from carbohydrate 50–60%, protein 10–15%, fat 20–30% (per WHO/ICMR guidance).",
+        "Include cereals with pulses, green leafy and other vegetables, fruits, milk and some fat.",
+        "Balanced diets differ for man, woman, child, pregnancy and lactation and by activity level."
+      ],
+      "cards": [
+        {"f": "First principle in building a balanced diet?", "b": "Meet the protein requirement first."},
+        {"f": "Share of energy from protein in a balanced diet?", "b": "About 10–15%."}
+      ],
+      "quiz": [
+        {"q": "A balanced diet should ideally provide most energy from:", "o": ["Fat", "Protein", "Carbohydrates", "Alcohol"], "a": 2, "why": "Carbohydrates should give roughly half or more of energy."}
+      ]
+    },
+    {
+      "h": "Dietary goals",
+      "id": "dietary-goals",
+      "intro": "Dietary goals, or a 'prudent diet', guide whole populations towards lower risk of heart disease, diabetes, obesity and cancer.",
+      "points": [
+        "Total fat about 15–30% of daily energy.",
+        "Saturated fat no more than 10% of energy; replace the rest with unsaturated vegetable oils.",
+        "Avoid excess refined carbohydrate; eat fibre-rich carbohydrate.",
+        "Limit energy-dense foods like fats and alcohol.",
+        "Salt: average no more than 5 g a day (Indians average far higher, about 15 g per Park).",
+        "Protein about 10–15% of energy; cut cholesterol intake; avoid overweight."
+      ],
+      "cards": [
+        {"f": "Maximum saturated fat in a prudent diet?", "b": "10% of total energy."},
+        {"f": "Recommended total fat?", "b": "15–30% of energy."},
+        {"f": "Daily salt goal?", "b": "Not more than 5 g."}
+      ],
+      "quiz": [
+        {"q": "According to WHO dietary goals, total fat should provide about:", "o": ["5–10%", "15–30%", "35–45%", "50%"], "a": 1, "why": "Fat should be about 15–30% of energy."}
+      ]
+    },
+    {
+      "h": "Nutritional problems in public health: low birth weight and undernutrition",
+      "id": "undernutrition",
+      "intro": "Low birth weight and protein-energy malnutrition are India's biggest nutritional problems. They are caused mainly by a 'food gap' together with infections, and they pass from one generation to the next.",
+      "points": [
+        "LBW: about 18–19% of Indian babies (RSOC 2014; NFHS-5), compared with about 4% in some developed countries (per Park 27th ed.).",
+        "NFHS-5 (under 5 years): about 35.5% stunted, 19.3% wasted, 32.1% underweight (per Park 27th ed.).",
+        "<b>Underweight</b> = weight-for-age below −2 SD; <b>stunting</b> = height-for-age below −2 SD (chronic); <b>wasting</b> = weight-for-height below −2 SD (acute).",
+        "<b>SAM</b>: weight-for-height below −3 SD, or MUAC under 115 mm, or nutritional oedema.",
+        "Kwashiorkor: oedema, fatty liver, skin and hair changes, low albumin. Marasmus: severe wasting with no oedema.",
+        "PEM is now seen as a food gap (too little food) plus infection, not just a protein gap.",
+        "Malnutrition and infection form a vicious cycle.",
+        "Prevention: maternal nutrition, breastfeeding, good complementary feeding, immunization, ORS, deworming, growth monitoring and nutrition rehabilitation."
+      ],
+      "cards": [
+        {"f": "Stunting indicates what type of malnutrition?", "b": "Chronic (long-term) malnutrition."},
+        {"f": "Wasting indicates?", "b": "Acute (recent) malnutrition."},
+        {"f": "Three criteria for SAM?", "b": "WFH below −3 SD, MUAC below 115 mm, or bilateral pitting oedema."},
+        {"f": "Kwashiorkor vs marasmus key difference?", "b": "Kwashiorkor has oedema; marasmus has severe wasting without oedema."}
+      ],
+      "match": {"q": "Match the anthropometric index to the condition", "pairs": [["Weight-for-age", "Underweight"], ["Height-for-age", "Stunting"], ["Weight-for-height", "Wasting"]]},
+      "quiz": [
+        {"q": "A child's height-for-age Z-score is −2.5. This child is:", "o": ["Wasted", "Stunted", "Obese", "Normal"], "a": 1, "why": "Height-for-age below −2 SD = stunting."},
+        {"q": "Which sign alone confirms severe acute malnutrition?", "o": ["MUAC 130 mm", "Bilateral pitting oedema", "Weight-for-age −1 SD", "Short stature"], "a": 1, "why": "Nutritional oedema is by itself a SAM criterion."}
+      ]
+    },
+    {
+      "h": "Xerophthalmia",
+      "id": "xerophthalmia",
+      "intro": "Xerophthalmia covers all eye changes of vitamin A deficiency, from night blindness to corneal melting. It is a leading cause of preventable child blindness, most common at 1–3 years, often after measles or diarrhoea.",
+      "points": [
+        "WHO classification: XN night blindness; X1A conjunctival xerosis; X1B Bitot's spots; X2 corneal xerosis; X3A corneal ulcer under one-third; X3B keratomalacia (one-third or more); XS corneal scar; XF xerophthalmic fundus.",
+        "Risk factors: poverty, PEM, measles, diarrhoea, early weaning; rice-eating southern and eastern states are more affected.",
+        "Treatment: 200,000 IU vitamin A orally on diagnosis and next day (with a further dose later); half dose for infants 6–12 months.",
+        "Short-term control: periodic high-dose vitamin A to young children.",
+        "Medium-term: fortification (e.g. vanaspati/dalda, oil).",
+        "Long-term: green leafy vegetables, breastfeeding, measles immunization, sanitation and diarrhoea control.",
+        "National schedule: 100,000 IU at 9 months with MR vaccine, then 200,000 IU every 6 months up to 5 years (9 doses)."
+      ],
+      "cards": [
+        {"f": "WHO code for Bitot's spots?", "b": "X1B."},
+        {"f": "X3B means?", "b": "Keratomalacia involving one-third or more of the cornea."},
+        {"f": "Prophylactic dose for 1–5-year-olds?", "b": "200,000 IU every 6 months."},
+        {"f": "Dose at 9 months?", "b": "100,000 IU."}
+      ],
+      "order": {"q": "Order the signs of xerophthalmia from earliest to most severe", "items": ["Night blindness (XN)", "Conjunctival xerosis (X1A)", "Bitot's spots (X1B)", "Corneal xerosis (X2)", "Corneal ulcer (X3A)", "Keratomalacia (X3B)"]},
+      "quiz": [
+        {"q": "How many doses of vitamin A does a child receive from 9 months to 5 years under the national programme?", "o": ["5", "7", "9", "12"], "a": 2, "why": "One dose at 9 months plus 8 six-monthly doses = 9."}
+      ]
+    },
+    {
+      "h": "Nutritional anaemia",
+      "id": "anaemia",
+      "intro": "Nutritional anaemia means low haemoglobin due to lack of nutrients, most often iron, sometimes folate or B12. It is the commonest micronutrient deficiency in India and hits women, adolescent girls and young children hardest.",
+      "points": [
+        "WHO cut-offs (g/dL): children 6–59 months 11; children 5–11 years 11.5; 12–14 years 12; non-pregnant women 12; pregnant women 11; men 13.",
+        "NFHS-5: about 57% of women aged 15–49 and about 25% of men are anaemic (per Park 27th ed.).",
+        "Causes: low intake and poor absorption of iron, menstrual loss, frequent pregnancies, hookworm and malaria.",
+        "Effects: higher maternal and foetal deaths, LBW, more infections, lower work capacity and productivity.",
+        "Iron-folic acid supplementation (Park): pregnant women 100 mg iron + 500 mcg folic acid daily for 100 days; children 6–10 years 30 mg iron + 250 mcg folic acid (per Park 27th ed.; now revised under Anaemia Mukt Bharat).",
+        "Iron-fortified salt (commercial since 1985), double-fortified salt and fortified rice.",
+        "Other strategies: deworming, malaria control, dietary change and education."
+      ],
+      "table": {"head": ["Group", "Anaemia if Hb below (g/dL)"], "rows": [["Children 6–59 months", "11.0"], ["Children 5–11 years", "11.5"], ["Children 12–14 years", "12.0"], ["Non-pregnant women (15+)", "12.0"], ["Pregnant women", "11.0"], ["Men (15+)", "13.0"]]},
+      "cards": [
+        {"f": "Hb cut-off for anaemia in pregnancy?", "b": "11 g/dL."},
+        {"f": "Hb cut-off for adult men?", "b": "13 g/dL."},
+        {"f": "Commonest cause of nutritional anaemia?", "b": "Iron deficiency."},
+        {"f": "Two parasitic causes of anaemia?", "b": "Hookworm and malaria."}
+      ],
+      "quiz": [
+        {"q": "A non-pregnant woman has Hb 11.5 g/dL. She is:", "o": ["Normal", "Anaemic", "Polycythaemic", "Borderline normal"], "a": 1, "why": "Cut-off for non-pregnant women is 12 g/dL."}
+      ]
+    },
+    {
+      "h": "Iodine deficiency disorders",
+      "id": "idd",
+      "intro": "Iodine deficiency causes far more than goitre. Its worst effect is on the developing brain. No Indian state is free of it, and iodised salt is the backbone of control.",
+      "points": [
+        "Spectrum: abortion, stillbirth, congenital anomalies and cretinism in the foetus; goitre, hypothyroidism and impaired mental function in children and adults.",
+        "The Himalayan goitre belt, running about 2,400 km from Kashmir to the Naga Hills, is the world's largest.",
+        "Surveys found 263 of 325 districts endemic (IDD prevalence over 10%) (per Park 27th ed.).",
+        "NIDDCP has four parts: supplying iodised salt, surveillance and lab monitoring, training of staff, and mass communication.",
+        "Small risks of iodisation: thyrotoxicosis and thyroiditis.",
+        "A district is endemic if IDD prevalence exceeds 10%."
+      ],
+      "cards": [
+        {"f": "Most serious consequence of iodine deficiency?", "b": "Brain damage: cretinism and lower IQ."},
+        {"f": "Four components of NIDDCP?", "b": "Iodised salt, monitoring/surveillance, training, mass communication."},
+        {"f": "World's biggest goitre belt?", "b": "The Himalayan belt, from Kashmir to the Naga Hills."}
+      ],
+      "quiz": [
+        {"q": "A district is considered endemic for IDD when prevalence exceeds:", "o": ["1%", "5%", "10%", "30%"], "a": 2, "why": "IDD prevalence above 10% defines an endemic district."}
+      ]
+    },
+    {
+      "h": "Endemic fluorosis",
+      "id": "fluorosis",
+      "intro": "Drinking water with excess fluoride, usually from deep wells, causes endemic fluorosis in parts of India. It damages teeth first and then bones.",
+      "points": [
+        "Seen where water fluoride is high (3–5 mg/L); affected areas include parts of Andhra Pradesh (Nalgonda), Punjab, Haryana, Karnataka, Tamil Nadu and Kerala.",
+        "Dental fluorosis: mottled, chalky or brown-stained enamel.",
+        "Skeletal fluorosis: bone thickening, stiff spine, crippling.",
+        "Genu valgum with osteoporosis has been seen in jowar eaters in Andhra Pradesh and Tamil Nadu.",
+        "Control: change to a low-fluoride source (0.5–0.8 mg/L) or defluoridate water.",
+        "<b>Nalgonda technique</b> (NEERI): add lime and alum in sequence, then flocculate, settle and filter.",
+        "Avoid fluoride supplements and fluoride toothpaste in young children in endemic areas."
+      ],
+      "cards": [
+        {"f": "Chemicals used in the Nalgonda technique?", "b": "Lime and alum."},
+        {"f": "Who developed the Nalgonda technique?", "b": "NEERI, Nagpur."},
+        {"f": "Staple linked to fluorotic genu valgum?", "b": "Jowar (sorghum)."}
+      ],
+      "quiz": [
+        {"q": "The Nalgonda technique is used for:", "o": ["Iodising salt", "Defluoridating water", "Chlorinating wells", "Detoxifying khesari dal"], "a": 1, "why": "It removes excess fluoride from drinking water."}
+      ]
+    },
+    {
+      "h": "Lathyrism",
+      "id": "lathyrism",
+      "intro": "Lathyrism is a crippling spastic paralysis of the legs caused by eating large amounts of khesari dal (Lathyrus sativus) over months. It strikes poor labourers, mostly young men, in parts of central and eastern India.",
+      "points": [
+        "The toxin is BOAA (beta-oxalyl amino alanine); it dissolves in water.",
+        "Disease follows diets with over 30% khesari dal for 2–6 months.",
+        "Mostly affects men aged 15–45 years.",
+        "Stages: latent, no-stick, one-stick, two-stick and crawler.",
+        "In the latent stage, stopping the pulse can lead to full recovery.",
+        "Control: vitamin C prophylaxis, banning sale, steeping in hot water and discarding it, parboiling, education, low-toxin varieties, and overall development.",
+        "Endemic in parts of Madhya Pradesh (Rewa, Satna), Uttar Pradesh, Bihar and Odisha."
+      ],
+      "cards": [
+        {"f": "Toxin in khesari dal?", "b": "BOAA (beta-oxalyl amino alanine)."},
+        {"f": "Simple home method to remove the toxin?", "b": "Soak in hot water and throw away the water."},
+        {"f": "Which stage allows full recovery if the dal is stopped?", "b": "Latent stage."}
+      ],
+      "order": {"q": "Put the stages of lathyrism in order", "items": ["Latent stage", "No-stick stage", "One-stick stage", "Two-stick stage", "Crawler stage"]},
+      "quiz": [
+        {"q": "Neurolathyrism presents as:", "o": ["Flaccid paralysis of arms", "Spastic paralysis of lower limbs", "Peripheral neuritis of hands", "Blindness"], "a": 1, "why": "BOAA damages nerves, causing spastic weakness of the legs."}
+      ]
+    },
+    {
+      "h": "Nutritional factors in selected diseases",
+      "id": "diet-disease",
+      "intro": "Diet shapes the risk of many chronic diseases. Heart disease, diabetes, obesity and some cancers are all linked to what and how much people eat.",
+      "points": [
+        "<b>Heart disease</b>: strong link between diet, blood cholesterol (especially LDL) and coronary heart disease; cut saturated fat and keep total fat under 30% of energy.",
+        "<b>Diabetes</b>: obesity and refined carbohydrates raise risk; fibre-rich, low-GI diets help.",
+        "<b>Obesity</b>: excess energy intake over expenditure; insulin resistance follows.",
+        "<b>Cancer</b>: high fat linked to colon and breast cancer; fibre may protect against colon cancer; low vitamin C linked to stomach cancer; aflatoxin to liver cancer; heavy alcohol to liver cancer.",
+        "About 80% of cancers may have environmental causes, some dietary."
+      ],
+      "cards": [
+        {"f": "Lipoprotein most linked to atherosclerosis?", "b": "LDL."},
+        {"f": "Dietary factor that may protect against colon cancer?", "b": "Dietary fibre."},
+        {"f": "Vitamin whose lack is linked to stomach cancer?", "b": "Vitamin C (it blocks nitrosamine formation)."}
+      ],
+      "quiz": [
+        {"q": "Aflatoxin in food is linked mainly to cancer of the:", "o": ["Lung", "Liver", "Breast", "Skin"], "a": 1, "why": "Aflatoxin is a potent liver carcinogen."}
+      ]
+    },
+    {
+      "h": "Assessment of nutritional status",
+      "id": "assessment",
+      "intro": "Nutritional status is assessed by several complementary methods, from a simple clinical look to lab tests and dietary surveys. Each detects problems at a different stage of deficiency.",
+      "points": [
+        "Seven methods: clinical examination, anthropometry, biochemical tests, functional tests, dietary assessment, vital and health statistics, ecological study.",
+        "<b>Clinical</b>: simplest and most practical; signs of known value include angular stomatitis, Bitot's spots, goitre, loss of knee jerks; but signs are subjective and cannot quantify.",
+        "<b>Anthropometry</b>: weight, height, MUAC, skinfold thickness, head and chest circumference; cheap and done by trained lay workers.",
+        "MUAC in 1–5 year olds: over 13.5 cm normal; 12.5–13.5 cm mild-moderate; under 12.5 cm severe malnutrition (Park's field guide).",
+        "<b>Laboratory</b>: haemoglobin is the most important test; stool for parasites; biochemical tests (serum retinol, urinary iodine) are precise but costly.",
+        "<b>Diet survey</b>: weighment of raw foods (usual Indian method, often over 7 days: one dietary cycle), weighment of cooked food, or 24-hour recall questionnaire.",
+        "<b>Vital statistics</b>: 1–4 year mortality is strongly linked to malnutrition.",
+        "<b>Ecological factors</b>: food balance sheets, socio-economic factors, services and infections."
+      ],
+      "cards": [
+        {"f": "Most important lab test in nutrition surveys?", "b": "Haemoglobin."},
+        {"f": "Usual Indian diet survey method?", "b": "Weighment of raw foods."},
+        {"f": "What is one dietary cycle?", "b": "A diet survey covering 7 days."},
+        {"f": "Mortality rate most related to malnutrition?", "b": "1–4 year (child) mortality rate."},
+        {"f": "MUAC below 12.5 cm in a 3-year-old means?", "b": "Severe malnutrition (Park's field cut-off)."}
+      ],
+      "order": {"q": "List the seven methods of nutritional assessment in Park's order", "items": ["Clinical examination", "Anthropometry", "Laboratory and biochemical", "Functional indicators", "Dietary intake", "Vital statistics", "Ecological factors"]},
+      "quiz": [
+        {"q": "A food balance sheet is an example of which method?", "o": ["Clinical", "Biochemical", "Ecological assessment", "Anthropometric"], "a": 2, "why": "It estimates national food availability per head, an ecological measure."},
+        {"q": "Which is the main drawback of clinical signs in nutrition surveys?", "o": ["They are costly", "They cannot quantify malnutrition and are subjective", "They need a lab", "They take weeks"], "a": 1, "why": "Signs are non-specific, subjective and absent in many deficiencies."}
+      ],
+      "tool": {"href": "calculators.html", "text": "Health calculators (BMI and more)"}
+    },
+    {
+      "h": "Nutritional surveillance",
+      "id": "surveillance",
+      "intro": "Nutritional surveillance means keeping a continuous watch on a population's nutrition to guide decisions. It is different from growth monitoring, which follows individual children.",
+      "points": [
+        "Objectives: help long-term planning, feed programme management and evaluation, and give early warning of food crises.",
+        "Growth monitoring: individual child, all infants enrolled before 6 months, weighed monthly, educational approach, mothers involved.",
+        "Nutritional surveillance: representative sample, longer intervals, diagnostic approach, trained workers, detects malnutrition in the community.",
+        "Surveillance compares villages or areas and tracks change over time, e.g. after a drought."
+      ],
+      "cards": [
+        {"f": "Three objectives of nutritional surveillance?", "b": "Long-term planning, programme management/evaluation, early warning of food crises."},
+        {"f": "Key difference from growth monitoring?", "b": "Surveillance uses population samples; growth monitoring follows every individual child."}
+      ],
+      "quiz": [
+        {"q": "Which is true of growth monitoring (not surveillance)?", "o": ["Uses a representative sample", "Enrols all infants and weighs monthly", "Done at long intervals", "Aimed at national planning"], "a": 1, "why": "Growth monitoring follows every infant regularly."}
+      ]
+    },
+    {
+      "h": "Social aspects of nutrition",
+      "id": "social-aspects",
+      "intro": "Malnutrition is rooted in poverty, ignorance, customs and inequality, not just lack of food. Action is needed at family, community, national and international levels.",
+      "points": [
+        "Causes: poverty, food taboos and fads, poor feeding of infants and women, large families, infections, and unequal food sharing within families.",
+        "Family level: nutrition education, breastfeeding, kitchen gardens, spacing births.",
+        "Community level: ICDS, mid-day meals, community kitchens and local food production.",
+        "National level: food and nutrition policy, agriculture, food security, fortification, public distribution system.",
+        "International level: FAO, WHO, UNICEF, WFP."
+      ],
+      "cards": [
+        {"f": "Four levels of action against malnutrition?", "b": "Family, community, national, international."},
+        {"f": "UN agency that supplies food aid?", "b": "World Food Programme (WFP)."}
+      ],
+      "quiz": [
+        {"q": "A kitchen garden scheme is action at which level?", "o": ["Family", "National", "International", "Global"], "a": 0, "why": "It improves the household's own food supply."}
+      ]
+    },
+    {
+      "h": "Food hygiene",
+      "id": "food-hygiene",
+      "intro": "Food hygiene covers the safe production, handling, storage and serving of food. Milk, meat and fish are high-risk foods that spread many infections.",
+      "points": [
+        "Milk-borne diseases include TB, brucellosis, typhoid, Q fever and staphylococcal poisoning.",
+        "<b>Pasteurisation</b>: holder (vat) 63–66 °C for 30 minutes; HTST about 72 °C for at least 15 seconds (most used); UHT about 125 °C for a few seconds.",
+        "Tests: phosphatase test checks pasteurisation; methylene blue reduction test grades bacterial contamination.",
+        "Meat hygiene: ante-mortem and post-mortem inspection at licensed slaughterhouses to prevent taeniasis, anthrax and others.",
+        "Fish and eggs spoil quickly and need cold storage.",
+        "Eating establishments need safe water, clean premises, covered refuse bins, proper storage and healthy, trained food handlers."
+      ],
+      "cards": [
+        {"f": "HTST pasteurisation?", "b": "About 72 °C for at least 15 seconds, then rapid cooling."},
+        {"f": "Holder (vat) method?", "b": "63–66 °C for 30 minutes."},
+        {"f": "Test to confirm pasteurisation?", "b": "Phosphatase test."},
+        {"f": "Test for bacterial load in milk?", "b": "Methylene blue reduction test."}
+      ],
+      "match": {"q": "Match the pasteurisation method to its condition", "pairs": [["Holder (vat)", "63–66 °C for 30 min"], ["HTST", "72 °C for 15 sec"], ["UHT", "About 125 °C for a few seconds"]]},
+      "quiz": [
+        {"q": "The most widely used pasteurisation method is:", "o": ["Holder", "HTST", "UHT", "Boiling"], "a": 1, "why": "HTST handles large volumes quickly."}
+      ]
+    },
+    {
+      "h": "Food-borne diseases",
+      "id": "food-borne",
+      "intro": "Food-borne diseases are infections or poisonings caused by agents entering through food. They are rising with urbanisation, mass catering and travel.",
+      "points": [
+        "Intoxications from natural toxins: lathyrism (BOAA), endemic ascites (pyrrolizidine alkaloids).",
+        "Bacterial toxins: botulism, staphylococcal food poisoning.",
+        "Fungal toxins: aflatoxin, ergot, fusarium toxins.",
+        "Chemical poisoning: heavy metals (mercury in fish, cadmium, lead), tricresyl phosphate, packaging chemicals, pesticide residues.",
+        "Food-borne infections: bacterial (typhoid, salmonella, cholera, shigella), viral (hepatitis A, E), parasitic (tapeworms, trichinella).",
+        "Food poisoning outbreaks have short incubation periods and affect many who shared a meal."
+      ],
+      "cards": [
+        {"f": "Fungus causing ergotism?", "b": "Claviceps purpurea (field fungus on bajra, rye, wheat)."},
+        {"f": "Toxin from Aspergillus flavus?", "b": "Aflatoxin."},
+        {"f": "Heavy metal often in contaminated fish?", "b": "Mercury."}
+      ],
+      "match": {"q": "Match the food-borne disease to its cause", "pairs": [["Lathyrism", "BOAA in khesari dal"], ["Ergotism", "Claviceps purpurea"], ["Aflatoxicosis", "Aspergillus flavus"], ["Epidemic dropsy", "Argemone oil"]]},
+      "quiz": [
+        {"q": "Ergot differs from Aspergillus because it is a:", "o": ["Storage fungus", "Field fungus", "Bacterium", "Virus"], "a": 1, "why": "Ergot infects grain in the field at flowering; Aspergillus grows in storage."}
+      ]
+    },
+    {
+      "h": "Food toxicants",
+      "id": "food-toxicants",
+      "intro": "Some foods carry natural or added poisons, or are deliberately adulterated. India regulates food safety through the Food Safety and Standards Act, 2006.",
+      "points": [
+        "<b>Epidemic dropsy</b>: mustard oil adulterated with argemone oil; toxin sanguinarine; causes oedema of legs, glaucoma, heart failure; Sarkar first linked it to argemone in 1926.",
+        "<b>Aflatoxin</b>: from Aspergillus flavus on badly stored groundnuts and grains; causes liver damage and cancer.",
+        "<b>Ergot</b>: blackened grains of bajra, rye, wheat; causes ergotism (gangrene, convulsions).",
+        "Food additives (preservatives, colours, sweeteners) are controlled; some are suspected carcinogens.",
+        "<b>Food Safety and Standards Act 2006</b>: consolidates food laws, sets science-based standards and regulates manufacture, storage, sale and import (FSSAI).",
+        "Fortification adds nutrients to common foods: iodine and iron to salt, vitamin A and D to oil and milk, iron/folate/B12 to rice."
+      ],
+      "cards": [
+        {"f": "Adulterant causing epidemic dropsy?", "b": "Argemone oil in mustard oil."},
+        {"f": "Toxic alkaloid in argemone oil?", "b": "Sanguinarine."},
+        {"f": "Law governing food safety in India?", "b": "Food Safety and Standards Act, 2006."}
+      ],
+      "quiz": [
+        {"q": "Leg oedema and glaucoma in a family using cheap mustard oil suggests:", "o": ["Lathyrism", "Epidemic dropsy", "Ergotism", "Beriberi"], "a": 1, "why": "Argemone-contaminated mustard oil causes epidemic dropsy."}
+      ]
+    },
+    {
+      "h": "Community nutrition programmes",
+      "id": "nutrition-programmes",
+      "intro": "India runs several large programmes to fight malnutrition, each under a different ministry. Together they target young children, mothers and school children.",
+      "points": [
+        "Vitamin A prophylaxis (Health ministry): six-monthly high doses to young children.",
+        "Prophylaxis against nutritional anaemia (Health): iron-folic acid to mothers and children (now Anaemia Mukt Bharat).",
+        "IDD control programme (Health): iodised salt.",
+        "Special Nutrition Programme and Balwadi Nutrition Programme (Social Welfare): early feeding schemes.",
+        "ICDS (Women and Child Development): supplementary nutrition and services through anganwadis.",
+        "Mid-day meal programme (since 1961; now PM POSHAN): meal should supplement, not replace, home food, giving about one-third of energy and half of protein needs.",
+        "Park's model menu and annexures give balanced diets and a nutrition survey schedule."
+      ],
+      "cards": [
+        {"f": "Since when has the mid-day meal programme run?", "b": "1961."},
+        {"f": "Share of needs a mid-day meal should give?", "b": "About one-third of energy and half of protein."},
+        {"f": "Ministry for ICDS?", "b": "Women and Child Development (earlier Social Welfare)."}
+      ],
+      "match": {"q": "Match the programme to its ministry", "pairs": [["Vitamin A prophylaxis", "Health and Family Welfare"], ["ICDS", "Women and Child Development (Social Welfare)"], ["Mid-day meal", "Education (HRD)"]]},
+      "quiz": [
+        {"q": "The main aim of the mid-day meal programme is to:", "o": ["Replace home meals", "Improve school enrolment and nutrition", "Treat SAM", "Provide vitamin A only"], "a": 1, "why": "It attracts and keeps children in school while improving nutrition."}
+      ]
+    }
+  ]
+}

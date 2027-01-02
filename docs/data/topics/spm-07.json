@@ -1,0 +1,741 @@
+{
+  "id": "spm-07",
+  "book": "park",
+  "n": 7,
+  "title": "Health Programmes in India",
+  "summary": "India's national health programmes in Park's order: vector-borne diseases, leprosy, TB, HIV, blindness, iodine deficiency, immunization, the National Health Mission, RCH and newborn care, NCDs, tobacco, mental health, surveillance, Ayushman Bharat and the older social programmes, with what each aims for and how it works on the ground.",
+  "news": ["nvbdcp", "malaria elimination", "lymphatic filariasis", "kala-azar", "japanese encephalitis", "dengue", "leprosy", "tb elimination", "ni-kshay", "naco", "hiv", "blindness", "iodine deficiency", "immunization", "mission indradhanush", "national health mission", "janani suraksha yojana", "anaemia mukt bharat", "rbsk", "newborn", "npcdcs", "tobacco control", "mental health", "idsp", "ayushman bharat", "swachh bharat"],
+  "pages": "PDF pages 477–559",
+  "sections": [
+    {
+      "h": "Health Programmes in India: Introduction",
+      "id": "introduction",
+      "intro": "Since independence the Central Government has launched national programmes to control or eradicate communicable diseases, improve sanitation and nutrition, stabilise population and strengthen rural health. States implement them; the Centre sets policy, funds and monitors. Many are now bundled under the National Health Mission.",
+      "points": [
+        "Aims of national programmes: control or eradicate communicable diseases, improve environmental sanitation, raise nutrition, control population growth and improve rural health.",
+        "International partners giving technical or material help include WHO, UNICEF, UNFPA, the World Bank, and bilateral agencies such as SIDA, DANIDA, NORAD and USAID.",
+        "Most vertical programmes were merged at district level into the District Health Mission under NRHM (2005), so funds and staff can be shared.",
+        "Programme details (targets, drug regimens, scheme amounts) change often: learn the structure from Park, then check the latest ministry guidelines (per Park 27th ed.; check current guidelines)."
+      ],
+      "cards": [
+        {"f": "Who implements national health programmes?", "b": "States/UTs implement; the Centre (MoHFW and its directorates) makes policy, gives technical guidance, funds and monitors."},
+        {"f": "Name four bilateral donors mentioned by Park.", "b": "SIDA (Sweden), DANIDA (Denmark), NORAD (Norway), USAID (USA)."},
+        {"f": "Under which umbrella are most disease programmes now funded?", "b": "The National Health Mission (NRHM and NUHM)."}
+      ],
+      "quiz": [
+        {"q": "Which agency is a bilateral (single-country) donor?", "o": ["WHO", "UNICEF", "DANIDA", "World Bank"], "a": 2, "why": "DANIDA is Denmark's aid agency; the others are multilateral."}
+      ]
+    },
+    {
+      "h": "National Vector Borne Disease Control Programme: (A) Malaria",
+      "id": "nvbdcp-malaria",
+      "intro": "NVBDCP covers six diseases: malaria, lymphatic filariasis, kala-azar, Japanese encephalitis, dengue and chikungunya. Five are spread by mosquitoes, kala-azar by sandflies. For malaria, India has moved from control to elimination, with the goal of zero indigenous cases by 2030.",
+      "points": [
+        "Directorate of NVBDCP is the nodal body for policy, guidance and monitoring; every state runs its own VBD control division, led by a State Programme Officer.",
+        "Key milestones (per Park): ACT for high-Pf districts 2008, LLINs 2009, bivalent RDT 2012, drug policy 2013, National Framework for Malaria Elimination 2016–2030, National Strategic Plan 2017–2022.",
+        "Elimination targets (per Park 27th ed.; check current guidelines): zero indigenous cases in category 1 and 2 states by 2022; API below 1 per 1000 in all states and districts by 2024; indigenous transmission stopped everywhere by 2027; elimination and prevention of re-establishment by 2030.",
+        "States are grouped by <b>API</b> (main criterion), with ABER and SPR as secondary criteria; the district is the unit of planning.",
+        "Surveillance indices: API, ABER, annual falciparum incidence, slide positivity rate, slide falciparum rate. Sentinel sites in large hospitals record severe cases and deaths.",
+        "No presumptive treatment: every case is confirmed (microscopy or RDT) and treated by species. <i>P. vivax</i> needs 14-day primaquine for hypnozoites, which is why it persists longer than <i>P. falciparum</i>.",
+        "Integrated vector management: indoor residual spray, anti-larval (chemical, biological, environmental) measures, and personal protection with ITNs/LLINs. BCC targets early care-seeking, adherence and net use.",
+        "Anti-malaria month is observed every June, before the monsoon. Progress: national API fell to about 0.14 per 1000 in 2020 (per Park 27th ed.; check current data)."
+      ],
+      "cards": [
+        {"f": "Six diseases under NVBDCP?", "b": "Malaria, lymphatic filariasis, kala-azar, Japanese encephalitis, dengue, chikungunya."},
+        {"f": "Annual Parasite Incidence (API)?", "b": "Confirmed malaria cases in a year × 1000 ÷ population under surveillance."},
+        {"f": "ABER?", "b": "Blood slides examined in a year × 100 ÷ population: shows how well surveillance is working."},
+        {"f": "Why is P. vivax harder to eliminate?", "b": "Dormant liver hypnozoites, less sensitive RDTs, a 14-day primaquine course, and longer incubation."},
+        {"f": "When is anti-malaria month?", "b": "June, before the monsoon."}
+      ],
+      "table": {"head": ["Category (2014)", "Phase", "Criterion"], "rows": [
+        ["0", "Prevention of re-establishment", "No indigenous cases for the past 3 years"],
+        ["1", "Elimination", "State API below 1 and every district below 1"],
+        ["2", "Pre-elimination", "State API below 1 but some districts 1 or more"],
+        ["3", "Intensified control", "State API 1 or more"]
+      ]},
+      "order": {"q": "Put India's malaria elimination milestones in time order", "items": ["Zero indigenous cases in category 1 and 2 states (2022)", "API below 1 per 1000 in every state and district (2024)", "Indigenous transmission interrupted across India (2027)", "Malaria eliminated and re-establishment prevented (2030)"]},
+      "quiz": [
+        {"q": "The primary criterion for placing a state in a malaria elimination category is:", "o": ["SPR", "ABER", "API", "Mortality"], "a": 2, "why": "API is primary; ABER and SPR are secondary criteria."},
+        {"q": "Which vector-borne disease under NVBDCP is NOT spread by mosquitoes?", "o": ["Dengue", "Kala-azar", "Filariasis", "Japanese encephalitis"], "a": 1, "why": "Kala-azar is spread by sandflies (Phlebotomus)."}
+      ],
+      "tool": {"href": "public_health_days.html", "text": "Health days explained (anti-malaria month, World Malaria Day)"}
+    },
+    {
+      "h": "(B) Elimination of Lymphatic Filariasis",
+      "id": "lymphatic-filariasis",
+      "intro": "Lymphatic filariasis is endemic in many districts across 16 states and 5 UTs. The old National Filaria Control Programme (1955) relied on anti-larval work in towns; the current aim is elimination through yearly mass drug administration and care for people with lymphoedema and hydrocele.",
+      "points": [
+        "National Filaria Control Programme began in 1955; its field work merged with the Urban Malaria Scheme in 1978.",
+        "Elimination means LF is no longer a public health problem: microfilaria rate below 1% and children born after the programme started free of circulating antigen.",
+        "Strategy: annual single-dose <b>MDA</b> for 5 years or more to everyone eligible (not pregnant women, children under 2, or the seriously ill), plus home-based lymphoedema care and hydrocele surgery.",
+        "MDA uses DEC + albendazole; some districts use ivermectin + DEC + albendazole (triple drug) (per Park 27th ed.; check current guidelines).",
+        "MDA coverage must stay above 80% for 5–6 years to break transmission.",
+        "Night blood surveys (4 sentinel and 4 random sites, 500 slides each) check microfilaria before MDA; Transmission Assessment Surveys (TAS) decide when MDA can stop."
+      ],
+      "cards": [
+        {"f": "Definition of LF elimination?", "b": "Microfilaria rate below 1% and no antigenaemia in children born after the programme began."},
+        {"f": "Who is excluded from filaria MDA?", "b": "Pregnant women, children under 2 years, seriously ill people."},
+        {"f": "Minimum MDA coverage needed?", "b": "Over 80%, sustained for 5–6 years."},
+        {"f": "What decides stopping MDA?", "b": "Passing the Transmission Assessment Survey (TAS)."}
+      ],
+      "quiz": [
+        {"q": "Drugs used in India's routine two-drug filaria MDA are:", "o": ["Chloroquine + primaquine", "DEC + albendazole", "Rifampicin + dapsone", "Ivermectin alone"], "a": 1, "why": "DEC with albendazole is the standard combination; IDA adds ivermectin in selected districts."},
+        {"q": "Why are night blood surveys done for filaria?", "o": ["Vectors bite only by day", "Microfilariae circulate in blood mainly at night", "Labs work at night", "It is cheaper"], "a": 1, "why": "Indian W. bancrofti shows nocturnal periodicity."}
+      ]
+    },
+    {
+      "h": "(C) Kala-azar",
+      "id": "kala-azar",
+      "intro": "Kala-azar (visceral leishmaniasis) is confined mainly to Bihar, Jharkhand, West Bengal and eastern Uttar Pradesh. A centrally sponsored programme since 1990–91 has cut cases sharply. Elimination means fewer than 1 case per 10,000 people at block level.",
+      "points": [
+        "Cases fell from about 77,000 in 1992 to about 2,000 in 2020 (per Park 27th ed.; check current data).",
+        "Early case detection with the <b>rK39</b> rapid test and complete treatment (oral miltefosine introduced; newer regimens now used) (per Park 27th ed.; check current guidelines).",
+        "Vector control by indoor residual spray; synthetic pyrethroids replaced DDT because sandflies became resistant.",
+        "Active case search now done quarterly, with a dedicated 'Kala-azar fortnight'.",
+        "Supporting strategies: behaviour change communication, intersectoral convergence, training, monitoring and research.",
+        "NHM target: elimination with under 1 case per 10,000 population in every block."
+      ],
+      "cards": [
+        {"f": "Rapid diagnostic test for kala-azar?", "b": "rK39 dipstick test."},
+        {"f": "Kala-azar elimination target?", "b": "Under 1 case per 10,000 people in every block."},
+        {"f": "Why was DDT replaced in kala-azar control?", "b": "Sandflies developed resistance; synthetic pyrethroids are used."}
+      ],
+      "quiz": [
+        {"q": "The unit for measuring kala-azar elimination in India is the:", "o": ["State", "District", "Block", "Village"], "a": 2, "why": "The target is under 1 per 10,000 in every block."},
+        {"q": "Which oral drug was introduced under the kala-azar programme?", "o": ["Miltefosine", "Dapsone", "Primaquine", "Albendazole"], "a": 0, "why": "Miltefosine was the first oral anti-leishmanial drug used in the programme."}
+      ]
+    },
+    {
+      "h": "(D) Japanese Encephalitis",
+      "id": "japanese-encephalitis",
+      "intro": "JE is a mosquito-borne viral brain infection with high death rates and lasting damage in survivors. Pigs amplify the virus and Culex mosquitoes breeding in paddy fields spread it. Control leans on vaccination, surveillance and good case management.",
+      "points": [
+        "Many states report cases, including Uttar Pradesh, Bihar, Assam, West Bengal, Andhra Pradesh, Tamil Nadu, Karnataka and Kerala.",
+        "Strategies: sentinel surveillance in tertiary hospitals, early diagnosis and case management, integrated vector control, capacity building and BCC.",
+        "JE vectors rest outdoors, so indoor residual spraying does not work; personal protection and larvivorous fish are used.",
+        "No specific cure exists, so early supportive care is vital to cut deaths and disability.",
+        "JE vaccination is advised for children aged 1–15 years in endemic districts via campaigns, then in routine immunization (per Park 27th ed.; check current guidelines)."
+      ],
+      "cards": [
+        {"f": "Why is indoor spraying ineffective for JE?", "b": "Culex vectors of JE rest outdoors."},
+        {"f": "Amplifier host of JE virus?", "b": "Pigs (ardeid birds are reservoirs)."},
+        {"f": "Target age for JE vaccination campaigns?", "b": "1–15 years."}
+      ],
+      "quiz": [
+        {"q": "The main preventive tool for JE in endemic districts is:", "o": ["Indoor residual spray", "JE vaccination", "Mass antibiotics", "Chlorination"], "a": 1, "why": "Vaccination gives reliable protection; spraying fails because vectors rest outdoors."}
+      ]
+    },
+    {
+      "h": "(E) Dengue Fever/Dengue Haemorrhagic Fever and (F) Chikungunya Fever",
+      "id": "dengue-chikungunya",
+      "intro": "Dengue spread widely after the 1996 Delhi outbreak; chikungunya returned after three decades. Both are carried by Aedes mosquitoes breeding in clean stored water, so control measures are shared. The programme relies on surveillance hospitals, lab networks, source reduction and community action.",
+      "points": [
+        "States prepare contingency plans covering outbreak detection, marking the affected area, containment, case management, vector control and public messages.",
+        "Sentinel surveillance hospitals (about 500+) are linked to Apex Referral Laboratories; IgM capture ELISA kits come free via NIV Pune.",
+        "<b>NS1 antigen ELISA</b> detects dengue from day 1; IgM capture ELISA from about day 5.",
+        "A mid-term dengue plan (2011) stresses surveillance, case management, vector control, outbreak response, capacity building, BCC, intersectoral coordination and research.",
+        "Chikungunya is disabling but rarely fatal; its control is identical to dengue because the vector is the same (Aedes aegypti)."
+      ],
+      "cards": [
+        {"f": "Test to diagnose dengue on day 1 of fever?", "b": "NS1 antigen ELISA."},
+        {"f": "From which day is dengue IgM ELISA useful?", "b": "After about day 5 of illness."},
+        {"f": "Vector common to dengue and chikungunya?", "b": "Aedes aegypti."},
+        {"f": "Who supplies IgM capture ELISA kits?", "b": "NIV Pune supplies them free."}
+      ],
+      "match": {"q": "Match the vector-borne disease to its vector", "pairs": [["Malaria", "Anopheles"], ["Filariasis (urban)", "Culex quinquefasciatus"], ["Japanese encephalitis", "Culex tritaeniorhynchus"], ["Dengue and chikungunya", "Aedes aegypti"], ["Kala-azar", "Phlebotomus sandfly"]]},
+      "quiz": [
+        {"q": "A patient has had fever for 2 days. Best dengue test now:", "o": ["IgG ELISA", "NS1 antigen", "IgM capture ELISA", "Widal"], "a": 1, "why": "NS1 is positive early; IgM appears after about day 5."}
+      ]
+    },
+    {
+      "h": "National Leprosy Eradication Programme",
+      "id": "nlep",
+      "intro": "Leprosy control began in 1955 with dapsone alone. After multidrug therapy (MDT) arrived, the programme was renamed NLEP in 1983 with the aim of cutting prevalence to below 1 per 10,000. India reached this national goal, and the focus is now on finding new cases early and preventing disability.",
+      "points": [
+        "1955 National Leprosy Control Programme (dapsone monotherapy) → 1983 renamed National Leprosy Eradication Programme with MDT → World Bank projects 1993 and 2001–04 → integrated into general health services 2002–03.",
+        "Components: decentralised integrated services, capacity building, intensified IEC, disability prevention and medical rehabilitation (DPMR), and monitoring and supervision.",
+        "Main monitoring indicator is now the <b>new case detection rate</b> rather than prevalence; treatment completion rate is also tracked.",
+        "Elimination = prevalence below 1 per 10,000; 34 states/UTs had reached it (per Park 27th ed.; check current data).",
+        "Current strategy: active case detection by ASHAs and frontline workers; screening linked with RBSK, RKSK and Ayushman Bharat HWCs (people over 30); contact tracing with <b>post-exposure prophylaxis</b> (single-dose rifampicin) for contacts.",
+        "DPMR: reaction management, microcellular rubber footwear, self-care kits, reconstructive surgery with Rs 8,000 welfare allowance per patient (per Park 27th ed.; check current amounts).",
+        "Sparsh Leprosy Awareness Campaign (2017) through gram sabhas to reduce stigma and improve self-reporting.",
+        "Research: Central JALMA Institute, Agra; Central Leprosy Teaching and Research Institute, Chengalpattu; regional institutes at Aska, Raipur and Gouripur."
+      ],
+      "cards": [
+        {"f": "Definition of leprosy elimination?", "b": "Prevalence below 1 case per 10,000 population."},
+        {"f": "Main programme indicator now used in NLEP?", "b": "Annual new case detection rate (ANCDR)."},
+        {"f": "What is DPMR?", "b": "Disability Prevention and Medical Rehabilitation: reaction care, footwear, self-care, reconstructive surgery."},
+        {"f": "Why MCR footwear?", "b": "To protect insensitive feet from ulcers."},
+        {"f": "Year NLCP became NLEP?", "b": "1983."}
+      ],
+      "order": {"q": "Order the evolution of India's leprosy programme", "items": ["National Leprosy Control Programme with dapsone (1955)", "Renamed NLEP with multidrug therapy (1983)", "First World Bank-supported project (1993)", "Integration with general health care (2002–03)", "Sparsh Leprosy Awareness Campaign (2017)"]},
+      "quiz": [
+        {"q": "Why has NLEP shifted focus from prevalence to new case detection?", "o": ["Prevalence is easier to measure", "Prevalence only counts cases on record at one time and hides ongoing transmission", "New cases no longer occur", "WHO banned prevalence"], "a": 1, "why": "New case detection shows whether transmission continues; short MDT makes prevalence fall artificially fast."},
+        {"q": "Post-exposure prophylaxis under NLEP is given to:", "o": ["All villagers", "Eligible contacts of an index case", "Only children", "Only health workers"], "a": 1, "why": "Contacts of a newly diagnosed patient are traced and given prophylaxis."}
+      ]
+    },
+    {
+      "h": "National TB Elimination Programme",
+      "id": "ntep",
+      "intro": "India's TB programme started in 1962, was revised in 1993–97 as RNTCP using the DOTS strategy, and is now the National TB Elimination Programme (NTEP). The National Strategic Plan 2017–25 aims at a TB-free India, ahead of the global End TB targets. Diagnosis has moved to rapid molecular tests and universal drug-susceptibility testing.",
+      "points": [
+        "RNTCP objectives: cure at least 85% of infectious cases and detect at least 70% of estimated cases; the whole country was covered by March 2006.",
+        "Five DOTS components: political commitment, quality-assured sputum microscopy, assured drug supply, directly observed treatment, and systematic monitoring and accountability. WHO's Stop TB Strategy (2006) added TB/HIV, MDR-TB, private sector and community engagement.",
+        "Structure: Central TB Division → State TB Cell with STDC and Intermediate Reference Laboratory → District TB Centre (DTO) → TB Unit at block level → designated microscopy centres → DOT providers.",
+        "Six National Reference Labs: NTI Bengaluru, NIRT Chennai (also WHO Supra-National Reference Lab), NITRD Delhi, JALMA Agra, RMRC Bhubaneswar, BMHRC Bhopal.",
+        "Diagnostics: smear microscopy (ZN or fluorescent LED), culture (LJ solid, MGIT liquid), CBNAAT and Truenat for TB plus rifampicin resistance, line probe assays. Universal DST is national policy.",
+        "DR-TB is managed at Nodal and District DR-TB Centres; newer drugs such as bedaquiline and delamanid and shorter all-oral regimens are used (per Park 27th ed.; check current guidelines).",
+        "TB/HIV: intensified case finding at ICTC and ART centres, HIV testing of all TB patients (PITC), isoniazid preventive therapy, early ART.",
+        "NSP 2017–25 pillars: <b>Detect – Treat – Prevent – Build</b>. Monitoring through the Ni-kshay database and a composite TB Score for states and districts."
+      ],
+      "cards": [
+        {"f": "RNTCP's two original objectives?", "b": "85% cure rate and 70% case detection."},
+        {"f": "Five components of DOTS?", "b": "Political commitment, quality microscopy, assured drugs, directly observed treatment, monitoring and accountability."},
+        {"f": "Four strategic pillars of NSP 2017–25?", "b": "Detect, Treat, Prevent, Build."},
+        {"f": "WHO Supra-National Reference Lab in India?", "b": "NIRT, Chennai."},
+        {"f": "What does CBNAAT detect?", "b": "M. tuberculosis DNA and rifampicin resistance within about 2 hours."},
+        {"f": "What is Ni-kshay?", "b": "The web-based TB case notification and patient management system."}
+      ],
+      "table": {"head": ["NSP 2017–25 impact indicator", "Baseline 2015", "Target 2025"], "rows": [
+        ["TB incidence per lakh", "217", "44"],
+        ["TB prevalence per lakh", "320", "65"],
+        ["TB mortality per lakh", "32", "3"],
+        ["Families facing catastrophic cost", "35%", "0%"]
+      ]},
+      "order": {"q": "Arrange India's TB programme milestones in order", "items": ["National TB Programme (1962)", "RNTCP with DOTS formulated (1993)", "Whole country covered by RNTCP (2006)", "National Strategic Plan for TB elimination (2017–25)", "Programme renamed NTEP (2020)"]},
+      "quiz": [
+        {"q": "The NTEP sub-district unit aligned with the NHM block is the:", "o": ["District TB Centre", "TB Unit", "STDC", "IRL"], "a": 1, "why": "The TB Unit is the nodal point for TB activities at sub-district level."},
+        {"q": "Which NSP 2025 target is listed for TB mortality?", "o": ["32 per lakh", "15 per lakh", "3 per lakh", "Zero"], "a": 2, "why": "NSP aimed to cut TB deaths from 32 to 3 per lakh by 2025 (per Park 27th ed.)."}
+      ]
+    },
+    {
+      "h": "National AIDS Control Programme",
+      "id": "nacp",
+      "intro": "NACP was launched in 1987, and NACO was set up to run it. Successive phases moved from awareness to targeted prevention, then to integrated prevention, care, support and treatment. The national strategic plan aims at zero new infections, zero AIDS deaths and zero stigma.",
+      "points": [
+        "Phases: a medium-term plan (1990–92), then NACP-I (1992–99), II (1999–2006), III (2007–12) and IV (2012–17); later phases have followed (per Park 27th ed.; check current phase).",
+        "Prevention package: targeted interventions for high-risk groups (FSW, MSM, transgender, IDU) and bridge populations (truckers, migrants), needle-syringe exchange and opioid substitution, STI care, blood safety, counselling and testing, PPTCT, condoms, IEC and the link worker scheme.",
+        "Care and treatment: free first-, second- and third-line ART at ART centres, Link ART centres, Centres of Excellence and ART-plus centres; early infant diagnosis; care and support centres.",
+        "Districts are classed A–D using ANC prevalence (over 1% = A) and high-risk group prevalence (over 5%).",
+        "Surveillance: HIV sentinel surveillance (unlinked anonymous, every 2 years: 400 ANC samples, 250 per high-risk or bridge site), plus sero-, AIDS case, STD and behavioural surveillance.",
+        "Testing: stand-alone and facility-integrated ICTCs, mobile ICTCs, and community screening of every pregnant woman by ANMs.",
+        "PPTCT began in 2002 with single-dose nevirapine; now lifelong triple-drug ART for all pregnant and breastfeeding women with HIV regardless of CD4. 'Test and treat' for all PLHIV.",
+        "Blood safety: professional blood donation banned since 1 January 1998; each unit is screened for five infections: HIV, HBV, HCV, syphilis and malaria."
+      ],
+      "cards": [
+        {"f": "Year NACP was launched?", "b": "1987."},
+        {"f": "Three zeros of the HIV strategic plan?", "b": "Zero new infections, zero AIDS-related deaths, zero stigma and discrimination."},
+        {"f": "Category A district?", "b": "Over 1% HIV prevalence among ANC attendees at any site in the last 3 years."},
+        {"f": "Five infections screened in donated blood?", "b": "HIV, hepatitis B, hepatitis C, malaria, syphilis."},
+        {"f": "Bridge population in HIV?", "b": "Groups linking high-risk groups and the general public, e.g. truckers and migrants."},
+        {"f": "Since when is professional blood donation banned?", "b": "1 January 1998."}
+      ],
+      "match": {"q": "Match the NACP term to its meaning", "pairs": [["ICTC", "Integrated counselling and testing centre"], ["PPTCT", "Prevention of parent-to-child transmission"], ["TI", "Targeted intervention for high-risk groups"], ["LAC", "Link ART centre"], ["EID", "Early infant diagnosis"]]},
+      "quiz": [
+        {"q": "HIV sentinel surveillance in ANC clinics tests blood by which approach?", "o": ["Named, with consent", "Unlinked anonymous", "Only on request", "Only symptomatic women"], "a": 1, "why": "Unlinked anonymous testing avoids participation bias when measuring trends."},
+        {"q": "Current PPTCT policy for an HIV-positive pregnant woman is:", "o": ["Single-dose nevirapine in labour", "ART only if CD4 is low", "Lifelong triple-drug ART regardless of CD4", "No treatment until delivery"], "a": 2, "why": "India adopted lifelong ART for all pregnant and breastfeeding women with HIV (Option B+)."}
+      ]
+    },
+    {
+      "h": "National Programme for Control of Blindness",
+      "id": "npcb",
+      "intro": "NPCB was launched in 1976 as a fully centrally sponsored programme that absorbed trachoma control. Its original goal was to bring blindness prevalence down from 1.4% to 0.3%. It has since been renamed to include visual impairment (NPCBVI).",
+      "points": [
+        "Blindness prevalence was about 0.36% in the 2015–19 national survey (per Park 27th ed.; check current data).",
+        "12th Plan 'signature activities': about 66 lakh cataract operations a year, school eye screening with about 9 lakh free spectacles a year, and 50,000 donated eyes a year for keratoplasty (per Park 27th ed.; check current targets).",
+        "Strategies: free cataract surgery (government, NGO and private), IOL implantation down to taluka level, vision centres at PHCs with ophthalmic assistants, mobile ophthalmic units and strengthened district hospitals.",
+        "State and district blindness control societies merged into the State and District Health Societies under NRHM.",
+        "Vision 2020 (Right to Sight) proposed tiers: vision centres (20,000) → service centres (2,000) → training centres (200) → centres of excellence (20).",
+        "Progress indicators: prevalence and causes of visual impairment, number of eye-care personnel, and cataract surgical service delivery (cataract surgical rate and cataract surgical coverage)."
+      ],
+      "cards": [
+        {"f": "NPCB launch year and original goal?", "b": "1976; reduce blindness prevalence from 1.4% to 0.3%."},
+        {"f": "Cataract surgical rate?", "b": "Number of cataract operations per year per million population."},
+        {"f": "Cataract surgical coverage?", "b": "Proportion of people with bilateral cataract causing impairment who have had surgery in one or both eyes."},
+        {"f": "Four tiers of Vision 2020 eye care?", "b": "Vision centre, service centre, training centre, centre of excellence."}
+      ],
+      "quiz": [
+        {"q": "The funding pattern of NPCB at launch was:", "o": ["50:50 Centre-State", "100% centrally sponsored", "Fully state funded", "World Bank loan only"], "a": 1, "why": "NPCB began in 1976 as a 100% centrally sponsored scheme."},
+        {"q": "Which is the lowest (community-facing) level in the Vision 2020 structure?", "o": ["Centre of excellence", "Training centre", "Service centre", "Vision centre"], "a": 3, "why": "Vision centres do refraction, primary eye care and screening closest to people."}
+      ]
+    },
+    {
+      "h": "Iodine Deficiency Disorders (IDD) Programme",
+      "id": "idd-programme",
+      "intro": "In 1962 India started controlling goitre by supplying iodised salt to affected areas. As goitre stayed common, the programme widened into the National IDD Control Programme, promoting iodised salt for the whole country rather than only endemic pockets.",
+      "points": [
+        "Policy: iodise all edible salt, phased in by the end of the 8th Plan.",
+        "Core components: replace common salt with iodised salt, monitoring and surveillance, training, and mass communication.",
+        "Objectives: district surveys of IDD magnitude, supply of iodised salt, resurveys every 5 years, lab monitoring of salt iodine and urinary iodine, and health education.",
+        "Sale of non-iodised salt for human consumption is banned under the Food Safety and Standards Act 2006 and Regulations 2011.",
+        "Most states and UTs have IDD Control Cells in their health directorates; the Salt Commissioner licenses iodised salt makers."
+      ],
+      "cards": [
+        {"f": "When did India start goitre control?", "b": "1962 (National Goitre Control Programme)."},
+        {"f": "Interval for IDD resurveys in districts?", "b": "Every 5 years."},
+        {"f": "Two lab indicators monitored in the IDD programme?", "b": "Iodine content of salt and urinary iodine excretion."},
+        {"f": "Law banning non-iodised salt?", "b": "Food Safety and Standards Act 2006 / Regulations 2011."}
+      ],
+      "quiz": [
+        {"q": "The key change when goitre control became the national IDD programme was:", "o": ["Iodine injections for all", "Nationwide (not area-specific) iodised salt", "Stopping salt iodisation", "Only treating goitre surgically"], "a": 1, "why": "Universal salt iodisation replaced targeting only endemic areas."}
+      ]
+    },
+    {
+      "h": "Universal Immunization Programme",
+      "id": "uip",
+      "intro": "Building on smallpox eradication, WHO launched EPI in 1974; India started EPI in 1978 and the Universal Immunization Programme in 1985. UIP protects pregnant women against tetanus and children in their first year against the main vaccine-preventable diseases, and new vaccines have been steadily added.",
+      "points": [
+        "BCG was India's first programme vaccine (1962, with the TB programme). EPI 1978: BCG, DPT, OPV, typhoid. UIP 1985: measles added, typhoid dropped.",
+        "Later additions: hepatitis B (universal 2011), pentavalent with Hib (all states 2015), IPV 2015 (fractional IPV from 2016), rotavirus 2016, MR 2017, PCV 2017, second measles dose 2010, JE in endemic areas 2006.",
+        "tOPV → bOPV switch in 2016 because most vaccine-derived polio cases were type 2. India certified polio-free in 2014 and validated for maternal and neonatal tetanus elimination in 2015.",
+        "Pulse Polio (from 1995): extra OPV doses to all under-5s on national immunization days, with house-to-house follow-up of missed children.",
+        "<b>Mission Indradhanush</b> (December 2014): seven 'colours' of vaccines to reach unvaccinated and partly vaccinated children and pregnant women; intensified version from October 2017 focused on urban slums and lagging districts.",
+        "MR campaign targeted children 9 months to 15 years, then MR replaced measles at 9–12 and 16–24 months in routine immunization.",
+        "Safe practice: check expiry and VVM, use a new AD syringe for every injection, keep vaccines at +2 to +8°C, BCG intradermal left arm, measles/MR subcutaneous right arm, DPT/pentavalent IM in the anterolateral thigh.",
+        "Coverage rose to about 85% for most antigens by 2021, with big falls in polio, diphtheria, pertussis, neonatal tetanus and measles since 1987 (per Park 27th ed.; check current data)."
+      ],
+      "cards": [
+        {"f": "Year UIP started in India?", "b": "1985."},
+        {"f": "Why was OPV type 2 withdrawn (tOPV to bOPV)?", "b": "Wild type 2 was eradicated (last case Aligarh 1999) and type 2 caused most vaccine-derived polio."},
+        {"f": "What is Mission Indradhanush?", "b": "A 2014 drive to fully immunize unvaccinated and partly vaccinated children and pregnant women (rainbow = 7 vaccines)."},
+        {"f": "Site and route of MR vaccine?", "b": "Subcutaneous, right upper arm."},
+        {"f": "Year India was certified polio-free?", "b": "2014."}
+      ],
+      "order": {"q": "Put these immunization milestones in chronological order", "items": ["EPI launched in India (1978)", "Universal Immunization Programme (1985)", "Pulse Polio begins (1995)", "India certified polio-free (2014)", "Rotavirus vaccine introduced (2016)", "MR and PCV introduced (2017)"]},
+      "quiz": [
+        {"q": "Which disease was dropped from the schedule when UIP began in 1985?", "o": ["Measles", "Typhoid", "Tetanus", "Tuberculosis"], "a": 1, "why": "UIP added measles and removed typhoid."},
+        {"q": "Rotavirus vaccine in UIP is given:", "o": ["At birth only", "With pentavalent doses at 6, 10, 14 weeks", "At 9 months", "At 5 years"], "a": 1, "why": "Park describes it as 3 doses alongside pentavalent 1, 2 and 3."}
+      ]
+    },
+    {
+      "h": "National Health Mission",
+      "id": "nhm",
+      "intro": "NHM, approved in 2013, joins the National Rural Health Mission (2005) and the new National Urban Health Mission. It funds maternal, newborn and child health, disease programmes and health system strengthening, aiming at universal access to fair, affordable, quality care.",
+      "points": [
+        "Maternal-newborn milestones: CSSM 1992, RCH-I 1997, RCH-II and NRHM 2005, RMNCH+A and NHM 2013, INAP 2014, Ayushman Bharat, Midwifery Initiative and RMNCAH+N 2018.",
+        "Key NHM interventions: JSY, JSSK, 24×7 obstetric care facilities, name-based tracking (MCTS), Mother and Child Protection card, VHNDs, IFA for anaemia, RBSK, National Iron Plus Initiative, Health and Wellness Centres.",
+        "NHM targets for 2012–17 (per Park 27th ed.; check current guidelines): IMR 25, MMR 100 per lakh live births (1 per 1000), TFR 2.1, halve TB incidence and deaths, leprosy below 1 per 10,000, malaria API below 1, microfilaria below 1%, kala-azar elimination."
+      ],
+      "cards": [
+        {"f": "Two sub-missions of NHM?", "b": "National Rural Health Mission and National Urban Health Mission."},
+        {"f": "NHM target for IMR (2012–17)?", "b": "25 per 1000 live births."},
+        {"f": "NHM target for MMR?", "b": "1 per 1000 live births (100 per lakh)."}
+      ],
+      "order": {"q": "Order India's maternal and child health milestones", "items": ["Child Survival and Safe Motherhood (1992)", "RCH Phase I (1997)", "RCH II and NRHM (2005)", "RMNCH+A strategy and NHM (2013)", "India Newborn Action Plan (2014)"]},
+      "quiz": [
+        {"q": "Which target belongs to NHM 2012–17?", "o": ["TFR 3.0", "IMR 25/1000", "MMR 300/lakh", "Leprosy prevalence 5/10,000"], "a": 1, "why": "NHM aimed for IMR 25, MMR 100 per lakh and TFR 2.1."}
+      ]
+    },
+    {
+      "h": "National Urban Health Mission",
+      "id": "nuhm",
+      "intro": "NUHM targets the urban poor, especially slum dwellers, who often have worse health than rural people despite living near hospitals. It covers state capitals, district headquarters and cities of 50,000 or more; smaller towns remain under NRHM.",
+      "points": [
+        "Urban ASHA: one per 1,000–2,500 urban poor (about 200–500 households).",
+        "<b>Mahila Arogya Samiti</b> (MAS): women's group for 50–100 households, with an annual grant of Rs 5,000 (per Park 27th ed.; check current amount).",
+        "Urban PHC for about 30,000–50,000 people, placed in or near a slum; urban CHC as referral centre with specialist services.",
+        "Services by level: outreach (community), U-PHC (first contact), U-CHC (referral) across maternal, child, family planning, RTI/STI, nutrition, vector-borne and NCD care.",
+        "Impact targets: urban IMR down by 40% (to 20 per 1000 by 2017), MMR down by 50%, universal immunization, 100% institutional delivery, TFR 2.1 (per Park 27th ed.; check current guidelines)."
+      ],
+      "cards": [
+        {"f": "Population covered by one urban ASHA?", "b": "1,000–2,500 urban poor (200–500 households)."},
+        {"f": "What is a Mahila Arogya Samiti?", "b": "A community women's group (50–100 households) that supports health action in urban slums."},
+        {"f": "Population served by a U-PHC?", "b": "About 30,000–50,000."},
+        {"f": "Which towns are covered by NUHM?", "b": "State capitals, district HQs and cities/towns with 50,000+ population."}
+      ],
+      "quiz": [
+        {"q": "A town of 40,000 people is covered under:", "o": ["NUHM", "NRHM", "Neither", "Both"], "a": 1, "why": "Towns below 50,000 population (unless capitals or district HQs) come under NRHM."}
+      ]
+    },
+    {
+      "h": "National Rural Health Mission",
+      "id": "nrhm",
+      "intro": "NRHM was launched on 5 April 2005 to make rural primary care accessible, affordable, accountable and reliable. It created the ASHA cadre, gave flexible funds to health facilities, brought AYUSH into the mainstream and merged vertical programmes at district level.",
+      "points": [
+        "Special focus on 18 states: 8 Empowered Action Group states, 8 North-East states, Himachal Pradesh and Jammu & Kashmir.",
+        "Integrated programmes: RCH-II, NVBDCP, NLEP, RNTCP, NPCB, IDD and IDSP.",
+        "Plan of action: ASHA in every village (about one per 1000 population), strengthened sub-centres (untied fund Rs 10,000 a year), 24×7 PHCs with AYUSH doctor, CHCs (30–50 beds) as first referral units, Indian Public Health Standards, Rogi Kalyan Samitis.",
+        "District is the core unit of planning; a District Health Mission and State Health Mission pool funds; mobile medical units give outreach.",
+        "Village Health Sanitation and Nutrition Committee (VHSNC) was expanded to include nutrition.",
+        "New initiatives include home delivery of contraceptives by ASHA, menstrual hygiene scheme, MCTS (linked to Aadhaar), Kilkari weekly voice messages, ANMOL tablet app for ANMs, RBSK."
+      ],
+      "cards": [
+        {"f": "Launch date of NRHM (per Park)?", "b": "5 April 2005."},
+        {"f": "What does ASHA stand for?", "b": "Accredited Social Health Activist."},
+        {"f": "What is a Rogi Kalyan Samiti?", "b": "A patient welfare committee that manages hospital funds and services locally."},
+        {"f": "What is Kilkari?", "b": "Free weekly 2-minute voice messages to families from pregnancy until the child's first birthday."}
+      ],
+      "match": {"q": "Match the NRHM structure to its level", "pairs": [["ASHA and VHSNC", "Village"], ["ANM and male MPW", "Sub-centre"], ["Medical officer with AYUSH doctor, 24×7", "PHC"], ["First referral unit (30–50 beds)", "CHC"], ["District Health Mission", "District"]]},
+      "quiz": [
+        {"q": "Which of these is NOT among the 18 NRHM focus states?", "o": ["Bihar", "Assam", "Kerala", "Jammu & Kashmir"], "a": 2, "why": "Focus states were 8 EAG, 8 NE states, Himachal Pradesh and J&K; Kerala was not one."},
+        {"q": "The core unit of planning under NRHM is the:", "o": ["Village", "Block", "District", "State"], "a": 2, "why": "District plans and District Health Missions are the centrepiece."}
+      ]
+    },
+    {
+      "h": "Reproductive and Child Health Programme",
+      "id": "rch",
+      "intro": "The RCH approach wants people to control their fertility safely, women to pass through pregnancy and childbirth safely, and babies to survive and thrive. RCH-I began on 15 October 1997, integrating family welfare, immunization, ORT, CSSM and ARI control; RCH-II began on 1 April 2005.",
+      "points": [
+        "RCH-I used a differential approach: districts were grouped A, B, C by crude birth rate and female literacy, with weaker districts getting more support.",
+        "RCH-I components: child survival (immunization, vitamin A, ORT, pneumonia care), safe motherhood, 24-hour delivery at PHCs/CHCs, MTP services, RTI/STD control with NACO, essential newborn care.",
+        "RCH-II focus: <b>essential obstetric care</b> (institutional delivery, skilled birth attendance) and <b>emergency obstetric care</b> (functional FRUs, 24×7 PHCs and CHCs), plus stronger referral.",
+        "Safe abortion under the MTP Act 1971, including medical methods and Manual Vacuum Aspiration at PHC level.",
+        "a monthly Village Health and Nutrition Day held at the anganwadi; maternal death review (facility and community) to improve obstetric care.",
+        "Monitoring indicators include early ANC registration, 3 ANC visits, TT/Td coverage, anaemia treatment, deliveries by trained attendants, birth weights recorded, 3 postnatal visits, full immunization and contraception follow-up."
+      ],
+      "cards": [
+        {"f": "Launch date of RCH Phase I?", "b": "15 October 1997."},
+        {"f": "Criteria used to categorise districts in RCH-I?", "b": "Crude birth rate and female literacy rate."},
+        {"f": "What is MVA?", "b": "Manual Vacuum Aspiration: a simple, safe method for early pregnancy termination usable at PHCs."},
+        {"f": "How often is VHND held?", "b": "Once a month at the anganwadi centre."}
+      ],
+      "quiz": [
+        {"q": "RCH Phase II started on:", "o": ["15 October 1997", "1 April 2005", "12 April 2005", "1 June 2011"], "a": 1, "why": "RCH-II began on 1 April 2005."},
+        {"q": "Emergency obstetric care under RCH-II mainly relies on:", "o": ["Home deliveries by dais", "Operational first referral units and 24×7 facilities", "Only tertiary hospitals", "Private clinics only"], "a": 1, "why": "FRUs and round-the-clock PHCs/CHCs provide EmOC close to people."}
+      ]
+    },
+    {
+      "h": "Janani Suraksha Yojana and Maternal Health Schemes",
+      "id": "jsy-jssk",
+      "intro": "JSY gives cash to encourage institutional delivery; JSSK removes out-of-pocket costs for delivery and newborn care in public facilities. Newer schemes add assured antenatal check-ups, better labour rooms, anaemia control, breastfeeding promotion, midwives and pneumonia awareness.",
+      "points": [
+        "<b>JSY</b> (April 2005; modified National Maternity Benefit Scheme): 100% centrally sponsored cash assistance for institutional delivery. In low performing states (LPS) all women are eligible; in high performing states (HPS) BPL/SC/ST women.",
+        "JSY cash (from 2012–13, per Park 27th ed.; check current amounts): rural LPS mother Rs 1,400 and ASHA Rs 600; rural HPS mother Rs 700; urban LPS mother Rs 1,000; urban HPS mother Rs 600.",
+        "<b>JSSK</b> (1 June 2011): free delivery including C-section in public facilities, free drugs, diagnostics, blood, diet (3 days normal, 7 days C-section) and free transport both ways; sick newborns free up to 30 days, later extended to sick infants and ANC/PNC complications.",
+        "<b>PMSMA</b> (June 2016): free assured antenatal check-up by specialists on the 9th of every month.",
+        "<b>LaQshya</b> (2017): quality improvement of labour rooms and maternity OTs, with respectful maternity care.",
+        "<b>Anaemia Mukt Bharat</b>: 6×6×6 strategy (6 age groups, 6 interventions, 6 institutional mechanisms); IFA syrup biweekly for 6–59 months, weekly pink tablets 5–9 years, blue tablets 10–19 years, red tablets for 180 days in pregnancy and after delivery.",
+        "<b>MAA</b> promotes breastfeeding within 1 hour, exclusive breastfeeding to 6 months and continued breastfeeding to 2 years; <b>Midwifery Initiative</b> (December 2018) trains Nurse Practitioners in Midwifery; <b>SAANS</b> (2019) fights childhood pneumonia."
+      ],
+      "cards": [
+        {"f": "What does JSSK provide?", "b": "Cashless delivery incl. C-section, drugs, diagnostics, blood, diet and transport; free care for sick newborns/infants."},
+        {"f": "Day of the month for PMSMA check-ups?", "b": "The 9th."},
+        {"f": "What is 6×6×6 in Anaemia Mukt Bharat?", "b": "Six target groups, six interventions, six institutional mechanisms."},
+        {"f": "IFA for pregnant women under AMB?", "b": "One red IFA tablet daily for 180 days in pregnancy and 180 days after delivery."},
+        {"f": "What does LaQshya improve?", "b": "Quality of care in labour rooms and maternity operation theatres."}
+      ],
+      "match": {"q": "Match the scheme to its main focus", "pairs": [["JSY", "Cash incentive for institutional delivery"], ["JSSK", "Free delivery and newborn care entitlements"], ["PMSMA", "Specialist ANC on the 9th of each month"], ["LaQshya", "Labour room quality"], ["SAANS", "Childhood pneumonia"], ["MAA", "Breastfeeding promotion"]]},
+      "quiz": [
+        {"q": "Under JSSK, free diet after a caesarean section is provided for up to:", "o": ["1 day", "3 days", "7 days", "14 days"], "a": 2, "why": "3 days after normal delivery and 7 days after C-section."},
+        {"q": "IFA supplementation for children 6–59 months under AMB is given as:", "o": ["Daily tablets", "Biweekly IFA syrup", "Monthly injection", "Only when anaemic"], "a": 1, "why": "Twice-weekly IFA syrup is given through ASHAs."}
+      ]
+    },
+    {
+      "h": "Newborn and Child Care under RCH (SNCU, HBNC, IMNCI, RBSK)",
+      "id": "newborn-child-care",
+      "intro": "Facility and home care for newborns and children work together. Sick babies go to stabilisation units and special newborn care units, ASHAs visit homes, severely malnourished children are treated in nutrition rehabilitation centres, and RBSK screens every child from birth to 18 years.",
+      "points": [
+        "Newborn care levels: Newborn Care Corner at every delivery point → Newborn Stabilisation Unit (NBSU) → Special Newborn Care Unit (SNCU).",
+        "SNCU admission examples: birth weight under 1800 g or under 34 weeks, baby over 4 kg, perinatal asphyxia, apnoea, refusal to feed, respiratory distress, severe jaundice, hypothermia below 35.4°C or fever above 37.5°C.",
+        "<b>HBNC</b>: ASHA home visits to weigh the baby, check temperature, keep warm, support breastfeeding, cord/eye/skin care and spot danger signs. <b>HBYC</b> adds quarterly visits to 15 months (Rs 250 for 5 visits; per Park 27th ed.; check current amount).",
+        "<b>NSSK</b> trains staff at every delivery point in basic newborn care and resuscitation.",
+        "SAM in NRCs: three phases (stabilisation 1–2 days on starter diet, transition 2–3 days, rehabilitation on catch-up diet); no iron during stabilisation; follow-up by AWW and ASHA after discharge.",
+        "<b>IMNCI</b>: integrates management of sick young infants and children (pneumonia, diarrhoea, malaria, measles, malnutrition) with equal training time for young infants; F-IMNCI in facilities.",
+        "<b>RBSK</b> (February 2013): screening for the 4 Ds (defects at birth, diseases, deficiencies, developmental delays including disability) covering 30 conditions, for 0–18 years, by mobile health teams; anganwadi children twice a year, school children once a year."
+      ],
+      "cards": [
+        {"f": "The 4 Ds of RBSK?", "b": "Birth defects, Diseases, Deficiencies and Developmental delays (with disability)."},
+        {"f": "Birth weight cut-off for SNCU admission?", "b": "Less than 1800 g (or gestation under 34 weeks)."},
+        {"f": "Three phases of SAM management in an NRC?", "b": "Stabilisation, transition, rehabilitation."},
+        {"f": "Why no iron in the stabilisation phase of SAM?", "b": "Iron can worsen infection and oxidative stress; it is started after 2 days on catch-up diet."},
+        {"f": "How often does RBSK screen school children?", "b": "At least once a year (anganwadi children twice a year)."}
+      ],
+      "order": {"q": "Order the phases of hospital management of severe acute malnutrition", "items": ["Triage and emergency treatment", "Stabilisation phase on starter diet (1–2 days)", "Transition phase (2–3 days)", "Rehabilitation phase on catch-up diet", "Discharge and community follow-up by AWW/ASHA"]},
+      "quiz": [
+        {"q": "Which newborn should be admitted directly to an SNCU?", "o": ["3.0 kg term baby feeding well", "Baby weighing 1600 g", "Baby with mild physiological jaundice on day 3", "Baby of 37 weeks with normal temperature"], "a": 1, "why": "Birth weight under 1800 g is an SNCU admission criterion."},
+        {"q": "RBSK covers children aged:", "o": ["0–5 years", "0–6 years", "0–18 years", "6–14 years"], "a": 2, "why": "RBSK screens all children from birth to 18 years."}
+      ],
+      "tool": {"href": "growth_calculator.html", "text": "Child growth calculator"}
+    },
+    {
+      "h": "Reproductive, Maternal, Newborn, Child and Adolescent Health (RMNCH+A) Strategy",
+      "id": "rmnch-a",
+      "intro": "RMNCH+A (2013) grew out of the 2012 global Child Survival Call to Action. It treats health as a continuum of care across life stages and adds adolescence ('+A') as a distinct stage. Progress is tracked with state and district score cards.",
+      "points": [
+        "Reproductive health: spacing methods, PPIUCD at high-load facilities, home delivery of contraceptives and Ensuring Spacing at Birth by ASHAs, Nischay pregnancy test kits, safe abortion, quality sterilisation.",
+        "Maternal health: early registration and full ANC, line-listing high-risk and severely anaemic women, EmOC through FRUs, reviewing maternal and child deaths, misoprostol for selected home deliveries.",
+        "Newborn and child: early and exclusive breastfeeding, HBNC, SNCUs, community gentamicin by ANM, ORS and zinc, pneumonia care, full immunization, RBSK.",
+        "Adolescent health (<b>ARSH</b>): Adolescent Friendly Health Clinics on fixed days, dedicated counsellors, outreach, weekly IFA, menstrual hygiene, addressing teen pregnancy.",
+        "Score card: HMIS-based dashboard indicators (ANC, institutional delivery, breastfeeding within 1 hour, LBW, immunization) and survey indicators (IMR, NMR, U5MR, MMR, TFR, child sex ratio, full immunization).",
+        "<b>RMNCAH+N</b> (2018) adds nutrition and a life-cycle view: healthy adolescent → adult man/woman → pregnant woman → post-partum mother, with ideal spacing (first pregnancy not before 20, at least 2 years after a birth, 6 months after an abortion)."
+      ],
+      "cards": [
+        {"f": "What does the '+A' in RMNCH+A stand for?", "b": "Adolescent health, added as a distinct life stage."},
+        {"f": "What is an AFHC?", "b": "Adolescent Friendly Health Clinic offering counselling, contraception, menstrual, RTI/STI and anaemia care."},
+        {"f": "Core idea of RMNCH+A?", "b": "Continuum of care across life stages and across levels of the health system."},
+        {"f": "Healthy timing advice in RMNCAH+N?", "b": "First pregnancy not before 20; next at least 2 years after a birth or 6 months after an abortion."}
+      ],
+      "order": {"q": "Arrange the RMNCH+A life stages in the continuum of care", "items": ["Adolescence", "Pre-pregnancy / reproductive age", "Pregnancy and childbirth", "Newborn", "Childhood"]},
+      "quiz": [
+        {"q": "Which intervention is part of RMNCH+A newborn health?", "o": ["Misoprostol for home births", "Community use of gentamicin by ANM", "Interval IUCD", "Weekly IFA for adolescents"], "a": 1, "why": "ANMs may give gentamicin for newborn sepsis; the others belong to maternal, reproductive or adolescent packages."}
+      ]
+    },
+    {
+      "h": "India Newborn Action Plan (INAP)",
+      "id": "inap",
+      "intro": "Launched in June 2014, INAP is India's own version of WHO's Every Newborn Action Plan (ENAP). Its goals are a single-digit neonatal mortality rate and a single-digit stillbirth rate by 2030. It runs inside the RMNCH+A framework.",
+      "points": [
+        "Six pillars: pre-conception and antenatal care; care during labour and childbirth; immediate newborn care; care of the healthy newborn; care of small and sick newborns; care beyond newborn survival.",
+        "Interventions are tagged Essential (everywhere), Situational (depends on local epidemiology) or Advanced (depends on system capacity).",
+        "High coverage could prevent about three quarters of newborn deaths, a third of stillbirths and half of maternal deaths by 2025.",
+        "Evidence used: BEmOC and CEmOC each cut intrapartum-related newborn deaths by about 40%; antenatal corticosteroids in preterm labour cut newborn deaths by about 31%.",
+        "<b>Kangaroo mother care</b> (skin-to-skin contact and breastfeeding) for stable babies under 2000 g, even at home.",
+        "Dashboard indicators include stillbirth rate, early neonatal and neonatal mortality, breastfeeding within 1 hour, vitamin K at birth, low birth weight, HBNC visits and SNCU survival; reviews every 5 years in sync with ENAP."
+      ],
+      "cards": [
+        {"f": "Two headline goals of INAP?", "b": "Single-digit NMR and single-digit stillbirth rate by 2030."},
+        {"f": "Six INAP pillars?", "b": "Pre-conception/antenatal, labour and birth, immediate newborn care, healthy newborn, small and sick newborn, beyond survival."},
+        {"f": "Who is eligible for KMC?", "b": "Stable newborns weighing less than 2000 g."},
+        {"f": "E, S and A in INAP?", "b": "Essential, Situational, Advanced interventions."}
+      ],
+      "order": {"q": "Put the six INAP pillars in life-stage order", "items": ["Pre-conception and antenatal care", "Care during labour and childbirth", "Immediate newborn care", "Care of the healthy newborn", "Care of small and sick newborn", "Care beyond newborn survival"]},
+      "quiz": [
+        {"q": "INAP was developed in response to:", "o": ["Millennium Development Goals", "Every Newborn Action Plan", "Alma-Ata Declaration", "Stop TB Strategy"], "a": 1, "why": "INAP is India's version of the global ENAP (2014)."}
+      ]
+    },
+    {
+      "h": "National Programme for Health Care of the Elderly (NPHCE)",
+      "id": "nphce",
+      "intro": "NPHCE gives older people separate, specialised and comprehensive care at every level of the public system, including outreach. It started in 100 districts of 21 states in the 11th Plan and has been expanding.",
+      "points": [
+        "Regional geriatric centres (8, in medical institutions) with 30-bed wards act as referral, training and research hubs; the tertiary component is called Rashtriya Varishth Jan Swasthya Yojana.",
+        "District hospitals: 10-bed geriatric ward and dedicated geriatric OPD.",
+        "CHCs: geriatric clinic twice a week and a rehabilitation unit with physiotherapy.",
+        "PHCs: weekly geriatric clinic by a trained medical officer, referral to CHC or district hospital.",
+        "Sub-centres: ANM/MPW home visits, aids such as calipers, and care for minor ailments."
+      ],
+      "cards": [
+        {"f": "Geriatric ward size at a district hospital under NPHCE?", "b": "10 beds."},
+        {"f": "Frequency of geriatric clinic at PHC?", "b": "Weekly."},
+        {"f": "Tertiary component name?", "b": "Rashtriya Varishth Jan Swasthya Yojana (RVJSY)."}
+      ],
+      "match": {"q": "Match the level to its NPHCE service", "pairs": [["Sub-centre", "Home visits and supportive devices"], ["PHC", "Weekly geriatric clinic"], ["CHC", "Twice-weekly clinic and rehabilitation unit"], ["District hospital", "10-bed geriatric ward"], ["Regional centre", "30-bed ward, training and research"]]},
+      "quiz": [
+        {"q": "Under NPHCE, a CHC provides:", "o": ["Daily surgery", "Twice-weekly geriatric clinic and rehabilitation", "Only referrals", "30-bed ward"], "a": 1, "why": "CHCs run biweekly elderly clinics and a rehabilitation unit."}
+      ]
+    },
+    {
+      "h": "National Programme for Prevention and Control of Cancer, Diabetes, Cardiovascular Diseases and Stroke (NPCDCS)",
+      "id": "npcdcs",
+      "intro": "NPCDCS merged the diabetes-CVD-stroke programme with the older National Cancer Control Programme in 2010. It promotes healthy living, builds capacity, screens people aged 30 and above, and links patients to care from sub-centre to tertiary centre. It now covers all districts.",
+      "points": [
+        "Began in 100 districts of 21 states (11th Plan), extended to all districts in the 12th Plan; NCD cells at national, state and district levels.",
+        "NCD clinics at CHC and district hospital screen people over 30 for diabetes, hypertension and CVD, manage cases and give home-based palliative care.",
+        "Urban slum health check-up: blood sugar and BP for everyone over 30 and all pregnant women.",
+        "Cancer: national cancer control began 1975–76 (revised 1984–85 and 2004); district hospitals offer diagnosis, day-care chemotherapy, basic surgery and palliative care; State Cancer Institutes and Tertiary Cancer Centres give comprehensive care.",
+        "India's NCD targets for 2025 mirror WHO's: 25% less premature NCD mortality, 25% less raised BP, 30% less tobacco use, 30% less salt (aim under 5 g/day), 10% less alcohol and inactivity, halt obesity and diabetes, 50% coverage of drug therapy, 80% availability of essential NCD medicines, 50% less solid fuel use (per Park 27th ed.; check current guidelines)."
+      ],
+      "cards": [
+        {"f": "Age from which NPCDCS screens people?", "b": "30 years and above."},
+        {"f": "When was the cancer programme merged into NPCDCS?", "b": "2010."},
+        {"f": "India's 2025 target for salt intake?", "b": "30% relative reduction, aiming for under 5 g/day."},
+        {"f": "India's 2025 target for tobacco use?", "b": "30% relative reduction in current use."}
+      ],
+      "match": {"q": "Match the NCD risk to India's 2025 target", "pairs": [["Premature NCD mortality", "25% relative reduction"], ["Salt intake", "30% relative reduction"], ["Tobacco use", "30% relative reduction"], ["Alcohol use", "10% relative reduction"], ["Obesity and diabetes", "Halt the rise"]]},
+      "quiz": [
+        {"q": "Under NPCDCS, opportunistic screening at NCD clinics is for people aged:", "o": ["Above 18", "Above 30", "Above 40", "Above 60"], "a": 1, "why": "Screening for diabetes, hypertension and CVD is for those over 30."}
+      ],
+      "tool": {"href": "calculators.html", "text": "BMI and BP calculators for NCD screening"}
+    },
+    {
+      "h": "National Tobacco Control Programme",
+      "id": "ntcp",
+      "intro": "India's tobacco law, COTPA, was passed in 2003 and notified in 2004. The National Tobacco Control Programme (pilot 2007–08) helps enforce the law, raise awareness and fulfil India's obligations as a party to the WHO FCTC.",
+      "points": [
+        "COTPA 2003: no smoking in public places; no direct or indirect advertising; no sale to people under 18; no sale near educational institutions; mandatory (pictorial) health warnings; tar and nicotine content on packs.",
+        "Smoke-free public place rules from 2 October 2008; pack warnings from 31 May 2009; pictorial warnings covering 85% of the main display area from 1 April 2016.",
+        "Most states banned gutka and pan masala with tobacco under food safety rules; many banned all smokeless tobacco.",
+        "NTCP components: mass media campaigns, tobacco product testing labs, integration with NRHM, alternative crops research, surveillance such as the Global Adult Tobacco Survey, tobacco control cells, training, school programmes and cessation services."
+      ],
+      "cards": [
+        {"f": "Minimum age for buying tobacco under COTPA?", "b": "18 years."},
+        {"f": "Share of pack area for pictorial warnings (2016 rules)?", "b": "85% of the principal display area on both sides."},
+        {"f": "International treaty behind NTCP?", "b": "WHO Framework Convention on Tobacco Control (FCTC)."},
+        {"f": "Date smoke-free public place rules took effect?", "b": "2 October 2008."}
+      ],
+      "quiz": [
+        {"q": "Which is NOT a COTPA provision?", "o": ["Ban on smoking in public places", "Ban on sale to minors", "Ban on tobacco advertising", "Ban on growing tobacco"], "a": 3, "why": "COTPA regulates use, sale and promotion, not tobacco farming."}
+      ]
+    },
+    {
+      "h": "National Mental Health Programme",
+      "id": "nmhp",
+      "intro": "NMHP was launched in 1982 to make basic mental health care available to all, especially the poor and vulnerable, and to bring mental health knowledge into general health care. Its main vehicle is the District Mental Health Programme (DMHP).",
+      "points": [
+        "Aims: prevent and treat mental and neurological disorders, use mental health skills in general health and social development, and promote community participation and self-help.",
+        "Strategies: integrate mental health with primary care, provide tertiary institutions, and fight stigma and protect rights through Central and State Mental Health Authorities.",
+        "DMHP components: training of the mental health team, public education against stigma, OPD and inpatient care for early detection and treatment, and community data for planning.",
+        "DMHP also promotes positive mental health: life-skills education and counselling in schools and colleges, workplace stress management, and suicide prevention services with helplines.",
+        "Thrust areas: expand DMHP nationwide, modernise mental hospitals away from custodial care, upgrade psychiatry departments and teaching, strengthen mental health authorities."
+      ],
+      "cards": [
+        {"f": "Year NMHP launched?", "b": "1982."},
+        {"f": "Main implementing arm of NMHP?", "b": "District Mental Health Programme (DMHP)."},
+        {"f": "Four positive mental health activities in DMHP?", "b": "School mental health, college counselling, workplace stress management, suicide prevention."}
+      ],
+      "quiz": [
+        {"q": "The key strategy of NMHP for reaching rural people is:", "o": ["Building more mental hospitals", "Integration of mental health into primary health care", "Private sector only", "Tele-consultation only"], "a": 1, "why": "Integrating with primary care via DMHP brings services closer to communities."}
+      ]
+    },
+    {
+      "h": "Integrated Disease Surveillance Project",
+      "id": "idsp",
+      "intro": "IDSP, launched in November 2004, is a decentralised, state-based system to catch early warning signs of outbreaks and respond fast. It now continues as the Integrated Disease Surveillance Programme under NHM, with a Central Surveillance Unit at NCDC Delhi.",
+      "points": [
+        "Integration: shares data across disease programmes, includes both communicable and non-communicable diseases, and involves private sector, NGOs and medical colleges.",
+        "Surveillance steps: collect, compile, analyse and interpret, act, and give feedback. Needs standard case definitions and regular reporting.",
+        "Three case definitions: <b>S</b>yndromic (by health workers), <b>P</b>resumptive (by medical officer on clinical grounds), <b>L</b>aboratory-confirmed.",
+        "Syndromes watched: fever (under 7 days, with rash, with altered sensorium/convulsions, with bleeding; or over 7 days), cough over 3 weeks, acute flaccid paralysis, diarrhoea, jaundice, unusual deaths or hospitalisations.",
+        "Trigger examples: one severe dehydration or death in a person over 5 with diarrhoea; loose stools in over 10 houses in a village; 2 cases of fever with rash, bleeding or altered consciousness per village or 1000 people.",
+        "Reporting units: sub-centre (S forms), PHC/CHC medical officers (P forms), and laboratories (L forms), with sentinel private practitioners and hospitals."
+      ],
+      "cards": [
+        {"f": "Launch of IDSP?", "b": "November 2004."},
+        {"f": "Three levels of case definition in IDSP?", "b": "Syndromic, presumptive, laboratory-confirmed (S, P, L)."},
+        {"f": "Outbreak trigger for acute watery diarrhoea?", "b": "One case of severe dehydration/death in a person over 5, or more than 10 houses with loose stools in a village/ward."},
+        {"f": "Where is the Central Surveillance Unit?", "b": "National Centre for Disease Control, Delhi."}
+      ],
+      "order": {"q": "Order the components of surveillance in IDSP", "items": ["Collection of data", "Compilation of data", "Analysis and interpretation", "Follow-up action", "Feedback"]},
+      "quiz": [
+        {"q": "Who reports on 'P' (presumptive) forms in IDSP?", "o": ["ASHA", "ANM/health worker", "Medical officer", "Laboratory"], "a": 2, "why": "Presumptive diagnosis is made by a medical officer on history and examination."},
+        {"q": "Cough for more than how long is an IDSP syndrome?", "o": ["3 days", "1 week", "2 weeks", "3 weeks"], "a": 3, "why": "Park lists cough of more than 3 weeks as a surveillance syndrome."}
+      ]
+    },
+    {
+      "h": "Ayushman Bharat Programme",
+      "id": "ayushman-bharat",
+      "intro": "Announced in February 2018, Ayushman Bharat has two arms: Health and Wellness Centres for comprehensive primary care, and PM-JAY insurance for hospital care. It shifts India from selective to comprehensive care and aims to cut out-of-pocket spending.",
+      "points": [
+        "<b>Health and Wellness Centres</b> (now Ayushman Arogya Mandirs): about 1.5 lakh upgraded sub-centres and PHCs offering free essential drugs and diagnostics; first HWC opened on 14 April 2018.",
+        "HWCs start with screening for hypertension, diabetes and three common cancers (oral, breast, cervix), then add mental health, eye, ENT, oral, elderly, palliative and emergency care (12 service packages) and wellness activities such as yoga.",
+        "<b>PM-JAY</b>: cover up to Rs 5 lakh per family per year for secondary and tertiary hospital care for about 10.74 crore poor families identified from SECC data (per Park 27th ed.; check current coverage).",
+        "Teleconsultation links HWCs/PHCs to hub hospitals.",
+        "Expected outcomes: trust in public services, continuum of care, lower out-of-pocket costs, and better awareness of prevention and healthy lifestyles."
+      ],
+      "cards": [
+        {"f": "Two components of Ayushman Bharat?", "b": "Health and Wellness Centres and Pradhan Mantri Jan Arogya Yojana (PM-JAY)."},
+        {"f": "PM-JAY cover per family per year?", "b": "Up to Rs 5 lakh."},
+        {"f": "Three cancers screened at HWCs?", "b": "Oral, breast and cervical."},
+        {"f": "Number of expanded service packages at HWCs?", "b": "Twelve."}
+      ],
+      "quiz": [
+        {"q": "Beneficiaries of PM-JAY were identified using:", "o": ["Census 2001", "Socio Economic Caste Census data", "Income tax returns", "NFHS-5"], "a": 1, "why": "SECC data define eligible poor and vulnerable families."}
+      ]
+    },
+    {
+      "h": "National Programme for Prevention and Management of Trauma and Burn Injuries (NPPMTBI)",
+      "id": "nppmtbi",
+      "intro": "Road crashes and burns are leading causes of injury deaths in India. This programme strengthens trauma care along highways and improves burn prevention and treatment in hospitals.",
+      "points": [
+        "Road accident data for 2019: about 4.5 lakh crashes, about 1.5 lakh deaths and 4.5 lakh injuries (per Park 27th ed.; check current data).",
+        "Trauma care component began as a pilot in the 9th and 10th Plans to strengthen emergency facilities on national highways, building a network of trauma care centres with ambulance links.",
+        "Burns: an estimated 7 million injuries a year with about 1.4 lakh deaths, the second biggest injury group after road crashes, mostly in young adults and women; linked to poverty, illiteracy and low safety awareness.",
+        "Burn component: burn units in medical colleges and district hospitals, trained staff, IEC on prevention and first aid, and rehabilitation."
+      ],
+      "cards": [
+        {"f": "Second largest cause of injury in India after road crashes?", "b": "Burns."},
+        {"f": "Focus of the trauma care component?", "b": "Trauma centres and ambulance networks along national highways."},
+        {"f": "Social factors behind burn injuries?", "b": "Poverty, illiteracy, unsafe cooking and low safety awareness."}
+      ],
+      "quiz": [
+        {"q": "NPPMTBI combines which two components?", "o": ["Trauma care and burn injuries", "Cancer and diabetes", "TB and HIV", "Nutrition and sanitation"], "a": 0, "why": "The programme covers trauma care and burn injury prevention and management."}
+      ]
+    },
+    {
+      "h": "National Guineaworm Eradication Programme and Yaws Eradication Programme",
+      "id": "guineaworm-yaws",
+      "intro": "These are India's eradication success stories. Guinea worm was wiped out through safe water and surveillance; yaws through case finding and penicillin in tribal areas. Both still need vigilance.",
+      "points": [
+        "National Guineaworm Eradication Programme launched in 1984 with WHO help and integrated with primary health care; zero cases since August 1996; India certified free of dracunculiasis in February 2000.",
+        "Post-certification activities: health education for school children and rural women, rumour registration and investigation, keeping guinea worm notifiable, and supervising hand pumps and safe water sources.",
+        "Yaws occurred among tribal people in hilly, forested districts of 10 states; NICD (now NCDC) was the nodal agency.",
+        "Yaws cases fell from over 3,500 to nil between 1996 and 2004, with no new cases since; India was the first country declared yaws-free by WHO."
+      ],
+      "cards": [
+        {"f": "Year India was certified free of guinea worm?", "b": "2000 (last case 1996)."},
+        {"f": "Why is rumour registration done for guinea worm?", "b": "To investigate any reported case quickly and prove continued absence."},
+        {"f": "Last reported yaws case period?", "b": "2004; none since."}
+      ],
+      "quiz": [
+        {"q": "The main preventive measure that eliminated guinea worm was:", "o": ["Vaccination", "Safe drinking water (no step wells)", "Insecticide spraying", "Mass antibiotics"], "a": 1, "why": "Guinea worm spreads through water containing infected Cyclops; safe water breaks the cycle."}
+      ]
+    },
+    {
+      "h": "National Programme for Control and Treatment of Occupational Diseases",
+      "id": "occupational-diseases",
+      "intro": "Launched in 1998–99, this scheme builds India's capacity to detect, treat and prevent occupational diseases. The ICMR's National Institute of Occupational Health, Ahmedabad, is the nodal agency. Park also points readers to the nutrition and family welfare programmes covered in other chapters.",
+      "points": [
+        "Nodal agency: National Institute of Occupational Health (NIOH), Ahmedabad.",
+        "Activities: research and surveys on occupational diseases such as silicosis and pesticide poisoning, training of health staff, diagnosis and control measures.",
+        "Nutritional programmes are covered in the Nutrition and Health chapter (chapter 11); the National Family Welfare Programme in the Demography and Family Planning chapter (chapter 8)."
+      ],
+      "cards": [
+        {"f": "Nodal agency for the occupational diseases programme?", "b": "NIOH, Ahmedabad (ICMR)."},
+        {"f": "Launch of the programme?", "b": "1998–99."}
+      ],
+      "quiz": [
+        {"q": "NIOH, the nodal institute for occupational diseases, is located in:", "o": ["Delhi", "Ahmedabad", "Chennai", "Kolkata"], "a": 1, "why": "The National Institute of Occupational Health is in Ahmedabad."}
+      ]
+    },
+    {
+      "h": "National Water Supply and Sanitation Programme",
+      "id": "water-sanitation",
+      "intro": "Begun in 1954, this programme aims to give everyone safe water and adequate drainage. It has evolved through accelerated rural water schemes, sector reforms and Swajaldhara to the Swachh Bharat Mission for ending open defecation.",
+      "points": [
+        "1972 Accelerated Rural Water Supply Programme; rural water joined the Minimum Needs Programme in the 5th Plan.",
+        "<b>Problem village</b>: no safe source within 1.6 km, water deeper than 15 m, excess salinity, iron, fluoride or toxic elements, or cholera risk.",
+        "Old norm: 40 litres per capita per day and one hand pump per 250 people; 12th Plan raised the design norm to 55 lpcd.",
+        "Swajaldhara: community-led, demand-driven water supply managed by panchayats; later the National Rural Drinking Water Programme (2009), part of Bharat Nirman.",
+        "Sanitation: Nirmal Bharat Abhiyan (2012) → <b>Swachh Bharat Mission</b> launched 2 October 2014 with Urban and Gramin sub-missions to end open defecation by 2019.",
+        "SBM-Urban components: household toilets (converting insanitary latrines), community and public toilets, solid waste management, IEC and capacity building; rehabilitation of manual scavengers.",
+        "Pradhan Mantri Awas Yojana-Urban (25 June 2015) provides pucca houses to poor urban families."
+      ],
+      "cards": [
+        {"f": "Define a 'problem village'.", "b": "No safe water within 1.6 km, or water depth over 15 m, or water with excess salinity/iron/fluoride/toxins, or cholera risk."},
+        {"f": "Old rural water supply norm?", "b": "40 litres per capita per day; one hand pump per 250 people."},
+        {"f": "Launch of Swachh Bharat Mission?", "b": "2 October 2014."},
+        {"f": "Community toilet vs public toilet?", "b": "Community: shared by a fixed group of residents. Public: for the floating population at markets, stations etc."}
+      ],
+      "quiz": [
+        {"q": "A village whose nearest safe water source is 2 km away is a:", "o": ["Normal village", "Problem village", "Model village", "Open defecation free village"], "a": 1, "why": "Distance over 1.6 km to safe water defines a problem village."},
+        {"q": "The design norm for rural water supply was raised in the 12th Plan to:", "o": ["20 lpcd", "40 lpcd", "55 lpcd", "135 lpcd"], "a": 2, "why": "It rose from 40 to 55 litres per capita per day."}
+      ]
+    },
+    {
+      "h": "Minimum Needs Programme",
+      "id": "minimum-needs",
+      "intro": "The Minimum Needs Programme began in the first year of the 5th Five Year Plan (1974–78). It aimed to meet basic needs of the poor and underserved as a package through intersectoral area projects.",
+      "points": [
+        "Components included rural health, rural water supply, elementary and adult education, nutrition, rural roads, electrification, housing for the landless and environmental improvement of urban slums.",
+        "Rural health norms: a PHC for every 30,000 people (20,000 in hilly or tribal belts), a sub-centre for every 5,000 (3,000 in hilly or tribal belts), and a CHC per 1 lakh people or per block.",
+        "Nutrition objectives: extend supplementary nutrition, expand the special nutrition programme to all ICDS projects and link mid-day meals with health, water and sanitation."
+      ],
+      "cards": [
+        {"f": "Population norm for a PHC in plains under MNP?", "b": "30,000 (20,000 in tribal/hilly areas)."},
+        {"f": "Population norm for a sub-centre in hilly areas?", "b": "3,000 (5,000 in plains)."},
+        {"f": "When did the MNP begin?", "b": "First year of the 5th Five Year Plan (1974)."}
+      ],
+      "match": {"q": "Match the rural health facility to its plains population norm", "pairs": [["Sub-centre", "5,000"], ["PHC", "30,000"], ["CHC", "1,00,000"]]},
+      "quiz": [
+        {"q": "Under MNP norms, a PHC in a tribal area serves:", "o": ["5,000", "20,000", "30,000", "1,00,000"], "a": 1, "why": "Tribal and hilly areas have a lower norm of 20,000 per PHC."}
+      ]
+    },
+    {
+      "h": "20-Point Programme",
+      "id": "twenty-point",
+      "intro": "The 20-Point Programme, started in 1975 and restructured in 1986 and 2006, is a national agenda for social justice and economic growth. Its stated aims are to remove poverty, raise productivity and reduce inequality.",
+      "points": [
+        "Health-related points in the 2006 version include 'Health for all', 'Clean drinking water', 'Women welfare', 'Child welfare', 'Food security' and 'Improvement of slums'.",
+        "Other points cover poverty eradication, power to people, farmers, labour welfare, housing, education, welfare of SC/ST/minorities/OBCs, youth, environment, social security, rural roads, rural energy, backward areas and e-governance.",
+        "It serves as a checklist linking health with wider social and economic development."
+      ],
+      "cards": [
+        {"f": "Year the 20-Point Programme began?", "b": "1975 (restructured 1986 and 2006)."},
+        {"f": "Which point directly concerns health?", "b": "'Health for all' (point 8), with clean drinking water, women and child welfare."}
+      ],
+      "quiz": [
+        {"q": "The 20-Point Programme was last restructured in:", "o": ["1975", "1986", "2006", "2015"], "a": 2, "why": "It was restructured in 1986 and again in 2006."}
+      ]
+    }
+  ]
+}

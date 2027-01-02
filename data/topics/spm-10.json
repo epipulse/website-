@@ -1,0 +1,328 @@
+{
+  "id": "spm-10",
+  "book": "park",
+  "n": 10,
+  "title": "Health Care of the Community",
+  "summary": "What health care means, the levels and principles of primary health care, how India delivers care from the village to the tertiary hospital, the health team's jobs, health insurance and the role of voluntary agencies.",
+  "news": ["primary health care", "ayushman arogya mandir", "health and wellness centre", "ayushman bharat", "pm-jay", "asha workers", "indian public health standards", "community health officer", "national health mission", "universal health coverage", "esi scheme", "cghs", "health insurance", "red cross", "sdg 3", "anm", "sub-centre", "phc", "chc", "health workforce"],
+  "pages": "PDF pages 697–727",
+  "sections": [
+    {
+      "h": "Concept of health care",
+      "id": "concept-health-care",
+      "intro": "Health care is wider than medical care. It covers every service that promotes, maintains, monitors or restores health, whether given to individuals or communities. Medical care, the personal care given by or under doctors, is only one part of it.",
+      "points": [
+        "Health services are often criticised as city-based, mainly curative and reaching only a small part of the population.",
+        "Medical care ranges from home care to hospital care; it is a subset of the health care system.",
+        "Health care is a public right, and in India it is largely a government function.",
+        "The health system is the management side that organises delivery of services.",
+        "Two modern themes: serve whole populations with full-range services, and build on primary health care backed by referral.",
+        "Community participation is now central to treatment, prevention and promotion."
+      ],
+      "cards": [
+        {"f": "Health care vs medical care?", "b": "Health care covers all promotive, preventive, curative and rehabilitative services; medical care is the personal care given by or under doctors."},
+        {"f": "Three common criticisms of health services?", "b": "Urban-oriented, mostly curative, reach only a few."}
+      ],
+      "quiz": [
+        {"q": "Which statement is correct?", "o": ["Medical care includes health care", "Health care is a subset of medical care", "Health care contains medical care as one part", "They are identical"], "a": 2, "why": "Medical care is one component within the wider health care system."}
+      ]
+    },
+    {
+      "h": "Levels of health care",
+      "id": "levels",
+      "intro": "Health care is arranged in three levels of rising complexity. A working two-way referral system links them so people get the right care at the right place and return home for follow-up.",
+      "points": [
+        "<b>Primary</b>: first point of contact with the health system; essential care close to home (sub-centres, PHCs, ASHAs, AWWs, ANMs, dais).",
+        "<b>Secondary</b>: more complex problems; district hospitals and CHCs, which act as first referral units.",
+        "<b>Tertiary</b>: specialised care in medical college hospitals, AIIMS, regional and specialist hospitals.",
+        "Referral must be two-way: patients go up for care and come back to the referrer with information for follow-up.",
+        "Weak referral is a long-standing problem in India."
+      ],
+      "cards": [
+        {"f": "First level of contact with the health system?", "b": "Primary care level."},
+        {"f": "Which Indian facilities act as first referral units?", "b": "Community health centres and district hospitals."},
+        {"f": "Example of tertiary care?", "b": "Medical college hospital or AIIMS."}
+      ],
+      "match": {"q": "Match the facility to its level of care", "pairs": [["Sub-centre", "Primary"], ["Community health centre", "Secondary"], ["Medical college hospital", "Tertiary"]]},
+      "quiz": [
+        {"q": "A district hospital provides which level of care?", "o": ["Primary", "Secondary", "Tertiary", "Quaternary"], "a": 1, "why": "District hospitals and CHCs are the secondary (first referral) level."}
+      ]
+    },
+    {
+      "h": "Changing concepts: comprehensive, basic and primary health care",
+      "id": "changing-concepts",
+      "intro": "Approaches to health care evolved from the Bhore Committee's comprehensive care (1946) through basic health services (1965) to primary health care (Alma-Ata, 1978). Each tried to reach more people more fairly.",
+      "points": [
+        "<b>Comprehensive health care</b> (Bhore Committee 1946): integrated preventive, curative and promotive care 'from womb to tomb', close to people, free of ability to pay, protecting the vulnerable.",
+        "Bhore's idea led to India's network of PHCs and sub-centres, but these rarely reached beyond a few km.",
+        "<b>Basic health services</b> (UNICEF/WHO 1965): network of peripheral and intermediate units doing essential functions; lacked community involvement and links with other sectors.",
+        "<b>Primary health care</b> (Alma-Ata, 1978): essential care, universally accessible and acceptable, with full community participation, at affordable cost.",
+        "Alma-Ata's 8 elements: health education, food and nutrition, safe water and sanitation, MCH with family planning, immunization, local endemic disease control, treatment of common illness and injury, essential drugs.",
+        "Four principles: equitable distribution, community participation, intersectoral coordination, appropriate technology.",
+        "Primary health care begins with the people: the slogan is 'people's health in people's hands'."
+      ],
+      "cards": [
+        {"f": "Who first used 'comprehensive health care'?", "b": "Bhore Committee, 1946."},
+        {"f": "Year and place of the primary health care declaration?", "b": "Alma-Ata (USSR), 1978."},
+        {"f": "Four principles of primary health care?", "b": "Equity, community participation, intersectoral coordination, appropriate technology."},
+        {"f": "What is appropriate technology?", "b": "Scientifically sound, locally adaptable, acceptable and affordable technology people can maintain themselves (e.g. ORS)."},
+        {"f": "Mnemonic for the 8 elements of PHC?", "b": "ELEMENTS: Education, Locally endemic disease control, EPI (immunization), MCH/FP, Essential drugs, Nutrition, Treatment of common illness, Safe water and sanitation."}
+      ],
+      "order": {"q": "Order these approaches by when they appeared", "items": ["Comprehensive health care (1946)", "Basic health services (1965)", "Primary health care (1978)"]},
+      "quiz": [
+        {"q": "Which is NOT one of the 8 elements of primary health care at Alma-Ata?", "o": ["Provision of essential drugs", "Immunization", "Organ transplantation", "Safe water and sanitation"], "a": 2, "why": "Alma-Ata listed essential, basic services, not advanced tertiary care."},
+        {"q": "Using ORS instead of IV fluids for most diarrhoea is an example of:", "o": ["Equity", "Intersectoral coordination", "Appropriate technology", "Community participation"], "a": 2, "why": "ORS is cheap, effective, acceptable and usable by families."}
+      ]
+    },
+    {
+      "h": "Health for All",
+      "id": "hfa",
+      "intro": "In 1977 the World Health Assembly set the goal of Health for All by 2000, with equity as its core. Alma-Ata named primary health care as the way to get there, and India's first National Health Policy (1983) adopted it.",
+      "points": [
+        "Definition: a level of health that lets every person lead a socially and economically productive life.",
+        "Global minimum yardsticks included life expectancy of at least 60 years and IMR no more than 50 per 1000 live births.",
+        "India's National Health Policy 1983 goals for 2000: IMR below 60, life expectancy 64, CDR 9, CBR 21, NRR 1, safe water for all rural people.",
+        "The Millennium Development Goals (2000–2015) had 8 goals, 3 of them directly on health.",
+        "The Sustainable Development Goals (2015–2030) have 17 goals; SDG 3 is good health and well-being."
+      ],
+      "cards": [
+        {"f": "When was HFA launched?", "b": "30th World Health Assembly, 1977."},
+        {"f": "NHP 1983 target for IMR by 2000?", "b": "Below 60 per 1000 live births."},
+        {"f": "Number of MDGs and SDGs?", "b": "8 MDGs; 17 SDGs."},
+        {"f": "Core principle of HFA?", "b": "Equity."}
+      ],
+      "quiz": [
+        {"q": "How many of the 8 Millennium Development Goals were directly health-related?", "o": ["1", "3", "5", "8"], "a": 1, "why": "Child mortality, maternal health and HIV/malaria/other diseases."}
+      ]
+    },
+    {
+      "h": "Health care delivery: the model",
+      "id": "delivery-model",
+      "intro": "Big hospitals serve only those nearby and mostly cure rather than prevent. Simple delivery models look at health care as inputs, services, a system and outputs.",
+      "points": [
+        "<b>Inputs</b>: the community's health status and problems, i.e. its needs and demands.",
+        "<b>Health care services</b>: designed to meet those needs with available knowledge and resources; should be comprehensive and community-based.",
+        "<b>Health care system</b>: the management and organisation that delivers services.",
+        "<b>Output</b>: improved health status of the community.",
+        "Limited resources mean priorities and planning are essential."
+      ],
+      "cards": [
+        {"f": "Inputs in the delivery model?", "b": "The community's health problems, needs and demands."},
+        {"f": "Output in the delivery model?", "b": "Changed (improved) health status."}
+      ],
+      "order": {"q": "Arrange the simple health care delivery model", "items": ["Inputs: health problems and needs", "Health care services", "Health care system (management)", "Output: improved health status"]},
+      "quiz": [
+        {"q": "Why have large hospitals been called 'ivory towers of disease'?", "o": ["They are too cheap", "They serve few people and mostly cure", "They focus on prevention", "They are rural"], "a": 1, "why": "They reach a small population near them and concentrate on curative care."}
+      ]
+    },
+    {
+      "h": "Health status and health problems",
+      "id": "health-status",
+      "intro": "Planning starts with knowing a community's health situation, called community diagnosis. Data from several sources are combined to find problems and rank them by priority.",
+      "points": [
+        "Morbidity and mortality statistics.",
+        "Demographic features of the population.",
+        "Environmental conditions affecting health.",
+        "Socio-economic factors.",
+        "Culture, beliefs and practices.",
+        "Existing health and other services.",
+        "Problems are then ranked for allocation of resources."
+      ],
+      "cards": [
+        {"f": "What is community diagnosis?", "b": "Assessing a community's health status and problems as the first step in planning."},
+        {"f": "Name two kinds of data used in community diagnosis.", "b": "Any two: morbidity/mortality, demography, environment, socio-economic, cultural, services available."}
+      ],
+      "quiz": [
+        {"q": "The first requisite for planning health services is:", "o": ["Building a hospital", "Community diagnosis", "Recruiting specialists", "Buying equipment"], "a": 1, "why": "You must know the problems before planning solutions."}
+      ]
+    },
+    {
+      "h": "Resources",
+      "id": "resources",
+      "intro": "No country has enough resources for every health need. The basic resources are people, money and materials, and time; using them well matters as much as having them.",
+      "points": [
+        "Three basic resources: health manpower, money and material, and time.",
+        "Health manpower includes professionals and auxiliaries.",
+        "WHO defines an auxiliary as a technical worker with less than full professional training.",
+        "Manpower needs depend on the population's health needs and demands and on desired outputs.",
+        "India relies heavily on auxiliaries such as ANMs, multipurpose workers and ASHAs at the grassroots."
+      ],
+      "cards": [
+        {"f": "Three basic health care resources?", "b": "Manpower, money and material, time."},
+        {"f": "WHO definition of an auxiliary?", "b": "A technical worker with less than full professional training."}
+      ],
+      "quiz": [
+        {"q": "An ANM is best described as:", "o": ["A specialist", "An auxiliary health worker", "A volunteer", "An administrator"], "a": 1, "why": "ANMs are trained auxiliaries with less than full professional training."}
+      ]
+    },
+    {
+      "h": "Health care systems",
+      "id": "health-care-systems",
+      "intro": "India's health care is delivered by several systems working side by side. Public services, private providers, AYUSH, voluntary bodies and national programmes all play a part.",
+      "points": [
+        "<b>Public sector</b>: PHCs and sub-centres; CHCs, rural, district, specialist and teaching hospitals; insurance schemes (ESI, CGHS); other agencies (defence, railways).",
+        "<b>Private sector</b>: private hospitals, nursing homes, polyclinics, general practitioners.",
+        "<b>Indigenous systems</b>: Ayurveda, Siddha, Unani, Homoeopathy (and unregistered practitioners).",
+        "<b>Voluntary health agencies</b>.",
+        "<b>National health programmes</b>."
+      ],
+      "cards": [
+        {"f": "Five health care systems in India (Park)?", "b": "Public sector, private sector, indigenous systems, voluntary agencies, national health programmes."},
+        {"f": "Two public insurance schemes?", "b": "Employees' State Insurance and Central Government Health Scheme."}
+      ],
+      "quiz": [
+        {"q": "Railway hospitals belong to which part of the health system?", "o": ["Private sector", "Public sector (other agencies)", "Voluntary sector", "Indigenous system"], "a": 1, "why": "Defence and railway services are public-sector 'other agencies'."}
+      ]
+    },
+    {
+      "h": "Primary health care in India",
+      "id": "phc-india",
+      "intro": "India built a three-tier rural health system following the Shrivastav Committee (1975) and the Rural Health Scheme (1977), guided by 'people's health in people's hands'. Today sub-centres and PHCs are being upgraded into Health and Wellness Centres (Ayushman Arogya Mandirs).",
+      "points": [
+        "Village level: ASHA, anganwadi worker (ICDS) and trained dais.",
+        "ASHA: a local woman aged 25–45, schooled to class 8, one per 1000 population (one per habitation in tribal, hilly or desert areas).",
+        "ASHA is a health activist: creates awareness, counsels, escorts women for institutional delivery, gives first-contact care and drugs, and keeps records.",
+        "Sub-centre / HWC-SHC: one per 5000 population in plains and 3000 in hilly/tribal/desert areas; staffed by a Community Health Officer and a male and a female multipurpose worker.",
+        "PHC: one per 30,000 in plains and 20,000 in hilly/tribal areas; urban PHC about one per 50,000.",
+        "CHC: serves about 1,20,000 (80,000 in hilly/tribal areas) and acts as a first referral unit.",
+        "Health assistants (male and female): one per 30,000 (20,000 in hilly/tribal areas) to supervise health workers."
+      ],
+      "table": {"head": ["Facility / worker", "Plain areas", "Hilly / tribal / desert areas"], "rows": [["ASHA", "1 per 1000", "1 per habitation"], ["Sub-centre (HWC-SHC)", "1 per 5000", "1 per 3000"], ["Primary health centre", "1 per 30,000", "1 per 20,000"], ["Community health centre", "1 per 1,20,000", "1 per 80,000"], ["Urban HWC", "1 per 15,000–20,000", "—"], ["Urban PHC", "1 per 50,000", "—"]]},
+      "cards": [
+        {"f": "Population norm for a sub-centre in plains?", "b": "5000."},
+        {"f": "Population norm for a PHC in hilly/tribal areas?", "b": "20,000."},
+        {"f": "ASHA selection norm?", "b": "One per 1000 population."},
+        {"f": "Who leads the team at an upgraded sub-centre (HWC-SHC)?", "b": "A Community Health Officer (CHO)."},
+        {"f": "Committee behind the three-tier rural system?", "b": "Shrivastav Committee, 1975."}
+      ],
+      "quiz": [
+        {"q": "A tribal block has 60,000 people. How many PHCs does it need by norm?", "o": ["1", "2", "3", "4"], "a": 2, "why": "One PHC per 20,000 in tribal areas: 60,000 ÷ 20,000 = 3."},
+        {"q": "The preferred age group for selecting an ASHA is:", "o": ["18–25", "25–45", "30–50", "Any age"], "a": 1, "why": "ASHAs are preferably women aged 25–45."}
+      ]
+    },
+    {
+      "h": "Indian Public Health Standards",
+      "id": "iphs",
+      "intro": "IPHS are benchmarks that set the services, staff, equipment and drugs each facility should have. They were revised in 2022 to support comprehensive primary care through Health and Wellness Centres.",
+      "points": [
+        "IPHS 2022 covers sub-district and district hospitals, CHCs, HWC-PHCs (rural and urban, including polyclinics) and HWC-SHCs.",
+        "The revised standards focus on the package of services to be offered at each level.",
+        "Rural CHCs may be FRU or non-FRU; urban CHCs work at FRU level.",
+        "Every HWC should have a National Identification Number and register on the AB-HWC portal.",
+        "Each facility should display a <b>Citizen's Charter</b> listing services, timings, rights and grievance redressal.",
+        "Expanded range of services at HWCs includes NCD screening, mental health, eye/ENT, oral health, elderly and palliative care, beyond traditional MCH and communicable disease care."
+      ],
+      "cards": [
+        {"f": "What are IPHS?", "b": "Standards defining services, staff, infrastructure and supplies for each public health facility."},
+        {"f": "Latest revision of IPHS?", "b": "2022."},
+        {"f": "What is a Citizen's Charter?", "b": "A displayed statement of services offered, patients' rights and how to complain."}
+      ],
+      "quiz": [
+        {"q": "The Citizen's Charter at a PHC mainly serves to:", "o": ["Record staff attendance", "Inform patients of services, rights and grievance redressal", "List drug prices for pharmacists", "Train ASHAs"], "a": 1, "why": "It makes the facility accountable to the people it serves."}
+      ]
+    },
+    {
+      "h": "Job description of members of the health team",
+      "id": "job-description",
+      "intro": "Each member of the primary health team has defined tasks. The ANM and the male health worker carry most field work, supervised by health assistants and the PHC medical officer.",
+      "points": [
+        "<b>Health worker female (ANM)</b>: registers pregnant women and ensures at least 4 ANC visits; tests urine and haemoglobin; conducts and supervises deliveries; postnatal and newborn care; immunization; family planning; nutrition; treatment of minor ailments; records.",
+        "ANM refers pregnant women for RPR testing and abnormal pregnancies to the LHV or PHC.",
+        "<b>Health worker male</b>: malaria surveillance (blood smears or RDTs from fever cases), TB and leprosy case-finding and follow-up, water and sanitation, communicable disease control, family planning for men, vital events registration.",
+        "<b>Health assistants</b> (LHV and male): supervise and guide workers, one per about 30,000 population.",
+        "<b>Medical officer, PHC</b>: leads the team, runs clinical services, supervises programmes, training and reports.",
+        "<b>ASHA</b> links households with the ANM and anganwadi."
+      ],
+      "cards": [
+        {"f": "Minimum ANC visits the ANM should ensure?", "b": "Four."},
+        {"f": "Who collects blood smears for malaria in the field?", "b": "Health worker male (and ASHAs)."},
+        {"f": "Who supervises the ANM?", "b": "Health assistant female (LHV) and the PHC medical officer."}
+      ],
+      "match": {"q": "Match the task to the worker", "pairs": [["Conducting deliveries", "ANM"], ["Collecting blood smears for malaria", "Health worker male"], ["Supervising female health workers", "Health assistant female (LHV)"], ["Leading the PHC team", "Medical officer"]]},
+      "quiz": [
+        {"q": "Testing urine for albumin and sugar in pregnant women is a duty of:", "o": ["Health worker male", "ANM", "Pharmacist", "Anganwadi worker"], "a": 1, "why": "Antenatal tests at field level are done by the ANM."}
+      ]
+    },
+    {
+      "h": "Health insurance",
+      "id": "health-insurance",
+      "intro": "Health insurance protects families from crippling medical bills. India has schemes for formal workers, government employees and, since 2018, poor and vulnerable families through Ayushman Bharat PM-JAY.",
+      "points": [
+        "<b>Employees' State Insurance (ESI)</b>: social insurance for industrial and other workers under the ESI Act 1948, funded by employer and employee contributions.",
+        "<b>Central Government Health Scheme (CGHS)</b>: for central government employees and pensioners, started in Delhi in 1954; covers allopathy and AYUSH.",
+        "<b>RSBY</b>: gave BPL families cover of Rs 30,000 a year (up to 5 members); it was merged into PM-JAY.",
+        "<b>AB PM-JAY</b> (launched 23 September 2018): hospital cover of up to Rs 5 lakh a family each year for secondary and tertiary care (per Park 27th ed.; check current eligibility).",
+        "Other agencies: defence and railway medical services."
+      ],
+      "cards": [
+        {"f": "Cover under AB PM-JAY?", "b": "Up to Rs 5 lakh per family per year."},
+        {"f": "Which scheme was merged into PM-JAY?", "b": "Rashtriya Swasthya Bima Yojana (RSBY)."},
+        {"f": "ESI Act year?", "b": "1948."},
+        {"f": "Who is covered by CGHS?", "b": "Central government employees, pensioners and dependants."}
+      ],
+      "quiz": [
+        {"q": "PM-JAY was launched on:", "o": ["15 August 2018", "23 September 2018", "2 October 2019", "1 April 2017"], "a": 1, "why": "It was launched on 23 September 2018."}
+      ]
+    },
+    {
+      "h": "Private agencies and indigenous systems of medicine",
+      "id": "private-indigenous",
+      "intro": "Private providers deliver most outpatient care in India. Indigenous systems such as Ayurveda, Siddha, Unani and Homoeopathy (AYUSH) are recognised and increasingly integrated into public services.",
+      "points": [
+        "Private sector: hospitals, nursing homes, clinics and GPs; strong in cities, costly for the poor.",
+        "AYUSH: Ayurveda, Yoga and Naturopathy, Unani, Siddha, Sowa-Rigpa and Homoeopathy.",
+        "AYUSH practitioners are posted at PHCs and CHCs under NHM (mainstreaming of AYUSH).",
+        "Unregistered practitioners remain common in rural areas."
+      ],
+      "cards": [
+        {"f": "What does AYUSH stand for?", "b": "Ayurveda, Yoga & Naturopathy, Unani, Siddha and Homoeopathy."},
+        {"f": "What is 'mainstreaming AYUSH'?", "b": "Placing AYUSH doctors and services within public health facilities."}
+      ],
+      "quiz": [
+        {"q": "Which is an indigenous system of medicine in India?", "o": ["Allopathy", "Unani", "Chiropractic", "Osteopathy"], "a": 1, "why": "Unani is one of the recognised indigenous/AYUSH systems."}
+      ]
+    },
+    {
+      "h": "Voluntary health agencies",
+      "id": "voluntary-agencies",
+      "intro": "Voluntary agencies are non-government groups that work for health. They fill gaps, try new ideas and push for better laws. Many Indian programmes, including family planning, were pioneered by them.",
+      "points": [
+        "Functions: supplementing government work, pioneering, demonstration, guarding the quality of public services, advancing health legislation, and health education.",
+        "Indian Red Cross Society (1920): disaster relief, supplies, care of armed forces, maternal-child welfare, blood banks.",
+        "Hind Kusht Nivaran Sangh (1950): leprosy.",
+        "Tuberculosis Association of India (1939): TB seals campaign, education.",
+        "Indian Council for Child Welfare (1952); Bharat Sevak Samaj (1952); Kasturba Memorial Fund (after 1944).",
+        "Family Planning Association of India (1949, Mumbai) and All India Women's Conference (1926).",
+        "International agencies also help: WHO, UNICEF, UNFPA, World Bank, USAID and others."
+      ],
+      "cards": [
+        {"f": "Year the Indian Red Cross was established?", "b": "1920."},
+        {"f": "Voluntary body for leprosy?", "b": "Hind Kusht Nivaran Sangh (1950)."},
+        {"f": "Example of pioneering by voluntary agencies?", "b": "The family planning movement in India."},
+        {"f": "TB Association of India was formed in?", "b": "1939."}
+      ],
+      "match": {"q": "Match the voluntary agency to its year", "pairs": [["Indian Red Cross Society", "1920"], ["All India Women's Conference", "1926"], ["Tuberculosis Association of India", "1939"], ["Family Planning Association of India", "1949"], ["Hind Kusht Nivaran Sangh", "1950"]]},
+      "quiz": [
+        {"q": "Which is NOT a function of voluntary health agencies?", "o": ["Pioneering", "Supplementing government work", "Enforcing laws as police", "Health education"], "a": 2, "why": "They advocate for laws but do not enforce them."}
+      ]
+    },
+    {
+      "h": "Health programmes in India",
+      "id": "health-programmes",
+      "intro": "Since independence the Central Government has launched national health programmes to control communicable diseases, improve sanitation and nutrition, and stabilise population. Many are now grouped under the National Health Mission.",
+      "points": [
+        "Programmes cover communicable diseases (TB, malaria, leprosy, HIV), non-communicable diseases, nutrition, RMNCH+A, sanitation and population.",
+        "International help comes from WHO, UNICEF, UNFPA, the World Bank and bilateral agencies (SIDA, DANIDA, NORAD, USAID).",
+        "Programmes are delivered through the primary health care network down to ASHAs.",
+        "Details of each programme are given in the chapter on national health programmes."
+      ],
+      "cards": [
+        {"f": "Umbrella mission for most national health programmes today?", "b": "National Health Mission (NRHM + NUHM)."},
+        {"f": "Name two bilateral aid agencies helping Indian programmes.", "b": "Any two: SIDA, DANIDA, NORAD, USAID."}
+      ],
+      "quiz": [
+        {"q": "Which agency is a bilateral (country) donor rather than a UN agency?", "o": ["UNICEF", "WHO", "DANIDA", "UNFPA"], "a": 2, "why": "DANIDA is Denmark's development agency."}
+      ]
+    }
+  ]
+}

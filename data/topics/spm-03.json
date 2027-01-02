@@ -1,0 +1,961 @@
+{
+  "id": "spm-03",
+  "book": "park",
+  "n": 3,
+  "title": "Principles of Epidemiology and Epidemiologic Methods",
+  "summary": "The core toolkit of community medicine: measuring disease with rates, standardising comparisons, designing descriptive, analytical and experimental studies, judging causation, and applying infectious disease epidemiology – transmission, immunisation, cold chain, AEFI, control measures and outbreak investigation.",
+  "news": ["epidemiology", "outbreak investigation", "disease surveillance", "idsp", "ihip", "vaccine", "universal immunization programme", "u-win", "cold chain", "aefi", "herd immunity", "zoonoses", "one health", "nosocomial infection", "antimicrobial resistance", "clinical trial", "randomized controlled trial", "cohort study", "case-control study", "measles rubella elimination", "international health regulations", "pandemic preparedness", "disinfection", "quarantine"],
+  "pages": "PDF pages 65–155",
+  "sections": [
+    {
+      "h": "Introduction and definition of epidemiology",
+      "id": "definition",
+      "intro": "Epidemiology is the foundation on which preventive and social medicine is built. It began as the study of epidemics and now covers every health-related event in populations, from infections to chronic disease, injuries and use of services.",
+      "points": [
+        "Word origin: <i>epi</i> (upon/among) + <i>demos</i> (people) + <i>logos</i> (study).",
+        "First professor of epidemiology in the USA: W.H. Frost (1927); in London: Major Greenwood.",
+        "Historical definitions: Parkin (1873) – the branch dealing with epidemics; Frost (1927) – mass phenomena of infections; Greenwood (1934) – any disease as a mass phenomenon; MacMahon (1960) – how disease frequency is distributed in humans and what determines it.",
+        "Current definition (Last), in brief: studying how health-related events, states and processes occur and are distributed in defined populations, what determines them, and using that knowledge to control health problems.",
+        "Three common components: <b>disease frequency</b> (rates and ratios), <b>distribution</b> (time, place, person → descriptive epidemiology), <b>determinants</b> (testing hypotheses → analytical epidemiology).",
+        "Epidemiology vs clinical medicine: unit of study is a defined population, not a patient; the investigator goes to the community; subject matter is shown in tables and graphs."
+      ],
+      "match": {"q": "Match the author to the definition of epidemiology", "pairs": [["Parkin (1873)", "Branch of medicine dealing with epidemics"], ["Frost (1927)", "Mass phenomena of infectious diseases"], ["Greenwood (1934)", "Any disease as a mass phenomenon"], ["MacMahon (1960)", "Distribution and determinants of disease frequency"]]},
+      "cards": [
+        {"f": "Three components common to definitions of epidemiology?", "b": "Disease frequency, distribution and determinants."},
+        {"f": "Unit of study in epidemiology vs clinical medicine?", "b": "Epidemiology: a defined population at risk. Clinical medicine: the individual case."},
+        {"f": "Which component gives rise to descriptive epidemiology?", "b": "Study of distribution by time, place and person."}
+      ],
+      "quiz": [
+        {"q": "Which author defined epidemiology in terms of the distribution and determinants of how often disease occurs in humans?", "o": ["Frost", "Greenwood", "MacMahon", "Parkin"], "a": 2, "why": "MacMahon, 1960."}
+      ]
+    },
+    {
+      "h": "Aims of epidemiology",
+      "id": "aims",
+      "intro": "The International Epidemiological Association lists three aims. Ultimately, epidemiology must lead to action that reduces health problems and promotes well-being.",
+      "points": [
+        "Describe how big health problems are and how they are distributed in populations.",
+        "Identify causes and risk factors in the development of disease.",
+        "Provide data for planning, running and evaluating prevention, control and treatment services, and for setting priorities.",
+        "Three classes of studies meet these aims: descriptive, analytical and experimental (intervention).",
+        "Clinicians look at cases, statisticians at populations, epidemiologists at the relation between them – a rate.",
+        "The epidemiological approach rests on <b>asking questions</b> (what, how many, where, when, who, why; what can be done) and <b>making comparisons</b>.",
+        "Comparability between groups is achieved by randomisation, or by matching and standardisation when randomisation is impossible."
+      ],
+      "cards": [
+        {"f": "Three aims of epidemiology (IEA)?", "b": "Describe distribution/magnitude; identify aetiological factors; provide data for planning and evaluating services."},
+        {"f": "Two foundations of the epidemiological approach?", "b": "Asking questions and making comparisons."},
+        {"f": "Best way to ensure comparability of groups?", "b": "Randomisation; otherwise matching or standardisation."}
+      ],
+      "quiz": [
+        {"q": "Which is NOT one of the IEA aims of epidemiology?", "o": ["Describe distribution of disease", "Identify aetiological factors", "Provide data for planning services", "Treat individual patients"], "a": 3, "why": "Treating individuals is clinical medicine."}
+      ]
+    },
+    {
+      "h": "Basic measurements in epidemiology",
+      "id": "basic-measurements",
+      "intro": "Before we can compare, we must count – and counting needs clear definitions and the right denominator. Rates, ratios and proportions are the three basic tools.",
+      "points": [
+        "Epidemiology measures mortality, morbidity, disability, natality, disease attributes, service use, environmental exposures and demographic variables.",
+        "<b>Rate</b>: how often an event happens in a population over a time period; numerator is part of the denominator; includes time, e.g. CDR per 1000 per year.",
+        "<b>Ratio</b>: one quantity divided by another unrelated one, e.g. sex ratio, doctor–population ratio. Numerator is not part of the denominator.",
+        "<b>Proportion</b>: a ratio where the numerator is included in the denominator, usually shown as a percentage.",
+        "Types of rates: crude (whole population), specific (by age, sex, cause), standardised (adjusted for age etc.).",
+        "Denominators: <b>mid-year population</b> (estimated population on 1 July) or the population at risk.",
+        "<b>Person-time</b>: sum of time each person is observed while at risk; used when people enter or leave a study at different times.",
+        "Variate = any item of information about a patient (discrete or continuous); circumstance = environmental factor suspected of causing disease."
+      ],
+      "match": {"q": "Match the measure to its type", "pairs": [["Crude death rate", "Rate"], ["Sex ratio", "Ratio"], ["Percentage of children immunised", "Proportion"], ["Doctor–population ratio", "Ratio"]]},
+      "cards": [
+        {"f": "Rate vs ratio vs proportion?", "b": "Rate: events per population per time. Ratio: one quantity ÷ another unrelated one. Proportion: part ÷ whole (numerator inside denominator)."},
+        {"f": "Which population is used as denominator for annual rates?", "b": "Mid-year (1 July) population."},
+        {"f": "When is person-time used?", "b": "When subjects are followed for different lengths of time."},
+        {"f": "Three types of rates?", "b": "Crude, specific and standardised."}
+      ],
+      "quiz": [
+        {"q": "Which element distinguishes a rate from a proportion?", "o": ["A numerator", "A denominator", "A time period", "A multiplier"], "a": 2, "why": "A rate expresses change over a specified time."},
+        {"q": "The sex ratio is an example of a:", "o": ["Rate", "Ratio", "Proportion", "Index"], "a": 1, "why": "Males ÷ females: numerator not part of denominator."}
+      ],
+      "lesson": "rates"
+    },
+    {
+      "h": "Measurement of mortality",
+      "id": "mortality",
+      "intro": "Deaths are counted more reliably than illnesses, so mortality data are the classic starting point for measuring health. Good data depend on complete registration and correct cause of death.",
+      "points": [
+        "Mortality data sources: civil registration, SRS, censuses, surveys, hospital records.",
+        "Limitations: incomplete registration, missing or wrong cause of death, lack of uniform definitions.",
+        "<b>Medical certification of cause of death (MCCD)</b>: WHO format with Part I (chain of events leading to death, underlying cause on the lowest line) and Part II (other significant conditions).",
+        "<b>Underlying cause of death</b>: the disease or injury that started the chain of events leading to death.",
+        "<b>Crude death rate</b> = deaths in the year ÷ mid-year population × 1000. Affected by age structure, so poor for comparisons.",
+        "<b>Specific death rates</b>: by cause, age, sex, etc. – give a truer picture.",
+        "<b>Case fatality rate</b> = deaths from a disease ÷ cases of that disease × 100 – shows killing power; used mainly in acute infections.",
+        "<b>Proportional mortality rate</b> = deaths from a cause ÷ all deaths × 100. Under-5 proportionate mortality reflects child health.",
+        "<b>Survival rate</b> = patients alive after a set period (e.g. 5 years) ÷ patients diagnosed × 100 – used to judge cancer therapy."
+      ],
+      "cards": [
+        {"f": "What goes on the lowest line of Part I of the MCCD?", "b": "The underlying cause of death."},
+        {"f": "Case fatality rate formula?", "b": "Deaths from a disease ÷ number of cases of that disease × 100."},
+        {"f": "Why is CDR poor for comparing countries?", "b": "It is strongly influenced by the age composition of the population."},
+        {"f": "Proportional mortality rate formula?", "b": "Deaths from a specific cause ÷ total deaths × 100."}
+      ],
+      "quiz": [
+        {"q": "In a cholera outbreak, 200 cases and 10 deaths occur. CFR is:", "o": ["0.5%", "2%", "5%", "20%"], "a": 2, "why": "10/200 × 100 = 5%."},
+        {"q": "The best indicator of the killing power of a disease is:", "o": ["Crude death rate", "Case fatality rate", "Proportional mortality", "Incidence rate"], "a": 1, "why": "CFR relates deaths to the number of cases."}
+      ],
+      "lesson": "mortality"
+    },
+    {
+      "h": "Direct standardization",
+      "id": "direct-standardization",
+      "intro": "Two populations may have different crude death rates only because one is older. Standardisation removes the effect of age (or another variable) so like is compared with like. The direct method applies each population's age-specific rates to one standard population.",
+      "points": [
+        "Need: age-specific death rates of each study population + a standard population (e.g. WHO world standard or combined population).",
+        "Step 1: multiply each age-specific rate by the number in that age group of the standard population → expected deaths.",
+        "Step 2: add up the expected deaths across age groups.",
+        "Step 3: divide total expected deaths by the total standard population × 1000 → age-standardised (age-adjusted) death rate.",
+        "Compare the standardised rates: differences now are not due to age structure.",
+        "The standardised rate is an artificial figure – useful only for comparison, not as the 'real' rate.",
+        "Use the direct method when age-specific rates of the study populations are known and reliable."
+      ],
+      "order": {"q": "Order the steps of direct age standardisation", "items": ["Obtain age-specific death rates of the study population", "Choose a standard population", "Multiply each rate by the standard population in that age group", "Sum the expected deaths", "Divide by total standard population to get the standardised rate"]},
+      "cards": [
+        {"f": "What does direct standardisation need from the study population?", "b": "Its age-specific death rates."},
+        {"f": "Is the age-standardised rate a real rate?", "b": "No – it is a hypothetical figure for comparison only."},
+        {"f": "Give two choices of standard population.", "b": "WHO world standard population; the combined populations being compared."}
+      ],
+      "quiz": [
+        {"q": "Direct standardisation applies:", "o": ["Standard rates to the study population", "Study population's age-specific rates to a standard population", "Crude rates to each age group", "SMR to each group"], "a": 1, "why": "Study rates × standard population structure = expected deaths."}
+      ],
+      "lesson": "stddirect"
+    },
+    {
+      "h": "Indirect age standardization",
+      "id": "indirect-standardization",
+      "intro": "When a study population is small or its age-specific rates are unknown, we use the indirect method. Standard age-specific rates are applied to the study population to see how many deaths we would expect.",
+      "points": [
+        "Need: age structure of the study population, its total observed deaths, and age-specific rates from a standard population.",
+        "Expected deaths = Σ (standard age-specific rate × number in that age group of the study population).",
+        "<b>Standardised mortality ratio (SMR)</b> = observed deaths ÷ expected deaths × 100.",
+        "SMR &gt;100: more deaths than expected; SMR &lt;100: fewer than expected.",
+        "Widely used in occupational studies, e.g. comparing miners with the general population.",
+        "Advantage: works with small numbers and when age-specific rates of the study group are unavailable.",
+        "Other methods of adjustment: life tables, regression, and matching."
+      ],
+      "cards": [
+        {"f": "SMR formula?", "b": "Observed deaths ÷ expected deaths × 100."},
+        {"f": "SMR of 150 means?", "b": "50% more deaths than expected from standard rates."},
+        {"f": "When is indirect standardisation preferred?", "b": "Small populations or when the study group's age-specific rates are unknown."}
+      ],
+      "quiz": [
+        {"q": "A factory recorded 30 deaths; 20 were expected from national rates. SMR is:", "o": ["67", "100", "150", "200"], "a": 2, "why": "30/20 × 100 = 150."},
+        {"q": "Indirect standardisation is most useful in:", "o": ["Large national comparisons", "Occupational groups with small numbers", "Cross-sectional surveys of BP", "Vaccine trials"], "a": 1, "why": "It does not need reliable age-specific rates of the small group."}
+      ],
+      "lesson": "stdindirect"
+    },
+    {
+      "h": "Measurement of morbidity",
+      "id": "morbidity",
+      "intro": "Morbidity is measured mainly by incidence (new cases) and prevalence (all current cases). Knowing which to use, and how they connect, is central to epidemiology.",
+      "points": [
+        "<b>Incidence</b> = new cases in a period ÷ population at risk in that period × 1000. Measures risk and is used in aetiology.",
+        "<b>Attack rate</b>: incidence used when the population is exposed for a short period, e.g. an outbreak; expressed as a percentage.",
+        "<b>Secondary attack rate</b>: cases among contacts within one incubation period ÷ susceptible contacts × 100 (primary case excluded).",
+        "<b>Prevalence</b> = all current cases (old + new) ÷ population at that time × 100 (or 1000).",
+        "<b>Point prevalence</b>: at one point in time; <b>period prevalence</b>: during a period (= point prevalence at start + incidence during the period).",
+        "<b>P = I × D</b> – prevalence equals incidence multiplied by mean duration (in a steady state).",
+        "Uses of incidence: control of acute disease, research on causes, evaluating prevention. Uses of prevalence: burden of chronic disease, planning services and facilities.",
+        "Prevalence rises with longer duration, longer survival without cure, new cases, immigration of cases and better diagnosis; falls with shorter duration, high fatality, cure, and emigration of cases."
+      ],
+      "table": {"head": ["Feature", "Incidence", "Prevalence"], "rows": [
+        ["Counts", "New cases only", "All existing cases"],
+        ["Denominator", "Population at risk", "Whole population"],
+        ["Best for", "Acute disease, aetiology", "Chronic disease burden, planning"],
+        ["Study design", "Cohort study", "Cross-sectional survey"]
+      ]},
+      "cards": [
+        {"f": "Relationship between prevalence, incidence and duration?", "b": "P = I × D."},
+        {"f": "Period prevalence formula?", "b": "Point prevalence at start + incidence during the period (or all cases during the period ÷ mean population)."},
+        {"f": "Which measure is a direct estimate of risk?", "b": "Incidence."},
+        {"f": "Effect of a new drug that prolongs life without curing?", "b": "Prevalence increases (longer duration)."}
+      ],
+      "quiz": [
+        {"q": "Incidence of a disease is 10 per 1000 per year and mean duration 3 years. Prevalence ≈", "o": ["3.3 per 1000", "13 per 1000", "30 per 1000", "300 per 1000"], "a": 2, "why": "P = I × D = 10 × 3 = 30 per 1000."},
+        {"q": "Prevalence will fall if:", "o": ["Duration increases", "Cure rate increases", "Cases immigrate", "Diagnosis improves"], "a": 1, "why": "Cure shortens duration."}
+      ],
+      "lesson": "rates"
+    },
+    {
+      "h": "Epidemiologic methods",
+      "id": "methods",
+      "intro": "Epidemiological studies are of two broad kinds – observational and experimental. Each design answers a different kind of question.",
+      "points": [
+        "<b>Observational</b>: descriptive studies and analytical studies (ecological, cross-sectional, case-control, cohort).",
+        "<b>Experimental</b> (intervention): randomised controlled trials, field trials, community trials.",
+        "Descriptive studies generate hypotheses; analytical studies test them; experimental studies confirm them.",
+        "Unit of study: ecological studies use populations; cross-sectional, case-control and cohort studies use individuals; trials use patients, healthy people or communities.",
+        "Cross-sectional (prevalence) studies measure exposure and disease at the same time – useful for chronic disease burden."
+      ],
+      "match": {"q": "Match the design to its usual role", "pairs": [["Descriptive study", "Formulates hypotheses"], ["Case-control study", "Tests hypotheses, starts with disease"], ["Cohort study", "Tests hypotheses, starts with exposure"], ["Randomised controlled trial", "Confirms cause by experiment"]]},
+      "cards": [
+        {"f": "Unit of study in an ecological study?", "b": "A population or group, not individuals."},
+        {"f": "Other name for a cross-sectional study?", "b": "Prevalence study."}
+      ],
+      "quiz": [
+        {"q": "Which study design uses populations rather than individuals as the unit of study?", "o": ["Cohort", "Case-control", "Ecological", "RCT"], "a": 2, "why": "Ecological studies compare group-level data."}
+      ],
+      "tool": {"href": "research_basics.html", "text": "Research basics: study designs"}
+    },
+    {
+      "h": "Descriptive epidemiology",
+      "id": "descriptive",
+      "intro": "Descriptive studies are usually the first step: they describe who gets a disease, where and when. Patterns suggest hypotheses about causes.",
+      "points": [
+        "Procedures: define the population; define the disease; describe it by time, place and person; measure disease; compare with known indices; formulate a hypothesis.",
+        "Defining the population gives the denominator; defining the disease needs a clear operational (case) definition.",
+        "Measurement can be cross-sectional (prevalence) or longitudinal (incidence).",
+        "Comparison with other populations and subgroups often yields clues to aetiology.",
+        "A good hypothesis specifies the population, the cause, the expected effect, the dose–response and the time–response relationship.",
+        "Uses: burden estimation, planning, clues to causes, and background for analytical studies."
+      ],
+      "order": {"q": "Put the procedures of a descriptive study in order", "items": ["Define the population to be studied", "Define the disease under study", "Describe the disease by time, place and person", "Measure the disease", "Compare with known indices", "Formulate an aetiological hypothesis"]},
+      "cards": [
+        {"f": "Three axes of descriptive epidemiology?", "b": "Time, place and person."},
+        {"f": "Main output of a descriptive study?", "b": "An aetiological hypothesis."}
+      ],
+      "quiz": [
+        {"q": "The final step in a descriptive study is:", "o": ["Randomisation", "Formulation of a hypothesis", "Calculating relative risk", "Blinding"], "a": 1, "why": "Descriptive findings lead to hypotheses for analytical testing."}
+      ]
+    },
+    {
+      "h": "Time distribution",
+      "id": "time-distribution",
+      "intro": "Diseases rise and fall over time in characteristic patterns. Plotting cases by date of onset (the epidemic curve) reveals the type of outbreak and often its source.",
+      "points": [
+        "Three kinds of time trends: short-term fluctuations (epidemics), periodic fluctuations (seasonal and cyclic), long-term or secular trends.",
+        "<b>Common-source, single exposure (point source)</b>: sharp rise and fall, all cases within one incubation period, e.g. food poisoning, Bhopal gas leak.",
+        "<b>Common-source, continuous or repeated exposure</b>: cases continue as long as the source persists, e.g. contaminated well.",
+        "<b>Propagated</b>: person-to-person spread; gradual rise, tails off over a longer time, e.g. hepatitis A, polio; depends on herd immunity and contacts.",
+        "<b>Slow (modern) epidemics</b>: NCDs like lung cancer or heart disease rising over decades.",
+        "<b>Seasonal trend</b>: e.g. measles in early spring, malaria and GI infections in the monsoon, related to temperature, humidity, vectors.",
+        "<b>Cyclic trend</b>: regular intervals of years, e.g. measles epidemics every 2–3 years before vaccination, due to build-up of susceptibles.",
+        "<b>Secular trend</b>: change over a long period, e.g. falling TB and rising CHD and lung cancer in developed countries."
+      ],
+      "match": {"q": "Match the time pattern to its example", "pairs": [["Point-source epidemic", "Food poisoning after a wedding feast"], ["Continuous common source", "Contaminated community well"], ["Propagated epidemic", "Hepatitis A spreading person to person"], ["Cyclic trend", "Measles peaks every 2–3 years"], ["Secular trend", "Decades-long rise in lung cancer"]]},
+      "cards": [
+        {"f": "Hallmark of a point-source epidemic curve?", "b": "Sharp rise and fall; all cases within one incubation period."},
+        {"f": "What causes cyclic trends?", "b": "Periodic build-up of susceptibles (herd immunity fluctuations)."},
+        {"f": "Example of a slow (modern) epidemic?", "b": "Coronary heart disease or lung cancer."}
+      ],
+      "quiz": [
+        {"q": "All cases occurring within one incubation period suggest:", "o": ["Propagated epidemic", "Point-source epidemic", "Secular trend", "Endemic disease"], "a": 1, "why": "A single shared exposure produces clustering within one incubation period."},
+        {"q": "Long-term changes over decades are called:", "o": ["Seasonal trends", "Cyclic trends", "Secular trends", "Sporadic cases"], "a": 2, "why": "Secular trends span many years."}
+      ]
+    },
+    {
+      "h": "Place distribution",
+      "id": "place-distribution",
+      "intro": "Disease frequency varies between countries, within countries, between urban and rural areas, and between neighbourhoods. Such variation points to local environmental or social causes.",
+      "points": [
+        "<b>International variation</b>: e.g. stomach cancer is high in Japan, breast cancer high in Western countries.",
+        "<b>National variation</b>: e.g. endemic goitre, fluorosis, filaria and malaria concentrated in certain Indian regions.",
+        "<b>Rural–urban differences</b>: chronic bronchitis, lung cancer and heart disease more urban; zoonoses and skin infections more rural.",
+        "<b>Local distribution</b>: spot maps help locate clusters, as in John Snow's cholera map around the Broad Street pump.",
+        "<b>Migrant studies</b>: migrants' disease rates shifting towards the host country suggest environmental rather than genetic causes.",
+        "Geographic pathology is a related field."
+      ],
+      "cards": [
+        {"f": "What do spot maps show?", "b": "Clustering of cases that may point to a common source."},
+        {"f": "What do migrant studies help separate?", "b": "Genetic from environmental causes."},
+        {"f": "Classic spot-map example?", "b": "John Snow's cholera cases around the Broad Street pump."}
+      ],
+      "quiz": [
+        {"q": "Migrant studies are valuable mainly to distinguish:", "o": ["Sensitivity and specificity", "Genetic and environmental factors", "Incidence and prevalence", "Bias and confounding"], "a": 1, "why": "Migrants carry genes but change environment."}
+      ]
+    },
+    {
+      "h": "Person distribution",
+      "id": "person-distribution",
+      "intro": "Who gets sick? Host characteristics – age, sex, ethnicity, occupation, social class, marital status, behaviour – strongly shape disease patterns.",
+      "points": [
+        "<b>Age</b>: measles and whooping cough in childhood; cancer and CHD in older adults; bimodal patterns in Hodgkin's disease.",
+        "<b>Sex</b>: some diseases commoner in men (lung cancer, CHD), others in women (thyroid disease, gallstones, obesity).",
+        "<b>Ethnicity and race</b>: sickle cell disease in certain groups; differences may be genetic or social.",
+        "<b>Occupation</b>: specific exposures – silicosis in miners, byssinosis in textile workers.",
+        "<b>Social class</b>: poverty linked with TB and malnutrition; affluence with some NCDs.",
+        "<b>Marital status, behaviour and stress</b>: smoking, alcohol, sedentary life, migration and stress affect disease risk."
+      ],
+      "match": {"q": "Match the occupation to the disease", "pairs": [["Stone quarry worker", "Silicosis"], ["Cotton mill worker", "Byssinosis"], ["Sugarcane worker", "Bagassosis"], ["Farmer", "Farmer's lung"]]},
+      "cards": [
+        {"f": "Give an example of a disease with bimodal age distribution.", "b": "Hodgkin's disease."},
+        {"f": "Name two person variables in descriptive epidemiology.", "b": "Age and sex (also occupation, social class, ethnicity, behaviour)."}
+      ],
+      "quiz": [
+        {"q": "Which is a 'person' variable in descriptive epidemiology?", "o": ["Season", "Altitude", "Occupation", "Secular trend"], "a": 2, "why": "Person variables describe who is affected."}
+      ]
+    },
+    {
+      "h": "Analytical epidemiology",
+      "id": "analytical",
+      "intro": "Analytical studies test hypotheses. The key feature is that they compare groups within the same study to see whether exposure and disease are linked.",
+      "points": [
+        "The focus is on individuals, studied within their population.",
+        "Two main designs: <b>case-control</b> (retrospective) and <b>cohort</b> (prospective).",
+        "Also: ecological (correlational) and cross-sectional studies.",
+        "Case-control moves from effect back to cause; cohort moves from cause forward to effect.",
+        "Both aim to estimate the strength of association between exposure and outcome."
+      ],
+      "table": {"head": ["Feature", "Case-control", "Cohort"], "rows": [
+        ["Starts with", "Disease (cases) and no disease (controls)", "Exposure (exposed and unexposed)"],
+        ["Direction", "Effect → cause", "Cause → effect"],
+        ["Measure", "Odds ratio", "Incidence, relative risk, attributable risk"],
+        ["Rare diseases", "Suitable", "Not suitable"],
+        ["Time and cost", "Quick and cheap", "Long and expensive"],
+        ["Main bias", "Recall and selection bias", "Loss to follow-up"]
+      ]},
+      "cards": [
+        {"f": "Direction of inquiry in a case-control study?", "b": "From effect (disease) to cause (exposure)."},
+        {"f": "Which design directly gives incidence?", "b": "Cohort study."}
+      ],
+      "quiz": [
+        {"q": "A study that starts with people who are exposed and unexposed and follows them for disease is a:", "o": ["Case-control study", "Cohort study", "Cross-sectional study", "Ecological study"], "a": 1, "why": "Cohort studies proceed from cause to effect."}
+      ]
+    },
+    {
+      "h": "Case control study",
+      "id": "case-control",
+      "intro": "A case-control study compares people with a disease (cases) and without it (controls) for past exposure to a suspected factor. It is quick, cheap and ideal for rare diseases.",
+      "points": [
+        "Basic steps: selection of cases and controls, matching, measurement of exposure, analysis and interpretation.",
+        "<b>Cases</b>: need a clear diagnostic definition; incident cases preferred over prevalent ones; sources are hospitals or the community.",
+        "<b>Controls</b>: free of the disease, similar to cases in other ways; sources include hospital patients, relatives, neighbours and the general population.",
+        "<b>Matching</b>: controls chosen to resemble cases for confounders like age and sex; group or pair matching. Over-matching must be avoided.",
+        "Exposure is measured the same way in both groups – interviews, records, questionnaires.",
+        "Analysis: exposure rates among cases a/(a+c) and controls b/(b+d); then the <b>odds ratio</b> = ad/bc.",
+        "OR approximates RR when the disease is rare and cases and controls are representative.",
+        "Park's example: 33 of 35 lung cancer cases and 55 of 82 controls smoked; OR = (33×27)/(55×2) ≈ 8.1."
+      ],
+      "table": {"head": ["", "Cases", "Controls"], "rows": [["Exposed", "a", "b"], ["Not exposed", "c", "d"], ["Odds ratio", "ad / bc", ""]]},
+      "cards": [
+        {"f": "Odds ratio formula?", "b": "OR = ad / bc (cross-product ratio)."},
+        {"f": "Three assumptions for OR ≈ RR?", "b": "Disease is rare; cases represent all cases; controls represent the non-diseased."},
+        {"f": "Why prefer incident cases?", "b": "Prevalent cases mix causes of disease with causes of survival."},
+        {"f": "What is a confounding factor?", "b": "A factor associated with both exposure and disease that distorts the observed association."}
+      ],
+      "quiz": [
+        {"q": "The measure of association calculated in a case-control study is:", "o": ["Relative risk", "Attributable risk", "Odds ratio", "Incidence rate"], "a": 2, "why": "There is no denominator to compute incidence, so OR is used."},
+        {"q": "Cases: 40 exposed, 10 not. Controls: 20 exposed, 30 not. OR =", "o": ["2", "4", "6", "8"], "a": 2, "why": "(40×30)/(20×10) = 1200/200 = 6."}
+      ],
+      "lesson": "casecontrol"
+    },
+    {
+      "h": "Case control study: bias, advantages and disadvantages",
+      "id": "case-control-bias",
+      "intro": "Because exposure is measured after disease has occurred, case-control studies are prone to bias. Knowing the main types helps design and critique them.",
+      "points": [
+        "<b>Bias due to confounding</b>: removed by matching or stratified analysis.",
+        "<b>Memory (recall) bias</b>: cases remember past exposures differently from controls.",
+        "<b>Selection bias</b>: cases or controls not representative; includes Berkesonian bias (different hospital admission rates).",
+        "<b>Berkesonian bias</b>: arises in hospital-based studies because of differing rates of admission for cases and controls.",
+        "<b>Interviewer bias</b>: the interviewer probes cases more closely; reduced by blinding.",
+        "Advantages: easy, quick, cheap; few subjects; no attrition; no risk to subjects; good for rare diseases; can study many exposures.",
+        "Disadvantages: recall and selection bias; cannot measure incidence; hard to pick controls; cannot separate causes from associated factors easily; not good for rare exposures."
+      ],
+      "match": {"q": "Match the bias to its description", "pairs": [["Recall bias", "Cases remember exposures differently"], ["Berkesonian bias", "Different hospital admission rates"], ["Interviewer bias", "Cases questioned more intensively"], ["Confounding", "Third factor linked to both exposure and disease"]]},
+      "cards": [
+        {"f": "Berkesonian bias occurs in which setting?", "b": "Hospital-based case-control studies."},
+        {"f": "Two advantages of case-control studies?", "b": "Quick and cheap; suitable for rare diseases."},
+        {"f": "How is interviewer bias reduced?", "b": "By blinding the interviewer to case/control status."}
+      ],
+      "quiz": [
+        {"q": "Which is a disadvantage of case-control studies?", "o": ["Expensive", "Needs large numbers", "Cannot give incidence rates", "Loss to follow-up"], "a": 2, "why": "There is no population at risk to form a denominator."}
+      ]
+    },
+    {
+      "h": "Cohort study",
+      "id": "cohort",
+      "intro": "A cohort study follows groups defined by exposure over time and counts new cases. It gives incidence directly and is the best observational design for measuring risk.",
+      "points": [
+        "Cohort: a group of people who share an experience or feature over a set time (e.g. birth cohort, exposure cohort).",
+        "Indications: good evidence of association from earlier studies; exposure is rare but disease incidence is high among the exposed; attrition can be kept low; funds are available.",
+        "<b>Prospective cohort</b>: outcome has not yet occurred when the study starts.",
+        "<b>Retrospective (historical) cohort</b>: exposure and outcome have both occurred; uses past records, e.g. occupational records.",
+        "<b>Combination</b>: retrospective and prospective elements in one study.",
+        "Elements: selection of study subjects (general population or special groups – select groups, exposure groups), obtaining exposure data, selection of comparison groups (internal, external, general population), follow-up, and analysis.",
+        "Follow-up methods: periodic examination, reviewing records, death certificates, mailed questionnaires, home visits.",
+        "Famous examples: Framingham Heart Study; Doll and Hill's British doctors study on smoking."
+      ],
+      "match": {"q": "Match the cohort type to its description", "pairs": [["Prospective cohort", "Outcomes occur after study begins"], ["Retrospective cohort", "Both exposure and outcome in the past, from records"], ["Internal comparison", "Exposed and unexposed from the same cohort"], ["External comparison", "A separate unexposed cohort"]]},
+      "cards": [
+        {"f": "Other names for a cohort study?", "b": "Prospective, longitudinal, incidence or forward-looking study."},
+        {"f": "What is a retrospective cohort study?", "b": "A cohort study using past records in which both exposure and outcome have already occurred."},
+        {"f": "Main practical problem in cohort studies?", "b": "Loss to follow-up (attrition), plus cost and long duration."}
+      ],
+      "quiz": [
+        {"q": "A historical cohort study of asbestos workers using 1970s employment records is a:", "o": ["Case-control study", "Prospective cohort", "Retrospective cohort", "Cross-sectional study"], "a": 2, "why": "Exposure and outcome are reconstructed from past records."}
+      ]
+    },
+    {
+      "h": "Cohort study: relative risk, attributable risk and population-attributable risk",
+      "id": "cohort-risks",
+      "intro": "The cohort design lets us compute incidence in exposed and unexposed groups and then compare them. Three indices tell us how strong the link is and how much disease could be prevented.",
+      "points": [
+        "Incidence among exposed = a/(a+b); among unexposed = c/(c+d).",
+        "<b>Relative risk (RR)</b> = incidence in exposed ÷ incidence in unexposed. RR = 1 no association; &gt;1 positive; &lt;1 protective.",
+        "<b>Attributable risk (AR%)</b> = (incidence exposed − incidence unexposed) ÷ incidence exposed × 100 – share of disease in the exposed due to the exposure.",
+        "<b>Population-attributable risk</b> = (incidence in total population − incidence in unexposed) ÷ incidence in total population × 100.",
+        "Park's example: smokers 70/7000 = 10 per 1000; non-smokers 3/3000 = 1 per 1000 → RR 10, AR 90%.",
+        "UK doctors: lung cancer deaths 224 (heavy smokers), 10 (non-smokers), 74 (total) per 100,000 person-years → RR 22.4, PAR about 86%.",
+        "RR measures strength of association (aetiology); AR shows public health impact of removing the exposure.",
+        "Example: oral contraceptives carry the same RR (2.8) for cardiovascular complications at ages 30–39 and 40–44, but AR is much higher in older women – the basis for caution after 35."
+      ],
+      "table": {"head": ["Worked example", "Smokers", "Non-smokers"], "rows": [
+        ["Developed lung cancer", "70", "3"],
+        ["Did not", "6930", "2997"],
+        ["Total", "7000", "3000"],
+        ["Incidence per 1000", "10", "1"],
+        ["RR / AR", "RR = 10", "AR = 90%"]
+      ]},
+      "cards": [
+        {"f": "RR formula?", "b": "Incidence among exposed ÷ incidence among non-exposed."},
+        {"f": "AR% formula?", "b": "(Ie − Iu) ÷ Ie × 100."},
+        {"f": "Which index shows public health impact?", "b": "Attributable risk (and population-attributable risk)."},
+        {"f": "RR of 0.25 means?", "b": "A 75% lower incidence in the exposed – a protective factor."}
+      ],
+      "quiz": [
+        {"q": "Incidence 20 per 1000 in exposed and 5 per 1000 in unexposed. RR is:", "o": ["0.25", "4", "15", "75"], "a": 1, "why": "20/5 = 4."},
+        {"q": "Using the same figures, attributable risk (%) is:", "o": ["25%", "50%", "75%", "400%"], "a": 2, "why": "(20 − 5)/20 × 100 = 75%."},
+        {"q": "Which index best measures strength of association?", "o": ["Attributable risk", "Relative risk", "Prevalence", "Population-attributable risk"], "a": 1, "why": "RR is the key measure in aetiological inquiries."}
+      ],
+      "lesson": "cohort"
+    },
+    {
+      "h": "Experimental epidemiology",
+      "id": "experimental",
+      "intro": "In experimental studies the investigator deliberately controls who gets the exposure or intervention. They give the strongest evidence of cause and effect.",
+      "points": [
+        "Aims: provide scientific proof of aetiological factors and evaluate preventive and therapeutic measures and health services.",
+        "Types: randomised controlled trials (true experiments) and non-randomised ('natural') experiments.",
+        "Animal studies are useful for early evidence but results may not transfer to humans.",
+        "Ethical issues: informed consent, equipoise, ethics committee review; trials must not expose people to known harm."
+      ],
+      "cards": [
+        {"f": "Two main types of experimental studies?", "b": "Randomised controlled trials and non-randomised trials."},
+        {"f": "Key ethical requirements for trials?", "b": "Informed consent and ethics committee approval."}
+      ],
+      "quiz": [
+        {"q": "The strongest evidence for a cause–effect relationship comes from:", "o": ["Case reports", "Cross-sectional studies", "Randomised controlled trials", "Ecological studies"], "a": 2, "why": "Randomisation controls known and unknown confounders."}
+      ]
+    },
+    {
+      "h": "Randomized controlled trials",
+      "id": "rct",
+      "intro": "An RCT randomly assigns participants to receive an intervention or a comparison, then compares outcomes. Randomisation and blinding protect against bias.",
+      "points": [
+        "Steps: draw up a protocol, select reference and experimental populations, randomise, manipulate (intervene), follow up, assess outcome.",
+        "<b>Protocol</b>: aims, selection criteria, sample size, procedures, outcomes, analysis – prevents ad hoc changes.",
+        "<b>Reference (target) population</b>: those to whom results will apply; <b>experimental (study) population</b>: those who actually take part, after informed consent.",
+        "<b>Randomisation</b>: each participant has an equal chance of allocation; removes selection bias and balances confounders. The 'heart' of an RCT.",
+        "<b>Blinding</b>: single (participant unaware), double (participant and investigator unaware), triple (also the analyst unaware).",
+        "Bias can come from participants, observers or evaluators – hence blinding.",
+        "Outcome measures: positive results, negative results, side effects; compare incidence in the two groups.",
+        "Useful derived measures: absolute risk reduction, relative risk reduction, number needed to treat, vaccine efficacy."
+      ],
+      "order": {"q": "Put the steps of an RCT in order", "items": ["Draw up a protocol", "Select reference and experimental populations", "Randomisation", "Manipulation or intervention", "Follow-up", "Assessment of outcome"]},
+      "match": {"q": "Match the level of blinding", "pairs": [["Single blind", "Participant does not know the group"], ["Double blind", "Neither participant nor investigator knows"], ["Triple blind", "Participant, investigator and analyst do not know"]]},
+      "cards": [
+        {"f": "What is the 'heart' of an RCT?", "b": "Randomisation."},
+        {"f": "Purpose of blinding?", "b": "To remove bias from participants, observers and evaluators."},
+        {"f": "Reference vs experimental population?", "b": "Reference = population results will apply to; experimental = those actually enrolled."},
+        {"f": "NNT formula?", "b": "1 ÷ absolute risk reduction."}
+      ],
+      "quiz": [
+        {"q": "In a double-blind trial:", "o": ["Only the participant is unaware", "Participant and investigator are unaware", "All including analyst are unaware", "No one is unaware"], "a": 1, "why": "Double blinding conceals allocation from both participant and investigator."},
+        {"q": "Randomisation mainly eliminates:", "o": ["Observer bias", "Selection bias and confounding", "Recall bias", "Loss to follow-up"], "a": 1, "why": "Random allocation balances groups on known and unknown factors."}
+      ],
+      "lesson": "rct"
+    },
+    {
+      "h": "Some study designs and types of randomized controlled trials",
+      "id": "rct-designs",
+      "intro": "RCTs come in several designs and serve many purposes – from testing drugs to evaluating health services.",
+      "points": [
+        "<b>Concurrent parallel design</b>: two groups run side by side, one gets the intervention, one the control.",
+        "<b>Cross-over design</b>: each participant receives both treatments in sequence, with a washout period; each acts as own control. Not suitable when treatment cures or alters the disease permanently.",
+        "<b>Clinical trials</b>: test therapies, e.g. beta-blockers after MI, folate before conception to prevent neural tube defects.",
+        "<b>Preventive trials</b>: test vaccines or prophylactic drugs in healthy people; vaccine efficacy = (ARU − ARV) / ARU × 100.",
+        "<b>Risk factor trials</b>: test whether lowering a risk factor prevents disease, e.g. lowering cholesterol or BP.",
+        "<b>Cessation experiments</b>: test whether stopping a habit (e.g. smoking) reduces disease.",
+        "<b>Trials of aetiological agents</b> and <b>evaluation of health services</b>, e.g. domiciliary vs sanatorium treatment of TB in Chennai showed home treatment was as effective."
+      ],
+      "match": {"q": "Match the trial type to its example", "pairs": [["Clinical trial", "Beta-blockers after myocardial infarction"], ["Preventive trial", "Vaccine field trial"], ["Risk factor trial", "Lowering serum cholesterol to prevent CHD"], ["Cessation experiment", "Stopping smoking to reduce lung cancer"], ["Health services evaluation", "Domiciliary treatment of TB in Chennai"]]},
+      "cards": [
+        {"f": "Main advantage of a cross-over design?", "b": "Each person is their own control, reducing variability."},
+        {"f": "Vaccine efficacy formula?", "b": "(Attack rate in unvaccinated − attack rate in vaccinated) ÷ attack rate in unvaccinated × 100."},
+        {"f": "Chennai TB study showed?", "b": "Domiciliary treatment was as effective as sanatorium treatment."}
+      ],
+      "quiz": [
+        {"q": "Attack rate 10% in unvaccinated and 2% in vaccinated. Vaccine efficacy:", "o": ["20%", "50%", "80%", "98%"], "a": 2, "why": "(10 − 2)/10 × 100 = 80%."}
+      ],
+      "lesson": "rct"
+    },
+    {
+      "h": "Non-randomized trials",
+      "id": "non-randomized",
+      "intro": "Sometimes randomisation is impossible or unethical. Non-randomised designs then provide useful, though weaker, evidence.",
+      "points": [
+        "<b>Uncontrolled trials</b>: no comparison group; used early in testing, e.g. Pap smear programmes. Weak evidence.",
+        "<b>Natural experiments</b>: nature or circumstance creates the groups – e.g. John Snow's cholera study (two water companies), atomic bomb survivors, migrants, Seventh-day Adventists.",
+        "<b>Before-and-after comparison without control</b>: compare disease before and after an intervention, e.g. seat-belt laws and road deaths; cholera after clean water.",
+        "<b>Before-and-after with control</b>: an unexposed comparison area is also observed, e.g. fluoridation studies in neighbouring towns.",
+        "Limitation: groups may differ in ways other than the intervention, so bias and confounding are possible."
+      ],
+      "cards": [
+        {"f": "Give a classic natural experiment.", "b": "John Snow's comparison of cholera deaths among customers of two London water companies."},
+        {"f": "Main weakness of non-randomised trials?", "b": "Groups may not be comparable, allowing confounding."}
+      ],
+      "quiz": [
+        {"q": "John Snow's cholera study comparing water companies is an example of:", "o": ["RCT", "Natural experiment", "Case-control study", "Cross-over trial"], "a": 1, "why": "Circumstance, not the investigator, assigned the exposure."}
+      ]
+    },
+    {
+      "h": "Association and causation",
+      "id": "association-causation",
+      "intro": "Finding that two things go together does not mean one causes the other. We must first rule out chance, bias and confounding, then judge causality using accepted criteria.",
+      "points": [
+        "<b>Spurious association</b>: not real – due to bias or improper comparison.",
+        "<b>Indirect association</b>: both factors linked to a common underlying cause (confounder), e.g. altitude with endemic goitre via iodine deficiency.",
+        "<b>Direct (causal) association</b>: one-to-one (single cause, single effect) or multifactorial.",
+        "Koch's postulates suit infections but not chronic diseases.",
+        "Additional criteria (Surgeon General's report, Bradford Hill): <b>temporal association</b>, <b>strength</b>, <b>specificity</b>, <b>consistency</b>, <b>biological plausibility</b>, <b>coherence</b>.",
+        "Strength includes relative risk and dose–response relationship; temporality (cause before effect) is essential.",
+        "Smoking and lung cancer satisfies these criteria and is the classic teaching example.",
+        "Causal judgement goes beyond statistics; no single criterion is sufficient on its own."
+      ],
+      "match": {"q": "Match the type of association to its example", "pairs": [["Spurious", "Association due to biased hospital data"], ["Indirect", "Altitude and goitre (via iodine deficiency)"], ["Direct one-to-one", "Tubercle bacillus and tuberculosis"], ["Direct multifactorial", "Smoking, BP and cholesterol with CHD"]]},
+      "cards": [
+        {"f": "List the six additional criteria for causality.", "b": "Temporal association, strength, specificity, consistency, biological plausibility, coherence."},
+        {"f": "Which criterion is essential?", "b": "Temporal association – the cause must precede the effect."},
+        {"f": "What is an indirect association?", "b": "An association produced by a common underlying factor (confounder)."}
+      ],
+      "quiz": [
+        {"q": "Dose–response relationship is part of which criterion?", "o": ["Specificity", "Strength of association", "Coherence", "Consistency"], "a": 1, "why": "Higher doses giving higher risk strengthens the association."},
+        {"q": "Repeated findings in different populations by different methods reflect:", "o": ["Consistency", "Specificity", "Temporality", "Plausibility"], "a": 0, "why": "Consistency means the association is replicated."}
+      ],
+      "lesson": "mh"
+    },
+    {
+      "h": "Uses of epidemiology",
+      "id": "uses",
+      "intro": "Morris listed seven uses of epidemiology. Together they show that epidemiology serves history, communities, planners, individuals and clinicians.",
+      "points": [
+        "1. Studying historically the rise and fall of disease – to predict future trends.",
+        "2. <b>Community diagnosis</b> – identifying the health problems and priorities of a community.",
+        "3. Planning and evaluation – of health services and programmes (working of health services).",
+        "4. Evaluating an individual's risks and chances – e.g. risk of CHD based on risk factors.",
+        "5. <b>Syndrome identification</b> – grouping clinical features into a syndrome, e.g. new diseases like AIDS or Legionnaires'.",
+        "6. Completing the natural history of disease – including subclinical and community phases missed in hospitals.",
+        "7. Searching for causes and risk factors – the core of analytical epidemiology."
+      ],
+      "order": {"q": "Recall Morris's uses of epidemiology in Park's order", "items": ["Historical study of rise and fall of disease", "Community diagnosis", "Planning and evaluation", "Evaluation of individual's risks", "Syndrome identification", "Completing the natural history", "Searching for causes and risk factors"]},
+      "cards": [
+        {"f": "Who listed the seven uses of epidemiology?", "b": "J.N. Morris."},
+        {"f": "Example of syndrome identification?", "b": "Recognition of AIDS as a new syndrome."}
+      ],
+      "quiz": [
+        {"q": "Which is one of Morris's uses of epidemiology?", "o": ["Surgical training", "Community diagnosis", "Drug manufacture", "Hospital accounting"], "a": 1, "why": "Community diagnosis is a key use."}
+      ]
+    },
+    {
+      "h": "Infectious disease epidemiology: key terms",
+      "id": "infectious-terms",
+      "intro": "Infectious disease epidemiology has a precise vocabulary. These definitions are examined again and again.",
+      "points": [
+        "<b>Infection</b>: entry and development or multiplication of an agent in a host; may or may not cause disease. <b>Contamination</b>: agent on a surface or article. <b>Infestation</b>: arthropods or worms on the body surface or in the gut.",
+        "<b>Communicable disease</b>: caused by an agent or its toxins transmitted from a reservoir to a susceptible host. <b>Contagious</b>: spread by contact.",
+        "<b>Epidemic</b>: occurrence clearly in excess of normal expectancy in a community or region. <b>Pandemic</b>: epidemic spreading across countries or continents.",
+        "<b>Endemic</b>: constant presence at a usual level in an area. <b>Sporadic</b>: scattered, irregular cases. <b>Exotic</b>: imported into a country where it does not normally occur.",
+        "<b>Zoonoses</b>: infections naturally transmitted between vertebrate animals and humans. <b>Epizootic</b>: epidemic in animals; <b>enzootic</b>: endemic in animals; <b>epornithic</b>: epidemic in birds.",
+        "<b>Nosocomial infection</b>: acquired in hospital (not present or incubating on admission). <b>Opportunistic infection</b>: by organisms that harm only when host defences are weak. <b>Iatrogenic disease</b>: caused by medical care.",
+        "<b>Surveillance</b> and <b>eradication</b> terms also apply here (see chapter 2)."
+      ],
+      "match": {"q": "Match the term to its meaning", "pairs": [["Endemic", "Constant presence at usual level"], ["Pandemic", "Epidemic across countries"], ["Sporadic", "Scattered, irregular cases"], ["Epizootic", "Epidemic among animals"], ["Exotic", "Imported disease"], ["Nosocomial", "Hospital-acquired"]]},
+      "cards": [
+        {"f": "Infection vs infestation?", "b": "Infection: agent multiplies in the host. Infestation: arthropods or worms on the body or in the gut."},
+        {"f": "Define zoonosis.", "b": "An infection naturally shared between vertebrate animals and humans."},
+        {"f": "What is an epornithic?", "b": "An outbreak among birds."}
+      ],
+      "quiz": [
+        {"q": "A disease constantly present at a usual frequency in an area is:", "o": ["Epidemic", "Endemic", "Sporadic", "Pandemic"], "a": 1, "why": "Endemic means habitual presence."},
+        {"q": "An infection acquired after hospital admission is:", "o": ["Iatrogenic", "Opportunistic", "Nosocomial", "Exotic"], "a": 2, "why": "Nosocomial = hospital-acquired."}
+      ]
+    },
+    {
+      "h": "Dynamics of disease transmission",
+      "id": "transmission-dynamics",
+      "intro": "Transmission needs three links: a source or reservoir, a mode of transmission and a susceptible host. Breaking any link stops the chain.",
+      "points": [
+        "<b>Source</b>: person, animal, object or substance from which the agent passes to the host. <b>Reservoir</b>: where the agent lives and multiplies and on which it depends for survival.",
+        "Three types of reservoir: human, animal and non-living (soil, water).",
+        "Human reservoir includes <b>cases</b> (clinical, subclinical, latent) and <b>carriers</b>.",
+        "<b>Subclinical infection</b> (inapparent): infection without clinical signs, e.g. polio, hepatitis A; important silent spreaders.",
+        "<b>Latent infection</b>: agent stays in the host without shedding, e.g. herpes simplex, Brill–Zinsser disease.",
+        "<b>Carrier</b>: infected person who harbours the agent without obvious disease and can infect others.",
+        "Carriers by type: incubatory (e.g. measles, diphtheria), convalescent (typhoid, diphtheria), healthy (polio, cholera).",
+        "Carriers by duration: temporary and chronic (e.g. typhoid, hepatitis B). By portal of exit: urinary, intestinal, respiratory, others."
+      ],
+      "match": {"q": "Match the carrier type to its example", "pairs": [["Incubatory carrier", "Measles before rash"], ["Convalescent carrier", "Typhoid after recovery"], ["Healthy carrier", "Polio virus shedder without illness"], ["Chronic carrier", "Long-term hepatitis B carrier"]]},
+      "cards": [
+        {"f": "Source vs reservoir?", "b": "Source = immediate origin of infection; reservoir = where the agent normally lives and multiplies."},
+        {"f": "Three links of the chain of transmission?", "b": "Reservoir/source, mode of transmission, susceptible host."},
+        {"f": "Why are carriers dangerous?", "b": "They are unrecognised and spread infection freely."}
+      ],
+      "quiz": [
+        {"q": "A person who sheds typhoid bacilli for over a year after recovery is a:", "o": ["Incubatory carrier", "Temporary carrier", "Chronic carrier", "Healthy carrier"], "a": 2, "why": "Shedding for a prolonged period makes a chronic carrier."}
+      ]
+    },
+    {
+      "h": "Modes of transmission",
+      "id": "modes",
+      "intro": "Agents travel from reservoir to host by direct or indirect routes. The route determines which control measures work.",
+      "points": [
+        "<b>Direct transmission</b>: direct contact (STIs, skin infections), droplet infection (common cold, measles), contact with soil (hookworm, tetanus), inoculation into skin or mucosa (rabies), transplacental/vertical (rubella, HIV, syphilis, hepatitis B).",
+        "<b>Indirect transmission</b>: vehicle-borne, vector-borne, airborne, fomite-borne, and unclean hands and fingers.",
+        "<b>Vehicle-borne</b>: water, food, milk, blood, tissues (cholera, typhoid, hepatitis A).",
+        "<b>Vector-borne</b>: mechanical (flies carrying agents on legs) or biological – propagative (multiplication only, e.g. plague in fleas), cyclo-propagative (change and multiply, e.g. malaria in mosquito), cyclo-developmental (change without multiplying, e.g. filaria in mosquito).",
+        "<b>Extrinsic incubation period</b>: time needed for the agent to develop in the vector before it becomes infective.",
+        "<b>Airborne</b>: droplet nuclei (TB, influenza) and dust.",
+        "<b>Fomites</b>: inanimate objects like clothes, towels, utensils (diphtheria, typhoid)."
+      ],
+      "match": {"q": "Match the vector relationship to the example", "pairs": [["Propagative", "Plague bacilli in rat flea"], ["Cyclo-propagative", "Malaria parasite in Anopheles"], ["Cyclo-developmental", "Filarial worm in Culex"], ["Mechanical", "Housefly carrying typhoid bacilli"]]},
+      "cards": [
+        {"f": "Five types of direct transmission?", "b": "Direct contact, droplet, contact with soil, inoculation, transplacental."},
+        {"f": "Five types of indirect transmission?", "b": "Vehicle, vector, airborne, fomite, unclean hands and fingers."},
+        {"f": "Extrinsic incubation period?", "b": "Time for development of the agent in the vector until it can transmit."}
+      ],
+      "quiz": [
+        {"q": "Malaria parasite in the mosquito is an example of:", "o": ["Propagative", "Cyclo-propagative", "Cyclo-developmental", "Mechanical"], "a": 1, "why": "It both changes form and multiplies."},
+        {"q": "Droplet nuclei are responsible for spread of:", "o": ["Hookworm", "Tuberculosis", "Cholera", "Tetanus"], "a": 1, "why": "TB spreads by airborne droplet nuclei."}
+      ]
+    },
+    {
+      "h": "Susceptible host",
+      "id": "susceptible-host",
+      "intro": "A successful parasite must enter, settle, leave and survive outside to find a new host. Timing concepts like incubation period and secondary attack rate guide control.",
+      "points": [
+        "Four stages of successful parasitism: portal of entry, site of election, portal of exit, survival outside the host.",
+        "No portal of exit = dead-end infection, e.g. rabies, bubonic plague, tetanus, trichinosis.",
+        "<b>Incubation period</b>: time from entry of the agent to the first sign or symptom. Uses: tracing source, surveillance/quarantine period (= maximum IP), passive immunisation, point vs propagated epidemic, prognosis.",
+        "In tetanus and rabies, a shorter incubation period means worse prognosis.",
+        "<b>Serial interval</b>: gap between onset of the primary case and secondary cases; helps estimate incubation period.",
+        "<b>Generation time</b>: interval from receiving infection to maximum infectivity; applies to subclinical as well as clinical infection (e.g. mumps most infectious ~48 h before swelling).",
+        "<b>Communicable period</b>: time during which the agent can be transmitted.",
+        "<b>Secondary attack rate</b> = exposed contacts developing disease within one incubation period ÷ total susceptible contacts × 100; primary case excluded."
+      ],
+      "order": {"q": "Order the four stages of successful parasitism", "items": ["Portal of entry", "Site of election", "Portal of exit", "Survival in external environment"]},
+      "cards": [
+        {"f": "Give two dead-end infections.", "b": "Rabies and tetanus (also bubonic plague, trichinosis)."},
+        {"f": "Period of quarantine equals?", "b": "The maximum incubation period of the disease."},
+        {"f": "Serial interval vs generation time?", "b": "Serial interval: onset-to-onset between cases. Generation time: infection to peak infectivity."}
+      ],
+      "quiz": [
+        {"q": "A family of 6: one primary case, 5 susceptible contacts, 2 fall ill within the incubation period. SAR =", "o": ["20%", "33%", "40%", "50%"], "a": 2, "why": "2/5 × 100 = 40% (primary case excluded)."},
+        {"q": "Which disease is a dead-end infection in humans?", "o": ["Measles", "Rabies", "Typhoid", "Influenza"], "a": 1, "why": "Humans do not transmit rabies onward."}
+      ],
+      "lesson": "herd"
+    },
+    {
+      "h": "Host defences and herd immunity",
+      "id": "host-defences",
+      "intro": "The host defends itself through non-specific barriers and specific immunity. When enough people in a community are immune, even the unprotected benefit – herd immunity.",
+      "points": [
+        "Non-specific defences: skin and mucous membranes, secretions, phagocytes, fever, inflammation, interferon.",
+        "<b>Specific defences</b>: humoral (antibodies from B cells) and cellular (T cells).",
+        "<b>Active immunity</b>: produced by the host after infection (clinical or subclinical) or vaccination; slow to develop but long lasting.",
+        "<b>Passive immunity</b>: ready-made antibodies given (immunoglobulins, antisera) or transferred from mother; immediate but short-lived.",
+        "<b>Herd immunity</b>: population-level resistance when a large share is immune, making chains of transmission hard to sustain.",
+        "Contributors: clinical and subclinical infection, immunisation, and herd structure (births, deaths, migration, animal hosts, vectors).",
+        "A 'virgin' population with no immunity suffers high attack and fatality rates – e.g. measles in the Faroe Islands, which Park dates to 1854.",
+        "Herd immunity does not protect against tetanus, which is not spread person to person."
+      ],
+      "match": {"q": "Match the type of immunity to its example", "pairs": [["Natural active", "Immunity after measles infection"], ["Artificial active", "Measles-rubella vaccination"], ["Natural passive", "Maternal antibodies across placenta"], ["Artificial passive", "Rabies immunoglobulin"]]},
+      "cards": [
+        {"f": "Three elements contributing to herd immunity?", "b": "Clinical/subclinical infection, immunisation, herd structure."},
+        {"f": "Active vs passive immunity onset and duration?", "b": "Active: slow onset, long-lasting. Passive: immediate, short-lived."},
+        {"f": "Why doesn't herd immunity protect against tetanus?", "b": "Tetanus is acquired from the environment, not from other people."}
+      ],
+      "quiz": [
+        {"q": "Herd immunity is NOT useful in:", "o": ["Measles", "Diphtheria", "Tetanus", "Polio"], "a": 2, "why": "Tetanus has no person-to-person spread."}
+      ],
+      "lesson": "herd"
+    },
+    {
+      "h": "Immunizing agents",
+      "id": "immunizing-agents",
+      "intro": "Immunising agents are vaccines (for active immunity) and immunoglobulins or antisera (for passive immunity). Knowing vaccine types and their storage needs is essential for immunisation practice.",
+      "points": [
+        "<b>Live attenuated vaccines</b>: BCG, oral polio, measles/MR, rotavirus, yellow fever, JE (live), varicella. Usually one dose gives lasting immunity; avoid in pregnancy and immunodeficiency.",
+        "<b>Inactivated (killed) vaccines</b>: IPV, pertussis (whole cell), rabies, hepatitis A, typhoid Vi; need multiple doses and boosters.",
+        "<b>Toxoids</b>: diphtheria and tetanus toxoids – immunity against the toxin.",
+        "<b>Subunit, conjugate and recombinant vaccines</b>: hepatitis B (recombinant), Hib and pneumococcal conjugate vaccines, HPV.",
+        "Newer platforms: mRNA and viral vector vaccines (e.g. for COVID-19).",
+        "Vaccines contain other components (excipients): preservatives, adjuvants (e.g. aluminium salts), stabilisers, antibiotics.",
+        "Live vaccines (except OPV) should be separated by at least 4 weeks if not given on the same day.",
+        "<b>Immunoglobulins</b>: normal human Ig (hepatitis A, measles) and specific Ig (HBIG, rabies RIG, tetanus TIG). <b>Antisera</b>/antitoxins from animals (e.g. ADS for diphtheria) carry a risk of serum sickness."
+      ],
+      "match": {"q": "Match the vaccine to its type", "pairs": [["BCG", "Live attenuated"], ["IPV", "Inactivated"], ["Tetanus toxoid", "Toxoid"], ["Hepatitis B vaccine", "Recombinant subunit"], ["PCV", "Conjugate"]]},
+      "cards": [
+        {"f": "Why avoid live vaccines in pregnancy?", "b": "Theoretical risk of infecting the fetus."},
+        {"f": "Minimum gap between two live vaccines not given together?", "b": "4 weeks."},
+        {"f": "Example of specific human immunoglobulin?", "b": "Hepatitis B immunoglobulin (HBIG), rabies immunoglobulin, tetanus immunoglobulin."},
+        {"f": "Risk with animal antisera?", "b": "Hypersensitivity – serum sickness and anaphylaxis."}
+      ],
+      "quiz": [
+        {"q": "Which is a toxoid?", "o": ["BCG", "Tetanus vaccine", "Measles vaccine", "OPV"], "a": 1, "why": "Tetanus toxoid is inactivated toxin."},
+        {"q": "Which is a live vaccine?", "o": ["IPV", "Hepatitis B", "Rotavirus vaccine", "DPT"], "a": 2, "why": "Rotavirus vaccine contains live attenuated virus."}
+      ]
+    },
+    {
+      "h": "Cold chain",
+      "id": "cold-chain",
+      "intro": "The cold chain keeps vaccines at the right temperature from manufacturer to child. A single break can silently destroy potency.",
+      "points": [
+        "Walk-in coolers and freezers at state/regional level; at district and below, deep freezers and ice-lined refrigerators (ILRs).",
+        "<b>Deep freezer</b>: −15°C to −25°C; stores OPV (district and above) and freezes ice packs (sub-district).",
+        "<b>ILR</b>: +2°C to +8°C; top-opening; keeps vaccines safe with at least 8 hours of power per 24 hours.",
+        "In an ILR the bottom is colder: OPV, BCG, measles/MR, JE at the bottom of the basket; DPT, TT/Td, hepatitis B, IPV, pentavalent and diluents in the upper part. Never place vaccines directly on the floor.",
+        "<b>Hold-over time</b>: time for cabinet temperature to rise to the upper limit after power cut; depends on ambient temperature, lid opening, load and ice lining.",
+        "Cold boxes transport vaccines; vaccine carriers hold 16–20 vials with 4 frozen ice packs; day carriers 6–8 vials with 2 ice packs.",
+        "Reconstituted BCG, MR and rotavirus: use within 4 hours; JE within 2 hours.",
+        "Vaccines are not stored at sub-centre level – the risk of cold chain failure is highest there. Temperature is recorded twice daily.",
+        "Freeze-sensitive vaccines (DPT, TT, hepatitis B, pentavalent, IPV) must never touch frozen ice packs; the <b>shake test</b> checks for freezing damage.",
+        "Vaccine vial monitor (VVM) shows cumulative heat exposure; discard when the square matches or is darker than the circle."
+      ],
+      "table": {"head": ["Equipment", "Temperature", "Use"], "rows": [
+        ["Deep freezer", "−15°C to −25°C", "OPV (district+), freezing ice packs"],
+        ["Ice-lined refrigerator", "+2°C to +8°C", "All UIP vaccines at district/PHC"],
+        ["Vaccine carrier", "4 frozen ice packs", "16–20 vials to outreach sessions"],
+        ["Day carrier", "2 frozen ice packs", "6–8 vials to nearby sessions"]
+      ]},
+      "cards": [
+        {"f": "Temperature range of an ILR?", "b": "+2°C to +8°C."},
+        {"f": "Which vaccines go at the bottom of the ILR basket?", "b": "OPV, BCG, measles/MR and JE (heat-sensitive, freeze-tolerant)."},
+        {"f": "How long can reconstituted BCG/MR be used?", "b": "Up to 4 hours (JE: 2 hours)."},
+        {"f": "Purpose of the shake test?", "b": "To detect whether an adsorbed vaccine (e.g. DPT, TT, hep B) has been damaged by freezing."},
+        {"f": "Where is the risk of cold chain failure greatest?", "b": "At sub-centre and village level."}
+      ],
+      "quiz": [
+        {"q": "Which vaccine should be kept in the upper part of the ILR basket?", "o": ["OPV", "BCG", "Measles", "Pentavalent"], "a": 3, "why": "Freeze-sensitive vaccines go higher, away from the colder bottom."},
+        {"q": "A vaccine carrier uses how many frozen ice packs?", "o": ["1", "2", "4", "6"], "a": 2, "why": "Four ice packs line the carrier; day carriers use two."}
+      ]
+    },
+    {
+      "h": "Open vial policy",
+      "id": "open-vial",
+      "intro": "India's open vial policy (2015) reduces wastage by allowing partly used multi-dose vials of certain vaccines to be reused in later sessions, under strict conditions.",
+      "points": [
+        "Applies to DPT, TT/Td, hepatitis B, OPV, liquid pentavalent, PCV and IPV.",
+        "Does NOT apply to measles/MR, BCG, JE and rotavirus vaccines.",
+        "Opened vials may be used for up to 4 weeks (28 days) in fixed and outreach sessions, if all conditions are met.",
+        "Conditions: expiry date not passed; stored correctly throughout; septum not submerged or contaminated; aseptic withdrawal of every dose; VVM not at discard point.",
+        "Write date and time of opening on every vial; return all open vials to the cold chain point after the session.",
+        "Open vials of BCG, MR and JE are destroyed after 48 hours or before the next session, whichever is earlier (per Park 27th ed.; check current UIP guidelines).",
+        "If an AEFI is reported, keep all open vials under cold chain until the investigation ends."
+      ],
+      "match": {"q": "Does the open vial policy apply?", "pairs": [["Pentavalent", "Yes – reusable up to 28 days"], ["OPV", "Yes – reusable up to 28 days"], ["BCG", "No"], ["Measles-rubella", "No"]]},
+      "cards": [
+        {"f": "Maximum period an opened eligible vial can be reused?", "b": "4 weeks (28 days)."},
+        {"f": "Four vaccines excluded from the open vial policy?", "b": "Measles/MR, BCG, JE and rotavirus."},
+        {"f": "What happens to open vials after an AEFI?", "b": "They are kept in cold chain, neither used nor discarded, until investigation is complete."}
+      ],
+      "quiz": [
+        {"q": "The open vial policy does NOT apply to:", "o": ["Hepatitis B", "TT", "BCG", "OPV"], "a": 2, "why": "Reconstituted, preservative-free vaccines like BCG are excluded."}
+      ]
+    },
+    {
+      "h": "Adverse events following immunization",
+      "id": "aefi",
+      "intro": "Vaccines are very safe, but no vaccine is risk-free. An AEFI is any untoward medical event after immunisation, whether or not caused by the vaccine. Surveillance and investigation protect public trust.",
+      "points": [
+        "AEFI: any unwanted medical event that follows immunisation – the vaccine may or may not have caused it.",
+        "Cause-specific categories: <b>vaccine product-related</b>, <b>vaccine quality defect-related</b>, <b>immunisation error-related</b>, <b>immunisation anxiety-related</b> and <b>coincidental</b>.",
+        "Common minor reactions: local pain, swelling, redness, fever, irritability – settle on their own.",
+        "Rare serious reactions: anaphylaxis, febrile seizures, vaccine-associated paralytic polio (VAPP), BCG lymphadenitis, thrombocytopenia.",
+        "Immunisation errors: non-sterile injection, wrong diluent, drug given instead of vaccine, wrong site or route, reconstituted vaccine used beyond time (e.g. toxic shock syndrome from contaminated measles vial).",
+        "Serious AEFI (death, hospitalisation, disability, clusters, events causing community concern) must be reported and investigated.",
+        "Anaphylaxis: sudden onset within minutes, breathing difficulty, hypotension, urticaria – treat with IM adrenaline; keep an AEFI kit at every session.",
+        "Steps of AEFI investigation: confirm information; investigate and collect data (patient, event, vaccine, others); assess the service; formulate a working hypothesis; test it; conclude and take action."
+      ],
+      "order": {"q": "Order the steps of an AEFI investigation", "items": ["Confirm information in the report", "Investigate and collect data", "Assess the service", "Formulate a working hypothesis", "Test the hypothesis", "Conclude and take corrective action"]},
+      "match": {"q": "Match the AEFI to its category", "pairs": [["Anaphylaxis to a vaccine component", "Vaccine product-related"], ["Abscess from non-sterile injection", "Immunisation error-related"], ["Fainting in a nervous adolescent", "Immunisation anxiety-related"], ["Unrelated febrile illness after vaccination", "Coincidental"], ["Reaction from a faulty batch", "Vaccine quality defect-related"]]},
+      "cards": [
+        {"f": "Five cause-specific AEFI categories?", "b": "Vaccine product-related, quality defect-related, immunisation error-related, immunisation anxiety-related, coincidental."},
+        {"f": "Drug of choice for anaphylaxis?", "b": "Intramuscular adrenaline (epinephrine)."},
+        {"f": "What is VAPP?", "b": "Vaccine-associated paralytic polio – a rare serious reaction to OPV."}
+      ],
+      "quiz": [
+        {"q": "Toxic shock syndrome from a contaminated reconstituted measles vial is an example of:", "o": ["Vaccine product-related reaction", "Immunisation error-related reaction", "Coincidental event", "Anxiety reaction"], "a": 1, "why": "It results from faulty handling, not the vaccine itself."},
+        {"q": "The first step in an AEFI investigation is:", "o": ["Formulate a hypothesis", "Confirm the information in the report", "Discard all vials", "Stop the programme"], "a": 1, "why": "Verify the report and clinical details first."}
+      ]
+    },
+    {
+      "h": "Disease prevention and control",
+      "id": "prevention-control",
+      "intro": "Control measures target the three links of transmission: the reservoir, the route and the susceptible host. Park groups measures under these headings.",
+      "points": [
+        "<b>Controlling the reservoir</b>: early diagnosis, notification, epidemiological investigation, isolation, treatment, quarantine.",
+        "<b>Early diagnosis</b>: for treatment, investigation, studying time–place distribution and starting control measures.",
+        "<b>Notification</b>: legal reporting of specified diseases to health authorities; internationally, IHR diseases to WHO.",
+        "<b>Isolation</b>: separating infected persons for the period of communicability to prevent spread. Types: standard isolation, hospital and home isolation; e.g. strict isolation for highly infectious diseases.",
+        "<b>Treatment</b>: reduces communicability and duration (e.g. TB, leprosy, STIs); mass treatment sometimes used (e.g. yaws, trachoma).",
+        "<b>Quarantine</b>: restricting the movement of well persons or animals exposed to a disease for its maximum incubation period. <b>Modified quarantine</b>: selective partial restriction. <b>Segregation</b>: separating a group for special watch. <b>Surveillance</b> of contacts without restricting movement.",
+        "<b>Interrupting transmission</b>: water purification, food and milk hygiene, vector control, disinfection, hand hygiene.",
+        "<b>Protecting the susceptible host</b>: active and passive immunisation, combined immunisation, chemoprophylaxis, non-specific measures (health education, nutrition, housing)."
+      ],
+      "match": {"q": "Match the measure to the link it breaks", "pairs": [["Isolation of cases", "Reservoir"], ["Chlorination of water", "Mode of transmission"], ["Measles vaccination", "Susceptible host"], ["Quarantine of contacts", "Reservoir"], ["Mosquito control", "Mode of transmission"]]},
+      "cards": [
+        {"f": "Isolation vs quarantine?", "b": "Isolation separates sick/infected persons for their communicable period; quarantine restricts healthy exposed persons for the maximum incubation period."},
+        {"f": "Duration of quarantine?", "b": "Longest usual incubation period of the disease."},
+        {"f": "Three broad approaches to control?", "b": "Control the reservoir, interrupt transmission, protect the susceptible host."}
+      ],
+      "quiz": [
+        {"q": "Restricting the activities of healthy contacts for the maximum incubation period is:", "o": ["Isolation", "Quarantine", "Segregation", "Surveillance"], "a": 1, "why": "Quarantine applies to well persons who were exposed."},
+        {"q": "Chemoprophylaxis protects which link?", "o": ["Reservoir", "Vehicle", "Susceptible host", "Vector"], "a": 2, "why": "It prevents infection in exposed or at-risk persons."}
+      ]
+    },
+    {
+      "h": "Immunization schedules",
+      "id": "immunization-schedules",
+      "intro": "India's National Immunization Schedule under the UIP covers pregnant women, infants and children. Learn the vaccine, age, dose, route and site – a favourite viva topic.",
+      "points": [
+        "Pregnant women: TT/Td-1 early in pregnancy, TT/Td-2 four weeks later; a single booster instead if she had two doses during a pregnancy in the past 3 years.",
+        "At birth: BCG (0.1 ml, 0.05 ml under 1 month, intradermal, left upper arm), hepatitis B birth dose within 24 hours, OPV-0 within 15 days.",
+        "6, 10, 14 weeks: OPV 1–3, pentavalent 1–3 (DPT + hep B + Hib), rotavirus 1–3; fractional IPV (0.1 ml ID, right arm) at 6 and 14 weeks; PCV at 6 and 14 weeks.",
+        "9–12 months: MR-1 (0.5 ml SC, right upper arm), JE-1 in endemic districts, PCV booster, vitamin A first dose (1 lakh IU).",
+        "16–24 months: DPT booster-1, MR-2, OPV booster, JE-2; vitamin A 2 lakh IU every 6 months from 16–18 months up to 5 years (doses 2–9).",
+        "5–6 years: DPT booster-2. 10 and 16 years: TT/Td.",
+        "Delay between doses does not mean restarting the schedule; minor illness and malnutrition are not reasons to postpone vaccination.",
+        "Schedule per Park 27th ed. (NIS 2020); check current UIP for changes (e.g. Td replacing TT, new vaccines like HPV)."
+      ],
+      "table": {"head": ["Age", "Vaccines (UIP, per Park 27th ed.)"], "rows": [
+        ["Birth", "BCG, OPV-0, Hepatitis B birth dose"],
+        ["6 weeks", "OPV-1, Pentavalent-1, Rotavirus-1, fIPV-1, PCV-1"],
+        ["10 weeks", "OPV-2, Pentavalent-2, Rotavirus-2"],
+        ["14 weeks", "OPV-3, Pentavalent-3, Rotavirus-3, fIPV-2, PCV-2"],
+        ["9–12 months", "MR-1, JE-1*, PCV booster, Vitamin A (1 lakh IU)"],
+        ["16–24 months", "DPT booster-1, MR-2, OPV booster, JE-2*, Vitamin A (2 lakh IU)"],
+        ["5–6 years", "DPT booster-2"],
+        ["10 and 16 years", "TT/Td"],
+        ["Pregnancy", "TT/Td-1, TT/Td-2 (4 weeks apart) or booster"]
+      ]},
+      "order": {"q": "Order these vaccines by the age they are first given", "items": ["BCG", "Pentavalent-1", "Measles-Rubella-1", "DPT booster-1", "DPT booster-2", "Td at 10 years"]},
+      "cards": [
+        {"f": "Dose and route of BCG?", "b": "0.1 ml intradermal, left upper arm (0.05 ml under 1 month)."},
+        {"f": "Pentavalent vaccine contains?", "b": "DPT + hepatitis B + Hib."},
+        {"f": "When is fractional IPV given?", "b": "6 and 14 weeks, 0.1 ml intradermal, right upper arm."},
+        {"f": "Vitamin A first dose?", "b": "1 lakh IU at 9 months with MR-1."},
+        {"f": "Site of pentavalent and PCV injection?", "b": "Antero-lateral mid-thigh, intramuscular."}
+      ],
+      "quiz": [
+        {"q": "MR vaccine is given by which route?", "o": ["Intradermal", "Intramuscular", "Subcutaneous", "Oral"], "a": 2, "why": "MR is 0.5 ml subcutaneous in the right upper arm."},
+        {"q": "The hepatitis B birth dose should be given within:", "o": ["24 hours", "7 days", "15 days", "6 weeks"], "a": 0, "why": "Early dosing prevents perinatal transmission."}
+      ]
+    },
+    {
+      "h": "Passive and combined immunization, chemoprophylaxis and non-specific measures",
+      "id": "passive-chemo",
+      "intro": "When rapid protection is needed, ready-made antibodies or drugs can shield exposed people. Combined passive and active immunisation gives both immediate and lasting protection.",
+      "points": [
+        "<b>Passive immunisation</b>: normal or specific immunoglobulins, or antisera/antitoxins, for immediate short-term protection.",
+        "<b>Combined passive–active</b>: e.g. rabies (RIG + vaccine), tetanus (TIG + toxoid), hepatitis B in newborns of HBsAg-positive mothers (HBIG + vaccine), diphtheria.",
+        "<b>Chemoprophylaxis</b>: drugs to prevent infection or disease in exposed persons, e.g. cholera contacts (tetracycline/doxycycline), meningococcal contacts (rifampicin), malaria prophylaxis for travellers, plague contacts.",
+        "Primary chemoprophylaxis prevents infection; secondary chemoprophylaxis prevents disease in those already infected.",
+        "<b>Non-specific measures</b>: improving living standards, housing, nutrition, sanitation, health education – raise general resistance."
+      ],
+      "match": {"q": "Match the situation to the preventive measure", "pairs": [["Category III dog bite", "Rabies immunoglobulin + vaccine"], ["Newborn of HBsAg-positive mother", "HBIG + hepatitis B vaccine"], ["Household contact of meningococcal disease", "Rifampicin"], ["Traveller to malarious area", "Antimalarial chemoprophylaxis"]]},
+      "cards": [
+        {"f": "Why combine passive and active immunisation?", "b": "Passive gives immediate cover; active builds lasting immunity."},
+        {"f": "Chemoprophylaxis for close contacts of meningococcal disease?", "b": "Rifampicin (per standard guidelines)."}
+      ],
+      "quiz": [
+        {"q": "Which is an example of combined passive and active immunisation?", "o": ["BCG at birth", "RIG plus rabies vaccine", "OPV booster", "MR campaign"], "a": 1, "why": "RIG neutralises virus at once while the vaccine induces immunity."}
+      ]
+    },
+    {
+      "h": "Health advice to travellers",
+      "id": "travellers",
+      "intro": "Travel medicine (emporiatrics) protects travellers from the stresses and infections of travel. Advice covers food, water, insects, vaccines and a personal medical kit.",
+      "points": [
+        "<b>Emporiatrics</b>: the science of the health of travellers.",
+        "Travellers face stress, crowding, time-zone changes, and diseases not covered by IHR (malaria, dengue, typhoid, hepatitis, STIs).",
+        "Traveller's diarrhoea affects 20–50% of travellers; avoid unpasteurised milk, unbottled drinks and uncooked food except fruit you peel; carry ORS.",
+        "Malaria: start prophylaxis by the day of arrival and keep taking it for 4–6 weeks after departure from the endemic area.",
+        "Hepatitis B vaccine: 3 doses (0, 1 and 6 months). Hepatitis E: no vaccine – avoid contaminated food and water.",
+        "<b>Yellow fever</b> is the sole vaccination certificate demanded for international travel (for endemic-zone travel).",
+        "Tetanus booster if 10 years or more since the last dose.",
+        "Carry a kit: disinfectant, dressings, sunscreen, repellent, ORS, own chronic medicines, and a card with blood group and allergies."
+      ],
+      "cards": [
+        {"f": "What is emporiatrics?", "b": "The science of the health of travellers."},
+        {"f": "Only vaccination certificate required for international travel?", "b": "Yellow fever."},
+        {"f": "How long to continue malaria prophylaxis after leaving?", "b": "4–6 weeks."}
+      ],
+      "quiz": [
+        {"q": "The only vaccination certificate required under IHR for international travel is for:", "o": ["Cholera", "Yellow fever", "Polio", "Meningococcal"], "a": 1, "why": "Yellow fever is the IHR-required certificate (per Park)."}
+      ]
+    },
+    {
+      "h": "Disinfection",
+      "id": "disinfection",
+      "intro": "Disinfection kills infectious agents outside the body by physical or chemical means. Choosing the right method depends on what is being treated and which organisms must be killed.",
+      "points": [
+        "Pioneers: Semmelweis (hand-washing, puerperal fever) and Lister (carbolic acid antisepsis).",
+        "Terms: <b>disinfectant</b> (kills pathogens, not necessarily spores), <b>antiseptic</b> (used on living tissue), <b>sterilisation</b> (kills all life including spores), <b>deodorant</b>, <b>detergent</b>.",
+        "<b>Concurrent disinfection</b>: immediately after infectious discharges leave the patient, throughout illness (faeces, urine, linen).",
+        "<b>Terminal disinfection</b>: after the patient leaves, dies or stops being infectious; now largely replaced by terminal cleaning, airing and sunning.",
+        "<b>Precurrent (prophylactic)</b>: e.g. chlorinating water, pasteurising milk, hand-washing.",
+        "Natural agents: sunlight (UV) and air – unreliable.",
+        "Physical agents: burning/incineration; hot air oven (160–180°C for at least 1 hour; for glassware, syringes, oils, powders); boiling (5–10 min kills bacteria, not spores; 30 min for linen and bedpans); autoclaving (steam under pressure – kills spores); radiation.",
+        "Chemical agents: phenol, cresol, chlorine and hypochlorites, alcohols, iodophors, formaldehyde, glutaraldehyde, quaternary ammonium compounds, hydrogen peroxide."
+      ],
+      "match": {"q": "Match the article to the best method", "pairs": [["Glass syringes and oils", "Hot air oven"], ["Surgical linen and instruments", "Autoclave"], ["Soiled dressings", "Incineration"], ["Drinking water", "Chlorination (precurrent)"], ["Patient's faeces during illness", "Concurrent disinfection"]]},
+      "cards": [
+        {"f": "Temperature and time in a hot air oven?", "b": "160–180°C for at least one hour."},
+        {"f": "Does boiling kill spores?", "b": "No – autoclaving (steam under pressure) is needed."},
+        {"f": "Give an example of precurrent disinfection.", "b": "Chlorination of water, pasteurisation of milk, hand-washing."},
+        {"f": "Who showed hand-washing cut puerperal fever?", "b": "Ignaz Semmelweis."}
+      ],
+      "quiz": [
+        {"q": "Disinfection carried out throughout the course of illness is:", "o": ["Terminal", "Concurrent", "Precurrent", "Prophylactic"], "a": 1, "why": "Concurrent disinfection deals with discharges as they are produced."},
+        {"q": "Which method destroys spores?", "o": ["Boiling for 10 minutes", "Sunlight", "Autoclaving", "Alcohol rub"], "a": 2, "why": "Saturated steam under pressure kills all forms including spores."}
+      ]
+    },
+    {
+      "h": "Investigation of an epidemic",
+      "id": "epidemic-investigation",
+      "intro": "An outbreak investigation finds the cause, source and route of an epidemic so it can be controlled and future ones prevented. It follows a logical sequence of steps.",
+      "points": [
+        "Objectives: define the magnitude by time, place and person; find the causal agent, source and mode of transmission; identify contributing factors; recommend control and prevention.",
+        "Step 1: <b>Verify the diagnosis</b> – clinical and lab confirmation; not every case needs lab proof.",
+        "Step 2: <b>Confirm the existence of an epidemic</b> – compare with previous frequency of the disease.",
+        "Step 3: <b>Define the population at risk</b> – get a map and a population count (denominator).",
+        "Step 4: <b>Rapid search for all cases</b> and describe each one – medical survey, case definition, epidemiological case sheet, search for missing cases.",
+        "Step 5: <b>Data analysis</b> by time (epidemic curve), place (spot map) and person (attack rates by age, sex, exposure).",
+        "Step 6: <b>Formulate hypotheses</b>; Step 7: <b>Test hypotheses</b> (e.g. compare attack rates in exposed and unexposed).",
+        "Step 8: <b>Evaluate ecological factors</b> – sanitation, water, vectors, reservoirs; Step 9: <b>Further investigation</b> of the population at risk (e.g. serosurveys).",
+        "Step 10: <b>Write the report</b> – background, methods, findings, recommendations. Control measures start as early as possible, alongside investigation."
+      ],
+      "order": {"q": "Put the steps of an epidemic investigation in order", "items": ["Verify the diagnosis", "Confirm the existence of an epidemic", "Define the population at risk", "Rapid search for all cases", "Data analysis", "Formulate hypotheses", "Test hypotheses", "Evaluate ecological factors", "Further investigation of population at risk", "Write the report"]},
+      "cards": [
+        {"f": "First step in investigating an epidemic?", "b": "Verify the diagnosis."},
+        {"f": "What does an epidemic curve show?", "b": "Cases by time of onset – reveals type of epidemic and likely exposure period."},
+        {"f": "What is a food-specific attack rate table used for?", "b": "Comparing attack rates in eaters vs non-eaters of each item to find the culprit food."}
+      ],
+      "quiz": [
+        {"q": "After verifying the diagnosis, the next step is to:", "o": ["Write the report", "Confirm the existence of an epidemic", "Test hypotheses", "Start mass vaccination"], "a": 1, "why": "Compare current cases with expected frequency."},
+        {"q": "At a feast, 60 of 80 who ate chicken fell ill vs 5 of 50 who did not. Attack rates:", "o": ["75% vs 10%", "60% vs 5%", "80% vs 50%", "45% vs 20%"], "a": 0, "why": "60/80 = 75%; 5/50 = 10% – chicken is the likely source."}
+      ],
+      "lesson": "rates"
+    }
+  ]
+}

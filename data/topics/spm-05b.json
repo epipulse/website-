@@ -1,0 +1,680 @@
+{
+  "id": "spm-05b",
+  "book": "park",
+  "n": 5,
+  "title": "Epidemiology of Communicable Diseases",
+  "part": "Arthropod-borne, zoonoses, surface infections and emerging diseases",
+  "summary": "The vector-borne, zoonotic and surface infections that dominate Indian public health practice, plus emerging diseases and hospital infection: agent, spread, incubation, control and the national programme for each.",
+  "news": ["dengue", "malaria", "filariasis", "zika", "rabies", "yellow fever", "nipah", "japanese encephalitis", "kyasanur forest disease", "chikungunya", "brucellosis", "leptospirosis", "plague", "scrub typhus", "kala-azar", "trachoma", "tetanus", "leprosy", "syphilis", "hiv", "mpox", "ebola", "avian influenza", "antimicrobial resistance", "hospital infection"],
+  "pages": "PDF pages 293–418",
+  "sections": [
+    {
+      "h": "The Dengue Syndrome",
+      "id": "dengue",
+      "intro": "Dengue is the fastest-spreading mosquito-borne viral illness in India's towns and cities. A single virus family causes a spectrum from a mild fever to fatal shock. The key public health lesson: it is a disease of stored water and day-biting mosquitoes.",
+      "points": [
+        "<b>Agent:</b> dengue virus, a flavivirus with four serotypes (DENV-1 to 4). Infection with one serotype protects only against that serotype; a later infection with a different one raises the risk of severe disease.",
+        "<b>Vector:</b> <i>Aedes aegypti</i> (main, urban, day-biter, breeds in clean stored water in and around houses); <i>Aedes albopictus</i> is a secondary vector.",
+        "<b>Mosquito cycle:</b> the mosquito picks up virus from a patient from a day before onset till about day 5 of fever; after an extrinsic incubation of 8–10 days it stays infective for life. Transovarian passage to eggs also occurs.",
+        "<b>Incubation period (man):</b> 3–10 days, usually 5–6 days.",
+        "<b>Course:</b> febrile phase → critical phase (around defervescence; plasma leakage for 24–48 hours) → recovery phase. Warning signs: belly pain, repeated vomiting, fluid collecting in chest or abdomen, bleeding from gums or nose, lethargy or restlessness, a liver that is palpable more than 2 cm, rising haematocrit with falling platelets.",
+        "<b>Classification:</b> dengue without warning signs, dengue with warning signs, severe dengue (severe leakage/shock, severe bleeding, organ involvement). Older DHF grades I–IV are still asked: thrombocytopenia under 1 lakh/cu mm and haematocrit rise of 20% or more mark DHF; grades III–IV are dengue shock syndrome.",
+        "<b>Diagnosis:</b> NS1 antigen is detectable in primary and secondary infection up to about day 6; IgM antibody becomes useful after about day 5. Tourniquet test is a bedside aid.",
+        "<b>Management and control:</b> paracetamol and oral fluids, avoid aspirin/NSAIDs; IV crystalloids guided by haematocrit; prophylactic platelets are not needed even at very low counts without bleeding. Control rests on removing breeding sites, anti-larval and anti-adult measures, and personal protection; the WHO <i>Aedes aegypti</i> (house) index should stay at or below 1% in ports and towns. A tetravalent vaccine (CYD-TDV, 3 doses 6 months apart) is licensed in some countries (per Park 27th ed.; check current guidelines)."
+      ],
+      "cards": [
+        {"f": "Extrinsic incubation period of dengue virus in Aedes?", "b": "8–10 days; then the mosquito remains infective for life."},
+        {"f": "Incubation period of dengue in man?", "b": "3–10 days, commonly 5–6 days."},
+        {"f": "Platelet and haematocrit criteria for DHF?", "b": "Platelets below 100,000/cu mm and a haematocrit rise of 20% or more (evidence of plasma leakage)."},
+        {"f": "Which test detects dengue earliest?", "b": "NS1 antigen (ELISA or rapid test), positive in the first ~6 days of illness."}
+      ],
+      "order": {"q": "Put the clinical phases of dengue in order", "items": ["Febrile phase (2–7 days)", "Critical phase around defervescence (plasma leakage 24–48 h)", "Recovery phase (fluid reabsorbed over 48–72 h)"]},
+      "quiz": [
+        {"q": "A child with dengue on day 4 develops persistent vomiting and tender liver. This is best classified as:", "o": ["Dengue without warning signs", "Dengue with warning signs", "Dengue shock syndrome", "Chikungunya"], "a": 1, "why": "Persistent vomiting and liver tenderness/enlargement are warning signs that need admission and close monitoring."},
+        {"q": "The Aedes aegypti index used by WHO is a:", "o": ["Container index", "House index", "Breteau index", "Pupal index"], "a": 1, "why": "It is the percentage of houses in a defined area showing Aedes aegypti larval breeding."}
+      ]
+    },
+    {
+      "h": "Malaria",
+      "id": "malaria",
+      "intro": "Malaria is a protozoal disease carried by female Anopheles mosquitoes. India has cut cases sharply but aims at elimination, so every case now matters. Know the parasite species, the indices and the national drug policy.",
+      "points": [
+        "<b>Agent:</b> <i>Plasmodium vivax</i>, <i>P. falciparum</i>, <i>P. malariae</i>, <i>P. ovale</i> (plus the simian <i>P. knowlesi</i>). In India vivax and falciparum account for almost all cases; falciparum causes severe and fatal malaria.",
+        "<b>Life cycle:</b> sexual cycle (sporogony) in the mosquito; asexual cycle in man — pre-erythrocytic schizogony in the liver, then erythrocytic schizogony causing the fever, and gametogony producing gametocytes that infect mosquitoes. Vivax and ovale leave dormant liver hypnozoites that cause relapses.",
+        "<b>Incubation period:</b> falciparum about 12 days, vivax about 14, ovale about 17, malariae about 28 days.",
+        "<b>Reservoir and transmission:</b> man is the only important reservoir. Spread is by the bite of infective female Anopheles; also by blood transfusion, shared needles and congenitally.",
+        "<b>Parasitological indices:</b> API = confirmed cases in a year per 1000 population; ABER = % of population whose blood was examined in a year (should be at least 10%); slide positivity rate and slide falciparum rate.",
+        "<b>Vector indices:</b> human blood index (how anthropophilic the vector is), sporozoite rate, mosquito density (per man-hour catch), man-biting rate and inoculation rate; vectorial capacity combines these.",
+        "<b>Treatment (national policy):</b> vivax — chloroquine over 3 days plus primaquine 0.25 mg/kg each day for 14 days (not in G6PD deficiency, infants or pregnancy). Falciparum — ACT (artesunate 3 days + sulfadoxine-pyrimethamine day 1) with single-dose primaquine 0.75 mg/kg on day 2; in north-eastern states ACT-AL (artemether-lumefantrine). Severe malaria — injectable artesunate 2.4 mg/kg at 0, 12 and 24 h, then daily, followed by a full oral ACT course.",
+        "<b>Control and elimination:</b> early diagnosis (microscopy or RDT) and complete treatment, indoor residual spraying, long-lasting insecticidal nets, larval source management. WHO Global Technical Strategy 2016–2030 and India's National Framework for Malaria Elimination aim to end indigenous transmission by 2030 (per Park 27th ed.; check current guidelines)."
+      ],
+      "cards": [
+        {"f": "Define Annual Parasite Incidence (API).", "b": "Number of confirmed malaria cases in a year ÷ population under surveillance × 1000."},
+        {"f": "Which Plasmodium species relapse, and why?", "b": "P. vivax and P. ovale — dormant liver forms called hypnozoites."},
+        {"f": "Primaquine dose for radical cure of vivax malaria?", "b": "0.25 mg/kg per day for two weeks, supervised; avoid in G6PD deficiency, pregnancy and infants."},
+        {"f": "What does the human blood index tell you?", "b": "The proportion of freshly fed female anophelines carrying human blood — how strongly the vector prefers man."}
+      ],
+      "table": {"head": ["Species", "Usual incubation period", "Relapse?"], "rows": [["P. falciparum", "~12 days (9–14)", "No (recrudescence only)"], ["P. vivax", "~14 days (8–17)", "Yes"], ["P. ovale", "~17 days (16–18)", "Yes"], ["P. malariae", "~28 days (18–40)", "No (can persist for years)"]]},
+      "match": {"q": "Match the malaria index to what it measures", "pairs": [["API", "Confirmed cases per 1000 population per year"], ["ABER", "Percentage of population whose blood was examined"], ["Sporozoite rate", "Female anophelines with sporozoites in salivary glands"], ["Human blood index", "Degree of anthropophily of the vector"]]},
+      "quiz": [
+        {"q": "The drug added on day 2 of ACT for falciparum malaria to kill gametocytes is:", "o": ["Chloroquine", "Primaquine single dose", "Quinine", "Doxycycline"], "a": 1, "why": "A single 0.75 mg/kg primaquine dose is gametocytocidal and cuts onward transmission."},
+        {"q": "For severe malaria the preferred first drug under the national programme is:", "o": ["Oral chloroquine", "Injectable artesunate", "Oral primaquine", "Sulfadoxine-pyrimethamine"], "a": 1, "why": "Parenteral artesunate is first choice, followed by a full oral ACT course once the patient can swallow."}
+      ]
+    },
+    {
+      "h": "Lymphatic Filariasis",
+      "id": "lymphatic-filariasis",
+      "intro": "Lymphatic filariasis is a disfiguring worm infection spread by mosquitoes. It rarely kills, but lymphoedema and hydrocele cause lifelong disability and stigma. India runs a mass drug administration programme aimed at elimination.",
+      "points": [
+        "<b>Agent:</b> <i>Wuchereria bancrofti</i> (the vast majority of Indian infection) and <i>Brugia malayi</i>; adult worms live in lymphatics and release microfilariae into blood.",
+        "<b>Periodicity:</b> microfilariae are nocturnal in India — most numerous in peripheral blood late at night, so night blood smears are taken.",
+        "<b>Vectors:</b> <i>Culex quinquefasciatus</i> breeds in dirty, polluted water (bancroftian); <i>Mansonia</i> breeds in ponds with water plants (brugian). Extrinsic development in the mosquito takes about 10–14 days.",
+        "<b>Biological incubation period:</b> from entry of infective larvae to appearance of microfilariae (pre-patent period) — commonly 8–16 months.",
+        "<b>Clinical spectrum:</b> asymptomatic amicrofilaraemia, asymptomatic microfilaraemia (carriers, important as sources), acute stage (filarial fever, lymphangitis, lymphadenitis), chronic obstructive stage (hydrocele, lymphoedema, elephantiasis, chyluria). Occult filariasis includes tropical pulmonary eosinophilia.",
+        "<b>Surveys and indices:</b> microfilaria rate, filarial endemicity rate, microfilarial density, disease rate; vector infection and infectivity rates.",
+        "<b>Control:</b> chemotherapy with DEC (6 mg/kg) and mass drug administration; India moved from DEC alone to DEC plus albendazole in 2007; WHO also recommends ivermectin-based combinations. Vector control targets Culex larvae in urban areas plus a 3-km belt (its flight range). Morbidity management covers limb hygiene and hydrocele surgery (per Park 27th ed.; check current guidelines on triple-drug MDA)."
+      ],
+      "cards": [
+        {"f": "Why are filaria smears taken at night?", "b": "Indian microfilariae show nocturnal periodicity — peak in peripheral blood around late night."},
+        {"f": "Main vector of bancroftian filariasis in India?", "b": "Culex quinquefasciatus, which breeds in polluted water such as drains and cesspits."},
+        {"f": "Dose of DEC in filariasis?", "b": "6 mg per kg body weight."},
+        {"f": "Pre-patent (biological incubation) period?", "b": "Usually 8–16 months from infective larvae to detectable microfilariae."}
+      ],
+      "order": {"q": "Order the natural history stages of bancroftian filariasis", "items": ["Asymptomatic amicrofilaraemia", "Asymptomatic microfilaraemia", "Acute manifestations (filarial fever, lymphangitis)", "Chronic obstructive lesions (hydrocele, elephantiasis)"]},
+      "quiz": [
+        {"q": "Why does urban Culex control extend 3 km beyond the town?", "o": ["Because of wind", "Flight range of Culex is about 3 km", "Rural reservoir hosts", "Legal boundary"], "a": 1, "why": "Mosquitoes breeding within 3 km can reach the town, so the belt is treated too."},
+        {"q": "Tropical pulmonary eosinophilia is an example of:", "o": ["Chronic obstructive filariasis", "Occult filariasis", "Microfilaraemia", "Onchocerciasis"], "a": 1, "why": "In occult filariasis microfilariae are trapped in tissues and not seen in blood."}
+      ]
+    },
+    {
+      "h": "Zika Virus Disease",
+      "id": "zika",
+      "intro": "Zika is a mild Aedes-borne flaviviral illness that became a global concern because of its link with birth defects. It shares vectors with dengue and chikungunya, so the same control measures work.",
+      "points": [
+        "<b>History:</b> first found in Uganda in 1947; first big outbreak on Yap Island in 2007; Brazil in 2015 linked it to Guillain-Barré syndrome and microcephaly.",
+        "<b>Transmission:</b> mainly the bite of infected Aedes mosquitoes; also sexual spread, mother to fetus, and blood transfusion.",
+        "<b>Incubation period:</b> not precisely known; probably a few days.",
+        "<b>Clinical:</b> only about 1 in 4 infected people fall ill; mild fever, maculopapular rash, conjunctivitis, muscle and joint pain lasting 2–7 days.",
+        "<b>Complications:</b> congenital Zika syndrome (microcephaly) and GBS in adults.",
+        "<b>Prevention:</b> no vaccine or specific drug; mosquito control, protection from bites (especially in pregnancy), and safer sex for travellers returning from affected areas."
+      ],
+      "cards": [
+        {"f": "Two serious complications linked to Zika virus?", "b": "Microcephaly in babies of infected mothers and Guillain-Barré syndrome."},
+        {"f": "Routes of Zika spread other than mosquito bite?", "b": "Sexual contact, mother-to-fetus, blood transfusion."},
+        {"f": "Vector of Zika?", "b": "Aedes mosquitoes (same as dengue and chikungunya)."}
+      ],
+      "quiz": [
+        {"q": "What proportion of Zika infections are symptomatic?", "o": ["Almost all", "About three-quarters", "About one in four", "None"], "a": 2, "why": "Most infections are silent; only roughly one in four causes illness."},
+        {"q": "Zika virus was first identified in:", "o": ["Brazil", "Uganda", "Yap Island", "India"], "a": 1, "why": "It was isolated in Uganda in 1947 during yellow fever monitoring."}
+      ]
+    },
+    {
+      "h": "Zoonoses",
+      "id": "zoonoses",
+      "intro": "Zoonoses are infections that pass naturally between vertebrate animals and humans. India is at special risk because most of the population is rural and lives close to livestock and stray animals. Over 150 zoonoses are known.",
+      "points": [
+        "<b>Definition:</b> infections that pass in nature between vertebrate animals and humans.",
+        "<b>By direction of spread:</b> anthropozoonoses (animal to man, e.g. rabies, plague), zooanthroponoses (man to animal, e.g. human TB in cattle), amphixenoses (both ways, e.g. some staphylococcal infections).",
+        "<b>By cycle:</b> direct zoonoses (one vertebrate host, e.g. rabies), cyclozoonoses (need two vertebrate hosts, e.g. hydatid, taeniasis), metazoonoses (need an invertebrate vector, e.g. plague, JE, KFD), saprozoonoses (need a non-animal site such as soil, e.g. some fungal infections).",
+        "<b>By agent:</b> bacterial, viral, rickettsial, protozoal, helminthic and fungal zoonoses.",
+        "<b>Impact:</b> illness and death in people, plus large economic losses in meat, milk and animal products — worse in developing countries.",
+        "<b>Control:</b> needs joint human and veterinary action — the 'One Health' idea."
+      ],
+      "cards": [
+        {"f": "Cyclozoonosis — define with example.", "b": "A zoonosis needing more than one vertebrate host to complete its cycle, e.g. hydatid disease, taeniasis."},
+        {"f": "Metazoonosis — define with example.", "b": "A zoonosis transmitted biologically by an invertebrate vector, e.g. plague, KFD, JE."},
+        {"f": "Amphixenosis?", "b": "An infection maintained in both man and lower vertebrates that can pass either way."}
+      ],
+      "match": {"q": "Match the zoonosis type to the example", "pairs": [["Direct zoonosis", "Rabies"], ["Cyclozoonosis", "Hydatid disease"], ["Metazoonosis", "Plague"], ["Zooanthroponosis", "Human TB in cattle"]]},
+      "quiz": [
+        {"q": "Hydatid disease is best classified as a:", "o": ["Direct zoonosis", "Cyclozoonosis", "Metazoonosis", "Saprozoonosis"], "a": 1, "why": "Echinococcus needs two vertebrate hosts — dog and a herbivore (or man)."},
+        {"q": "Which statement about zoonoses in India is true?", "o": ["They are mainly an urban problem", "Close rural contact with animals raises risk", "They affect only animals", "They have no economic impact"], "a": 1, "why": "Most Indians are rural and live close to domestic and wild animals."}
+      ]
+    },
+    {
+      "h": "Rabies",
+      "id": "rabies",
+      "intro": "Rabies is an almost always fatal viral encephalitis, yet fully preventable with prompt wound care, vaccine and immunoglobulin. India carries a large share of the world's rabies deaths, mostly from dog bites. Post-exposure prophylaxis is a core skill for every doctor.",
+      "points": [
+        "<b>Agent:</b> rabies virus, a bullet-shaped RNA virus of the Lyssavirus genus (Rhabdoviridae). 'Street' virus from animals has a long, variable incubation and forms Negri bodies; 'fixed' virus (after brain-to-brain passage in rabbits) has a short fixed incubation of 4–6 days and no Negri bodies.",
+        "<b>Reservoir and source:</b> dogs are the main source in India; cats, jackals, wolves, mongoose, monkeys and bats can also transmit. Man is a dead-end host.",
+        "<b>Transmission:</b> bite or scratch introducing infected saliva; lick on broken skin or mucosa; rarely organ transplant or inhalation in caves/labs.",
+        "<b>Incubation period in man:</b> usually 1–3 months, but from 7 days to years; shorter with bites on face, head, neck, hands and with severe or multiple bites.",
+        "<b>Clinical:</b> prodrome, then furious (hydrophobia, aerophobia, excitation) or paralytic form, ending in coma and death. In dogs: incubation 3–8 weeks; furious or dumb rabies.",
+        "<b>Exposure categories:</b> I — touching/feeding, licks on intact skin (no PEP); II — nibbling of bare skin, minor scratches without bleeding (vaccine + wound care); III — transdermal bites/scratches, licks on broken skin or mucosa, bat contact (vaccine + rabies immunoglobulin + wound care).",
+        "<b>Post-exposure prophylaxis:</b> wash the wound at once with soap and running water (about 15 minutes), apply antiseptic, avoid suturing. RIG: human 20 IU/kg, equine or F(ab')<sub>2</sub> 40 IU/kg, infiltrated into and around the wound. Cell culture vaccine IM on days 0, 3, 7, 14, 28 (Essen) or 0, 3, 7, 14 (4-dose), or Zagreb 2-1-1; intradermal 0.1 ml at 2 sites on days 0, 3, 7, 28.",
+        "<b>Pre-exposure and re-exposure:</b> pre-exposure vaccination for vets, lab staff, dog handlers. Previously vaccinated people who are bitten need only two booster doses (days 0 and 3) and no RIG. The suspect dog is observed for 10 days. India's national plan aims at zero dog-mediated human deaths by 2030 (check current guidelines)."
+      ],
+      "cards": [
+        {"f": "Dose of human rabies immunoglobulin?", "b": "20 IU/kg body weight (equine RIG or F(ab')2: 40 IU/kg), as much as possible infiltrated into the wound."},
+        {"f": "Category III exposure includes?", "b": "Single or multiple transdermal bites/scratches, licks on broken skin, saliva on mucosa, contact with bats."},
+        {"f": "Essen IM schedule?", "b": "Days 0, 3, 7, 14 and 28."},
+        {"f": "Intradermal PEP schedule (2-site)?", "b": "0.1 ml at two sites on days 0, 3, 7 and 28."},
+        {"f": "Fixed virus vs street virus?", "b": "Fixed virus has a short, constant incubation (4–6 days) after serial passage and forms no Negri bodies."}
+      ],
+      "table": {"head": ["Category", "Type of contact", "Action"], "rows": [["I", "Touching/feeding animal, licks on intact skin", "None if history reliable"], ["II", "Nibbling of bare skin, minor scratch without bleeding", "Wound care + vaccine"], ["III", "Bites/scratches breaking skin, licks on broken skin or mucosa, bat exposure", "Wound care + vaccine + RIG"]]},
+      "order": {"q": "Put the steps of managing a fresh category III dog bite in order", "items": ["Wash wound with soap and running water for about 15 minutes", "Apply antiseptic (povidone-iodine or alcohol)", "Infiltrate rabies immunoglobulin into and around the wound", "Give the first dose of rabies vaccine (day 0)", "Complete the vaccine schedule"]},
+      "quiz": [
+        {"q": "A fully vaccinated vet is bitten by a rabid dog. He needs:", "o": ["Full course plus RIG", "Two doses on days 0 and 3, no RIG", "RIG only", "Nothing"], "a": 1, "why": "Previously vaccinated persons mount a fast recall response; RIG is not needed."},
+        {"q": "Licking of a broken skin lesion by a dog is which category?", "o": ["I", "II", "III", "Not an exposure"], "a": 2, "why": "Saliva on broken skin or mucosa is a category III exposure."}
+      ]
+    },
+    {
+      "h": "Yellow Fever",
+      "id": "yellow-fever",
+      "intro": "Yellow fever is a mosquito-borne viral haemorrhagic fever of tropical Africa and South America. India has never had it, but has the Aedes vector, so it is a 'receptive' country. This is why travellers need a valid vaccination certificate.",
+      "points": [
+        "<b>Agent:</b> yellow fever virus, a flavivirus.",
+        "<b>Cycles:</b> jungle (sylvatic) — monkeys and forest mosquitoes, man infected incidentally; intermediate (savannah) — in African villages near forests; urban — man to man through <i>Aedes aegypti</i>.",
+        "<b>Extrinsic incubation:</b> 8–12 days in the mosquito, which then stays infective for life.",
+        "<b>Incubation period in man:</b> 3–6 days (6 days recognised under the International Health Regulations).",
+        "<b>Clinical:</b> many mild cases; a toxic phase follows in some with jaundice, bleeding and kidney failure, with high fatality.",
+        "<b>Vaccine:</b> live attenuated 17D vaccine, single subcutaneous dose; the international certificate becomes valid 10 days after vaccination and, under current IHR rules, lasts for life. Give cholera and yellow fever vaccines 3 weeks apart where possible.",
+        "<b>India's safeguards:</b> travellers from endemic areas without a valid certificate are quarantined for up to 6 days; airports and seaports keep the <i>Aedes aegypti</i> index below 1%; aircraft disinsection."
+      ],
+      "cards": [
+        {"f": "Incubation period of yellow fever?", "b": "3–6 days; 6 days is used under IHR for quarantine."},
+        {"f": "When does the yellow fever certificate become valid?", "b": "10 days after vaccination (lifelong validity under current IHR)."},
+        {"f": "Why is India 'receptive' to yellow fever?", "b": "The vector Aedes aegypti and susceptible people are present, though the virus is not."}
+      ],
+      "match": {"q": "Match the yellow fever cycle to its main feature", "pairs": [["Jungle cycle", "Monkeys and forest mosquitoes"], ["Urban cycle", "Man to man through Aedes aegypti"], ["Intermediate cycle", "Villages at forest edges in Africa"]]},
+      "quiz": [
+        {"q": "The vaccine used for yellow fever is:", "o": ["Killed Salk type", "Live 17D strain", "Subunit", "Toxoid"], "a": 1, "why": "17D is a live attenuated vaccine approved for international travel."},
+        {"q": "Unvaccinated traveller from an endemic country arrives in India. Maximum quarantine?", "o": ["3 days", "6 days", "10 days", "21 days"], "a": 1, "why": "Quarantine covers the 6-day incubation period recognised by IHR."}
+      ]
+    },
+    {
+      "h": "Nipah Virus Infection",
+      "id": "nipah",
+      "intro": "Nipah is a deadly bat-borne viral encephalitis that has caused repeated outbreaks in Bangladesh and in India (West Bengal, Kerala). It spreads between people in families and hospitals, so infection control is vital.",
+      "points": [
+        "<b>Agent:</b> Nipah virus, family Paramyxoviridae, genus Henipavirus; named after a Malaysian village.",
+        "<b>Reservoir:</b> fruit bats of the Pteropus genus, which carry it without illness; pigs acted as intermediate hosts in the Malaysian outbreak.",
+        "<b>History:</b> Malaysia and Singapore 1999 among pig farmers; Bangladesh and India 2001; Kerala outbreak in May 2018 with 19 cases and 17 deaths.",
+        "<b>Transmission:</b> contact with infected bats or pigs, drinking raw date-palm sap contaminated by bat secretions, and person-to-person spread to family and caregivers.",
+        "<b>Incubation period:</b> usually 4–14 days.",
+        "<b>Clinical:</b> ranges from silent infection to acute respiratory illness and fatal encephalitis.",
+        "<b>Control:</b> no specific drug or vaccine; intensive supportive care, isolation and strict infection control, and public awareness to reduce exposure."
+      ],
+      "cards": [
+        {"f": "Natural host of Nipah virus?", "b": "Fruit bats of the genus Pteropus."},
+        {"f": "Incubation period of Nipah?", "b": "Usually 4–14 days."},
+        {"f": "Food-borne route for Nipah?", "b": "Raw date-palm sap contaminated with bat saliva or urine."}
+      ],
+      "quiz": [
+        {"q": "Nipah virus belongs to the family:", "o": ["Flaviviridae", "Paramyxoviridae", "Rhabdoviridae", "Togaviridae"], "a": 1, "why": "It is a Henipavirus in the Paramyxoviridae."},
+        {"q": "Main prevention of Nipah at present is:", "o": ["Vaccination", "Awareness and infection control", "Chemoprophylaxis", "Insecticide spraying"], "a": 1, "why": "No vaccine or specific drug exists, so reducing exposure and preventing spread are key."}
+      ]
+    },
+    {
+      "h": "Other Arboviral Diseases",
+      "id": "arboviral",
+      "intro": "Arboviruses are viruses kept going in nature by blood-sucking arthropods that multiply the virus before passing it on. India knows of over 40 of them, though only a few cause human disease. Park groups them by clinical syndrome.",
+      "points": [
+        "<b>Definition:</b> viruses maintained mainly through biological transmission between vertebrate hosts by haematophagous arthropods, after an extrinsic incubation period.",
+        "<b>Groups seen in India:</b> Group A (alphaviruses) — chikungunya, Sindbis; Group B (flaviviruses) — dengue, KFD, JE, West Nile; others — sandfly fever, Chandipura, Ganjam and more.",
+        "<b>Three clinical syndromes:</b> (a) febrile illnesses with or without rash and joint pain — the commonest; (b) haemorrhagic fevers; (c) encephalitis.",
+        "<b>Inapparent infection</b> is very common — many more infected than ill.",
+        "<b>Control principle:</b> break the arthropod–vertebrate–man chain: vector control, personal protection, and vaccines where available (JE, yellow fever, KFD)."
+      ],
+      "cards": [
+        {"f": "Give two group A (alpha) arboviruses in India.", "b": "Chikungunya and Sindbis."},
+        {"f": "Give three group B (flavi) arboviruses in India.", "b": "Dengue, Japanese encephalitis, KFD (also West Nile)."},
+        {"f": "Commonest clinical syndrome of arboviral infection?", "b": "Undifferentiated febrile illness, often with rash and joint pains."}
+      ],
+      "match": {"q": "Match the arbovirus to its group", "pairs": [["Chikungunya", "Alphavirus (Group A)"], ["Japanese encephalitis", "Flavivirus (Group B)"], ["Chandipura", "Other/unclassified group"]]},
+      "quiz": [
+        {"q": "Which is NOT a flavivirus?", "o": ["Dengue", "KFD", "Chikungunya", "West Nile"], "a": 2, "why": "Chikungunya is an alphavirus (group A)."}
+      ]
+    },
+    {
+      "h": "Japanese Encephalitis",
+      "id": "japanese-encephalitis",
+      "intro": "JE is Asia's commonest viral encephalitis and a major cause of acute encephalitis syndrome (AES) in India. Pigs and water birds keep the virus; paddy-field mosquitoes carry it to man. Vaccination in endemic districts is the main weapon.",
+      "points": [
+        "<b>Agent:</b> JE virus, a flavivirus (group B).",
+        "<b>Cycles:</b> pig → mosquito → pig, and ardeid bird (herons, egrets) → mosquito → bird. Pigs are amplifying hosts; man is an incidental dead-end host with no man-to-man spread.",
+        "<b>Vectors:</b> Culex tritaeniorhynchus (most important) and C. vishnui group, breeding in rice fields and irrigated land; C. gelidus and some anophelines also implicated.",
+        "<b>Incubation period in man:</b> not exactly known; probably 5–15 days.",
+        "<b>Clinical:</b> most infections are inapparent; the disease has prodromal, acute encephalitic and late/sequelae stages; children bear the brunt and survivors often have neurological damage.",
+        "<b>AES management:</b> early referral, airway, seizure control, fever and fluid management; look for treatable causes (cerebral malaria, bacterial or TB meningitis, etc.).",
+        "<b>Control:</b> live attenuated SA-14-14-2 vaccine in routine immunisation in endemic districts; vector control, keeping pigs away from homes, and personal protection (per Park 27th ed.; check current UIP schedule)."
+      ],
+      "cards": [
+        {"f": "Amplifier host of JE virus?", "b": "Pigs."},
+        {"f": "Main vector of JE in India?", "b": "Culex tritaeniorhynchus (with C. vishnui group)."},
+        {"f": "JE vaccine used in India's UIP?", "b": "Live attenuated cell-culture SA-14-14-2 vaccine."},
+        {"f": "Why is man a dead-end host in JE?", "b": "Viraemia in man is too low/brief to infect mosquitoes; no man-to-man spread."}
+      ],
+      "quiz": [
+        {"q": "Which animal amplifies JE virus near human dwellings?", "o": ["Dog", "Pig", "Cattle", "Monkey"], "a": 1, "why": "Pigs develop high viraemia without illness and infect many mosquitoes."},
+        {"q": "JE vectors breed mainly in:", "o": ["Clean stored water", "Rice fields and irrigation water", "Tree holes", "Salt marshes"], "a": 1, "why": "Culex tritaeniorhynchus and vishnui favour paddy fields."}
+      ]
+    },
+    {
+      "h": "Kyasanur Forest Disease",
+      "id": "kfd",
+      "intro": "KFD is a tick-borne haemorrhagic fever found in the forests of the Western Ghats. It was first noticed in Karnataka in 1957 when monkeys began dying, so locals called it 'monkey disease'.",
+      "points": [
+        "<b>Agent:</b> KFD virus, a flavivirus.",
+        "<b>History and place:</b> recognised in 1957 in Shimoga district, Karnataka; named after Kyasanur forest where the virus was isolated; new foci have since appeared in neighbouring districts and states.",
+        "<b>Vector:</b> hard ticks of the genus Haemaphysalis (mainly H. spinigera); nymphs bite man.",
+        "<b>Hosts:</b> monkeys amplify the virus but die, so they are poor maintenance hosts; cattle feed ticks and expand tick numbers but do not maintain the virus; man is a dead-end host.",
+        "<b>Clinical:</b> sudden fever, headache, body aches and bleeding; some have a second phase with meningoencephalitis.",
+        "<b>Control:</b> killed KFD vaccine for people at risk; tick control (spraying around dead monkeys, restricting cattle movement); protective clothing, repellents like DMP/DEET, and daily checks for ticks."
+      ],
+      "cards": [
+        {"f": "Vector of KFD?", "b": "Haemaphysalis ticks (chiefly H. spinigera)."},
+        {"f": "Role of cattle in KFD?", "b": "They provide blood meals and raise tick numbers, but do not maintain the virus."},
+        {"f": "Vaccine for KFD?", "b": "A killed (formalin-inactivated) KFD vaccine for people at risk."}
+      ],
+      "quiz": [
+        {"q": "KFD was first recognised in:", "o": ["Kerala", "Shimoga, Karnataka", "Goa", "Maharashtra"], "a": 1, "why": "It was identified in Shimoga district in 1957."},
+        {"q": "Sign that alerts to KFD activity in an area:", "o": ["Dead pigs", "Dead monkeys", "Dead rats", "Dead birds"], "a": 1, "why": "Monkey deaths in forests signal virus activity; spraying around them is advised."}
+      ]
+    },
+    {
+      "h": "Chikungunya Fever",
+      "id": "chikungunya",
+      "intro": "Chikungunya is a dengue-like illness known for crippling joint pain. It re-emerged in India in 2006 and is now endemic in most states. Aedes control also controls chikungunya.",
+      "points": [
+        "<b>Agent:</b> chikungunya virus, a group A alphavirus.",
+        "<b>Name:</b> a local word meaning 'that which bends up', after the stooped posture from joint pain; first isolated in Tanzania in 1952–53.",
+        "<b>Vector:</b> Aedes aegypti (and A. albopictus).",
+        "<b>Incubation period:</b> 4–7 days.",
+        "<b>Clinical:</b> abrupt fever, chills, headache, backache, conjunctivitis, severe polyarthralgia; a morbilliform rash in a majority; joint pain may persist for months.",
+        "<b>India:</b> re-emerged in 2006; cases rising again since 2015; endemic in most states and UTs (per Park 27th ed.; check current data).",
+        "<b>Control:</b> no specific drug; rest, fluids, paracetamol. Prevention is Aedes control and bite protection."
+      ],
+      "cards": [
+        {"f": "Incubation period of chikungunya?", "b": "4–7 days."},
+        {"f": "Hallmark symptom of chikungunya?", "b": "Severe, often prolonged, joint pains."},
+        {"f": "Virus group of chikungunya?", "b": "Alphavirus (group A arbovirus)."}
+      ],
+      "quiz": [
+        {"q": "Chikungunya differs from dengue mainly by:", "o": ["Different vector", "Prominent, persistent arthralgia", "Bacterial cause", "Man-to-man droplet spread"], "a": 1, "why": "Both are Aedes-borne; chikungunya is marked by disabling joint pain."},
+        {"q": "Vector of chikungunya:", "o": ["Culex", "Anopheles", "Aedes", "Sandfly"], "a": 2, "why": "Aedes aegypti and albopictus transmit it."}
+      ]
+    },
+    {
+      "h": "Brucellosis",
+      "id": "brucellosis",
+      "intro": "Brucellosis (Malta or undulant fever) is an occupational zoonosis of people who handle livestock or drink raw milk. It causes long, irregular fevers and heavy losses in animals.",
+      "points": [
+        "<b>Agent:</b> Brucella species — B. melitensis (goats, sheep; most virulent), B. abortus (cattle), B. suis (pigs), B. canis (dogs).",
+        "<b>Reservoir:</b> infected cattle, goats, sheep, pigs; the organisms are shed in milk, urine and products of abortion.",
+        "<b>Transmission:</b> contact with infected tissues, placenta and discharges (occupational), drinking raw milk or eating raw milk products, inhalation in labs and sheds.",
+        "<b>At risk:</b> farmers, shepherds, vets, butchers, abattoir and lab workers.",
+        "<b>Incubation period:</b> highly variable, usually 1–3 weeks, sometimes 6 months or more.",
+        "<b>Clinical:</b> intermittent or irregular fever, profuse sweating, joint pains and arthritis, enlarged spleen; may last months or years.",
+        "<b>Control:</b> test and slaughter or vaccinate animals, pasteurise or boil milk, protective measures for exposed workers; treatment with combination antibiotics (e.g. doxycycline with rifampicin or an aminoglycoside)."
+      ],
+      "cards": [
+        {"f": "Most virulent Brucella species for man?", "b": "Brucella melitensis (goats and sheep)."},
+        {"f": "Incubation period of brucellosis?", "b": "Usually 1–3 weeks; can be 6 months or more."},
+        {"f": "Simple household measure preventing brucellosis?", "b": "Boiling or pasteurising milk."}
+      ],
+      "match": {"q": "Match Brucella species to main animal host", "pairs": [["B. melitensis", "Goats and sheep"], ["B. abortus", "Cattle"], ["B. suis", "Pigs"], ["B. canis", "Dogs"]]},
+      "quiz": [
+        {"q": "Brucellosis is mainly a disease of:", "o": ["Schoolchildren", "People handling livestock", "Urban office workers", "Travellers only"], "a": 1, "why": "It is an occupational zoonosis of herders, vets and abattoir workers."}
+      ]
+    },
+    {
+      "h": "Leptospirosis",
+      "id": "leptospirosis",
+      "intro": "Leptospirosis is a spirochaetal zoonosis spread through water or soil contaminated by animal urine. It surges after floods and in rice-farming areas of coastal India. Weil's disease is its severe form.",
+      "points": [
+        "<b>Agent:</b> pathogenic Leptospira (L. interrogans complex) with many serovars.",
+        "<b>Reservoir:</b> rats are the classic source; also cattle, pigs, dogs and wild animals, which shed the organism in urine for long periods.",
+        "<b>Transmission:</b> entry through cut or softened skin and mucosa on contact with contaminated water, mud or soil; direct contact with urine or tissues; rarely by droplets or ingestion.",
+        "<b>At risk:</b> farmers in paddy fields, sewer workers, miners, vets, people wading through floodwater.",
+        "<b>Incubation period:</b> usually 10 days (range 4–20).",
+        "<b>Clinical:</b> from mild anicteric fever with muscle pain (calves) and conjunctival suffusion to Weil's disease — jaundice, kidney failure, bleeding; pulmonary haemorrhage can be fatal.",
+        "<b>Control:</b> early antibiotics (penicillin or doxycycline), rodent control, protective boots and gloves, drainage, and doxycycline chemoprophylaxis for high-risk exposure."
+      ],
+      "cards": [
+        {"f": "Incubation period of leptospirosis?", "b": "About 10 days (4–20 days)."},
+        {"f": "Severe form of leptospirosis?", "b": "Weil's disease — jaundice, renal failure and haemorrhage."},
+        {"f": "Why do cases rise after floods?", "b": "Floodwater contaminated by rat urine contacts abraded skin of many people."}
+      ],
+      "quiz": [
+        {"q": "Portal of entry in leptospirosis is usually:", "o": ["Mosquito bite", "Skin abrasions or mucosa", "Faeco-oral only", "Tick bite"], "a": 1, "why": "Leptospires enter through cut or water-softened skin and mucous membranes."},
+        {"q": "A sewer worker with fever, calf pain and conjunctival suffusion most likely has:", "o": ["Dengue", "Leptospirosis", "Typhoid", "Malaria"], "a": 1, "why": "Occupation plus myalgia and conjunctival suffusion point to leptospirosis."}
+      ]
+    },
+    {
+      "h": "Plague",
+      "id": "plague",
+      "intro": "Plague is a flea-borne bacterial zoonosis of wild rodents that can spill into towns. Pneumonic plague spreads person to person and kills fast. India's 1994 outbreak showed why rodent and flea surveillance must never stop.",
+      "points": [
+        "<b>Agent:</b> Yersinia pestis, a gram-negative bacillus with bipolar staining.",
+        "<b>Reservoir:</b> wild rodents (in India, the field rodent Tatera indica) in natural foci; domestic rats carry it to towns.",
+        "<b>Vector:</b> rat flea Xenopsylla cheopis; a 'blocked' flea bites repeatedly and regurgitates bacilli.",
+        "<b>Flea indices:</b> total flea index (all fleas per rat) and cheopis index (X. cheopis per rat). A cheopis index above 1 warns of a potentially explosive situation.",
+        "<b>Incubation period:</b> bubonic 2–7 days, septicaemic 2–7 days, pneumonic 1–3 days.",
+        "<b>Forms:</b> bubonic (flea bite, tender buboes), septicaemic, pneumonic (droplet spread between people; most dangerous).",
+        "<b>Control:</b> early diagnosis and antibiotics (streptomycin, gentamicin, doxycycline, or co-trimoxazole); isolation of pneumonic cases; tetracycline/doxycycline chemoprophylaxis for contacts; insecticide for fleas first, then rodent control; surveillance of rat falls and dead rodent testing."
+      ],
+      "cards": [
+        {"f": "What is the cheopis index?", "b": "Average number of X. cheopis fleas per rat; above 1 signals risk of an outbreak."},
+        {"f": "Incubation period of pneumonic plague?", "b": "1–3 days."},
+        {"f": "Why kill fleas before rats?", "b": "Killing rats first makes infected fleas leave dead hosts and bite man."}
+      ],
+      "order": {"q": "Order the control steps in a plague-affected village", "items": ["Report and confirm suspected cases", "Isolate and treat patients; give chemoprophylaxis to contacts", "Apply insecticide to kill fleas", "Then carry out rodent control", "Continue rodent and flea surveillance"]},
+      "quiz": [
+        {"q": "Which form of plague spreads directly between people?", "o": ["Bubonic", "Septicaemic", "Pneumonic", "Sylvatic"], "a": 2, "why": "Pneumonic plague spreads by respiratory droplets."},
+        {"q": "Drug for chemoprophylaxis of plague contacts:", "o": ["Chloroquine", "Tetracycline/doxycycline", "Primaquine", "Albendazole"], "a": 1, "why": "Tetracyclines (or sulphonamides) are used for contacts."}
+      ]
+    },
+    {
+      "h": "Human Salmonellosis",
+      "id": "salmonellosis",
+      "intro": "Non-typhoid salmonellosis is a common food-borne zoonosis. Animal foods such as poultry, eggs, meat and milk carry the bacteria, and poor kitchen hygiene lets them multiply. It usually presents as acute gastroenteritis.",
+      "points": [
+        "<b>Agent:</b> many serotypes of Salmonella other than typhoid and paratyphoid, e.g. S. typhimurium, S. enteritidis.",
+        "<b>Reservoir:</b> poultry, pigs, cattle, rodents, pets; human carriers also contribute.",
+        "<b>Transmission:</b> eating contaminated, undercooked animal food; cross-contamination in kitchens; food left warm for hours.",
+        "<b>Incubation period:</b> 6–72 hours (usually 12–36).",
+        "<b>Clinical:</b> fever, abdominal pain, diarrhoea and vomiting; can become invasive in infants, elderly and the immunocompromised.",
+        "<b>Control:</b> safe slaughter and meat inspection, thorough cooking, refrigeration, kitchen hygiene, handwashing; rational antibiotic use in animals — multidrug-resistant strains from livestock are spreading to man."
+      ],
+      "cards": [
+        {"f": "Incubation period of food-borne salmonellosis?", "b": "6–72 hours."},
+        {"f": "Two common non-typhoid serotypes?", "b": "S. typhimurium and S. enteritidis."},
+        {"f": "Why is antibiotic use in livestock a concern here?", "b": "Resistant Salmonella from animals pass to humans through food."}
+      ],
+      "quiz": [
+        {"q": "Most common vehicle of human salmonellosis:", "o": ["Water only", "Poultry, eggs and meat", "Mosquitoes", "Air"], "a": 1, "why": "Animal foods are the classic vehicles."}
+      ]
+    },
+    {
+      "h": "Rickettsial Zoonoses",
+      "id": "rickettsial",
+      "intro": "Rickettsiae are tiny intracellular bacteria carried by mites, fleas, ticks and lice. Scrub typhus is now a leading cause of acute undifferentiated fever in India. An eschar is the clinical clue.",
+      "points": [
+        "<b>Scrub typhus:</b> agent Orientia (Rickettsia) tsutsugamushi; reservoir and vector is the trombiculid mite (Leptotrombidium deliense, L. akamushi), maintained transovarially; only the larval 'chigger' bites. Incubation usually 10–12 days (6–21). Eschar, fever, rash, lymph nodes.",
+        "<b>Murine (flea-borne) typhus:</b> R. typhi; rats and the rat flea X. cheopis; man infected when flea faeces are rubbed into bite wounds. Incubation 1–2 weeks (about 12 days). Milder than louse-borne typhus.",
+        "<b>Indian tick typhus:</b> R. conorii; dog ticks; incubation 3–7 days; a black spot (tache noire) at the bite site.",
+        "<b>Q fever:</b> Coxiella burnetii; cattle, sheep, goats and ticks; spread mainly by inhaling dust contaminated by animal discharges; incubation 2–3 weeks; no rash; pneumonia-like illness.",
+        "<b>Treatment:</b> doxycycline (or tetracycline/chloramphenicol); azithromycin in pregnancy and children for scrub typhus.",
+        "<b>Control:</b> clearing vegetation, mite repellents and protective clothing, rodent and flea control, tick checks; single-dose doxycycline prophylaxis in high-risk settings."
+      ],
+      "cards": [
+        {"f": "Vector and reservoir of scrub typhus?", "b": "Trombiculid mite (Leptotrombidium); only the larval chigger bites."},
+        {"f": "Which rickettsial disease has no arthropod needed for human infection and no rash?", "b": "Q fever — spread by inhaling contaminated dust."},
+        {"f": "Incubation of scrub typhus?", "b": "Usually 10–12 days (6–21)."}
+      ],
+      "match": {"q": "Match the rickettsial disease to its vector", "pairs": [["Scrub typhus", "Trombiculid mite"], ["Murine typhus", "Rat flea"], ["Indian tick typhus", "Dog tick"], ["Q fever", "Inhaled dust (ticks in animals)"]]},
+      "quiz": [
+        {"q": "Drug of choice for rickettsial infections in adults:", "o": ["Penicillin", "Doxycycline", "Ciprofloxacin", "Metronidazole"], "a": 1, "why": "Tetracyclines, especially doxycycline, are first choice."},
+        {"q": "The causative agent of Q fever is:", "o": ["R. prowazekii", "Coxiella burnetii", "R. typhi", "Orientia"], "a": 1, "why": "Coxiella burnetii causes Q fever."}
+      ]
+    },
+    {
+      "h": "Taeniasis",
+      "id": "taeniasis",
+      "intro": "Tapeworms of cattle and pigs infect people who eat raw or undercooked meat. The pork tapeworm is the more dangerous because its eggs can cause cysticercosis, including in the brain — a major cause of epilepsy in India.",
+      "points": [
+        "<b>Agents:</b> Taenia saginata (beef tapeworm) and Taenia solium (pork tapeworm).",
+        "<b>Hosts:</b> man is the definitive host for both; cattle (saginata) and pigs (solium) are intermediate hosts carrying cysticerci in muscle.",
+        "<b>Transmission:</b> eating raw or undercooked 'measly' beef or pork gives intestinal taeniasis; swallowing T. solium eggs (faecal–oral or autoinfection) gives cysticercosis.",
+        "<b>Incubation period:</b> 8–14 weeks for the adult worm.",
+        "<b>Clinical:</b> intestinal infection is often mild (passing segments, vague abdominal symptoms); neurocysticercosis causes seizures and raised intracranial pressure.",
+        "<b>Treatment:</b> praziquantel or niclosamide for the adult worm; albendazole (or praziquantel) for cysticercosis, with steroids as needed.",
+        "<b>Control:</b> meat inspection, thorough cooking or freezing of meat, sanitary latrines, keeping pigs away from human faeces, treating carriers, health education."
+      ],
+      "cards": [
+        {"f": "Which Taenia causes cysticercosis?", "b": "Taenia solium (pork tapeworm) — via ingestion of its eggs."},
+        {"f": "Intermediate host of T. saginata?", "b": "Cattle."},
+        {"f": "Incubation period for adult tapeworm?", "b": "8–14 weeks."}
+      ],
+      "quiz": [
+        {"q": "A vegetarian develops neurocysticercosis. Most likely route?", "o": ["Eating pork", "Ingesting T. solium eggs in contaminated food or water", "Mosquito bite", "Dog bite"], "a": 1, "why": "Cysticercosis comes from eggs, not from meat, so vegetarians can get it."},
+        {"q": "Drug of choice for neurocysticercosis:", "o": ["Albendazole", "Chloroquine", "DEC", "Ivermectin"], "a": 0, "why": "Albendazole is first choice for cysticercosis."}
+      ]
+    },
+    {
+      "h": "Hydatid Disease",
+      "id": "hydatid",
+      "intro": "Hydatid disease is a cyclozoonosis of dogs and grazing animals. People are accidental intermediate hosts who swallow tapeworm eggs from dogs and develop slow-growing cysts, mostly in the liver and lungs.",
+      "points": [
+        "<b>Agent:</b> larval stage of Echinococcus granulosus (cystic hydatid); E. multilocularis causes alveolar disease.",
+        "<b>Cycle:</b> dog (definitive host, adult worm in gut) → eggs in dog faeces → sheep, cattle, goats (intermediate hosts) → dogs eat raw offal with cysts.",
+        "<b>Man:</b> infected by close contact with dogs or by food and water contaminated with dog faeces; a dead-end intermediate host.",
+        "<b>Incubation period:</b> months to years, depending on number, site and growth of cysts.",
+        "<b>Clinical:</b> liver (most common) and lung cysts; rupture can cause anaphylaxis and spread.",
+        "<b>Control:</b> do not feed raw offal to dogs; safe disposal at slaughterhouses; deworming dogs with praziquantel; handwashing after handling dogs; treatment by surgery or PAIR with albendazole."
+      ],
+      "cards": [
+        {"f": "Definitive host of Echinococcus granulosus?", "b": "The dog."},
+        {"f": "Commonest site of hydatid cyst in man?", "b": "Liver, followed by lungs."},
+        {"f": "Key control measure at slaughterhouses?", "b": "Prevent dogs from eating raw infected offal."}
+      ],
+      "order": {"q": "Order the life cycle of E. granulosus", "items": ["Adult worm in dog intestine", "Eggs passed in dog faeces", "Eggs swallowed by sheep/cattle (or man)", "Hydatid cyst forms in organs", "Dog eats raw infected offal"]},
+      "quiz": [
+        {"q": "Man acquires hydatid disease by:", "o": ["Eating undercooked mutton", "Swallowing eggs from dog faeces", "Mosquito bite", "Drinking raw milk"], "a": 1, "why": "Man is an intermediate host and gets infected from eggs, not meat."}
+      ]
+    },
+    {
+      "h": "Leishmaniasis",
+      "id": "leishmaniasis",
+      "intro": "Leishmaniasis is a sandfly-borne protozoal disease. In India, kala-azar (visceral leishmaniasis) is concentrated in Bihar, Jharkhand, West Bengal and Uttar Pradesh and is targeted for elimination. Post-kala-azar dermal leishmaniasis (PKDL) keeps transmission alive.",
+      "points": [
+        "<b>Agents and forms:</b> L. donovani — visceral (kala-azar) and PKDL; L. tropica — cutaneous (oriental sore, mainly in the dry north-west); L. braziliensis — mucocutaneous (Americas).",
+        "<b>Reservoir:</b> in Indian kala-azar man is the only known reservoir (anthroponosis); dogs and wild animals are reservoirs elsewhere.",
+        "<b>Vector:</b> female sandfly Phlebotomus argentipes in India; breeds in cracks in mud walls and damp, organic soil; short flight range, bites at night.",
+        "<b>Incubation period:</b> usually 1–4 months (10 days to 2 years).",
+        "<b>Kala-azar features:</b> long fever, massive splenomegaly, hepatomegaly, anaemia, weight loss, darkening of skin. Diagnosis by rK39 rapid test or tissue aspirate.",
+        "<b>Treatment (India, 2017):</b> single-dose liposomal amphotericin B 10 mg/kg IV for all ages; miltefosine-based combinations are alternatives (miltefosine not in pregnancy).",
+        "<b>Elimination:</b> target fewer than 1 case per 10,000 population at block level; tools are early case detection and complete treatment, indoor residual spraying, and management of PKDL. Final cure is judged 6 months after treatment (per Park 27th ed.; check current guidelines)."
+      ],
+      "cards": [
+        {"f": "Vector of kala-azar in India?", "b": "The sandfly Phlebotomus argentipes."},
+        {"f": "Elimination target for kala-azar?", "b": "Annual incidence below 1 per 10,000 population at block level."},
+        {"f": "Single-dose treatment used in India?", "b": "Liposomal amphotericin B 10 mg/kg IV."},
+        {"f": "Why is PKDL important?", "b": "Skin lesions harbour parasites and act as a reservoir for sandflies."}
+      ],
+      "match": {"q": "Match the Leishmania species to its disease", "pairs": [["L. donovani", "Kala-azar (visceral)"], ["L. tropica", "Oriental sore (cutaneous)"], ["L. braziliensis", "Mucocutaneous leishmaniasis"]]},
+      "quiz": [
+        {"q": "Reservoir of kala-azar in India is:", "o": ["Dog", "Man", "Rodent", "Cattle"], "a": 1, "why": "Indian kala-azar is anthroponotic — man is the only known reservoir."},
+        {"q": "Sandflies breed mainly in:", "o": ["Stored clean water", "Cracks in mud walls and damp soil", "Paddy fields", "Tree holes"], "a": 1, "why": "They lay eggs in moist, organic-rich crevices."}
+      ]
+    },
+    {
+      "h": "Trachoma",
+      "id": "trachoma",
+      "intro": "Trachoma is a chronic chlamydial infection of the eye that, through repeated infection and scarring, turns eyelashes inwards and blinds. It thrives where water is scarce, faces are dirty and flies abound. India has been declared free of trachoma as a public health problem (check current WHO status).",
+      "points": [
+        "<b>Agent:</b> Chlamydia trachomatis (serotypes A, B, Ba, C); other bacteria may add to the disease.",
+        "<b>Spread:</b> eye-to-eye contact via fingers, shared towels and cloths, and eye-seeking flies; children are the main reservoir.",
+        "<b>Incubation period:</b> 5–12 days.",
+        "<b>Natural history:</b> follicular inflammation → conjunctival scarring → trichiasis/entropion → corneal abrasion, ulcer, opacity and blindness.",
+        "<b>Field diagnosis:</b> at least two of: follicles on the upper tarsal conjunctiva, limbal follicles or Herbert's pits, typical conjunctival scarring, vascular pannus on the upper limbus.",
+        "<b>WHO simplified grading:</b> TF (follicular), TI (intense), TS (scarring), TT (trichiasis), CO (corneal opacity).",
+        "<b>Control:</b> the WHO SAFE strategy — Surgery for trichiasis, Antibiotics (tetracycline 1% eye ointment, or oral azithromycin; mass or selective treatment), Facial cleanliness, Environmental improvement (water, sanitation, fly control)."
+      ],
+      "cards": [
+        {"f": "Incubation period of trachoma?", "b": "5–12 days."},
+        {"f": "What does SAFE stand for?", "b": "Surgery, Antibiotics, Facial cleanliness, Environmental improvement."},
+        {"f": "Grade TT in WHO grading?", "b": "Trachomatous trichiasis — at least one eyelash rubs on the eyeball."}
+      ],
+      "order": {"q": "Order the WHO simplified trachoma grades from early to late", "items": ["TF – trachomatous inflammation, follicular", "TI – trachomatous inflammation, intense", "TS – trachomatous scarring", "TT – trachomatous trichiasis", "CO – corneal opacity"]},
+      "quiz": [
+        {"q": "The 'F' in SAFE stands for:", "o": ["Fly spraying", "Facial cleanliness", "Follow-up", "Fluorescein"], "a": 1, "why": "Face washing, especially of children, cuts eye-to-eye spread."},
+        {"q": "Herbert's pits are seen at the:", "o": ["Lower fornix", "Limbus", "Optic disc", "Lens"], "a": 1, "why": "They are healed limbal follicles, a sign of trachoma."}
+      ]
+    },
+    {
+      "h": "Tetanus",
+      "id": "tetanus",
+      "intro": "Tetanus is caused by the toxin of a soil bacterium entering wounds. It is not passed between people, and active immunisation protects fully. India has eliminated maternal and neonatal tetanus, and keeping it that way depends on high vaccine coverage and clean deliveries.",
+      "points": [
+        "<b>Agent:</b> Clostridium tetani, an anaerobic spore-former; its exotoxin (tetanospasmin) causes muscle rigidity and spasms — trismus, risus sardonicus, opisthotonus.",
+        "<b>Reservoir:</b> soil and the intestines of animals and man; spores survive for years.",
+        "<b>Entry:</b> puncture wounds, burns, injections, unclean delivery or cord care, ear infections, abortion.",
+        "<b>Incubation period:</b> usually 6–10 days (1 day to several months); shorter incubation means worse prognosis.",
+        "<b>Types:</b> traumatic, puerperal, otogenic, post-abortal, and tetanus neonatorum.",
+        "<b>Immunisation:</b> the aim is a protective antitoxin level of about 0.01 IU/ml throughout life; tetanus toxoid in DPT/pentavalent for children, Td for adolescents and pregnant women (Td replaced TT; check current UIP).",
+        "<b>Wound prophylaxis:</b> clean the wound; then by immunity — A: full course/booster within 5 years — nothing more (antibiotic only if needed); B: 5–10 years — one toxoid booster; C: over 10 years — toxoid booster, plus immunoglobulin for high-risk wounds; D: not immunised or unknown — full toxoid course plus human tetanus immunoglobulin 250 IU.",
+        "<b>MNTE:</b> elimination means a neonatal tetanus rate below 1 per 1000 live births in each district; India was validated in 2015 (per Park 27th ed.)."
+      ],
+      "cards": [
+        {"f": "Protective antitoxin level for tetanus?", "b": "About 0.01 IU per ml of serum."},
+        {"f": "Dose of human tetanus immunoglobulin?", "b": "250 IU for all ages; protects for 30 days or more."},
+        {"f": "Incubation period of tetanus?", "b": "Usually 6–10 days."},
+        {"f": "Definition of neonatal tetanus elimination?", "b": "Below 1 per 1000 live births, in each and every district."}
+      ],
+      "table": {"head": ["Immunity status", "Clean minor wound", "Other (tetanus-prone) wound"], "rows": [["A: full course or booster < 5 years", "Nothing", "Nothing (antibiotic if needed)"], ["B: full course or booster 5–10 years", "Nothing", "Toxoid 1 dose"], ["C: full course or booster > 10 years", "Toxoid 1 dose", "Toxoid 1 dose + HTIG"], ["D: not immunised / unknown", "Full toxoid course", "Full toxoid course + HTIG"]]},
+      "quiz": [
+        {"q": "A labourer with a dirty wound had his last tetanus booster 12 years ago. Best action?", "o": ["Nothing", "Toxoid booster only", "Toxoid booster plus human tetanus immunoglobulin", "Antibiotic only"], "a": 2, "why": "Category C with a tetanus-prone wound needs both active and passive protection."},
+        {"q": "Tetanus is NOT:", "o": ["Vaccine preventable", "Communicable from person to person", "Caused by an exotoxin", "Linked to soil"], "a": 1, "why": "It is infectious but not communicable — no person-to-person spread."}
+      ]
+    },
+    {
+      "h": "Leprosy",
+      "id": "leprosy",
+      "intro": "Leprosy is a chronic mycobacterial disease of skin and peripheral nerves. Multidrug therapy cures it, but delayed diagnosis leaves deformity and stigma. India reached elimination as a public health problem nationally, yet still reports the largest number of new cases globally.",
+      "points": [
+        "<b>Agent:</b> Mycobacterium leprae (Hansen's bacillus), acid-fast, very slow growing; it has not been cultured on artificial media.",
+        "<b>Reservoir and spread:</b> untreated multibacillary patients are the main source; spread mainly by droplets from the nose, and skin contact over long periods.",
+        "<b>Incubation period:</b> long — average 3–5 years, sometimes up to 20 years.",
+        "<b>Classification for treatment (WHO):</b> paucibacillary (1–5 skin lesions, smear negative) vs multibacillary (6 or more lesions, or any smear-positive case). Ridley–Jopling spectrum: TT, BT, BB, BL, LL.",
+        "<b>Cardinal signs:</b> hypopigmented or reddish skin patch with definite loss of sensation; thickened or tender peripheral nerve; acid-fast bacilli in skin smear.",
+        "<b>MDT (adult):</b> MB — rifampicin 600 mg and clofazimine 300 mg once monthly supervised, plus dapsone 100 mg and clofazimine 50 mg daily, for 12 months. PB — rifampicin 600 mg monthly supervised plus dapsone 100 mg daily for 6 months (per Park 27th ed.; check current NLEP regimen).",
+        "<b>India's indicators:</b> prevalence rate 0.41 per 10,000 (March 2021), annual new case detection about 4.56 per lakh; elimination means prevalence below 1 per 10,000. Watch proportions of MB, female, child and grade 2 disability cases.",
+        "<b>Control (NLEP):</b> early detection (active case detection campaigns), MDT, disability prevention and medical rehabilitation, chemoprophylaxis of contacts with single-dose rifampicin, and fighting stigma."
+      ],
+      "cards": [
+        {"f": "Definition of leprosy elimination as a public health problem?", "b": "Registered prevalence below 1 case per 10,000 population."},
+        {"f": "MB versus PB leprosy (WHO operational)?", "b": "PB: 1–5 skin lesions and smear negative. MB: 6+ lesions or any positive smear."},
+        {"f": "Duration of MDT for MB leprosy?", "b": "12 months."},
+        {"f": "Incubation period of leprosy?", "b": "Average 3–5 years; can be up to 20 years."}
+      ],
+      "match": {"q": "Match the MDT drug to how it is given in MB leprosy", "pairs": [["Rifampicin 600 mg", "Once monthly, supervised"], ["Dapsone 100 mg", "Daily, self-administered"], ["Clofazimine 300 mg", "Once monthly, supervised"], ["Clofazimine 50 mg", "Daily, self-administered"]]},
+      "quiz": [
+        {"q": "A patient has 8 anaesthetic patches and a negative smear. Classify:", "o": ["Paucibacillary", "Multibacillary", "Indeterminate only", "Not leprosy"], "a": 1, "why": "Six or more lesions make it MB even with a negative smear."},
+        {"q": "Main route of transmission of leprosy:", "o": ["Insect bite", "Nasal droplets from untreated patients", "Contaminated food", "Blood transfusion"], "a": 1, "why": "Nasal discharge of untreated MB patients is the chief source."}
+      ]
+    },
+    {
+      "h": "Sexually Transmitted Diseases",
+      "id": "std",
+      "intro": "STDs (now called STIs) are a large group of infections spread mainly by sexual contact. They cause infertility, ectopic pregnancy, congenital infection and greatly raise HIV risk. Because many agents cause overlapping symptoms, primary care uses the syndromic approach.",
+      "points": [
+        "<b>Main agents:</b> bacterial — syphilis (Treponema pallidum), gonorrhoea (Neisseria gonorrhoeae), chancroid (Haemophilus ducreyi), chlamydial infection and lymphogranuloma venereum (C. trachomatis), donovanosis; viral — HIV, herpes simplex, HPV, hepatitis B; protozoal — trichomoniasis.",
+        "<b>Syphilis:</b> painless hard chancre (primary), rash and mucous patches (secondary), latent phase, late cardiovascular and neurological lesions; congenital syphilis is preventable by antenatal screening. Benzathine penicillin is the mainstay.",
+        "<b>Gonorrhoea:</b> urethritis with discharge in men, often silent in women; complications include PID and neonatal conjunctivitis.",
+        "<b>Chlamydia:</b> often symptomless; causes urethritis, cervicitis, PID and newborn conjunctivitis; treated with doxycycline or azithromycin.",
+        "<b>Syndromic approach:</b> treat all likely causes of a syndrome (urethral discharge, vaginal discharge, genital ulcer, lower abdominal pain, inguinal bubo, neonatal conjunctivitis) at the first visit, without waiting for lab results.",
+        "<b>Control:</b> early case detection and treatment, contact tracing and partner treatment, condoms, health education, antenatal syphilis screening, targeted interventions for high-risk groups, monitoring and evaluation."
+      ],
+      "cards": [
+        {"f": "Why use the syndromic approach?", "b": "Treats the common causes of a syndrome at the first visit — no lab delay, fewer lost patients, broken transmission chain."},
+        {"f": "Causative agent of chancroid?", "b": "Haemophilus ducreyi — painful soft sore."},
+        {"f": "Treatment of choice for syphilis?", "b": "Benzathine penicillin."},
+        {"f": "Why do STIs matter for HIV control?", "b": "Genital ulcers and inflammation raise the risk of getting and passing HIV."}
+      ],
+      "match": {"q": "Match the STI to its agent", "pairs": [["Syphilis", "Treponema pallidum"], ["Chancroid", "Haemophilus ducreyi"], ["Lymphogranuloma venereum", "Chlamydia trachomatis L serovars"], ["Trichomoniasis", "Trichomonas vaginalis"]]},
+      "quiz": [
+        {"q": "A painless, indurated genital ulcer suggests:", "o": ["Chancroid", "Primary syphilis", "Herpes", "Gonorrhoea"], "a": 1, "why": "The syphilitic chancre is hard and painless; chancroid is soft and painful."},
+        {"q": "Contact tracing in STI control aims to:", "o": ["Punish patients", "Find and treat infected partners", "Collect statistics only", "Replace treatment"], "a": 1, "why": "Treating partners prevents reinfection and onward spread."}
+      ]
+    },
+    {
+      "h": "Yaws",
+      "id": "yaws",
+      "intro": "Yaws is a non-venereal treponemal infection of children in warm, humid, poor areas, spread by skin contact. India was the first country WHO declared free of yaws, in 2016 — a public health success story.",
+      "points": [
+        "<b>Agent:</b> Treponema pertenue; related endemic treponematoses include endemic syphilis (bejel) and pinta.",
+        "<b>Spread:</b> direct contact of skin lesions with broken skin; mainly children under 15 in crowded, unhygienic settings.",
+        "<b>Incubation period:</b> 9–90 days (average 21 days).",
+        "<b>Clinical:</b> early yaws — the 'mother yaw' (a papilloma at the entry site) followed by widespread skin lesions; late yaws — destructive lesions of skin, bone and cartilage.",
+        "<b>Treatment:</b> single oral azithromycin 30 mg/kg (max 2 g), or benzathine penicillin 1.2 million units (0.6 million under 10 years) for cases and contacts.",
+        "<b>Control:</b> total, juvenile or selective mass treatment depending on prevalence (total mass treatment if clinically active yaws exceeds 10%); improved hygiene and surveillance. India reported no cases after 2003 and was certified yaws-free in 2016 (check current WHO status)."
+      ],
+      "cards": [
+        {"f": "Agent of yaws?", "b": "Treponema pertenue."},
+        {"f": "Oral treatment of yaws?", "b": "Single dose azithromycin 30 mg/kg (maximum 2 g)."},
+        {"f": "What is the 'mother yaw'?", "b": "The first papillomatous lesion at the site of entry."}
+      ],
+      "quiz": [
+        {"q": "Total mass treatment for yaws is advised when active yaws prevalence exceeds:", "o": ["1%", "5%", "10%", "50%"], "a": 2, "why": "Hyperendemic areas (over 10%) treat the whole population."},
+        {"q": "Yaws spreads mainly by:", "o": ["Sexual contact", "Skin-to-skin contact", "Mosquitoes", "Water"], "a": 1, "why": "It is a non-venereal disease spread through contact with skin lesions."}
+      ]
+    },
+    {
+      "h": "HIV/AIDS",
+      "id": "hiv-aids",
+      "intro": "HIV is a retrovirus that slowly destroys CD4 T-helper cells, leading to AIDS and opportunistic infections. There is no cure or vaccine, but lifelong antiretroviral therapy lets people live normal lives and stops onward spread. India runs one of the world's largest free ART programmes under NACO.",
+      "points": [
+        "<b>Agent:</b> human immunodeficiency virus (HIV-1, worldwide; HIV-2, mainly West Africa), an RNA retrovirus with reverse transcriptase; it targets CD4+ T lymphocytes.",
+        "<b>Transmission:</b> unprotected sex (commonest), infected blood and blood products, shared needles, mother to child (pregnancy, delivery, breastfeeding). Not spread by casual contact, food, water or insects.",
+        "<b>Window period:</b> antibodies usually appear 2–12 weeks after infection; the person can test negative yet be highly infectious.",
+        "<b>Incubation to AIDS:</b> uncertain and long — months to 10 years or more.",
+        "<b>Natural history:</b> acute seroconversion illness → long asymptomatic phase → persistent generalised lymphadenopathy → symptomatic disease → AIDS. WHO clinical staging has 4 stages.",
+        "<b>Global burden 2021:</b> about 38.4 million living with HIV; the 95-95-95 targets ask that 95% know their status, 95% of them are on ART and 95% of those are virally suppressed (per Park 27th ed.).",
+        "<b>ART (NACO 2021):</b> treat all diagnosed persons regardless of CD4 count; preferred first line is tenofovir + lamivudine + dolutegravir (TLD).",
+        "<b>Prevention:</b> condoms, safe blood, needle exchange and opioid substitution, PPTCT, targeted interventions for key populations, universal precautions, and post-exposure prophylaxis started as early as possible for 28 days."
+      ],
+      "cards": [
+        {"f": "What is the window period in HIV?", "b": "Time after infection (about 2–12 weeks) before antibodies are detectable; tests can be negative while the person is infectious."},
+        {"f": "95-95-95 targets?", "b": "95% of PLHIV know their status, 95% of those are on ART, 95% of those are virally suppressed."},
+        {"f": "Preferred first-line ART in India (NACO 2021)?", "b": "Tenofovir + Lamivudine + Dolutegravir (TLD)."},
+        {"f": "Target cell of HIV?", "b": "CD4+ T-helper lymphocytes."}
+      ],
+      "order": {"q": "Order the natural history of untreated HIV infection", "items": ["Initial infection and acute seroconversion illness", "Asymptomatic carrier state", "Persistent generalised lymphadenopathy", "Symptomatic HIV disease (AIDS-related complex)", "AIDS with opportunistic infections"]},
+      "quiz": [
+        {"q": "When should ART start in a newly diagnosed adult under NACO 2021?", "o": ["Only if CD4 < 200", "Only if CD4 < 350", "As soon as possible regardless of CD4", "Only in WHO stage 4"], "a": 2, "why": "'Treat all' policy — ART for everyone diagnosed, irrespective of CD4 count or stage."},
+        {"q": "HIV is NOT transmitted by:", "o": ["Breastfeeding", "Sharing needles", "Mosquito bites", "Blood transfusion"], "a": 2, "why": "Insects do not transmit HIV."}
+      ]
+    },
+    {
+      "h": "Emerging and Re-emerging Infectious Diseases",
+      "id": "emerging",
+      "intro": "New infections keep appearing and old ones return, often resistant to drugs. COVID-19 showed how quickly one new virus can halt the world. Understanding why diseases emerge helps plan surveillance and preparedness.",
+      "points": [
+        "<b>Definition:</b> emerging infections are those whose incidence in humans has risen in the last two decades or threatens to rise soon; this includes newly appearing infections and known diseases spreading to new places.",
+        "<b>Drivers:</b> unplanned urbanisation, crowding and population growth, poor sanitation, weak public health systems, antibiotic resistance, more human contact with vectors and animal reservoirs, fast international travel, and microbial mutation.",
+        "<b>Recent examples:</b> COVID-19 (declared a pandemic by WHO on 11 March 2020), mpox outside endemic areas (2022), tomato flu in Kerala children (2022), Ebola (filovirus; fatality up to 70%; spread by body fluids, not air or water; incubation 2–21 days), Nipah.",
+        "<b>Others:</b> hantavirus pulmonary syndrome (rodents), E. coli O157:H7 (undercooked beef, raw milk), Vibrio cholerae O139 (first in India, 1992), avian influenza H5N1, SARS (2002–03), pandemic influenza A H1N1 (2009).",
+        "<b>Re-emerging:</b> diseases once under control that have come back, such as TB, malaria, dengue, cholera and plague, often helped by drug resistance.",
+        "<b>Response:</b> strong surveillance (IDSP in India), laboratory networks, International Health Regulations, One Health, rational antibiotic use and preparedness planning."
+      ],
+      "cards": [
+        {"f": "Give four drivers of emerging infections.", "b": "Unplanned urbanisation, overcrowding, antibiotic resistance, rapid international travel (also poor sanitation, microbial mutation, contact with reservoirs)."},
+        {"f": "Which new cholera serogroup arose in India in 1992?", "b": "Vibrio cholerae O139 (Bengal)."},
+        {"f": "Is Ebola infectious during its incubation period?", "b": "No — and asymptomatic people do not transmit it; spread is through body fluids of sick people."}
+      ],
+      "match": {"q": "Match the emerging infection to its source or feature", "pairs": [["Hantavirus pulmonary syndrome", "Rodents (deer mice)"], ["E. coli O157:H7", "Undercooked beef and raw milk"], ["Nipah", "Fruit bats"], ["Ebola", "Body fluids of sick patients"]]},
+      "quiz": [
+        {"q": "COVID-19 was declared a pandemic by WHO on:", "o": ["31 Dec 2019", "30 Jan 2020", "11 Mar 2020", "5 May 2023"], "a": 2, "why": "WHO characterised it as a pandemic on 11 March 2020."},
+        {"q": "Which is a re-emerging rather than new disease?", "o": ["COVID-19", "Tuberculosis", "SARS", "Nipah"], "a": 1, "why": "TB was declining but has returned, aided by HIV and drug resistance."}
+      ]
+    },
+    {
+      "h": "Hospital-Acquired Infection",
+      "id": "hai",
+      "intro": "Hospital-acquired (nosocomial) infections are caught during health care and were not present or incubating at admission. A high rate signals poor quality of care. Most are preventable, with handwashing at the top of the list.",
+      "points": [
+        "<b>Definition:</b> infection acquired in hospital care, not present or incubating at admission; as a rule, infection that shows up after the first 48 hours of the stay is counted. Staff and visitors can acquire them too.",
+        "<b>Four commonest:</b> urinary tract infection, surgical site infection, pneumonia and primary bloodstream infection — each linked to a device or procedure.",
+        "<b>Simplified surveillance criteria:</b> surgical site — pus, abscess or spreading cellulitis within a month of operation; UTI — positive culture with at least 10<sup>5</sup> bacteria/ml; septicaemia — fever or rigors with a positive blood culture.",
+        "<b>Three angles:</b> sources (patients, staff carriers such as nasal Staphylococcus aureus, and the environment), routes (contact, droplets, airborne particles, dust, procedures like catheterisation), and recipients (the very ill, those on steroids, ICU, urology, geriatric and newborn units).",
+        "<b>Preventive measures:</b> isolation, keeping sick staff off duty, hand hygiene (WHO 'Clean Care is Safer Care', 2009), dust control by wet mopping and vacuuming, disinfection and sterilisation, control of droplet spread, barrier nursing, and a hospital infection control committee.",
+        "<b>Standard precautions:</b> treat all blood and body fluids as potentially infectious; gloves, and gown, mask and eye protection when splashes are likely; safe sharps disposal.",
+        "<b>Device bundles:</b> for catheters — limit duration, aseptic insertion, closed drainage; for surgery — good technique, short pre-operative stay, appropriate timing of antibiotic prophylaxis."
+      ],
+      "cards": [
+        {"f": "Time cut-off for calling an infection nosocomial?", "b": "Usually appearing more than 48 hours after admission (not present or incubating at admission)."},
+        {"f": "Single most important measure against cross-infection?", "b": "Hand hygiene — handwashing or alcohol-based hand rub."},
+        {"f": "Four commonest hospital-acquired infections?", "b": "UTI, surgical site infection, pneumonia, primary bloodstream infection."},
+        {"f": "Urine culture threshold for nosocomial UTI?", "b": "At least 10^5 bacteria per ml (1 or 2 species)."}
+      ],
+      "match": {"q": "Match the source of hospital infection to its example", "pairs": [["Patient", "Discharging wound or open TB"], ["Staff", "Nasal carrier of Staphylococcus aureus"], ["Environment", "Dust, linen, sinks, door handles"], ["Procedure", "Urinary catheterisation"]]},
+      "quiz": [
+        {"q": "Which measure is proven to reduce catheter-associated UTI?", "o": ["Daily bladder irrigation", "Closed drainage and limiting catheter duration", "Antiseptic in the drainage bag", "Routine systemic antibiotics"], "a": 1, "why": "Closed drainage, aseptic insertion and early removal work; irrigation and routine antibiotics do not."},
+        {"q": "Hospital dust is best controlled by:", "o": ["Dry sweeping", "Wet mopping and vacuum cleaning", "Fans", "Opening windows only"], "a": 1, "why": "Dry sweeping raises dust laden with microbes; wet methods suppress it."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": "epi-08",
+  "book": "gordis",
+  "n": 8,
+  "title": "Cohort Studies",
+  "summary": "How cohort studies compare disease incidence in exposed and unexposed groups, prospective versus retrospective designs, landmark examples like Framingham, their biases, and nested case-control and case-cohort designs.",
+  "news": ["cohort study", "framingham", "birth cohort", "longitudinal study", "lasi", "ukbiobank", "cardiovascular risk", "prospective study"],
+  "pages": "PDF pages 192–206",
+  "sections": [
+    {
+      "h": "Design of a Cohort Study",
+      "id": "design",
+      "intro": "A cohort study starts with people free of the disease, classified by exposure. We follow them over time and compare how many develop the disease in each group. It mirrors how we naturally think about cause and effect.",
+      "points": [
+        "Start with a disease-free population; classify into <b>exposed</b> and <b>unexposed</b>.",
+        "Follow both groups and count new cases: incidence in exposed = a/(a + b); in unexposed = c/(c + d).",
+        "If exposure is linked to disease, incidence will be higher in the exposed.",
+        "Measure of association: <b>relative risk (RR)</b> = incidence in exposed ÷ incidence in unexposed.",
+        "Cohort studies are observational: the investigator does <b>not</b> assign exposure, unlike a trial.",
+        "Temporality is clear because exposure is measured before disease develops."
+      ],
+      "cards": [
+        {"f": "Starting point of a cohort study?", "b": "Disease-free people classified by exposure status."},
+        {"f": "Main measure of association in cohort studies?", "b": "Relative risk (risk ratio)."},
+        {"f": "How does a cohort differ from an RCT?", "b": "In a cohort, exposure is not assigned by the investigator."},
+        {"f": "Worked: 30/1,000 smokers and 10/1,000 non-smokers develop CHD. RR?", "b": "0.03/0.01 = 3."}
+      ],
+      "order": {"q": "Order the steps of a cohort study", "items": ["Select a disease-free population", "Classify members as exposed or unexposed", "Follow both groups over time", "Count new cases in each group", "Compare incidence (relative risk)"]},
+      "quiz": [
+        {"q": "Incidence of lung disease is 40/1,000 in stone-quarry workers and 8/1,000 in other workers. RR?", "o": ["32", "5", "0.2", "48"], "a": 1, "why": "RR = 40/8 = 5."}
+      ],
+      "lesson": "cohort"
+    },
+    {
+      "h": "Selection of Study Populations",
+      "id": "selection",
+      "intro": "There are two ways to assemble a cohort. We can select people by exposure, or select a whole defined population and let exposure status emerge. Each has its uses.",
+      "points": [
+        "<b>Select by exposure:</b> choose an exposed group (e.g. radiology technicians, pesticide sprayers) and a comparable unexposed group.",
+        "Useful for <b>rare exposures</b>, such as occupational or environmental hazards.",
+        "<b>Select a defined population:</b> e.g. residents of one town, then measure many exposures at baseline (Framingham approach).",
+        "A defined population allows study of multiple exposures.",
+        "The unexposed group should resemble the exposed group in everything except exposure."
+      ],
+      "cards": [
+        {"f": "Two ways to select a cohort?", "b": "By exposure status, or by choosing a defined population and measuring exposures."},
+        {"f": "Advantage of selecting a defined population?", "b": "Many exposures can be studied, not just one."}
+      ],
+      "quiz": [
+        {"q": "To study health effects of a rare exposure like arsenic in groundwater, the best cohort approach is:", "o": ["Select a random town", "Select an exposed group and a comparable unexposed group", "Case-control only", "Ecologic comparison"], "a": 1, "why": "Selecting by exposure ensures enough exposed people."}
+      ]
+    },
+    {
+      "h": "Types of Cohort Studies",
+      "id": "types",
+      "intro": "The difference between prospective and retrospective cohorts is <b>when</b> the study begins relative to the outcome. In both, the logic runs from exposure to outcome.",
+      "points": [
+        "<b>Prospective (concurrent) cohort:</b> exposure identified now; follow into the future for outcomes.",
+        "Prospective studies give good exposure data but take years and are costly.",
+        "<b>Retrospective (historical) cohort:</b> exposure identified from past records; outcomes already happened and are ascertained now.",
+        "Example: workers' exposure from 1990s factory records, with cancer outcomes traced up to today.",
+        "Retrospective cohorts are faster and cheaper but rely on records of uneven quality.",
+        "<b>Ambidirectional:</b> combines both—historical exposure data plus further follow-up.",
+        "Neither type involves random assignment of exposure."
+      ],
+      "cards": [
+        {"f": "Key difference between prospective and retrospective cohorts?", "b": "Calendar timing: whether outcomes have already occurred when the study starts."},
+        {"f": "Main advantage of retrospective cohort?", "b": "Quicker and cheaper; uses existing records."},
+        {"f": "Main problem of retrospective cohort?", "b": "Past records may be incomplete or inaccurate about exposure and confounders."}
+      ],
+      "match": {"q": "Prospective or retrospective cohort?", "pairs": [["Enrol pregnant women now and follow their babies", "Prospective"], ["Use 2005 mill records to study current lung disease", "Retrospective"], ["Recruit adults in 2025 and track diabetes to 2040", "Prospective"], ["Trace outcomes of 1984 Bhopal gas exposure using old registers", "Retrospective"]]},
+      "quiz": [
+        {"q": "A study uses army medical records from 1995 to classify soldiers by smoking and checks their present-day heart disease. Design?", "o": ["Prospective cohort", "Retrospective cohort", "Case-control", "Cross-sectional"], "a": 1, "why": "Exposure and outcome are both in the past relative to study start, but logic runs exposure → outcome."}
+      ]
+    },
+    {
+      "h": "Examples of Cohort Studies",
+      "id": "examples",
+      "intro": "Two examples show the cohort method at work. Framingham followed a town's adults to discover heart-disease risk factors. A study of infertility-clinic women tested whether progesterone deficiency raises breast cancer risk.",
+      "points": [
+        "<b>Framingham Study</b> (started 1948, Massachusetts): followed adults aged about 30–62 for heart disease.",
+        "Framingham identified major CHD risk factors: high blood pressure, raised cholesterol, smoking, obesity, diabetes, inactivity.",
+        "The term 'risk factor' itself became popular through Framingham.",
+        "<b>Breast cancer and progesterone deficiency:</b> women from an infertility clinic were grouped by hormonal cause of infertility, then followed retrospectively to see breast cancer incidence.",
+        "Women with progesterone deficiency had higher premenopausal breast cancer risk in that study.",
+        "Indian parallels: the Longitudinal Ageing Study in India (LASI) and birth-cohort studies in Pune and Vellore."
+      ],
+      "cards": [
+        {"f": "When and where did the Framingham Study start?", "b": "1948, Framingham, Massachusetts, USA."},
+        {"f": "Three CHD risk factors found by Framingham?", "b": "Hypertension, high cholesterol, smoking (also diabetes, obesity, inactivity)."},
+        {"f": "Design of the progesterone-deficiency breast cancer study?", "b": "Retrospective cohort of infertility-clinic patients grouped by cause of infertility."}
+      ],
+      "quiz": [
+        {"q": "Framingham selected its cohort by:", "o": ["Exposure status", "A defined population (town residents)", "Disease status", "Random assignment"], "a": 1, "why": "It enrolled residents and measured many exposures."}
+      ]
+    },
+    {
+      "h": "Cohort Studies for Investigating Childhood Health and Disease",
+      "id": "childhood-cohorts",
+      "intro": "Birth cohorts follow children from pregnancy or birth. They capture early-life exposures that may shape health decades later. Timing of exposure measurement is the key choice.",
+      "points": [
+        "Cohorts can start at conception, during pregnancy, or at birth.",
+        "Starting at birth measures infant exposures but misses earlier prenatal ones.",
+        "Starting near conception captures prenatal exposures (e.g. maternal nutrition, infection, smoking).",
+        "Long follow-up is needed; losses to follow-up are a big threat.",
+        "Links to the 'developmental origins of health and disease' idea—e.g. low birth weight and adult diabetes (Barker hypothesis), studied in Indian cohorts such as Pune Maternal Nutrition Study."
+      ],
+      "cards": [
+        {"f": "Why start a child cohort at conception rather than birth?", "b": "To capture prenatal exposures that may influence later health."},
+        {"f": "Biggest practical threat in long birth cohorts?", "b": "Loss to follow-up."}
+      ],
+      "quiz": [
+        {"q": "To study effects of maternal anaemia in early pregnancy on child IQ, the cohort should start:", "o": ["At school entry", "At birth", "Near conception / early pregnancy", "In adulthood"], "a": 2, "why": "Exposure occurs early in pregnancy and must be measured then."}
+      ]
+    },
+    {
+      "h": "Potential Biases in Cohort Studies",
+      "id": "biases",
+      "intro": "Cohort studies are not bias-free. Who joins, who drops out, and how outcomes are judged can all distort the RR.",
+      "points": [
+        "<b>Selection bias:</b> participation or non-response related to both exposure and outcome.",
+        "<b>Loss to follow-up:</b> if losses differ by exposure and outcome, RR is biased.",
+        "<b>Information bias:</b> quality of exposure or outcome data differs between groups.",
+        "If those judging outcomes know exposure status, they may look harder for disease in the exposed—<b>blind outcome assessors</b>.",
+        "<b>Non-differential misclassification</b> tends to bias RR toward 1.",
+        "Long studies face changing diagnostic criteria and staff over time."
+      ],
+      "cards": [
+        {"f": "Why blind outcome assessors to exposure?", "b": "To avoid searching harder for disease in the exposed (information bias)."},
+        {"f": "When does loss to follow-up bias results?", "b": "When losses are related to both exposure and outcome."}
+      ],
+      "quiz": [
+        {"q": "Doctors examining workers know who worked with asbestos and examine them more carefully. This is:", "o": ["Selection bias", "Information (observer) bias", "Confounding", "Recall bias"], "a": 1, "why": "Knowledge of exposure affects how outcomes are detected."}
+      ]
+    },
+    {
+      "h": "When Is a Cohort Study Warranted?",
+      "id": "when-warranted",
+      "intro": "Choose a cohort design when the exposure is rare, when temporality matters, or when you need incidence. Consider cost and time, especially for rare or slow diseases.",
+      "points": [
+        "Best for <b>rare exposures</b> (occupational, environmental).",
+        "Gives <b>incidence</b> and absolute risk in exposed and unexposed.",
+        "Can study <b>multiple outcomes</b> from one exposure.",
+        "Establishes that exposure came before disease.",
+        "Impractical for rare diseases or those with very long latency (huge numbers or decades needed).",
+        "Use existing records (retrospective) or an already-running cohort to save time and cost."
+      ],
+      "cards": [
+        {"f": "Cohort study is best when the exposure is…?", "b": "Rare."},
+        {"f": "Can a cohort study examine several diseases?", "b": "Yes, multiple outcomes of one exposure."}
+      ],
+      "quiz": [
+        {"q": "A cohort design would be impractical for:", "o": ["Smoking and heart disease", "A very rare childhood cancer", "Occupational silica exposure", "Obesity and diabetes"], "a": 1, "why": "Too few cases would arise unless a vast population were followed."}
+      ]
+    },
+    {
+      "h": "Nested Case-Control Studies",
+      "id": "nested",
+      "intro": "A nested case-control study is done inside an existing cohort. Cases arising during follow-up are compared with a sample of non-cases from the same cohort. Stored baseline samples are analysed only for these people, saving money.",
+      "points": [
+        "Start with a defined cohort with baseline data and stored specimens (e.g. serum).",
+        "As cases develop, select controls from cohort members still free of disease at that time.",
+        "Analyse the stored samples only for cases and chosen controls.",
+        "Advantages: exposure measured <b>before</b> disease (no recall bias), cases and controls from the same population, big cost saving.",
+        "<b>Case-cohort design:</b> controls are a random sample of the whole cohort at baseline, regardless of later outcome; one subcohort can serve several diseases."
+      ],
+      "cards": [
+        {"f": "Main advantage of nesting a case-control study in a cohort?", "b": "Exposure data collected before disease onset, avoiding recall bias, at lower cost."},
+        {"f": "How are controls chosen in a case-cohort design?", "b": "A random sample of the full cohort at baseline, regardless of outcome."},
+        {"f": "Why are stored specimens valuable here?", "b": "Only the samples of cases and selected controls need costly lab tests."}
+      ],
+      "match": {"q": "Match the design to its control selection", "pairs": [["Nested case-control", "Non-cases at the time each case occurs"], ["Case-cohort", "Random subcohort at baseline"], ["Traditional case-control", "Non-diseased from the source population"]]},
+      "quiz": [
+        {"q": "Stored baseline blood from a 20,000-person cohort is tested only for 200 later cancer cases and 400 cancer-free members. Design?", "o": ["Prospective cohort", "Nested case-control", "Cross-sectional", "Ecologic"], "a": 1, "why": "A case-control comparison is carried out within a cohort."}
+      ],
+      "lesson": "casecontrol"
+    }
+  ]
+}

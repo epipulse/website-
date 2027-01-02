@@ -1,0 +1,443 @@
+{
+  "id": "spm-21",
+  "book": "park",
+  "n": 21,
+  "title": "Health Information and Basic Medical Statistics",
+  "summary": "Where health data in India come from, how raw numbers become information, and the core statistics (averages, SD, normal curve, sampling, standard error, chi-square, correlation and regression) that every medical student must be able to work out by hand.",
+  "news": ["health information system", "census", "civil registration", "sample registration system", "srs bulletin", "nfhs", "national family health survey", "health survey", "idsp", "notifiable diseases", "disease registry", "cancer registry", "digital health", "abdm", "health statistics", "biostatistics", "vital statistics"],
+  "pages": "PDF pages 972–986",
+  "sections": [
+    {
+      "h": "Health information system",
+      "id": "his",
+      "intro": "A health information system is the machinery that gathers, processes, analyses and passes on the facts a health service needs to run itself, plan, train and do research. Its goal is to put reliable, timely and reasonably complete information in the hands of managers at every level, from the centre to the village.",
+      "points": [
+        "<b>Data → information → intelligence.</b> Data are single raw observations. Summarised and adjusted (for example for age and sex), they become information. Information combined with experience and social or political judgement becomes intelligence that guides decisions.",
+        "Numbers that never turn into information, or information that never reaches decision-makers, are practically useless.",
+        "<b>WHO requirements</b> for a good system: population-based; no needless piling up of data; problem-oriented; uses functional terms (illness episodes, treatment regimens, lab tests); presents results briefly and vividly (tables, charts, percentages); and feeds data back to those who supplied them.",
+        "<b>Components:</b> demography and vital events; environmental health; health status (mortality, morbidity, disability, quality of life); health resources (facilities, beds, staff); use and non-use of services; outcome of care; and financial statistics.",
+        "<b>Uses:</b> measure health status and needs; compare places and times (after standardisation); plan and manage services; judge whether services are effective and efficient; gauge user satisfaction; and support research.",
+        "The World Health Assembly called for a complete rebuilding of health information systems in 1973; the hardest gap is still getting good data at community level."
+      ],
+      "cards": [
+        {"f": "Data vs information vs intelligence?", "b": "Data = raw single observations. Information = data reduced, summarised and adjusted. Intelligence = information processed with experience and values to guide decisions."},
+        {"f": "Name the six WHO requirements of a health information system.", "b": "Population-based, avoids unnecessary accumulation, problem-oriented, functional/operational terms, brief and imaginative presentation, feedback of data."},
+        {"f": "Why adjust data for age and sex?", "b": "So that comparisons between places or over time are fair, not distorted by different population structures."},
+        {"f": "Who is the main user of a health information system?", "b": "Health managers at central, intermediate and local levels, plus planners, researchers and trainers."}
+      ],
+      "match": {"q": "Match each component of a health information system to an example", "pairs": [["Health resources", "Number of hospital beds"], ["Utilisation of services", "Waiting lists and admissions"], ["Health status", "Disability and quality of life"], ["Financial statistics", "Expenditure on a programme"], ["Demography", "Births and deaths"]]},
+      "quiz": [
+        {"q": "Which of these is NOT one of the WHO requirements for a health information system?", "o": ["Population-based", "Problem-oriented", "Collect every possible item in case it is useful", "Provision for feedback"], "a": 2, "why": "The system should avoid unnecessary accumulation of data, not collect everything."},
+        {"q": "Information becomes 'intelligence' when it is:", "o": ["Entered into a computer", "Integrated with experience and social/political values", "Published in a journal", "Collected by a census"], "a": 1, "why": "Intelligence is information processed with experience and value judgements to guide decisions."}
+      ]
+    },
+    {
+      "h": "Sources of health information: census, vital registration and SRS",
+      "id": "sources-census",
+      "intro": "Routine statistics are the lifeblood of any health information system. The census counts everybody at intervals, vital registration records births and deaths continuously, and in India the Sample Registration System fills the gaps left by incomplete registration.",
+      "points": [
+        "<b>Census:</b> a complete count of every person in a country at a fixed time, with demographic, social and economic details. Usually every 10 years. It provides the denominators for almost every rate.",
+        "India's first regular census was in 1881; the legal basis is the Census Act, 1948, and it is run by the Census Commissioner for India. It is timed for early in the opening year of each decade (around February–March), when most people are at home. The last census held was March 2011 (per Park 27th ed.; check current status of the next census).",
+        "Main drawback of the census: it is huge and slow, so full results take years.",
+        "<b>Registration of vital events</b> (births, deaths, foetal deaths, marriages, divorces and so on) gives a continuous record, unlike the intermittent census. An 1873 Act allowed only voluntary registration and data stayed poor (illiteracy, many agencies, no uniformity).",
+        "<b>Registration of Births and Deaths Act, 1969</b> (in force 1 April 1970): registration became compulsory across India; families report home events, heads of hospitals, hotels, jails etc. report institutional events; the time limit is <b>21 days</b> for both births and deaths, with a late fee after that. Aadhaar has been required for death registration since October 2018 (per Park 27th ed.; check the 2023 amendment).",
+        "<b>Lay reporting:</b> non-professional health workers collect and pass on information (e.g. births and deaths in the village) where formal registration is weak.",
+        "<b>Sample Registration System (SRS):</b> started in the mid-1960s. It is a <b>dual-record system</b> — a resident enumerator records births and deaths continuously, and an independent supervisor survey every <b>6 months</b> cross-checks them and supplies the denominator. It now covers the whole country and gives reliable birth, death, fertility, infant and under-five mortality estimates."
+      ],
+      "cards": [
+        {"f": "Time limit for registering a birth or death in India?", "b": "21 days, uniform across India (Registration of Births and Deaths Act, 1969)."},
+        {"f": "What makes SRS a 'dual-record' system?", "b": "Continuous enumeration by a local enumerator plus an independent half-yearly survey by a supervisor; the two records are matched."},
+        {"f": "Legal basis of the Indian census?", "b": "Census Act, 1948."},
+        {"f": "Why is the census held in the first quarter of the first year of a decade?", "b": "Most people are living in their own homes at that time, so counting is more accurate."},
+        {"f": "Chief drawback of census data?", "b": "Enormous exercise; full results are available only after several years."}
+      ],
+      "order": {"q": "Put these Indian milestones in time order", "items": ["First regular census (1881)", "Census Act passed (1948)", "SRS started (mid-1960s)", "Births and Deaths Registration Act comes into force (1970)", "Aadhaar required for death registration (2018)"]},
+      "quiz": [
+        {"q": "The Sample Registration System in India is best described as:", "o": ["A ten-yearly census", "A dual-record system", "A hospital-based register", "A notification system"], "a": 1, "why": "Continuous enumeration plus an independent 6-monthly survey = dual record."},
+        {"q": "Under the Registration of Births and Deaths Act, a death in a hospital is reported by:", "o": ["The family only", "The head of the institution", "The police", "The panchayat"], "a": 1, "why": "Heads of hospitals, nursing homes, jails, hotels etc. report events occurring in their institutions."}
+      ]
+    },
+    {
+      "h": "Notification, hospital records and disease registers",
+      "id": "sources-notification",
+      "intro": "Notification was the first health information subsystem ever set up, mainly to trigger control measures. Hospital records and disease registers add detail on illness, treatment and survival, but each source has built-in blind spots.",
+      "points": [
+        "<b>Notification</b> of specified serious diseases allows prevention and control, and gives morbidity data. Lists vary by country, state and even urban/rural area. It works through laws such as the Madras Public Health Act, 1930; some states still rely on the Epidemic Diseases Act, 1897.",
+        "Internationally, under the International Health Regulations, <b>cholera, plague and yellow fever</b> were notifiable to WHO, with some others under international surveillance (per Park 27th ed.; IHR 2005 now uses a broader event-based approach).",
+        "Limits of notification: covers a small part of illness; heavy under-reporting; mild, atypical and subclinical cases missed; depends on lab facilities. Still, it gives early warning of outbreaks and trends. It has been extended to cancer, congenital malformations, mental illness, stroke and disability.",
+        "<b>Hospital records</b> are a key source where registration is weak. But they show only the 'tip of the iceberg', are selective (admission policies differ), and lack a denominator because the catchment population is unknown — so they are a poor guide to disease frequency in the community.",
+        "Hospital data are still useful for: where patients come from, age/sex pattern, diagnoses, length of stay, links between diseases, delay before admission and cost of care. Bed occupancy and length of stay help monitor facilities; a medical records department is essential.",
+        "<b>Disease registers</b> go beyond notification: a permanent record, follow-up of each case, and tables of frequency and survival. Examples: cancer, stroke, myocardial infarction, blindness, congenital defects, tuberculosis, leprosy. They tell us duration of illness, case fatality and survival."
+      ],
+      "cards": [
+        {"f": "Why are hospital statistics a poor guide to community disease frequency?", "b": "They give numerators only (cases), not the population at risk; they are selective and miss mild and subclinical cases."},
+        {"f": "Registration vs notification?", "b": "Registration keeps a permanent record with follow-up and survival analysis; notification is a one-time report for control action."},
+        {"f": "Diseases classically notifiable to WHO under IHR (per Park)?", "b": "Cholera, plague and yellow fever."},
+        {"f": "Which Indian law do some states invoke for notification in the absence of their own Act?", "b": "The Epidemic Diseases Act, 1897."}
+      ],
+      "quiz": [
+        {"q": "The main reason hospital data cannot give incidence rates is:", "o": ["Poor handwriting", "The population at risk (denominator) is not defined", "Too many patients", "Lack of computers"], "a": 1, "why": "A hospital's catchment area has no fixed boundary, so there is no denominator."},
+        {"q": "Which source best provides survival and case-fatality information for a chronic disease?", "o": ["Census", "Notification", "Disease register", "Pictogram"], "a": 2, "why": "Registers follow up each patient and tabulate frequency and survival."}
+      ]
+    },
+    {
+      "h": "Record linkage, surveillance and other health records",
+      "id": "sources-linkage",
+      "intro": "Some sources join up data about the same person over time, some come from disease programmes, and others from clinics, the environment and workforce records. Each fills a particular gap.",
+      "points": [
+        "<b>Record linkage:</b> bringing together records about one person (or family) that were made at different times or places — birth, marriage, hospital stays, death, sickness absence, immunisations. Good for studying links between diseases, twin, genetic and chronic disease studies. The main problem is the sheer volume of data.",
+        "<b>Epidemiological surveillance</b> within national programmes (malaria, TB, leprosy, filariasis) yields morbidity and mortality data on those diseases and on control activity.",
+        "<b>Other health service records</b> — OPDs, PHCs, subcentres, MCH centres, school health, diabetic and hypertension clinics — give data such as birth weight and immunisation, but cover only a segment of the population and are kept mainly for administration.",
+        "<b>Environmental health data</b> on air, water and noise pollution, food additives, industrial toxins and waste help identify causes of disease, but collection remains weak.",
+        "<b>Health manpower statistics</b> (doctors, dentists, nurses, pharmacists, technicians) come from state councils, Directorates of Medical Education and the census; the Health Ministry's annual 'Health Information of India' publishes education figures (per Park 27th ed.; now the National Health Profile)."
+      ],
+      "cards": [
+        {"f": "Define record linkage.", "b": "Assembling, for each individual, the important health records made at different times and places into one file."},
+        {"f": "Main practical problem with record linkage?", "b": "The huge volume of data that accumulates; hence used on a limited scale."},
+        {"f": "Drawback of MCH/PHC clinic records as a data source?", "b": "They represent only those who use the service and are kept for administration, not monitoring."}
+      ],
+      "match": {"q": "Match the source to what it is best for", "pairs": [["Record linkage", "Associations between diseases in one person"], ["Programme surveillance", "New malaria cases and control work"], ["MCH centre records", "Birth weight and immunisation"], ["Council registers", "Number of doctors and nurses"]]},
+      "quiz": [
+        {"q": "Twin studies and family/genetic studies commonly use:", "o": ["Pie charts", "Record linkage", "Notification", "Mailed questionnaires"], "a": 1, "why": "Record linkage joins records of individuals and families over time."},
+        {"q": "Which is a limitation of health-service records such as PHC registers?", "o": ["They are population-based", "They cover only a segment of the population", "They are always computerised", "They give environmental data"], "a": 1, "why": "Only service users appear in them."}
+      ]
+    },
+    {
+      "h": "Population surveys and other sources",
+      "id": "surveys",
+      "intro": "Routine statistics never tell the whole story, so health surveys of the population are needed. The survey method you choose decides what you can measure well, how much it costs and how valid it is.",
+      "points": [
+        "<b>Health survey</b> = any survey on health (morbidity, mortality, nutrition). A <b>morbidity survey</b> focuses on illness. Purposes: community diagnosis; studying factors behind disease; and studying the use, cost and needs of health services.",
+        "A survey may be a one-time snapshot or a follow-up over time, and may simply describe or also analyse causes. Permanent national health surveys began in Japan (1953), USA (1957) and UK (1971). India's first methodical general health survey was at Singur Health Centre (Lal and Seal, 1944–46).",
+        "<b>Four methods:</b> (1) health interview (face-to-face) — best for subjective things like perceived illness, costs, beliefs; population-based; (2) health examination — most valid for morbidity but expensive and raises the need to treat; (3) health records survey — cheapest, but not population-based and of doubtful reliability; (4) mailed/self-administered questionnaire — simple and cheap, needs literate respondents, high non-response.",
+        "The <b>household</b> is the usual sampling unit (e.g. NFHS, DLHS). National samples of about 5,000–10,000 households are usually enough for national estimates.",
+        "Single-visit surveys rely on recall and miss events; repeat visits (e.g. 6-monthly) are more accurate but costly. Collect only items with a clear use.",
+        "<b>Other routine statistics:</b> demographic (density, migration, education), economic (tobacco, fat, drug sales, income, employment) and social security data (insured illness, sickness absence).",
+        "<b>Non-quantifiable information</b> — policies, laws, public attitudes, costs, technology — is also needed by planners."
+      ],
+      "cards": [
+        {"f": "Most valid survey method for measuring morbidity?", "b": "Health examination survey (but it is costly)."},
+        {"f": "Cheapest survey method, and its drawback?", "b": "Health records survey; not population-based, reliability doubtful, recording not standardised."},
+        {"f": "Best method for perceived illness, expenditure and attitudes?", "b": "Health interview (face-to-face) survey."},
+        {"f": "Usual sampling unit in household surveys such as NFHS?", "b": "The household."},
+        {"f": "First general health survey in India?", "b": "Singur Health Centre, by Lal and Seal, 1944–46."}
+      ],
+      "table": {"head": ["Method", "Strength", "Weakness"], "rows": [["Interview (face-to-face)", "Subjective data, population-based", "Morbidity data less reliable"], ["Examination", "Most valid morbidity data", "Expensive; treatment issues"], ["Records", "Cheapest", "Not population-based; unreliable"], ["Mailed questionnaire", "Simple, cheap", "Needs literacy; high non-response"]]},
+      "quiz": [
+        {"q": "A survey with a high non-response rate and a need for literate respondents is typically the:", "o": ["Health examination survey", "Mailed questionnaire survey", "Health interview survey", "Census"], "a": 1, "why": "Self-administered questionnaires depend on literacy and often go unanswered."},
+        {"q": "Repeat-visit household surveys, compared with a single visit, give:", "o": ["Less accurate vital events", "More accurate vital events but at higher cost", "No recall problems at all and lower cost", "Only morbidity data"], "a": 1, "why": "Follow-up visits reduce recall errors but are expensive."}
+      ]
+    },
+    {
+      "h": "Elementary statistical methods",
+      "id": "elementary",
+      "intro": "Statistics starts with collecting data and then classifying, analysing and checking them. The first question to ask about any dataset is whether you collected it yourself or borrowed it.",
+      "points": [
+        "<b>Primary data:</b> collected directly from individuals by the investigator (e.g. a census, your own morbidity survey). It gives exactly what you need.",
+        "<b>Secondary data:</b> taken from an outside source collected for another purpose (e.g. using census figures while studying hospital records). It may not contain the precise variables you want.",
+        "Presentation methods: tables, various charts and graphs, pictorial displays and special curves — the aim is to bring out key points clearly.",
+        "Think of a workflow: collect → tabulate → present (chart) → summarise (average, spread) → infer (sampling, standard error, significance test)."
+      ],
+      "cards": [
+        {"f": "You use NFHS-5 tables for your thesis. Primary or secondary data?", "b": "Secondary — collected by someone else for another purpose."},
+        {"f": "You measure BP of 200 villagers yourself. Primary or secondary?", "b": "Primary data."}
+      ],
+      "order": {"q": "Put the steps of handling data in the usual order", "items": ["Collect the data", "Tabulate (frequency table)", "Present as a chart or diagram", "Summarise with an average and a measure of spread", "Draw inferences with a test of significance"]},
+      "quiz": [
+        {"q": "Data extracted from the Census of India for a district study are:", "o": ["Primary data", "Secondary data", "Experimental data", "Non-quantifiable data"], "a": 1, "why": "They were collected by another agency for another purpose."}
+      ]
+    },
+    {
+      "h": "Tabulation",
+      "id": "tabulation",
+      "intro": "A table is the first step before analysis: it turns a mass of figures into something you can scan. The most useful table for continuous data is the frequency distribution table.",
+      "points": [
+        "Rules for a good table: number it; give a short self-explanatory title; clear column and row headings; arrange data in a logical order (size, time, alphabet, place); keep figures to be compared close together; do not make it too big; vertical layout is easier to read; add footnotes for sources and explanations.",
+        "<b>Simple table:</b> one characteristic (e.g. population of a few states). <b>Complex table:</b> two or more characteristics.",
+        "<b>Frequency distribution table:</b> divide the data into <b>class intervals</b> (e.g. 0–4, 5–9 years) and count how many observations (<b>frequency</b>) fall into each — tally marks make counting easy.",
+        "Rule of thumb: about 5 groups minimum for small data, up to 20 for large data; keep class intervals equal so groups can be compared.",
+        "A frequency table shows at a glance where most values lie, the range and the shape of the distribution — and it is the starting point for a histogram."
+      ],
+      "cards": [
+        {"f": "What is a class interval?", "b": "The range of values forming one group in a frequency table, e.g. 10–14 years."},
+        {"f": "How many groups in a frequency table?", "b": "Roughly 5 (little data) to 20 (lots of data), with equal intervals."},
+        {"f": "Try it: ages 2, 3, 7, 8, 8, 11, 12, 14, 16. Frequencies for 0–4, 5–9, 10–14, 15–19?", "b": "0–4: 2; 5–9: 3; 10–14: 3; 15–19: 1 (total 9)."}
+      ],
+      "quiz": [
+        {"q": "Which is NOT a rule for constructing a table?", "o": ["Give every table a number", "Make the title brief and self-explanatory", "Use unequal class intervals wherever possible", "Give the source in a footnote"], "a": 2, "why": "Class intervals should be equal so that groups can be compared."}
+      ],
+      "tool": {"href": "biostats-describe.html", "text": "Describing data: build and read frequency tables step by step"}
+    },
+    {
+      "h": "Charts and diagrams",
+      "id": "charts",
+      "intro": "Pictures are remembered better than tables, so charts are popular in reports and newspapers. But simplicity costs detail — the right chart depends on the type of data.",
+      "points": [
+        "<b>Bar chart</b> — length of bar proportional to the value; for discrete or categorical data. Types: <b>simple</b> (vertical or horizontal, spaced bars), <b>multiple</b> (two or more bars grouped side by side) and <b>component</b> (each bar split into parts).",
+        "<b>Histogram</b> — for a frequency distribution of continuous data; adjoining blocks, class intervals on the x-axis, frequency on the y-axis; the <b>area</b> of each block is proportional to frequency.",
+        "<b>Frequency polygon</b> — made by joining the mid-points of the tops of histogram blocks.",
+        "<b>Line diagram</b> — shows trend of an event over time (e.g. malaria cases per year).",
+        "<b>Pie chart</b> — segments of a circle, area depends on angle (angle = proportion × 360°). Liked by the public, less by statisticians; write the percentages in the slices.",
+        "<b>Pictogram</b> — small symbols for the lay public (e.g. one doctor figure per given population); essentially a bar chart with pictures.",
+        "<b>Statistical maps</b> — shaded maps (data varying by area) or dot maps.",
+        "<b>Scatter diagram</b> — plots two variables against each other; dots clustering around a line suggest a linear relationship (correlation)."
+      ],
+      "cards": [
+        {"f": "Histogram vs bar chart?", "b": "Histogram: continuous data, adjoining blocks, area ∝ frequency. Bar chart: discrete/categorical data, separated bars, length ∝ value."},
+        {"f": "How is a frequency polygon drawn?", "b": "By joining the mid-points of the tops of the histogram blocks."},
+        {"f": "Angle for a 25% slice in a pie chart?", "b": "0.25 × 360° = 90°."},
+        {"f": "Best diagram to show a trend over years?", "b": "Line diagram."},
+        {"f": "Best diagram to show relationship between two continuous variables?", "b": "Scatter diagram."}
+      ],
+      "match": {"q": "Match the data to the best chart", "pairs": [["Distribution of diastolic BP in 500 women", "Histogram"], ["TB notifications each year 2010–2024", "Line diagram"], ["Height vs weight of 50 students", "Scatter diagram"], ["Literacy in four states", "Simple bar chart"], ["Share of deaths by cause (%)", "Pie chart"], ["Population per doctor, for the lay public", "Pictogram"]]},
+      "quiz": [
+        {"q": "In a histogram, frequency is proportional to the:", "o": ["Height of the block only", "Area of the block", "Width of the block only", "Colour"], "a": 1, "why": "Block area represents frequency (important when intervals are unequal)."},
+        {"q": "A frequency polygon is obtained from a:", "o": ["Pie chart", "Histogram", "Pictogram", "Dot map"], "a": 1, "why": "Join the mid-points of the histogram's blocks."}
+      ]
+    },
+    {
+      "h": "Statistical averages",
+      "id": "averages",
+      "intro": "An average is a single central value around which the other values cluster. The three you must know are the mean, the median and the mode — and when each one is the right choice.",
+      "points": [
+        "<b>Mean (x̄)</b> = Σx ÷ n. Add all values and divide by how many there are. Easy and the most useful average, but pulled by extreme values and may give impossible figures (e.g. 2.3 children).",
+        "<b>Median</b> = middle value after arranging in order. For odd n, it is the ((n+1)/2)th value; for even n, average the two middle values. Not affected by extreme values — better for skewed data like income or hospital stay.",
+        "<b>Mode</b> = the most frequent value. Simple and unaffected by extremes, but may be ill-defined or there may be more than one; rarely used in medical statistics.",
+        "<b>Worked example:</b> 4, 7, 7, 9, 13 → mean = 40 ÷ 5 = 8; median = 7 (3rd value); mode = 7.",
+        "<b>Skew example:</b> daily incomes ₹6, 6, 8, 9, 11, 14, 130 → mean = 184 ÷ 7 ≈ 26.3, median = 9. One rich person drags the mean; the median describes the typical person better.",
+        "In a perfectly symmetrical (normal) distribution the mean, median and mode are equal."
+      ],
+      "cards": [
+        {"f": "Median of 12, 5, 9, 20, 7, 15?", "b": "Order: 5, 7, 9, 12, 15, 20 → average of 9 and 12 = 10.5."},
+        {"f": "Mean of 70, 74, 76, 80?", "b": "300 ÷ 4 = 75."},
+        {"f": "Mode of 2, 3, 3, 5, 3, 6, 5?", "b": "3 (occurs three times)."},
+        {"f": "Which average for length of hospital stay (a few very long stays)?", "b": "Median — it resists extreme values."},
+        {"f": "Main disadvantage of the mean?", "b": "It is distorted by extreme (outlying) values."}
+      ],
+      "order": {"q": "Steps to find the median of an even-numbered set", "items": ["Arrange the values in ascending order", "Count the number of values (n)", "Locate the two middle values (n/2 and n/2 + 1)", "Average these two values"]},
+      "quiz": [
+        {"q": "Incomes: 5, 6, 6, 8, 100. Which average best represents the typical person?", "o": ["Mean", "Median", "Range", "Standard deviation"], "a": 1, "why": "The median (6) is not pulled up by the extreme value 100; the mean is 25."},
+        {"q": "The mean of 10, 20, 30, 40 is:", "o": ["20", "25", "30", "100"], "a": 1, "why": "Sum 100 ÷ 4 = 25."},
+        {"q": "Which average is least used in medical statistics because its location is often uncertain?", "o": ["Mean", "Median", "Mode", "Geometric mean"], "a": 2, "why": "The mode may be poorly defined or multiple."}
+      ],
+      "tool": {"href": "biostats-describe.html", "text": "Describing data: mean, median and mode practice"}
+    },
+    {
+      "h": "Measures of dispersion",
+      "id": "dispersion",
+      "intro": "Two groups can share the same mean but differ hugely in spread. Measures of dispersion tell you how much individual values vary — essential for deciding what is 'normal variation'.",
+      "points": [
+        "<b>Range</b> = highest − lowest value. Simplest, but uses only the two extremes and says nothing about values in between.",
+        "<b>Mean deviation</b> = Σ|x − x̄| ÷ n — average distance from the mean, ignoring signs.",
+        "<b>Standard deviation (SD)</b> = root-mean-square deviation = √[Σ(x − x̄)² ÷ n]. For small samples (Park: n under 30) divide by <b>(n − 1)</b> instead of n, because dividing by n underestimates the SD.",
+        "<b>Steps for SD:</b> (1) find the mean; (2) subtract the mean from each value; (3) square each deviation; (4) add the squares; (5) divide by n (or n − 1); (6) take the square root.",
+        "<b>Worked example</b> (pulse 62, 68, 70, 72, 78): mean = 350 ÷ 5 = 70; deviations −8, −2, 0, 2, 8; squares 64, 4, 0, 4, 64 → sum 136; ÷ (n − 1 = 4) = 34 (this is the variance); SD = √34 ≈ <b>5.83</b>.",
+        "Same data: range = 78 − 62 = 16; mean deviation = (8+2+0+2+8) ÷ 5 = 4.",
+        "The bigger the SD, the more widely values are scattered around the mean. SD has the same units as the data; variance = SD²."
+      ],
+      "cards": [
+        {"f": "Range of 71, 75, 80, 88, 93?", "b": "93 − 71 = 22 (or 'from 71 to 93')."},
+        {"f": "Why divide by (n − 1) in small samples?", "b": "Dividing by n underestimates the population SD; (n − 1) corrects this bias."},
+        {"f": "SD of 2, 4, 6 (sample)?", "b": "Mean 4; deviations −2, 0, 2; squares sum 8; ÷ 2 = 4; SD = 2."},
+        {"f": "Variance vs SD?", "b": "Variance = Σ(x − x̄)² ÷ (n − 1); SD = √variance."},
+        {"f": "Mean deviation of 3, 5, 7?", "b": "Mean 5; |deviations| 2, 0, 2 → 4 ÷ 3 ≈ 1.33."}
+      ],
+      "order": {"q": "Put the steps of calculating a standard deviation in order", "items": ["Calculate the mean", "Subtract the mean from each observation", "Square each deviation", "Add up the squared deviations", "Divide by n (or n − 1 for a small sample)", "Take the square root"]},
+      "quiz": [
+        {"q": "Sample values 10, 12, 14. The SD is:", "o": ["1", "2", "4", "8"], "a": 1, "why": "Mean 12; squared deviations 4 + 0 + 4 = 8; ÷ (3 − 1) = 4; √4 = 2."},
+        {"q": "The measure of dispersion most used in medical statistics is:", "o": ["Range", "Mean deviation", "Standard deviation", "Mode"], "a": 2, "why": "SD uses every value and links directly to the normal curve."}
+      ],
+      "tool": {"href": "biostats-describe.html", "text": "Describing data: work out variance and SD step by step"}
+    },
+    {
+      "h": "Normal distribution",
+      "id": "normal",
+      "intro": "Measure haemoglobin or height in a very large number of healthy people, plot a fine-grained frequency curve, and you get a smooth, symmetrical bell shape — the normal curve. Its fixed areas let us turn any value into a probability.",
+      "points": [
+        "Shape is fixed by the <b>mean</b> and <b>SD</b>, so there are countless normal curves — all bell-shaped and symmetrical.",
+        "<b>Areas:</b> mean ± 1 SD covers about <b>68%</b> of values; ± 2 SD about <b>95%</b> (95.4%); ± 3 SD about <b>99.7%</b>. So a value outside ± 2 SD has roughly a 1 in 20 chance (P ≈ 0.05).",
+        "<b>Standard normal curve:</b> mean 0, SD 1, total area 1; mean = median = mode.",
+        "<b>Z (standard normal deviate)</b> = (x − x̄) ÷ SD — how many SDs a value lies from the mean.",
+        "Areas from the middle to Z (one side): Z = 1 → 0.3413; Z = 2 → 0.4772; Z = 3 → 0.4987. Area beyond Z on one side = 0.5 − that value.",
+        "<b>Worked example:</b> systolic BP in adults has mean 120, SD 10. Chance of a reading of 140 or more? Z = (140 − 120) ÷ 10 = 2; area beyond = 0.5 − 0.4772 = 0.0228, i.e. about <b>2.3%</b> of adults.",
+        "Example 2: Hb mean 12 g/dl, SD 1 → about 95% of people lie between 10 and 14 g/dl."
+      ],
+      "cards": [
+        {"f": "Percentage of values within mean ± 1 SD?", "b": "About 68%."},
+        {"f": "Percentage within mean ± 2 SD?", "b": "About 95% (95.4%)."},
+        {"f": "Percentage within mean ± 3 SD?", "b": "About 99.7%."},
+        {"f": "Formula for Z?", "b": "Z = (x − mean) ÷ SD."},
+        {"f": "Mean 50, SD 5. Z for x = 60? Proportion above 60?", "b": "Z = 2; above = 0.5 − 0.4772 = 0.0228 (≈ 2.3%)."},
+        {"f": "Mean and SD of the standard normal curve?", "b": "Mean 0, SD 1."}
+      ],
+      "table": {"head": ["Z (SDs from mean)", "Area mean→Z (one side)", "Area beyond Z (one tail)"], "rows": [["0", "0.0000", "0.5000"], ["1", "0.3413", "0.1587"], ["2", "0.4772", "0.0228"], ["3", "0.4987", "0.0013"]]},
+      "quiz": [
+        {"q": "Mean pulse 72, SD 4. A pulse of 80 has Z =", "o": ["1", "2", "4", "8"], "a": 1, "why": "(80 − 72) ÷ 4 = 2."},
+        {"q": "In a normal distribution, mean ± 2 SD includes about:", "o": ["50%", "68%", "95%", "99.7%"], "a": 2, "why": "Roughly 95% of values lie within 2 SDs of the mean."},
+        {"q": "In a standard normal curve, which statement is FALSE?", "o": ["Total area = 1", "Mean = 0", "SD = 1", "Mean is greater than the median"], "a": 3, "why": "The curve is symmetrical, so mean = median = mode."}
+      ],
+      "tool": {"href": "biostats-normal.html", "text": "Normal curve: Z scores and areas, interactively"}
+    },
+    {
+      "h": "Sampling",
+      "id": "sampling",
+      "intro": "Studying a whole population is usually impossible, so we study a sample — but only a representative sample lets us generalise. Sampling methods, sampling error and the standard error are the bridge from sample to population.",
+      "points": [
+        "<b>Sampling frame:</b> a list of all units in the population (universe) from which the sample is drawn; its completeness decides the sample's quality.",
+        "<b>Simple random sample:</b> number every unit and pick using a random-number table (or software); each unit has an equal chance; gives the largest number of possible samples.",
+        "<b>Systematic random sample:</b> pick every k-th unit after a random start. Example: 1 in 20 of 2,000 houses → random start between 1 and 20, say 7, then 27, 47, 67… Each unit has the same chance but far fewer possible samples.",
+        "<b>Stratified random sample:</b> divide the population into strata (age group, religion, area) and sample from each, so every stratum is properly represented.",
+        "Notation: population values use Greek letters (mean μ, SD σ); sample values use Roman letters (mean x̄, SD s).",
+        "<b>Sampling error</b> = chance difference between samples. It falls as sample size rises and grows with variability of the readings. <b>Non-sampling errors</b> (faulty instruments, observer variation, incomplete coverage, conceptual errors) are often more important.",
+        "<b>Standard error of the mean (SE)</b> = σ ÷ √n (in practice s ÷ √n). Sample means are normally distributed around the true mean, so about 95% of sample means lie within μ ± 2 SE."
+      ],
+      "cards": [
+        {"f": "What is a sampling frame?", "b": "The list of all units of the population from which the sample is selected."},
+        {"f": "Two factors that determine sampling error?", "b": "Sample size (larger → smaller error) and variability of individual readings."},
+        {"f": "SD = 12, n = 36. Standard error?", "b": "12 ÷ √36 = 12 ÷ 6 = 2."},
+        {"f": "Symbols for population vs sample mean?", "b": "Population μ (mu); sample x̄ (x-bar)."},
+        {"f": "You need a 10% sample of 500 houses systematically. Procedure?", "b": "k = 10; random start between 1 and 10 (say 3), then 13, 23, 33… giving 50 houses."}
+      ],
+      "match": {"q": "Match the sampling method to its description", "pairs": [["Simple random", "Every unit has an equal chance; random number table"], ["Systematic", "Every k-th unit after a random start"], ["Stratified", "Population divided into groups, each sampled"], ["Sampling frame", "The list of all units"]]},
+      "quiz": [
+        {"q": "Increasing the sample size will:", "o": ["Increase sampling error", "Decrease sampling error", "Have no effect on sampling error", "Remove non-sampling error"], "a": 1, "why": "SE = SD ÷ √n, so larger n gives a smaller error; non-sampling errors are unaffected."},
+        {"q": "Picking every 10th patient in the OPD register after a random start is:", "o": ["Simple random sampling", "Systematic random sampling", "Stratified sampling", "Convenience sampling"], "a": 1, "why": "Fixed interval after a random start = systematic."}
+      ],
+      "tool": {"href": "biostats-tables.html", "text": "Statistical tables (z, t, chi-square) for hand calculation"}
+    },
+    {
+      "h": "Tests of significance: standard error of mean and of proportion",
+      "id": "significance",
+      "intro": "A difference is called 'significant' when it is unlikely to be due to chance alone. The standard error is the yardstick: if an observed difference is more than about twice its standard error, chance is an unlikely explanation.",
+      "points": [
+        "Convention: P < 0.05 (1 in 20) = significant; P < 0.01 (1 in 100) = highly significant.",
+        "<b>SE of mean</b> = s ÷ √n. <b>95% confidence limits</b> of the population mean = x̄ ± 2 SE (more exactly ± 1.96 SE).",
+        "<b>Worked example (mean):</b> 36 adults, mean fasting glucose 80 mg/dl, SD 12. SE = 12 ÷ 6 = 2. 95% limits: 80 ± 4 = <b>76 to 84 mg/dl</b>. Only a 1 in 20 chance that the true mean lies outside.",
+        "<b>SE of proportion</b> = √(p × q ÷ n), where q = 100 − p (in %). Used when the population has just two classes (male/female, sick/healthy).",
+        "<b>Worked example (proportion):</b> a village is expected to have 50% women. A sample of 100 shows 36%. SE = √(50 × 50 ÷ 100) = 5. Expected range (95%) = 50 ± 10 = 40 to 60. Z = (50 − 36) ÷ 5 = 2.8 → more than 2, so the difference is <b>significant</b>.",
+        "<b>Decision rule:</b> Z (normal deviate) > 2 → P < 0.05, significant; Z = 2 → just significant; Z < 2 → P > 0.05, not significant."
+      ],
+      "cards": [
+        {"f": "n = 25, mean 98.4°F, SD 0.5. SE and 95% CI?", "b": "SE = 0.5 ÷ 5 = 0.1; CI = 98.4 ± 0.2 = 98.2 to 98.6°F."},
+        {"f": "Formula for SE of a proportion?", "b": "√(pq ÷ n), with q = 100 − p (or 1 − p)."},
+        {"f": "p = 20%, n = 64. SE?", "b": "√(20 × 80 ÷ 64) = √25 = 5%."},
+        {"f": "Z = 1.5. Significant at 5%?", "b": "No — below 2 (1.96), so P > 0.05."},
+        {"f": "What does P = 0.05 mean?", "b": "A 1 in 20 probability that a difference this large would arise by chance alone."}
+      ],
+      "quiz": [
+        {"q": "A sample of 100 has mean Hb 11 g/dl, SD 2. The 95% confidence limits of the population mean are about:", "o": ["9 to 13", "10.6 to 11.4", "10.8 to 11.2", "7 to 15"], "a": 1, "why": "SE = 2 ÷ 10 = 0.2; 11 ± 2 × 0.2 = 10.6 to 11.4. (9–13 is ± 1 SD of individuals, not the mean.)"},
+        {"q": "Expected 40% immunised; sample of 96 shows 30%. SE of proportion ≈ 5. Conclusion?", "o": ["Z = 2, just significant", "Z = 1, not significant", "Z = 10, highly significant", "Cannot tell"], "a": 0, "why": "SE = √(40 × 60 ÷ 96) = √25 = 5; Z = (40 − 30) ÷ 5 = 2 → just significant at 5%."}
+      ],
+      "tool": {"href": "biostats-testing.html", "text": "How a hypothesis test works: null hypothesis, P value, errors"}
+    },
+    {
+      "h": "Standard error of difference between two means and two proportions",
+      "id": "se-difference",
+      "intro": "Most real questions compare two groups — treated vs control, vaccine A vs vaccine B. We compute the standard error of the difference and check whether the observed difference is more than twice that size.",
+      "points": [
+        "<b>SE of difference between two means</b> = √(SD₁² ÷ n₁ + SD₂² ÷ n₂).",
+        "<b>Worked example:</b> diet A: 16 children, mean weight gain 120 g, SD 8; diet B: 16 children, mean 128 g, SD 12. SE = √(64 ÷ 16 + 144 ÷ 16) = √(4 + 9) = √13 ≈ 3.61. Difference = 8. Ratio 8 ÷ 3.61 ≈ 2.2 → more than 2, so <b>significant</b> (P < 0.05).",
+        "<b>SE of difference between two proportions</b> = √(p₁q₁ ÷ n₁ + p₂q₂ ÷ n₂).",
+        "<b>Worked example:</b> 30% of 100 unvaccinated children got diarrhoea vs 20% of 100 vaccinated. SE = √(30 × 70 ÷ 100 + 20 × 80 ÷ 100) = √(21 + 16) = √37 ≈ 6.1. Difference 10 ÷ 6.1 ≈ 1.6 → less than 2, so <b>not significant</b>; the gap could be chance.",
+        "Small samples (under 30) are properly handled with the t-test, which uses the t table instead of the value 2; the logic is the same.",
+        "A chi-square test gives an alternative for comparing proportions and can handle more than two groups."
+      ],
+      "cards": [
+        {"f": "Formula: SE of difference between two means?", "b": "√(SD₁²/n₁ + SD₂²/n₂)."},
+        {"f": "Formula: SE of difference between two proportions?", "b": "√(p₁q₁/n₁ + p₂q₂/n₂)."},
+        {"f": "Difference 12, SE of difference 4. Significant?", "b": "Yes — ratio 3 > 2, P < 0.05 (indeed < 0.01)."},
+        {"f": "Difference 5, SE of difference 4. Significant?", "b": "No — ratio 1.25 < 2."}
+      ],
+      "order": {"q": "Steps to test the difference between two means (large samples)", "items": ["Find the difference between the two means", "Compute SD₁²/n₁ and SD₂²/n₂", "Add them and take the square root (SE of difference)", "Divide the difference by the SE", "Compare with 2 (1.96): above → significant"]},
+      "quiz": [
+        {"q": "Group 1: n 25, SD 10; group 2: n 25, SD 10. SE of difference of means ≈", "o": ["2", "2.83", "4", "8"], "a": 1, "why": "√(100/25 + 100/25) = √8 ≈ 2.83."},
+        {"q": "The observed difference between two attack rates is 8% and its SE is 6%. You conclude:", "o": ["Significant at 5%", "Not significant; could be chance", "Highly significant", "The vaccines are identical"], "a": 1, "why": "8 is less than 2 × 6 = 12, so chance is not excluded (it does not prove the vaccines are equal)."}
+      ],
+      "tool": {"href": "biostats-ttests.html", "text": "t-tests: comparing two means step by step"}
+    },
+    {
+      "h": "Chi-square test",
+      "id": "chisquare",
+      "intro": "The chi-square (χ²) test compares observed counts with the counts we would expect if there were no real difference. It works for two or more groups and is the workhorse for comparing proportions in tables.",
+      "points": [
+        "<b>Step 1 – Null hypothesis:</b> assume no difference between groups.",
+        "<b>Step 2 – Expected values:</b> pool the groups to get the overall proportion, then expected count in each cell = row total × column total ÷ grand total.",
+        "<b>Step 3 – χ² = Σ (O − E)² ÷ E</b>, summed over all cells.",
+        "<b>Step 4 – Degrees of freedom</b> = (columns − 1) × (rows − 1). A 2 × 2 table has 1 df.",
+        "<b>Step 5 – Compare with the table:</b> at 1 df the critical value is <b>3.84</b> for P = 0.05 and <b>6.64</b> for P = 0.01. If calculated χ² exceeds the critical value, reject the null hypothesis.",
+        "<b>Worked example:</b> drug A — 60 improved, 40 not (100); drug B — 45 improved, 55 not (100). Overall improved = 105/200 = 0.525. Expected: improved 52.5 in each group, not improved 47.5 in each. O − E = ±7.5 in every cell. χ² = 2 × (56.25 ÷ 52.5) + 2 × (56.25 ÷ 47.5) = 2.14 + 2.37 = <b>4.51</b>. df = 1; 4.51 > 3.84 → significant at 5% (not at 1%).",
+        "Park's condition: the test is valid only if every cell's expected count is at least 2 (many texts use 5; use Yates' correction or Fisher's exact test for small counts)."
+      ],
+      "cards": [
+        {"f": "Formula for chi-square?", "b": "χ² = Σ (O − E)² / E."},
+        {"f": "Degrees of freedom for a 3 × 2 table?", "b": "(3 − 1)(2 − 1) = 2."},
+        {"f": "Critical χ² at 1 df, P = 0.05?", "b": "3.84 (and 6.64 at P = 0.01)."},
+        {"f": "Expected value in a cell?", "b": "Row total × column total ÷ grand total."},
+        {"f": "Calculated χ² = 2.1 with 1 df. Conclusion?", "b": "Less than 3.84 → not significant; the null hypothesis stands."},
+        {"f": "Critical χ² at 2 df, P = 0.05?", "b": "5.99."}
+      ],
+      "order": {"q": "Put the chi-square steps in order", "items": ["State the null hypothesis", "Calculate the expected value for each cell", "Compute (O − E)²/E for each cell and add them", "Find degrees of freedom = (c − 1)(r − 1)", "Compare with the χ² table value and conclude"]},
+      "table": {"head": ["df", "P = 0.05", "P = 0.01", "P = 0.001"], "rows": [["1", "3.84", "6.64", "10.83"], ["2", "5.99", "9.21", "13.82"], ["3", "7.82", "11.34", "16.27"], ["4", "9.49", "13.28", "18.47"]]},
+      "quiz": [
+        {"q": "A 2 × 2 table gives χ² = 7.2. Which is correct?", "o": ["Not significant", "Significant at 5% but not 1%", "Significant at 1%", "Cannot judge without n"], "a": 2, "why": "7.2 exceeds both 3.84 and 6.64 at 1 df, so P < 0.01."},
+        {"q": "Degrees of freedom for a 4 × 3 contingency table:", "o": ["12", "7", "6", "5"], "a": 2, "why": "(4 − 1) × (3 − 1) = 6."},
+        {"q": "In a 2 × 2 table, row 1 total = 80, column 1 total = 50, grand total = 200. Expected value in cell (1,1)?", "o": ["20", "25", "40", "50"], "a": 0, "why": "80 × 50 ÷ 200 = 20."}
+      ],
+      "tool": {"href": "biostats-chisquare.html", "text": "Chi-square test: expected values and χ² by hand"}
+    },
+    {
+      "h": "Correlation",
+      "id": "correlation",
+      "intro": "Correlation asks whether two continuous variables move together in a straight-line way — height and weight, age and vital capacity. The correlation coefficient r sums it up in a single number from −1 to +1.",
+      "points": [
+        "<b>Formula:</b> r = Σ(x − x̄)(y − ȳ) ÷ √[Σ(x − x̄)² × Σ(y − ȳ)²].",
+        "r near <b>+1</b> = strong positive association (both rise together); near <b>−1</b> = strong negative (one rises as the other falls); <b>0</b> = no linear association.",
+        "Always draw a scatter diagram first: dots hugging a line suggest linear correlation.",
+        "<b>Worked example:</b> x = 1, 2, 3, 4, 5; y = 2, 4, 5, 4, 5. Means: x̄ = 3, ȳ = 4. Deviations dx = −2, −1, 0, 1, 2; dy = −2, 0, 1, 0, 1. Σdx·dy = 4 + 0 + 0 + 0 + 2 = 6; Σdx² = 10; Σdy² = 6. r = 6 ÷ √(10 × 6) = 6 ÷ 7.75 ≈ <b>0.77</b> — a fairly strong positive correlation.",
+        "Significance tests show whether r could be due to chance.",
+        "<b>Correlation does not prove causation</b> — a third factor (e.g. income behind both fat and sugar intake) may drive both."
+      ],
+      "cards": [
+        {"f": "Range of the correlation coefficient?", "b": "−1 to +1."},
+        {"f": "r = −0.9 means?", "b": "Strong negative linear relationship: as one variable rises, the other falls."},
+        {"f": "r = 0 means?", "b": "No linear relationship (there may still be a curved one)."},
+        {"f": "Σdxdy = 8, Σdx² = 16, Σdy² = 4. r = ?", "b": "8 ÷ √64 = 8 ÷ 8 = 1.0 (perfect positive)."},
+        {"f": "Does a high r prove cause and effect?", "b": "No — correlation is not causation."}
+      ],
+      "quiz": [
+        {"q": "Which r indicates the strongest relationship?", "o": ["+0.45", "−0.85", "+0.60", "0"], "a": 1, "why": "Strength depends on the size of r, not the sign; |−0.85| is largest."},
+        {"q": "Σdxdy = 12, Σdx² = 9, Σdy² = 16. r =", "o": ["0.75", "1.0", "0.5", "1.33"], "a": 1, "why": "12 ÷ √(9 × 16) = 12 ÷ 12 = 1.0."}
+      ],
+      "tool": {"href": "biostats-correlation.html", "text": "Correlation: calculate r by hand, step by step"}
+    },
+    {
+      "h": "Regression",
+      "id": "regression",
+      "intro": "Regression goes a step beyond correlation: it gives an equation to predict one variable (dependent, y) from another (independent, x). You can solve it with simple sums — or, for the same answer, with matrices.",
+      "points": [
+        "<b>Regression of y on x:</b> y = ȳ + b(x − x̄), where <b>b = Σ(x − x̄)(y − ȳ) ÷ Σ(x − x̄)²</b> is the regression coefficient (slope): change in y for one unit change in x.",
+        "Regression of x on y uses b′ = Σ(x − x̄)(y − ȳ) ÷ Σ(y − ȳ)² — a different line, used to predict x from y.",
+        "<b>Worked example</b> (same data as correlation: x = 1–5, y = 2, 4, 5, 4, 5): b = 6 ÷ 10 = 0.6. Line: y = 4 + 0.6(x − 3), i.e. <b>y = 2.2 + 0.6x</b>. Predict y at x = 6: 2.2 + 3.6 = 5.8.",
+        "<b>Matrix method (least squares):</b> write y = b₀ + b₁x as <b>Y = Xβ</b>, where X has a column of 1s and a column of x values. Solve the normal equations <b>(XᵀX)β = XᵀY</b>, so β = (XᵀX)⁻¹XᵀY.",
+        "For our data: XᵀX = [[n, Σx], [Σx, Σx²]] = [[5, 15], [15, 55]]; XᵀY = [Σy, Σxy] = [20, 66]. Determinant = 5 × 55 − 15 × 15 = 50. Inverse = (1/50)[[55, −15], [−15, 5]]. b₀ = (55 × 20 − 15 × 66) ÷ 50 = 110 ÷ 50 = 2.2; b₁ = (−15 × 20 + 5 × 66) ÷ 50 = 30 ÷ 50 = 0.6 — the same line.",
+        "The matrix form extends directly to multiple regression (more x columns), which is why software uses it.",
+        "The regression coefficients and r are linked: b(y on x) × b′(x on y) = r². Check: 0.6 × 1.0 = 0.6 = 0.77²."
+      ],
+      "cards": [
+        {"f": "Formula for the slope b (y on x)?", "b": "b = Σ(x − x̄)(y − ȳ) ÷ Σ(x − x̄)²."},
+        {"f": "Line y = 50 + 2x. Predict y at x = 10.", "b": "50 + 20 = 70."},
+        {"f": "Normal equations in matrix form?", "b": "(XᵀX)β = XᵀY → β = (XᵀX)⁻¹XᵀY."},
+        {"f": "What goes in XᵀX for simple regression?", "b": "[[n, Σx], [Σx, Σx²]]."},
+        {"f": "Inverse of a 2 × 2 matrix [[a, b], [c, d]]?", "b": "(1/(ad − bc)) × [[d, −b], [−c, a]]."},
+        {"f": "x̄ = 10, ȳ = 30, b = 1.5. Regression equation?", "b": "y = 30 + 1.5(x − 10) = 15 + 1.5x."}
+      ],
+      "order": {"q": "Steps to fit a regression line by hand", "items": ["Compute the means x̄ and ȳ", "Find deviations (x − x̄) and (y − ȳ)", "Sum the products Σ(x − x̄)(y − ȳ) and the squares Σ(x − x̄)²", "Divide to get the slope b", "Write y = ȳ + b(x − x̄) and simplify", "Use the equation to predict y"]},
+      "quiz": [
+        {"q": "Σ(x − x̄)(y − ȳ) = 40 and Σ(x − x̄)² = 20. The slope b of y on x is:", "o": ["0.5", "2", "20", "800"], "a": 1, "why": "b = 40 ÷ 20 = 2."},
+        {"q": "XᵀX = [[4, 10], [10, 30]]. Its determinant is:", "o": ["20", "100", "120", "220"], "a": 0, "why": "4 × 30 − 10 × 10 = 120 − 100 = 20."},
+        {"q": "The main purpose of regression is to:", "o": ["Prove causation", "Estimate one variable from another", "Measure dispersion", "Test proportions"], "a": 1, "why": "Regression gives a prediction equation; it does not prove cause."}
+      ],
+      "tool": {"href": "biostats-regression.html", "text": "Regression: least squares and the matrix method step by step"}
+    }
+  ]
+}

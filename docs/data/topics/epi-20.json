@@ -1,0 +1,135 @@
+{
+  "id": "epi-20",
+  "book": "gordis",
+  "n": 20,
+  "title": "Ethical and Professional Issues in Epidemiology",
+  "summary": "The ethical side of epidemiologic work: informed consent and ethics review, sharing results with participants, privacy and confidentiality, access to data, careful use of race and ethnicity, conflicts of interest, and responsible interpretation and communication of risk.",
+  "news": ["research ethics", "informed consent", "data privacy", "dpdp act", "icmr ethical guidelines", "conflict of interest", "ethics committee", "health data", "abdm"],
+  "pages": "PDF pages 409–421",
+  "sections": [
+    {
+      "h": "Ethical Issues in Epidemiology",
+      "id": "ethical-issues",
+      "intro": "Beyond obvious wrongs like fraud, epidemiologists face subtle ethical choices. They must balance the needs of individuals with the good of the community. Studies of populations also involve real people whose rights must be respected.",
+      "points": [
+        "Epidemiology is collaborative and community-focused—'no man is an island'.",
+        "Core principles: <b>autonomy</b> (respect for persons), <b>beneficence</b> (do good), non-maleficence (avoid harm), and <b>justice</b> (fair distribution of burdens and benefits).",
+        "<b>Informed consent:</b> participants must understand the study's purpose, procedures, risks, benefits and their right to refuse or withdraw.",
+        "Ethics committees (IRBs; Institutional Ethics Committees in India) review protocols before studies start.",
+        "Should participants be told their individual results? Beneficence suggests yes when it helps them, but news of untreatable risk may only cause anxiety.",
+        "Many researchers now offer participants a summary of findings.",
+        "India: ICMR National Ethical Guidelines for Biomedical and Health Research (2017) govern research ethics."
+      ],
+      "cards": [
+        {"f": "Four core ethical principles?", "b": "Autonomy, beneficence, non-maleficence, justice."},
+        {"f": "Key elements of informed consent?", "b": "Purpose, procedures, risks, benefits, confidentiality, voluntariness and right to withdraw."},
+        {"f": "Who reviews research ethics in Indian institutions?", "b": "Institutional Ethics Committees (registered with the DHR/CDSCO as required)."}
+      ],
+      "match": {"q": "Match the principle to its meaning", "pairs": [["Autonomy", "Respect people's right to decide for themselves"], ["Beneficence", "Act to benefit participants"], ["Non-maleficence", "Avoid causing harm"], ["Justice", "Share research burdens and benefits fairly"]]},
+      "quiz": [
+        {"q": "A survey team records data from villagers without explaining the study or seeking agreement. Which principle is violated?", "o": ["Justice", "Autonomy (informed consent)", "Beneficence", "Utility"], "a": 1, "why": "People were not allowed to make an informed choice."},
+        {"q": "Telling a participant about an exposure marker for a cancer with no effective treatment raises a conflict between:", "o": ["Justice and privacy", "Right to know and risk of causing anxiety", "Consent and kappa", "Bias and confounding"], "a": 1, "why": "Beneficence must weigh benefit of information against harm."}
+      ]
+    },
+    {
+      "h": "Protecting Privacy and Confidentiality",
+      "id": "privacy",
+      "intro": "Epidemiology depends on personal health data. Participants trust researchers to keep it confidential. Yet overly strict rules can make vital research impossible, so a balance is needed.",
+      "points": [
+        "<b>Privacy:</b> a person's right to control information about themselves.",
+        "<b>Confidentiality:</b> the researcher's duty not to disclose identifiable information.",
+        "Research records may be subpoenaed by courts; consent forms should not promise absolute confidentiality.",
+        "Proposals to require individual consent for every use of records (e.g. cancer registries) could cripple disease surveillance and incidence studies.",
+        "Safeguards: de-identification, coding, secure storage, limited access, data-use agreements.",
+        "India: the Digital Personal Data Protection Act 2023 and Ayushman Bharat Digital Mission rules shape use of health data (check current guidelines)."
+      ],
+      "cards": [
+        {"f": "Privacy vs confidentiality?", "b": "Privacy is the person's right to control their information; confidentiality is the researcher's duty to protect it."},
+        {"f": "Why can't researchers promise absolute confidentiality?", "b": "Records can be subpoenaed by courts."},
+        {"f": "Why might strict consent rules harm public health?", "b": "Registries and surveillance need complete data; requiring consent for each record causes gaps and bias."}
+      ],
+      "quiz": [
+        {"q": "Removing names and replacing them with codes before analysis is called:", "o": ["Randomization", "De-identification", "Blinding", "Stratification"], "a": 1, "why": "It protects confidentiality while allowing analysis."}
+      ]
+    },
+    {
+      "h": "Access to Data",
+      "id": "access-to-data",
+      "intro": "Who should be allowed to use research data? Sharing data allows checking and new discoveries, but must protect participants. Laws like HIPAA in the USA set rules for health information.",
+      "points": [
+        "Data sharing supports replication, transparency and efficient use of costly data.",
+        "Concerns: participant privacy, misuse, credit to original investigators.",
+        "<b>HIPAA</b> (US, 1996) regulates use of identifiable health information; it made some research harder.",
+        "Public-use datasets are released after removing identifiers (e.g. NHANES; in India, NFHS and LASI microdata through DHS/IIPS).",
+        "Funders and journals increasingly require data-sharing plans."
+      ],
+      "cards": [
+        {"f": "What is HIPAA?", "b": "US law (1996) governing privacy and use of identifiable health information."},
+        {"f": "Give an example of Indian public-use health data.", "b": "NFHS datasets released via the DHS Program."}
+      ],
+      "quiz": [
+        {"q": "The main reason for sharing de-identified research data is:", "o": ["To sell it", "To allow verification and further research", "To avoid ethics review", "To remove consent"], "a": 1, "why": "Shared data strengthen science through replication and reuse."}
+      ]
+    },
+    {
+      "h": "Race and Ethnicity in Epidemiologic Studies",
+      "id": "race-ethnicity",
+      "intro": "Race and ethnicity are widely used in health research, but they are social categories, not precise biological ones. Used carelessly, they can mislead or reinforce stereotypes.",
+      "points": [
+        "Race and ethnicity are used to describe populations and to study health disparities.",
+        "Human genetic variation is continuous; racial categories reflect history and politics more than biology.",
+        "Differences by race often reflect social factors: income, education, discrimination, access to care.",
+        "Researchers should define categories clearly, explain why they are used, and consider socio-economic confounders.",
+        "Indian parallel: caste, tribe and religion are used in NFHS to track health inequities—interpret them as social, not biological, markers."
+      ],
+      "cards": [
+        {"f": "Is race a precise biological variable?", "b": "No; it is largely a social and political classification."},
+        {"f": "What often explains racial differences in health?", "b": "Social determinants such as income, education, discrimination and access to care."}
+      ],
+      "quiz": [
+        {"q": "A study finds a higher disease rate in a Scheduled Tribe group. The best first step in interpretation is to:", "o": ["Assume genetic cause", "Examine socio-economic and access factors", "Ignore the finding", "Stop the study"], "a": 1, "why": "Social determinants often explain group differences."}
+      ]
+    },
+    {
+      "h": "Conflict of Interest",
+      "id": "conflict-of-interest",
+      "intro": "A conflict of interest exists when financial, professional or personal ties could influence a researcher's judgement. It does not prove bias, but it must be disclosed and managed.",
+      "points": [
+        "Sources: industry funding, consultancies, stock ownership, employer pressure, personal beliefs.",
+        "Employers with a stake (industry, government agencies) may pressure researchers to delay or alter findings.",
+        "Academic settings usually have less direct stake in results, but grant pressure exists.",
+        "Disclosure is required by journals, ethics committees and guideline panels.",
+        "Evidence shows industry-funded studies more often report findings favourable to the sponsor."
+      ],
+      "cards": [
+        {"f": "Define conflict of interest.", "b": "A situation where secondary interests (financial, professional, personal) could unduly influence research judgement."},
+        {"f": "Main way to handle conflicts of interest?", "b": "Full disclosure, plus independent oversight and, where needed, recusal."}
+      ],
+      "quiz": [
+        {"q": "A researcher evaluating a drug owns shares in its manufacturer. The minimum requirement is to:", "o": ["Hide it", "Disclose it", "Double the sample", "Use a placebo"], "a": 1, "why": "Disclosure lets others judge possible influence."}
+      ]
+    },
+    {
+      "h": "Interpreting Findings",
+      "id": "interpreting-findings",
+      "intro": "Epidemiologists are often accused of reporting a new risk every week. Single studies showing small risks confuse the public. Careful interpretation and communication are professional duties.",
+      "points": [
+        "One study rarely settles a question; look for replication before acting.",
+        "Small relative risks may reflect bias or confounding.",
+        "The media often amplify single, unconfirmed findings, breeding public scepticism.",
+        "Public concern often does not match actual risk size: people fear rare involuntary risks (e.g. falling aircraft, floods) more than common voluntary ones (e.g. smoking, motorcycling).",
+        "<b>Involuntary risks</b> are imposed (pollution, natural disasters); <b>voluntary risks</b> are chosen (smoking, mountaineering, boxing).",
+        "Communicate absolute risks, uncertainty and the weight of evidence clearly."
+      ],
+      "cards": [
+        {"f": "Voluntary vs involuntary risk?", "b": "Voluntary: chosen by the person (smoking). Involuntary: imposed (air pollution, floods)."},
+        {"f": "Why are people sceptical of new risk reports?", "b": "Many single-study findings are small, unconfirmed and later contradicted."},
+        {"f": "Best practice when communicating a new risk?", "b": "Give absolute risk, explain uncertainty, and place the finding in the context of all evidence."}
+      ],
+      "match": {"q": "Voluntary or involuntary risk?", "pairs": [["Smoking bidis", "Voluntary"], ["Living near a polluting thermal plant", "Involuntary"], ["Riding a motorcycle without a helmet", "Voluntary"], ["Earthquake", "Involuntary"]]},
+      "quiz": [
+        {"q": "A single small study reports RR = 1.2 for a food additive and cancer. The responsible interpretation is:", "o": ["Ban the additive immediately", "Treat as a hypothesis needing replication", "Ignore all future studies", "Proof of causation"], "a": 1, "why": "Small RRs from one study may reflect chance, bias or confounding."}
+      ]
+    }
+  ]
+}

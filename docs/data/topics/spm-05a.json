@@ -1,0 +1,2427 @@
+{
+ "id": "spm-05a",
+ "book": "park",
+ "n": 5,
+ "title": "Epidemiology of Communicable Diseases",
+ "part": "Respiratory and intestinal infections",
+ "summary": "Disease-by-disease epidemiology of the respiratory infections (from smallpox to tuberculosis) and the intestinal infections (from polio to guinea worm) — agent, spread, incubation, clinical clues and the control measures and vaccines you need for exams and field work.",
+ "news": [
+  "measles",
+  "rubella",
+  "mpox",
+  "chickenpox",
+  "influenza",
+  "bird flu",
+  "h5n1",
+  "diphtheria",
+  "pertussis",
+  "meningitis",
+  "pneumonia",
+  "covid-19",
+  "tuberculosis",
+  "polio",
+  "hepatitis",
+  "diarrhoea",
+  "rotavirus",
+  "cholera",
+  "typhoid",
+  "food poisoning",
+  "deworming",
+  "guinea worm"
+ ],
+ "pages": "PDF pages 164–293",
+ "sections": [
+  {
+   "h": "Smallpox (Variola)",
+   "id": "smallpox",
+   "intro": "Smallpox was a severe viral illness caused by the variola virus, with fever, backache and a rash that appeared on the third day of fever. It is the only human disease so far eradicated worldwide, through a WHO programme built on surveillance and containment. Its story is the model for every eradication effort that followed.",
+   "points": [
+    "<b>Rash:</b> centrifugal (more on face and limbs), deep-seated, all lesions at the same stage; moves slowly from macule to papule, vesicle, pustule and scab, leaving scars.",
+    "<b>Intensified eradication campaign:</b> launched by WHO in 1967 using surveillance and containment rather than mass vaccination alone.",
+    "<b>India:</b> last case on 24 May 1975; India declared free of smallpox on 5 July 1975.",
+    "<b>Global:</b> an international commission confirmed eradication in April 1977; the World Health Assembly declared it in May 1980. Routine vaccination has stopped everywhere.",
+    "WHO still keeps a reserve of vaccine and bifurcated needles, enough for over 200 million people, in case of an emergency.",
+    "Under IHR (2005), even one confirmed case must be notified to WHO at once. A confirmed case needs high fever with prostration 2–4 days before a rash that starts on face and forearms, lesions at one stage, no other explanation, and laboratory confirmation.",
+    "Virus stocks still exist in research centres in the USA and Russia, and 'rumour' surveillance continues to keep public trust."
+   ],
+   "cards": [
+    {
+     "f": "Strategy that eradicated smallpox?",
+     "b": "Surveillance and containment (find every case, vaccinate around it)."
+    },
+    {
+     "f": "Last smallpox case in India?",
+     "b": "24 May 1975; India declared free on 5 July 1975."
+    },
+    {
+     "f": "When was global eradication declared?",
+     "b": "May 1980, by the World Health Assembly (confirmed by a commission in April 1977)."
+    },
+    {
+     "f": "Where is variola virus still stored?",
+     "b": "Government research labs in the United States and the Russian Federation."
+    }
+   ],
+   "match": {
+    "q": "Match the smallpox milestone to its date",
+    "pairs": [
+     [
+      "WHO intensified campaign begins",
+      "1967"
+     ],
+     [
+      "Last case in India",
+      "24 May 1975"
+     ],
+     [
+      "India declared smallpox-free",
+      "5 July 1975"
+     ],
+     [
+      "WHA declares global eradication",
+      "May 1980"
+     ]
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The rash of smallpox is best described as:",
+     "o": [
+      "Centripetal and pleomorphic",
+      "Centrifugal with lesions at the same stage",
+      "Starting behind the ears",
+      "Limited to one dermatome"
+     ],
+     "a": 1,
+     "why": "Smallpox lesions are centrifugal and evolve together; pleomorphism is typical of chickenpox."
+    },
+    {
+     "q": "The World Health Assembly declared global smallpox eradication in:",
+     "o": [
+      "1975",
+      "1977",
+      "1980",
+      "1985"
+     ],
+     "a": 2,
+     "why": "The declaration came in May 1980, after the 1977 commission confirmed it."
+    }
+   ]
+  },
+  {
+   "h": "Human Monkeypox",
+   "id": "monkeypox",
+   "intro": "Monkeypox (now called mpox) is a viral zoonosis related to smallpox but milder. After smallpox vaccination stopped, it became the most important orthopoxvirus for public health. It was long confined to central and west Africa, but in May 2022 cases appeared in many non-endemic countries.",
+   "points": [
+    "<b>Agent:</b> an enveloped double-stranded DNA orthopoxvirus with two clades — Congo Basin (central African, historically more severe) and west African.",
+    "<b>Animal hosts:</b> rodents such as rope and tree squirrels, Gambian pouched rats and dormice, and non-human primates; the true reservoir is still uncertain.",
+    "<b>Spread:</b> animal to human by contact with blood, body fluids or lesions, or by eating poorly cooked meat; human to human by close contact with lesions, respiratory droplets (prolonged face-to-face), contaminated objects, and across the placenta.",
+    "<b>Incubation:</b> usually 6–13 days (range 5–21 days).",
+    "<b>Clinical:</b> an invasion phase (0–5 days) of fever, headache, backache and <b>lymphadenopathy</b> — the feature that sets it apart from chickenpox, measles and smallpox. Rash follows in 1–3 days, mostly on the face (95%) and palms and soles (75%).",
+    "Usually self-limited over 2–4 weeks; complications include secondary infection, pneumonia, sepsis, encephalitis and corneal infection. Case fatality has been about 3–6% (per Park 27th ed.).",
+    "<b>Diagnosis:</b> PCR on lesion material (vesicle roof or fluid, crusts). <b>Treatment:</b> supportive; tecovirimat was licensed by EMA in 2022.",
+    "<b>Prevention:</b> smallpox vaccine was about 85% protective; a two-dose modified vaccinia Ankara vaccine was approved in 2019. Health workers use standard infection-control precautions."
+   ],
+   "cards": [
+    {
+     "f": "Feature that distinguishes monkeypox from smallpox and chickenpox?",
+     "b": "Swollen lymph nodes (lymphadenopathy) during the invasion period."
+    },
+    {
+     "f": "Incubation period of monkeypox?",
+     "b": "Usually 6–13 days; can be 5–21 days."
+    },
+    {
+     "f": "Preferred lab test?",
+     "b": "PCR on skin-lesion samples (vesicle fluid or roof, crusts)."
+    },
+    {
+     "f": "Why are younger adults now more susceptible?",
+     "b": "Smallpox vaccination stopped after eradication, so people under about 40–50 years lack cross-protection."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The antiviral licensed for monkeypox in 2022 is:",
+     "o": [
+      "Acyclovir",
+      "Oseltamivir",
+      "Tecovirimat",
+      "Ribavirin"
+     ],
+     "a": 2,
+     "why": "Tecovirimat, first developed for smallpox, was licensed by the EMA in 2022."
+    },
+    {
+     "q": "The first monkeypox outbreak outside Africa (2003, USA) was linked to:",
+     "o": [
+      "Pet prairie dogs",
+      "Bats",
+      "Camels",
+      "Poultry"
+     ],
+     "a": 0,
+     "why": "Infected pet prairie dogs caused over 70 US cases in 2003."
+    }
+   ]
+  },
+  {
+   "h": "Chickenpox (Varicella)",
+   "id": "chickenpox",
+   "intro": "Chickenpox is a very contagious childhood infection caused by the varicella-zoster virus (VZV). The first infection causes chickenpox; the virus then hides in sensory ganglia and can come back years later as herpes zoster. It is usually mild in children but can be serious in adults, newborns, pregnant women and the immunocompromised.",
+   "points": [
+    "<b>Agent:</b> VZV (human alpha herpesvirus 3). Zoster follows reactivation in about 10–30% of people, mostly when cell-mediated immunity falls with age or drugs.",
+    "<b>Source:</b> usually a chickenpox case (throat secretions and skin lesions); rarely a zoster patient. Scabs are <b>not</b> infectious.",
+    "<b>Communicability:</b> from 1–2 days before the rash to 4–5 days after; no longer infectious once lesions crust. Household secondary attack rate is about 85%.",
+    "<b>Host:</b> mainly children under 10. One attack gives lasting immunity. Infection in the first 20 weeks of pregnancy can cause congenital varicella syndrome (0.4–2%).",
+    "<b>Spread:</b> droplets and droplet nuclei, face-to-face; entry via upper respiratory tract or conjunctiva. Fomites matter little as the virus is fragile. <b>Incubation:</b> 14–16 days (range 10–21).",
+    "<b>Rash:</b> centripetal (mostly trunk), superficial 'dew-drop' vesicles, pleomorphic because new crops appear for 4–5 days; axilla involved, palms and soles spared; scabs form 4–7 days after rash. Fever rises with each crop.",
+    "<b>Complications:</b> secondary bacterial skin infection, pneumonia (most common serious one in adults, neonates and immunocompromised), encephalitis, cerebellar ataxia and Reye's syndrome.",
+    "<b>Control:</b> isolate about 6 days after rash onset; acyclovir for high-risk cases; VZIG within 72 hours for exposed high-risk people; live vaccine from 12–18 months, and as post-exposure prophylaxis within 5 days."
+   ],
+   "table": {
+    "head": [
+     "Feature",
+     "Smallpox",
+     "Chickenpox"
+    ],
+    "rows": [
+     [
+      "Incubation",
+      "About 12 days",
+      "About 15 days"
+     ],
+     [
+      "Prodrome",
+      "Severe",
+      "Mild"
+     ],
+     [
+      "Distribution",
+      "Centrifugal; palms and soles often involved; axilla spared",
+      "Centripetal; palms and soles rarely involved; axilla affected"
+     ],
+     [
+      "Lesions",
+      "Deep, multilocular, umbilicated; all at one stage",
+      "Superficial, unilocular 'dew-drop'; pleomorphic"
+     ],
+     [
+      "Evolution",
+      "Slow; scabs at 10–14 days",
+      "Rapid; scabs at 4–7 days"
+     ],
+     [
+      "Fever",
+      "Falls when rash appears, may rise again at pustular stage",
+      "Rises with each new crop"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Incubation period of chickenpox?",
+     "b": "Usually 14–16 days (10–21 days)."
+    },
+    {
+     "f": "What is pleomorphism in chickenpox?",
+     "b": "Papules, vesicles and crusts seen together in one area, because the rash comes in crops."
+    },
+    {
+     "f": "VZIG dose and timing?",
+     "b": "12.5 units/kg IM (max 625 units) within 72 hours of exposure."
+    },
+    {
+     "f": "Why avoid aspirin for 6 weeks after varicella vaccine?",
+     "b": "Theoretical risk of Reye's syndrome."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which is NOT infective in chickenpox?",
+     "o": [
+      "Vesicle fluid",
+      "Throat secretions",
+      "Scabs",
+      "Lesions of herpes zoster"
+     ],
+     "a": 2,
+     "why": "The virus dies out before scabbing, so scabs do not transmit infection."
+    },
+    {
+     "q": "Post-exposure varicella vaccine should be given within:",
+     "o": [
+      "24 hours",
+      "72 hours only",
+      "5 days",
+      "14 days"
+     ],
+     "a": 2,
+     "why": "Park advises giving it as soon as possible within 5 days; efficacy is over 90% if given within 3 days."
+    }
+   ]
+  },
+  {
+   "h": "Measles (Rubeola)",
+   "id": "measles",
+   "intro": "Measles is a highly infectious childhood viral illness with fever, cough, coryza and red eyes, followed by a typical rash. Humans are the only host, with no animal reservoir and no carriers. It is still a major cause of child deaths where vaccine coverage is low, and India is working towards measles–rubella elimination.",
+   "points": [
+    "<b>Agent:</b> an RNA paramyxovirus with a single serotype. The only source is a case; infective material is nose and throat secretions.",
+    "<b>Communicability:</b> about 4 days before to 4 days after the rash; isolate for 7 days from rash onset. Epidemics occur when susceptibles reach about 40%.",
+    "<b>Host:</b> 6 months to 3 years in poor settings; maternal antibody protects up to about 6 months. Malnourished children can have up to 400 times higher mortality. In India, epidemics peak January–April.",
+    "<b>Incubation:</b> about 10 days to fever and 14 days to rash (about 7 days when induced by vaccine).",
+    "<b>Stages:</b> prodrome with <b>Koplik's spots</b> (bluish-white spots on buccal mucosa opposite lower molars, pathognomonic); eruptive phase with dusky-red rash starting behind the ears and spreading down over 2–3 days; post-measles stage of weight loss and vulnerability to infection.",
+    "<b>Complications (about 30%):</b> otitis media, croup, diarrhoea, pneumonia, encephalitis, and SSPE years later (1 in 10,000–100,000). CFR 3–6% in developing countries.",
+    "<b>Treatment:</b> supportive care plus <b>vitamin A</b> on two consecutive days: 50,000 IU (<6 months), 100,000 IU (6–11 months), 200,000 IU (≥12 months); a third dose after 4–6 weeks if eye signs are present.",
+    "<b>Prevention:</b> live attenuated vaccine, 0.5 ml subcutaneous; use reconstituted vaccine within 4 hours (risk of toxic shock syndrome from contaminated vials). MCV1 at 9 months, MCV2 at 15–18 months, at least 4 weeks apart. India's goal: MR elimination with 95% coverage (per Park 27th ed.; check current guidelines)."
+   ],
+   "table": {
+    "head": [
+     "Measure",
+     "Timing / dose"
+    ],
+    "rows": [
+     [
+      "MCV1 (high-transmission setting)",
+      "9 months"
+     ],
+     [
+      "MCV2",
+      "15–18 months (minimum 4 weeks after MCV1)"
+     ],
+     [
+      "MCV0 (supplementary)",
+      "From 6 months in outbreaks, for HIV-exposed infants, refugees, travellers"
+     ],
+     [
+      "Vaccine to contacts",
+      "Within 3 days of exposure (outbreak advice: within 2 days)"
+     ],
+     [
+      "Immunoglobulin to contacts",
+      "0.25 ml/kg within 3–4 days; vaccinate 8–12 weeks later"
+     ],
+     [
+      "Isolation",
+      "7 days after rash onset"
+     ]
+    ]
+   },
+   "order": {
+    "q": "Put the events of a measles illness in order",
+    "items": [
+     "Exposure",
+     "Fever and coryza begin (about day 10)",
+     "Koplik's spots appear",
+     "Rash behind the ears (about day 14)",
+     "Rash spreads down to the legs",
+     "Rash fades leaving brown staining"
+    ]
+   },
+   "cards": [
+    {
+     "f": "Pathognomonic sign of measles?",
+     "b": "Koplik's spots on the buccal mucosa, a day or two before the rash."
+    },
+    {
+     "f": "Why can vaccine protect contacts within 3 days?",
+     "b": "Vaccine-induced incubation (about 7 days) is shorter than natural infection (about 10 days)."
+    },
+    {
+     "f": "Late neurological complication of measles?",
+     "b": "SSPE (subacute sclerosing panencephalitis), years after infection."
+    },
+    {
+     "f": "Cause of toxic shock syndrome after measles vaccination?",
+     "b": "A contaminated vial, or reuse beyond 4 hours / across sessions."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The period of communicability of measles is:",
+     "o": [
+      "2 days before to 2 days after rash",
+      "4 days before to 4 days after rash",
+      "1 week before to 1 week after rash",
+      "Only during the rash"
+     ],
+     "a": 1,
+     "why": "Measles spreads from about 4 days before until 4 days after the rash appears."
+    },
+    {
+     "q": "Vitamin A dose for a 2-year-old with measles:",
+     "o": [
+      "50,000 IU",
+      "100,000 IU",
+      "200,000 IU",
+      "300,000 IU"
+     ],
+     "a": 2,
+     "why": "Children aged 12 months and over get 200,000 IU on two consecutive days."
+    }
+   ]
+  },
+  {
+   "h": "Rubella (German Measles)",
+   "id": "rubella",
+   "intro": "Rubella is a mild, short childhood illness with low fever, swollen neck glands and a pink rash. Its public health importance lies in pregnancy: infection early in pregnancy can cause miscarriage or congenital rubella syndrome (CRS). Norman Gregg linked maternal rubella to congenital cataract in 1941.",
+   "points": [
+    "<b>Agent:</b> RNA togavirus, one antigenic type. Source: clinical and many subclinical cases (20–50% are asymptomatic). Babies with CRS can shed virus for 12–18 months.",
+    "<b>Communicability:</b> less than measles (no cough); about a week before to a week after the rash, highest 1–5 days after rash onset.",
+    "<b>Host:</b> mostly ages 3–10; one attack gives lifelong immunity. Spread by droplets; crosses the placenta. <b>Incubation:</b> 2–3 weeks, average 18 days.",
+    "<b>Clinical:</b> lymph nodes behind the ear, at the back of the head and along the back of the neck swell even before the rash; rash starts on the face, is discrete and pink, spreads fast and is gone by day 3. Adults, especially women, may get arthralgia.",
+    "<b>Diagnosis:</b> rubella IgM in one sample, or a rising titre in paired sera at least 10 days apart (vital in pregnancy). IgM in a newborn means infection in utero.",
+    "<b>CRS:</b> classic triad of deafness, heart defects (PDA, pulmonary artery stenosis, VSD) and cataract. Infection up to 8–10 weeks of gestation causes defects in up to 90%; defects are rare after 16 weeks.",
+    "<b>Vaccine:</b> live RA 27/3 strain, 0.5 ml subcutaneous, as MR/MMR/MMRV; one dose is over 95% effective. Avoid pregnancy for 1 month after; accidental vaccination in pregnancy is not a reason for termination."
+   ],
+   "cards": [
+    {
+     "f": "Classic triad of CRS?",
+     "b": "Deafness, cardiac defects and cataract."
+    },
+    {
+     "f": "Incubation period of rubella?",
+     "b": "2–3 weeks, average 18 days."
+    },
+    {
+     "f": "Vaccine strain used for rubella?",
+     "b": "Live attenuated RA 27/3."
+    },
+    {
+     "f": "How long to avoid pregnancy after rubella vaccine?",
+     "b": "1 month."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Congenital rubella defects are most frequent when maternal infection occurs:",
+     "o": [
+      "In the first 8–10 weeks",
+      "At 20–24 weeks",
+      "In the third trimester",
+      "During delivery"
+     ],
+     "a": 0,
+     "why": "Early infection (up to 8–10 weeks) causes anomalies in up to 90%."
+    },
+    {
+     "q": "Presence of IgM rubella antibody in a newborn indicates:",
+     "o": [
+      "Maternal antibody",
+      "Infection in utero",
+      "Vaccine response",
+      "Past immunity only"
+     ],
+     "a": 1,
+     "why": "IgM does not cross the placenta, so it must have been made by the fetus."
+    }
+   ]
+  },
+  {
+   "h": "Mumps",
+   "id": "mumps",
+   "intro": "Mumps is a viral infection with a liking for glands and nervous tissue; its hallmark is painful, non-suppurative swelling of one or both parotid glands. Illness is common but deaths are very rare. Many infections are silent, which makes control difficult.",
+   "points": [
+    "<b>Agent:</b> an RNA paramyxovirus (genus Rubulavirus), single serotype. Source: clinical and subclinical cases; subclinical cases (30–40%) keep transmission going. Virus is found in saliva and at Stenson's duct.",
+    "<b>Communicability:</b> about 4–6 days before symptoms to a week or more after; peaking around the time the parotid starts to swell. Secondary attack rate about 86%.",
+    "<b>Host:</b> most often 5–9 year olds; more severe in adults. One attack (even silent) gives lifelong immunity; maternal antibody protects most infants under 6 months. Peaks in winter and spring.",
+    "<b>Spread:</b> droplets and direct contact. <b>Incubation:</b> 2–4 weeks, usually 14–18 days.",
+    "<b>Clinical:</b> earache and pain on opening the mouth, then parotid swelling that settles over 1–2 weeks; may also involve other salivary glands, testes, ovaries, pancreas and CNS.",
+    "<b>Complications:</b> orchitis in 25–40% of post-pubertal males (usually one-sided, sterility is rare); oophoritis (5% of women); pancreatitis; aseptic meningitis (up to 15%); sensorineural deafness. First-trimester infection raises miscarriage risk.",
+    "<b>Vaccine:</b> live attenuated (Jeryl Lynn strain has the lowest rate of vaccine meningitis); given as MMR/MMRV after 1 year, second dose at 4–6 years. WHO advises against the Rubini strain (low effectiveness).",
+    "<b>Control:</b> isolate until swelling subsides, disinfect articles, watch contacts — though spread often happens before diagnosis."
+   ],
+   "cards": [
+    {
+     "f": "Incubation period of mumps?",
+     "b": "2–4 weeks, usually 14–18 days."
+    },
+    {
+     "f": "Most common extra-salivary complication in adult men?",
+     "b": "Orchitis, typically 7–10 days after parotitis, mostly unilateral."
+    },
+    {
+     "f": "Mumps strain WHO says should not be used?",
+     "b": "Rubini strain, due to low effectiveness."
+    },
+    {
+     "f": "WHO clinical case definition of mumps?",
+     "b": "Sudden tender, self-limited swelling of parotid or other salivary gland lasting 2 days or more, with no other cause."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which statement about mumps orchitis is correct?",
+     "o": [
+      "It is usually bilateral",
+      "It commonly causes sterility",
+      "It is usually unilateral",
+      "It occurs before parotitis"
+     ],
+     "a": 2,
+     "why": "About 75% of cases are one-sided, and sterility is uncommon."
+    },
+    {
+     "q": "The secondary attack rate of mumps is about:",
+     "o": [
+      "30%",
+      "50%",
+      "86%",
+      "99%"
+     ],
+     "a": 2,
+     "why": "Park quotes about 86%."
+    }
+   ]
+  },
+  {
+   "h": "Influenza",
+   "id": "influenza",
+   "intro": "Influenza is an acute respiratory infection caused by influenza viruses A, B, C and D; epidemics come from A and B. It spreads suddenly and fast because of a short incubation, many mild cases and constant change in the virus. Pandemics follow major antigenic change, as in 1918, 1957, 1968 and 2009.",
+   "points": [
+    "<b>Agent:</b> Orthomyxoviridae. Influenza A carries haemagglutinin (H, for attachment) and neuraminidase (N, for release); 18 H and 11 N subtypes are known. Humans mainly get H1–H3 with N1–N2.",
+    "<b>Antigenic shift</b> = sudden major change from reassortment of human and animal/bird genes → pandemics. <b>Antigenic drift</b> = gradual point mutations → yearly epidemics. Influenza B drifts but does not shift; C is stable.",
+    "<b>Reservoir:</b> pigs, horses, poultry and wild birds provide new strains. <b>Source:</b> cases and many subclinical infections; virus is shed 1–2 days before to 1–2 days after symptoms.",
+    "<b>Host:</b> all ages; highest deaths in those over 65, children under 18 months and people with chronic heart, lung, kidney disease or diabetes. Immunity is subtype-specific and short.",
+    "<b>Spread:</b> droplets and droplet nuclei; <b>incubation 1–4 days</b>. Attack rates 5–10% in adults and 20–30% in children; an epidemic peaks in 3–4 weeks.",
+    "<b>Clinical:</b> fever (about 3 days), chills, aches, cough; no viraemia. Pneumonia is the feared complication — suspect it if fever lasts beyond 4–5 days. Reye syndrome (linked with aspirin) is a rare complication in children.",
+    "In the tropics influenza circulates all year with peaks in the rainy season; annual epidemics cause 3–5 million severe cases worldwide."
+   ],
+   "match": {
+    "q": "Match the influenza term to its meaning",
+    "pairs": [
+     [
+      "Haemagglutinin (H)",
+      "Attaches virus to host cells"
+     ],
+     [
+      "Neuraminidase (N)",
+      "Releases virus from infected cells"
+     ],
+     [
+      "Antigenic shift",
+      "Sudden major change causing pandemics"
+     ],
+     [
+      "Antigenic drift",
+      "Gradual point mutations causing epidemics"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Incubation period of influenza?",
+     "b": "1–4 days."
+    },
+    {
+     "f": "Which influenza type shows antigenic shift?",
+     "b": "Only type A."
+    },
+    {
+     "f": "Pandemics of the 20th century?",
+     "b": "1918 (Spanish), 1957 (Asian, H2N2), 1968 (Hong Kong, H3N2)."
+    },
+    {
+     "f": "Antibody against which antigen neutralises the virus?",
+     "b": "Anti-haemagglutinin (HA); anti-NA reduces severity and spread."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Antigenic shift in influenza A results from:",
+     "o": [
+      "Point mutations",
+      "Genetic reassortment with animal/avian strains",
+      "Loss of neuraminidase",
+      "Vaccine pressure"
+     ],
+     "a": 1,
+     "why": "Shift is a major change from recombination of human and animal or bird virus genes."
+    },
+    {
+     "q": "Fever persisting beyond 4–5 days in influenza suggests:",
+     "o": [
+      "Reye syndrome",
+      "Pneumonia",
+      "Encephalitis",
+      "Drug reaction"
+     ],
+     "a": 1,
+     "why": "Park advises suspecting pneumonia if fever persists or recurs after convalescence."
+    }
+   ]
+  },
+  {
+   "h": "Avian Influenza (Bird Flu)",
+   "id": "bird-flu",
+   "intro": "Avian influenza covers many influenza viruses that mainly infect birds. Only rarely do they infect people, but H5 strains are watched closely because they could adapt to spread between humans and trigger a pandemic.",
+   "points": [
+    "Most bird influenza viruses do not infect humans; H5Nx has pandemic potential if it becomes transmissible between people.",
+    "<b>Transmission:</b> handling sick or dead poultry, or visiting contaminated sites such as live-bird markets. Human-to-human spread is not easy or sustained.",
+    "<b>Incubation:</b> 2–5 days.",
+    "<b>Diagnosis:</b> RT-PCR; rapid antigen tests are less sensitive.",
+    "<b>Treatment:</b> neuraminidase inhibitors (oseltamivir, zanamivir) shorten viral replication and improve survival.",
+    "<b>Prevention:</b> hand washing, respiratory hygiene, early self-isolation, avoiding sick contacts. An inactivated H5N1 vaccine licensed in 2007 for ages 18–64 is given as two doses 28 days apart, but a mutated pandemic strain may not match it."
+   ],
+   "cards": [
+    {
+     "f": "Incubation period of avian influenza?",
+     "b": "2–5 days."
+    },
+    {
+     "f": "Main route of human bird-flu infection?",
+     "b": "Direct contact with infected poultry or contaminated environments like live-bird markets."
+    },
+    {
+     "f": "Bird-flu vaccine schedule (2007 licence)?",
+     "b": "Inactivated, two doses 28 days apart, ages 18–64."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Confirmatory test for avian influenza in humans:",
+     "o": [
+      "Widal",
+      "RT-PCR",
+      "Rapid antigen test only",
+      "Culture on blood agar"
+     ],
+     "a": 1,
+     "why": "RT-PCR is confirmatory; rapid tests have lower sensitivity."
+    },
+    {
+     "q": "Why is H5 avian influenza a pandemic concern?",
+     "o": [
+      "It is already spreading widely among humans",
+      "It could adapt to spread easily between humans",
+      "It has no treatment",
+      "It infects only pigs"
+     ],
+     "a": 1,
+     "why": "Once adapted to human-to-human spread it would become a new human virus with no population immunity."
+    }
+   ]
+  },
+  {
+   "h": "Pandemic Influenza A (H1N1) 2009 (Swine Flu) and Influenza Vaccines",
+   "id": "h1n1",
+   "intro": "A new H1N1 virus of swine origin appeared in Mexico in 2009 and WHO declared a pandemic on 11 June 2009. It hit children and young adults more than seasonal flu and could cause rapid pneumonia. It now circulates as a seasonal strain named A(H1N1)pdm09.",
+   "points": [
+    "<b>Incubation:</b> about 1–4 days, up to 7. In 2020 India recorded about 2,750 cases with 44 deaths (per Park 27th ed.).",
+    "<b>Case categories:</b> suspected (febrile respiratory illness within 7 days of contact, travel or residence near confirmed cases), probable, and confirmed (real-time PCR, culture, or 4-fold rise in neutralising antibody).",
+    "<b>Warning signs of progression:</b> breathlessness, cyanosis, hypoxia, altered sensorium, fever beyond 3 days, severe dehydration.",
+    "<b>High-risk groups:</b> children under 2, pregnant women, people over 65, chronic lung/heart/kidney/liver disease, diabetes, immunosuppression, morbid obesity, children on long-term aspirin.",
+    "<b>Treatment:</b> oseltamivir 75 mg twice daily for 5 days in adults, started early without waiting for tests; zanamivir (2 inhalations of 5 mg twice daily) as alternative. The virus resists amantadine. <b>Chemoprophylaxis:</b> oseltamivir once daily until 10 days after last exposure.",
+    "<b>Infection control:</b> standard plus droplet precautions; N95 for aerosol-generating procedures; isolate for 7 days after onset or 24 hours after fever settles.",
+    "<b>Inactivated vaccine (IIV):</b> trivalent or quadrivalent, IM; 0.25 ml child / 0.5 ml adult dose; yearly; children 6 months–8 years need 2 doses 28 days apart the first time. Works after 14 days; protection 6–12 months. Not for infants under 6 months or those with GBS within 6 weeks of a previous dose.",
+    "<b>Live attenuated vaccine (LAIV):</b> nasal spray, for healthy non-pregnant persons 2–49 years. WHO priority for vaccination: pregnant women first."
+   ],
+   "table": {
+    "head": [
+     "Feature",
+     "COVID-19",
+     "Influenza"
+    ],
+    "rows": [
+     [
+      "Incubation",
+      "2–14 days",
+      "1–4 days"
+     ],
+     [
+      "Onset",
+      "Gradual",
+      "Rapid"
+     ],
+     [
+      "Distinctive symptoms",
+      "Loss of smell or taste, breathlessness",
+      "Chills, body aches, runny nose, sore throat"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Adult treatment dose of oseltamivir?",
+     "b": "75 mg orally twice daily for 5 days."
+    },
+    {
+     "f": "How long is oseltamivir chemoprophylaxis given?",
+     "b": "Until 10 days after the last exposure."
+    },
+    {
+     "f": "First priority group for influenza vaccine (WHO)?",
+     "b": "Pregnant women."
+    },
+    {
+     "f": "Age range for live nasal influenza vaccine?",
+     "b": "Healthy, non-pregnant persons aged 2–49 years."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A child of 5 years receiving inactivated influenza vaccine for the first time needs:",
+     "o": [
+      "One dose",
+      "Two doses 28 days apart",
+      "Three doses",
+      "Nasal vaccine only"
+     ],
+     "a": 1,
+     "why": "Children 6 months to 8 years need two doses at least 28 days apart in the first season."
+    },
+    {
+     "q": "The H1N1 pdm09 virus is resistant to:",
+     "o": [
+      "Oseltamivir",
+      "Zanamivir",
+      "Amantadine",
+      "Peramivir"
+     ],
+     "a": 2,
+     "why": "It is sensitive to neuraminidase inhibitors but resistant to M2 inhibitors like amantadine."
+    }
+   ]
+  },
+  {
+   "h": "Diphtheria",
+   "id": "diphtheria",
+   "intro": "Diphtheria is an acute bacterial infection by toxin-producing <i>Corynebacterium diphtheriae</i>. The bacilli stay at the site of infection, usually the throat, and release an exotoxin that forms an adherent false membrane and damages the heart and nerves. Immunization has made it rare where coverage is high, but it remains endemic in India.",
+   "points": [
+    "<b>Agent:</b> gram-positive, non-motile, non-invasive; biotypes gravis, mitis, belfanti and intermedius. Sensitive to penicillin.",
+    "<b>Source:</b> cases (mild ones matter most) and carriers; <b>nasal carriers</b> are the most dangerous. Immunization does not stop carriage. A person is non-infectious after 2 negative nose and throat cultures 24 hours apart.",
+    "<b>Host:</b> mainly 1–5 years; in immunized populations the age shifts to school children and adults. Protection depends on antitoxin; disease occurs when antitoxin is below 0.01 unit/ml.",
+    "<b>Spread:</b> droplets, skin lesions, briefly via fomites; may enter through skin wounds or the newborn's umbilicus. <b>Incubation:</b> 2–6 days.",
+    "<b>Clinical:</b> faucial membrane that bleeds when removed, 'bull neck' in severe cases; laryngeal form causes airway obstruction; nasal form is mildest; cutaneous form common in the tropics. Toxin causes myocarditis and palatal/eye/limb paralysis.",
+    "<b>Cases:</b> isolate at least 14 days; give antitoxin at once after a test dose (20,000–100,000 units by severity) plus penicillin or erythromycin for 5–6 days. <b>Carriers:</b> oral erythromycin for 10 days.",
+    "<b>Contacts:</b> immunized within 5 years — nothing; over 5 years — booster toxoid; unimmunized — antibiotic, 1000–2000 units antitoxin and active immunization; watch daily for a week.",
+    "<b>Community:</b> DPT/pentavalent at 6, 10, 14 weeks, boosters at 16–24 months and 5–6 years; dT (2 Lf) for over-12s and adults. Pertussis component not given after 6 years; severe reactions → continue with DT."
+   ],
+   "table": {
+    "head": [
+     "Contact's immunization status",
+     "Action"
+    ],
+    "rows": [
+     [
+      "Primary or booster within last 5 years",
+      "No further action"
+     ],
+     [
+      "Last dose more than 5 years ago",
+      "Booster dose of toxoid"
+     ],
+     [
+      "Not immunized",
+      "Penicillin/erythromycin + 1000–2000 units antitoxin + start active immunization"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Incubation period of diphtheria?",
+     "b": "2–6 days."
+    },
+    {
+     "f": "Most dangerous carrier in diphtheria?",
+     "b": "Nasal carrier — sheds more organisms."
+    },
+    {
+     "f": "Drug of choice for diphtheria carriers?",
+     "b": "Oral erythromycin for 10 days."
+    },
+    {
+     "f": "Diphtheria toxoid content: DPT vs dT?",
+     "b": "About 25 Lf per dose in paediatric DPT/DT vs no more than 2 Lf in adult dT."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Isolation of a diphtheria case ends after:",
+     "o": [
+      "7 days",
+      "One negative throat swab",
+      "Two negative nose and throat cultures 24 hours apart",
+      "Completion of antitoxin"
+     ],
+     "a": 2,
+     "why": "At least two consecutive negative cultures 24 hours apart are needed."
+    },
+    {
+     "q": "Why does high DPT coverage not fully protect unimmunized people from diphtheria?",
+     "o": [
+      "Toxoid does not prevent carriage",
+      "Vaccine is live",
+      "Immunity lasts only a month",
+      "Antitoxin blocks vaccine"
+     ],
+     "a": 0,
+     "why": "The toxoid acts against the toxin, not the organism, so carriers still circulate."
+    }
+   ]
+  },
+  {
+   "h": "Whooping Cough (Pertussis)",
+   "id": "pertussis",
+   "intro": "Pertussis is a bacterial infection of young children caused by <i>Bordetella pertussis</i>. A mild cough slowly turns into bouts of coughing ending in a crowing 'whoop', often with vomiting — the 'hundred-day cough'. It remains a major killer of unimmunized infants, and adolescents and adults are an overlooked source.",
+   "points": [
+    "<b>Agent:</b> <i>B. pertussis</i> (B. parapertussis in under 5%). Infects only humans; no chronic carriers and no true subclinical infection. Source is often a mild or missed case.",
+    "<b>Infectivity:</b> most infectious in the catarrhal stage; from about a week after exposure to 3 weeks into the paroxysmal stage. Household secondary attack rate about 90%.",
+    "<b>Host:</b> mainly under 5; infants under 6 months have the highest mortality. Maternal antibody does not protect newborns. More common and fatal in girls.",
+    "<b>Spread:</b> droplets and direct contact. <b>Incubation:</b> 7–14 days, not more than 3 weeks.",
+    "<b>Stages:</b> catarrhal (about 10 days) → paroxysmal (2–4 weeks, whoop, vomiting, apnoea in infants) → convalescent (1–2 weeks). Whole illness 6–8 weeks.",
+    "<b>Complications:</b> bronchopneumonia (main cause of death), bronchiectasis, subconjunctival haemorrhage, epistaxis, convulsions.",
+    "<b>Treatment and contacts:</b> erythromycin 30–50 mg/kg/day in 4 doses for 10 days (azithromycin, clarithromycin alternatives); contacts get prophylactic erythromycin or azithromycin for 10 days.",
+    "<b>Vaccine:</b> 3 doses of DPT (0.5 ml IM) a month apart from 6 weeks, booster at 18–24 months. Efficacy about 85%; protection 6–12 years. Contraindications include encephalopathy or severe reaction to a previous dose."
+   ],
+   "order": {
+    "q": "Put the stages of whooping cough in order",
+    "items": [
+     "Incubation (7–14 days)",
+     "Catarrhal stage (about 10 days)",
+     "Paroxysmal stage with whoop (2–4 weeks)",
+     "Convalescent stage (1–2 weeks)"
+    ]
+   },
+   "cards": [
+    {
+     "f": "Incubation period of pertussis?",
+     "b": "7–14 days, never more than 3 weeks."
+    },
+    {
+     "f": "Most infectious stage of pertussis?",
+     "b": "Catarrhal stage, before the whoop begins."
+    },
+    {
+     "f": "Drug of choice for pertussis?",
+     "b": "Erythromycin, 30–50 mg/kg/day in 4 divided doses for 10 days."
+    },
+    {
+     "f": "Best way to protect a newborn from pertussis (Park)?",
+     "b": "Give booster DPT/DT to older siblings before the baby is born."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The commonest fatal complication of pertussis is:",
+     "o": [
+      "Encephalopathy",
+      "Bronchopneumonia",
+      "Epistaxis",
+      "Hernia"
+     ],
+     "a": 1,
+     "why": "Bronchopneumonia occurs in about 5% and carries the highest mortality."
+    },
+    {
+     "q": "Secondary attack rate of pertussis in unimmunized household contacts:",
+     "o": [
+      "30%",
+      "50%",
+      "70%",
+      "90%"
+     ],
+     "a": 3,
+     "why": "Pertussis averages about 90% among unimmunized household contacts."
+    }
+   ]
+  },
+  {
+   "h": "Meningococcal Meningitis",
+   "id": "meningococcal",
+   "intro": "Meningococcal meningitis (cerebrospinal fever) is caused by <i>Neisseria meningitidis</i> and can progress from headache and neck stiffness to coma within hours. Untreated, half of typical cases die; early treatment cuts deaths to about 8–15%. Carriers, not cases, drive its spread.",
+   "points": [
+    "<b>Agent:</b> gram-negative diplococcus with 12 serogroups; most invasive disease from A, B, C, X, W135 and Y. Serogroup A dominates the African meningitis belt (Senegal to Ethiopia). Fragile outside the body.",
+    "<b>Endemicity (per 100,000/year):</b> over 10 high, 2–10 moderate, under 2 low; an epidemic in the belt is over 100.",
+    "<b>Source:</b> nasopharynx of carriers — 4–35% of healthy people between epidemics, up to 70–80% in epidemics. Cases lose infectivity within 24 hours of treatment.",
+    "<b>Host and environment:</b> highest attack rate at 3–12 months; outbreaks in dry cold months (December–June) and in crowded schools, barracks and camps.",
+    "<b>Spread:</b> droplets; entry via nasopharynx. <b>Incubation:</b> 3–4 days (2–10).",
+    "<b>Clinical:</b> sudden headache, fever, vomiting, photophobia, stiff neck. 5–10% die within 24–48 hours even with treatment; 15–20% of survivors have lasting neurological damage. Septicaemia brings shock and haemorrhagic rash.",
+    "<b>Control:</b> penicillin for cases (ceftriaxone if allergic); penicillin does not clear carriage — use rifampicin. Close contacts get rifampicin, ciprofloxacin, ceftriaxone or azithromycin, ideally within 24 hours. Mass chemoprophylaxis only in closed communities.",
+    "<b>Vaccines:</b> polysaccharide (single dose above 2 years, subcutaneous) and conjugate (more immunogenic, give memory and herd protection; MenA conjugate single dose for ages 1–29). Both are safe in pregnancy."
+   ],
+   "cards": [
+    {
+     "f": "Most important source of meningococcal infection?",
+     "b": "Nasopharyngeal carriers."
+    },
+    {
+     "f": "Incubation period?",
+     "b": "Usually 3–4 days (range 2–10)."
+    },
+    {
+     "f": "Drug to eradicate the carrier state?",
+     "b": "Rifampicin (penicillin does not clear carriage)."
+    },
+    {
+     "f": "Epidemic threshold in the meningitis belt?",
+     "b": "Over 100 cases per lakh people in a year."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Why is isolating cases of limited value in meningococcal epidemics?",
+     "o": [
+      "Cases are not infectious",
+      "Carriers far outnumber cases",
+      "The disease is vector-borne",
+      "Vaccines are ineffective"
+     ],
+     "a": 1,
+     "why": "Carriers are the main source and far exceed the number of clinical cases."
+    },
+    {
+     "q": "Conjugate meningococcal vaccines are preferred because they:",
+     "o": [
+      "Are cheaper",
+      "Induce memory and herd protection, and work under 2 years",
+      "Cover serogroup B",
+      "Are oral"
+     ],
+     "a": 1,
+     "why": "Conjugates are more immunogenic, especially in young children, and reduce carriage."
+    }
+   ]
+  },
+  {
+   "h": "Acute Respiratory Infections",
+   "id": "ari",
+   "intro": "Acute respiratory infections (ARI) range from a cold to fatal pneumonia and can strike anywhere from the nose to the alveoli. Most children only get a cough or cold, but pneumonia kills more under-fives than any other single infection, over 80% of them in the first 2 years. The WHO/IMNCI approach lets a health worker classify and treat a child using simple signs like breathing rate and danger signs.",
+   "points": [
+    "<b>Types:</b> upper (AURI — common cold, pharyngitis, otitis media) and lower (ALRI — epiglottitis, laryngitis, bronchitis, bronchiolitis, pneumonia).",
+    "<b>Agents:</b> viruses cause most illness; <i>S. pneumoniae</i> is the leading bacterial cause of pneumonia, Hib second, RSV the commonest viral cause; <i>Pneumocystis jirovecii</i> in HIV-infected infants.",
+    "<b>Risk factors:</b> low birth weight, malnutrition, overcrowding, indoor smoke, maternal smoking, day-care attendance, poverty. Spread is airborne and person to person.",
+    "<b>Fast breathing cut-offs:</b> 60/min or more under 2 months; 50/min or more at 2–12 months; 40/min or more at 12 months–5 years. Count for a full minute when the child is calm.",
+    "<b>Revised classification (2–59 months):</b> no pneumonia (cough or cold) → home care, no antibiotic; pneumonia (fast breathing and/or chest indrawing) → oral amoxicillin 40 mg/kg/dose twice daily for 5 days; severe pneumonia (any general danger sign) → first dose, refer, injectable ampicillin/penicillin + gentamicin.",
+    "<b>General danger signs:</b> unable to drink, persistent vomiting, convulsions, lethargy or unconsciousness, stridor in a calm child, severe malnutrition.",
+    "<b>Young infants under 2 months:</b> any pneumonia is treated in hospital with benzylpenicillin or ampicillin plus gentamicin; keep warm and breastfeed.",
+    "<b>Vaccines that reduce pneumonia:</b> measles, Hib (6, 10, 14 weeks, in pentavalent) and pneumococcal — PCV in India at 6 weeks, 14 weeks and booster at 9 months (2p+1). GAPPD 2025 target: pneumonia deaths under 3 per 1000 live births."
+   ],
+   "table": {
+    "head": [
+     "Age",
+     "Fast breathing if rate is"
+    ],
+    "rows": [
+     [
+      "Under 2 months",
+      "60 per minute or more (repeat the count)"
+     ],
+     [
+      "2 months to 12 months",
+      "50 per minute or more"
+     ],
+     [
+      "12 months to 5 years",
+      "40 per minute or more"
+     ]
+    ]
+   },
+   "order": {
+    "q": "Put the IMNCI steps for a child with cough in order",
+    "items": [
+     "Ask age, duration of cough, ability to drink",
+     "Count breaths for one full minute",
+     "Look for chest indrawing and listen for stridor",
+     "Check for general danger signs",
+     "Classify: no pneumonia / pneumonia / severe pneumonia",
+     "Treat at home or give first dose and refer"
+    ]
+   },
+   "cards": [
+    {
+     "f": "Fast breathing cut-off for a 7-month-old?",
+     "b": "50 breaths per minute or more."
+    },
+    {
+     "f": "First-line drug for non-severe pneumonia (2–59 months)?",
+     "b": "Oral amoxicillin, 40 mg/kg/dose twice daily for 5 days."
+    },
+    {
+     "f": "PCV schedule in India's UIP?",
+     "b": "6 weeks, 14 weeks and a booster at 9 months (per Park 27th ed.; check current guidelines)."
+    },
+    {
+     "f": "Commonest viral cause of pneumonia?",
+     "b": "Respiratory syncytial virus (RSV)."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 3-year-old with cough, RR 44/min, no danger signs, no indrawing is classified as:",
+     "o": [
+      "No pneumonia",
+      "Pneumonia",
+      "Severe pneumonia",
+      "Very severe disease"
+     ],
+     "a": 1,
+     "why": "At 12 months–5 years, 40/min or more is fast breathing, so this is pneumonia treated with oral amoxicillin."
+    },
+    {
+     "q": "Under the revised WHO guideline, chest indrawing without danger signs is treated with:",
+     "o": [
+      "Referral and injectable antibiotics",
+      "Oral amoxicillin at home",
+      "Cotrimoxazole",
+      "No antibiotic"
+     ],
+     "a": 1,
+     "why": "Chest indrawing pneumonia is now managed like fast-breathing pneumonia with oral amoxicillin."
+    }
+   ]
+  },
+  {
+   "h": "Severe Acute Respiratory Syndrome (SARS)",
+   "id": "sars",
+   "intro": "SARS was caused by a new coronavirus that first appeared in a health worker in China in late 2002 and quickly reached Hong Kong, Singapore, Vietnam, Taiwan and Canada (Toronto). By August 2003 there were about 8,400 cases and over 900 deaths in 30 countries. It was contained without a vaccine, by classic public health measures.",
+   "points": [
+    "<b>Reservoir:</b> horseshoe bats, with civets as an amplifying host.",
+    "<b>Incubation:</b> 2–7 days, commonly 3–5 days.",
+    "<b>Spread:</b> droplets and fomites reaching eyes, nose or mouth; aerosol-generating procedures amplified spread in hospitals. Health workers were 21% of cases.",
+    "Virus shedding peaks around day 10; transmission was mostly from severely ill patients in the second week. Isolating cases within 5 days of onset prevented most secondary spread. Children were rarely affected.",
+    "<b>Clinical:</b> fever, myalgia, cough, then lung infiltrates; ARDS in about 16%, with 20–30% needing ventilation. Overall mortality about 14%, over 50% in those above 65.",
+    "<b>Case definition:</b> fever + lower respiratory symptoms + X-ray evidence of pneumonia/ARDS + no other explanation; lab confirmation by RT-PCR, culture or antibody seroconversion. Every case must be reported to WHO under IHR.",
+    "<b>Control:</b> find cases and contacts, isolate, protect staff, hand hygiene and masks, exit screening of travellers, and open reporting."
+   ],
+   "cards": [
+    {
+     "f": "Incubation period of SARS?",
+     "b": "2–7 days (commonly 3–5)."
+    },
+    {
+     "f": "Natural reservoir of SARS coronavirus?",
+     "b": "Horseshoe bat (civet as amplifier)."
+    },
+    {
+     "f": "Overall case fatality of SARS?",
+     "b": "About 14%, rising above 50% in people over 65."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "SARS was controlled mainly by:",
+     "o": [
+      "Mass vaccination",
+      "Isolation, contact tracing and infection control",
+      "Antivirals",
+      "Vector control"
+     ],
+     "a": 1,
+     "why": "There was no vaccine; early isolation and infection control broke transmission."
+    },
+    {
+     "q": "Which group accounted for about a fifth of SARS cases?",
+     "o": [
+      "Children",
+      "Health care workers",
+      "Pregnant women",
+      "Farmers"
+     ],
+     "a": 1,
+     "why": "Health workers, especially those doing aerosol-generating procedures, were 21% of cases."
+    }
+   ]
+  },
+  {
+   "h": "Coronavirus Disease-19 (COVID-19)",
+   "id": "covid19",
+   "intro": "The agent of COVID-19, SARS-CoV-2, is a betacoronavirus first recognised in Wuhan, China in December 2019. WHO declared it a pandemic on 11 March 2020; India's first case was in Kerala on 30 January 2020. Most infections are mild, but some progress to ARDS, sepsis and multi-organ failure.",
+   "points": [
+    "<b>Agent:</b> enveloped positive-sense single-stranded RNA virus with club-shaped spikes; killed by lipid solvents, 75% ethanol and chlorine disinfectants (not chlorhexidine). Omicron is the current variant of concern (per Park 27th ed.).",
+    "<b>Transmission:</b> respiratory droplets within about 1 metre, aerosols in poorly ventilated spaces or during procedures, and fomites.",
+    "<b>Communicability:</b> from 1–3 days before symptoms, with peak viral load around symptom onset. <b>Incubation:</b> 2–14 days.",
+    "<b>Severity:</b> mild (no pneumonia or hypoxia); moderate (pneumonia, SpO<sub>2</sub> 90–93% or RR above 24); severe (RR above 30 or SpO<sub>2</sub> below 90%); critical (ARDS, sepsis, septic shock). In India about 92% of cases were mild.",
+    "<b>Diagnosis:</b> RT-PCR (Ct above 35 is read as negative per ICMR); rapid antigen tests are less sensitive but highly specific; antibody tests are not for acute diagnosis.",
+    "<b>Management:</b> home isolation for mild cases with SpO<sub>2</sub> monitoring; oxygen (target 92–96%), prone positioning, steroids and anticoagulation for moderate/severe. Steroid overuse and diabetes raised the risk of mucormycosis ('black fungus'), treated with liposomal amphotericin B.",
+    "<b>Long COVID:</b> symptoms persisting 4 weeks or more after infection — fatigue, breathlessness, 'brain fog'.",
+    "<b>Prevention:</b> masks, distancing ('do gaj ki doori'), hand hygiene, isolation and quarantine; vaccines such as Covishield (2 doses, 12–16 weeks apart) and Covaxin (inactivated, 2 doses, 28 days apart) (per Park 27th ed.; check current guidelines)."
+   ],
+   "match": {
+    "q": "Match the COVID-19 vaccine to its platform",
+    "pairs": [
+     [
+      "Covishield",
+      "Chimpanzee adenovirus vector"
+     ],
+     [
+      "Covaxin",
+      "Whole inactivated virus"
+     ],
+     [
+      "Moderna (mRNA-1273)",
+      "Messenger RNA"
+     ],
+     [
+      "ZyCoV-D",
+      "DNA vaccine"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Incubation period of COVID-19?",
+     "b": "2–14 days."
+    },
+    {
+     "f": "When did WHO declare COVID-19 a pandemic?",
+     "b": "11 March 2020."
+    },
+    {
+     "f": "RT-PCR Ct value read as negative (ICMR)?",
+     "b": "35 or more."
+    },
+    {
+     "f": "Drug of choice for COVID-associated mucormycosis?",
+     "b": "Liposomal amphotericin B, 5 mg/kg (10 mg/kg with CNS involvement)."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "An adult with COVID-19, RR 26/min and SpO2 91% on room air has:",
+     "o": [
+      "Mild disease",
+      "Moderate disease",
+      "Severe disease",
+      "Critical disease"
+     ],
+     "a": 1,
+     "why": "SpO2 90–93% or RR above 24 is moderate disease needing ward admission."
+    },
+    {
+     "q": "For diagnosing acute COVID-19, antibody tests are:",
+     "o": [
+      "The test of choice",
+      "Not recommended as the sole test",
+      "Better than RT-PCR",
+      "Positive from day 1"
+     ],
+     "a": 1,
+     "why": "Seroconversion can take 21 days or more, so serology alone cannot diagnose acute infection."
+    }
+   ]
+  },
+  {
+   "h": "Tuberculosis: Problem, Definitions and Natural History",
+   "id": "tb-epidemiology",
+   "intro": "Tuberculosis is a chronic bacterial infection, mostly of the lungs, caused by <i>Mycobacterium tuberculosis</i>. It is a social disease with medical aspects, thriving on poverty, undernutrition and overcrowding. India carries the largest share of the world's TB, and its programme is now called the National TB Elimination Programme (NTEP).",
+   "points": [
+    "<b>Burden:</b> about 10 million new cases worldwide in 2020; COVID-19 cut notifications by 18%. India's estimated incidence in 2020 was about 188 per 100,000 (per Park 27th ed.; check current India TB Report).",
+    "<b>Indices:</b> incidence, prevalence (best practical index of case load), mortality, case fatality, case notification rate, case detection rate and prevalence of drug resistance.",
+    "<b>Case types:</b> bacteriologically confirmed (smear, culture or rapid molecular test) vs clinically diagnosed; pulmonary vs extrapulmonary (miliary counts as pulmonary). New = never treated or under 1 month of drugs; previously treated = relapse, after failure, after loss to follow-up, other.",
+    "<b>Resistance:</b> mono, poly, MDR (at least isoniazid + rifampicin), RR (rifampicin), XDR (MDR + fluoroquinolone + second-line injectable, per Park's definition).",
+    "<b>Outcomes:</b> cured, treatment completed, failed (smear/culture positive at month 5 or later), died, lost to follow-up (treatment interrupted 2 months or more), not evaluated. Treatment success = cured + completed.",
+    "<b>Source:</b> an untreated sputum-positive patient infects about 10–15 people a year; bovine TB via milk is rare in India because milk is boiled. Treatment cuts infectivity by 90% within 48 hours.",
+    "<b>Host:</b> no inherited immunity; infection rate rises from about 2% at 0–14 years to about 20% at 15–24 years in India. Males more affected; malnutrition, HIV and diabetes raise risk.",
+    "<b>Transmission:</b> droplets and droplet nuclei from sputum-positive pulmonary cases; not by fomites. <b>Incubation:</b> 3–6 weeks to tuberculin conversion; disease may follow after weeks to years."
+   ],
+   "cards": [
+    {
+     "f": "Definition of MDR-TB?",
+     "b": "Resistance to at least isoniazid and rifampicin."
+    },
+    {
+     "f": "'Lost to follow-up' in TB means?",
+     "b": "Treatment not started, or interrupted for 2 consecutive months or more."
+    },
+    {
+     "f": "How many people does one untreated infectious case infect per year?",
+     "b": "About 10–15 people."
+    },
+    {
+     "f": "Treatment failure (drug-sensitive TB)?",
+     "b": "Sputum smear or culture positive at month 5 or later of treatment."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A patient who took anti-TB drugs for 3 weeks in the past is classified as:",
+     "o": [
+      "New",
+      "Relapse",
+      "Treatment after loss to follow-up",
+      "Other previously treated"
+     ],
+     "a": 0,
+     "why": "Less than 1 month of previous treatment still counts as a new patient."
+    },
+    {
+     "q": "Which is NOT a route of TB transmission?",
+     "o": [
+      "Droplet nuclei",
+      "Coughing",
+      "Fomites like dishes",
+      "Sneezing"
+     ],
+     "a": 2,
+     "why": "TB is not spread by fomites, so sterilising the patient's articles has little value."
+    }
+   ],
+   "lesson": "rates"
+  },
+  {
+   "h": "Tuberculosis: Control — Case Finding and Treatment",
+   "id": "tb-control",
+   "intro": "TB control has a curative arm — finding and treating cases — and a preventive arm — BCG and preventive therapy. The most powerful weapon is early case finding followed by complete treatment. NTEP uses daily fixed-dose combinations under direct observation, with rapid molecular tests to detect drug resistance.",
+   "points": [
+    "<b>Case finding has evolved:</b> passive (1962), intensified among HIV/diabetes clinic patients (2001), active case finding in vulnerable groups (2017), population-based screening with vulnerability mapping (2020).",
+    "<b>Presumptive TB tests:</b> two sputum samples for ZN or LED fluorescence microscopy; CBNAAT/Truenat detects TB and rifampicin resistance in about 90 minutes; line probe assay for INH/RIF (first-line) and FQ/injectables (second-line); culture (LJ or liquid MGIT) takes weeks. Smear needs about 10,000 bacilli/ml to be positive.",
+    "<b>Mantoux test:</b> 1 TU PPD-RT23 in 0.1 ml intradermally on the left forearm; read at 48–96 hours (ideally 72); induration 10 mm or more positive, under 6 mm negative, 6–9 mm doubtful. IGRA needs one visit and is not affected by BCG.",
+    "<b>Drug-sensitive regimen:</b> 2HRZE (intensive, 56 daily doses) + 4HRE (continuation, 112 doses), in weight bands as FDCs; may extend 12–24 weeks for CNS, bone or disseminated TB. Pyridoxine for children on INH.",
+    "<b>Follow-up:</b> monthly clinical review; sputum smear when the intensive phase finishes and again when treatment ends; then at 6, 12, 18 and 24 months after.",
+    "<b>Drugs never to be given again after:</b> ethambutol → visual loss; streptomycin → hearing loss; rifampicin → renal failure/shock/thrombocytopenia; pyrazinamide → hepatitis.",
+    "<b>Drug-resistant TB:</b> test all for R and H resistance; shorter all-oral bedaquiline regimen for 9–11 months (eligible if over 5 years, 15 kg+, FQ-sensitive); H-mono/poly regimen 6 months of Lfx-R-E-Z. Group A drugs: levofloxacin/moxifloxacin, bedaquiline, linezolid.",
+    "Landmark studies: the Chennai study showed home treatment is as safe as sanatorium care; Wallace Fox (1972) showed rifampicin/pyrazinamide allow short-course therapy. All patients are entered in <b>Nikshay</b> and tested for HIV and diabetes."
+   ],
+   "table": {
+    "head": [
+     "Mantoux induration",
+     "Reading"
+    ],
+    "rows": [
+     [
+      "0 mm",
+      "Record as 0"
+     ],
+     [
+      "Under 6 mm",
+      "Negative"
+     ],
+     [
+      "6–9 mm",
+      "Doubtful (TB or atypical mycobacteria)"
+     ],
+     [
+      "10 mm or more",
+      "Positive"
+     ],
+     [
+      "20 mm or more",
+      "Strong reactor — higher risk of disease"
+     ]
+    ]
+   },
+   "match": {
+    "q": "Match the anti-TB drug to the reaction that bars its reuse",
+    "pairs": [
+     [
+      "Ethambutol",
+      "Loss of vision / colour perception"
+     ],
+     [
+      "Streptomycin",
+      "Hearing loss or imbalance"
+     ],
+     [
+      "Pyrazinamide",
+      "Hepatitis"
+     ],
+     [
+      "Rifampicin",
+      "Renal failure, shock, thrombocytopenia"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "NTEP regimen for drug-sensitive TB?",
+     "b": "2HRZE + 4HRE daily, as weight-band fixed-dose combinations."
+    },
+    {
+     "f": "What does CBNAAT detect?",
+     "b": "M. tuberculosis DNA and rifampicin resistance (rpoB mutations), in about 90 minutes."
+    },
+    {
+     "f": "Ideal time to read a Mantoux test?",
+     "b": "72 hours (acceptable 48–96 hours)."
+    },
+    {
+     "f": "Duration of shorter oral bedaquiline MDR regimen?",
+     "b": "9–11 months (4–6 months intensive, 5 months continuation)."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "In the NTEP daily regimen, which drug is stopped in the continuation phase?",
+     "o": [
+      "Isoniazid",
+      "Rifampicin",
+      "Pyrazinamide",
+      "Ethambutol"
+     ],
+     "a": 2,
+     "why": "The continuation phase is HRE; only pyrazinamide is dropped."
+    },
+    {
+     "q": "A Mantoux induration of 8 mm in a healthy adult is:",
+     "o": [
+      "Positive",
+      "Negative",
+      "Doubtful",
+      "Strong reactor"
+     ],
+     "a": 2,
+     "why": "6–9 mm is doubtful and may reflect atypical mycobacteria."
+    }
+   ]
+  },
+  {
+   "h": "Tuberculosis: BCG, Latent TB, TB–HIV and the End TB Strategy",
+   "id": "tb-prevention",
+   "intro": "BCG protects young children against severe TB, though its protection against adult lung TB varies widely. Preventive therapy for latent infection in high-risk groups, joint TB–HIV care and screening for diabetes complete the preventive package. The End TB Strategy aims to end the epidemic, and India set itself the earlier target of 2025.",
+   "points": [
+    "<b>BCG vaccine:</b> live attenuated bovine strain; WHO-recommended 'Danish 1331' strain, made at Guindy, Chennai. Freeze-dried, protected from light, reconstituted with normal saline and used within 3 hours.",
+    "<b>Dose and site:</b> 0.1 ml (0.05 ml under 4 weeks of age) strictly intradermal, over the left upper arm where the deltoid inserts; a 5 mm wheal shows correct technique. Given at birth or 6 weeks in India.",
+    "<b>After vaccination:</b> papule at 2–3 weeks, 4–8 mm at about 5 weeks, shallow ulcer, heals in 6–12 weeks leaving a scar; Mantoux turns positive after about 8 weeks. Complications: ulceration and lymphadenitis (1–10%), rare disseminated BCG.",
+    "<b>Protection:</b> 0–80% in trials (no protection in the South Indian Chingleput trial), lasting 15–20 years; clearly protects against TB meningitis and miliary TB in children. No revaccination in India. Contraindicated in symptomatic HIV, immunodeficiency, immunosuppressive therapy and pregnancy.",
+    "<b>Latent TB:</b> infected but not ill or infectious; 5–10% develop disease in their lifetime, half within 2 years. TB preventive therapy: INH 10 mg/kg daily for 6 months for child contacts under 6 years of smear-positive cases and for PLHIV.",
+    "<b>TB and HIV:</b> HIV raises lifetime activation risk of about 10% to about 10% per year; screen PLHIV with the 4-symptom rule (cough, fever, weight loss, night sweats); give ART and cotrimoxazole; watch for IRIS.",
+    "<b>TB and diabetes:</b> diabetes triples risk (2–3 times) and may account for about 20% of TB; screen all TB patients for diabetes.",
+    "<b>End TB Strategy targets vs 2015:</b> by 2030 (SDG) 90% fewer deaths and 80% lower incidence; by 2035 95% and 90%; zero families facing catastrophic costs. Pillars: patient-centred care and prevention, bold policies, research."
+   ],
+   "order": {
+    "q": "Put the normal BCG reaction in order",
+    "items": [
+     "Intradermal injection raises a 5 mm wheal",
+     "Papule appears at 2–3 weeks",
+     "Papule grows to 4–8 mm by about 5 weeks",
+     "Shallow ulcer covered with crust",
+     "Heals in 6–12 weeks leaving a small scar"
+    ]
+   },
+   "table": {
+    "head": [
+     "End TB indicator (vs 2015)",
+     "2020",
+     "2025",
+     "2030 (SDG)",
+     "2035"
+    ],
+    "rows": [
+     [
+      "Fall in TB deaths",
+      "35%",
+      "75%",
+      "90%",
+      "95%"
+     ],
+     [
+      "Fall in incidence rate",
+      "20%",
+      "50%",
+      "80%",
+      "90%"
+     ],
+     [
+      "Families facing catastrophic costs",
+      "0%",
+      "0%",
+      "0%",
+      "0%"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "BCG strain recommended by WHO and used in India?",
+     "b": "Danish 1331."
+    },
+    {
+     "f": "BCG dose for a newborn?",
+     "b": "0.05 ml intradermally (0.1 ml after 4 weeks of age)."
+    },
+    {
+     "f": "Diluent for BCG and time limit after reconstitution?",
+     "b": "Normal saline; use within 3 hours."
+    },
+    {
+     "f": "Lifetime risk of latent TB becoming active disease?",
+     "b": "About 5–10%, half of it within 2 years of infection."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "BCG is most clearly protective against:",
+     "o": [
+      "Adult pulmonary TB",
+      "TB meningitis and miliary TB in children",
+      "MDR-TB",
+      "Leprosy only"
+     ],
+     "a": 1,
+     "why": "Despite variable trial results, BCG reliably prevents severe childhood forms."
+    },
+    {
+     "q": "The End TB Strategy 2035 target for reduction in TB deaths compared with 2015 is:",
+     "o": [
+      "50%",
+      "75%",
+      "90%",
+      "95%"
+     ],
+     "a": 3,
+     "why": "The 2035 milestones are 95% fewer deaths and 90% lower incidence."
+    }
+   ]
+  },
+  {
+   "h": "Poliomyelitis",
+   "id": "polio",
+   "intro": "Polio is an enteroviral infection of the gut that reaches the nervous system in only about 1% of infections, causing flaccid paralysis. Since the 1988 World Health Assembly resolution, wild polio has been pushed back to just Afghanistan and Pakistan. India was certified polio-free on 27 March 2014 and now guards against importation and vaccine-derived virus.",
+   "points": [
+    "<b>Agent:</b> poliovirus types 1, 2, 3; most paralytic outbreaks are type 1. Wild type 2 was declared eradicated in 2015 and type 3 has not been seen since 2012. Survives months in cold water and faeces.",
+    "<b>Reservoir:</b> humans only; no carriers. Subclinical infections vastly outnumber cases (about 1000 per case in children, 75 in adults).",
+    "<b>Communicability:</b> most infectious 7–10 days before and after onset; faecal excretion for 2–3 weeks, occasionally 3–4 months.",
+    "<b>Host:</b> in India 6 months–3 years is most vulnerable; males 3:1. Fatigue, trauma and intramuscular injections can provoke paralysis. Peaks June–September.",
+    "<b>Spread:</b> mainly faecal-oral; droplets in the acute phase. <b>Incubation:</b> 7–14 days (3–35).",
+    "<b>Spectrum:</b> inapparent (91–96%), abortive minor illness (4–8%), non-paralytic aseptic meningitis (about 1%), paralytic (under 1%) — asymmetric, proximal flaccid paralysis with fever, no sensory loss, reaching its maximum within about 4 days; tripod sign.",
+    "<b>Vaccines:</b> bOPV (types 1 and 3) — zero dose at birth, then 6, 10, 14 weeks and one booster in the second year; fractional IPV (0.1 ml intradermal) at 6 and 14 weeks. The tOPV→bOPV 'switch' happened in April 2016; IPV entered India's programme in November 2015.",
+    "<b>Surveillance:</b> report every AFP case under 15 years; two stool samples 24–48 hours apart within 14 days of onset, sent by reverse cold chain; non-polio AFP rate at least 1 (2 in endemic areas) per 100,000 under-15s; 60-day follow-up for residual paralysis. Even one case is treated as an outbreak."
+   ],
+   "table": {
+    "head": [
+     "Feature",
+     "IPV (Salk)",
+     "OPV (Sabin)"
+    ],
+    "rows": [
+     [
+      "Virus",
+      "Killed (formalin)",
+      "Live attenuated"
+     ],
+     [
+      "Route",
+      "IM (or fractional intradermal)",
+      "Oral, 2 drops"
+     ],
+     [
+      "Immunity",
+      "Humoral only — no gut immunity",
+      "Humoral and intestinal (IgA)"
+     ],
+     [
+      "Stops wild virus in gut?",
+      "No",
+      "Yes, and spreads to contacts (herd effect)"
+     ],
+     [
+      "Epidemic control",
+      "Not suitable",
+      "Useful"
+     ],
+     [
+      "Risk of VAPP/VDPV",
+      "None",
+      "Rare"
+     ],
+     [
+      "Storage",
+      "2–8°C, do not freeze",
+      "Frozen in storage, cold in transport"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Incubation period of polio?",
+     "b": "7–14 days (range 3–35 days)."
+    },
+    {
+     "f": "Minimum non-polio AFP rate for certification-standard surveillance?",
+     "b": "At least 1 per 100,000 children under 15 (2 in endemic regions)."
+    },
+    {
+     "f": "What is an 'adequate' stool sample in AFP surveillance?",
+     "b": "Two samples collected 24 hours or more apart, both within two weeks of paralysis onset, reaching the lab in good condition by reverse cold chain."
+    },
+    {
+     "f": "What was 'the Switch' of April 2016?",
+     "b": "Global replacement of trivalent OPV with bivalent OPV (types 1 and 3), withdrawing type 2."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which is typical of paralytic poliomyelitis?",
+     "o": [
+      "Symmetrical ascending paralysis",
+      "Sensory loss",
+      "Asymmetric flaccid paralysis, proximal muscles more affected",
+      "Spastic paralysis"
+     ],
+     "a": 2,
+     "why": "Polio causes patchy, asymmetric flaccid paralysis without sensory loss."
+    },
+    {
+     "q": "Why is OPV preferred for controlling outbreaks?",
+     "o": [
+      "It is killed",
+      "It gives intestinal immunity and spreads to contacts",
+      "It needs no cold chain",
+      "It prevents VAPP"
+     ],
+     "a": 1,
+     "why": "OPV induces gut IgA and vaccine virus spreads to contacts, interrupting wild virus transmission."
+    }
+   ]
+  },
+  {
+   "h": "Viral Hepatitis — Hepatitis A",
+   "id": "hepatitis-a",
+   "intro": "Viral hepatitis is caused by five distinct viruses: A and E spread through contaminated food and water, while B, C and D spread through blood and body fluids. Hepatitis A is a benign, self-limiting faecal-oral infection that never becomes chronic. Paradoxically, better sanitation can increase clinical disease because infection shifts from toddlers to adults.",
+   "points": [
+    "<b>Agent:</b> HAV, an enterovirus (type 72) of Picornaviridae; one serotype. Very hardy — survives weeks in water, resists usual chlorine doses and 60°C for an hour; killed by boiling for 5 minutes, UV and autoclaving.",
+    "<b>Reservoir:</b> human cases only (many anicteric, especially children); no carriers.",
+    "<b>Infectivity:</b> peaks in the fortnight before jaundice and falls within a week of it; stools carry virus from roughly two weeks before jaundice until two weeks into it.",
+    "<b>Incubation:</b> 10–50 days (usually 14–28); longer with smaller doses.",
+    "<b>Host:</b> in children most infections are silent (80–95%); in adults 75–90% are icteric. Complete recovery in over 98%, no chronic disease.",
+    "<b>Endemicity paradox:</b> in high-endemic areas 90% of children are infected by age 10 without symptoms; moving to intermediate endemicity raises clinical cases and outbreaks in adolescents and adults.",
+    "<b>Diagnosis:</b> IgM anti-HAV confirms acute infection (disappears in 3–6 months); IgG persists for decades.",
+    "<b>Control:</b> isolation is of little use; stress hygiene, safe excreta disposal and chlorinated water (1 mg/L free residual chlorine for 30 minutes); boiled water in epidemics. Inactivated vaccine from 12 months, 2 doses 6–12 months apart (about 94% protective); immunoglobulin within 14 days of exposure is 80–90% effective."
+   ],
+   "cards": [
+    {
+     "f": "Incubation period of hepatitis A?",
+     "b": "10–50 days, usually 14–28 days."
+    },
+    {
+     "f": "Test that confirms acute hepatitis A?",
+     "b": "IgM anti-HAV (ELISA)."
+    },
+    {
+     "f": "Why is isolation of hepatitis A cases not useful?",
+     "b": "Virus shedding peaks before jaundice and many infections are subclinical."
+    },
+    {
+     "f": "Chlorine needed to inactivate HAV?",
+     "b": "1 mg/L free residual chlorine for 30 minutes (pH 8.5 or less)."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Chronic infection occurs in what proportion of hepatitis A cases?",
+     "o": [
+      "None",
+      "5%",
+      "10%",
+      "Over 50%"
+     ],
+     "a": 0,
+     "why": "Hepatitis A never becomes chronic; over 98% recover completely."
+    },
+    {
+     "q": "As a region moves from high to intermediate endemicity for HAV, clinical hepatitis A:",
+     "o": [
+      "Disappears",
+      "Decreases",
+      "Increases",
+      "Stays the same"
+     ],
+     "a": 2,
+     "why": "Children escape early silent infection and get symptomatic disease later in life."
+    }
+   ]
+  },
+  {
+   "h": "Hepatitis B",
+   "id": "hepatitis-b",
+   "intro": "Hepatitis B is a blood-borne infection that may be acute or become chronic, leading to cirrhosis and liver cancer. The younger the age at infection, the higher the chance of chronicity, so perinatal and early-childhood infection drive the burden. A safe recombinant vaccine, given from birth, is the main defence.",
+   "points": [
+    "<b>Burden:</b> WHO estimated 296 million people with chronic HBV in 2019 and about 820,000 deaths, mostly from cirrhosis and HCC. HBsAg prevalence above 8% = high endemicity; below 2% = low (per Park 27th ed.).",
+    "<b>Agent and markers:</b> a hepadnavirus with surface (HBsAg, 'Australia antigen'), core (HBcAg) and e (HBeAg) antigens. HBeAg means active replication and high infectivity; IgM anti-HBc means recent infection; anti-HBs means immunity. Carrier = HBsAg positive for over 6 months.",
+    "<b>Reservoir:</b> humans — cases and the large pool of carriers. Virus survives at least 7 days on surfaces; killed by hypochlorite and autoclaving.",
+    "<b>Transmission:</b> parenteral (blood, needles, dialysis, tattoos), perinatal (most infants of HBeAg-positive mothers become carriers unless vaccinated at birth), sexual, and horizontal child-to-child.",
+    "<b>Incubation:</b> 30–180 days, average about 75 days.",
+    "<b>Age and chronicity:</b> chronic infection in 80–90% infected perinatally, 30–50% in early childhood, under 5% of healthy adults. High-risk groups include surgeons, health workers, transfusion recipients, injecting drug users and HIV-positive people.",
+    "<b>Vaccine:</b> recombinant HBsAg; India gives a birth dose (within 24 hours) plus doses at 6, 10, 14 weeks (in pentavalent). Adults: 0, 1, 6 months in the deltoid; over 95% respond; protection at least 15 years, probably lifelong.",
+    "<b>Post-exposure:</b> HBIG 0.05–0.07 ml/kg as soon as possible (ideally within 6 hours, not later than 48) plus vaccine. Chronic HBV is treated with tenofovir or entecavir, usually lifelong. WHO aims to cut new chronic HBV/HCV infections by 90% and deaths by 65% by 2030."
+   ],
+   "table": {
+    "head": [
+     "Marker",
+     "What it tells you"
+    ],
+    "rows": [
+     [
+      "HBsAg",
+      "Current infection (acute or chronic); over 6 months = carrier"
+     ],
+     [
+      "HBeAg",
+      "Active replication, high infectivity"
+     ],
+     [
+      "IgM anti-HBc",
+      "Recent (acute) infection"
+     ],
+     [
+      "IgG anti-HBc",
+      "Infection at some time in the past"
+     ],
+     [
+      "Anti-HBe",
+      "Lower viral levels in a carrier"
+     ],
+     [
+      "Anti-HBs",
+      "Immunity — after recovery, vaccine or HBIG"
+     ]
+    ]
+   },
+   "match": {
+    "q": "Match the age at HBV infection to the risk of chronic infection",
+    "pairs": [
+     [
+      "Perinatal",
+      "80–90%"
+     ],
+     [
+      "Early childhood (under 6 years)",
+      "30–50%"
+     ],
+     [
+      "Healthy adult",
+      "Under 5%"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Incubation period of hepatitis B?",
+     "b": "30–180 days (average about 75 days)."
+    },
+    {
+     "f": "Definition of a chronic HBV carrier?",
+     "b": "HBsAg present for more than 6 months."
+    },
+    {
+     "f": "HBV vaccine schedule in India's UIP?",
+     "b": "Birth dose within 24 hours, then 6, 10 and 14 weeks (pentavalent)."
+    },
+    {
+     "f": "WHO's '5Cs' of hepatitis testing?",
+     "b": "Consent, Confidentiality, Correct results, Counselling, Connection to care."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A patient has HBsAg positive and IgM anti-HBc positive. This indicates:",
+     "o": [
+      "Past infection with immunity",
+      "Acute hepatitis B",
+      "Vaccinated person",
+      "Hepatitis D only"
+     ],
+     "a": 1,
+     "why": "HBsAg with IgM anti-HBc points to recent, acute HBV infection."
+    },
+    {
+     "q": "Who is most likely to develop chronic HBV infection after exposure?",
+     "o": [
+      "A healthy adult",
+      "A 10-year-old",
+      "A newborn of an HBeAg-positive mother",
+      "A health worker"
+     ],
+     "a": 2,
+     "why": "Perinatal infection becomes chronic in 80–90% of cases."
+    }
+   ]
+  },
+  {
+   "h": "Hepatitis C",
+   "id": "hepatitis-c",
+   "intro": "Hepatitis C is a blood-borne liver infection that is usually silent at first but becomes chronic in most people. It is a leading cause of cirrhosis and liver cancer. There is no vaccine, but short courses of direct-acting antivirals now cure most patients.",
+   "points": [
+    "<b>Agent:</b> HCV, a flavivirus (genus Hepacivirus). About 58 million people live with chronic infection; 1.5 million new infections a year (per Park 27th ed.).",
+    "<b>Transmission:</b> infected blood — unsafe transfusions and transplants, unsafe injections and needle-stick injuries, injecting drug use, and mother to baby. Sexual spread is less common. Not spread by breast milk, food, water or casual contact.",
+    "<b>Incubation:</b> 2 weeks to 6 months.",
+    "<b>Course:</b> about 80% have no symptoms initially; 15–45% clear the virus within 6 months; 55–85% develop chronic infection, with a 15–30% risk of cirrhosis over 20 years.",
+    "<b>Diagnosis:</b> anti-HCV antibody shows past or present infection; HCV RNA (NAT) confirms current viraemia. Screen transfusion recipients, drug users, dialysis patients, health workers and PLHIV.",
+    "<b>Treatment:</b> direct-acting antivirals (DAAs), usually for 12 weeks, cure most patients; older interferon regimens cured about half with many side effects.",
+    "<b>Prevention:</b> hand hygiene, safe injections and sharps disposal, screening donated blood, harm reduction for drug users, condoms. Infected persons should get hepatitis A and B vaccines."
+   ],
+   "cards": [
+    {
+     "f": "Incubation period of hepatitis C?",
+     "b": "2 weeks to 6 months."
+    },
+    {
+     "f": "What proportion of HCV infections become chronic?",
+     "b": "55–85%."
+    },
+    {
+     "f": "Test to confirm current HCV infection?",
+     "b": "HCV RNA by nucleic acid test (after a positive antibody)."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Hepatitis C is NOT spread by:",
+     "o": [
+      "Needle-stick injury",
+      "Blood transfusion",
+      "Breast milk",
+      "Injecting drug use"
+     ],
+     "a": 2,
+     "why": "HCV is not transmitted through breast milk, food, water or casual contact."
+    },
+    {
+     "q": "Current treatment of choice for chronic hepatitis C:",
+     "o": [
+      "Interferon alone",
+      "Direct-acting antivirals for about 12 weeks",
+      "Lifelong tenofovir",
+      "Vaccine"
+     ],
+     "a": 1,
+     "why": "DAAs cure most patients with a short, safe course."
+    }
+   ]
+  },
+  {
+   "h": "Hepatitis E, Hepatitis D and Hepatitis G",
+   "id": "hepatitis-e-d-g",
+   "intro": "Hepatitis E is a water-borne infection behind large outbreaks in South Asia, and it is especially dangerous in late pregnancy. Hepatitis D is a defective virus that can only infect people who already carry HBV. Hepatitis G was found in 1996 and its importance is still unclear.",
+   "points": [
+    "<b>HEV agent:</b> RNA virus with 4 genotypes; genotype 1 (common in India) causes community outbreaks in developing countries, genotype 3 occurs sporadically in developed countries.",
+    "<b>HEV spread:</b> faecal contamination of drinking water; also food from infected animals, transfusion and mother to fetus. Outbreaks are common in camps and emergencies.",
+    "<b>HEV incubation:</b> 3–8 weeks, mean 40 days.",
+    "<b>HEV clinical:</b> symptomatic mostly in young adults (15–40 years); usually self-limiting. Fulminant hepatitis is more common in pregnancy, with up to 20% mortality in the third trimester.",
+    "<b>HEV diagnosis and prevention:</b> IgM/IgG antibodies, RT-PCR; safe water supply, sanitation, hand washing and food safety. No immunoglobulin; a vaccine was registered in China in 2011.",
+    "<b>Hepatitis D:</b> needs HBV to replicate — occurs as co-infection with acute HBV or superinfection of a carrier, and is more severe than HBV alone. About 5% of HBsAg-positive people have HDV. Prevented by hepatitis B vaccination, blood and injection safety.",
+    "<b>Hepatitis G:</b> discovered 1996; a flavivirus linked with blood transfusion; prevalence unknown."
+   ],
+   "table": {
+    "head": [
+     "Feature",
+     "Hepatitis A",
+     "Hepatitis B",
+     "Hepatitis C",
+     "Hepatitis E"
+    ],
+    "rows": [
+     [
+      "Route",
+      "Faecal-oral",
+      "Parenteral, sexual, perinatal",
+      "Parenteral",
+      "Faecal-oral (water)"
+     ],
+     [
+      "Incubation",
+      "10–50 days",
+      "30–180 days",
+      "2 weeks–6 months",
+      "3–8 weeks (mean 40 days)"
+     ],
+     [
+      "Chronicity",
+      "None",
+      "Yes (age-dependent)",
+      "Common (55–85%)",
+      "Only in immunosuppressed"
+     ],
+     [
+      "Vaccine",
+      "Yes",
+      "Yes",
+      "No",
+      "China only (2011)"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Incubation period of hepatitis E?",
+     "b": "3–8 weeks, mean 40 days."
+    },
+    {
+     "f": "Which group has high mortality from hepatitis E?",
+     "b": "Pregnant women in the third trimester (about 20%)."
+    },
+    {
+     "f": "Why can hepatitis D not occur alone?",
+     "b": "HDV is defective and needs HBsAg to form its envelope."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A water-borne jaundice epidemic with high deaths among pregnant women suggests:",
+     "o": [
+      "Hepatitis A",
+      "Hepatitis B",
+      "Hepatitis C",
+      "Hepatitis E"
+     ],
+     "a": 3,
+     "why": "Hepatitis E spreads through water and is severe in late pregnancy."
+    },
+    {
+     "q": "Hepatitis D infection is best prevented by:",
+     "o": [
+      "HEV vaccine",
+      "Hepatitis B vaccination",
+      "Boiling water",
+      "Immunoglobulin for HDV"
+     ],
+     "a": 1,
+     "why": "Without HBV there is no HDV, so HBV vaccination prevents both."
+    }
+   ]
+  },
+  {
+   "h": "Acute Diarrhoeal Diseases",
+   "id": "diarrhoea",
+   "intro": "Diarrhoea means passing loose or watery stools, usually more than three times a day — though a recent change in consistency matters more than the count. It is still a leading killer of under-fives, mostly under 2 years, causing about 8% of their deaths. Oral rehydration, zinc and continued feeding prevent most of these deaths.",
+   "points": [
+    "<b>Four clinical types:</b> acute watery (danger: dehydration), acute bloody or dysentery (danger: mucosal damage, sepsis; commonest cause Shigella), persistent (14 days or more; danger: malnutrition), and diarrhoea with severe malnutrition.",
+    "<b>Agents:</b> rotavirus tops the list of causes of severe diarrhoea with dehydration in under-fives (peak 6–24 months); ETEC (heat-labile and heat-stable toxins, traveller's diarrhoea), Shigella, Campylobacter, <i>V. cholerae</i>, Cryptosporidium, Giardia; also parenteral infections like otitis or UTI.",
+    "<b>Spread:</b> faecal-oral via water, food, hands and flies; risk rises with bottle feeding, poor weaning, measles and malnutrition.",
+    "<b>Reduced osmolarity ORS (245 mOsm/L):</b> per litre — NaCl 2.6 g, glucose 13.5 g, KCl 1.5 g, trisodium citrate 2.9 g (Na 75, glucose 75 mmol/L). India launched it in 2004. Make fresh in 1 litre of drinking water, use within 24 hours, do not boil.",
+    "<b>Some dehydration:</b> about 75 ml/kg ORS over the first 4 hours. After each loose stool give 50–100 ml (under 2 years) or 100–200 ml (2–10 years).",
+    "<b>Severe dehydration:</b> IV Ringer's lactate 100 ml/kg — infants 30 ml/kg in 1 hour then 70 ml/kg in 5 hours; older patients 30 ml/kg in 30 minutes then 70 ml/kg in 2½ hours. Plain dextrose should not be used.",
+    "<b>Zinc:</b> 10 mg/day (under 6 months) or 20 mg/day (over 6 months) for 10–14 days. Continue feeding and breastfeeding. Antibiotics only for dysentery (ciprofloxacin for Shigella), cholera or typhoid; avoid antimotility drugs, steroids and kaolin.",
+    "<b>Prevention:</b> exclusive breastfeeding, safe weaning, vitamin A, safe water, latrines, hand washing, measles and rotavirus vaccines. If no packet is available, use 1 level teaspoon salt + 6 level teaspoons sugar in 1 litre of water."
+   ],
+   "table": {
+    "head": [
+     "Sign",
+     "Mild dehydration",
+     "Severe dehydration"
+    ],
+    "rows": [
+     [
+      "Appearance",
+      "Thirsty, alert, restless",
+      "Drowsy, limp, cold, sweaty; may be comatose"
+     ],
+     [
+      "Radial pulse",
+      "Normal",
+      "Rapid, feeble, may be impalpable"
+     ],
+     [
+      "Skin pinch",
+      "Goes back immediately",
+      "Goes back very slowly (over 2 seconds)"
+     ],
+     [
+      "Tongue / fontanelle",
+      "Moist / normal",
+      "Very dry / very sunken"
+     ],
+     [
+      "Urine",
+      "Normal",
+      "Little or none"
+     ],
+     [
+      "Weight loss / fluid deficit",
+      "4–5% / 40–50 ml/kg",
+      "10% or more / 100–110 ml/kg"
+     ]
+    ]
+   },
+   "order": {
+    "q": "Put the IV rehydration plan for a severely dehydrated infant in order",
+    "items": [
+     "Start Ringer's lactate through a large-bore needle",
+     "Give 30 ml/kg in the first hour",
+     "Give 70 ml/kg over the next 5 hours",
+     "Reassess every 1–2 hours",
+     "Switch to ORS about 5 ml/kg/hour once the child can drink"
+    ]
+   },
+   "cards": [
+    {
+     "f": "Osmolarity of reduced osmolarity ORS?",
+     "b": "245 mOsm/L."
+    },
+    {
+     "f": "ORS volume for a 10 kg child with some dehydration (first 4 hours)?",
+     "b": "About 750 ml (75 ml/kg)."
+    },
+    {
+     "f": "Zinc dose in diarrhoea?",
+     "b": "10 mg/day under 6 months, 20 mg/day over 6 months, for 10–14 days."
+    },
+    {
+     "f": "Definition of persistent diarrhoea?",
+     "b": "An episode lasting 14 days or longer."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A 9-month-old with severe dehydration should first receive IV fluid at:",
+     "o": [
+      "30 ml/kg in 30 minutes",
+      "30 ml/kg in 1 hour",
+      "70 ml/kg in 1 hour",
+      "100 ml/kg in 1 hour"
+     ],
+     "a": 1,
+     "why": "Infants get 30 ml/kg in the first hour, then 70 ml/kg over 5 hours."
+    },
+    {
+     "q": "Which is the commonest cause of severe dehydrating diarrhoea in children under 5?",
+     "o": [
+      "Shigella",
+      "Rotavirus",
+      "Giardia",
+      "V. cholerae"
+     ],
+     "a": 1,
+     "why": "Rotavirus leads globally, mostly at 6–24 months of age."
+    }
+   ]
+  },
+  {
+   "h": "Cholera",
+   "id": "cholera",
+   "intro": "Cholera is an acute watery diarrhoea caused by <i>Vibrio cholerae</i> O1 (classical or El Tor) and O139. A typical case passes profuse, painless 'rice-water' stools and can die of dehydration within hours, yet prompt rehydration brings deaths below 1%. It is a marker of poor sanitation and safe water.",
+   "points": [
+    "<b>Agent:</b> El Tor biotype (mostly serotype Ogawa in India) has replaced classical since 1964; O139 appeared in Bangladesh in 1992. Killed by boiling in seconds and by bleaching powder; survives weeks in ice.",
+    "<b>Pathogenesis:</b> enterotoxin activates adenylate cyclase → cyclic AMP rises → isotonic fluid pours into the small intestine. No tissue invasion.",
+    "<b>Reservoir:</b> humans only — cases and carriers (incubatory, convalescent, contact/healthy, chronic). About 75% of infected people have no symptoms but shed vibrios for 7–14 days.",
+    "<b>Infectivity:</b> a case is infectious for 7–10 days; convalescent carriers for 2–3 weeks. A high dose is needed to cause illness in a normal person.",
+    "<b>Spread:</b> contaminated water (main vehicle), food and direct contact. <b>Incubation:</b> a few hours to 5 days, commonly 1–2 days.",
+    "<b>Clinical stages:</b> evacuation (up to 40 rice-water stools a day, then vomiting) → collapse (sunken eyes, washerwoman's hands, absent pulse, cramps, anuria) → recovery. Over 90% of El Tor cases are mild.",
+    "<b>Control (WHO):</b> verify diagnosis, notify (IHR: within 24 hours; area declared free after 10 days — twice the incubation period), find cases early, set up treatment centres, rehydrate, antibiotics once vomiting stops (tetracycline, doxycycline, azithromycin), sanitation and disinfection.",
+    "<b>Chemoprophylaxis</b> only for household contacts (tetracycline 500 mg twice daily for 3 days, or single doxycycline 300 mg) — never mass. <b>Oral vaccines:</b> Dukoral (killed + toxin B subunit, with buffer) and Shanchol/Euvichol (bivalent O1 + O139, 2 doses 14 days apart)."
+   ],
+   "table": {
+    "head": [
+     "Feature",
+     "Cholera",
+     "Food poisoning"
+    ],
+    "rows": [
+     [
+      "Epidemiology",
+      "Spreads in the neighbourhood; secondary cases occur",
+      "One group sharing a meal; no secondary cases"
+     ],
+     [
+      "Incubation",
+      "Hours to 5 days",
+      "1–24 hours"
+     ],
+     [
+      "Onset",
+      "Purging first",
+      "Vomiting first"
+     ],
+     [
+      "Stools",
+      "Copious rice-water, not offensive",
+      "Frequent, may have blood and mucus, offensive"
+     ],
+     [
+      "Tenesmus, abdominal tenderness",
+      "Absent",
+      "Present"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Incubation period of cholera?",
+     "b": "A few hours to 5 days, usually 1–2 days."
+    },
+    {
+     "f": "When is an area declared free of cholera?",
+     "b": "After 10 days (twice the incubation period) since the last case died, recovered or was isolated."
+    },
+    {
+     "f": "Why is mass chemoprophylaxis not advised?",
+     "b": "About 10,000 people must be treated to prevent one serious case, and protection lasts only days."
+    },
+    {
+     "f": "Mechanism of cholera diarrhoea?",
+     "b": "Toxin activates adenylate cyclase, raising cAMP and driving isotonic fluid into the gut lumen."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Drug of choice for chemoprophylaxis of household contacts of cholera (Park):",
+     "o": [
+      "Ciprofloxacin",
+      "Tetracycline",
+      "Metronidazole",
+      "Chloramphenicol"
+     ],
+     "a": 1,
+     "why": "Park recommends tetracycline twice daily for 3 days, or a single dose of doxycycline."
+    },
+    {
+     "q": "Cholera epidemics end with a 'tail' even after contaminated water is removed because of:",
+     "o": [
+      "Vaccine failure",
+      "Continued contact (person-to-person) transmission",
+      "Animal reservoirs",
+      "Flies"
+     ],
+     "a": 1,
+     "why": "The force of infection has a water component and a contact component; the latter continues."
+    }
+   ]
+  },
+  {
+   "h": "Typhoid Fever",
+   "id": "typhoid",
+   "intro": "Typhoid is a systemic infection by <i>Salmonella typhi</i>, found only in humans, with continuous fever for 3–4 weeks, relative bradycardia and lymphoid tissue involvement. It is endemic in India and is an index of general sanitation. Chronic carriers, like the famous 'Typhoid Mary', keep it going.",
+   "points": [
+    "<b>Agent:</b> <i>S. typhi</i> (paratyphi A and B less often) with O, H and Vi antigens; phage typing traces outbreaks. MDR strains resist chloramphenicol, ampicillin and cotrimoxazole.",
+    "<b>Reservoir:</b> cases and carriers. Convalescent carriers shed for 6–8 weeks; 2–5% become chronic carriers (over a year), usually from the gall bladder. Carrier rate higher in women.",
+    "<b>Host and season:</b> highest at 5–19 years; peaks July–September with rains and flies. Bacilli grow in milk without changing it and survive over a month in ice and ice cream.",
+    "<b>Spread:</b> faeces and urine of cases and carriers → water, food, fingers, flies ('5 Fs'). <b>Incubation:</b> usually 10–14 days (3 days to 3 weeks).",
+    "<b>Clinical:</b> step-ladder fever, toxic look, constipation or 'pea-soup' diarrhoea, splenomegaly, relative bradycardia, rose spots in week 2. Haemorrhage and perforation mostly in week 3.",
+    "<b>Diagnosis:</b> blood culture is the mainstay. Widal: O antibodies from day 6–8, H from day 10–12; moderate accuracy with false positives. Rapid tests: Typhidot, Tubex.",
+    "<b>Control of cases:</b> fluoroquinolones (15 mg/kg for 5–7 days) for sensitive strains; azithromycin or ceftriaxone/cefixime for resistant ones. Isolate until 3 negative stool and urine cultures on separate days; follow up at 3–4 months and 12 months.",
+    "<b>Carriers:</b> ampicillin/amoxicillin 4–6 g/day with probenecid for 6 weeks (about 70% cure); cholecystectomy with ampicillin (up to 80%). <b>Vaccines:</b> Vi polysaccharide (single dose from 2 years, revaccinate every 3 years) and oral Ty21a (3 capsules on days 1, 3, 5, from 5 years)."
+   ],
+   "match": {
+    "q": "Match the typhoid vaccine to its feature",
+    "pairs": [
+     [
+      "Vi polysaccharide",
+      "Single injection from 2 years; repeat every 3 years"
+     ],
+     [
+      "Ty21a",
+      "Oral live capsules on days 1, 3 and 5"
+     ],
+     [
+      "Old whole-cell killed vaccine",
+      "Effective but with strong side effects"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Incubation period of typhoid?",
+     "b": "Usually 10–14 days (3 days to 3 weeks)."
+    },
+    {
+     "f": "Definition of a chronic typhoid carrier?",
+     "b": "Excreting bacilli for more than a year after the attack; organisms usually in the gall bladder."
+    },
+    {
+     "f": "When are O and H Widal antibodies detectable?",
+     "b": "O from day 6–8, H from day 10–12."
+    },
+    {
+     "f": "Three lines of defence against typhoid?",
+     "b": "Control of reservoir, control of sanitation, immunization (sanitation is the weakest link in transmission)."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The mainstay of laboratory diagnosis of typhoid in the first week is:",
+     "o": [
+      "Widal test",
+      "Stool culture",
+      "Blood culture",
+      "Urine culture"
+     ],
+     "a": 2,
+     "why": "Blood culture is positive early and is the definitive test."
+    },
+    {
+     "q": "Intestinal perforation in typhoid most often occurs in:",
+     "o": [
+      "First week",
+      "Second week",
+      "Third week",
+      "Sixth week"
+     ],
+     "a": 2,
+     "why": "Perforation is most likely during the third week of illness."
+    }
+   ]
+  },
+  {
+   "h": "Food Poisoning",
+   "id": "food-poisoning",
+   "intro": "Food poisoning is acute gastroenteritis from food or drink contaminated with bacteria, their toxins, chemicals or natural poisons. It is recognised by a shared meal, many people falling ill at once and similar symptoms. Incubation period is the best clue to the cause.",
+   "points": [
+    "<b>High-risk groups:</b> people over 65, children under 5, pregnant women and the immunocompromised.",
+    "<b>Salmonella:</b> from farm animals, poultry, eggs, milk, rodents; organisms multiply in the gut; incubation 12–24 hours; fever, vomiting and watery diarrhoea for 2–3 days.",
+    "<b>Staphylococcal:</b> heat-stable enterotoxin preformed in salads, custards and milk products handled by carriers or from mastitis cows; incubation 1–8 hours; sudden vomiting and cramps, rarely fever.",
+    "<b>Botulism:</b> preformed neurotoxin (types A, B, E) in home-canned or preserved low-acid foods; incubation 18–36 hours; dysphagia, diplopia, ptosis, paralysis with little GI upset; kills about two-thirds. Toxin is heat-labile — boiling makes food safe. Give antitoxin to everyone who ate the food.",
+    "<b>C. perfringens:</b> meat cooked a day ahead and cooled slowly; incubation 6–24 hours; diarrhoea and cramps, little vomiting, recovery within a day.",
+    "<b>B. cereus:</b> emetic form (1–6 hours, like staphylococcal) and diarrhoeal form (12–24 hours, like C. perfringens).",
+    "<b>Investigation:</b> list everyone who ate, questionnaire on foods eaten in the past 2 days, lab tests on stool, vomit and food remains, inspect kitchens and food handlers, then calculate <b>food-specific attack rates</b> (or a case-control study).",
+    "<b>Prevention:</b> meat inspection, hygienic food handlers (exclude those with boils, diarrhoea), thorough cooking, 'cook and eat the same day', refrigerate below 4°C; 10–49°C is the danger zone."
+   ],
+   "match": {
+    "q": "Match the food poisoning to its usual incubation period",
+    "pairs": [
+     [
+      "Staphylococcal",
+      "1–8 hours"
+     ],
+     [
+      "Salmonella",
+      "12–24 hours"
+     ],
+     [
+      "C. perfringens",
+      "6–24 hours"
+     ],
+     [
+      "Botulism",
+      "18–36 hours"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Why is staphylococcal food poisoning so quick?",
+     "b": "The heat-stable toxin is already formed in the food before eating."
+    },
+    {
+     "f": "Food poisoning with diplopia and ptosis but little diarrhoea?",
+     "b": "Botulism."
+    },
+    {
+     "f": "Key calculation in a food poisoning outbreak?",
+     "b": "Food-specific attack rates (ate vs did not eat each item)."
+    },
+    {
+     "f": "Temperature danger zone for bacterial growth in food?",
+     "b": "10°C to 49°C; refrigerate at or below 4°C."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Guests fall ill with vomiting 3 hours after eating custard. The likely cause is:",
+     "o": [
+      "Salmonella",
+      "Staphylococcus aureus toxin",
+      "Botulism",
+      "C. perfringens"
+     ],
+     "a": 1,
+     "why": "A 1–8 hour incubation with vomiting and custard points to staphylococcal enterotoxin."
+    },
+    {
+     "q": "Which statement about botulinum toxin is correct?",
+     "o": [
+      "It is heat-stable",
+      "It is destroyed by heating food to 100°C for a few minutes",
+      "It causes high fever",
+      "It mainly causes diarrhoea"
+     ],
+     "a": 1,
+     "why": "Botulinum toxin is heat-labile, so boiling before eating makes food safe."
+    }
+   ],
+   "lesson": "rates"
+  },
+  {
+   "h": "Amoebiasis",
+   "id": "amoebiasis",
+   "intro": "WHO defines amoebiasis as harbouring <i>Entamoeba histolytica</i>, with or without symptoms. Fewer than 10% of infected people get ill, ranging from mild diarrhoea to dysentery and liver abscess. About 15% of Indians are estimated to be infected, reflecting poor sanitation.",
+   "points": [
+    "<b>Agent:</b> trophozoites live in the colon and invade mainly the caecum and ascending colon; cysts passed in stools are the infective stage. Pathogenic and non-pathogenic strains differ by zymodeme.",
+    "<b>Cysts:</b> survive days to weeks in moist, cool faeces, water and soil; <b>not killed by usual chlorine doses</b>, but killed by drying, heating to about 55°C or freezing.",
+    "<b>Reservoir:</b> humans; healthy carriers pass up to 15 million cysts a day — food handlers are the greatest risk. Infective as long as cysts are passed.",
+    "<b>Host and environment:</b> any age, often household clusters; linked more to sanitation than climate; night-soil use and sewage seepage into water drive outbreaks.",
+    "<b>Spread:</b> faecal-oral via water, raw vegetables, hands and nails; oral-anal sex; flies and cockroaches. <b>Incubation:</b> 2–4 weeks or longer.",
+    "<b>Prevention:</b> sanitary excreta disposal, hand washing, filtration (sand filters) and boiling of water, washing raw vegetables (vinegar or 5–10% acetic acid), screening food handlers, health education.",
+    "<b>Diagnosis and treatment:</b> trophozoites with ingested red cells in fresh stool; serology (IHA) points to invasive disease. Metronidazole 30 mg/kg/day in 3 doses for 8–10 days (or tinidazole); luminal drugs like diloxanide furoate for cyst passers."
+   ],
+   "cards": [
+    {
+     "f": "Infective stage of E. histolytica?",
+     "b": "The cyst (trophozoites die quickly outside the body)."
+    },
+    {
+     "f": "Why is chlorination unreliable against amoebiasis?",
+     "b": "Cysts resist normal chlorine doses; filtration and boiling work better."
+    },
+    {
+     "f": "Diagnostic finding in amoebic dysentery?",
+     "b": "Trophozoites containing red blood cells in fresh stool."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The most effective household measure to make water safe from amoebic cysts is:",
+     "o": [
+      "Routine chlorination",
+      "Boiling",
+      "Adding alum only",
+      "Storing in sunlight"
+     ],
+     "a": 1,
+     "why": "Cysts resist usual chlorine levels; boiling or filtration removes the risk."
+    },
+    {
+     "q": "Which person poses the greatest risk of spreading amoebiasis?",
+     "o": [
+      "A patient with liver abscess",
+      "An asymptomatic cyst-passer who handles food",
+      "A person with trophozoites only",
+      "A treated case"
+     ],
+     "a": 1,
+     "why": "Healthy carriers shed huge numbers of cysts; food handlers spread them widely."
+    }
+   ]
+  },
+  {
+   "h": "Soil-Transmitted Helminthiasis — Ascariasis",
+   "id": "ascariasis",
+   "intro": "Soil-transmitted helminths — roundworm, hookworm and whipworm — infect about 1.5 billion people, about a quarter of humanity. Eggs passed in faeces need about 3 weeks in soil to become infective, so there is no direct person-to-person spread. Ascariasis, caused by <i>Ascaris lumbricoides</i>, is the commonest worm infection.",
+   "points": [
+    "<b>STH transmission:</b> eggs on unwashed vegetables, in water or on children's hands after playing in soil; hookworm larvae penetrate bare skin. Worms do not multiply in the body, so worm load depends on repeated exposure.",
+    "<b>Agent:</b> adult roundworms live free in the small intestine (female 20–35 cm); each female lays about 240,000 eggs a day. Eggs embryonate in soil in 2–3 weeks.",
+    "<b>Life cycle:</b> swallowed egg → larva in small intestine → liver → lungs (moults, coughed up) → swallowed → adult in 60–80 days; adults live 6–12 months.",
+    "<b>Reservoir:</b> humans only. Children aged 3–8 carry the heaviest loads and spread the most eggs. Clay soil favours Ascaris eggs.",
+    "<b>Human habits:</b> open-air defecation is the single most important factor; soil around houses is seeded by young children.",
+    "<b>Incubation:</b> 18 days to several weeks.",
+    "<b>Effects:</b> heavy infection (over 50,000 eggs per gram) causes pain, malnutrition and poor growth; larval migration causes cough, wheeze and eosinophilia (Loeffler-like); worm masses cause obstruction, volvulus, biliary blockage."
+   ],
+   "order": {
+    "q": "Put the life cycle of Ascaris in order",
+    "items": [
+     "Eggs passed in faeces embryonate in soil (2–3 weeks)",
+     "Embryonated egg swallowed",
+     "Larva hatches in small intestine and enters blood",
+     "Larva passes through liver to lungs",
+     "Larva coughed up and swallowed",
+     "Adult worm matures in small intestine (60–80 days)"
+    ]
+   },
+   "cards": [
+    {
+     "f": "Why is there no direct person-to-person spread of STH?",
+     "b": "Eggs need about 3 weeks in soil to become infective."
+    },
+    {
+     "f": "WHO definition of heavy Ascaris infection?",
+     "b": "More than 50,000 eggs per gram of faeces."
+    },
+    {
+     "f": "Most important human habit spreading ascariasis?",
+     "b": "Indiscriminate open-air defecation."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which organ do Ascaris larvae pass through to moult before returning to the gut?",
+     "o": [
+      "Kidney",
+      "Lungs",
+      "Brain",
+      "Spleen"
+     ],
+     "a": 1,
+     "why": "Larvae migrate via liver to the lungs, are coughed up and swallowed."
+    },
+    {
+     "q": "Which soil favours Ascaris eggs?",
+     "o": [
+      "Sandy porous soil",
+      "Clay soil",
+      "Dry desert soil",
+      "Rocky soil"
+     ],
+     "a": 1,
+     "why": "Clay soil suits Ascaris eggs; moist porous sandy soil suits hookworm."
+    }
+   ]
+  },
+  {
+   "h": "Hookworm Infection",
+   "id": "hookworm",
+   "intro": "Hookworm infection, by <i>Ancylostoma duodenale</i> or <i>Necator americanus</i>, is a leading cause of iron-deficiency anaemia in the tropics. Larvae living in the top layer of moist soil enter through bare skin, usually the feet. It is largely an occupational disease of farmers.",
+   "points": [
+    "<b>Agent:</b> adults (about 1 cm) attach to villi of the jejunum and suck blood. A. duodenale lays 10,000–30,000 eggs a day, N. americanus 5,000–10,000.",
+    "<b>In soil:</b> egg hatches in 1–2 days; rhabditiform larva moults twice to become the infective filariform (third-stage) larva in 5–10 days, surviving up to a month in shaded moist soil. A. duodenale larvae can also infect by mouth.",
+    "<b>Reservoir:</b> humans; immediate source is soil with infective larvae.",
+    "<b>Host:</b> highest at 15–25 years; malnutrition and poor iron intake turn infection into disease. Farmers at most risk.",
+    "<b>Environment:</b> damp sandy soil with decaying vegetation, 24–32°C, shade, rainfall of 100 cm or more spread over many days; larvae die in direct sun, dryness, or below 13°C for eggs.",
+    "<b>Prepatent period:</b> about 7 weeks for N. americanus; 5 weeks to 9 months for A. duodenale (larvae can stay dormant).",
+    "<b>Effects:</b> chronic blood loss → iron-deficiency anaemia, hypoalbuminaemia; poor growth in children, low birth weight and stillbirths in mothers, reduced work capacity in adults."
+   ],
+   "cards": [
+    {
+     "f": "Infective stage of hookworm?",
+     "b": "Third-stage filariform larva in soil, entering through the skin."
+    },
+    {
+     "f": "Main health effect of hookworm?",
+     "b": "Iron-deficiency anaemia from chronic intestinal blood loss."
+    },
+    {
+     "f": "Favourable temperature for hookworm larvae?",
+     "b": "24–32°C."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The most effective personal protection against hookworm is:",
+     "o": [
+      "Boiling water",
+      "Wearing footwear",
+      "Mosquito nets",
+      "Washing vegetables"
+     ],
+     "a": 1,
+     "why": "Larvae penetrate bare skin, usually of the feet."
+    },
+    {
+     "q": "Which hookworm can remain dormant in tissues for up to 9 months?",
+     "o": [
+      "Necator americanus",
+      "Ancylostoma duodenale",
+      "Both equally",
+      "Neither"
+     ],
+     "a": 1,
+     "why": "A. duodenale larvae can arrest development, giving a prepatent period up to 9 months."
+    }
+   ]
+  },
+  {
+   "h": "Whipworm and Prevention and Control of Soil-Transmitted Helminths",
+   "id": "whipworm-sth-control",
+   "intro": "Whipworm (<i>Trichuris trichiura</i>) is the third commonest soil-transmitted worm, infecting about 440 million people, mostly children aged 4–10. The three STH infections are controlled together: sanitation to stop transmission and periodic mass deworming to cut worm loads.",
+   "points": [
+    "<b>Whipworm:</b> lives in the caecum and colon; eggs need about 21 days to embryonate; resists cold but not drying. Egg to egg in stool takes 60–90 days.",
+    "<b>Whipworm effects:</b> mostly mild; heavy infection causes chronic bloody diarrhoea, rectal prolapse, anaemia and stunting.",
+    "<b>Primary prevention:</b> sanitary latrines, safe water, food hygiene, footwear and health education — the most effective way to stop transmission.",
+    "<b>Drugs:</b> albendazole 400 mg single dose (not under 2 years or in pregnancy per Park); mebendazole 100 mg twice daily for 3 days; levamisole 2.5 mg/kg single dose; pyrantel 10 mg/kg single dose (max 1 g). Treat anaemia with iron and folic acid.",
+    "<b>WHO preventive chemotherapy:</b> deworm at-risk groups without individual diagnosis — preschool and school children, women of reproductive age (including pregnant women in 2nd/3rd trimester), and high-risk workers like tea-pickers and miners.",
+    "<b>Frequency:</b> once a year if community STH prevalence is over 20%; twice a year if over 50%. Albendazole 400 mg or mebendazole 500 mg, often delivered through schools.",
+    "<b>Global target:</b> eliminate STH morbidity in children by treating at least 75% of children in endemic areas (per Park 27th ed.; check current WHO road map)."
+   ],
+   "table": {
+    "head": [
+     "Community STH prevalence",
+     "Deworming frequency"
+    ],
+    "rows": [
+     [
+      "Over 20%",
+      "Once a year"
+     ],
+     [
+      "Over 50%",
+      "Twice a year"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Where does the adult whipworm live?",
+     "b": "Caecum and colon (large intestine)."
+    },
+    {
+     "f": "Albendazole dose for deworming?",
+     "b": "400 mg as a single dose."
+    },
+    {
+     "f": "Deworming frequency if STH prevalence is 60%?",
+     "b": "Twice a year."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "WHO recommends deworming once a year when community STH prevalence exceeds:",
+     "o": [
+      "5%",
+      "10%",
+      "20%",
+      "50%"
+     ],
+     "a": 2,
+     "why": "Over 20% → annual; over 50% → twice a year."
+    },
+    {
+     "q": "Rectal prolapse in a child with heavy worm infection suggests:",
+     "o": [
+      "Ascaris",
+      "Hookworm",
+      "Whipworm",
+      "Guinea worm"
+     ],
+     "a": 2,
+     "why": "Heavy Trichuris infection of the colon can cause rectal prolapse."
+    }
+   ],
+   "tool": {
+    "href": "public_health_days.html",
+    "text": "Health days explained (incl. National Deworming Day)"
+   }
+  },
+  {
+   "h": "Dracunculiasis",
+   "id": "dracunculiasis",
+   "intro": "Dracunculiasis (guinea-worm disease) is a disabling parasitic infection of the skin, usually of the legs, caused by <i>Dracunculus medinensis</i>. It spreads only through drinking water containing infected cyclops, so safe water alone can stop it. India reported its last case in July 1996 and was declared free after three years of zero cases.",
+   "points": [
+    "<b>Global status:</b> cases fell from about 892,000 in 1989 to 14 in 2021; only Chad, Ethiopia and Mali reported cases (per Park 27th ed.).",
+    "<b>Life cycle:</b> the gravid female (55–120 cm) forms a blister on the leg; in water it releases up to a million larvae → taken up by cyclops (intermediate host, about 15 days) → a person drinks the water → larvae cross the gut wall → adults in 10–14 months.",
+    "<b>Reservoir:</b> an infected person with a gravid female worm; animal reservoir not proven.",
+    "<b>Environment:</b> step-wells (peak March–May) and ponds (June–September); larvae develop at 25–30°C, not below 19°C.",
+    "<b>Transmission:</b> entirely by drinking cyclops-infested water — no other route.",
+    "<b>Treatment:</b> no curative drug; roll the worm out slowly on a stick, wet compresses, dressings, topical antibiotics.",
+    "<b>Eradication strategy:</b> safe drinking water (hand pumps, piped water), cyclops control (temephos), sieving water through double-layered cloth or boiling, stopping infected people from entering water, and active surveillance."
+   ],
+   "order": {
+    "q": "Put the guinea-worm life cycle in order",
+    "items": [
+     "Female worm forms a blister on the leg",
+     "Blister bursts in water, releasing larvae",
+     "Cyclops swallows larvae (about 15 days of development)",
+     "Person drinks water containing infected cyclops",
+     "Larvae penetrate the gut wall and migrate",
+     "Adult worm matures under the skin (10–14 months)"
+    ]
+   },
+   "cards": [
+    {
+     "f": "Intermediate host of guinea worm?",
+     "b": "Cyclops (a tiny freshwater crustacean)."
+    },
+    {
+     "f": "When was India's last guinea-worm case?",
+     "b": "July 1996."
+    },
+    {
+     "f": "Simplest personal protection against guinea worm?",
+     "b": "Sieving drinking water through double-layered cotton cloth, or boiling it."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Dracunculiasis is transmitted by:",
+     "o": [
+      "Mosquito bite",
+      "Skin penetration in soil",
+      "Drinking water with infected cyclops",
+      "Eating undercooked pork"
+     ],
+     "a": 2,
+     "why": "It is a purely water-based disease spread by ingesting infected cyclops."
+    },
+    {
+     "q": "Why is guinea-worm disease a good candidate for eradication?",
+     "o": [
+      "It has a vaccine",
+      "It has one route of spread that safe water can block",
+      "It has an animal reservoir",
+      "It has a curative drug"
+     ],
+     "a": 1,
+     "why": "Only drinking-water transmission exists, so safe water and cyclops control can interrupt it."
+    }
+   ]
+  }
+ ]
+}

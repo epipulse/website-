@@ -25,6 +25,9 @@ project:
     - data/awards.json
     - data/site_changes.json
     - data/page-text/*.json
+    - data/topics/*.json
+    - topics/*.js
+    - topics/*.css
     - opp-share.js
     - opp-fields.js
     - opp-import.js

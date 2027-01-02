@@ -1,0 +1,280 @@
+{
+  "id": "spm-14",
+  "book": "park",
+  "n": 14,
+  "title": "Sustainable Development Goals",
+  "summary": "The 17 SDGs (2016–2030) that replaced the MDGs, with a deep dive into SDG 3 – its 13 health targets, indicators and the health-linked targets in other goals – and what they mean for India.",
+  "news": ["sustainable development goals", "sdg 3", "universal health coverage", "maternal mortality", "neonatal mortality", "end tb", "malaria elimination", "hiv", "hepatitis", "neglected tropical diseases", "ncd", "road traffic injuries", "tobacco control", "air pollution", "antimicrobial resistance", "hpv vaccine", "niti aayog sdg index", "anaemia", "2030 agenda"],
+  "pages": "PDF pages 829–836",
+  "sections": [
+    {
+      "h": "From MDGs to SDGs",
+      "id": "mdg-to-sdg",
+      "intro": "The eight Millennium Development Goals ended in December 2015. From <b>1 January 2016</b> the 2030 Agenda with <b>17 Sustainable Development Goals</b> took over – universal, for every country, balancing people, prosperity and the planet, with the pledge to leave no one behind.",
+      "points": [
+        "MDGs brought big falls in maternal and child deaths and infectious disease, yet many targets were missed; new challenges include epidemics, disasters, conflict, NCDs, mental illness and inequality.",
+        "The SDGs link ending poverty with growth, education, health, social protection and jobs, while tackling climate change and protecting the environment.",
+        "<b>Five Ps</b>: People, Planet, Prosperity, Peace, Partnership.",
+        "Sustainable development (Brundtland idea): meeting today's needs without harming the chance of future generations to meet theirs.",
+        "Success needs national policies, financing, and all stakeholders – government, civil society, private sector. Overarching theme: 'leaving no one behind'.",
+        "Paragraph 26 of the Agenda commits to UHC, ending preventable newborn, child and maternal deaths, universal sexual and reproductive health care, faster action on malaria, HIV, TB, hepatitis, Ebola, AMR and neglected diseases, and NCD prevention and treatment.",
+        "The Agenda mentions several human rights but does not explicitly call health a human right.",
+        "The list of 17 goals below is from the UN 2030 Agenda (not printed in Park's chapter) – learn the health goal number: <b>SDG 3</b>."
+      ],
+      "table": {"head": ["Goal", "Short name (UN)"], "rows": [["1", "No poverty"], ["2", "Zero hunger"], ["3", "Good health and well-being"], ["4", "Quality education"], ["5", "Gender equality"], ["6", "Clean water and sanitation"], ["7", "Affordable and clean energy"], ["8", "Decent work and economic growth"], ["9", "Industry, innovation and infrastructure"], ["10", "Reduced inequalities"], ["11", "Sustainable cities and communities"], ["12", "Responsible consumption and production"], ["13", "Climate action"], ["14", "Life below water"], ["15", "Life on land"], ["16", "Peace, justice and strong institutions"], ["17", "Partnerships for the goals"]]},
+      "match": {"q": "Match the SDG number to its theme", "pairs": [["SDG 2", "Zero hunger"], ["SDG 3", "Good health and well-being"], ["SDG 5", "Gender equality"], ["SDG 6", "Clean water and sanitation"], ["SDG 13", "Climate action"], ["SDG 17", "Partnerships for the goals"]]},
+      "cards": [
+        {"f": "When did the SDGs come into force?", "b": "1 January 2016, running to 2030."},
+        {"f": "The five Ps of the 2030 Agenda?", "b": "People, planet, prosperity, peace, partnership."},
+        {"f": "How many SDGs, and which one is health?", "b": "17 goals; health is SDG 3 – healthy lives and well-being for everyone, at every age."},
+        {"f": "Overarching theme of the SDGs?", "b": "Leaving no one behind."}
+      ],
+      "quiz": [
+        {"q": "Which of these is NOT one of the five Ps of the SDGs?", "o": ["People", "Planet", "Poverty", "Partnership"], "a": 2, "why": "The five Ps are people, planet, prosperity, peace and partnership."},
+        {"q": "A key difference of the SDGs from the MDGs is that SDGs:", "o": ["Apply only to developing countries", "Apply to all countries", "Have no health goal", "End in 2025"], "a": 1, "why": "The SDGs are universal – relevant to rich and poor countries alike."}
+      ]
+    },
+    {
+      "h": "SDG 3 – Ensure healthy lives and promote well-being for all at all ages",
+      "id": "sdg3-targets",
+      "intro": "Health has one comprehensive goal, SDG 3, with <b>13 targets</b>: 3.1–3.9 (outcome targets) and 3.a–3.d (means of implementation). Universal health coverage (3.8) is the key that unlocks the rest.",
+      "points": [
+        "Park groups them as: targets carrying forward and expanding the unfinished MDG agenda (3.1, 3.2, 3.3, 3.7), new targets on NCDs, mental health, substance abuse, injuries and environment (3.4, 3.5, 3.6, 3.9), UHC (3.8), and four means-of-implementation targets (3.a–3.d).",
+        "MDG targets retained and widened: maternal mortality (3.1), child mortality now including neonatal (3.2), infectious diseases now including hepatitis and waterborne disease (3.3).",
+        "<b>Key numbers to memorise</b>: MMR below 70 per 100,000 live births; NMR 12 or less and U5MR 25 or less per 1,000 live births; one-third cut in premature NCD deaths; road traffic deaths halved by 2020.",
+        "UHC (3.8) is the single target running through every other health target and links to health targets in other goals.",
+        "Indicator values quoted by Park (India): MMR 103 (2017–19); skilled birth attendance 89%; U5MR 33 and NMR 20 (2020); suicide rate 12.7 (2019); road traffic deaths 15.6 per lakh (2019); health worker density 30.2 per 10,000 (per Park 27th ed.; check the latest SRS/WHO figures).",
+        "Gaps noted: no specific immunization coverage target (though it underpins at least four targets); ageing appears only indirectly."
+      ],
+      "table": {"head": ["Target", "What it aims for (paraphrased)", "Main indicator(s)"], "rows": [
+        ["3.1", "Global MMR under 70 per 100,000 live births by 2030", "MMR; % births with skilled attendant"],
+        ["3.2", "End preventable newborn and under-5 deaths; NMR ≤ 12, U5MR ≤ 25 per 1,000 live births by 2030", "U5MR; NMR"],
+        ["3.3", "End AIDS, TB, malaria and NTD epidemics; combat hepatitis, waterborne and other communicable diseases by 2030", "New HIV infections; TB incidence; malaria incidence; hepatitis B incidence; people needing NTD interventions"],
+        ["3.4", "Cut premature NCD mortality by one-third by 2030; promote mental health", "Deaths from CVD, cancer, diabetes, chronic respiratory disease (30–70 yrs); suicide rate"],
+        ["3.5", "Strengthen prevention and treatment of substance abuse including alcohol", "Treatment coverage; alcohol per capita (litres pure alcohol, 15+)"],
+        ["3.6", "Halve global road traffic deaths and injuries by 2020", "Road traffic deaths per 100,000"],
+        ["3.7", "Everyone able to get sexual and reproductive care, family planning, information and education by 2030", "Family planning need met with modern methods; adolescent birth rate (10–14, 15–19)"],
+        ["3.8", "Universal health coverage with financial risk protection, quality services, medicines and vaccines", "Tracer service coverage; catastrophic out-of-pocket spending"],
+        ["3.9", "Substantially reduce deaths and illness from hazardous chemicals and air, water, soil pollution by 2030", "Air pollution mortality; unsafe WASH mortality; unintentional poisoning"],
+        ["3.a", "Strengthen implementation of the WHO FCTC", "Age-standardised tobacco use, 15+"],
+        ["3.b", "R&D and affordable access to vaccines and medicines (Doha/TRIPS flexibilities)", "Access to affordable medicines and vaccines; ODA for medical research"],
+        ["3.c", "Raise health funding and grow and retain the health workforce in poorer countries", "Health worker density and distribution"],
+        ["3.d", "Build national capacity to detect, reduce and manage health threats early", "IHR core capacity score"]
+      ]},
+      "match": {"q": "Match the SDG 3 target to its topic", "pairs": [["3.1", "Maternal mortality"], ["3.4", "NCDs and mental health"], ["3.6", "Road traffic injuries"], ["3.8", "Universal health coverage"], ["3.a", "Tobacco control (FCTC)"], ["3.d", "Early warning and health risks"]]},
+      "cards": [
+        {"f": "SDG target for MMR?", "b": "Below 70 per 100,000 live births by 2030 (target 3.1)."},
+        {"f": "SDG targets for NMR and U5MR?", "b": "NMR at most 12 and U5MR at most 25 per 1,000 live births by 2030 (target 3.2)."},
+        {"f": "How many targets under SDG 3?", "b": "13 – nine numbered (3.1–3.9) and four lettered (3.a–3.d)."},
+        {"f": "Which SDG 3 target had a 2020 deadline?", "b": "3.6 – halve road traffic deaths and injuries."},
+        {"f": "Which target is described as cutting across all others?", "b": "3.8 – Universal health coverage."}
+      ],
+      "quiz": [
+        {"q": "Target 3.2 wants every country's neonatal mortality at or below:", "o": ["25 per 1,000", "12 per 1,000", "70 per 1,000", "5 per 1,000"], "a": 1, "why": "NMR ≤ 12; U5MR ≤ 25 per 1,000 live births."},
+        {"q": "The WHO Framework Convention on Tobacco Control falls under target:", "o": ["3.4", "3.5", "3.a", "3.c"], "a": 2, "why": "Target 3.a covers FCTC implementation."},
+        {"q": "Which SDG 3 target had the earliest deadline?", "o": ["3.1 MMR", "3.6 Road traffic injuries", "3.3 AIDS/TB/malaria", "3.9 Pollution"], "a": 1, "why": "Road traffic deaths were to be halved by 2020; the others are 2030."}
+      ]
+    },
+    {
+      "h": "Targets in other goals linked to health",
+      "id": "linked-targets",
+      "intro": "Health shapes and is shaped by economic, social and environmental factors, so over twelve targets outside goal 3 are health-related. Global monitoring uses indicators from the IAEG-SDGs (an inter-agency expert group), alongside each country's own indicators.",
+      "points": [
+        "1.3 – social protection floors covering the poor and vulnerable by 2030.",
+        "2.2 – end all malnutrition by 2030; meet stunting and wasting targets for under-5s by 2025; cover adolescent girls, pregnant and lactating women, older people.",
+        "4.2 – early childhood development and pre-primary education; 4.a – safe, inclusive, disability- and gender-sensitive schools.",
+        "5.2 – end violence against women and girls; 5.3 – end child marriage and FGM; 5.6 – universal sexual and reproductive health and rights (ICPD, Beijing).",
+        "6.1 – safe, affordable drinking water for all; 6.2 – everyone to have sanitation and hygiene, with open defecation ended, by 2030; 6.3 – better water quality, halve untreated wastewater.",
+        "10.4 – fiscal, wage and social protection policies for equality; 11.5 – fewer disaster deaths and losses.",
+        "16.1 – reduce violence and related deaths; 16.2 – end abuse and violence against children; 16.9 – legal identity including birth registration by 2030.",
+        "17.18 – by 2020, better, timely data disaggregated by income, sex, age, disability, location, etc."
+      ],
+      "match": {"q": "Match the health-linked target to its goal number", "pairs": [["End open defecation", "6.2"], ["End child marriage and FGM", "5.3"], ["Birth registration / legal identity", "16.9"], ["Stunting and wasting in under-5s", "2.2"], ["Social protection floors", "1.3"], ["Disaggregated high-quality data", "17.18"]]},
+      "cards": [
+        {"f": "Which target covers ending open defecation?", "b": "SDG 6.2."},
+        {"f": "Which body develops global SDG indicators?", "b": "The IAEG-SDGs – an inter-agency expert group set up under the UN."}
+      ],
+      "quiz": [
+        {"q": "Birth registration for all by 2030 is part of SDG target:", "o": ["3.8", "5.6", "16.9", "17.18"], "a": 2, "why": "16.9 – legal identity for all, including birth registration."}
+      ]
+    },
+    {
+      "h": "Reproductive, maternal, newborn and child health",
+      "id": "rmnch",
+      "intro": "Several SDG targets – in goal 3 and beyond – cover mortality, service coverage and risk factors for mothers, newborns, children and adolescents. WHO's global strategy on the health of women, children and adolescents (2016–2030) aligns with them under 'Survive, Thrive, Transform'.",
+      "points": [
+        "Impact indicators: MMR (3.1), U5MR and NMR (3.2), adolescent birth rate (3.7), deaths from unsafe WASH and air pollution (3.9).",
+        "Coverage indicators: skilled birth attendance (3.1), family planning (3.7), UHC RMNCH tracers (3.8).",
+        "UHC RMNCH tracers: family planning, antenatal care (4+ visits) with skilled birth attendance, full child immunization, care-seeking for suspected child pneumonia.",
+        "Risk factors: child stunting, wasting and overweight (2.2), safe water (6.1), sanitation (6.2), clean household energy (7.1), ambient air pollution (11.6).",
+        "New emphasis on <b>adolescents</b>: leading causes of adolescent death globally are road injuries, HIV/AIDS and self-harm.",
+        "Stunting risk is higher in rural, poor households and where mothers lack schooling; water, sanitation and air pollution drive diarrhoea and pneumonia in under-5s."
+      ],
+      "cards": [
+        {"f": "Three themes of the Global Strategy 2016–2030?", "b": "Survive, Thrive, Transform."},
+        {"f": "Four RMNCH tracer indicators of UHC?", "b": "Family planning; ANC 4+ with skilled birth attendance; full immunization; care-seeking for child pneumonia."},
+        {"f": "Leading causes of adolescent death globally?", "b": "Road injuries, HIV/AIDS and self-harm."}
+      ],
+      "quiz": [
+        {"q": "Which is an RMNCH tracer indicator used in UHC monitoring?", "o": ["Cervical cancer screening", "Care-seeking for suspected child pneumonia", "ART coverage", "Hypertension treatment"], "a": 1, "why": "The RMNCH tracers include care-seeking for suspected pneumonia in children."}
+      ]
+    },
+    {
+      "h": "Infectious diseases",
+      "id": "infectious",
+      "intro": "Target 3.3 seeks to finish off AIDS, TB, malaria and NTDs as epidemics, and to fight hepatitis and waterborne diseases. Each has a global strategy with specific 2030 numbers – a common exam ask.",
+      "points": [
+        "Impact indicators: incidence of HIV, TB, malaria and hepatitis B; people needing NTD interventions. Coverage tracers: ART, TB treatment, insecticide-treated nets, safe water and sanitation; IHR capacity (3.d).",
+        "Supporting strategies: UNAIDS Fast-Track; the End TB Strategy; the malaria technical strategy (2016–2030); the NTD roadmap plus a WASH strategy; WHO's viral hepatitis strategy.",
+        "Common priorities: new drugs and vaccines, safe sex and condoms, harm reduction for people who inject drugs, ITNs, safer health care against hospital infection.",
+        "Preventive chemotherapy (mass, free, single-dose medicines) is central to NTD control; child hepatitis B and rotavirus vaccination are priorities."
+      ],
+      "table": {"head": ["Disease plan", "2030 milestones in Park (vs 2010 / 2015 baselines)"], "rows": [
+        ["AIDS", "New HIV infections down 90%; AIDS deaths down 80% (vs 2010)"],
+        ["TB (End TB)", "TB deaths down 90%; incidence down 80% (to under 20 per 100,000); no family facing catastrophic TB costs"],
+        ["Malaria", "Mortality and case incidence each down 90%; eliminated from at least 35 countries; no re-establishment in malaria-free countries"],
+        ["NTDs", "90% fewer people needing NTD interventions"],
+        ["Hepatitis", "New chronic HBV infections down 95%, chronic HCV down 80%, HBV/HCV deaths down 65% (2010–2030)"],
+        ["Waterborne disease", "No open defecation by 2025; basic water and handwashing at home for all; adequate home sanitation for all by 2040"]
+      ]},
+      "match": {"q": "Match the disease to its 2030 reduction target", "pairs": [["TB incidence", "80% reduction"], ["TB deaths", "90% reduction"], ["Malaria case incidence", "90% reduction"], ["AIDS-related deaths", "80% reduction"], ["Chronic HBV new cases", "95% decline"]]},
+      "cards": [
+        {"f": "End TB target for incidence by 2030?", "b": "80% reduction – below 20 per 100,000 population."},
+        {"f": "Target for families facing catastrophic TB costs?", "b": "Zero."},
+        {"f": "Cornerstone of NTD control?", "b": "Preventive chemotherapy – mass delivery of free, safe, single-dose medicines at regular intervals."}
+      ],
+      "quiz": [
+        {"q": "The End TB strategy's 2030 target for TB deaths is a reduction of:", "o": ["50%", "80%", "90%", "95%"], "a": 2, "why": "90% fewer deaths and 80% lower incidence by 2030."},
+        {"q": "Malaria elimination by 2030 is targeted in at least:", "o": ["10 countries", "20 countries", "35 countries", "50 countries"], "a": 2, "why": "The global malaria strategy aims at elimination in at least 35 countries."}
+      ]
+    },
+    {
+      "h": "Non-communicable diseases and mental health",
+      "id": "ncd-mental",
+      "intro": "The MDGs ignored NCDs; the SDGs give them their own target. Target 3.4 seeks a one-third cut in premature NCD mortality by 2030, backed by tobacco, alcohol, pollution and UHC targets and the global NCD voluntary targets for 2025.",
+      "points": [
+        "Premature NCD mortality = probability of dying between ages <b>30 and 70</b> from CVD, cancer, diabetes or chronic respiratory disease.",
+        "Related targets: 3.a tobacco, 3.5 substance abuse/alcohol, 3.b NCD medicines and vaccines, 3.9 pollution, 3.8 UHC.",
+        "UHC NCD tracers: hypertension treatment, diabetes treatment, cervical cancer screening, tobacco use.",
+        "Integrated care (BP with cholesterol and sugar) and the <b>total cardiovascular risk approach</b> are more cost-effective than single-risk-factor thresholds.",
+        "Depression and anxiety affect nearly 1 in 10 people; suicide is 8.5% of deaths at 15–29 years, second only to road injuries.",
+        "Park's figures: alcohol 6.3 litres per person 15+ (2015); over 1.1 billion tobacco users (2015); ambient air pollution caused 3 million deaths (2012). Target 11.6 tracks PM2.5 and PM10 in cities."
+      ],
+      "table": {"head": ["Global voluntary NCD target (by 2025)", "Size"], "rows": [
+        ["Premature mortality from CVD, cancer, diabetes, CRD", "25% relative reduction"],
+        ["Harmful use of alcohol", "At least 10% relative reduction"],
+        ["Insufficient physical activity", "10% relative reduction"],
+        ["Mean salt/sodium intake", "30% relative reduction"],
+        ["Current tobacco use", "30% relative reduction"],
+        ["Raised blood pressure", "25% relative reduction"],
+        ["Diabetes and obesity", "Halt the rise"],
+        ["Drug therapy and counselling to prevent heart attack and stroke", "At least 50% of eligible people"],
+        ["Basic technologies and essential NCD medicines", "80% availability"]
+      ]},
+      "match": {"q": "Match the NCD voluntary target to its size", "pairs": [["Salt intake", "30% reduction"], ["Tobacco use", "30% reduction"], ["Raised BP", "25% reduction"], ["Physical inactivity", "10% reduction"], ["Essential NCD medicines", "80% availability"], ["Diabetes and obesity", "Halt the rise"]]},
+      "cards": [
+        {"f": "Age range used for 'premature' NCD mortality?", "b": "30 to 70 years."},
+        {"f": "SDG 3.4 reduction target?", "b": "One-third reduction in premature NCD mortality by 2030."},
+        {"f": "Global target for coverage of drug therapy to prevent heart attacks and strokes?", "b": "At least 50% of eligible people."}
+      ],
+      "quiz": [
+        {"q": "The global voluntary target for reducing mean population salt intake is:", "o": ["10%", "25%", "30%", "50%"], "a": 2, "why": "A 30% relative reduction in salt/sodium intake."},
+        {"q": "Which is a UHC tracer for NCDs?", "o": ["ART coverage", "Cervical cancer screening", "ITN use", "ANC 4+ visits"], "a": 1, "why": "NCD tracers: hypertension and diabetes treatment, cervical screening, tobacco use."}
+      ]
+    },
+    {
+      "h": "Injuries and violence",
+      "id": "injuries",
+      "intro": "Injuries and violence – absent from the MDGs – appear across several SDG targets: road traffic injuries and poisoning in goal 3, and disasters, homicide and conflict in other goals.",
+      "points": [
+        "Indicators: road traffic deaths (3.6), unintentional poisoning deaths (3.9), disaster deaths (1.5, 11.5, 13.1), homicide and conflict deaths (16.1), violence against women and girls (5.2).",
+        "Injuries kill over 5 million people a year – about 9% of global deaths; leading cause is road traffic injury, then suicide, falls and interpersonal violence.",
+        "About 1.25 million road deaths and 20–50 million non-fatal injuries each year; road injury is the top killer at 15–29 years.",
+        "Homicide and collective violence ≈ 10% of injury deaths; 80% of those murdered are men, and 60% are aged 15–44.",
+        "About 1,52,000 conflict deaths in 2015 (≈0.3% of global deaths)."
+      ],
+      "cards": [
+        {"f": "Share of global deaths due to injuries?", "b": "About 9% (over 5 million deaths a year)."},
+        {"f": "Annual global road traffic deaths per Park?", "b": "About 1.25 million, plus 20–50 million non-fatal injuries."}
+      ],
+      "quiz": [
+        {"q": "The leading cause of death among people aged 15–29 years globally is:", "o": ["Suicide", "HIV/AIDS", "Road traffic injuries", "Tuberculosis"], "a": 2, "why": "Road traffic injuries lead, with suicide second in this age group."}
+      ]
+    },
+    {
+      "h": "New indicators",
+      "id": "new-indicators",
+      "intro": "In 2020 WHO's World Health Statistics added new SDG indicators, plus some from WHO's Thirteenth General Programme of Work (GPW13). They widen monitoring to anaemia, HPV vaccination, medicine access, AMR and handwashing.",
+      "points": [
+        "<b>2.2.3</b> – anaemia in women 15–49: 32.8% globally in 2016 (≈615.8 million); highest in WHO South-East Asia (45.8%).",
+        "<b>3.b.1</b> – HPV vaccine (girls 9–14) in 90 countries; global full-course coverage rose from 3% (2010) to 12% (2018).",
+        "<b>3.b.3</b> – only 22.4% of health facilities (25-country sample) had an accessible core set of essential medicines.",
+        "<b>3.d.2</b> – antimicrobial resistance; WHO's GLASS (launched 2016) had 91 countries and territories enrolled by April 2020.",
+        "<b>6.2.2(b)</b> – share of population with a handwashing facility with soap and water.",
+        "GPW13 indicators: wild poliovirus cases; raised BP (18+, ≥140/90 mmHg) and mean systolic BP; obesity prevalence."
+      ],
+      "match": {"q": "Match the new indicator code to its topic", "pairs": [["2.2.3", "Anaemia in women of reproductive age"], ["3.b.1", "HPV vaccination"], ["3.b.3", "Access to essential medicines"], ["3.d.2", "Antimicrobial resistance"], ["6.2.2(b)", "Handwashing with soap and water"]]},
+      "cards": [
+        {"f": "What is GLASS?", "b": "WHO's Global Antimicrobial Resistance Surveillance System, launched 2016."},
+        {"f": "Global anaemia prevalence in women of reproductive age (2016)?", "b": "32.8%; highest in the South-East Asia Region at 45.8%."}
+      ],
+      "quiz": [
+        {"q": "SDG indicator 3.d.2 concerns:", "o": ["Health workforce", "Antimicrobial resistance", "Tobacco use", "Birth registration"], "a": 1, "why": "3.d.2 monitors AMR, supported by GLASS."}
+      ]
+    },
+    {
+      "h": "Health system",
+      "id": "health-system",
+      "intro": "Strengthening health systems is central to the SDGs because UHC (3.8) depends on it. Systems must adapt to demographic and epidemiological transition, new technology and rising expectations.",
+      "points": [
+        "UHC index: tracer indicators on service access – hospital access, workforce density, medicines and vaccines, IHR capacity.",
+        "Financial protection: how many households face ruinous or impoverishing out-of-pocket costs.",
+        "System indicators: access to medicines and vaccines and R&D/ODA (3.b), workforce density (3.c), IHR capacity (3.d), data disaggregation (17.18), birth/death registration and census (17.19).",
+        "MDGs: narrow, aid-linked, for developing countries, mainly poverty, education and health. SDGs: 'integrated and indivisible', universal, covering economic, social and environmental pillars with a strong equity focus."
+      ],
+      "cards": [
+        {"f": "Two dimensions of UHC monitoring under 3.8?", "b": "Service coverage (tracer index) and financial protection (catastrophic/impoverishing out-of-pocket spending)."},
+        {"f": "Which target tracks completeness of birth and death registration?", "b": "17.19."}
+      ],
+      "quiz": [
+        {"q": "Which statement about MDGs vs SDGs is correct?", "o": ["MDGs were universal", "SDGs focus only on health", "SDGs cover economic, social and environmental pillars", "MDGs had more targets"], "a": 2, "why": "SDGs span all three pillars of sustainable development and apply everywhere."}
+      ]
+    },
+    {
+      "h": "Sustainable development goals and COVID-19",
+      "id": "sdg-covid",
+      "intro": "Progress on the SDGs was already uneven before COVID-19. The pandemic then hit health, economies and schooling together and deepened inequalities, threatening to reverse hard-won gains.",
+      "points": [
+        "Pre-pandemic gains: fewer children out of school, falling communicable disease incidence, better safe water access, more women leaders. Losses: rising food insecurity, environmental damage, persistent inequality.",
+        "Pandemic effects: health systems near collapse, half the global workforce's livelihoods hit, over 1.6 billion students out of school, tens of millions pushed into extreme poverty.",
+        "Disrupted childhood immunization, NCD care, and TB, malaria and HIV services.",
+        "Hardest hit: marginalised groups, informal workers, the elderly, children, people with disabilities, indigenous people, migrants, refugees."
+      ],
+      "cards": [
+        {"f": "Students out of school at the COVID-19 peak per Park?", "b": "More than 1.6 billion."},
+        {"f": "Which health services were disrupted by COVID-19?", "b": "Childhood immunization, NCD care, and TB, malaria and HIV services."}
+      ],
+      "quiz": [
+        {"q": "According to Park, COVID-19 affected people:", "o": ["Equally across all groups", "More severely among marginalised and vulnerable groups", "Only in high-income countries", "Only the elderly"], "a": 1, "why": "The pandemic exposed and worsened existing inequalities."}
+      ]
+    },
+    {
+      "h": "India and Sustainable Development Goals",
+      "id": "india-sdg",
+      "intro": "India's development motto 'Sabka Saath, Sabka Vikas' (everyone together, progress for everyone) mirrors the SDG pledge to leave no one behind. Global success is impossible without India.",
+      "points": [
+        "Priorities: sanitation, health education, banking access for all, and safety and dignity (especially for women), environment and climate adaptation seen as opportunity.",
+        "Health agenda: finish MCH gains, tackle NTDs, eliminate malaria, AIDS and hepatitis, intensify the fight against TB.",
+        "Needs: high political commitment, quality services under UHC, a robust health system with primary health care at its centre (urban and rural), more private sector involvement, strong monitoring and accountability.",
+        "For current progress, see NITI Aayog's SDG India Index (not in Park's chapter; check latest report)."
+      ],
+      "cards": [
+        {"f": "Meaning of 'Sabka Saath, Sabka Vikas'?", "b": "Together with all, development for all."},
+        {"f": "What should be at the centre of India's health system for the SDGs?", "b": "Primary health care, delivered through UHC."}
+      ],
+      "quiz": [
+        {"q": "Which of these is listed by Park as part of India's health agenda for the SDGs?", "o": ["Abolishing primary health care", "Eliminating malaria, AIDS and hepatitis", "Reducing private sector role to zero", "Dropping MCH goals"], "a": 1, "why": "Park lists eliminating malaria, AIDS and hepatitis and intensifying TB control."}
+      ]
+    }
+  ]
+}

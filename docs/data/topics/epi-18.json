@@ -1,0 +1,223 @@
+{
+  "id": "epi-18",
+  "book": "gordis",
+  "n": 18,
+  "title": "Epidemiologic Approach to Evaluating Screening Programs",
+  "summary": "How to judge whether screening truly helps: natural history and the detectable preclinical phase, lead time and critical points, the biases that make screening look good (volunteer, length, lead time, overdiagnosis), randomized versus non-randomized evaluations, key examples, and costs.",
+  "news": ["cancer screening", "mammography", "cervical cancer screening", "hpv test", "oral cancer screening", "lung cancer screening", "ncd screening", "overdiagnosis", "ayushman arogya mandir"],
+  "pages": "PDF pages 367–390",
+  "sections": [
+    {
+      "h": "Natural History of Disease",
+      "id": "natural-history",
+      "intro": "Screening relies on a window between when disease can first be detected and when it would normally be diagnosed. This window is the detectable preclinical phase. The time gained by screening is the lead time.",
+      "points": [
+        "Timeline: biologic onset → earliest possible detection → usual time of diagnosis (symptoms) → outcome.",
+        "<b>Detectable preclinical phase (DPCP):</b> interval from when a test can detect disease to when symptoms lead to diagnosis.",
+        "<b>Lead time:</b> the amount of time by which diagnosis is advanced by screening.",
+        "<b>Critical point:</b> a stage in the disease course; treatment given before it works better than treatment given after (e.g. before spread to lymph nodes).",
+        "Screening helps only if the critical point lies within the DPCP—after earliest detection but before usual diagnosis.",
+        "Some diseases may have several critical points (e.g. local spread, then distant metastasis)."
+      ],
+      "cards": [
+        {"f": "Define lead time.", "b": "The interval by which screening advances the time of diagnosis."},
+        {"f": "What is the critical point?", "b": "The point in disease progression before which treatment is more effective or easier."},
+        {"f": "When can screening help?", "b": "When a critical point falls between earliest detection and usual diagnosis."}
+      ],
+      "order": {"q": "Order the events in the natural history of a screenable disease", "items": ["Biologic onset", "Earliest point of detection by screening", "Critical point", "Usual time of clinical diagnosis", "Outcome (death or recovery)"]},
+      "quiz": [
+        {"q": "If the critical point occurs before the disease can be detected by any test, screening will:", "o": ["Greatly improve outcome", "Not improve outcome", "Remove lead time", "Reduce incidence"], "a": 1, "why": "By the time the test can find disease, the chance for more effective treatment has already passed."}
+      ]
+    },
+    {
+      "h": "Measures of Screening Effectiveness",
+      "id": "measures",
+      "intro": "Screening programmes can be judged by operational measures (how well the programme runs) and outcome measures (whether health improves). Only outcome measures, especially mortality, show real benefit.",
+      "points": [
+        "<b>Operational measures:</b> number screened, coverage of target group, detected prevalence of preclinical disease, total cost, cost per case found, cost per new case found, proportion of positives reaching diagnosis and treatment, PPV.",
+        "<b>Outcome measures:</b> reduced mortality in the screened population, reduced case-fatality, more cases at early stages, fewer complications, fewer recurrences, better quality of life.",
+        "Reduced mortality in the whole screened population is the gold standard.",
+        "Case fatality and stage shift can be distorted by the biases of screening."
+      ],
+      "cards": [
+        {"f": "Best outcome measure of screening benefit?", "b": "Reduction in mortality from the disease in the screened population."},
+        {"f": "Give two operational measures.", "b": "Proportion of target population screened; cost per case found."}
+      ],
+      "match": {"q": "Operational or outcome measure?", "pairs": [["Percent of women aged 30–65 screened with VIA", "Operational"], ["Fall in cervical cancer deaths", "Outcome"], ["Cost per case detected", "Operational"], ["Better quality of life in screened women", "Outcome"]]},
+      "quiz": [
+        {"q": "Which is the strongest evidence that a screening programme works?", "o": ["Many people screened", "More early-stage cases found", "Lower disease-specific mortality in screened vs unscreened (randomized)", "Lower cost per case"], "a": 2, "why": "Mortality reduction is free of lead time and length biases when properly randomized."}
+      ]
+    },
+    {
+      "h": "Pattern of Disease Progression",
+      "id": "progression",
+      "intro": "Tumours grow at different speeds. Slow-growing cases spend a long time in the detectable preclinical phase; fast-growing ones pass through quickly. This matters for what screening finds.",
+      "points": [
+        "Slow-growing cases have a long DPCP and are more likely to be picked up at a screening round.",
+        "Fast-growing, aggressive cases often appear between screening rounds (interval cancers).",
+        "Some lesions never progress (or even regress), e.g. some cervical dysplasia or small prostate cancers.",
+        "So screen-detected cases are not typical of all cases."
+      ],
+      "cards": [
+        {"f": "What are interval cancers?", "b": "Cancers diagnosed between scheduled screening rounds, often fast-growing."},
+        {"f": "Why are screen-detected cases not typical?", "b": "Screening preferentially finds slow-growing, long-DPCP cases."}
+      ],
+      "quiz": [
+        {"q": "Which tumours are most likely to be found by periodic screening?", "o": ["Rapidly growing", "Slowly growing", "Metastatic at onset", "None"], "a": 1, "why": "They remain in the detectable preclinical phase longer."}
+      ]
+    },
+    {
+      "h": "Methodologic Issues: Selection Biases",
+      "id": "selection-biases",
+      "intro": "Comparing screened and unscreened people can be misleading. The groups may differ even before screening, and screening itself picks up a biased set of cases.",
+      "points": [
+        "<b>Referral (volunteer) bias:</b> people who volunteer for screening are generally healthier, better educated and more health-conscious—so they do better regardless of screening.",
+        "Volunteers can also be higher risk (e.g. worried people with a family history), biasing the other way.",
+        "<b>Length-biased sampling (prognostic selection):</b> screening preferentially detects slow-growing, less aggressive cases with better prognosis.",
+        "Both biases make screening look better than it is.",
+        "Randomized trials avoid volunteer bias; comparing whole randomized groups avoids length bias."
+      ],
+      "cards": [
+        {"f": "Define length-biased sampling.", "b": "Screening detects a disproportionate number of slow-growing cases with good prognosis."},
+        {"f": "What is volunteer (referral) bias?", "b": "People who choose to be screened differ systematically (often healthier) from those who don't."}
+      ],
+      "quiz": [
+        {"q": "Screen-detected breast cancers have better survival partly because they are less aggressive. This is:", "o": ["Lead time bias", "Length-biased sampling", "Overdiagnosis only", "Recall bias"], "a": 1, "why": "Slow-growing tumours are over-represented among screen-detected cases."}
+      ]
+    },
+    {
+      "h": "Lead Time Bias",
+      "id": "lead-time-bias",
+      "intro": "If screening finds disease earlier but death comes at the same time, survival measured from diagnosis looks longer. That illusion is lead time bias.",
+      "points": [
+        "Survival is measured from diagnosis; screening moves diagnosis earlier.",
+        "Apparent survival increases by the lead time, even if the date of death is unchanged.",
+        "To correct, compare mortality rates in screened vs unscreened populations, or subtract estimated lead time.",
+        "Example: a cancer normally diagnosed in 2016 with death in 2020 (4-year survival). Screening detects it in 2013; death still in 2020 → apparent 7-year survival."
+      ],
+      "cards": [
+        {"f": "What is lead time bias?", "b": "Apparent improvement in survival due only to earlier diagnosis, not later death."},
+        {"f": "How to avoid lead time bias?", "b": "Compare disease-specific mortality rates (not survival from diagnosis) between randomized groups."}
+      ],
+      "quiz": [
+        {"q": "Screening finds a cancer 3 years earlier; the patient dies at the same age as without screening. Survival from diagnosis:", "o": ["Is unchanged", "Increases by 3 years artificially", "Decreases", "Becomes infinite"], "a": 1, "why": "The clock starts earlier, adding 3 years of apparent survival."}
+      ]
+    },
+    {
+      "h": "Lead Time and 5-Year Survival",
+      "id": "lead-time-5yr",
+      "intro": "Five-year survival is especially vulnerable to lead time. Screening can push many patients past the 5-year mark without extending life at all.",
+      "points": [
+        "If usual survival is 4 years and lead time is 3 years, patients now 'survive' 7 years after diagnosis.",
+        "5-year survival jumps from 0% to 100% in this example, with no one living longer.",
+        "Rising 5-year survival after a screening programme is not proof of benefit.",
+        "Mortality reduction is the valid end point."
+      ],
+      "cards": [
+        {"f": "Can 5-year survival rise without any true benefit from screening?", "b": "Yes, through lead time alone."}
+      ],
+      "quiz": [
+        {"q": "After oral cancer screening began, 5-year survival rose from 40% to 60% but oral cancer mortality in the district was unchanged. Most likely:", "o": ["Screening saved lives", "Lead time and length bias", "Better surgery", "Incidence fell"], "a": 1, "why": "Survival improved but mortality did not, pointing to biases."}
+      ]
+    },
+    {
+      "h": "Overdiagnosis Bias",
+      "id": "overdiagnosis",
+      "intro": "Screening can find 'cancers' that would never have caused symptoms or death in the person's lifetime. Counting these as successes inflates survival and harms people through unnecessary treatment.",
+      "points": [
+        "<b>Overdiagnosis:</b> detection of disease that would never have become clinically apparent.",
+        "Overdiagnosed cases all 'survive', making survival look better.",
+        "Harms: anxiety, labelling, surgery, radiation and side effects without benefit.",
+        "Also includes false positives wrongly labelled as disease in some analyses.",
+        "Seen with prostate (PSA), thyroid (ultrasound—e.g. the thyroid cancer 'epidemic' in South Korea), breast and lung screening.",
+        "Rising incidence with unchanged mortality is a warning sign of overdiagnosis."
+      ],
+      "cards": [
+        {"f": "Define overdiagnosis.", "b": "Diagnosing disease that would never have caused symptoms or death during the person's lifetime."},
+        {"f": "Signature pattern of overdiagnosis?", "b": "Incidence rises sharply after screening starts, but mortality stays the same."}
+      ],
+      "match": {"q": "Match the bias to its description", "pairs": [["Lead time bias", "Earlier diagnosis, same date of death"], ["Length bias", "Slow-growing cases over-detected"], ["Volunteer bias", "Screened people healthier to begin with"], ["Overdiagnosis", "Detects disease that would never cause harm"]]},
+      "quiz": [
+        {"q": "After widespread thyroid ultrasound, thyroid cancer incidence rose 15-fold but deaths did not change. This indicates:", "o": ["Effective screening", "Overdiagnosis", "Lead time only", "Volunteer bias only"], "a": 1, "why": "Many detected cancers were never destined to cause harm."}
+      ]
+    },
+    {
+      "h": "Study Designs for Evaluating Screening: Nonrandomized and Randomized Studies",
+      "id": "study-designs",
+      "intro": "Non-randomized comparisons of screened and unscreened people are prone to all the biases above. Randomized trials comparing mortality in whole groups are the most reliable evaluation.",
+      "points": [
+        "<b>Non-randomized:</b> compare screened vs unscreened people, or areas, or time periods—vulnerable to volunteer, lead time, length and overdiagnosis biases.",
+        "<b>Case-control:</b> cases = people with advanced disease or death; exposure = prior screening; OR < 1 if screening works.",
+        "<b>Randomized:</b> randomize a population to screening or usual care; compare disease-specific mortality in the entire groups (intention to screen).",
+        "<b>HIP trial (New York, 1960s):</b> women randomized to mammography plus clinical breast exam vs usual care; breast cancer mortality was lower in the screened group.",
+        "Randomized screening trials are large, long and costly, and controls may get screened elsewhere (contamination)."
+      ],
+      "cards": [
+        {"f": "Correct end point in a randomized screening trial?", "b": "Disease-specific mortality in the entire randomized groups."},
+        {"f": "What was the HIP trial?", "b": "A randomized trial of mammography and clinical breast exam in a New York health plan that showed reduced breast cancer mortality."},
+        {"f": "In a case-control evaluation of screening, OR < 1 means?", "b": "Screening history is less common among cases—suggesting protection."}
+      ],
+      "quiz": [
+        {"q": "Why compare the whole randomized group rather than only those detected by screening?", "o": ["Easier", "Avoids lead time, length and overdiagnosis biases", "Cheaper", "Increases detection"], "a": 1, "why": "Group mortality comparisons are unaffected by when or what screening detects."}
+      ],
+      "lesson": "screen"
+    },
+    {
+      "h": "Further Examples of Studies Evaluating Screening",
+      "id": "further-examples",
+      "intro": "Real examples show how hard it is to prove screening works. Mammography for younger women, Pap smears and neuroblastoma screening each teach a lesson.",
+      "points": [
+        "<b>Mammography for women aged 40–49:</b> evidence of benefit is weaker and more debated than for older women; benefits must be balanced against false positives and overdiagnosis.",
+        "<b>Cervical cancer:</b> never tested in a proper RCT; evidence comes from comparing populations with different screening rates, trends in carcinoma in situ, and case-control studies.",
+        "<b>Neuroblastoma:</b> urine catecholamine screening of infants (Japan; Quebec) raised detected incidence but did not reduce mortality—many detected tumours would have regressed (overdiagnosis).",
+        "Lesson: early detection does not guarantee benefit.",
+        "India: an RCT in Mumbai showed VIA screening by trained health workers reduced cervical cancer mortality; India's NCD programme screens women aged 30–65 for cervical and breast cancer and adults 30+ for oral cancer (check current guidelines)."
+      ],
+      "cards": [
+        {"f": "Why has Pap screening never had an RCT?", "b": "It was widely accepted as effective before trials could be done, making one unethical or impractical."},
+        {"f": "What did neuroblastoma screening show?", "b": "More cases detected, but no reduction in deaths—overdiagnosis of tumours that would regress."},
+        {"f": "Indian cervical screening evidence?", "b": "A Mumbai cluster RCT found VIA screening lowered cervical cancer mortality."}
+      ],
+      "quiz": [
+        {"q": "Neuroblastoma screening increased incidence without lowering mortality. This illustrates:", "o": ["Lead time bias", "Overdiagnosis", "Volunteer bias", "Confounding"], "a": 1, "why": "Extra cases were tumours that would never have caused death."}
+      ]
+    },
+    {
+      "h": "Problems in Assessing the Sensitivity and Specificity of Screening Tests",
+      "id": "problems-sensitivity",
+      "intro": "To know a screening test's sensitivity we need to know how many cases it missed. But people who test negative are usually not investigated. Follow-up for interval cases is needed.",
+      "points": [
+        "Screen-negatives rarely get the gold-standard test, so false negatives are unknown.",
+        "Estimate false negatives by following screen-negatives for interval cases over a set period.",
+        "Sensitivity estimated from such follow-up depends on the length of follow-up chosen.",
+        "Verification bias: only positives get the confirmatory test, inflating apparent sensitivity."
+      ],
+      "cards": [
+        {"f": "How are false negatives of a screening test usually estimated?", "b": "By following screen-negatives and counting interval cases that appear later."},
+        {"f": "What is verification bias?", "b": "When only test-positives receive the gold-standard test, distorting sensitivity and specificity estimates."}
+      ],
+      "quiz": [
+        {"q": "Only mammogram-positive women get biopsy. Sensitivity calculated from biopsy data alone will be:", "o": ["Underestimated", "Overestimated", "Accurate", "Zero"], "a": 1, "why": "Missed cancers among negatives are not counted."}
+      ]
+    },
+    {
+      "h": "Cost-Benefit Analysis of Screening",
+      "id": "cost-benefit",
+      "intro": "Even an effective screening programme must be affordable and worth its costs. Costs include tests, follow-up of positives, treatment and harms.",
+      "points": [
+        "Costs: tests, staff, follow-up of false positives, treatment of detected cases, harms of overdiagnosis.",
+        "Benefits: deaths and disability prevented, costs of late-stage treatment avoided.",
+        "Cost per life-year or QALY gained allows comparison with other health spending.",
+        "Targeting high-risk groups raises PPV and usually improves cost-effectiveness.",
+        "Criteria (e.g. American Cancer Society, USPSTF) weigh evidence quality, benefit-harm balance and feasibility before recommending screening."
+      ],
+      "cards": [
+        {"f": "How can screening become more cost-effective?", "b": "Target higher-risk groups (higher prevalence → higher PPV, fewer false positives)."},
+        {"f": "Name two hidden costs of screening.", "b": "Work-up of false positives and treatment of overdiagnosed cases."}
+      ],
+      "quiz": [
+        {"q": "Screening everyone aged 18+ for a rare cancer is likely to be:", "o": ["Highly cost-effective", "Inefficient due to low PPV and many false positives", "Free of harms", "Mandatory"], "a": 1, "why": "Low prevalence means few true cases per many false alarms."}
+      ]
+    }
+  ]
+}

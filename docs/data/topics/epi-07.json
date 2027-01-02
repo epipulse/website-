@@ -1,0 +1,248 @@
+{
+  "id": "epi-07",
+  "book": "gordis",
+  "n": 7,
+  "title": "Observational Studies",
+  "summary": "The main non-experimental designs—case reports and series, ecologic, cross-sectional and case-control studies—with their uses, biases (selection, recall), control selection, matching, multiple controls and the case-crossover design.",
+  "news": ["case-control study", "cross-sectional survey", "nfhs", "ecological study", "recall bias", "observational research", "cluster investigation", "pharmacovigilance"],
+  "pages": "PDF pages 163–191",
+  "sections": [
+    {
+      "h": "Case Reports and Case Series",
+      "id": "case-reports",
+      "intro": "A sharp clinician notices something unusual in one patient (case report) or a handful (case series). These reports raise alarms and hypotheses. They cannot test causes because there is no comparison group.",
+      "points": [
+        "<b>Case report:</b> a detailed description of one patient with an unusual feature.",
+        "<b>Case series:</b> a group of patients with a similar unusual presentation.",
+        "Classic example: a 1981 series of <i>Pneumocystis</i> pneumonia in young gay men in Los Angeles signalled the start of AIDS.",
+        "Strengths: quick, cheap, first alert to new diseases or drug side effects (e.g. thalidomide and limb defects).",
+        "Limitation: no comparison group, so we cannot tell whether the feature is more common than expected.",
+        "Role: hypothesis <b>generation</b>, not hypothesis testing."
+      ],
+      "cards": [
+        {"f": "Main weakness of a case series?", "b": "No comparison (control) group."},
+        {"f": "Main role of case reports?", "b": "Generate hypotheses and give early warning of new diseases or adverse events."},
+        {"f": "Case series that heralded AIDS?", "b": "Unusual PCP and Kaposi sarcoma in young gay men, USA, 1981."}
+      ],
+      "quiz": [
+        {"q": "A doctor reports 6 children with a rare rash after a new drug. This can:", "o": ["Prove the drug causes the rash", "Raise a hypothesis to be tested", "Give the incidence of rash", "Estimate relative risk"], "a": 1, "why": "Without a comparison group, causation cannot be shown."}
+      ]
+    },
+    {
+      "h": "Ecologic Studies",
+      "id": "ecologic-studies",
+      "intro": "Ecologic studies compare groups, not individuals—such as countries, states or districts. They use aggregate data on exposure and disease. They are cheap and quick but can mislead about individuals.",
+      "points": [
+        "Unit of analysis is a <b>group</b> (e.g. per-capita salt intake vs stroke rates across states).",
+        "Uses existing data: cheap and useful for generating hypotheses.",
+        "We do not know whether the individuals who were exposed are the ones who got the disease.",
+        "<b>Ecologic fallacy:</b> wrongly concluding that a group-level association holds for individuals.",
+        "Confounding is hard to control because individual data are missing.",
+        "Useful for exposures that act at group level, e.g. fluoride in water supplies, air pollution, policy changes."
+      ],
+      "cards": [
+        {"f": "Unit of observation in an ecologic study?", "b": "A group or population, not individuals."},
+        {"f": "Define ecologic fallacy.", "b": "Inferring individual-level associations from group-level data when they may not apply."},
+        {"f": "When are ecologic studies most appropriate?", "b": "When the exposure is group-level (water fluoridation, laws, pollution) or as cheap hypothesis generation."}
+      ],
+      "quiz": [
+        {"q": "States with more mobile phones have lower IMR. Concluding that owning a phone protects a baby is an example of:", "o": ["Recall bias", "Ecologic fallacy", "Selection bias", "Lead time bias"], "a": 1, "why": "A group-level link is wrongly applied to individuals."},
+        {"q": "Main advantage of ecologic studies?", "o": ["Control confounding well", "Cheap and use existing data", "Establish temporality", "Measure individual risk"], "a": 1, "why": "They rely on readily available aggregate data."}
+      ]
+    },
+    {
+      "h": "Cross-Sectional Studies",
+      "id": "cross-sectional",
+      "intro": "A cross-sectional study takes a snapshot: exposure and disease measured at the same time in a population. It gives prevalence. It often cannot tell which came first.",
+      "points": [
+        "Select a population sample; measure exposure and disease at one time point.",
+        "Gives <b>prevalence</b> of disease and of exposures, and prevalence in exposed vs unexposed.",
+        "Measure of association: prevalence ratio or prevalence odds ratio.",
+        "Limitation: <b>temporality</b> is unclear—did the exposure precede disease?",
+        "Prevalent cases over-represent long-duration cases (survivors), which can distort associations.",
+        "Examples: NFHS, NHANES, India's STEPS NCD risk factor surveys; useful for planning and hypothesis generation."
+      ],
+      "cards": [
+        {"f": "What does a cross-sectional study measure?", "b": "Prevalence (of disease and exposure) at one point in time."},
+        {"f": "Main limitation of cross-sectional studies?", "b": "Cannot establish that exposure came before disease."},
+        {"f": "Why can prevalent cases mislead?", "b": "They over-represent people who survive longer with the disease."}
+      ],
+      "quiz": [
+        {"q": "A survey finds depressed people exercise less. Why can't we say inactivity caused depression?", "o": ["Sample too small", "Exposure and disease were measured at the same time", "No controls", "Recall bias only"], "a": 1, "why": "Depression could have reduced exercise; direction is unclear."},
+        {"q": "NFHS-5 is an example of which design?", "o": ["Cohort", "Case-control", "Cross-sectional", "Trial"], "a": 2, "why": "It measures many indicators in a sample at one time."}
+      ]
+    },
+    {
+      "h": "Case-Control Studies: Design",
+      "id": "case-control-design",
+      "intro": "In a case-control study we start with people who have the disease (cases) and people who do not (controls). We look back to compare how often each group was exposed. If exposure is more common in cases, it is associated with the disease.",
+      "points": [
+        "Start with outcome status: cases and controls.",
+        "Measure past exposure in both groups (interview, records, biomarkers).",
+        "2×2 table: a = exposed cases, b = exposed controls, c = unexposed cases, d = unexposed controls.",
+        "Compare proportion exposed in cases a/(a + c) with controls b/(b + d).",
+        "Measure of association: <b>odds ratio (OR) = ad/bc</b>.",
+        "We cannot calculate incidence directly, because we chose how many cases and controls to include.",
+        "Classic example: Doll and Hill (1950) found far more smokers among lung cancer cases than controls."
+      ],
+      "cards": [
+        {"f": "Starting point of a case-control study?", "b": "Disease status: select cases and controls."},
+        {"f": "Measure of association in case-control studies?", "b": "Odds ratio = ad/bc."},
+        {"f": "Why can't we compute incidence in a case-control study?", "b": "The investigator fixes the number of cases and controls, so the population at risk is unknown."},
+        {"f": "Worked: 80 of 100 cases and 40 of 100 controls exposed. OR?", "b": "(80 × 60)/(20 × 40) = 4,800/800 = 6."}
+      ],
+      "order": {"q": "Order the steps of a case-control study", "items": ["Define and select cases", "Select comparable controls", "Measure past exposure in both groups", "Build the 2×2 table", "Calculate the odds ratio"]},
+      "quiz": [
+        {"q": "In a case-control study, 60 of 200 oral cancer cases and 20 of 200 controls chewed gutkha. OR?", "o": ["3.0", "3.86", "2.5", "0.26"], "a": 1, "why": "OR = (60 × 180)/(140 × 20) = 10,800/2,800 ≈ 3.86."}
+      ],
+      "lesson": "casecontrol"
+    },
+    {
+      "h": "Potential Biases in Case-Control Studies: Selection Bias",
+      "id": "selection-bias",
+      "intro": "If cases or controls are selected in a way linked to exposure, the OR is distorted. Cases should represent all cases; controls should represent the population that gave rise to the cases.",
+      "points": [
+        "<b>Selection bias:</b> systematic difference in how cases and controls are chosen, related to exposure.",
+        "Use <b>incident</b> (new) cases where possible; prevalent cases reflect survival as well as causation.",
+        "Cases from one hospital may not represent all cases (referral patterns).",
+        "Berkson's bias: hospital-based studies can show false associations because exposure and disease both raise the chance of admission.",
+        "Controls must be people who, had they developed the disease, would have been included as cases."
+      ],
+      "cards": [
+        {"f": "Why prefer incident over prevalent cases?", "b": "Prevalent cases mix factors affecting survival with factors causing disease."},
+        {"f": "Principle for choosing controls?", "b": "They should come from the same source population that produced the cases."}
+      ],
+      "quiz": [
+        {"q": "Using long-surviving patients as cases risks:", "o": ["Identifying factors linked to survival, not cause", "Recall bias", "Ecologic fallacy", "Lead time bias"], "a": 0, "why": "Prevalent cases reflect both onset and survival."}
+      ]
+    },
+    {
+      "h": "Selection of Controls",
+      "id": "selection-of-controls",
+      "intro": "Choosing controls is the hardest part of a case-control study. Sources include hospital patients, neighbours, friends, relatives or population registers. Each brings its own risks.",
+      "points": [
+        "<b>Non-hospitalised controls:</b> population samples, neighbours, best friends, siblings or spouses.",
+        "Neighbourhood controls share environment; friends and siblings may share exposures, causing overmatching.",
+        "Population controls can be hard to reach and may refuse, causing non-response bias.",
+        "<b>Hospitalised controls:</b> convenient and cooperative, with similar recall, but they are ill and their diseases may be linked to the exposure.",
+        "Classic pitfall: in a study of coffee and pancreatic cancer, controls were patients of gastroenterologists who had cut down coffee for their illnesses, making coffee look falsely harmful.",
+        "Avoid control diseases related to the exposure; using several diagnoses dilutes this risk."
+      ],
+      "cards": [
+        {"f": "Advantage of hospital controls?", "b": "Easy to reach, cooperative, and recall exposure similarly to cases."},
+        {"f": "Disadvantage of hospital controls?", "b": "Their illnesses may be related to the exposure, biasing the OR."},
+        {"f": "What went wrong in the coffee–pancreatic cancer study?", "b": "Controls with GI diseases had reduced coffee intake, exaggerating the association."}
+      ],
+      "match": {"q": "Match the control source to its main drawback", "pairs": [["Hospital patients", "Their diseases may relate to exposure"], ["Siblings or best friends", "Overmatching on shared exposures"], ["Random population sample", "Non-response and cost"], ["Neighbours", "Share local environmental exposures"]]},
+      "quiz": [
+        {"q": "In a study of smoking and MI, using patients with COPD as hospital controls would:", "o": ["Be ideal", "Underestimate the OR", "Overestimate the OR", "Have no effect"], "a": 1, "why": "COPD patients smoke more, making controls look like cases on exposure and shrinking the OR."}
+      ]
+    },
+    {
+      "h": "Information Bias",
+      "id": "information-bias",
+      "intro": "Errors in measuring exposure can distort the OR. Recall bias is the classic form: cases think harder about past exposures than controls do. Records, biomarkers and blinded interviewers help.",
+      "points": [
+        "<b>Recall bias:</b> cases (or their mothers) remember exposures differently from controls.",
+        "Example: mothers of babies with malformations recall minor infections or drugs in pregnancy more often than mothers of healthy babies.",
+        "<b>Interviewer bias:</b> interviewers who know case status probe cases more deeply.",
+        "Self-reports may not match objective data, e.g. men's statements about circumcision status often disagreed with examination findings.",
+        "<b>Differential misclassification</b> (differs between cases and controls) can bias OR in either direction.",
+        "<b>Non-differential misclassification</b> (same in both) usually biases the OR toward 1.",
+        "Remedies: use records or biomarkers, blind interviewers, use diseased controls with similar motivation to recall."
+      ],
+      "cards": [
+        {"f": "Define recall bias.", "b": "Cases and controls remember past exposure with different accuracy."},
+        {"f": "Effect of non-differential misclassification?", "b": "Usually biases the association toward the null (OR toward 1)."},
+        {"f": "One way to reduce recall bias?", "b": "Use recorded data (e.g. antenatal records) instead of memory, or use controls with another illness."}
+      ],
+      "quiz": [
+        {"q": "Mothers of children with leukaemia report more X-rays in pregnancy than control mothers, but hospital records show equal use. This is:", "o": ["Selection bias", "Recall bias", "Confounding", "Ecologic fallacy"], "a": 1, "why": "Differential memory, not true exposure, created the difference."},
+        {"q": "Blinding interviewers to case status reduces:", "o": ["Recall bias", "Interviewer bias", "Confounding", "Berkson's bias"], "a": 1, "why": "Interviewers cannot probe cases differently if they do not know who is a case."}
+      ]
+    },
+    {
+      "h": "Other Issues in Case-Control Studies: Matching",
+      "id": "matching",
+      "intro": "Matching makes controls similar to cases on factors like age and sex. It controls confounding by those factors. But a matched factor can no longer be studied, and overmatching wastes information.",
+      "points": [
+        "<b>Matching:</b> selecting controls so they resemble cases on chosen variables other than the exposure.",
+        "<b>Group (frequency) matching:</b> the control group has the same distribution (e.g. same % aged 40–49) as cases.",
+        "<b>Individual (pair) matching:</b> each case gets a control with the same values (e.g. same sex, age ±2 years).",
+        "A matched variable <b>cannot be studied</b> as a risk factor.",
+        "<b>Overmatching:</b> matching on a factor linked to exposure (or in the causal path) hides a true association.",
+        "Matching on too many variables makes finding controls difficult.",
+        "Matched pairs must be analysed with a matched analysis (matched-pair OR = b/c, using discordant pairs)."
+      ],
+      "cards": [
+        {"f": "Group vs individual matching?", "b": "Group: similar overall distribution. Individual: each case paired with a similar control."},
+        {"f": "Cost of matching on a variable?", "b": "You can no longer study that variable's effect."},
+        {"f": "What is overmatching?", "b": "Matching on a factor related to exposure, masking the true association."},
+        {"f": "Matched-pair OR formula?", "b": "Pairs where only the case is exposed ÷ pairs where only the control is exposed."}
+      ],
+      "quiz": [
+        {"q": "In a matched case-control study, age was matched. Can you conclude age is a risk factor?", "o": ["Yes", "No, matched variables cannot be assessed", "Only with large samples", "Only if OR > 2"], "a": 1, "why": "Cases and controls were forced to have the same age distribution."},
+        {"q": "In 100 matched pairs: case exposed only in 30 pairs; control exposed only in 10 pairs. Matched OR?", "o": ["3", "0.33", "1.5", "40"], "a": 0, "why": "OR = 30/10 = 3, using discordant pairs only."}
+      ],
+      "lesson": "casecontrol"
+    },
+    {
+      "h": "Use of Multiple Controls",
+      "id": "multiple-controls",
+      "intro": "Adding more controls per case increases statistical power when cases are few. Using different types of control groups can also check for bias. Consistent results across control types are reassuring.",
+      "points": [
+        "<b>Several controls of the same type</b> per case (e.g. 2–4 controls per case) improve power when cases are scarce.",
+        "Power gains level off beyond about four controls per case.",
+        "<b>Different types of controls</b> (e.g. hospital and neighbourhood) test whether results depend on control choice.",
+        "Example: a study of brain tumours in children used both children with other cancers and normal children as controls.",
+        "If the two control groups give different answers, one or both may be biased—investigate why."
+      ],
+      "cards": [
+        {"f": "Why add more controls per case?", "b": "To increase statistical power when cases are limited."},
+        {"f": "Beyond how many controls per case is little gained?", "b": "About four."},
+        {"f": "Why use two different types of control group?", "b": "To check whether findings are robust to control selection bias."}
+      ],
+      "quiz": [
+        {"q": "A rare cancer study has only 50 cases. To increase power you can:", "o": ["Use 3 controls per case", "Drop controls", "Use only prevalent cases", "Stop matching"], "a": 0, "why": "More controls per case increases power when cases are limited."}
+      ]
+    },
+    {
+      "h": "When Is a Case-Control Study Warranted?",
+      "id": "when-warranted",
+      "intro": "Case-control studies shine for rare diseases and diseases with long latency. They are quick and cheap and can study many exposures at once. They are often the first analytic study after a case series.",
+      "points": [
+        "Best for <b>rare diseases</b> (e.g. childhood cancers, rare birth defects).",
+        "Good for diseases with long induction periods.",
+        "Can assess <b>multiple exposures</b> for one disease.",
+        "Relatively fast, cheap, and need fewer participants.",
+        "Weaknesses: recall and selection bias, unclear temporality sometimes, cannot give incidence.",
+        "Often used in outbreak investigations to identify the source quickly."
+      ],
+      "cards": [
+        {"f": "Case-control is best when the disease is…?", "b": "Rare."},
+        {"f": "Can a case-control study look at many exposures?", "b": "Yes, several exposures for one outcome."}
+      ],
+      "quiz": [
+        {"q": "Which situation best suits a case-control study?", "o": ["Rare exposure, common disease", "Rare disease, several suspected exposures", "Need incidence rates", "Testing a vaccine"], "a": 1, "why": "Starting with cases is efficient for rare diseases and many exposures."}
+      ]
+    },
+    {
+      "h": "Case-Crossover Design",
+      "id": "case-crossover",
+      "intro": "In a case-crossover study each case acts as their own control. We compare exposure just before the event with exposure at other times in the same person. It suits brief exposures with quick effects.",
+      "points": [
+        "Only cases are studied; each person's 'hazard period' (just before the event) is compared with 'control periods' earlier.",
+        "Suits transient exposures with short-term effects, e.g. mobile phone use and road crashes, heavy exertion and MI, air-pollution spikes and asthma attacks.",
+        "Self-matching removes confounding by stable personal factors (genes, sex, personality).",
+        "Problems: recall of exact timing, and exposures that trend over time."
+      ],
+      "cards": [
+        {"f": "Who serves as controls in a case-crossover study?", "b": "The cases themselves, at other time periods."},
+        {"f": "Type of exposure suited to case-crossover?", "b": "Brief, intermittent exposures with immediate effects."}
+      ],
+      "quiz": [
+        {"q": "Studying whether phone use in the 10 minutes before a crash raises risk, compared with the same drivers' phone use at other drive times, is a:", "o": ["Cohort study", "Case-crossover study", "Ecologic study", "RCT"], "a": 1, "why": "Each case serves as their own control across time windows."}
+      ]
+    }
+  ]
+}

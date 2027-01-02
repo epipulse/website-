@@ -1,0 +1,194 @@
+{
+  "id": "epi-19",
+  "book": "gordis",
+  "n": 19,
+  "title": "Epidemiology and Public Policy",
+  "summary": "How epidemiology informs policy: prevention strategies (high-risk versus population), the hormone replacement therapy lesson, risk assessment and exposure measurement, meta-analysis, epidemiology in court, publication bias, uncertainty, and how societies decide on acceptable risk.",
+  "news": ["health policy", "air pollution", "tobacco control", "salt reduction", "meta-analysis", "risk assessment", "precautionary principle", "fssai", "environmental health"],
+  "pages": "PDF pages 391–408",
+  "sections": [
+    {
+      "h": "Epidemiology and Prevention",
+      "id": "epidemiology-prevention",
+      "intro": "Epidemiology's findings become useful when they shape prevention policy. Risk comes from factors at many levels: genes and behaviour in the individual, and social, economic and environmental conditions in the community.",
+      "points": [
+        "Disease risk is shaped by individual factors (genes, habits) and community factors (environment, policies, social conditions).",
+        "Policies can change exposures for whole populations: tobacco taxes, clean air laws, food fortification.",
+        "Epidemiology provides the evidence on which risk factors to target and how much disease can be prevented.",
+        "India examples: COTPA tobacco law, FSSAI trans-fat limits, Ujjwala clean cooking fuel, National Clean Air Programme."
+      ],
+      "cards": [
+        {"f": "Two levels of factors that determine disease risk?", "b": "Individual (genetic, behavioural) and community/societal (environmental, social, policy)."},
+        {"f": "Give an Indian policy that changes population exposure.", "b": "FSSAI limit on trans-fat in foods; COTPA ban on smoking in public places."}
+      ],
+      "quiz": [
+        {"q": "A law limiting industrial trans-fat in all edible oils is a:", "o": ["Individual-level intervention", "Population-level policy", "Tertiary prevention", "Screening programme"], "a": 1, "why": "It changes exposure for everyone, regardless of individual choice."}
+      ]
+    },
+    {
+      "h": "Approaches to Prevention",
+      "id": "approaches",
+      "intro": "Should we target high-risk people or shift the whole population? Rose argued that because risk rises steadily with blood pressure, most cardiovascular events happen in people with only modestly raised levels.",
+      "points": [
+        "CHD and stroke risk rise continuously with BP; there is no safe threshold.",
+        "<b>High-risk strategy:</b> identify and treat people with high BP; benefits are large for each treated person.",
+        "<b>Population strategy:</b> shift the whole BP distribution down (less salt, more activity); small individual benefit but large total benefit.",
+        "A small downward shift in mean BP (e.g. a few mmHg) can prevent many strokes and heart attacks.",
+        "The two strategies complement each other.",
+        "India's Hypertension Control Initiative (high-risk) and salt-reduction efforts (population) illustrate both."
+      ],
+      "cards": [
+        {"f": "Why can the population strategy prevent more events?", "b": "Most events occur in the large group with moderately raised risk, not the small high-risk tail."},
+        {"f": "Who first framed the two strategies?", "b": "Geoffrey Rose (1985)."}
+      ],
+      "match": {"q": "High-risk or population strategy?", "pairs": [["Screening adults for BP and treating those above 140/90", "High-risk"], ["Reducing salt in packaged foods", "Population"], ["Statins for people with diabetes and high LDL", "High-risk"], ["Building cycle lanes and parks", "Population"]]},
+      "quiz": [
+        {"q": "The main advantage of the population strategy is:", "o": ["Large benefit to each individual", "Addresses the root causes in the whole population", "Highly motivating for individuals", "Needs screening"], "a": 1, "why": "It changes the underlying distribution of risk."}
+      ]
+    },
+    {
+      "h": "Epidemiology and Clinical Medicine: Hormone Replacement Therapy in Postmenopausal Women",
+      "id": "hrt",
+      "intro": "For years, observational studies suggested hormone therapy protected women against heart disease. Then large randomized trials found no protection and some harm. It is a classic warning about confounding in observational studies.",
+      "points": [
+        "Cohort studies (e.g. Nurses' Health Study) showed lower CHD in women taking HRT.",
+        "Women choosing HRT were healthier, wealthier and more health-conscious (healthy-user effect).",
+        "The <b>Women's Health Initiative (WHI)</b> RCT found estrogen plus progestin increased CHD, stroke, venous thrombosis and breast cancer.",
+        "The trial was stopped early because risks exceeded benefits.",
+        "Lesson: observational findings on preventive drugs need confirmation by RCTs before wide policy adoption.",
+        "Timing of initiation (age at starting) may modify the effects—an area of ongoing debate."
+      ],
+      "cards": [
+        {"f": "What did observational studies suggest about HRT?", "b": "Lower coronary heart disease risk among users."},
+        {"f": "What did the WHI trial show?", "b": "Estrogen plus progestin raised risks of CHD, stroke, clots and breast cancer."},
+        {"f": "Why did observational studies mislead?", "b": "Confounding by healthier lifestyle and socio-economic status of HRT users."}
+      ],
+      "quiz": [
+        {"q": "The HRT story mainly illustrates:", "o": ["Lead time bias", "Confounding in observational studies", "Recall bias in trials", "Overdiagnosis"], "a": 1, "why": "Healthy-user characteristics explained the apparent protection."}
+      ]
+    },
+    {
+      "h": "Risk Assessment",
+      "id": "risk-assessment",
+      "intro": "Risk assessment estimates the health risk of an exposure, such as a chemical or pollutant, to support regulation. It follows four steps. Exposure assessment is often its weakest link.",
+      "points": [
+        "<b>Step 1 – Hazard identification:</b> can the agent cause harm?",
+        "<b>Step 2 – Dose–response assessment:</b> how does risk change with dose?",
+        "<b>Step 3 – Exposure assessment:</b> who is exposed, how much, for how long?",
+        "<b>Step 4 – Risk characterization:</b> combine to estimate the burden of harm in the population.",
+        "Risk assessment informs <b>risk management</b> (regulation, policy), which also weighs cost and values.",
+        "Exposure data sources: questionnaires, job-exposure matrices, records, environmental monitoring, personal monitors, biomarkers.",
+        "Example: arsenic in groundwater in West Bengal and Bihar—identifying hazard, dose–response, exposed villages, and expected cases."
+      ],
+      "cards": [
+        {"f": "Four steps of risk assessment?", "b": "Hazard identification, dose–response assessment, exposure assessment, risk characterization."},
+        {"f": "Risk assessment vs risk management?", "b": "Assessment estimates risk scientifically; management decides what action to take."},
+        {"f": "Name two sources of exposure data.", "b": "Environmental monitoring and biomarkers (also questionnaires, records, job-exposure matrices)."}
+      ],
+      "order": {"q": "Order the steps of risk assessment", "items": ["Hazard identification", "Dose–response assessment", "Exposure assessment", "Risk characterization"]},
+      "quiz": [
+        {"q": "Measuring arsenic levels in tube wells and estimating how much villagers drink is which step?", "o": ["Hazard identification", "Dose–response", "Exposure assessment", "Risk characterization"], "a": 2, "why": "It quantifies who is exposed and how much."}
+      ]
+    },
+    {
+      "h": "Meta-Analysis",
+      "id": "meta-analysis",
+      "intro": "When many studies address the same question, meta-analysis combines their results statistically to give an overall estimate. It increases power but can be misled by poor or missing studies.",
+      "points": [
+        "Meta-analysis pools results from several studies into one summary estimate with a confidence interval.",
+        "Usually part of a <b>systematic review</b> with a defined search, inclusion criteria and quality assessment.",
+        "Results are shown in a <b>forest plot</b>: each study's estimate and CI, with the pooled diamond.",
+        "Heterogeneity (differences among studies) must be assessed; fixed vs random-effects models.",
+        "Pooling biased studies gives a precise but biased answer ('garbage in, garbage out').",
+        "Meta-analysis of observational studies is especially prone to confounding and bias."
+      ],
+      "cards": [
+        {"f": "What is a meta-analysis?", "b": "A statistical combination of results from multiple studies into a single summary estimate."},
+        {"f": "What does a forest plot show?", "b": "Each study's effect estimate with CI and the pooled estimate (diamond)."},
+        {"f": "Main limitation of meta-analysis?", "b": "It inherits the biases of included studies and of missing (unpublished) studies."}
+      ],
+      "quiz": [
+        {"q": "In a forest plot, the diamond at the bottom represents:", "o": ["The largest study", "The pooled estimate", "The median study", "Publication bias"], "a": 1, "why": "The diamond shows the combined effect and its CI."}
+      ],
+      "tool": {"href": "systematic_reviews.html", "text": "Systematic reviews and meta-analysis guide"}
+    },
+    {
+      "h": "Epidemiology in the Courts",
+      "id": "courts",
+      "intro": "Epidemiologic evidence is often used in lawsuits, for example about toxic exposures or drug harms. Courts ask whether an exposure caused harm in a particular person, while epidemiology speaks about groups.",
+      "points": [
+        "Courts use epidemiology in cases about toxic torts, drugs, devices and occupational exposures.",
+        "Epidemiology gives population risks; courts need individual causation ('more likely than not').",
+        "An RR greater than 2 is sometimes used to argue that the exposure more probably than not caused a person's disease (AR% > 50%).",
+        "Judges act as gatekeepers for scientific evidence quality.",
+        "Indian example: the Bhopal gas disaster litigation drew on epidemiologic data on exposure and health effects."
+      ],
+      "cards": [
+        {"f": "Why is RR > 2 used in court?", "b": "It implies AR% among the exposed > 50%, i.e. 'more likely than not' caused by the exposure."},
+        {"f": "Core tension between law and epidemiology?", "b": "Law asks about one individual; epidemiology describes groups."}
+      ],
+      "quiz": [
+        {"q": "If RR = 3, the AR% among exposed is:", "o": ["33%", "50%", "67%", "300%"], "a": 2, "why": "(3 − 1)/3 ≈ 67%, exceeding the 50% 'more likely than not' threshold."}
+      ]
+    },
+    {
+      "h": "Publication Bias",
+      "id": "publication-bias",
+      "intro": "Studies with positive or striking results are more likely to be published, published faster and in better journals. Negative studies often stay in drawers. This skews the evidence and any meta-analysis built on it.",
+      "points": [
+        "Positive findings are more likely to be submitted, accepted and cited.",
+        "Negative or null studies may never be published ('file-drawer problem').",
+        "Meta-analyses of published studies may therefore overestimate effects.",
+        "Detected with <b>funnel plots</b>: asymmetry suggests missing small negative studies.",
+        "Remedies: trial registration (CTRI), reporting all results, journals welcoming null findings."
+      ],
+      "cards": [
+        {"f": "What is publication bias?", "b": "Selective publication of studies with positive or significant results."},
+        {"f": "How is publication bias detected?", "b": "Asymmetry in a funnel plot (plus other statistical tests)."},
+        {"f": "One remedy for publication bias?", "b": "Mandatory prospective trial registration."}
+      ],
+      "quiz": [
+        {"q": "A funnel plot is lopsided with small negative studies missing. This suggests:", "o": ["Heterogeneity only", "Publication bias", "Confounding", "Perfect evidence"], "a": 1, "why": "Small null studies are likely unpublished."}
+      ]
+    },
+    {
+      "h": "Sources and Impact of Uncertainty",
+      "id": "uncertainty",
+      "intro": "Every epidemiologic estimate carries uncertainty—from chance, bias, measurement and extrapolation. Policy makers must act despite it. Being open about uncertainty builds trust.",
+      "points": [
+        "Sources: random error, selection and information bias, confounding, exposure misclassification, extrapolating from high to low doses or from animals to humans.",
+        "Confidence intervals express random error but not bias.",
+        "Sensitivity analyses test how conclusions change under different assumptions.",
+        "Uncertainty can be exploited to delay action (e.g. tobacco industry tactics).",
+        "Communicate uncertainty clearly, without paralysing decision-making."
+      ],
+      "cards": [
+        {"f": "Does a confidence interval account for bias?", "b": "No, only for random error."},
+        {"f": "What is sensitivity analysis?", "b": "Repeating analysis under different assumptions to see if conclusions hold."}
+      ],
+      "quiz": [
+        {"q": "The tobacco industry long argued 'the science is not settled'. This exploited:", "o": ["Publication bias", "Scientific uncertainty", "Lead time", "Kappa"], "a": 1, "why": "Emphasising uncertainty was used to delay regulation."}
+      ]
+    },
+    {
+      "h": "Policy Issues Regarding Risk: What Should the Objectives Be?",
+      "id": "policy-risk",
+      "intro": "Deciding what level of risk is acceptable is a social choice, not purely scientific. Public attitudes, costs, benefits and the quality of evidence all shape the decision.",
+      "points": [
+        "Policy is shaped by scientific evidence plus attitudes about potential risks and benefits.",
+        "With limited or equivocal evidence, societies may still act (the <b>precautionary principle</b>).",
+        "Zero risk is rarely achievable; goals must be realistic.",
+        "Voluntary risks (e.g. smoking) are often tolerated more than involuntary ones (e.g. polluted air).",
+        "Epidemiologists should present evidence clearly and separate scientific findings from value judgements.",
+        "India's air-quality standards and firecracker restrictions show how courts and policy weigh evidence and public values."
+      ],
+      "cards": [
+        {"f": "What is the precautionary principle?", "b": "Taking protective action before full scientific certainty when harm is plausible and serious."},
+        {"f": "Why is acceptable risk a social decision?", "b": "It involves values, costs and trade-offs, not just scientific estimates."}
+      ],
+      "quiz": [
+        {"q": "Banning a pesticide on evidence of likely harm before conclusive proof illustrates:", "o": ["Risk characterization", "The precautionary principle", "Publication bias", "Meta-analysis"], "a": 1, "why": "Action is taken despite incomplete certainty to prevent serious harm."}
+      ]
+    }
+  ]
+}

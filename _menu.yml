@@ -24,6 +24,10 @@ website:
             text: "Research basics"
           - href: biostats.qmd
             text: "Biostatistics, step by step"
+          - href: epi.qmd
+            text: "Epidemiology, interactive"
+          - href: spm.qmd
+            text: "Community Medicine (PSM), interactive"
           - href: community_medicine/index.qmd
             text: "Case taking"
           - href: r_guide.qmd

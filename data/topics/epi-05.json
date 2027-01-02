@@ -1,0 +1,199 @@
+{
+  "id": "epi-05",
+  "book": "gordis",
+  "n": 5,
+  "title": "Assessing the Validity and Reliability of Diagnostic and Screening Tests",
+  "summary": "How to judge a test: sensitivity and specificity, cut-off choice for continuous tests, combining tests in sequence or in parallel, predictive values and their dependence on prevalence, and reliability measured by percent agreement and kappa.",
+  "news": ["screening", "diagnostic test", "rapid diagnostic test", "tb screening", "cervical cancer screening", "diabetes screening", "truenat", "point of care test", "sickle cell screening"],
+  "pages": "PDF pages 108–136",
+  "sections": [
+    {
+      "h": "Biologic Variation of Human Populations",
+      "id": "biologic-variation",
+      "intro": "Human measurements such as blood pressure or blood sugar vary widely and overlap between healthy and sick people. This overlap is why no test is perfect. Where we draw the line between 'normal' and 'abnormal' matters.",
+      "points": [
+        "Some traits are <b>bimodal</b> (two separate humps), making separation easier, e.g. tuberculin reactions in some populations.",
+        "Most traits (BP, glucose, cholesterol) are <b>unimodal</b>: one continuous distribution with no natural break.",
+        "Healthy and diseased distributions overlap, so any cut-off will misclassify some people.",
+        "Cut-offs are chosen by consensus using outcome data, e.g. fasting glucose ≥126 mg/dL for diabetes.",
+        "Every test must be judged for <b>validity</b> (is it right?) and <b>reliability</b> (is it repeatable?)."
+      ],
+      "cards": [
+        {"f": "Why can't a single cut-off perfectly separate sick from healthy?", "b": "Their value distributions overlap."},
+        {"f": "Two qualities every test must be judged on?", "b": "Validity (accuracy) and reliability (repeatability)."}
+      ],
+      "quiz": [
+        {"q": "Fasting blood glucose in a population is best described as:", "o": ["Clearly bimodal", "Continuous and unimodal with overlap", "Always normal in healthy people", "Binary"], "a": 1, "why": "There is no natural break; a cut-off is chosen by convention."}
+      ]
+    },
+    {
+      "h": "Validity of Screening Tests: Tests With Dichotomous Results",
+      "id": "validity-dichotomous",
+      "intro": "Validity is a test's ability to tell who has the disease from who does not. Sensitivity and specificity are its two parts. Learn the 2×2 table by heart: everything else flows from it.",
+      "points": [
+        "2×2 table: rows = test result (+/−); columns = true disease status (present/absent). Cells: <b>a</b> true positive, <b>b</b> false positive, <b>c</b> false negative, <b>d</b> true negative.",
+        "<b>Sensitivity</b> = a ÷ (a + c): proportion of diseased people who test positive.",
+        "<b>Specificity</b> = d ÷ (b + d): proportion of non-diseased people who test negative.",
+        "False negatives (c) miss disease: dangerous when the disease is serious and treatable.",
+        "False positives (b) cause anxiety, cost and unnecessary work-up.",
+        "To calculate sensitivity and specificity you need a <b>gold standard</b> telling true disease status.",
+        "Sensitivity and specificity are properties of the test itself; they do not change with prevalence."
+      ],
+      "cards": [
+        {"f": "Sensitivity formula?", "b": "TP ÷ (TP + FN) = a/(a + c)."},
+        {"f": "Specificity formula?", "b": "TN ÷ (TN + FP) = d/(b + d)."},
+        {"f": "Worked: 100 diseased, test finds 80; 900 healthy, test negative in 810. Sens and spec?", "b": "Sensitivity 80/100 = 80%; specificity 810/900 = 90%."},
+        {"f": "Mnemonic SnNout / SpPin?", "b": "A highly Sensitive test, when Negative, rules out; a highly Specific test, when Positive, rules in."}
+      ],
+      "match": {"q": "Match the cell of the 2×2 table", "pairs": [["Test +, disease present", "True positive (a)"], ["Test +, disease absent", "False positive (b)"], ["Test −, disease present", "False negative (c)"], ["Test −, disease absent", "True negative (d)"]]},
+      "quiz": [
+        {"q": "A test detects 45 of 50 people with TB. Its sensitivity is:", "o": ["45%", "90%", "10%", "Cannot tell"], "a": 1, "why": "45/50 = 90% of diseased test positive."},
+        {"q": "Which is needed to calculate sensitivity?", "o": ["Prevalence", "A gold standard for true disease status", "PPV", "Kappa"], "a": 1, "why": "You must know who truly has the disease."}
+      ],
+      "lesson": "screen"
+    },
+    {
+      "h": "Tests of Continuous Variables",
+      "id": "continuous-variables",
+      "intro": "For a continuous test like blood sugar, we pick a cut-off to call a result positive. Moving the cut-off trades sensitivity against specificity. There is no free lunch.",
+      "points": [
+        "<b>Lowering the cut-off</b> (e.g. calling glucose ≥100 positive): more diseased detected → sensitivity ↑, but more healthy misclassified → specificity ↓.",
+        "<b>Raising the cut-off:</b> specificity ↑, sensitivity ↓.",
+        "Choice depends on consequences: if missing disease is very costly (e.g. neonatal hypothyroidism, serious treatable cancer), favour sensitivity.",
+        "If false positives lead to harmful or costly follow-up (e.g. invasive biopsy), favour specificity.",
+        "Resources for follow-up of positives also limit how low the cut-off can go."
+      ],
+      "cards": [
+        {"f": "Effect of lowering the cut-off on sensitivity and specificity?", "b": "Sensitivity rises, specificity falls."},
+        {"f": "When favour high sensitivity?", "b": "When missing a case is dangerous and effective treatment exists."},
+        {"f": "When favour high specificity?", "b": "When false positives lead to harmful, costly or stigmatising follow-up."}
+      ],
+      "quiz": [
+        {"q": "A programme raises the haemoglobin cut-off for 'anaemia' from 11 to 12 g/dL. Effect?", "o": ["Sensitivity falls", "Specificity rises", "Sensitivity rises, specificity falls", "No change"], "a": 2, "why": "More people (including true cases) are labelled positive."}
+      ],
+      "lesson": "screen"
+    },
+    {
+      "h": "Use of Multiple Tests",
+      "id": "multiple-tests",
+      "intro": "Tests are often combined. Given one after another (sequential), we gain specificity. Given together where any positive counts (simultaneous), we gain sensitivity.",
+      "points": [
+        "<b>Sequential (two-stage) testing:</b> a cheaper, sensitive test first; only positives get the second, more specific test. A person is positive only if positive on both.",
+        "Sequential: net sensitivity ↓, net specificity ↑.",
+        "Net sensitivity (sequential) = Sens<sub>1</sub> × Sens<sub>2</sub> (assuming independence).",
+        "<b>Simultaneous (parallel) testing:</b> both tests at once; positive if positive on <b>either</b>.",
+        "Simultaneous: net sensitivity ↑, net specificity ↓.",
+        "Net sensitivity (simultaneous) = Sens<sub>A</sub> + Sens<sub>B</sub> − (Sens<sub>A</sub> × Sens<sub>B</sub>); net specificity = Spec<sub>A</sub> × Spec<sub>B</sub>.",
+        "These formulas assume the tests are independent; real tests often are not.",
+        "Example: HIV testing strategy in India uses serial tests on different kits to confirm positives."
+      ],
+      "cards": [
+        {"f": "Sequential testing improves which?", "b": "Net specificity (and PPV)."},
+        {"f": "Simultaneous testing improves which?", "b": "Net sensitivity."},
+        {"f": "Worked: Test A sens 80%, B sens 90%, used simultaneously. Net sensitivity?", "b": "0.8 + 0.9 − 0.72 = 0.98 = 98%."},
+        {"f": "Worked: Test A spec 60%, B spec 90%, simultaneously. Net specificity?", "b": "0.6 × 0.9 = 0.54 = 54%."},
+        {"f": "Worked: sequential, sens 70% then 90%. Net sensitivity?", "b": "0.7 × 0.9 = 63%."}
+      ],
+      "quiz": [
+        {"q": "In simultaneous testing with tests A (spec 90%) and B (spec 80%), net specificity is:", "o": ["90%", "80%", "72%", "98%"], "a": 2, "why": "A person is negative only if negative on both: 0.9 × 0.8 = 0.72."},
+        {"q": "A district screens for diabetes with a questionnaire, then tests only high scorers with HbA1c. This is:", "o": ["Simultaneous testing", "Sequential testing", "Reliability testing", "Cross-over"], "a": 1, "why": "The second test is given only to those positive on the first."}
+      ],
+      "lesson": "screen"
+    },
+    {
+      "h": "Predictive Value of a Test",
+      "id": "predictive-value",
+      "intro": "A patient with a positive result asks: do I really have the disease? That is the positive predictive value. Unlike sensitivity, predictive values change a lot with how common the disease is.",
+      "points": [
+        "<b>PPV</b> = a ÷ (a + b): of those testing positive, the proportion who truly have the disease.",
+        "<b>NPV</b> = d ÷ (c + d): of those testing negative, the proportion truly free of disease.",
+        "PPV depends on sensitivity, specificity <b>and prevalence</b>.",
+        "<b>As prevalence rises, PPV rises and NPV falls.</b>",
+        "In low-prevalence populations, even a good test gives many false positives → low PPV.",
+        "Screening high-risk groups (targeted screening) raises PPV, e.g. TB screening among household contacts rather than the general public.",
+        "Increasing <b>specificity</b> raises PPV more than increasing sensitivity does, especially when prevalence is low."
+      ],
+      "cards": [
+        {"f": "PPV formula?", "b": "TP ÷ (TP + FP) = a/(a + b)."},
+        {"f": "NPV formula?", "b": "TN ÷ (TN + FN) = d/(c + d)."},
+        {"f": "Effect of rising prevalence on PPV?", "b": "PPV increases (NPV decreases)."},
+        {"f": "Worked: 10,000 people, prevalence 1%, sens 90%, spec 90%. PPV?", "b": "TP = 90; FP = 990; PPV = 90/1,080 ≈ 8.3%."},
+        {"f": "Same test at 20% prevalence?", "b": "TP = 1,800; FP = 800; PPV = 1,800/2,600 ≈ 69%."}
+      ],
+      "order": {"q": "Steps to build a 2×2 table from prevalence, sensitivity and specificity", "items": ["Choose a population size (e.g. 10,000)", "Diseased = population × prevalence", "True positives = diseased × sensitivity", "Non-diseased × specificity = true negatives", "Fill FN and FP by subtraction", "PPV = TP/(TP + FP)"]},
+      "quiz": [
+        {"q": "The same test used in a general OPD and in a specialist referral clinic will have higher PPV in:", "o": ["General OPD", "Referral clinic", "Both equal", "Depends only on sensitivity"], "a": 1, "why": "Prevalence is higher among referred patients, so PPV is higher."},
+        {"q": "To improve PPV in a low-prevalence screening programme, the best lever is:", "o": ["Increase sensitivity", "Increase specificity", "Lower the cut-off", "Test more people"], "a": 1, "why": "Fewer false positives raise PPV most when prevalence is low."},
+        {"q": "Which measure does NOT change with prevalence?", "o": ["PPV", "NPV", "Sensitivity", "Proportion of positives that are false"], "a": 2, "why": "Sensitivity (and specificity) are properties of the test."}
+      ],
+      "lesson": "screen"
+    },
+    {
+      "h": "Reliability (Repeatability) of Tests",
+      "id": "reliability",
+      "intro": "A reliable test gives the same result when repeated. Variation can come from the person being tested, the same observer reading twice, or two different observers. Reliability does not guarantee validity.",
+      "points": [
+        "<b>Intrasubject variation:</b> the value truly changes within a person, e.g. BP varies with time of day, stress and posture.",
+        "<b>Intraobserver variation:</b> the same reader gives different readings on repeat (e.g. reading the same X-ray twice).",
+        "<b>Interobserver variation:</b> two readers disagree on the same sample (e.g. two pathologists grading a Pap smear).",
+        "Standardise conditions (time, posture, equipment) and train observers to reduce variation.",
+        "<b>Percent agreement</b> = agreements ÷ total readings; inflated when most results are negative.",
+        "An alternative: percent positive agreement, ignoring cells where both say negative."
+      ],
+      "cards": [
+        {"f": "Three sources of variation in test results?", "b": "Intrasubject, intraobserver and interobserver."},
+        {"f": "Why is percent agreement misleading?", "b": "Much agreement can happen by chance, especially when most readings are negative."},
+        {"f": "BP measured at 8 am and 6 pm differs. Which variation?", "b": "Intrasubject variation."}
+      ],
+      "match": {"q": "Match the example to the type of variation", "pairs": [["Same radiologist reads an X-ray differently a week later", "Intraobserver"], ["Two doctors disagree on a fundus photo", "Interobserver"], ["Blood sugar differs before and after breakfast", "Intrasubject"]]},
+      "quiz": [
+        {"q": "Two microscopists read the same 100 sputum smears and disagree on 12. This reflects:", "o": ["Intrasubject variation", "Interobserver variation", "Sensitivity", "Prevalence"], "a": 1, "why": "Different observers read the same samples."}
+      ]
+    },
+    {
+      "h": "Kappa Statistic",
+      "id": "kappa",
+      "intro": "Kappa asks how much better two observers agree than they would by chance alone. It corrects percent agreement for chance agreement. It ranges from below 0 to 1.",
+      "points": [
+        "<b>κ = (observed agreement − chance agreement) ÷ (1 − chance agreement)</b>.",
+        "Chance agreement is found from the row and column totals, as in a chi-square expected value.",
+        "Expected agreement for 'both +' = (row + total × column + total) ÷ N; same for 'both −'; add and divide by N.",
+        "Interpretation (Landis & Koch): >0.75 excellent; 0.40–0.75 intermediate to good; <0.40 poor.",
+        "κ = 1: perfect agreement; κ = 0: agreement no better than chance."
+      ],
+      "cards": [
+        {"f": "Kappa formula?", "b": "(P<sub>o</sub> − P<sub>e</sub>) ÷ (1 − P<sub>e</sub>)."},
+        {"f": "Kappa of 0 means?", "b": "Agreement is what chance alone would give."},
+        {"f": "Worked: observed agreement 90%, chance agreement 60%. Kappa?", "b": "(0.90 − 0.60)/(1 − 0.60) = 0.75."},
+        {"f": "Kappa above 0.75 is considered…?", "b": "Excellent agreement."}
+      ],
+      "order": {"q": "Steps to calculate kappa", "items": ["Build a 2×2 table of observer A vs B", "Compute observed % agreement", "Compute expected (chance) agreement from marginals", "Subtract chance from observed", "Divide by (100% − chance agreement)"]},
+      "table": {"head": ["Kappa", "Agreement (Landis & Koch, as used in the book)"], "rows": [["> 0.75", "Excellent"], ["0.40 – 0.75", "Intermediate to good"], ["< 0.40", "Poor"]]},
+      "quiz": [
+        {"q": "Two readers of 200 chest X-rays: both abnormal 40, both normal 120, disagree 40. Observed agreement?", "o": ["60%", "80%", "40%", "20%"], "a": 1, "why": "(40 + 120)/200 = 80%."},
+        {"q": "Why is kappa preferred over percent agreement?", "o": ["It is easier", "It corrects for agreement expected by chance", "It measures validity", "It uses a gold standard"], "a": 1, "why": "Kappa removes chance agreement from the measure."}
+      ],
+      "lesson": "kappa"
+    },
+    {
+      "h": "Relationship Between Validity and Reliability",
+      "id": "validity-reliability",
+      "intro": "Picture shots at a target. Shots tightly grouped are reliable; shots centred on the bull's-eye are valid. A test can be reliable yet wrong every time.",
+      "points": [
+        "Valid and reliable: tight cluster on the centre.",
+        "Reliable but not valid: tight cluster away from the centre (systematic error/bias).",
+        "Valid but not reliable: scattered around the centre; average is right, single readings are not.",
+        "Neither: scattered and off-centre.",
+        "A poorly calibrated BP machine that always reads 10 mmHg high is reliable but not valid."
+      ],
+      "cards": [
+        {"f": "Can a test be reliable but not valid?", "b": "Yes, e.g. a miscalibrated scale gives the same wrong weight every time."},
+        {"f": "Tight cluster away from the bull's-eye means…?", "b": "Reliable but not valid."}
+      ],
+      "match": {"q": "Match the target pattern", "pairs": [["Tight cluster on the centre", "Valid and reliable"], ["Tight cluster off-centre", "Reliable, not valid"], ["Scattered around the centre", "Valid on average, not reliable"], ["Scattered off-centre", "Neither"]]},
+      "quiz": [
+        {"q": "A weighing scale in an anganwadi always reads 0.5 kg less than true weight. It is:", "o": ["Valid and reliable", "Reliable but not valid", "Valid but not reliable", "Neither"], "a": 1, "why": "Consistent (repeatable) but consistently wrong."}
+      ]
+    }
+  ]
+}

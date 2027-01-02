@@ -1,0 +1,214 @@
+{
+  "id": "epi-10",
+  "book": "gordis",
+  "n": 10,
+  "title": "Assessing Preventive and Therapeutic Measures: Randomized Trials",
+  "summary": "Core design of randomized trials: selecting subjects, why non-random allocation misleads, how and why to randomize (including stratified randomization), masking, crossover and factorial designs, and dealing with noncompliance through intention-to-treat analysis.",
+  "news": ["clinical trial", "randomized controlled trial", "ctri", "vaccine trial", "icmr trial", "placebo", "drug approval", "cdsco"],
+  "pages": "PDF pages 211–229",
+  "sections": [
+    {
+      "h": "Introduction to Randomized Trials",
+      "id": "introduction",
+      "intro": "A randomized trial is an experiment in people. The investigator assigns the intervention by chance and compares outcomes. It is the gold standard for judging whether a treatment or preventive measure works.",
+      "points": [
+        "Trials test both benefit (efficacy) and harm (side effects) of new interventions.",
+        "Basic design: define a population → select eligible subjects → randomly allocate to new treatment or current treatment/placebo → follow up → compare outcomes.",
+        "Unlike cohort studies, exposure (treatment) is assigned by the investigator.",
+        "Early example: James Lind's 1747 scurvy experiment on sailors, where citrus fruit cured scurvy.",
+        "Registration of trials in India is mandatory on the Clinical Trials Registry–India (CTRI)."
+      ],
+      "cards": [
+        {"f": "What makes a trial different from a cohort study?", "b": "The investigator assigns the intervention, ideally at random."},
+        {"f": "Who ran an early controlled trial on scurvy?", "b": "James Lind, 1747, showing citrus fruits cured scurvy."}
+      ],
+      "order": {"q": "Order the basic steps of a randomized trial", "items": ["Define the study population", "Select eligible, consenting subjects", "Randomly allocate to treatment or control", "Follow up both groups", "Compare outcomes"]},
+      "quiz": [
+        {"q": "The main feature that makes an RCT the strongest design for causal inference is:", "o": ["Large size", "Random allocation of the intervention", "Long follow-up", "Use of hospitals"], "a": 1, "why": "Randomization balances known and unknown confounders between groups."}
+      ],
+      "lesson": "rct"
+    },
+    {
+      "h": "Selection of Subjects",
+      "id": "selection-of-subjects",
+      "intro": "Before enrolling anyone, the trial must set clear inclusion and exclusion criteria. These must be written down in advance so others can judge and repeat the study.",
+      "points": [
+        "Criteria must be precise and fixed <b>before</b> the study starts.",
+        "Clear criteria let readers know to whom results apply (generalisability).",
+        "Strict criteria make groups uniform but may limit applicability to everyday patients.",
+        "Ideally, a third party verifies that subjects meet the criteria."
+      ],
+      "cards": [
+        {"f": "Why define eligibility criteria in advance?", "b": "To avoid bias and to allow replication and judgment of generalisability."},
+        {"f": "Trade-off of very strict criteria?", "b": "More homogeneous groups but narrower generalisability."}
+      ],
+      "quiz": [
+        {"q": "A trial excluded everyone over 65 and with kidney disease. The main concern is:", "o": ["Internal validity", "Generalisability to older, sicker patients", "Randomization failure", "Masking"], "a": 1, "why": "Results may not apply to excluded groups."}
+      ]
+    },
+    {
+      "h": "Allocating Subjects to Treatment Groups Without Randomization",
+      "id": "without-randomization",
+      "intro": "Before randomization, doctors often judged treatments by simple experience or by comparing patients treated differently. These approaches are easily fooled. Three common non-random approaches all have serious flaws.",
+      "points": [
+        "<b>Studies without comparison:</b> a case series of treated patients who improved; no way to know what would have happened anyway. Galen's quote mocks this logic.",
+        "<b>Historical controls:</b> compare current treated patients with past patients; but diagnosis, supportive care and data quality change over time.",
+        "Data on historical controls were not collected for research, so quality differs.",
+        "<b>Simultaneous non-randomized controls:</b> concurrent groups allocated by day of week, hospital or doctor choice.",
+        "Such allocation is predictable and can be manipulated; patients differ systematically.",
+        "Example: in a New York BCG study, doctors chose which children to vaccinate and TB deaths were about five times higher in controls; they had tended to vaccinate children of more cooperative parents. When allocation was later made random, the death rates in the two groups were almost equal."
+      ],
+      "cards": [
+        {"f": "Problem with historical controls?", "b": "Many things change over time besides the treatment: diagnosis, care, record quality."},
+        {"f": "Problem with alternate-day allocation?", "b": "It is predictable, allowing selection bias."},
+        {"f": "Why are uncontrolled case series weak evidence?", "b": "No comparison to show what would have happened without treatment."}
+      ],
+      "match": {"q": "Match the allocation method to its main flaw", "pairs": [["No comparison group", "Cannot tell if improvement is due to treatment"], ["Historical controls", "Secular changes in care and diagnosis"], ["Allocation by day of week", "Predictable, open to manipulation"], ["Doctor chooses who gets treatment", "Selection bias"]]},
+      "quiz": [
+        {"q": "Comparing 2025 patients on a new drug with 2015 patients on old drugs is weak because:", "o": ["Sample sizes differ", "Other aspects of care changed over time", "The drug is new", "It is randomized"], "a": 1, "why": "Secular changes can explain the difference."}
+      ]
+    },
+    {
+      "h": "Allocating Subjects Using Randomization",
+      "id": "randomization",
+      "intro": "Randomization gives each subject a known chance of entering each group, with the assignment unpredictable. This removes the investigator's influence and tends to balance the groups.",
+      "points": [
+        "Tools: random numbers tables, computer-generated sequences; not coin tossing in practice.",
+        "Allocation must be <b>concealed</b>—the person enrolling must not know the next assignment (e.g. central telephone or web randomization, sealed opaque envelopes).",
+        "Randomization removes <b>selection bias</b> in allocation.",
+        "Block randomization keeps group sizes balanced over time.",
+        "Check baseline comparability in a table of prognostic factors at entry."
+      ],
+      "cards": [
+        {"f": "What is allocation concealment?", "b": "Hiding the upcoming assignment from those enrolling patients so they cannot influence it."},
+        {"f": "How is a random sequence usually generated?", "b": "By computer or a table of random numbers."}
+      ],
+      "quiz": [
+        {"q": "A researcher can see the next assignment in an unsealed list and enrols sicker patients into the control arm. This defeats:", "o": ["Blinding of outcome", "Allocation concealment", "Intention-to-treat", "Sample size"], "a": 1, "why": "Concealment prevents foreknowledge of assignments."}
+      ]
+    },
+    {
+      "h": "What Is the Main Purpose of Randomization?",
+      "id": "purpose-of-randomization",
+      "intro": "The goal is comparability. Randomization tends to balance both known and unknown factors between groups. Then differences in outcomes can be credited to the intervention.",
+      "points": [
+        "Randomization balances <b>known</b> confounders (age, severity) and <b>unknown</b> ones we could never measure.",
+        "It prevents the investigator's conscious or unconscious preferences from shaping group membership.",
+        "Balance is likely but not guaranteed, especially in small trials—check baseline tables.",
+        "It is the assignment that is random, not the selection of subjects from the population (random sampling is a different idea)."
+      ],
+      "cards": [
+        {"f": "Main purpose of randomization?", "b": "To make groups comparable on known and unknown factors, preventing selection bias."},
+        {"f": "Random allocation vs random sampling?", "b": "Allocation assigns subjects to groups; sampling selects subjects from a population."}
+      ],
+      "quiz": [
+        {"q": "Randomization protects against confounding by:", "o": ["Only measured factors", "Both measured and unmeasured factors", "Only age and sex", "Nothing"], "a": 1, "why": "Chance tends to distribute all factors evenly in large trials."}
+      ]
+    },
+    {
+      "h": "Stratified Randomization",
+      "id": "stratified-randomization",
+      "intro": "When one factor strongly affects outcome, we want it perfectly balanced. Stratified randomization first splits subjects by that factor, then randomizes within each stratum.",
+      "points": [
+        "Identify a strong prognostic factor (e.g. disease stage, age group, study site).",
+        "Create strata (e.g. early vs advanced stage).",
+        "Randomize separately within each stratum.",
+        "Ensures groups are balanced on that factor, useful in small trials.",
+        "Used in multi-centre trials to balance each site."
+      ],
+      "cards": [
+        {"f": "Why stratify randomization?", "b": "To guarantee balance on a strong prognostic factor."},
+        {"f": "Steps of stratified randomization?", "b": "Divide subjects by the factor, then randomize within each stratum."}
+      ],
+      "order": {"q": "Order the steps in stratified randomization", "items": ["Choose a key prognostic factor", "Divide subjects into strata by that factor", "Randomize within each stratum", "Combine strata into treatment groups"]},
+      "quiz": [
+        {"q": "A small cancer trial wants equal numbers of stage I and stage III patients in each arm. Use:", "o": ["Simple randomization", "Stratified randomization", "Historical controls", "Alternate allocation"], "a": 1, "why": "Stratifying by stage ensures balance on that factor."}
+      ]
+    },
+    {
+      "h": "Data Collection on Subjects",
+      "id": "data-collection",
+      "intro": "Data must be collected the same way in both arms. Outcomes, baseline prognostic profiles and side effects all matter. Masking (blinding) keeps knowledge of assignment from biasing measurements.",
+      "points": [
+        "<b>Treatment assigned and received:</b> record both; they may differ.",
+        "<b>Outcome:</b> define clearly in advance, measured equally in both groups; includes benefits and side effects.",
+        "<b>Prognostic profile at entry:</b> baseline data show whether randomization balanced the groups.",
+        "<b>Masking (blinding):</b> subjects, observers/clinicians and data analysts may each be masked.",
+        "Single-blind: subjects masked. Double-blind: subjects and observers masked. Triple-blind adds analysts.",
+        "A <b>placebo</b> (an inactive look-alike) makes masking possible; a placebo effect can occur in either arm.",
+        "Masking may fail: side effects or taste can reveal the drug (e.g. vitamin C trial participants guessed their group)."
+      ],
+      "cards": [
+        {"f": "What does double-blind mean?", "b": "Neither participants nor those assessing outcomes know who got which treatment."},
+        {"f": "Why record the prognostic profile at entry?", "b": "To check that randomization produced comparable groups."},
+        {"f": "What is a placebo?", "b": "An inert substance made to look like the active treatment to allow masking."},
+        {"f": "How can masking fail?", "b": "Participants or staff guess the assignment from side effects, taste or appearance."}
+      ],
+      "quiz": [
+        {"q": "In a vitamin C cold trial, subjects who guessed they got vitamin C reported shorter colds. This shows:", "o": ["Vitamin C works", "Failure of masking can bias subjective outcomes", "Randomization failed", "Sample was too large"], "a": 1, "why": "Knowledge of assignment influenced self-reported outcomes."},
+        {"q": "Blinding the outcome assessor mainly prevents:", "o": ["Selection bias", "Observer (information) bias", "Confounding", "Loss to follow-up"], "a": 1, "why": "Assessors who know assignment may judge outcomes differently."}
+      ]
+    },
+    {
+      "h": "Crossover",
+      "id": "crossover",
+      "intro": "In a crossover, subjects switch from one treatment to the other. A planned crossover is a design choice. An unplanned crossover is a problem that threatens the comparison.",
+      "points": [
+        "<b>Planned crossover:</b> each subject receives both treatments in sequence, with a washout period between; each acts as own control.",
+        "Needs: no carry-over effect of the first treatment, a stable chronic condition, and outcomes that are reversible.",
+        "<b>Unplanned crossover:</b> patients switch arms against protocol, e.g. medical-therapy patients get surgery.",
+        "Unplanned crossovers dilute the difference between arms.",
+        "Analyse by original assignment (intention to treat) to preserve randomization."
+      ],
+      "cards": [
+        {"f": "Key requirement for a planned crossover?", "b": "A washout period so no carry-over effect from the first treatment."},
+        {"f": "What is an unplanned crossover?", "b": "Subjects switching to the other arm's treatment outside the protocol."}
+      ],
+      "quiz": [
+        {"q": "A planned crossover design is unsuitable for:", "o": ["Chronic stable angina", "Acute infection that gets cured", "Hypertension", "Chronic pain"], "a": 1, "why": "After a cure, the second treatment cannot be judged on the same condition."}
+      ]
+    },
+    {
+      "h": "Factorial Design",
+      "id": "factorial",
+      "intro": "A factorial design tests two (or more) interventions in one trial. Subjects are randomized to A, B, both, or neither. It is efficient when the treatments act independently.",
+      "points": [
+        "2×2 factorial: four groups—A only, B only, A + B, neither (placebo).",
+        "Answers two questions for the price of one trial.",
+        "Works best when the two interventions have different mechanisms and do not interact.",
+        "Example: Physicians' Health Study tested aspirin (heart disease) and beta-carotene (cancer) together."
+      ],
+      "cards": [
+        {"f": "Groups in a 2×2 factorial trial?", "b": "A alone, B alone, A + B, and neither."},
+        {"f": "Main assumption of a factorial design?", "b": "The two interventions do not interact."}
+      ],
+      "quiz": [
+        {"q": "Testing aspirin and beta-carotene in the same trial with four groups is a:", "o": ["Crossover", "Factorial design", "Cluster trial", "Case-control"], "a": 1, "why": "Two interventions are tested simultaneously in combinations."}
+      ]
+    },
+    {
+      "h": "Noncompliance",
+      "id": "noncompliance",
+      "intro": "Some patients do not take their assigned treatment; some controls take the treatment elsewhere. Both shrink the observed difference. The correct main analysis keeps everyone in the group they were randomized to.",
+      "points": [
+        "Noncompliance: drop-outs in the treatment arm or drop-ins in the control arm.",
+        "It reduces the apparent difference between groups (bias toward null).",
+        "<b>Intention-to-treat (ITT) analysis:</b> analyse by original randomized group, regardless of what was taken.",
+        "ITT preserves randomization and reflects real-world effectiveness.",
+        "Per-protocol (as-treated) analysis compares compliers but breaks randomization.",
+        "Compliers differ from non-compliers: in a clofibrate trial, good compliers on <b>placebo</b> also had lower mortality.",
+        "Build in run-in periods or compliance checks (pill counts, urine tests) to improve adherence."
+      ],
+      "cards": [
+        {"f": "Define intention-to-treat analysis.", "b": "Analysing subjects in the groups to which they were randomized, regardless of adherence."},
+        {"f": "Why is ITT preferred?", "b": "It preserves the benefits of randomization and avoids selection bias."},
+        {"f": "Lesson of the clofibrate trial?", "b": "Good compliers fare better even on placebo, so comparing compliers vs non-compliers is biased."}
+      ],
+      "quiz": [
+        {"q": "In a trial, good compliers to placebo had lower mortality than poor compliers to placebo. This shows:", "o": ["Placebo works", "Compliers differ systematically from non-compliers", "Randomization failed", "The drug is toxic"], "a": 1, "why": "Adherence is linked to other health behaviours, so as-treated comparisons are biased."},
+        {"q": "The primary analysis of an RCT should usually be:", "o": ["Per-protocol", "Intention-to-treat", "Compliers only", "As-treated"], "a": 1, "why": "ITT maintains the comparability created by randomization."}
+      ],
+      "lesson": "rct"
+    }
+  ]
+}

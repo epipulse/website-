@@ -1,0 +1,486 @@
+{
+  "id": "spm-18",
+  "book": "park",
+  "n": 18,
+  "title": "Occupational Health",
+  "summary": "How work environments harm health — physical, chemical, biological, mechanical and psychosocial hazards, pneumoconioses, lead poisoning and occupational cancers — and how medical, engineering and legal measures (Factories Act, ESI Act) protect Indian workers.",
+  "news": ["occupational health", "silicosis", "pneumoconiosis", "asbestos", "lead poisoning", "byssinosis", "industrial accident", "factory fire", "mine accident", "esic", "esi scheme", "factories act", "labour codes", "occupational safety", "heat stress workers", "noise induced hearing loss", "child labour", "maternity benefit", "ergonomics", "gig workers", "pesticide poisoning"],
+  "pages": "PDF pages 935–951",
+  "sections": [
+    {
+      "h": "Occupational health and ergonomics",
+      "id": "introduction",
+      "intro": "Occupational health is preventive medicine applied at the workplace. The Joint ILO/WHO Committee (1950) framed its aims: promote workers' physical, mental and social well-being, prevent and protect against work-related ill-health, and fit work to the worker and each worker to the job. It now covers every kind of employment, not just factories and mines.",
+      "points": [
+        "Same aims, levels and tools as preventive medicine: the five levels of prevention (from health promotion through to rehabilitation); using epidemiology, statistics, screening and health education.",
+        "Older terms \"industrial hygiene\" and \"industrial health\" covered only factories and mines; modern occupational health includes commerce, services, forestry and agriculture.",
+        "Its scope: industrial hygiene, industrial diseases and accidents, toxicology, rehabilitation and occupational psychology.",
+        "<b>Ergonomics</b> (Greek <i>ergon</i> = work, <i>nomos</i> = law) means fitting the job to the worker.",
+        "Ergonomics designs machines, tools, processes, workplace layout and methods to get the best mutual adjustment of person and work.",
+        "Applying ergonomics has reduced industrial accidents and improved workers' efficiency. Occupational health in agriculture and ergonomics are relatively new concepts."
+      ],
+      "cards": [
+        {"f": "Which body defined the aims of occupational health in 1950?", "b": "The Joint ILO/WHO Committee on Occupational Health."},
+        {"f": "What does ergonomics mean in one phrase?", "b": "Fitting the job to the worker."},
+        {"f": "Greek roots of 'ergonomics'?", "b": "<i>Ergon</i> (work) and <i>nomos</i> (law)."}
+      ],
+      "quiz": [
+        {"q": "Ergonomics is best described as:", "o": ["Fitting the worker to the job", "Fitting the job to the worker", "Study of occupational cancers", "Workers' compensation law"], "a": 1, "why": "Ergonomics adapts machines, tools and work methods to human capabilities."}
+      ]
+    },
+    {
+      "h": "Health of the worker",
+      "id": "worker-health",
+      "intro": "Workers are part of the general population, so housing, water, nutrition and education shape their health too. On top of that, conditions at the workplace — the <b>occupational environment</b> — have a strong bearing. This environment involves three kinds of interaction.",
+      "points": [
+        "<b>Occupational environment</b>: the total of external conditions and influences at the workplace that affect workers' health.",
+        "<b>Man and physical, chemical, biological agents</b>: heat, cold, humidity, light, noise, vibration, radiation; toxic chemicals, dusts and gases; infections from animals, soil, water or food. Breathing space and toilet and washing facilities also count.",
+        "<b>Man and machine</b>: unguarded or moving parts, poor installation and lack of safety measures cause accidents; long hours in awkward postures cause fatigue, backache and joint and muscle problems.",
+        "<b>Man and man</b>: psychosocial factors — work rhythm, job security, job satisfaction, leadership style, communication, pay, welfare, trade union activity, incentives.",
+        "Home and work environments are linked: worries travel both ways, and prolonged stress from either can cause physical or mental illness.",
+        "Ecological view: occupational health is a dynamic balance between the worker and the work environment."
+      ],
+      "match": {"q": "Match the example to the type of workplace interaction", "pairs": [["Noise from a press", "Man and physical agent"], ["Unguarded rotating belt", "Man and machine"], ["Poor leadership style", "Man and man"], ["Anthrax from hides", "Man and biological agent"]]},
+      "cards": [
+        {"f": "Three types of interaction in the working environment?", "b": "Man and physical/chemical/biological agents; man and machine; man and man."},
+        {"f": "Give two psychosocial workplace factors.", "b": "Any of: job satisfaction, job security, leadership style, system of payment, communication, worker participation."}
+      ],
+      "quiz": [
+        {"q": "Backache from working long hours in unphysiological postures arises from which interaction?", "o": ["Man and chemical agents", "Man and machine", "Man and man", "Man and biological agents"], "a": 1, "why": "Posture, machinery and plant design belong to the man–machine interaction."}
+      ]
+    },
+    {
+      "h": "Occupational hazards",
+      "id": "hazards",
+      "intro": "Depending on the job, a worker may face five kinds of hazard: <b>physical, chemical, biological, mechanical and psychosocial</b>. Each has typical effects and typical industries. Psychosocial hazards are growing in importance as work becomes automated.",
+      "points": [
+        "<b>Heat</b>: the commonest physical hazard — burns, heat exhaustion, heat stroke, cramps; also fatigue and more accidents. Radiant heat troubles foundries, glass and steel; heat stagnation troubles jute and cotton mills. Comfort zone in India: corrected effective temperature <b>69–80 °F (20–27 °C)</b>. <b>Cold</b>: chilblains, erythrocyanosis, immersion foot, frostbite, hypothermia.",
+        "<b>Light</b>: poor lighting causes eye strain, headache and, chronically, <b>miner's nystagmus</b>; glare causes discomfort, blurring and accidents. <b>Noise</b>: auditory (temporary or permanent hearing loss) and non-auditory effects (fatigue, poor communication, annoyance).",
+        "<b>Vibration</b> (10–500 Hz, pneumatic drills and hammers): finger vessel spasm (\"white fingers\") and joint injuries. <b>UV radiation</b> in arc welding: conjunctivitis and keratitis (<b>welder's flash</b>), usually temporary.",
+        "<b>Ionising radiation</b> (X-rays, cobalt-60, phosphorus-32): genetic damage, malformations, cancer, leukaemia, sterility; ICRP limit given as 5 rem per year whole body (per Park 27th ed.; current ICRP limits are lower — check current guidelines).",
+        "<b>Chemical hazards</b> act by local action (dermatitis, ulcers, cancer; TNT and aniline absorbed through skin), inhalation (dusts, gases, metal fumes) and ingestion (lead, mercury, arsenic via dirty hands, food or cigarettes).",
+        "Dusts: 0.1–150 µm. Over 10 µm settle quickly; <b>under 5 µm is respirable dust</b>, the main cause of pneumoconiosis. Insoluble dusts stay in the lungs. Commonest dust diseases in India: silicosis and anthracosis. Gases: simple, asphyxiating (CO, cyanide, SO<sub>2</sub>, chlorine) and anaesthetic.",
+        "<b>Biological</b>: brucellosis, leptospirosis, anthrax, hydatidosis, psittacosis, tetanus, fungal infections — mainly in animal-product and farm workers. <b>Mechanical</b>: moving machinery; about 10% of industrial accidents.",
+        "<b>Psychosocial</b>: failure to adapt — frustration, insecurity, poor relationships. Effects: behavioural (hostility, anxiety, depression, alcoholism, absenteeism) and psychosomatic (fatigue, headache, back pain, peptic ulcer, hypertension, heart disease)."
+      ],
+      "match": {"q": "Match the hazard to its classic effect", "pairs": [["Poor illumination (chronic)", "Miner's nystagmus"], ["Arc welding UV", "Welder's flash"], ["Pneumatic drill vibration", "White fingers"], ["Cotton mill heat stagnation", "Heat stress"]]},
+      "cards": [
+        {"f": "Five types of occupational hazard?", "b": "Physical, chemical, biological, mechanical, psychosocial."},
+        {"f": "Size of respirable dust?", "b": "Below 5 microns; it reaches and stays in the lungs."},
+        {"f": "Comfort zone (corrected effective temperature) for Indian workers?", "b": "69–80 °F (20–27 °C)."},
+        {"f": "Proportion of industrial accidents due to mechanical causes?", "b": "About 10%."},
+        {"f": "Three ways chemical agents act?", "b": "Local action, inhalation, ingestion."}
+      ],
+      "quiz": [
+        {"q": "Miner's nystagmus is a chronic effect of:", "o": ["Noise", "Poor illumination", "Vibration", "Heat"], "a": 1, "why": "Long exposure to poor lighting causes this involuntary eye movement."},
+        {"q": "The dust fraction chiefly responsible for pneumoconiosis is particles:", "o": ["Above 50 µm", "10–50 µm", "Below 5 µm", "Only fibres above 100 µm"], "a": 2, "why": "Particles under 5 µm are inhaled deep and retained — the respirable fraction."},
+        {"q": "Which hazard group is said to be gaining more importance than physical or chemical hazards?", "o": ["Mechanical", "Biological", "Psychosocial", "Radiation"], "a": 2, "why": "Automation and new technologies bring new stress-related problems."}
+      ]
+    },
+    {
+      "h": "Occupational diseases",
+      "id": "occupational-diseases",
+      "intro": "No single international definition exists, but occupational diseases are usually taken to mean illnesses that result from, or occur during, a person's employment. Park groups them by cause for easy recall. Learn the agent–disease pairs: they are favourite exam questions.",
+      "points": [
+        "<b>Physical agents</b>: heat (heat hyperpyrexia, exhaustion, syncope, cramps, burns, prickly heat); cold (trench foot, frostbite, chilblains); light (occupational cataract, miner's nystagmus); pressure (caisson disease, air embolism, blast); noise (occupational deafness); radiation (cancer, leukaemia, aplastic anaemia); electricity (burns).",
+        "<b>Chemical agents — gases</b>: CO<sub>2</sub>, CO, HCN, CS<sub>2</sub>, NH<sub>3</sub>, H<sub>2</sub>S, HCl, SO<sub>2</sub> and others cause gas poisoning.",
+        "<b>Dusts (pneumoconiosis)</b>: inorganic — coal (anthracosis), silica (silicosis), asbestos (asbestosis, lung cancer), iron (siderosis); organic — sugarcane fibre (bagassosis), cotton (byssinosis), tobacco (tobacossis), hay or grain (farmer's lung).",
+        "<b>Metals</b>: lead, mercury, cadmium, manganese, beryllium, arsenic, chromium. <b>Chemicals</b>: acids, alkalis, pesticides. <b>Solvents</b>: carbon disulphide, benzene, trichloroethylene, chloroform.",
+        "<b>Biological agents</b>: anthrax, brucellosis, leptospirosis, tetanus, psittacosis, hydatid disease, actinomycosis, encephalitis and fungal infections.",
+        "<b>Occupational cancers</b> (skin, lung, bladder), <b>occupational dermatoses</b> (dermatitis, eczema) and <b>diseases of psychological origin</b> (industrial neurosis, hypertension, peptic ulcer)."
+      ],
+      "match": {"q": "Match the dust to the pneumoconiosis", "pairs": [["Coal dust", "Anthracosis"], ["Iron", "Siderosis"], ["Sugarcane fibre", "Bagassosis"], ["Cotton dust", "Byssinosis"], ["Tobacco", "Tobacossis"], ["Mouldy hay", "Farmer's lung"]]},
+      "cards": [
+        {"f": "Occupational disease caused by pressure changes in divers and tunnel workers?", "b": "Caisson disease (decompression sickness); also air embolism."},
+        {"f": "Iron dust causes?", "b": "Siderosis."},
+        {"f": "Occupational cataract results from which physical agent?", "b": "Light (radiant energy)."}
+      ],
+      "quiz": [
+        {"q": "Tobacossis is caused by:", "o": ["Cotton dust", "Tobacco dust", "Coal dust", "Silica"], "a": 1, "why": "It is an organic-dust pneumoconiosis among tobacco workers."},
+        {"q": "Which of these is an inorganic dust disease?", "o": ["Byssinosis", "Bagassosis", "Siderosis", "Farmer's lung"], "a": 2, "why": "Siderosis is from iron; the others are from organic (vegetable) dusts."}
+      ]
+    },
+    {
+      "h": "Pneumoconiosis",
+      "id": "pneumoconiosis",
+      "intro": "Dust of about <b>0.5–3 µm</b> reaches the alveoli and, after variable exposure, causes lung fibrosis that slowly cripples working capacity. Harm depends on the dust's chemistry, fineness, concentration, duration of exposure and the worker's health. There is no cure, so prevention is everything.",
+      "points": [
+        "<b>Silicosis</b>: free silica (SiO<sub>2</sub>); the leading occupational cause of permanent disability and death. First reported in India from Kolar Gold Fields (1947); seen in mining, pottery, ceramics, sand blasting, grinding, construction. Incubation from months to about 6 years. Dense nodules 3–4 mm, upper zones; X-ray \"snow-storm\" appearance; predisposes to <b>silico-tuberculosis</b>. Irreversible. Notifiable under the Factories Act 1948 and Mines Act 1952.",
+        "<b>Anthracosis</b> (coal miners): simple pneumoconiosis (about 12 years' exposure, little impairment) may progress to <b>progressive massive fibrosis</b> even without further exposure; miners' death risk about twice the general population. Notifiable (Mines Act 1952) and compensatable.",
+        "<b>Byssinosis</b>: cotton dust over many years — chronic cough and breathlessness leading to chronic bronchitis and emphysema; 7–8% prevalence in Mumbai, Ahmedabad and Delhi surveys.",
+        "<b>Bagassosis</b>: sugarcane bagasse dust (paper, cardboard, rayon). First reported in India in 1955 near Kolkata. Cause: thermophilic actinomycete <i>Thermoactinomyces sacchari</i>. Breathlessness, cough, haemoptysis, fever; resolves if treated early, otherwise fibrosis. Control: keep bagasse moisture above 20% and spray with 2% propionic acid.",
+        "<b>Asbestosis</b>: fibrous silicates (serpentine/chrysotile ~90% of output; amphiboles — crocidolite, amosite). Fibrosis is <b>diffuse, peribronchial and basal</b> (unlike silicosis). Dyspnoea out of proportion to signs; clubbing; <b>asbestos bodies</b> in sputum; ground-glass lower zones on X-ray. Progresses even after exposure stops. Causes bronchial cancer (much higher with smoking), <b>mesothelioma</b> (strongly linked to crocidolite) and GI cancer; appears after 5–10 years.",
+        "<b>Farmer's lung</b>: mouldy hay or grain with moisture above 30%; heat favours thermophilic actinomycetes, chiefly <i>Micropolyspora faeni</i>. Repeated attacks cause fibrosis and cor pulmonale.",
+        "Prevention (all): dust control (wet methods, enclosure, exhaust ventilation), personal protection (respirators), pre-placement and periodic medical examination; for asbestos also substitution with glass fibre, mineral wool or calcium silicate."
+      ],
+      "table": {"head": ["Feature", "Silicosis", "Asbestosis"], "rows": [
+        ["Cause", "Free silica (SiO<sub>2</sub>)", "Asbestos fibres (silicates)"],
+        ["Type of fibrosis", "Nodular", "Diffuse, peribronchial"],
+        ["Lung zone", "Upper", "Lower (basal)"],
+        ["X-ray", "Snow-storm appearance", "Ground-glass lower two-thirds"],
+        ["Special marker", "Prone to silico-tuberculosis", "Asbestos bodies in sputum"],
+        ["Cancer link", "—", "Bronchial cancer, mesothelioma"]
+      ]},
+      "match": {"q": "Match the pneumoconiosis to its causative organism or key feature", "pairs": [["Bagassosis", "Thermoactinomyces sacchari"], ["Farmer's lung", "Micropolyspora faeni"], ["Silicosis", "Snow-storm X-ray"], ["Asbestosis", "Asbestos bodies"], ["Anthracosis", "Progressive massive fibrosis"]]},
+      "cards": [
+        {"f": "Most dangerous particle size for silicosis?", "b": "0.5–3 microns."},
+        {"f": "Where was silicosis first reported in India?", "b": "Kolar Gold Fields (Mysore), 1947."},
+        {"f": "Variety of asbestos most linked with mesothelioma?", "b": "Crocidolite (blue asbestos)."},
+        {"f": "How is bagasse made safe?", "b": "Keep moisture above 20% and spray with 2% propionic acid."},
+        {"f": "Which pneumoconiosis can progress after exposure ends?", "b": "Asbestosis (and PMF in coal workers)."},
+        {"f": "What are asbestos bodies?", "b": "Asbestos fibres coated with fibrin, seen in sputum."}
+      ],
+      "quiz": [
+        {"q": "Snow-storm appearance on chest X-ray is characteristic of:", "o": ["Asbestosis", "Silicosis", "Byssinosis", "Farmer's lung"], "a": 1, "why": "Silicotic nodules scattered through the lungs give this picture."},
+        {"q": "Basal, diffuse fibrosis with ground-glass lower zones suggests:", "o": ["Silicosis", "Anthracosis", "Asbestosis", "Siderosis"], "a": 2, "why": "Asbestos fibrosis is lower-zone and diffuse, unlike nodular upper-zone silicosis."},
+        {"q": "Farmer's lung is caused mainly by:", "o": ["Aspergillus niger", "Micropolyspora faeni", "Thermoactinomyces sacchari", "Bacillus anthracis"], "a": 1, "why": "Thermophilic actinomycetes in damp hay; T. sacchari causes bagassosis."}
+      ]
+    },
+    {
+      "h": "Lead poisoning",
+      "id": "lead",
+      "intro": "Lead is the toxic metal that the largest number of industrial workers come into contact with. It is popular because it melts easily, alloys readily, oxidises easily and resists corrosion. Lead poisoning (<b>plumbism</b>) has been notifiable and compensatable in India since 1924.",
+      "points": [
+        "All lead compounds are toxic; lead arsenate, oxide and carbonate are the most dangerous, lead sulphide the least. Used in over 200 industries: storage batteries, glass, ship building, printing, potteries, rubber.",
+        "Non-occupational sources named by Park: leaded petrol exhaust, lead water pipes, lead paint chewed by children (leaded petrol has since been phased out in India — per Park 27th ed.; check current guidelines).",
+        "Absorption: <b>inhalation</b> of fumes and dust (commonest industrially); <b>ingestion</b> (less common, via hands or swallowed mucus); <b>skin</b> only for organic lead such as tetraethyl lead.",
+        "Body stores 150–400 mg; blood lead averages about 25 µg/100 ml; clinical symptoms around <b>70 µg/100 ml</b> (older threshold; per Park 27th ed.; current action levels are much lower — check current guidelines). About 90% of ingested lead leaves in faeces; absorbed lead binds red cells and is finally deposited in bone. Lead blocks SH-groups of enzymes, including those of porphyrin synthesis.",
+        "<b>Inorganic lead</b>: abdominal colic, obstinate constipation, anorexia, <b>blue line on gums</b>, basophilic stippling, anaemia, <b>wrist drop and foot drop</b>. <b>Organic lead</b>: mainly CNS — insomnia, headache, confusion, delirium.",
+        "Diagnosis: exposure history, clinical features, and tests — urinary coproporphyrin (screening; normal under 150 µg/L), urinary ALA (over 5 mg/L shows absorption), blood and urine lead (urine over 0.8 mg/L), basophilic stippling.",
+        "Prevention: substitution, isolation, local exhaust ventilation, respirators, wet-sweeping housekeeping, workroom air below 2 mg per 10 m<sup>3</sup>, periodic examination, hand-washing and no eating at work, health education.",
+        "Management: stop further exposure, saline purge for gut lead, chelation with <b>Ca-EDTA</b> or <b>D-penicillamine</b> to increase urinary excretion."
+      ],
+      "order": {"q": "Trace the path of absorbed lead through the body", "items": ["Absorbed from gut or lungs into circulation", "About 95% enters red blood cells", "Carried to liver and kidneys", "Finally laid down in bone"]},
+      "cards": [
+        {"f": "Commonest route of industrial lead poisoning?", "b": "Inhalation of lead fumes and dust."},
+        {"f": "Which lead compounds are absorbed through skin?", "b": "Only organic ones, especially tetraethyl lead."},
+        {"f": "Screening test for lead exposure?", "b": "Coproporphyrin in urine (normal under 150 µg/L)."},
+        {"f": "Urinary ALA level indicating lead absorption?", "b": "More than 5 mg per litre."},
+        {"f": "Two neurological signs of inorganic lead poisoning?", "b": "Wrist drop and foot drop."},
+        {"f": "Since when has lead poisoning been notifiable in India?", "b": "1924."}
+      ],
+      "quiz": [
+        {"q": "Organic lead compounds mainly affect the:", "o": ["Gut", "Central nervous system", "Kidneys", "Skin"], "a": 1, "why": "Tetraethyl lead causes insomnia, headache, confusion and delirium."},
+        {"q": "The least toxic lead compound is:", "o": ["Lead arsenate", "Lead carbonate", "Lead sulphide", "Lead oxide"], "a": 2, "why": "Lead sulphide is the least toxic; arsenate, oxide and carbonate are the most dangerous."},
+        {"q": "Which chelating agent is used in lead poisoning?", "o": ["Desferrioxamine", "Ca-EDTA", "Atropine", "Pralidoxime"], "a": 1, "why": "Ca-EDTA and D-penicillamine promote urinary lead excretion."}
+      ]
+    },
+    {
+      "h": "Occupational cancer",
+      "id": "cancer",
+      "intro": "Occupational cancers mostly affect the skin, lungs, bladder and blood-forming organs. They appear after long exposure and a long latent period, and often at a younger age than cancer in general. Personal hygiene and removal of carcinogens are central to prevention.",
+      "points": [
+        "<b>Skin cancer</b>: Percivall Pott (1775) linked scrotal cancer to soot in chimney sweeps. Causes: coal tar, pitch, mineral oils, dyes, X-rays. About <b>75%</b> of occupational cancers are skin cancers; at risk: gas, coke-oven and tar workers, oil refiners, dye makers, road makers.",
+        "<b>Lung cancer</b>: gas and asbestos industries, nickel and chromium work, arsenic roasting, uranium mining. Proven carcinogens: nickel, chromates, asbestos, coal tar (benzpyrene), radioactive substances, smoking; arsenic, beryllium and isopropyl oil suspected.",
+        "<b>Bladder cancer</b>: first seen in the aniline industry (1895), later in rubber. Caused by <b>aromatic amines</b> excreted in urine — beta-naphthylamine, benzidine, para-aminodiphenyl, auramine, magenta. Industries: dyes, rubber, gas, electric cables.",
+        "<b>Leukaemia</b>: benzol (benzene), X-rays and radioactive substances; may appear long after exposure ends.",
+        "Features: prolonged exposure; latency of <b>10–25 years</b>; can develop after exposure stops; earlier average age than cancer in general; tumour site is constant within an occupation.",
+        "Control: eliminate or enclose carcinogens, medical examination, factory inspection, notification, licensing, personal hygiene, education of workers and managers, research."
+      ],
+      "match": {"q": "Match the carcinogen to the cancer", "pairs": [["Soot / coal tar", "Skin (scrotal) cancer"], ["Beta-naphthylamine", "Bladder cancer"], ["Benzene", "Leukaemia"], ["Asbestos (crocidolite)", "Mesothelioma"], ["Chromates", "Lung cancer"]]},
+      "cards": [
+        {"f": "Who first described an occupational cancer?", "b": "Percivall Pott, 1775 — scrotal cancer in chimney sweeps."},
+        {"f": "Commonest occupational cancer?", "b": "Skin cancer (about 75%)."},
+        {"f": "Latent period of occupational cancers?", "b": "10–25 years."},
+        {"f": "Chemical group causing occupational bladder cancer?", "b": "Aromatic amines (e.g. beta-naphthylamine, benzidine)."}
+      ],
+      "quiz": [
+        {"q": "Bladder cancer in dye-stuff workers is caused by:", "o": ["Benzene", "Aromatic amines", "Asbestos", "Vinyl chloride"], "a": 1, "why": "Aromatic amines are metabolised and excreted in urine, exposing the bladder."},
+        {"q": "Which is NOT a feature of occupational cancer?", "o": ["Long latent period", "Can occur after exposure stops", "Occurs at an older age than usual cancers", "Constant site within an occupation"], "a": 2, "why": "Occupational cancers tend to occur at an earlier age."}
+      ]
+    },
+    {
+      "h": "Occupational dermatitis",
+      "id": "dermatitis",
+      "intro": "Skin disease caused by work is a major problem in many industries. Agents may be physical, chemical, biological or plant products. Most cases are preventable with selection, protection, hygiene and inspection.",
+      "points": [
+        "Physical causes: friction, pressure, moisture, heat or cold, and radiation including X-rays.",
+        "Chemical causes: acids, alkalis, dyes, solvents, grease, tar, pitch, chlorinated phenols. Biological: bacteria, viruses, fungi, parasites. Plant products: flowers, fruits, leaves, vegetables and their dust.",
+        "<b>Primary irritants</b> (acids, alkalis, dyes, solvents) affect anyone exposed long or strongly enough; <b>sensitisers</b> cause allergic dermatitis in only a small proportion of workers.",
+        "Prevention 1 — <b>Preselection</b>: keep people with existing or likely skin disease away from skin-hazard jobs.",
+        "Prevention 2 — <b>Protection</b>: protective clothing, long gloves, aprons, boots, kept clean; barrier creams help but none protects in all jobs.",
+        "Prevention 3 — <b>Personal hygiene</b>: warm water, soap and towels (washing facilities are a legal duty under the Factories Act).",
+        "Prevention 4 — <b>Periodic inspection</b>: regular check-ups, early reporting of any irritation, transfer of affected workers if needed."
+      ],
+      "cards": [
+        {"f": "Two classes of dermatitis-producing agents?", "b": "Primary irritants and sensitising substances."},
+        {"f": "Four preventive measures for occupational dermatitis?", "b": "Preselection, protection, personal hygiene, periodic inspection."},
+        {"f": "Do barrier creams prevent dermatitis in every occupation?", "b": "No; none invented so far works for all jobs."}
+      ],
+      "quiz": [
+        {"q": "Allergic (sensitisation) dermatitis occurs in:", "o": ["All exposed workers", "Only a small percentage of workers", "Only women", "Only after 20 years"], "a": 1, "why": "Primary irritants affect everyone with enough exposure; sensitisers affect only a minority."}
+      ]
+    },
+    {
+      "h": "Radiation hazards",
+      "id": "radiation",
+      "intro": "Radium and other radioactive materials are used in luminous dials and paints; exposure also occurs in mining radioactive ores and monazite sands. X-rays are used in medicine and industry, UV in welding, and infrared wherever metal or glass is molten.",
+      "points": [
+        "Sources of infrared: welding, glass blowing, foundry work, heating or drying painted objects.",
+        "Acute effects of ionising radiation: burns, dermatitis, blood dyscrasias. Chronic: cancers and genetic effects; uranium miners may get lung cancer from radioactive dust.",
+        "Avoid inhaling, swallowing or skin contact with radioactive material; shield X-ray sources to keep exposure below allowable levels.",
+        "Monitor workers at intervals of no more than 6 months with <b>film badges</b> or pocket electrometers.",
+        "Protective clothing and good ventilation of the workplace.",
+        "Periodic examination (Park: every 2 months); transfer workers with harmful effects; pregnant women should not work where exposure is continuous."
+      ],
+      "cards": [
+        {"f": "Device used to monitor personal radiation exposure?", "b": "Film badge (or pocket electrometer)."},
+        {"f": "Maximum interval between radiation monitoring of workers?", "b": "Six months."},
+        {"f": "Occupational cancer in uranium miners?", "b": "Lung cancer from inhaled radioactive dust."}
+      ],
+      "quiz": [
+        {"q": "Which workers should not be employed where there is continuous radiation exposure?", "o": ["Men above 50", "Pregnant women", "Adolescents over 18", "Supervisors"], "a": 1, "why": "The developing foetus is especially sensitive to radiation."}
+      ]
+    },
+    {
+      "h": "Occupational hazards of agricultural workers",
+      "id": "agriculture",
+      "intro": "By investment and workforce, agriculture is a \"big industry\", yet its health problems are often ignored because occupational health is wrongly seen as a factory issue. Indian farm workers face five main groups of problems.",
+      "points": [
+        "<b>Zoonotic diseases</b>: brucellosis, anthrax, leptospirosis, tetanus, bovine TB, Q fever — from contact with animals and their products.",
+        "<b>Accidents</b>: rising with farm machinery; insect and snake bites add to the burden in India.",
+        "<b>Toxic hazards</b>: fertilisers, insecticides and pesticides; malnutrition and parasites raise susceptibility to poisoning at lower doses.",
+        "<b>Physical hazards</b>: extremes of temperature, humidity and sun; noise, vibration and long hours in awkward postures.",
+        "<b>Respiratory diseases</b>: dusts of grain, rice husk, coir, tea, tobacco, cotton, hay and wood — byssinosis, bagassosis, farmer's lung, occupational asthma."
+      ],
+      "cards": [
+        {"f": "Five health problems of agricultural workers?", "b": "Zoonoses, accidents, toxic (pesticide) hazards, physical hazards, respiratory diseases."},
+        {"f": "Why may farm workers be poisoned at low pesticide doses?", "b": "Malnutrition and parasitic infections increase susceptibility."}
+      ],
+      "quiz": [
+        {"q": "Which is a zoonotic occupational disease of farm workers?", "o": ["Silicosis", "Brucellosis", "Byssinosis", "Plumbism"], "a": 1, "why": "Brucellosis spreads from animals and their products."}
+      ]
+    },
+    {
+      "h": "Accidents in industry",
+      "id": "accidents",
+      "intro": "Mining, quarrying and construction are especially accident-prone. Accidents cost the worker wages and suffering, the industry compensation, morale and output, and the nation lost production. Causes are grouped as human and environmental, and most accidents can be prevented.",
+      "points": [
+        "<b>Human factors</b> cause about <b>85%</b> of accidents: physical (poor vision or hearing for the job), physiological and psychological.",
+        "Physiological: women have fewer accidents than men in similar jobs; the young (and very old) have more; accidents rise through the day with fatigue; about half occur in the first 6 months of employment; longer hours mean more accidents.",
+        "Psychological (more important than physiological): carelessness, inattention, overconfidence, slow thinking, ignorance, emotional stress, accident proneness.",
+        "<b>Environmental factors</b>: temperature, poor lighting, humidity, noise and unsafe machines; unsafe machines directly cause 10–20% of accidents.",
+        "About <b>98%</b> of accidents are preventable.",
+        "Prevention: adequate pre-placement examination, job training, continuing education, safe working environment, a safety department under a competent engineer, periodic hazard surveys, careful reporting, records and publicity."
+      ],
+      "order": {"q": "Experience and accidents: arrange the employment periods from highest to lowest accident share", "items": ["First 6 months of employment (about 50%)", "Next 6 months (about 23%)", "After the first year (about 3%)"]},
+      "cards": [
+        {"f": "Share of industrial accidents due to human factors?", "b": "About 85%."},
+        {"f": "What percentage of industrial accidents are preventable?", "b": "About 98%."},
+        {"f": "Which are more important — physiological or psychological factors?", "b": "Psychological factors."},
+        {"f": "Share of accidents directly due to unsafe machines?", "b": "10–20%."}
+      ],
+      "quiz": [
+        {"q": "When in the working day are accidents fewest?", "o": ["At the start of the day", "Mid-shift", "End of the shift", "No pattern"], "a": 0, "why": "Accidents are least at the start and rise as fatigue sets in."},
+        {"q": "The most important group of causes of industrial accidents is:", "o": ["Unsafe machines", "Poor lighting", "Human factors", "Noise"], "a": 2, "why": "Human factors account for about 85% of accidents."}
+      ]
+    },
+    {
+      "h": "Sickness absenteeism",
+      "id": "absenteeism",
+      "intro": "Absence due to illness disrupts production and adds direct and indirect costs. It is also a useful index of workers' physical, mental and social health. Not all of it is really due to sickness.",
+      "points": [
+        "National Productivity Council data: absenteeism rose from about 8–13% in the early 1950s to 15–20% or more later; about 8–10 days per worker per year (older figures; per Park 27th ed.; check current data).",
+        "<b>Economic causes</b>: paid sick leave encourages reporting sick.",
+        "<b>Social causes</b>: weddings, festivals, family duties, and returning to villages at sowing and harvest.",
+        "<b>Medical causes</b>: about 10% of lost days from occupational accidents; respiratory and digestive illness also important.",
+        "<b>Non-occupational causes</b>: nutritional disorders, alcoholism, drug addiction.",
+        "Reduction: good factory management, proper pre-placement examination, good human relations, and ergonomics."
+      ],
+      "match": {"q": "Match the reason for absence to its category", "pairs": [["Paid sick leave available", "Economic"], ["Harvest season in home village", "Social"], ["Workplace injury", "Medical"], ["Alcoholism", "Non-occupational"]]},
+      "cards": [
+        {"f": "Four causes of sickness absenteeism?", "b": "Economic, social, medical, non-occupational."},
+        {"f": "Four ways to reduce sickness absenteeism?", "b": "Good management, pre-placement examination, good human relations, ergonomics."}
+      ],
+      "quiz": [
+        {"q": "Sickness absenteeism is a useful index of:", "o": ["Factory profit", "Workers' overall health and well-being", "Machine efficiency", "Wage levels"], "a": 1, "why": "It reflects the physical, mental and social health of workers."}
+      ]
+    },
+    {
+      "h": "Health problems due to industrialization",
+      "id": "industrialization",
+      "intro": "Industrialisation turns a peasant society into one dependent on factories — a social and economic revolution that brings its own hazards. The problems spill over into the whole community, not just the workers.",
+      "points": [
+        "<b>Environmental sanitation</b>: slums from rural migration; water pollution from untreated industrial effluent (acids, alkalis, oils, detergents, radioactive matter); air pollution from fumes, smoke and dust; overloaded sewage systems. Plan pollution control and zoning from the start.",
+        "<b>Communicable diseases</b>: tuberculosis, sexually transmitted infections, food- and water-borne infections; poor drainage makes industrial areas hot-beds of filariasis.",
+        "<b>Food sanitation</b> falls, with typhoid and viral hepatitis common.",
+        "<b>Mental health</b>: loss of village community life and failure to adjust cause neurosis, behaviour disorders and delinquency.",
+        "<b>Accidents</b> from congestion and traffic, beyond factory accidents.",
+        "<b>Social problems</b>: alcoholism, drug addiction, gambling, prostitution, divorce, broken homes, juvenile delinquency, crime.",
+        "<b>Morbidity and mortality</b>: more chronic bronchitis and lung cancer than in rural areas; crude death rate and IMR tend to be higher."
+      ],
+      "cards": [
+        {"f": "Why are industrial areas hot-beds of filariasis?", "b": "Poor sewage disposal lets Culex mosquitoes breed in dirty water."},
+        {"f": "Two diseases more common in industrial than rural areas?", "b": "Chronic bronchitis and lung cancer."}
+      ],
+      "quiz": [
+        {"q": "Which vector-borne disease is especially linked to industrial areas with poor drainage?", "o": ["Malaria", "Filariasis", "Kala-azar", "Plague"], "a": 1, "why": "Contaminated stagnant water breeds the mosquito vector of filariasis."}
+      ]
+    },
+    {
+      "h": "Measures for health protection of workers",
+      "id": "health-protection",
+      "intro": "An ILO/WHO Committee (1953) listed ways to protect the overall health of workers. They range from nutrition and infection control to sanitation, mental health, special protection for women and children, health education and family planning.",
+      "points": [
+        "<b>Nutrition</b>: malnutrition lowers output and alters handling of toxins. The Factories Act requires a <b>canteen where more than 250 workers</b> are employed; also safe food storage and a separate eating area.",
+        "<b>Communicable disease control</b>: early detection and treatment (TB, typhoid, hepatitis, amoebiasis, worms, malaria, STIs), immunisation, and special sanitation for occupational infections like anthrax and Q fever.",
+        "<b>Environmental sanitation</b>: wholesome water (drinking fountains, not shared glasses); safe food handling; toilets — <b>1 per 25 workers for the first 100, then 1 per 50</b>, separate for men and women; paint walls every 3 years and wash every 6 months; at least <b>500 cubic feet per worker</b> (ignoring space over 14 ft).",
+        "Lighting: 50–75 foot-candles for precision work, 6–12 where people work regularly, at least 0.5 in corridors. Adequate ventilation and comfortable temperature; controls against dusts and fumes; housing with amenities and zoning.",
+        "<b>Mental health</b>: promote workers' health and happiness, spot stress early, treat mental illness and rehabilitate those affected.",
+        "<b>Women</b>: maternity leave <b>26 weeks</b> (up to 8 before delivery) under the Maternity Benefit (Amendment) Act 2017; 12 weeks after two children; free antenatal, natal and postnatal care; night work barred from 7 p.m. to 6 a.m. (Factories Act s.66); weight limits (s.34); no underground mine work; crèche where more than 50 women work (MB Act 2017).",
+        "<b>Children</b>: Article 24 of the Constitution bars children under 14 from factories, mines and hazardous work; Child Labour (Prohibition and Regulation) Amendment Rules 2017.",
+        "<b>Health education</b> at all levels (management, supervisors, workers, unions, community) and <b>family planning</b> (small family norm)."
+      ],
+      "table": {"head": ["Standard", "Value (per Park)"], "rows": [
+        ["Canteen required", "More than 250 workers"],
+        ["Toilets", "1 per 25 workers for first 100; then 1 per 50"],
+        ["Cubic space per worker", "At least 500 cu ft (ignore space above 14 ft)"],
+        ["Lighting: precision work", "50–75 foot-candles"],
+        ["Lighting: regular work", "6–12 foot-candles"],
+        ["Lighting: corridors", "At least 0.5 foot-candle"],
+        ["Maternity leave", "26 weeks (12 weeks after 2 children)"],
+        ["Crèche (Maternity Benefit Act 2017)", "More than 50 women workers"]
+      ]},
+      "cards": [
+        {"f": "Canteen is mandatory above how many workers?", "b": "250."},
+        {"f": "Minimum cubic space per worker?", "b": "500 cubic feet (space above 14 feet not counted)."},
+        {"f": "Maternity leave under the 2017 amendment?", "b": "26 weeks, up to 8 weeks before delivery; 12 weeks after two children."},
+        {"f": "Which Article of the Constitution prohibits child labour in factories?", "b": "Article 24 (below 14 years)."},
+        {"f": "Night work hours prohibited for women (Factories Act s.66)?", "b": "From 7 p.m. to 6 a.m."}
+      ],
+      "quiz": [
+        {"q": "Recommended toilet provision for the first 100 workers is one per:", "o": ["10", "25", "50", "100"], "a": 1, "why": "One per 25 for the first 100, then one per 50, separate for each sex."},
+        {"q": "Minimum illumination for corridors and passages is:", "o": ["0.5 foot-candle", "6 foot-candles", "12 foot-candles", "50 foot-candles"], "a": 0, "why": "Corridors need at least 0.5 foot-candle; regular work 6–12."}
+      ]
+    },
+    {
+      "h": "Prevention of occupational diseases",
+      "id": "prevention",
+      "intro": "Prevention rests on three pillars: <b>medical, engineering and legislative</b> measures. Medical measures start with putting the right person in the right job; engineering measures control the hazard at source; laws set the minimum standards employers must meet.",
+      "points": [
+        "<b>Pre-placement examination</b>: the foundation of an occupational health service — history, examination and tests (chest X-ray, ECG, vision, blood, urine) to match each worker to a suitable job; also a baseline. Unsuitable: anaemia, hypertension, nephritis or peptic ulcer for lead work; TB or chronic lung disease for silica work; liver or kidney disease or alcoholism for solvents.",
+        "<b>Periodical examination</b>: usually yearly; monthly for lead, toxic dyes and radium; even daily for irritants like dichromates. Check workers returning from sick leave.",
+        "<b>Medical care</b> (ESI covers worker and family; first aid in the factory; immunisation), <b>notification</b> (Factories Act lists 22 diseases, Mines Act 3, Dock Regulations 8), <b>supervision of the work environment</b>, <b>records</b>, and <b>health education and counselling</b>.",
+        "<b>Engineering</b>: design the building right from the blueprint; good housekeeping (whitewash yearly, remove settled dust by vacuum or wetting); general ventilation (openings of 5 sq ft per worker; 500 cu ft space); mechanisation.",
+        "<b>Substitution</b>: replace a harmful material with a safer one — phosphorus sesquisulphide for white phosphorus in matches (ended \"phossy jaw\"), zinc or iron paint for lead paint, acetone for benzene.",
+        "Dust control by wet methods; <b>enclosure</b> of processes; <b>isolation</b> in space or time (e.g. night work); <b>local exhaust ventilation</b> with a hood close to the source.",
+        "<b>Protective devices</b>: respirators (filtering or air-supplied), ear plugs and muffs, helmets, shoes, gloves, goggles — never a substitute for other controls.",
+        "<b>Environmental monitoring</b> against permissible limits, <b>statistical monitoring</b> of health and exposure data, and <b>research</b>."
+      ],
+      "match": {"q": "Match the engineering control to its example", "pairs": [["Substitution", "Phosphorus sesquisulphide in matches"], ["Wet methods", "Wet drilling of rock"], ["Enclosure", "Fully enclosed grinding machine"], ["Isolation in time", "Hazardous process done at night"], ["Local exhaust ventilation", "Hood at the point of fume release"]]},
+      "cards": [
+        {"f": "Three groups of measures to prevent occupational disease?", "b": "Medical, engineering, legislative."},
+        {"f": "Purpose of pre-placement examination?", "b": "To place the right person in the right job, and to set a baseline."},
+        {"f": "Classic example of substitution?", "b": "Phosphorus sesquisulphide replacing white phosphorus in match-making, eliminating phossy jaw."},
+        {"f": "Number of notifiable diseases under the Factories Act / Mines Act / Dock Regulations?", "b": "22 / 3 / 8."},
+        {"f": "How often are lead workers examined?", "b": "Monthly."},
+        {"f": "The 'heart' of local exhaust ventilation?", "b": "The hood, placed as close as possible to the source."}
+      ],
+      "quiz": [
+        {"q": "Which examination is the foundation of a good occupational health service?", "o": ["Periodic examination", "Pre-placement examination", "Notification", "Compensation"], "a": 1, "why": "It matches the worker to the job from day one."},
+        {"q": "Replacing benzene with acetone is an example of:", "o": ["Isolation", "Enclosure", "Substitution", "Mechanisation"], "a": 2, "why": "A harmful material is replaced by a less toxic one."},
+        {"q": "Which should NOT be used as a substitute for other control methods?", "o": ["Enclosure", "Respirators", "Local exhaust ventilation", "Wet methods"], "a": 1, "why": "Personal protective devices supplement, not replace, engineering controls."}
+      ]
+    },
+    {
+      "h": "The Factories Act, 1948",
+      "id": "factories-act",
+      "intro": "Laws exist because the worker matters more than the machine. India's main factory laws are the Factories Act 1948 and the ESI Act 1948, with others such as the Mines, Plantation, Minimum Wages and Maternity Benefit Acts. The first Factories Act dates from 1881; the latest amendment Park describes is of 1987.",
+      "points": [
+        "<b>Scope</b>: a factory employs <b>10 or more workers with power</b>, or <b>20 or more without power</b>; no distinction between seasonal and perennial. Contract labour counts as workers (1976 amendment). Enforced by state Inspectors of Factories.",
+        "<b>Health, safety and welfare</b>: cleanliness, lighting, ventilation, waste and effluent treatment, dust and fume removal, spittoons, temperature control, cool drinking water in summer; 500 cu ft per worker (350 for factories built before 1948); machine guarding, lifts and cranes, eye protection, load limits.",
+        "<b>Safety Officer</b> where 1000 or more workers; <b>Welfare Officer</b> where 500 or more; <b>canteen</b> where more than 250; <b>crèche</b> where more than 30 women (1976 amendment).",
+        "<b>Young persons</b>: no child below 14; adolescents (15–18) need fitness certificates from a Certifying Surgeon and may work only between 6 a.m. and 7 p.m.",
+        "<b>Hours</b>: maximum 48 per week, 9 per day, half-hour rest after 5 hours; spread-over up to 12 hours; total with overtime not over 60 per week; adolescents 4½ hours a day.",
+        "<b>Leave with wages</b> after 12 months' service: adults 1 day per 20 days worked (accumulate up to 30); children 1 per 15 (up to 40).",
+        "<b>Occupational diseases</b>: notification of accidents and listed diseases is compulsory; the 1976 amendment added four: asbestosis, byssinosis, noise-induced hearing loss and occupational dermatitis.",
+        "<b>Hazardous processes</b> (Chapter IV-A, 1987): Site Appraisal Committees and workers' participation in safety (Park 27th ed.; the Factories Act is being subsumed under the Occupational Safety, Health and Working Conditions Code, 2020 — check current guidelines)."
+      ],
+      "table": {"head": ["Provision", "Threshold"], "rows": [
+        ["Definition of factory (with power)", "10 or more workers"],
+        ["Definition of factory (without power)", "20 or more workers"],
+        ["Canteen", "More than 250 workers"],
+        ["Welfare Officer", "500 or more workers"],
+        ["Safety Officer", "1000 or more workers"],
+        ["Crèche", "More than 30 women workers"],
+        ["Working hours", "48/week, 9/day; 60/week with overtime"],
+        ["Leave with wages (adult)", "1 day per 20 days worked"]
+      ]},
+      "match": {"q": "Match the Factories Act provision to its threshold", "pairs": [["Canteen", "More than 250 workers"], ["Welfare Officer", "500 workers"], ["Safety Officer", "1000 workers"], ["Crèche", "More than 30 women"]]},
+      "cards": [
+        {"f": "Factory definition under the Factories Act 1948?", "b": "10 or more workers with power, or 20 or more without power."},
+        {"f": "Maximum weekly working hours?", "b": "48 (9 per day); 60 including overtime."},
+        {"f": "Which diseases did the 1976 amendment add to the notifiable list?", "b": "Byssinosis, asbestosis, occupational dermatitis, noise-induced hearing loss."},
+        {"f": "Leave with wages for adults?", "b": "One day for every 20 days worked, after 12 months' service."},
+        {"f": "Minimum age for factory work?", "b": "14 years."}
+      ],
+      "quiz": [
+        {"q": "Under the Factories Act, a Welfare Officer is required where workers number:", "o": ["250 or more", "500 or more", "1000 or more", "50 or more"], "a": 1, "why": "Welfare Officer at 500; Safety Officer at 1000; canteen above 250."},
+        {"q": "A crèche is required under the Factories Act (1976 amendment) where women workers exceed:", "o": ["10", "30", "50", "100"], "a": 1, "why": "The Factories Act figure is 30; the Maternity Benefit Act 2017 uses 50."}
+      ]
+    },
+    {
+      "h": "The Employees State Insurance Act, 1948",
+      "id": "esi-act",
+      "intro": "The ESI Act is India's key social security and health insurance law for industrial employees, giving cash and medical benefits for sickness, maternity and employment injury. It is run by the autonomous <b>ESI Corporation</b> and funded mainly by employer and employee contributions.",
+      "points": [
+        "<b>Scope</b>: originally non-seasonal power-using factories with 10 or more workers; extended (1975 onwards) to small factories with or without power, shops, hotels, restaurants, cinemas, road transport, newspapers, and in some states private medical and educational institutions with 20 or more staff. Wage ceiling <b>Rs 21,000 per month</b> (from 2016) (per Park 27th ed.; check current guidelines).",
+        "<b>Administration</b>: Union Labour Minister is Chairman; Director General is chief executive, helped by Insurance, Medical and Financial Commissioners and an Actuary; a Medical Benefit Council headed by the DGHS.",
+        "<b>Finance</b>: employer <b>3.25%</b> of wage bill, employee <b>0.75%</b> (from 1 July 2019); employees earning under Rs 176 a day are exempt from contributing. Medical care cost shared 7/8 by ESIC and 1/8 by the state.",
+        "<b>Medical benefit</b>: full medical care free — OPD, drugs, specialists, investigations, domiciliary, maternity, immunisation, family planning, emergency, ambulance, in-patient care. Delivered directly (ESI dispensaries and hospitals) or via the <b>panel system</b> of Insurance Medical Practitioners. Free dentures, spectacles, hearing aids (injury), artificial limbs and appliances.",
+        "<b>Sickness benefit</b>: about <b>70%</b> of wages for up to <b>91 days</b> in a year; needs 78 days of contribution in 6 months. <b>Extended sickness benefit</b> for up to 2 years for listed long-term diseases (TB, leprosy, cancer, AIDS, psychosis, etc.). Enhanced benefit (full wages) for 7 days after vasectomy and 14 after tubectomy.",
+        "<b>Maternity benefit</b>: full wages for <b>26 weeks</b> (confinement), 6 weeks (miscarriage), 30 days (pregnancy-related sickness); confinement expenses Rs 7,500.",
+        "<b>Disablement benefit</b>: about <b>90%</b> of wages while temporarily disabled; life pension for permanent disablement. <b>Dependants' benefit</b>: 90% of wages shared among dependants after death from employment injury. <b>Funeral expenses</b>: up to Rs 15,000. <b>Rehabilitation</b>: medical care continues for Rs 10 a month after permanent disablement or retirement.",
+        "<b>Rajiv Gandhi Shramik Kalyan Yojana</b> (from 1 April 2005): unemployment allowance of 50% of wages for up to 2 years for insured persons who lose their job involuntarily after at least 2 years of contribution, with continued medical care. Employers gain exemption from the Workmen's Compensation and Maternity Benefit Acts and tax rebates."
+      ],
+      "table": {"head": ["ESI benefit", "Key figure (per Park 27th ed.)"], "rows": [
+        ["Sickness benefit", "~70% of wages, up to 91 days a year"],
+        ["Extended sickness benefit", "Up to 2 years for listed long-term diseases"],
+        ["Enhanced sickness benefit", "Full wages: 7 days vasectomy, 14 days tubectomy"],
+        ["Maternity benefit", "Full wages, 26 weeks (miscarriage 6 weeks)"],
+        ["Temporary disablement", "~90% of wages"],
+        ["Dependants' benefit", "90% of wages, shared"],
+        ["Funeral expenses", "Up to Rs 15,000"],
+        ["Unemployment allowance (RGSKY)", "50% of wages, up to 2 years"],
+        ["Contribution", "Employer 3.25%, employee 0.75%"]
+      ]},
+      "match": {"q": "Match the ESI benefit to its rate", "pairs": [["Sickness benefit", "About 70% of wages"], ["Temporary disablement", "About 90% of wages"], ["Maternity benefit", "Full wages"], ["RGSKY unemployment allowance", "50% of wages"]]},
+      "cards": [
+        {"f": "Employer and employee ESI contributions?", "b": "Employer 3.25%, employee 0.75% of wages (from July 2019)."},
+        {"f": "Maximum duration of ordinary sickness benefit?", "b": "91 days in a year."},
+        {"f": "Who chairs the ESI Corporation?", "b": "The Union Minister for Labour."},
+        {"f": "Who heads the Medical Benefit Council?", "b": "The Director General of Health Services."},
+        {"f": "Share of medical care cost borne by the state government?", "b": "One-eighth (ESIC pays seven-eighths)."},
+        {"f": "Funeral benefit under ESI?", "b": "Up to Rs 15,000."}
+      ],
+      "quiz": [
+        {"q": "Under ESI, sickness benefit is paid at about what rate of wages?", "o": ["50%", "70%", "90%", "100%"], "a": 1, "why": "Sickness benefit is about 70%; disablement about 90%; maternity full wages."},
+        {"q": "The Rajiv Gandhi Shramik Kalyan Yojana provides:", "o": ["Old-age pension", "Unemployment allowance", "Housing loans", "Crop insurance"], "a": 1, "why": "It pays 50% of wages for up to 2 years after involuntary job loss."},
+        {"q": "Which benefit is NOT provided under the ESI Act?", "o": ["Dependants' benefit", "Funeral expenses", "Provident fund", "Disablement benefit"], "a": 2, "why": "Provident fund comes under a separate law (EPF Act); ESI gives seven listed benefits."}
+      ]
+    },
+    {
+      "h": "Occupational health in India",
+      "id": "india",
+      "intro": "As India industrialises, occupational health problems grow in size and complexity. The Constitution's Directive Principles ask the State to protect workers' health and ensure humane working conditions. There is still no comprehensive occupational health service, but several bodies work in the field.",
+      "points": [
+        "Directive Principles: protect the health and strength of workers and children from abuse, prevent people being forced by poverty into unsuitable work, and secure just and humane work conditions.",
+        "Key reports: Adarkar (health insurance for industrial workers, 1945), Health Survey and Development (Bhore) Committee 1946, Thomas Bedford (health of industrial workers, 1946), Jones (plantation workers, 1947).",
+        "Resulting laws: Factories Act 1948, Coal Mines Labour Welfare Act 1947, ESI Act 1948.",
+        "<b>Organisation of the Chief Adviser of Factories</b> (1945; later a Directorate General): advises on the Factories Act and trains factory inspectors.",
+        "<b>Central Labour Institute</b>, Mumbai (1960), plus regional institutes in Kolkata, Chennai and Kanpur: industrial hygiene lab, occupational physiology, industrial psychology, training, museum and library.",
+        "Research bodies (names as in Park 27th ed.; some have been renamed — check current names): Central Mining Research Station, Dhanbad (CSIR); Industrial Toxicology Research Centre, Lucknow (CSIR); Occupational Health Research Institute, Ahmedabad (ICMR); NEERI, Nagpur; AIIH&amp;PH, Kolkata; IIT Kanpur.",
+        "ICMR has an occupational health division; the Indian Association of Occupational Health promotes the field. At state level, Chief Inspectors of Factories enforce standards."
+      ],
+      "match": {"q": "Match the institution to its location", "pairs": [["Central Labour Institute", "Mumbai"], ["Industrial Toxicology Research Centre", "Lucknow"], ["Occupational Health Research Institute (ICMR)", "Ahmedabad"], ["Central Mining Research Station", "Dhanbad"], ["NEERI", "Nagpur"]]},
+      "cards": [
+        {"f": "Where is the Central Labour Institute?", "b": "Mumbai (set up in 1960)."},
+        {"f": "ICMR's occupational health institute is in which city?", "b": "Ahmedabad."},
+        {"f": "Does India have a comprehensive occupational health service (per Park)?", "b": "No; several organisations work in the field instead."}
+      ],
+      "quiz": [
+        {"q": "The Industrial Toxicology Research Centre is located at:", "o": ["Ahmedabad", "Lucknow", "Dhanbad", "Nagpur"], "a": 1, "why": "It is a CSIR institute at Lucknow."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "id": "epi-04",
+  "book": "gordis",
+  "n": 4,
+  "title": "The Occurrence of Disease: II. Mortality and Other Measures of Disease Impact",
+  "summary": "Measures of mortality (rates, case fatality, proportionate mortality, YPLL), the pitfalls of death data, age adjustment by direct and indirect methods, cohort effects, and wider measures such as quality of life and DALYs.",
+  "news": ["mortality", "death rate", "maternal mortality", "infant mortality", "srs", "civil registration", "cause of death", "daly", "global burden of disease", "life expectancy", "mccd"],
+  "pages": "PDF pages 79–107",
+  "sections": [
+    {
+      "h": "Mortality Rates",
+      "id": "mortality-rates",
+      "intro": "Death counts are widely available, so mortality is a natural starting point for describing disease impact. A mortality rate divides deaths in a period by the population at risk. We can make it specific to age, sex or cause.",
+      "points": [
+        "<b>Annual all-cause (crude) mortality rate</b> = total deaths in a year ÷ mid-year population (per 1,000).",
+        "<b>Age-specific rate:</b> restrict both numerator and denominator to one age group, e.g. deaths in 60–69 ÷ people aged 60–69.",
+        "<b>Cause-specific rate:</b> deaths from one cause ÷ whole mid-year population (denominator is still everyone at risk).",
+        "Whatever restriction is put on the numerator must also go on the denominator.",
+        "Mid-year population approximates the average population at risk during the year.",
+        "India's Sample Registration System (SRS) provides crude death rate, IMR and MMR estimates."
+      ],
+      "cards": [
+        {"f": "Denominator of annual crude death rate?", "b": "Mid-year population of the area."},
+        {"f": "Rule for specific rates?", "b": "Any restriction in the numerator (age, sex, cause) must match the denominator—except cause, where the denominator is the whole population at risk."},
+        {"f": "Worked: 7,200 deaths; mid-year population 900,000. CDR?", "b": "7,200/900,000 × 1,000 = 8 per 1,000 per year."}
+      ],
+      "quiz": [
+        {"q": "Age-specific death rate for 70–79 years uses which denominator?", "o": ["Total population", "All deaths", "Population aged 70–79", "Deaths aged 70–79"], "a": 2, "why": "The denominator must be restricted in the same way as the numerator."},
+        {"q": "A cause-specific death rate for TB divides TB deaths by:", "o": ["TB cases", "Total deaths", "The total mid-year population", "Hospital admissions"], "a": 2, "why": "It is a rate in the whole population at risk; dividing by TB cases would be case fatality."}
+      ],
+      "lesson": "mortality"
+    },
+    {
+      "h": "Proportionate Mortality",
+      "id": "proportionate-mortality",
+      "intro": "Proportionate mortality tells us what share of all deaths is due to one cause. It is not a rate and says nothing about risk. A cause can grow in share simply because other causes fell.",
+      "points": [
+        "<b>Proportionate mortality</b> = deaths from a cause ÷ all deaths in the same period × 100.",
+        "It answers: of those who died, what percent died of this cause?",
+        "If deaths from infections fall, the share due to heart disease rises even if heart disease risk is unchanged.",
+        "Two communities can have the same proportionate mortality from heart disease but different heart-disease death rates if their total death rates differ.",
+        "Useful when the population denominator is unknown, e.g. only hospital death records are available."
+      ],
+      "cards": [
+        {"f": "Is proportionate mortality a rate?", "b": "No, it is a proportion of deaths, with no population denominator."},
+        {"f": "Worked: Community A: all-cause 20/1,000, heart share 30%. Community B: 10/1,000, share 30%. Heart death rates?", "b": "A: 6 per 1,000. B: 3 per 1,000. Same share, double the risk in A."},
+        {"f": "Why may proportionate mortality from cancer rise over time?", "b": "Because other causes (e.g. infections) declined, not necessarily because cancer risk rose."}
+      ],
+      "quiz": [
+        {"q": "Proportionate mortality for heart disease rose from 20% to 35%. You can conclude:", "o": ["Risk of heart disease rose", "Heart disease is a larger share of deaths", "Heart disease incidence doubled", "All-cause mortality fell"], "a": 1, "why": "Only the share changed; risk cannot be judged without rates."}
+      ],
+      "lesson": "mortality"
+    },
+    {
+      "h": "Case-Fatality",
+      "id": "case-fatality",
+      "intro": "Case fatality tells us how deadly a disease is for those who have it. It divides deaths among cases by the number of cases. It is a measure of severity and prognosis, not of risk in the population.",
+      "points": [
+        "<b>Case-fatality (%)</b> = people who die of the disease within a set time after onset/diagnosis ÷ people with the disease × 100.",
+        "The denominator is <b>cases</b>, not the population.",
+        "Best for acute illnesses with a clear time frame (e.g. snakebite, cholera, Nipah).",
+        "A time window should be stated, though often implied.",
+        "<b>Mortality rate vs case-fatality:</b> Mortality = deaths ÷ population. Case-fatality = deaths ÷ cases.",
+        "Example: a disease with 1,000 cases and 20 deaths in a population of 1 lakh: mortality 20 per 100,000; case-fatality 2%."
+      ],
+      "cards": [
+        {"f": "Denominator of case fatality?", "b": "Number of people with the disease (cases)."},
+        {"f": "Worked: 50 cases of Japanese encephalitis, 10 deaths. CFR?", "b": "10/50 = 20%."},
+        {"f": "Which measures severity: mortality rate or CFR?", "b": "Case fatality (it reflects how lethal the disease is among those who get it)."}
+      ],
+      "match": {"q": "Match the measure to its denominator", "pairs": [["Crude death rate", "Mid-year population"], ["Case-fatality", "Number of cases"], ["Proportionate mortality", "Total deaths"], ["Age-specific death rate", "Population of that age group"]]},
+      "quiz": [
+        {"q": "In a district, 400 people got cholera; 8 died. Population 2 lakh. Case fatality?", "o": ["0.004%", "2%", "4 per 1,000", "8 per 2 lakh"], "a": 1, "why": "8/400 = 2%; population is not used in CFR."},
+        {"q": "Rabies has a CFR near 100% but low mortality rate in India. Why?", "o": ["Few cases relative to population", "Poor data", "High vaccine coverage only", "Short incubation"], "a": 0, "why": "Almost all cases die, but cases are few compared with the whole population."}
+      ],
+      "lesson": "mortality"
+    },
+    {
+      "h": "Years of Potential Life Lost",
+      "id": "ypll",
+      "intro": "A death at 20 costs more years of life than a death at 80. YPLL weights deaths by how early they occur. It highlights causes that kill the young, such as injuries.",
+      "points": [
+        "Choose a standard age (the book uses 75 years for the USA).",
+        "For each death before that age: years lost = standard age − age at death.",
+        "Add up years lost across all deaths from a cause.",
+        "Deaths after the standard age contribute zero.",
+        "Injuries and perinatal conditions rank much higher by YPLL than by crude death counts.",
+        "YPLL helps set priorities for prevention, e.g. road-traffic injuries in young Indian adults."
+      ],
+      "cards": [
+        {"f": "YPLL for a death at age 30 (standard 75)?", "b": "75 − 30 = 45 years."},
+        {"f": "Which cause rises most when ranked by YPLL rather than deaths?", "b": "Injuries (and conditions that kill infants and young adults)."},
+        {"f": "Worked: deaths at ages 1, 40 and 80 (standard 75). Total YPLL?", "b": "74 + 35 + 0 = 109 years."}
+      ],
+      "order": {"q": "Steps to compute YPLL for a cause", "items": ["Choose a standard age", "List ages at death from the cause", "Subtract each age at death from the standard", "Set negative values to zero", "Sum the years lost"]},
+      "quiz": [
+        {"q": "Compared with death counts, YPLL gives more weight to:", "o": ["Deaths in old age", "Deaths at young ages", "Hospital deaths", "Cancer only"], "a": 1, "why": "Each early death contributes many years lost."}
+      ]
+    },
+    {
+      "h": "Why Look at Mortality?",
+      "id": "why-mortality",
+      "intro": "Death data are often the only data we have, especially historically or in poor settings. Mortality can stand in for incidence when the disease is nearly always fatal and short. But for long-lasting or curable diseases it misleads.",
+      "points": [
+        "Mortality is a good proxy for incidence when <b>case fatality is high</b> and <b>survival is short</b> (e.g. pancreatic or lung cancer).",
+        "It is a poor proxy for diseases with good survival (e.g. breast or thyroid cancer) or non-fatal conditions (e.g. arthritis).",
+        "Mortality data allow comparisons across countries and over long periods.",
+        "Differences in mortality by race, sex or region can point to gaps in access to care.",
+        "International databases (WHO, IARC) and India's SRS / MCCD reports provide mortality data."
+      ],
+      "cards": [
+        {"f": "When is mortality a good proxy for incidence?", "b": "When the disease is highly fatal and survival is short."},
+        {"f": "Why is breast cancer mortality a poor proxy for incidence?", "b": "Many patients survive for years, so deaths undercount cases."}
+      ],
+      "quiz": [
+        {"q": "Mortality would be the WORST proxy for incidence of:", "o": ["Pancreatic cancer", "Rabies", "Osteoarthritis", "Lung cancer"], "a": 2, "why": "Osteoarthritis rarely causes death, so deaths tell nothing about new cases."}
+      ]
+    },
+    {
+      "h": "Problems With Mortality Data",
+      "id": "problems-mortality-data",
+      "intro": "Mortality statistics depend on death certificates, which are often filled in hurriedly. The recorded 'underlying cause' may be wrong or vague. Changes in coding rules can create false trends.",
+      "points": [
+        "The <b>underlying cause of death</b> is the disease that started the chain of events leading to death; it is what statistics report.",
+        "Certificates list immediate cause, intermediate causes, underlying cause, and other contributing conditions.",
+        "Errors: vague entries (e.g. 'cardiac arrest'), missed diagnoses, and conditions like diabetes often left out.",
+        "Coding follows the <b>International Classification of Diseases (ICD)</b>; revisions (e.g. ICD-9 to ICD-10) can shift counts abruptly.",
+        "Stigma (suicide, HIV) may lead to under-recording.",
+        "India: Medical Certification of Cause of Death (MCCD) covers a minority of deaths; verbal autopsy (e.g. Million Death Study) fills gaps."
+      ],
+      "cards": [
+        {"f": "Which cause is tabulated in mortality statistics?", "b": "The underlying cause of death."},
+        {"f": "Why can ICD revisions mislead trend analysis?", "b": "Changes in classification rules shift deaths between categories, creating artificial jumps."},
+        {"f": "How does India estimate causes for deaths without certificates?", "b": "Verbal autopsy by trained workers, e.g. in the SRS-based Million Death Study."}
+      ],
+      "order": {"q": "Order the causal chain on a death certificate (from start to death)", "items": ["Underlying cause (e.g. long-standing hypertension)", "Intermediate cause (e.g. hypertensive heart disease)", "Immediate cause (e.g. acute left ventricular failure)", "Death"]},
+      "quiz": [
+        {"q": "A sudden fall in deaths coded to one disease in the year ICD changed most likely reflects:", "o": ["A true decline", "A coding artefact", "A new vaccine", "Migration"], "a": 1, "why": "Classification changes can move deaths between categories overnight."}
+      ]
+    },
+    {
+      "h": "Comparing Mortality in Different Populations",
+      "id": "comparing-mortality",
+      "intro": "Crude death rates can mislead when populations differ in age. A retirement town will have a higher crude rate than a young city even if each age group is healthier. Age adjustment removes this distortion.",
+      "points": [
+        "Age is the strongest determinant of death; populations with more elderly have higher crude rates.",
+        "Compare <b>age-specific</b> rates when possible.",
+        "To get one summary number, use <b>age-adjusted (standardised)</b> rates.",
+        "Two methods: <b>direct</b> (apply each population's age-specific rates to a standard population) and <b>indirect</b> (apply standard rates to the study population → SMR).",
+        "Example: Kerala has an older population than Bihar, so crude death rates alone can make Kerala look worse."
+      ],
+      "cards": [
+        {"f": "Why can crude rates mislead?", "b": "Differences in age structure confound the comparison."},
+        {"f": "Two methods of age adjustment?", "b": "Direct standardisation and indirect standardisation (SMR)."}
+      ],
+      "quiz": [
+        {"q": "Kerala's crude death rate is higher than a younger state's. To compare fairly, you should:", "o": ["Use proportionate mortality", "Age-adjust the rates", "Use case fatality", "Ignore age"], "a": 1, "why": "Age adjustment removes the effect of different age structures."}
+      ]
+    },
+    {
+      "h": "Direct Age Adjustment",
+      "id": "direct-adjustment",
+      "intro": "In direct adjustment we ask: how many deaths would each population have if both had the same, standard age structure? We apply each population's age-specific rates to one standard population.",
+      "points": [
+        "Need: age-specific death rates for each population being compared.",
+        "Choose a standard population (e.g. both populations combined, or WHO world standard).",
+        "Multiply each age-specific rate by the standard population in that age group → expected deaths.",
+        "Sum expected deaths across ages; divide by total standard population → age-adjusted rate.",
+        "Adjusted rates are <b>fictitious</b>: useful only for comparison, not as real rates.",
+        "The choice of standard changes the numbers but usually not the direction of the comparison."
+      ],
+      "cards": [
+        {"f": "What do you need from each population for direct adjustment?", "b": "Its age-specific death rates."},
+        {"f": "Is an age-adjusted rate a 'real' rate?", "b": "No, it is hypothetical and only meaningful for comparison."},
+        {"f": "Worked: standard has 1,000 young + 1,000 old. Rates: young 2/1,000, old 20/1,000. Adjusted rate?", "b": "Expected = 2 + 20 = 22 deaths / 2,000 = 11 per 1,000."}
+      ],
+      "order": {"q": "Order the steps of direct standardisation", "items": ["Obtain age-specific rates in each population", "Choose a standard population", "Multiply rates by standard population in each age group", "Sum expected deaths", "Divide by total standard population"]},
+      "quiz": [
+        {"q": "Direct standardisation requires:", "o": ["Only total deaths", "Age-specific rates of the study populations", "SMR", "Case fatality"], "a": 1, "why": "These rates are applied to the standard population."},
+        {"q": "Changing the standard population will:", "o": ["Reverse all conclusions", "Change the adjusted values but usually not the comparison", "Make rates real", "Remove the need for age data"], "a": 1, "why": "Adjusted rates shift with the standard, but relative ranking usually holds."}
+      ],
+      "lesson": "stddirect"
+    },
+    {
+      "h": "Indirect Age Adjustment (Standardized Mortality Ratio)",
+      "id": "indirect-smr",
+      "intro": "When age-specific rates of the study group are unknown or unstable (small numbers), we reverse the logic. We apply standard rates to the study population's age structure to find expected deaths, then compare with observed deaths.",
+      "points": [
+        "Need: age structure of the study group, its total observed deaths, and age-specific rates from a standard population.",
+        "Expected deaths = Σ (standard rate × study population in each age group).",
+        "<b>SMR = observed deaths ÷ expected deaths</b> (often × 100).",
+        "SMR > 1 (or >100): more deaths than expected; SMR < 1: fewer.",
+        "Common in occupational studies, e.g. mortality in miners or pesticide sprayers compared with the general population.",
+        "SMRs of two study groups should not be compared with each other directly, because each uses its own age structure.",
+        "<b>Healthy worker effect:</b> employed people are healthier than the general population, so SMRs in workers tend to be below 1."
+      ],
+      "cards": [
+        {"f": "Formula for SMR?", "b": "Observed deaths ÷ expected deaths (× 100)."},
+        {"f": "Worked: 60 deaths observed in mica miners; 40 expected from state rates. SMR?", "b": "60/40 = 1.5 (150): 50% excess mortality."},
+        {"f": "When prefer indirect over direct?", "b": "When study group's age-specific rates are unknown or based on small numbers."},
+        {"f": "What is the healthy worker effect?", "b": "Workers are fitter than the general population, lowering their SMR and hiding hazards."}
+      ],
+      "quiz": [
+        {"q": "SMR of 80 means:", "o": ["80 deaths", "20% fewer deaths than expected", "80% more deaths than expected", "Case fatality 80%"], "a": 1, "why": "Observed is 80% of expected, i.e. 20% fewer."},
+        {"q": "Why can't SMRs of two industries be compared directly?", "o": ["They use different standards", "Each is weighted by its own age structure", "SMR is always 1", "They are crude rates"], "a": 1, "why": "Expected deaths depend on each group's own age distribution."}
+      ],
+      "lesson": "stdindirect"
+    },
+    {
+      "h": "The Cohort Effect",
+      "id": "cohort-effect",
+      "intro": "People born in the same period share exposures that follow them through life. A cross-sectional look at rates by age can then mislead. Following each birth cohort separately reveals the true pattern.",
+      "points": [
+        "A <b>birth cohort</b> is a group born in the same period.",
+        "A <b>cohort effect</b> is a change in disease rates linked to year of birth, reflecting shared early-life exposures.",
+        "Cross-sectional data (all ages at one time) may show a false age peak when later cohorts have higher exposure.",
+        "Example in the book: US obesity prevalence laid out by age (rows) and survey period (columns); reading along the diagonals follows each birth cohort.",
+        "Obesity prevalence has risen in each successive birth cohort, so younger generations reach a given prevalence at earlier ages.",
+        "Analyse by cohort when exposures change over generations (e.g. tobacco, diet)."
+      ],
+      "cards": [
+        {"f": "Define cohort effect.", "b": "Variation in disease risk by period of birth due to exposures shared by that generation."},
+        {"f": "How to detect a cohort effect?", "b": "Plot age-specific rates by year of birth (cohort analysis) rather than by calendar year."}
+      ],
+      "quiz": [
+        {"q": "A cross-sectional survey shows lung cancer peaking at 60–69, but cohort analysis shows rates rising with age in every cohort. The cross-sectional peak is due to:", "o": ["Biological ageing", "Cohort effect from different smoking histories", "Random error", "Case fatality"], "a": 1, "why": "Older cohorts smoked less, creating a false peak in cross-sectional data."}
+      ]
+    },
+    {
+      "h": "Interpreting Observed Changes in Mortality",
+      "id": "interpreting-changes",
+      "intro": "Before accepting that mortality truly rose or fell, consider artefacts. Changes in counting, classification or population can mimic real change.",
+      "points": [
+        "<b>Artefactual explanations:</b> errors in numerator (diagnosis, coding, ICD revision) or denominator (census errors).",
+        "<b>Real explanations:</b> changes in age structure, incidence, survival (better treatment), or disease severity.",
+        "Check whether change is in incidence or in survival: falling mortality could mean fewer cases or better treatment.",
+        "Apply this checklist to any trend, e.g. a fall in reported maternal deaths in a state."
+      ],
+      "cards": [
+        {"f": "Two broad groups of explanations for a mortality trend?", "b": "Artefactual (data errors, coding) and real (age structure, incidence, survival changes)."},
+        {"f": "A fall in mortality with no change in incidence suggests…?", "b": "Improved survival (e.g. better treatment)."}
+      ],
+      "match": {"q": "Artefact or real change?", "pairs": [["New ICD coding rules", "Artefact"], ["Census undercount", "Artefact"], ["Better thrombolysis for MI", "Real – survival"], ["Ageing population", "Real – age structure"]]},
+      "quiz": [
+        {"q": "Which is an artefactual cause of a rise in cancer deaths?", "o": ["More smoking", "Better diagnosis recording cancer on certificates", "Ageing population", "Rising incidence"], "a": 1, "why": "Better recording increases counts without any change in true risk."}
+      ]
+    },
+    {
+      "h": "Other Measures of the Impact of Disease",
+      "id": "other-measures",
+      "intro": "Death is not the only burden. Many diseases cause pain, disability and lost productivity. Measures like quality of life and DALYs capture this wider impact and help compare diseases.",
+      "points": [
+        "<b>Quality of life</b> measures capture function, symptoms and well-being; tools include generic and disease-specific questionnaires.",
+        "QoL measures are subjective and culture-dependent, so they must be validated locally.",
+        "<b>DALY (disability-adjusted life year):</b> one lost year of healthy life; DALY = YLL (years of life lost) + YLD (years lived with disability).",
+        "DALYs allow comparison of fatal and non-fatal conditions on one scale, as in WHO Global Health Estimates and the India State-Level Disease Burden Initiative.",
+        "In low-income countries, many leading causes of DALYs affect young children (e.g. neonatal conditions, diarrhoea, lower respiratory infection)."
+      ],
+      "cards": [
+        {"f": "DALY formula?", "b": "DALY = YLL + YLD."},
+        {"f": "What does one DALY represent?", "b": "One year of healthy life lost."},
+        {"f": "Why use DALYs over deaths?", "b": "They count disability as well as early death, so non-fatal conditions like depression are visible."}
+      ],
+      "quiz": [
+        {"q": "Depression causes few deaths but ranks high in disease burden. Which measure shows this?", "o": ["Crude death rate", "DALY", "Case fatality", "SMR"], "a": 1, "why": "DALYs include years lived with disability."}
+      ]
+    },
+    {
+      "h": "Projecting the Future Burden of Disease",
+      "id": "projecting-burden",
+      "intro": "Planners need to know what the disease picture will look like in 10–20 years. Projections combine current burden with expected changes in population, risk factors and care.",
+      "points": [
+        "Projections use current age-specific rates plus expected population ageing and risk-factor trends.",
+        "The Global Burden of Disease project projects shifts from communicable to non-communicable conditions worldwide.",
+        "Ischaemic heart disease, stroke and COPD are expected to remain leading causes.",
+        "Projections are only as good as their assumptions; unexpected events (e.g. COVID-19) can upset them.",
+        "For India, ageing and urbanisation will raise the NCD and dementia burden."
+      ],
+      "cards": [
+        {"f": "Main inputs to disease burden projections?", "b": "Current burden, demographic change (ageing), and trends in risk factors and care."},
+        {"f": "Main weakness of projections?", "b": "They depend on assumptions that may not hold."}
+      ],
+      "quiz": [
+        {"q": "Why will India's NCD burden grow even if age-specific rates stay constant?", "o": ["Vaccines", "Population ageing", "Better data", "Lower fertility has no effect"], "a": 1, "why": "More people reach older ages where NCD rates are highest."}
+      ]
+    }
+  ]
+}

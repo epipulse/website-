@@ -5,7 +5,7 @@ toc: false
 title-block-banner: false
 ---
 
-<link rel="stylesheet" href="biostats/biostats.css?v=1">
+<link rel="stylesheet" href="biostats/biostats.css?v=2">
 <style>:root{--bc:#16a34a;--bt:#e9f7ee}</style>
 
 ```{=html}
@@ -18,5 +18,5 @@ title-block-banner: false
 ```
 
 <script src="biostats/stats.js?v=1"></script>
-<script src="biostats/engine.js?v=1"></script>
+<script src="biostats/engine.js?v=2"></script>
 <script src="biostats/l-compare.js?v=1"></script>

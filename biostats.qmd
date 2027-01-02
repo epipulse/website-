@@ -4,7 +4,7 @@ description: "An interactive course in medical biostatistics: which test to use 
 toc: false
 ---
 
-<link rel="stylesheet" href="biostats/biostats.css?v=1">
+<link rel="stylesheet" href="biostats/biostats.css?v=2">
 <style>:root{--bc:#7c3aed;--bt:#f1ebfd}</style>
 
 ```{=html}
@@ -17,5 +17,5 @@ toc: false
 ```
 
 <script src="biostats/stats.js?v=1"></script>
-<script src="biostats/engine.js?v=1"></script>
+<script src="biostats/engine.js?v=2"></script>
 <script src="biostats/hub.js?v=1"></script>

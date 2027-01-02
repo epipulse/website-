@@ -1,0 +1,4108 @@
+{
+ "id": "spm-15",
+ "book": "park",
+ "n": 15,
+ "title": "Environment and Health",
+ "summary": "How water, air, light, noise, radiation, climate, housing, wastes, excreta, insects and rodents shape community health – and the practical standards, calculations and control measures used to make the environment safe.",
+ "news": [
+  "drinking water",
+  "jal jeevan mission",
+  "swachh bharat",
+  "air pollution",
+  "air quality index",
+  "pm2.5",
+  "noise pollution",
+  "heatwave",
+  "heat stroke",
+  "climate change",
+  "radiation",
+  "arsenic",
+  "fluorosis",
+  "sewage treatment",
+  "solid waste management",
+  "open defecation",
+  "dengue",
+  "malaria",
+  "kala-azar",
+  "scrub typhus",
+  "insecticide resistance",
+  "rodent control",
+  "zoonoses",
+  "one health",
+  "rainwater harvesting"
+ ],
+ "pages": "PDF pages 837–919",
+ "sections": [
+  {
+   "h": "Environment and Health",
+   "id": "introduction",
+   "intro": "Park treats the environment as everything outside the human body: living and non-living, material and social. A large part of ill-health in India traces back to unsafe water, dirty surroundings, poor housing, insects and rodents. Fixing these is the first step of any health programme.",
+   "points": [
+    "Three linked components: <b>physical</b> (water, air, soil, housing, wastes, radiation), <b>biological</b> (microbes, insects, rodents, plants and animals) and <b>social</b> (customs, income, occupation, religion).",
+    "WHO sees <b>environmental sanitation</b> as controlling every factor in the physical surroundings that harms, or could harm, a person's development, health or survival.",
+    "Sanitation once meant only latrines; today it covers the whole task of shaping the environment to prevent disease. The modern term is <b>environmental health</b>, and it needs doctors, engineers, town planners, sociologists, economists and health inspectors working together.",
+    "New problems keep replacing old ones: urban air pollution, industrial wastes, radioactive contamination and rapid urbanisation.",
+    "Global picture in 2020: about <b>74%</b> of people had safely managed drinking water and only <b>54%</b> had safely managed sanitation; 2.3 billion (29%) had no basic handwashing facility at home (per Park 27th ed.; check current JMP data).",
+    "About <b>44%</b> of household wastewater was released without safe treatment (2020 estimate).",
+    "Diarrhoea and intestinal worms, both tied to poor water and sanitation, make up roughly a tenth of the disease burden in developing countries.",
+    "Because well over 65% of Indians live in villages, India's sanitation problem is largely one of <b>rural sanitation</b> (per Park 27th ed.; check current census figures)."
+   ],
+   "cards": [
+    {
+     "f": "Three components of the environment?",
+     "b": "Physical, biological and social."
+    },
+    {
+     "f": "Why is 'environmental health' preferred to 'sanitation'?",
+     "b": "Sanitation came to mean latrines; environmental health covers all physical, chemical and biological hazards and needs a multidisciplinary team."
+    },
+    {
+     "f": "Year of the UN Conference on the Human Environment?",
+     "b": "1972 (Stockholm)."
+    },
+    {
+     "f": "Share of global population with safely managed sanitation (2020)?",
+     "b": "About 54%."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which of the following belongs to the SOCIAL component of the environment?",
+     "o": [
+      "Radiation",
+      "Rodents",
+      "Occupation",
+      "Soil"
+     ],
+     "a": 2,
+     "why": "Customs, income, occupation and religion make up the social environment."
+    },
+    {
+     "q": "Around what proportion of the world had safely managed drinking water in 2020?",
+     "o": [
+      "54%",
+      "64%",
+      "74%",
+      "94%"
+     ],
+     "a": 2,
+     "why": "About 74% had safely managed water; sanitation lagged at 54%."
+    }
+   ],
+   "match": {
+    "q": "Match the factor to its environmental component",
+    "pairs": [
+     [
+      "Housing",
+      "Physical"
+     ],
+     [
+      "Insect vectors",
+      "Biological"
+     ],
+     [
+      "Customs and habits",
+      "Social"
+     ],
+     [
+      "Radiation",
+      "Physical"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Water",
+   "id": "water",
+   "intro": "No community can be healthy without enough safe water close to home. Water must be both <b>safe</b> (no germs or toxic chemicals) and <b>wholesome</b> (pleasant and usable). Quantity matters as much as quality, because hygiene is impossible without plenty of water.",
+   "points": [
+    "Safe and wholesome water is: free of pathogens, free of harmful chemicals, free of colour and odour (pleasant to taste) and fit for household use. Water failing any of these is called polluted.",
+    "Bare survival needs about <b>2 litres per person per day</b> of drinking water.",
+    "An urban supply of <b>150–200 litres per capita per day</b> is considered adequate for all domestic needs.",
+    "India's rural target in Park is <b>40 lpcd</b> (per Park 27th ed.; check current guidelines – the Jal Jeevan Mission norm is 55 lpcd).",
+    "Uses: domestic, public (streets, fountains, fire-fighting, pools), industrial, agricultural, power generation, and carrying away wastes.",
+    "A source must give enough water now and for the design period (10–50 years ahead), and its quality must be acceptable. <b>Safe yield</b> = the yield available for 95% of the year.",
+    "In 1981 the 34th World Health Assembly called safe drinking water a basic element of primary health care; the MDGs also included water and sanitation."
+   ],
+   "cards": [
+    {
+     "f": "Four features of safe and wholesome water?",
+     "b": "No pathogens, no harmful chemicals, no colour or odour, usable for domestic purposes."
+    },
+    {
+     "f": "Physiological daily drinking water need?",
+     "b": "About 2 litres per head."
+    },
+    {
+     "f": "Adequate urban domestic supply?",
+     "b": "150–200 litres per capita per day."
+    },
+    {
+     "f": "Define safe yield of a source.",
+     "b": "The yield that is reliably available for 95% of the year."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "An adequate urban domestic water supply per person per day is:",
+     "o": [
+      "40 litres",
+      "70–100 litres",
+      "150–200 litres",
+      "300–400 litres"
+     ],
+     "a": 2,
+     "why": "Park gives 150–200 lpcd for all urban domestic uses."
+    },
+    {
+     "q": "'Safe yield' of a water source refers to the yield available for:",
+     "o": [
+      "50% of the year",
+      "75% of the year",
+      "95% of the year",
+      "The driest month only"
+     ],
+     "a": 2,
+     "why": "By definition it is the yield you can count on for 95% of the year."
+    }
+   ]
+  },
+  {
+   "h": "Sources of water supply",
+   "id": "sources",
+   "intro": "Water can be tapped at any point of the water cycle. Park groups sources into three: <b>rain</b>, <b>surface water</b> and <b>ground water</b>. Each carries its own typical impurities.",
+   "points": [
+    "<b>Rain</b> is the purest natural water: clear, very soft (only about 0.0005% dissolved solids) and germ-free in clean areas. Being soft it attacks lead pipes. Passing through dirty air it picks up dust, soot, microbes and gases; sulphur and nitrogen oxides make <b>acid rain</b>.",
+    "<b>Impounding reservoirs</b> (artificial lakes, dams) give fairly good, soft water; the land draining into them is the <b>catchment area</b> and must be kept free of people and cattle. Algae can grow with long storage. Mumbai, Chennai and Nagpur use them.",
+    "<b>Rivers</b> are always grossly polluted by sewage, industrial waste, farm drainage, bathing and disposal of the dead. Natural self-purification (dilution, sedimentation, sunlight, oxidation) is never enough – treatment is essential. Delhi, Kolkata and Allahabad draw river water.",
+    "<b>Tanks</b> (village ponds) are exposed to every kind of contamination and are dangerous sources. Improvements: raised edges, fencing, no one entering the water (guineaworm risk), a raised platform for drawing water, regular weeding and cleaning at the end of the dry season. Sand filtration plus chlorine helps most.",
+    "<b>Sea water</b> holds about 3.5% salts; desalting is costly and used only where nothing else exists.",
+    "<b>Ground water</b> is filtered by the soil itself. Pros: usually pathogen-free, often needs no treatment, reliable in dry season, less exposed to contamination. Cons: high mineral content (hardness) and the need for pumping.",
+    "Most Indian cities depend on surface water, which has a high chance of organic, bacterial and viral contamination."
+   ],
+   "cards": [
+    {
+     "f": "Purest natural water?",
+     "b": "Rain water."
+    },
+    {
+     "f": "Why can rain water be a problem for plumbing?",
+     "b": "It is very soft and corrodes (dissolves) lead pipes."
+    },
+    {
+     "f": "What is a catchment area?",
+     "b": "The land that drains into an impounding reservoir."
+    },
+    {
+     "f": "Two disadvantages of ground water?",
+     "b": "Hardness (high minerals) and need for pumping/lifting."
+    },
+    {
+     "f": "Why must no one step into a village tank?",
+     "b": "It spreads contamination, notably guineaworm infestation."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The chief drawback of river water as a source is that it is:",
+     "o": [
+      "Too hard",
+      "Always grossly polluted",
+      "Too acidic",
+      "Radioactive"
+     ],
+     "a": 1,
+     "why": "Rivers receive sewage and wastes from upstream users and must be treated."
+    },
+    {
+     "q": "Which is an ADVANTAGE of ground water over surface water?",
+     "o": [
+      "Soft water",
+      "No pumping needed",
+      "Likely to be free of pathogens",
+      "Low mineral content"
+     ],
+     "a": 2,
+     "why": "The soil filters ground water, so it is usually free of pathogenic agents."
+    }
+   ],
+   "match": {
+    "q": "Match the source to its typical feature",
+    "pairs": [
+     [
+      "Rain water",
+      "Purest, very soft"
+     ],
+     [
+      "Impounding reservoir",
+      "Catchment area to protect"
+     ],
+     [
+      "River",
+      "Grossly polluted"
+     ],
+     [
+      "Ground water",
+      "Hard but usually germ-free"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Wells and springs",
+   "id": "wells",
+   "intro": "Wells remain a key rural source in India. A <b>shallow well</b> draws from above the first impervious layer; a <b>deep well</b> draws from below it. Only a properly sited and protected <b>sanitary well</b> can be trusted.",
+   "points": [
+    "Shallow well: moderately hard, often grossly contaminated, may dry in summer. Deep well: harder, purer water, constant supply. Most Indian wells are shallow.",
+    "<b>Artesian wells</b> are deep wells where water rises under pressure between two impervious layers (rare in India). Near the sea, <b>saline intrusion</b> can make wells brackish.",
+    "Dug wells may be katcha (unlined) or pucca (masonry). <b>Step wells</b> allow direct body contact with the water and are a hazard.",
+    "<b>Sanitary well – location:</b> at least <b>15 m (50 ft)</b> from any source of contamination, on higher ground, and no user should carry water more than about <b>100 m</b>.",
+    "<b>Construction:</b> lining in cement for at least <b>6 m (20 ft)</b> and raised 60–90 cm above ground; parapet about <b>70–75 cm</b>; sloping concrete platform extending at least <b>1 m</b>; pucca drain to a soak pit beyond the cone of filtration; concrete cover; hand-pump.",
+    "Simply covering an open well and fitting a pump both sharply improve bacteriological quality. Consumers must avoid washing, bathing and using private ropes and buckets at the well.",
+    "<b>Tube wells</b>: a galvanised pipe with a strainer and hand-pump; keep 15 m around it free of wastes. They usually last 5–10 years. Deep bored tube wells are ideal but costly (Chandigarh relies on them).",
+    "<b>Springs</b>: ground water that surfaces naturally. Shallow springs dry in summer; deep springs flow steadily. They need protective structures."
+   ],
+   "table": {
+    "head": [
+     "Feature",
+     "Shallow well",
+     "Deep well"
+    ],
+    "rows": [
+     [
+      "Taps water from",
+      "Above first impervious layer",
+      "Below first impervious layer"
+     ],
+     [
+      "Hardness",
+      "Moderate",
+      "Greater"
+     ],
+     [
+      "Bacteriological quality",
+      "Often badly contaminated",
+      "Purer"
+     ],
+     [
+      "Yield",
+      "May dry in summer",
+      "Steady supply"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Minimum distance of a sanitary well from a source of contamination?",
+     "b": "15 m (50 feet)."
+    },
+    {
+     "f": "Minimum depth of well lining?",
+     "b": "At least 6 m (20 feet)."
+    },
+    {
+     "f": "Height of the parapet wall of a sanitary well?",
+     "b": "About 70–75 cm (28 inches)."
+    },
+    {
+     "f": "Usual life of a shallow tube well?",
+     "b": "5–10 years."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A sanitary well should be at least how far from a latrine?",
+     "o": [
+      "5 m",
+      "10 m",
+      "15 m",
+      "50 m"
+     ],
+     "a": 2,
+     "why": "15 m (50 ft) is the recommended minimum distance from sources of contamination."
+    },
+    {
+     "q": "A deep well is one that:",
+     "o": [
+      "Is more than 30 m deep",
+      "Taps water below the first impervious layer",
+      "Has a hand pump",
+      "Is machine dug"
+     ],
+     "a": 1,
+     "why": "Depth in metres is not the criterion; the impervious layer is."
+    }
+   ],
+   "order": {
+    "q": "Arrange the parts of a sanitary well from the water upward/outward",
+    "items": [
+     "Lining of at least 6 m below ground",
+     "Lining raised 60–90 cm above ground",
+     "Parapet wall about 70–75 cm",
+     "Platform extending at least 1 m",
+     "Drain to a soak pit"
+    ]
+   }
+  },
+  {
+   "h": "Water Pollution",
+   "id": "water-pollution",
+   "intro": "Water in nature is never perfectly pure. Natural impurities (gases, minerals, silt) are usually harmless; the real danger comes from human activity. Pollution can also enter after treatment, through leaky pipes and cross-connections.",
+   "points": [
+    "Human sources: <b>sewage</b> (organic matter and pathogens), <b>industrial wastes</b> (metals, synthetic chemicals), <b>agricultural run-off</b> (fertilisers, pesticides) and <b>physical</b> pollutants (heat, radioactivity).",
+    "Indicators of pollution: suspended solids, BOD at 20°C, chlorides, nitrogen and phosphorus, and loss of dissolved oxygen.",
+    "Water-borne diseases due to an infective agent – viral: hepatitis A and E, polio, rotavirus; bacterial: typhoid, paratyphoid, bacillary dysentery, <i>E. coli</i> diarrhoea, cholera; protozoal: amoebiasis, giardiasis; helminthic: roundworm, threadworm, hydatid; leptospiral: Weil's disease.",
+    "Diseases due to an aquatic host – <b>snail</b>: schistosomiasis; <b>Cyclops</b>: guineaworm and fish tapeworm.",
+    "Chemical pollutants (detergents, cyanides, heavy metals, dyes, pesticides) worry us mainly for long-term, low-level effects and may build up in fish.",
+    "Other links: fluoride near 1 mg/L protects teeth but excess mottles enamel; high nitrate causes <b>methaemoglobinaemia</b> (blue baby); hard water may protect against cardiovascular disease.",
+    "Water-washed diseases (too little water for hygiene): shigellosis, trachoma, conjunctivitis, scabies. Water-related insect vectors: malaria, filaria, arboviruses, onchocerciasis, sleeping sickness.",
+    "India passed the <b>Water (Prevention and Control of Pollution) Act, 1974</b>, creating Central and State Pollution Control Boards."
+   ],
+   "cards": [
+    {
+     "f": "Year of India's Water (Prevention and Control of Pollution) Act?",
+     "b": "1974."
+    },
+    {
+     "f": "High nitrate in water causes?",
+     "b": "Methaemoglobinaemia (infant cyanosis)."
+    },
+    {
+     "f": "Two diseases with Cyclops as aquatic host?",
+     "b": "Guineaworm disease and fish tapeworm (D. latum)."
+    },
+    {
+     "f": "Name two viral water-borne diseases.",
+     "b": "Hepatitis A, hepatitis E, polio, rotavirus diarrhoea (any two)."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Schistosomiasis is a water-related disease transmitted through which aquatic host?",
+     "o": [
+      "Cyclops",
+      "Snail",
+      "Fish",
+      "Mosquito larva"
+     ],
+     "a": 1,
+     "why": "Snails are the intermediate host of schistosomes."
+    },
+    {
+     "q": "Which Act controls water pollution in India?",
+     "o": [
+      "Environment Protection Act 1986",
+      "Water Act 1974",
+      "Air Act 1981",
+      "Factories Act 1948"
+     ],
+     "a": 1,
+     "why": "India's Water Act dates from 1974."
+    }
+   ],
+   "match": {
+    "q": "Match the water-borne disease to its agent type",
+    "pairs": [
+     [
+      "Hepatitis E",
+      "Viral"
+     ],
+     [
+      "Cholera",
+      "Bacterial"
+     ],
+     [
+      "Giardiasis",
+      "Protozoal"
+     ],
+     [
+      "Weil's disease",
+      "Leptospiral"
+     ],
+     [
+      "Guineaworm",
+      "Aquatic host: Cyclops"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Purification of Water (large scale)",
+   "id": "purification-large",
+   "intro": "City water works clean water in three stages: <b>storage</b>, <b>filtration</b> and <b>disinfection</b>. Ground water may need only disinfection; turbid river water needs the full sequence. Two filter types exist: slow sand (biological) and rapid sand (mechanical).",
+   "points": [
+    "<b>Storage</b> gives natural purification: about 90% of suspended matter settles in 24 hours; ammonia falls and nitrates rise; total bacteria drop by about 90% in the first 5–7 days. Ideal storage of river water: <b>10–14 days</b> (longer storage lets algae grow).",
+    "<b>Filtration</b> removes 98–99% of bacteria.",
+    "<b>Slow sand filter</b> (first used 1804, Scotland): supernatant water 1–1.5 m, sand bed about 1 m (effective grain size 0.2–0.3 mm) on 30–40 cm gravel, under-drains and control valves including a Venturi meter. Filtration rate 0.1–0.4 m³/m²/hour.",
+    "The <b>vital layer</b> (Schmutzdecke, zoogleal or biological layer) is the working core of slow sand filtration. It forms in a few days ('ripening'), reaches 2–3 cm into the sand, removes organic matter and bacteria and oxidises ammonia to nitrate.",
+    "When loss of head passes about 1.3 m the filter is cleaned by <b>scraping</b> the top 1–2 cm of sand. Slow sand filters cut total bacteria by 99.9–99.99% and <i>E. coli</i> by 99–99.9%.",
+    "<b>Rapid sand filter</b> (first in USA, 1885; gravity type e.g. Paterson, pressure type e.g. Candy): coagulation with alum (5–40 mg/L), rapid mixing, flocculation (~30 min, paddles 2–4 rpm), sedimentation (2–6 h), then filtration at 5–15 m³/m²/hour through sand of 0.4–0.7 mm.",
+    "Rapid filters are cleaned by <b>backwashing</b> when loss of head nears 7–8 feet (takes about 15 minutes, daily or weekly).",
+    "Advantages of rapid over slow: treats raw water directly, less space, filters 40–50 times faster, easy washing, flexible operation."
+   ],
+   "table": {
+    "head": [
+     "Feature",
+     "Slow sand filter",
+     "Rapid sand filter"
+    ],
+    "rows": [
+     [
+      "Nature",
+      "Biological",
+      "Mechanical"
+     ],
+     [
+      "Pre-treatment",
+      "Plain storage/sedimentation",
+      "Coagulation with alum, flocculation, sedimentation"
+     ],
+     [
+      "Sand grain size",
+      "0.2–0.3 mm",
+      "0.4–0.7 mm"
+     ],
+     [
+      "Rate of filtration",
+      "0.1–0.4 m³/m²/h",
+      "5–15 m³/m²/h"
+     ],
+     [
+      "Cleaning",
+      "Scraping top 1–2 cm of sand",
+      "Backwashing"
+     ],
+     [
+      "Space needed",
+      "Large",
+      "Small"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "The 'heart' of a slow sand filter?",
+     "b": "The vital layer (Schmutzdecke / zoogleal layer)."
+    },
+    {
+     "f": "Optimum storage period for river water?",
+     "b": "10–14 days."
+    },
+    {
+     "f": "Coagulant used in rapid sand filtration and its dose?",
+     "b": "Alum, 5–40 mg/L depending on turbidity, colour, temperature and pH."
+    },
+    {
+     "f": "How is a rapid sand filter cleaned?",
+     "b": "By backwashing – reversing the flow of water through the bed."
+    },
+    {
+     "f": "Loss of head at which a slow sand filter becomes uneconomical?",
+     "b": "About 1.3 metres."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The Schmutzdecke is found in:",
+     "o": [
+      "Rapid sand filter",
+      "Slow sand filter",
+      "Septic tank",
+      "Activated sludge tank"
+     ],
+     "a": 1,
+     "why": "It is the biological vital layer on the surface of a slow sand filter."
+    },
+    {
+     "q": "How much faster does a rapid sand filter work compared with a slow sand filter?",
+     "o": [
+      "2–3 times",
+      "10 times",
+      "40–50 times",
+      "500 times"
+     ],
+     "a": 2,
+     "why": "Rapid filters run roughly 40–50 times faster than slow ones."
+    },
+    {
+     "q": "Storage of river water reduces total bacterial count by about 90% in the first:",
+     "o": [
+      "24 hours",
+      "5–7 days",
+      "3 weeks",
+      "2 months"
+     ],
+     "a": 1,
+     "why": "The biological benefit of storage is a 90% fall in bacteria within 5–7 days."
+    }
+   ],
+   "order": {
+    "q": "Put the steps of rapid sand filtration in order",
+    "items": [
+     "Coagulation with alum",
+     "Rapid mixing",
+     "Flocculation",
+     "Sedimentation",
+     "Rapid sand filtration",
+     "Chlorination and storage"
+    ]
+   }
+  },
+  {
+   "h": "Chlorination",
+   "id": "chlorination",
+   "intro": "In water works, disinfection essentially means chlorination. Chlorine <b>supplements</b> filtration but does not replace it. The key idea is to satisfy the water's chlorine demand and still leave a free residual.",
+   "points": [
+    "A good disinfectant kills pathogens in the available contact time, leaves no toxic by-products, is cheap and easy to apply, leaves a <b>residual</b>, and can be measured simply.",
+    "Chlorine kills bacteria but has little effect on spores, protozoal cysts, helminth ova and some viruses (polio, hepatitis) except at high doses. It also oxidises iron, manganese and H₂S, removes some tastes, controls algae and aids coagulation.",
+    "Chemistry: Cl₂ + H₂O → HCl + <b>HOCl</b>; HOCl ⇌ H⁺ + OCl⁻. Hypochlorous acid is 70–80 times more germicidal than hypochlorite ion. Chlorine works best near <b>pH 7</b>; above pH 8.5 about 90% is ionised and disinfection is unreliable.",
+    "Rules: water must be clear (turbidity blocks chlorine); estimate chlorine demand; allow at least <b>1 hour</b> contact; aim for free residual <b>0.5 mg/L</b> after one hour.",
+    "<b>Chlorine demand</b> = chlorine added minus residual left after a set contact time (usually 60 min). <b>Correct dose</b> = chlorine demand + 0.5 mg/L free residual.",
+    "<b>Break-point</b>: the point at which demand is met and free chlorine starts to appear; break-point chlorination is controlled superchlorination. <b>Superchlorination</b> with later dechlorination suits heavily polluted, variable waters.",
+    "Forms for large supplies: chlorine gas (first choice, applied with a chloronome such as Paterson's), chloramines (slower, more persistent, fewer tastes) and perchloron/HTH (60–70% available chlorine).",
+    "<b>Orthotolidine (OT) test</b>: 0.1 ml reagent to 1 ml water; yellow colour read within 10 seconds = free chlorine; reading after 15–20 min = free + combined. <b>OTA test</b> separates free and combined chlorine and removes errors from nitrites, iron and manganese."
+   ],
+   "cards": [
+    {
+     "f": "Recommended free residual chlorine after 1 hour?",
+     "b": "0.5 mg/L."
+    },
+    {
+     "f": "Formula for the correct chlorine dose?",
+     "b": "Chlorine demand + 0.5 mg/L free residual."
+    },
+    {
+     "f": "Which chlorine species is the main disinfectant?",
+     "b": "Hypochlorous acid (HOCl), 70–80 times more effective than OCl⁻."
+    },
+    {
+     "f": "Best pH for chlorination?",
+     "b": "Around 7; unreliable above 8.5."
+    },
+    {
+     "f": "Worked example: chlorine demand 1.2 mg/L. What dose?",
+     "b": "1.2 + 0.5 = 1.7 mg/L."
+    },
+    {
+     "f": "Which test measures free and combined chlorine separately?",
+     "b": "Orthotolidine-arsenite (OTA) test."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Chlorine demand of a water is 0.8 mg/L. The dose to apply is:",
+     "o": [
+      "0.5 mg/L",
+      "0.8 mg/L",
+      "1.3 mg/L",
+      "2.0 mg/L"
+     ],
+     "a": 2,
+     "why": "Dose = demand (0.8) + free residual (0.5) = 1.3 mg/L."
+    },
+    {
+     "q": "In the OT test, free chlorine is read:",
+     "o": [
+      "Within 10 seconds",
+      "After 5 minutes",
+      "After 15–20 minutes",
+      "After 1 hour"
+     ],
+     "a": 0,
+     "why": "OT reacts instantly with free chlorine; later colour includes combined chlorine."
+    },
+    {
+     "q": "Chlorination becomes unreliable when pH exceeds:",
+     "o": [
+      "6.0",
+      "7.0",
+      "7.5",
+      "8.5"
+     ],
+     "a": 3,
+     "why": "Above pH 8.5 about 90% of HOCl ionises to the weaker OCl⁻."
+    }
+   ]
+  },
+  {
+   "h": "Other disinfectants and membrane processes",
+   "id": "ozone-membranes",
+   "intro": "Chlorination can form halogenated by-products, some suspected to cause cancer, so alternatives are studied. <b>Ozone</b> is the most promising, and UV is a useful partner. Membrane methods now also treat drinking water.",
+   "points": [
+    "Bromine, bromine chloride, iodine and chlorine dioxide are not yet practical replacements for chlorine.",
+    "<b>Ozone</b> (O₃) is made by passing dry air/oxygen through a high-voltage field and bubbled into deep contact tanks (about 5 m deep, 10–20 min contact). Typical dose 2–5 mg/L aiming for a residual of about 0.5 mg/L.",
+    "Ozone destroys many pesticides and organics but leaves <b>no residual</b>, so chlorine is still added afterwards (often after biological filtration or granular activated carbon).",
+    "<b>Reverse osmosis</b>: pressure (15–50 bar) drives water from the concentrated side through a semipermeable membrane; rejects monovalent ions; main use is desalination.",
+    "<b>Nanofiltration</b> (about 5 bar) passes sodium/potassium but holds back calcium and magnesium – it softens water and removes colour.",
+    "<b>Ultrafiltration</b> (below 5 bar) rejects organic molecules above about 800 daltons; <b>microfiltration</b> (1–2 bar) removes colloids and particles larger than about 0.05 µm."
+   ],
+   "table": {
+    "head": [
+     "Process",
+     "Pressure",
+     "What it removes"
+    ],
+    "rows": [
+     [
+      "Reverse osmosis",
+      "15–50 bar",
+      "Monovalent ions, small organics (desalination)"
+     ],
+     [
+      "Nanofiltration",
+      "≈5 bar",
+      "Divalent ions (Ca, Mg), colour"
+     ],
+     [
+      "Ultrafiltration",
+      "<5 bar",
+      "Organic molecules >≈800 Da"
+     ],
+     [
+      "Microfiltration",
+      "1–2 bar",
+      "Colloids, suspended particles"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Main drawback of ozone as a disinfectant?",
+     "b": "It leaves no residual, so chlorine is still needed."
+    },
+    {
+     "f": "Commonest use of reverse osmosis?",
+     "b": "Desalination of brackish and sea water."
+    },
+    {
+     "f": "Why are chlorine alternatives being sought?",
+     "b": "Chlorination can form halogenated compounds, some known or suspected carcinogens."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which disinfectant shows the greatest promise as a chlorine alternative?",
+     "o": [
+      "Iodine",
+      "Ozone",
+      "Potassium permanganate",
+      "Bromine"
+     ],
+     "a": 1,
+     "why": "Park names ozone as most promising, with UV as a complementary agent."
+    },
+    {
+     "q": "Which membrane process lets sodium through but holds back calcium and magnesium?",
+     "o": [
+      "Reverse osmosis",
+      "Nanofiltration",
+      "Microfiltration",
+      "Slow sand filtration"
+     ],
+     "a": 1,
+     "why": "Nanofiltration rejects mainly divalent ions."
+    }
+   ]
+  },
+  {
+   "h": "Purification of water on a small scale",
+   "id": "purification-small",
+   "intro": "Households, camps and villages need simple methods. Park lists <b>boiling</b>, <b>chemical disinfection</b>, <b>filtration</b>, <b>UV</b> and <b>RO units</b>, plus mass disinfection of wells with bleaching powder. Wells and the double pot method are common exam topics.",
+   "points": [
+    "<b>Boiling</b>: a rolling boil for 10–20 minutes kills bacteria, spores, cysts and ova and removes temporary hardness – but gives no residual protection. Store in the same pot.",
+    "<b>Bleaching powder</b> (chlorinated lime, CaOCl₂) has about <b>33% available chlorine</b> when fresh but is unstable; mixed with excess lime it is 'stabilised bleach'. Store cool, dark, dry and closed.",
+    "<b>Chlorine solution</b>: 4 kg bleaching powder (25% available chlorine) in 20 litres of water gives a 5% solution. <b>HTH/perchloron</b> has 60–70% available chlorine and is more stable.",
+    "<b>Chlorine tablets</b>: NEERI's tablet is far better than ordinary halazone; one 0.5 g tablet disinfects 20 litres.",
+    "<b>Iodine</b>: 2 drops of 2% ethanolic iodine per litre, 20–30 min contact – for emergencies only. <b>Potassium permanganate</b> is no longer recommended.",
+    "<b>Ceramic filters</b>: Pasteur-Chamberland (porcelain candle), Berkefeld (kieselguhr), Katadyn (silver – oligodynamic action). They remove bacteria but not viruses; scrub and boil candles weekly.",
+    "<b>UV</b> (254 nm, water film up to about 120 mm): no taste or residual, no field test, costly. <b>Multistage RO</b> units lower TDS, hardness, heavy metals (arsenic, lead, mercury) and microbes.",
+    "For wells, roughly <b>2.5 g</b> bleaching powder per 1,000 L gives about 0.7 mg/L applied chlorine. Disinfect wells at night; daily during cholera epidemics."
+   ],
+   "cards": [
+    {
+     "f": "Available chlorine in fresh bleaching powder?",
+     "b": "About 33%."
+    },
+    {
+     "f": "Available chlorine in HTH (perchloron)?",
+     "b": "60–70%."
+    },
+    {
+     "f": "One NEERI chlorine tablet (0.5 g) disinfects how much water?",
+     "b": "20 litres."
+    },
+    {
+     "f": "Iodine dose for emergency disinfection?",
+     "b": "2 drops of 2% ethanol iodine per litre, 20–30 minutes contact."
+    },
+    {
+     "f": "How does a Katadyn filter kill bacteria?",
+     "b": "Silver coating – oligodynamic action of silver ions."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The major drawback of boiling as a household purification method is:",
+     "o": [
+      "Does not kill spores",
+      "No residual protection",
+      "Adds hardness",
+      "Kills only bacteria"
+     ],
+     "a": 1,
+     "why": "Boiled water can be recontaminated because boiling leaves no residual."
+    },
+    {
+     "q": "Which agent is no longer recommended for disinfecting wells?",
+     "o": [
+      "Bleaching powder",
+      "HTH",
+      "Potassium permanganate",
+      "Chlorine solution"
+     ],
+     "a": 2,
+     "why": "Permanganate may kill vibrios but is poor against other pathogens and spoils taste and colour."
+    }
+   ]
+  },
+  {
+   "h": "Disinfection of wells and the double pot method",
+   "id": "well-disinfection",
+   "intro": "During cholera or gastroenteritis outbreaks, village wells are disinfected with bleaching powder. It is a step-by-step calculation: find the volume, find the dose, dissolve, deliver, wait, and test. This section also covers the <b>Horrocks apparatus</b> and the NEERI <b>double pot</b>.",
+   "points": [
+    "<b>Step 1 – volume</b>: measure depth of water (h) and diameter (d) in metres; volume (litres) = 3.14 × d² × h ÷ 4 × 1,000.",
+    "<b>Step 2 – dose</b>: estimate chlorine demand with the Horrocks apparatus, or use the rough rule of 2.5 g good bleaching powder per 1,000 L.",
+    "<b>Step 3 – dissolve</b>: make a paste in a bucket (no more than 100 g per bucket), fill three-quarters, stir, let lime settle 5–10 min, and use only the clear supernatant (lime sediment would add hardness).",
+    "<b>Step 4 – deliver</b>: lower the bucket below the water surface and jerk it up-down and sideways several times to mix.",
+    "<b>Step 5 – contact</b>: 1 hour before water is drawn. <b>Step 6 – test</b>: OTA test; if free residual is below 0.5 mg/L, repeat.",
+    "<b>Horrocks apparatus</b>: 6 white cups, 1 black cup, 2 spoons of 2 g each, stirring rods, pipette, starch-iodide. Add 1–6 drops of stock solution to the cups, wait 30 minutes, add indicator. The first cup to turn blue tells the number of spoonfuls (×2 g) needed per <b>455 litres</b>.",
+    "<b>Double pot</b> (NEERI): two nested cylindrical pots; outer pot 30 cm high, 25 cm wide with a 1 cm hole 4 cm above the base; inner pot hole near the rim. Fill inner pot with 1 kg bleaching powder + 2 kg coarse sand, moistened.",
+    "Suspend the double pot a metre or more under the water surface; it works for <b>2–3 weeks</b> in a household well of about 4,500 L with a daily draw of 360–450 L."
+   ],
+   "cards": [
+    {
+     "f": "Worked example: well diameter 2 m, water depth 4 m. Volume?",
+     "b": "3.14 × 2² × 4 ÷ 4 = 12.56 m³ ≈ 12,560 litres."
+    },
+    {
+     "f": "Bleaching powder needed for that well (rule of thumb)?",
+     "b": "12.56 × 2.5 g ≈ 31 g (about 0.7 mg/L applied chlorine)."
+    },
+    {
+     "f": "Horrocks: the 4th cup turns blue first. Dose?",
+     "b": "4 spoons × 2 g = 8 g bleaching powder per 455 litres."
+    },
+    {
+     "f": "How long does a double pot last?",
+     "b": "About 2–3 weeks in a well of ~4,500 L drawn at 360–450 L/day."
+    },
+    {
+     "f": "Why not pour the lime sediment into the well?",
+     "b": "It increases the hardness of the well water."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "In the Horrocks test the 3rd cup shows the first distinct blue colour. Bleaching powder needed for 455 litres is:",
+     "o": [
+      "2 g",
+      "3 g",
+      "6 g",
+      "9 g"
+     ],
+     "a": 2,
+     "why": "Each spoon holds 2 g; 3 spoons = 6 g per 455 L."
+    },
+    {
+     "q": "Contact period allowed after chlorinating a well is:",
+     "o": [
+      "10 minutes",
+      "30 minutes",
+      "1 hour",
+      "6 hours"
+     ],
+     "a": 2,
+     "why": "One hour of contact is needed before drawing water, then test for 0.5 mg/L free residual."
+    },
+    {
+     "q": "The inner pot of the double pot is filled with:",
+     "o": [
+      "1 kg bleaching powder + 2 kg coarse sand",
+      "2 kg bleaching powder only",
+      "1 kg lime + 1 kg sand",
+      "HTH tablets"
+     ],
+     "a": 0,
+     "why": "A moistened mixture of 1 kg bleaching powder and 2 kg coarse sand."
+    }
+   ],
+   "order": {
+    "q": "Put the steps of well disinfection in order",
+    "items": [
+     "Find the volume of water in the well",
+     "Calculate bleaching powder needed",
+     "Dissolve it and take the clear supernatant",
+     "Deliver the chlorine solution into the well and mix",
+     "Allow one hour contact",
+     "Test residual chlorine (OTA)"
+    ]
+   }
+  },
+  {
+   "h": "Water Quality – Criteria and Standards",
+   "id": "water-standards",
+   "intro": "Standards set exposure limits for microbes, chemicals and radioactivity so that known hazards are minimised. Park follows the <b>WHO Guidelines for Drinking-water Quality (2011)</b>, which cover acceptability, microbiological, chemical and radiological aspects.",
+   "points": [
+    "<b>Acceptability (physical)</b>: turbidity above 4 NTU is visible (for good disinfection, median ≤1 NTU); colour up to 15 TCU; taste, odour and temperature should simply be acceptable.",
+    "<b>Inorganic acceptability</b>: chloride standard 200 mg/L (maximum 600); pH 6.5–8.5 (below 7 corrodes pipes, above 8 weakens chlorine); TDS below 600 mg/L tastes good, below 1,000 acceptable, above 1,200 unpalatable; iron 0.3, manganese 0.1, sodium 200, sulphate 250, zinc 4, aluminium 0.2 mg/L.",
+    "<b>Coliforms</b> are the chief indicator of faecal pollution: always abundant in faeces (a person passes 200–400 billion daily), easily detected even at 1 per 100 ml, and they outlive many pathogens.",
+    "Supplementary indicators: faecal streptococci, and spores of <i>Clostridium perfringens</i> (their presence without coliforms suggests remote past contamination).",
+    "<b>Bacteriological guideline</b>: no <i>E. coli</i> or thermotolerant coliform should be found in any 100 ml of drinking water; total coliforms also nil in treated water (large supplies: absent in 95% of samples over 12 months).",
+    "<b>Viruses</b>: 0.5 mg/L free chlorine for at least 30 min at pH ≤8 (turbidity ≤1 NTU) inactivates viruses – insist on this where hepatitis A is endemic; elsewhere 0.2 mg/L for 30 min.",
+    "<b>Radiological</b>: gross alpha 0.5 Bq/L, gross beta 1.0 Bq/L.",
+    "Guideline values for toxic chemicals are derived from a tolerable daily intake: TDI = NOAEL (or LOAEL) ÷ uncertainty factor; combined uncertainty factor is capped at 10,000."
+   ],
+   "table": {
+    "head": [
+     "Chemical (health-based)",
+     "WHO guideline (mg/L)"
+    ],
+    "rows": [
+     [
+      "Arsenic",
+      "0.01 (provisional)"
+     ],
+     [
+      "Fluoride",
+      "1.5"
+     ],
+     [
+      "Lead",
+      "0.01"
+     ],
+     [
+      "Nitrate (as NO₃)",
+      "50"
+     ],
+     [
+      "Nitrite (as NO₂)",
+      "3 (provisional)"
+     ],
+     [
+      "Cadmium",
+      "0.003"
+     ],
+     [
+      "Mercury (total)",
+      "0.006"
+     ],
+     [
+      "Chromium",
+      "0.05 (provisional)"
+     ],
+     [
+      "Copper",
+      "2"
+     ],
+     [
+      "Manganese (health)",
+      "0.4 (provisional)"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Bacteriological standard for drinking water?",
+     "b": "No E. coli / thermotolerant coliform in any 100 ml sample."
+    },
+    {
+     "f": "WHO guideline for fluoride?",
+     "b": "1.5 mg/L."
+    },
+    {
+     "f": "WHO guideline for arsenic?",
+     "b": "0.01 mg/L (provisional)."
+    },
+    {
+     "f": "Nitrate plus nitrite rule?",
+     "b": "(Nitrate ÷ 50) + (nitrite ÷ 3) must not exceed 1."
+    },
+    {
+     "f": "Acceptable pH range of drinking water?",
+     "b": "6.5–8.5."
+    },
+    {
+     "f": "Worked example: nitrate 30 mg/L, nitrite 1.5 mg/L – acceptable?",
+     "b": "30/50 + 1.5/3 = 0.6 + 0.5 = 1.1 → exceeds 1, not acceptable."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The primary indicator of faecal pollution of water is:",
+     "o": [
+      "Faecal streptococci",
+      "Coliform group",
+      "C. perfringens",
+      "Colony count"
+     ],
+     "a": 1,
+     "why": "WHO recommends the coliform group as a whole, with E. coli the most specific."
+    },
+    {
+     "q": "The WHO guideline value for nitrate (as NO₃) is:",
+     "o": [
+      "10 mg/L",
+      "45 mg/L",
+      "50 mg/L",
+      "100 mg/L"
+     ],
+     "a": 2,
+     "why": "50 mg/L as nitrate, set to prevent methaemoglobinaemia in bottle-fed infants."
+    },
+    {
+     "q": "Presence of C. perfringens spores without coliforms suggests:",
+     "o": [
+      "Recent faecal contamination",
+      "Remote (old) faecal contamination",
+      "No contamination",
+      "Chemical pollution"
+     ],
+     "a": 1,
+     "why": "Spores survive much longer than coliforms."
+    }
+   ],
+   "match": {
+    "q": "Match the parameter to its guideline value",
+    "pairs": [
+     [
+      "Colour",
+      "15 TCU"
+     ],
+     [
+      "Chloride (standard)",
+      "200 mg/L"
+     ],
+     [
+      "Fluoride",
+      "1.5 mg/L"
+     ],
+     [
+      "Gross alpha activity",
+      "0.5 Bq/L"
+     ],
+     [
+      "Lead",
+      "0.01 mg/L"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Surveillance of Drinking Water Quality",
+   "id": "water-surveillance",
+   "intro": "Surveillance is a health measure that protects people from water-borne disease. It combines a <b>sanitary survey</b>, careful <b>sampling</b>, and <b>bacteriological</b>, <b>biological</b> and <b>chemical</b> tests.",
+   "points": [
+    "Activities: approve new sources, protect watersheds, approve water works (disinfection, storage, operator certification, cross-connection and leak control), sanitary surveys, lab monitoring, codes for wells and plumbing, and checks on bottled water and ice plants.",
+    "<b>Sanitary survey</b>: on-the-spot inspection of the whole supply by a qualified person; essential to interpret lab results.",
+    "<b>Sampling for bacteriology</b>: sterile 200–250 ml neutral-glass bottle; add sodium thiosulphate if chlorine may be present; run a tap for 2 minutes (flame an unused tap); keep on ice and test within <b>48 hours</b>. Chemical samples: at least 2 litres (Winchester quart bottle), rinsed three times.",
+    "<b>Presumptive coliform test (multiple tube)</b>: 0.1, 1, 10 and 50 ml into MacConkey lactose bile salt broth, 48 h; acid and gas tubes give the MPN per 100 ml from tables.",
+    "<b>Confirmation</b>: brilliant green bile broth at 37°C (coliforms) and at <b>44°C</b> (E. coli – almost the only coliform producing gas at 44°C; indole at 44°C confirms). Needed mainly for chlorinated water.",
+    "<b>Membrane filtration</b> gives results in about 20 hours versus 72–96 h for the tube method.",
+    "<b>Colony count</b> on nutrient agar at 37°C and 22°C: a sudden rise is the earliest sign of contamination. Disinfected water: 0 at 37°C (2 days), up to 20 at 22°C (3 days); undisinfected: 10 and 100.",
+    "Basic chemical tests cover pH, colour, turbidity, chloride, ammonia, plus chlorine demand and residual. Regular residual chlorine checks can partly replace bacteriological tests."
+   ],
+   "cards": [
+    {
+     "f": "Time limit for starting bacteriological examination of an iced sample?",
+     "b": "Within 48 hours of collection."
+    },
+    {
+     "f": "Why add sodium thiosulphate to the sample bottle?",
+     "b": "To neutralise chlorine so bacteria are not killed after sampling."
+    },
+    {
+     "f": "Temperature that separates E. coli from other coliforms?",
+     "b": "44°C – E. coli produces gas from lactose at 44°C."
+    },
+    {
+     "f": "Advantage of membrane filtration?",
+     "b": "Results in about 20 hours instead of 72–96 hours."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Before sampling from a tap in regular use, water should be run to waste for at least:",
+     "o": [
+      "10 seconds",
+      "2 minutes",
+      "10 minutes",
+      "30 minutes"
+     ],
+     "a": 1,
+     "why": "Two minutes flushes the nozzle and stagnant water in the service pipe."
+    },
+    {
+     "q": "The medium used in the presumptive coliform test is:",
+     "o": [
+      "Nutrient agar",
+      "MacConkey lactose bile salt broth",
+      "Blood agar",
+      "TCBS agar"
+     ],
+     "a": 1,
+     "why": "MacConkey's lactose bile salt broth with bromocresol purple is used."
+    }
+   ],
+   "order": {
+    "q": "Arrange the steps of the multiple-tube coliform test",
+    "items": [
+     "Inoculate measured volumes into MacConkey broth",
+     "Incubate for 48 hours",
+     "Count tubes with acid and gas",
+     "Read MPN per 100 ml from tables",
+     "Confirm in brilliant green bile broth at 37°C and 44°C"
+    ]
+   }
+  },
+  {
+   "h": "Hardness of Water",
+   "id": "hardness",
+   "intro": "Hard water needs a lot of soap to lather. Hardness comes from dissolved calcium and magnesium salts. It wastes soap and fuel and damages boilers, so softening is advised above 150 mg/L.",
+   "points": [
+    "Four main compounds: calcium bicarbonate, magnesium bicarbonate, calcium sulphate and magnesium sulphate (chlorides and nitrates also contribute).",
+    "<b>Carbonate (temporary) hardness</b>: Ca and Mg bicarbonates. <b>Non-carbonate (permanent) hardness</b>: Ca and Mg sulphates, chlorides and nitrates.",
+    "Classification (mEq/L): soft &lt;1 (&lt;50 mg/L); moderately hard 1–3 (50–150); hard 3–6 (150–300); very hard &gt;6 (&gt;300). Drinking water should be <b>moderately hard</b>.",
+    "Drawbacks: more soap and detergent, boiler scaling (fuel loss, even explosions), poor cooking, shorter life of fabrics and pipes.",
+    "Removing temporary hardness: boiling, adding lime (<b>Clark's method</b>: 1 oz quicklime per 700 gallons per degree of hardness), sodium carbonate, permutit.",
+    "Removing permanent hardness: sodium carbonate, or <b>base exchange (permutit)</b> – sodium in the zeolite swaps for Ca and Mg, giving zero hardness; raw water is blended back because zero-hardness water is corrosive; regenerate with brine.",
+    "<b>Fluoridation</b>: Indian workers regard 0.5–0.8 ppm fluoride as optimum (1 ppm in temperate climates); WHO (1969) backed fluoridation where intake is low. <b>Defluoridation</b> uses phosphate (per Park; the Nalgonda technique is widely used in India).",
+    "Other special treatments include removal of iron/manganese and control of algae, tastes and odours."
+   ],
+   "table": {
+    "head": [
+     "Class",
+     "mEq/L",
+     "mg/L"
+    ],
+    "rows": [
+     [
+      "Soft",
+      "<1",
+      "<50"
+     ],
+     [
+      "Moderately hard",
+      "1–3",
+      "50–150"
+     ],
+     [
+      "Hard",
+      "3–6",
+      "150–300"
+     ],
+     [
+      "Very hard",
+      ">6",
+      ">300"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Cause of temporary hardness?",
+     "b": "Calcium and magnesium bicarbonates."
+    },
+    {
+     "f": "Cause of permanent hardness?",
+     "b": "Calcium and magnesium sulphates, chlorides and nitrates."
+    },
+    {
+     "f": "Level above which softening is recommended?",
+     "b": "3 mEq/L (150 mg/L)."
+    },
+    {
+     "f": "Which process can soften water to zero hardness?",
+     "b": "Base exchange (permutit) process."
+    },
+    {
+     "f": "Optimum fluoride level in India (Park)?",
+     "b": "0.5–0.8 ppm."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Boiling removes:",
+     "o": [
+      "Permanent hardness",
+      "Temporary hardness",
+      "Both",
+      "Neither"
+     ],
+     "a": 1,
+     "why": "Boiling drives off CO₂ and precipitates calcium carbonate."
+    },
+    {
+     "q": "Water with hardness of 200 mg/L is classified as:",
+     "o": [
+      "Soft",
+      "Moderately hard",
+      "Hard",
+      "Very hard"
+     ],
+     "a": 2,
+     "why": "150–300 mg/L (3–6 mEq/L) is hard."
+    },
+    {
+     "q": "Clark's method of softening uses:",
+     "o": [
+      "Sodium carbonate",
+      "Lime",
+      "Permutit",
+      "Alum"
+     ],
+     "a": 1,
+     "why": "Clark's method adds quicklime, which removes temporary hardness."
+    }
+   ],
+   "match": {
+    "q": "Match the softening method to what it removes",
+    "pairs": [
+     [
+      "Boiling",
+      "Temporary hardness only"
+     ],
+     [
+      "Lime (Clark's)",
+      "Temporary hardness"
+     ],
+     [
+      "Sodium carbonate",
+      "Both temporary and permanent"
+     ],
+     [
+      "Permutit (base exchange)",
+      "Both; down to zero"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Swimming Pool Sanitation and Water Conservation",
+   "id": "swimming-pool",
+   "intro": "Pools collect faecal germs and organisms from swimmers' skin, nose and throat. Sanitation rests on space, rules for bathers, filtration and chlorination. Park also covers choosing a source, distribution, and conserving water through harvesting.",
+   "points": [
+    "Hazards: athlete's foot (<i>Epidermophyton</i>, <i>Trichophyton</i>), plantar warts (papilloma virus), eye, ear, nose and throat infections, respiratory and intestinal infections, and accidents.",
+    "Space: about <b>2.2 m² (24 sq ft) per swimmer</b>.",
+    "Rules: no swimmers with skin, eye, ear or nasal infections; empty the bladder; nude soap shower before entry; no spitting or nose-blowing; disinfect decks and showers.",
+    "Filtration: rapid sand filters running continuously so all water is refiltered in under <b>6 hours</b>; replace up to <b>15%</b> with fresh water daily.",
+    "Chlorination: keep free residual chlorine at <b>1.0 mg/L</b>; pH 7.4–7.8. Bacteriological quality should approach drinking water.",
+    "Choosing a source considers quantity, quality, future growth and cost. WHO (1965) disapproved of dual (potable + non-potable) supplies because of mix-ups and cross-connections.",
+    "<b>Water conservation</b> = preventing waste plus building reserves; <b>rainwater harvesting</b> diverts rooftop water through a pit of stones, gravel and sand into a well or tube well (designs from CGWB, UNICEF).",
+    "The National Water Supply and Sanitation Programme began in 1954 (per Park 27th ed.; check current programmes such as Jal Jeevan Mission and Swachh Bharat Mission)."
+   ],
+   "cards": [
+    {
+     "f": "Free residual chlorine in a swimming pool?",
+     "b": "1.0 mg/L (1 ppm), pH 7.4–7.8."
+    },
+    {
+     "f": "Area per swimmer?",
+     "b": "2.2 m² (24 sq ft)."
+    },
+    {
+     "f": "How often must pool water be fully refiltered?",
+     "b": "In less than 6 hours."
+    },
+    {
+     "f": "What fraction of pool water is replaced daily?",
+     "b": "Up to 15%."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Recommended free residual chlorine in swimming pools is:",
+     "o": [
+      "0.2 mg/L",
+      "0.5 mg/L",
+      "1.0 mg/L",
+      "5 mg/L"
+     ],
+     "a": 2,
+     "why": "A continuous 1 ppm free residual protects against bacteria and viruses."
+    },
+    {
+     "q": "Plantar warts acquired at pools are caused by:",
+     "o": [
+      "Trichophyton",
+      "Papilloma virus",
+      "Pseudomonas",
+      "Molluscum"
+     ],
+     "a": 1,
+     "why": "Papilloma virus causes plantar warts."
+    }
+   ]
+  },
+  {
+   "h": "Air",
+   "id": "air",
+   "intro": "We need about 10–20 m³ of air a day. Outdoor air keeps a steady composition thanks to natural cleansing. Indoors, discomfort in crowded rooms comes from <b>physical</b> changes (heat, humidity, still air), not from lack of oxygen.",
+   "points": [
+    "Composition by volume: nitrogen 78.1%, oxygen 20.93%, CO₂ 0.03%, plus traces of argon, neon and other gases, water vapour, dust and microbes.",
+    "Air is fouled by breathing, combustion, decay of organic matter and industry/traffic. Self-cleansing comes from <b>wind, sunlight, rain and plants</b>.",
+    "In occupied rooms CO₂ rises (about 0.6 c.ft per person per hour in a mixed group), but the important changes are physical: heat (about 400 Btu/h at rest), humidity, reduced air movement, body odour and bacteria.",
+    "Oxygen may fall to 18% and CO₂ rise above 5% without harm if temperature and humidity are right. Lee: ventilation problems are physical, not chemical; cutaneous, not respiratory.",
+    "Comfort indices: air temperature; temperature + humidity; <b>cooling power</b> (Kata thermometer; dry Kata ≥6, wet Kata ≥20); <b>effective temperature</b> (temperature, humidity, air movement); <b>corrected effective temperature</b> (adds radiant heat via globe thermometer); <b>P4SR</b>.",
+    "Effective temperature (Houghton and Yaglou, 1923) = the temperature of still, saturated air that feels the same as the actual conditions; it ignores radiant heat.",
+    "Indian comfort zones (CET): comfortable 25–27°C; hot and uncomfortable 27–28°C; extremely hot above 28°C; intolerable above 30°C. P4SR: comfort 1–3 L, just tolerable 3–4.5 L, intolerable above 4.5 L."
+   ],
+   "table": {
+    "head": [
+     "Comfort zone (India)",
+     "Corrected effective temperature"
+    ],
+    "rows": [
+     [
+      "Pleasant and cool",
+      "20°C"
+     ],
+     [
+      "Comfortable and cool",
+      "20–25°C"
+     ],
+     [
+      "Comfortable",
+      "25–27°C"
+     ],
+     [
+      "Hot and uncomfortable",
+      "27–28°C"
+     ],
+     [
+      "Extremely hot",
+      ">28°C"
+     ],
+     [
+      "Intolerably hot",
+      ">30°C"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Oxygen content of outdoor air?",
+     "b": "About 20.93% by volume."
+    },
+    {
+     "f": "Four natural self-cleansing agents of air?",
+     "b": "Wind, sunlight, rain and green plants."
+    },
+    {
+     "f": "What does corrected effective temperature add to effective temperature?",
+     "b": "Radiant heat – it uses the globe thermometer reading."
+    },
+    {
+     "f": "Lesson of the 'Black Hole of Kolkata'?",
+     "b": "Deaths were due to heat retention (physical changes), not lack of oxygen."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Discomfort in a crowded, ill-ventilated room is mainly due to:",
+     "o": [
+      "Increased CO₂",
+      "Decreased O₂",
+      "Physical changes in the air",
+      "Bacterial pollution"
+     ],
+     "a": 2,
+     "why": "Temperature, humidity, air movement and radiant heat determine discomfort."
+    },
+    {
+     "q": "Which index includes air temperature, humidity, air velocity AND radiant heat?",
+     "o": [
+      "Effective temperature",
+      "Corrected effective temperature",
+      "Kata cooling power",
+      "Dew point"
+     ],
+     "a": 1,
+     "why": "CET adds mean radiant heat through the globe thermometer."
+    }
+   ],
+   "match": {
+    "q": "Match the thermal index to what it uses",
+    "pairs": [
+     [
+      "Cooling power",
+      "Kata thermometer"
+     ],
+     [
+      "Effective temperature",
+      "Temperature, humidity, air movement"
+     ],
+     [
+      "Corrected effective temperature",
+      "Adds radiant heat (globe)"
+     ],
+     [
+      "P4SR",
+      "Predicted 4-hour sweat rate"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Air Pollution",
+   "id": "air-pollution",
+   "intro": "Air pollution means man-made substances in the ambient air at levels that harm health, comfort, plants or property. It crosses borders and now ranks among the world's leading environmental risks. Indoor smoke from solid fuels is a major killer in India.",
+   "points": [
+    "<b>Primary</b> pollutants are emitted directly (chimney, exhaust); <b>secondary</b> pollutants form in the air (e.g. ozone). Pollutants may be gases or particles and act on local, urban, regional or global scales.",
+    "Sources: automobiles, industries, domestic burning (London smog of 1952), tobacco smoke and miscellaneous (refuse burning, pesticides, dust). <b>Temperature inversion</b>, commoner in winter, traps pollutants near the ground causing smog.",
+    "CO: from incomplete combustion; peaks at rush hours; expressed as 8-hour averages. SO₂: from sulphur fuels; irritates airways, forms acid rain. Lead: harms children's brain (lower IQ), anaemia, hypertension; effects irreversible.",
+    "Ozone is the main part of photochemical smog (sunlight + NOx + VOCs). NO₂ worsens asthma and lung growth in children (WHO annual guideline 40 µg/m³ per Park). PAHs such as benzo(a)pyrene are carcinogenic.",
+    "<b>Particulate matter</b>: PM₁₀ reaches the thorax; PM₂.₅ reaches alveoli and is most harmful. Park quotes WHO 2005 values: PM₂.₅ 10 µg/m³ annual / 25 µg/m³ 24-h; PM₁₀ 20 / 50 (per Park 27th ed.; check current guidelines – WHO revised these downward in 2021).",
+    "<b>Household air pollution</b> from solid fuels kills about <b>4.3 million</b> a year (stroke 34%, IHD 26%, COPD 22%, pneumonia 12%, lung cancer 6%) and roughly doubles childhood pneumonia risk.",
+    "Monitoring: SO₂, smoke (soiling index), grit and dust (deposit gauges), coefficient of haze, air pollution index. In India the CPCB runs the National Air Quality Monitoring Programme.",
+    "WHO control steps: <b>containment</b>, <b>replacement</b> (cleaner processes, unleaded petrol), <b>dilution</b> (green belts), <b>legislation</b> (India's Air Act 1981) and <b>international action</b>."
+   ],
+   "cards": [
+    {
+     "f": "Give an example of a secondary air pollutant.",
+     "b": "Ozone (formed by photochemical reactions)."
+    },
+    {
+     "f": "Which particles are more dangerous, PM₁₀ or PM₂.₅?",
+     "b": "PM₂.₅ – they reach the alveoli and interfere with gas exchange."
+    },
+    {
+     "f": "What is temperature inversion?",
+     "b": "Cool air trapped under warm air, preventing vertical mixing so pollutants build up (smog)."
+    },
+    {
+     "f": "Year of India's Air (Prevention and Control of Pollution) Act?",
+     "b": "1981."
+    },
+    {
+     "f": "Annual deaths from household air pollution (Park)?",
+     "b": "About 4.3 million."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The London air pollution disaster of 1952 was mainly due to:",
+     "o": [
+      "Vehicle exhaust",
+      "Domestic coal burning",
+      "Nuclear fallout",
+      "Industrial solvents"
+     ],
+     "a": 1,
+     "why": "Park attributes it to domestic coal burning during a fog."
+    },
+    {
+     "q": "Planting green belts to separate factories from homes is an example of:",
+     "o": [
+      "Containment",
+      "Replacement",
+      "Dilution",
+      "Legislation"
+     ],
+     "a": 2,
+     "why": "Vegetation absorbs pollutants within the environment's self-cleaning capacity."
+    },
+    {
+     "q": "Which is the major component of photochemical smog?",
+     "o": [
+      "Carbon monoxide",
+      "Ozone",
+      "Sulphur dioxide",
+      "Lead"
+     ],
+     "a": 1,
+     "why": "Ground-level ozone forms from sunlight acting on NOx and VOCs."
+    }
+   ],
+   "match": {
+    "q": "Match the pollutant to its key health effect",
+    "pairs": [
+     [
+      "Lead",
+      "Reduced IQ in children"
+     ],
+     [
+      "Sulphur dioxide",
+      "Asthma attacks, acid rain"
+     ],
+     [
+      "Carbon monoxide",
+      "Carboxyhaemoglobin"
+     ],
+     [
+      "Benzo(a)pyrene",
+      "Lung cancer"
+     ],
+     [
+      "Nitrogen dioxide",
+      "Bronchitis in asthmatic children"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Ventilation",
+   "id": "ventilation",
+   "intro": "Modern ventilation means not only replacing stale air but controlling the temperature, humidity and purity of the incoming air. Standards are expressed as air changes, cubic space and floor space.",
+   "points": [
+    "De Chaumont's old standard: 3,000 c.ft fresh air per person per hour, based on keeping respiratory CO₂ below 2 parts per 10,000 (0.6 ÷ 0.0002 = 3,000). No longer followed.",
+    "<b>Air changes</b> matter more: living rooms 2–3 per hour; workrooms and assembly halls 4–6. More than 6 per hour causes draught. With this, 1,000–1,200 c.ft per person suffices.",
+    "Air changes per hour = hourly air supply ÷ room volume.",
+    "<b>Floor space</b> matters even more: optimum 50–100 sq ft per person; heights above 10–12 ft are ignored when calculating cubic space.",
+    "<b>Natural ventilation</b>: wind (<b>perflation</b> when it blows through; <b>aspiration</b> when it sucks at the tail end), diffusion, and inequality of temperature. Cross-ventilation needs facing doors/windows; back-to-back houses are not allowed.",
+    "<b>Mechanical ventilation</b>: exhaust (fans remove air; used in halls and for local industrial exhaust), plenum (fans blow fresh air in under positive pressure), balanced (both) and air conditioning.",
+    "<b>Air conditioning</b> simultaneously controls at least temperature, humidity and air movement (plus distribution, dust, bacteria, odours, gases); valuable in operation theatres."
+   ],
+   "cards": [
+    {
+     "f": "Recommended air changes in a living room?",
+     "b": "2–3 per hour."
+    },
+    {
+     "f": "Recommended air changes in workrooms/assembly halls?",
+     "b": "4–6 per hour."
+    },
+    {
+     "f": "Worked example: room 20 × 15 × 10 ft gets 9,000 c.ft/h. Air changes?",
+     "b": "Volume 3,000 c.ft; 9,000 ÷ 3,000 = 3 air changes per hour."
+    },
+    {
+     "f": "Perflation vs aspiration?",
+     "b": "Perflation: wind blowing through a room. Aspiration: suction at the tail end when wind bypasses an obstruction."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "More than how many air changes per hour produces draught?",
+     "o": [
+      "2",
+      "4",
+      "6",
+      "10"
+     ],
+     "a": 2,
+     "why": "Above 6 changes an hour the air movement is felt as a draught."
+    },
+    {
+     "q": "Plenum ventilation works by:",
+     "o": [
+      "Exhausting air with fans",
+      "Blowing fresh air in to create positive pressure",
+      "Relying on wind",
+      "Diffusion through walls"
+     ],
+     "a": 1,
+     "why": "Plenum (propulsion) systems push air in through ducts."
+    }
+   ],
+   "match": {
+    "q": "Match the ventilation type to its mechanism",
+    "pairs": [
+     [
+      "Exhaust",
+      "Fans pull stale air out"
+     ],
+     [
+      "Plenum",
+      "Fans push fresh air in"
+     ],
+     [
+      "Balanced",
+      "Exhaust and plenum together"
+     ],
+     [
+      "Perflation",
+      "Wind blowing through a room"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Light",
+   "id": "light",
+   "intro": "Good lighting prevents eye strain, fatigue and accidents. It must be sufficient, evenly spread, free of glare and sharp shadows, steady, of suitable colour, and matched to the surroundings.",
+   "points": [
+    "Basic minimum illumination: <b>15–20 foot-candles</b> (1 fc = 10.76 lux); from 5 fc in corridors to 100 fc in fine industrial work.",
+    "<b>Glare</b> is excessive contrast (e.g. headlights at night). Flicker causes strain and accidents. Artificial light should be close to daylight in colour.",
+    "Reflection factors: ceiling 80%, walls 50–60%, furniture 30–40%, floor no more than 15–20%.",
+    "Four measures: luminous intensity (candela), luminous flux (lumen), illumination (lux, foot-candle) and luminance/brightness (lambert). Visible light spans about 380–780 nm.",
+    "Daylight: orient buildings north–south for uniform light; remove obstructions (best single improvement); tall windows give depth, broad windows give spread.",
+    "<b>Daylight factor</b> = indoor illumination ÷ simultaneous outdoor illumination (whole sky, no direct sun) × 100; at least 8% in living rooms and about 10% in kitchens.",
+    "Artificial systems: direct (99–100% down, sharp shadows), semi-direct (10–40% up), indirect (90–100% up), semi-indirect (60–90% up), direct-indirect (equal). Filament lamps give 5% light / 95% heat; fluorescent 21% / 79%.",
+    "IES code (lux): watch-making needs 2,000–3,000; very demanding tasks 1,300–2,000; fine assembly 900; general office 400; casual reading 100. Rule of thumb: light a task at 30 times the minimum level at which it is barely possible. Light also treats neonatal jaundice."
+   ],
+   "cards": [
+    {
+     "f": "Basic minimum illumination for satisfactory vision?",
+     "b": "15–20 foot-candles."
+    },
+    {
+     "f": "1 foot-candle equals how many lux?",
+     "b": "10.76 lux."
+    },
+    {
+     "f": "Define daylight factor.",
+     "b": "Indoor illumination at a point ÷ simultaneous outdoor illumination from the whole sky (no direct sun) × 100."
+    },
+    {
+     "f": "Recommended daylight factor for living rooms?",
+     "b": "At least 8% (kitchens about 10%)."
+    },
+    {
+     "f": "Light vs heat output of a fluorescent lamp?",
+     "b": "About 21% light, 79% heat (filament: 5% and 95%)."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The unit of illumination (light reaching a surface) is:",
+     "o": [
+      "Candela",
+      "Lumen",
+      "Lux",
+      "Lambert"
+     ],
+     "a": 2,
+     "why": "Illuminance is measured in lux (or foot-candles)."
+    },
+    {
+     "q": "For uniform illumination buildings are best oriented:",
+     "o": [
+      "East–west",
+      "North–south",
+      "North-east",
+      "Any direction"
+     ],
+     "a": 1,
+     "why": "East and west skies vary in brightness and let in direct heat in the tropics."
+    },
+    {
+     "q": "In indirect lighting the proportion of light thrown upward is:",
+     "o": [
+      "10–40%",
+      "50%",
+      "60–90%",
+      "90–100%"
+     ],
+     "a": 3,
+     "why": "Indirect lighting sends 90–100% to the ceiling and walls."
+    }
+   ],
+   "match": {
+    "q": "Match the light measure to its unit",
+    "pairs": [
+     [
+      "Luminous intensity",
+      "Candela"
+     ],
+     [
+      "Luminous flux",
+      "Lumen"
+     ],
+     [
+      "Illumination",
+      "Lux"
+     ],
+     [
+      "Luminance (brightness)",
+      "Lambert"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Noise",
+   "id": "noise",
+   "intro": "Noise is unwanted sound – or better, sound that is out of place and out of time. It is now a major environmental stress. Its two properties are <b>loudness</b> (decibels) and <b>frequency</b> (hertz).",
+   "points": [
+    "Sources: traffic, industry, aircraft, railways, loudspeakers, pressure horns and household appliances.",
+    "Loudness in dB above a reference of 0.0002 microbar. Whisper 20–30 dB; conversation 60–65; heavy traffic 60–80; boiler factory about 120. Daily exposure up to <b>85 dB</b> is roughly the safe limit.",
+    "dB(A) uses the A-weighting curve to match human perception. The ear hears about 20–20,000 Hz; below 20 Hz is infrasonic, above 20,000 Hz ultrasonic. The <b>phon</b> combines intensity and frequency.",
+    "Instruments: sound level meter, octave band frequency analyser and audiometer. Noise-induced hearing loss shows a typical dip at <b>4,000 Hz</b>.",
+    "<b>Auditory effects</b>: auditory fatigue (from about 90 dB, worst at 4,000 Hz, with tinnitus); temporary hearing loss (recovers within 24 h, mostly 4,000–6,000 Hz); permanent loss with repeated exposure near 100 dB (damage to organ of Corti); above 160 dB the eardrum may rupture.",
+    "<b>Non-auditory effects</b>: speech interference (speech must exceed the SIL by about 12 dB), annoyance, lower efficiency, and physiological changes – raised BP, intracranial pressure, heart rate and sweating; poor sleep; pupil narrowing.",
+    "Control: city zoning and green belts (house fronts at least 15 m from road), vehicle control and horn bans, acoustic insulation, siting industries away, ear protection for workers exposed above <b>85 dB</b>, rotation, audiometry, legislation and education."
+   ],
+   "table": {
+    "head": [
+     "Setting",
+     "Acceptable level dB(A)"
+    ],
+    "rows": [
+     [
+      "Bedroom",
+      "25"
+     ],
+     [
+      "Living room",
+      "40"
+     ],
+     [
+      "Office",
+      "35–45"
+     ],
+     [
+      "Classroom",
+      "30–40"
+     ],
+     [
+      "Library",
+      "35–40"
+     ],
+     [
+      "Hospital ward",
+      "20–35"
+     ],
+     [
+      "Workshop",
+      "40–60"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Safe daily noise exposure limit?",
+     "b": "About 85 dB."
+    },
+    {
+     "f": "Characteristic audiogram dip in noise-induced hearing loss?",
+     "b": "At 4,000 Hz."
+    },
+    {
+     "f": "Noise level that can rupture the eardrum?",
+     "b": "Above 160 dB."
+    },
+    {
+     "f": "Range of human hearing?",
+     "b": "About 20–20,000 Hz."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Noise-induced hearing loss is first seen at:",
+     "o": [
+      "500 Hz",
+      "1,000 Hz",
+      "4,000 Hz",
+      "12,000 Hz"
+     ],
+     "a": 2,
+     "why": "The 4,000 Hz notch is the classic early sign."
+    },
+    {
+     "q": "Hearing protection is recommended for workers consistently exposed above:",
+     "o": [
+      "65 dB",
+      "75 dB",
+      "85 dB",
+      "120 dB"
+     ],
+     "a": 2,
+     "why": "85 dB is the recommended action level."
+    },
+    {
+     "q": "Acceptable noise level in a hospital ward is:",
+     "o": [
+      "20–35 dB(A)",
+      "40–60 dB(A)",
+      "60–80 dB(A)",
+      "85 dB(A)"
+     ],
+     "a": 0,
+     "why": "Wards need the quietest setting in Park's table."
+    }
+   ],
+   "match": {
+    "q": "Match the sound to its approximate level",
+    "pairs": [
+     [
+      "Whisper",
+      "20–30 dB"
+     ],
+     [
+      "Normal conversation",
+      "60–65 dB"
+     ],
+     [
+      "Boiler factory",
+      "About 120 dB"
+     ],
+     [
+      "Jet take-off",
+      "About 150 dB"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Radiation",
+   "id": "radiation",
+   "intro": "We are all exposed to background radiation, about 0.1 rad a year. The largest man-made source is <b>medical and dental X-rays</b>. Ionising radiation can cause immediate somatic damage, delayed cancers and genetic effects.",
+   "points": [
+    "Natural: cosmic rays (~35 mrad/yr; a jet pilot gets ~300 mrad), terrestrial (~50 mrad, up to 2,000 mrad in parts of Kerala with uranium/thorium rocks), atmospheric radon/thoron (~2 mrad), internal K-40, C-14 etc. (~25 mrad).",
+    "Man-made: X-rays (skin dose 0.02–3 rad per film), fallout (Sr-90 half-life about 28 years, Cs-137 about 30 years), and minor sources like TV sets and luminous watches.",
+    "Ionising types: electromagnetic (X-rays, gamma rays) and corpuscular (alpha, beta, protons). Alpha particles are 10 times as harmful but penetrate only ~0.05 mm of tissue – dangerous once inside the body.",
+    "Units: activity – becquerel (1 disintegration/s; old unit curie); exposure – roentgen (now C/kg); absorbed dose – rad → <b>gray</b> (1 Gy = 100 rad); dose equivalent – rem → <b>sievert</b> (1 Sv = 100 rem). H = D × Q (Q = 1 for X/gamma, 20 for alpha).",
+    "Somatic immediate: radiation sickness, acute radiation syndrome. Delayed: leukaemia, cancers, fetal abnormalities, shortened life. Genetic: chromosome and point mutations.",
+    "Dose–response: &lt;5 rad no visible effect; 50–150 rad nausea, fatigue; 300–500 rad kills about half within 60 days (marrow failure); 1,100–2,000 rad GI death in 1–2 weeks; &gt;5,000 rad CNS collapse.",
+    "Protection: avoid needless X-rays (especially in children and pregnancy); lead aprons of 0.5 mm cut scatter by over 90%; film badges/dosimeters for workers. Park's limits – extra man-made dose not over 5 rad a year; genetic dose to the population not over 5 rem in 30 years (per Park 27th ed.; check current ICRP limits).",
+    "Bodies active: ICRP, IAEA and WHO."
+   ],
+   "table": {
+    "head": [
+     "Quantity",
+     "Old unit",
+     "SI unit",
+     "Conversion"
+    ],
+    "rows": [
+     [
+      "Activity",
+      "Curie",
+      "Becquerel (Bq)",
+      "1 Bq = 1 disintegration/s"
+     ],
+     [
+      "Exposure",
+      "Roentgen",
+      "Coulomb/kg",
+      "1 R = 2.58 × 10⁻⁴ C/kg"
+     ],
+     [
+      "Absorbed dose",
+      "Rad",
+      "Gray (Gy)",
+      "1 Gy = 100 rad"
+     ],
+     [
+      "Dose equivalent",
+      "Rem",
+      "Sievert (Sv)",
+      "1 Sv = 100 rem"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Largest man-made source of radiation exposure?",
+     "b": "Medical and dental X-rays."
+    },
+    {
+     "f": "SI unit of absorbed dose?",
+     "b": "Gray (1 Gy = 100 rad)."
+    },
+    {
+     "f": "Quality factor Q for alpha particles?",
+     "b": "20 (1 for X-rays, gamma rays and electrons)."
+    },
+    {
+     "f": "Dose that kills about half of those exposed within 60 days?",
+     "b": "About 300–500 rad (3–5 Gy)."
+    },
+    {
+     "f": "Thickness of lead in protective aprons?",
+     "b": "0.5 mm – cuts scattered X-rays by over 90%."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The SI unit that replaced the rem is:",
+     "o": [
+      "Gray",
+      "Becquerel",
+      "Sievert",
+      "Coulomb per kg"
+     ],
+     "a": 2,
+     "why": "Dose equivalent is measured in sieverts; 1 Sv = 100 rem."
+    },
+    {
+     "q": "High natural terrestrial radiation in India is found in parts of:",
+     "o": [
+      "Rajasthan",
+      "Kerala",
+      "Punjab",
+      "Assam"
+     ],
+     "a": 1,
+     "why": "Uranium- and thorium-bearing rocks/sands in Kerala give up to 2,000 mrad a year."
+    },
+    {
+     "q": "Which radiation is least penetrating but most harmful if inhaled?",
+     "o": [
+      "Gamma rays",
+      "X-rays",
+      "Beta particles",
+      "Alpha particles"
+     ],
+     "a": 3,
+     "why": "Alpha particles travel only a fraction of a millimetre in tissue but are 10 times as damaging."
+    }
+   ]
+  },
+  {
+   "h": "Meteorological Environment",
+   "id": "meteorological",
+   "intro": "Weather elements include atmospheric pressure, temperature, humidity, rainfall, wind and clouds; climate sums them up. Pressure changes at altitude and underwater bring their own illnesses.",
+   "points": [
+    "Sea-level pressure averages <b>760 mm Hg</b> (one atmosphere). Pressure falls with altitude and rises by one atmosphere for every <b>33 feet</b> below sea level.",
+    "Barometers: Fortin's, the Kew pattern station barometer (used by the India Meteorological Department) and the barograph (continuous record).",
+    "<b>High altitude</b>: less oxygen; the body responds with faster breathing, more haemoglobin and higher cardiac output. Humans cannot survive at 25,000 ft without breathing equipment.",
+    "<b>Acute mountain sickness</b>: common, transient – headache, insomnia, breathlessness, nausea, vomiting, blurred vision.",
+    "<b>High altitude pulmonary oedema</b>: starts around day 3; cough, irregular/Cheyne-Stokes breathing, confusion, coma; uncommon under 12,000 ft (3,600 m); antibiotics do not help – descend at once. Indian Army doctors contributed much knowledge.",
+    "<b>High pressure</b> (divers, caisson workers): nitrogen narcosis, CO₂ worsening narcosis, oxygen toxicity (convulsions); rapid ascent releases dissolved gas causing air embolism (<b>caisson disease</b>)."
+   ],
+   "cards": [
+    {
+     "f": "Pressure increase per 33 feet of water depth?",
+     "b": "One atmosphere."
+    },
+    {
+     "f": "Barometer used by India Meteorological Department?",
+     "b": "Kew pattern station barometer."
+    },
+    {
+     "f": "First step in high altitude pulmonary oedema?",
+     "b": "Bring the patient down to a lower altitude quickly."
+    },
+    {
+     "f": "What is caisson disease?",
+     "b": "Decompression illness from gases released from blood on rapid return from high pressure."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "High altitude pulmonary oedema is rare below:",
+     "o": [
+      "6,000 ft",
+      "9,000 ft",
+      "12,000 ft",
+      "20,000 ft"
+     ],
+     "a": 2,
+     "why": "Park says it is seldom seen under 12,000 ft."
+    },
+    {
+     "q": "Excess nitrogen under high pressure causes:",
+     "o": [
+      "Convulsions",
+      "Narcosis",
+      "Pulmonary oedema",
+      "Frostbite"
+     ],
+     "a": 1,
+     "why": "Nitrogen has a narcotic action at high partial pressure."
+    }
+   ]
+  },
+  {
+   "h": "Air Temperature and Heat Stress",
+   "id": "air-temperature",
+   "intro": "Temperature varies with latitude, altitude, wind and nearness to the sea. Park describes many thermometers and the heat stress indices used for hot workplaces, then the heat disorders and their prevention.",
+   "points": [
+    "Thermometers are mounted in a <b>Stevenson screen</b> (1.2–1.8 m above ground) to allow free air flow while blocking radiant heat and rain.",
+    "Dry bulb = air temperature; wet bulb reads lower (evaporation) – the drier the air, the bigger the gap. Maximum thermometer has a constriction; minimum thermometer uses spirit with a dumb-bell index; Six's combines both (not used in IMD).",
+    "<b>Globe thermometer</b>: 15 cm matt-black copper sphere; measures mean radiant temperature; equilibrium 15–20 min (Hellon–Crockford modified type 8–10 min). Wet globe thermometer mimics a sweating man. Silvered thermometer reflects radiant heat for true air temperature.",
+    "<b>Kata thermometer</b>: time for alcohol to fall 100°F→95°F; Kata factor ÷ time = cooling power. Now used mainly as an anemometer for low air speeds. Standard (red), high (blue, 130–125°F), extra-high (magenta, 150–145°F).",
+    "Heat stress indices: equatorial comfort index; <b>heat stress index</b> (0 none; 10–30 mild-moderate; 40–60 severe; 70–90 very severe; 100 upper limit); <b>P4SR</b> – 4.5 L in 4 h is the upper tolerable limit, 2.5 L optimal for a working man.",
+    "<b>Heat stroke</b>: failure of heat regulation, temperature up to 110°F (43.3°C), delirium, convulsions, dry hot skin (though some sweat); fatality 40% or more. Cool in ice water until the rectal reading drops under 102°F (38.9°C).",
+    "<b>Heat hyperpyrexia</b> (above 106°F), <b>heat exhaustion</b> (water/salt depletion; temperature rarely above 102°F), <b>heat cramps</b> (sodium and chloride loss in heavy work), <b>heat syncope</b> (pooling of blood, faint on parade; lie down head low).",
+    "Prevention: about <b>1 litre of water per hour</b> for hard work in sun (half for sedentary); extra salt only for unacclimatised people in the first ~10 days; rest breaks, light loose clothing, protective gear, ventilation. Cold injury: hypothermia, trench/immersion foot, frostbite (rewarm in water at 44°C)."
+   ],
+   "table": {
+    "head": [
+     "Heat disorder",
+     "Key mechanism",
+     "Key feature"
+    ],
+    "rows": [
+     [
+      "Heat stroke",
+      "Failure of thermoregulation",
+      "Temp up to 43.3°C, hot dry skin, high fatality"
+     ],
+     [
+      "Heat hyperpyrexia",
+      "Impaired regulation",
+      "Temp above 106°F"
+     ],
+     [
+      "Heat exhaustion",
+      "Water and salt depletion",
+      "Weakness, dizziness; temp usually <102°F"
+     ],
+     [
+      "Heat cramps",
+      "Loss of sodium and chloride",
+      "Painful muscle spasms in heavy work"
+     ],
+     [
+      "Heat syncope",
+      "Pooling of blood in legs",
+      "Sudden collapse standing in sun"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Upper limit of P4SR for healthy work?",
+     "b": "4.5 litres in 4 hours (2.5 L optimal)."
+    },
+    {
+     "f": "What does a globe thermometer measure?",
+     "b": "Mean radiant temperature of the surroundings."
+    },
+    {
+     "f": "Main current use of the Kata thermometer?",
+     "b": "As an anemometer for low air velocities."
+    },
+    {
+     "f": "Heat stroke treatment endpoint?",
+     "b": "Cool rapidly until the rectal reading drops under 102°F (38.9°C)."
+    },
+    {
+     "f": "Water requirement for hard work in the sun?",
+     "b": "About 1 litre per hour."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Heat cramps are due to:",
+     "o": [
+      "Failure of heat regulation",
+      "Loss of sodium and chloride",
+      "Pooling of blood",
+      "Dehydration alone"
+     ],
+     "a": 1,
+     "why": "Heavy work in heat depletes sodium and chloride, causing muscle spasms."
+    },
+    {
+     "q": "A heat stress index of 100 indicates:",
+     "o": [
+      "No thermal strain",
+      "Mild strain",
+      "Severe strain",
+      "Upper limit of heat tolerance"
+     ],
+     "a": 3,
+     "why": "HSI 100 is the upper limit of tolerance for an average man."
+    },
+    {
+     "q": "Thermometers in meteorological observatories are mounted in:",
+     "o": [
+      "Stevenson screen",
+      "Globe",
+      "Kata tube",
+      "Barograph"
+     ],
+     "a": 0,
+     "why": "The Stevenson screen protects from radiant heat, sun and rain."
+    }
+   ],
+   "match": {
+    "q": "Match the instrument to its use",
+    "pairs": [
+     [
+      "Globe thermometer",
+      "Mean radiant heat"
+     ],
+     [
+      "Kata thermometer",
+      "Cooling power / low air speed"
+     ],
+     [
+      "Wet bulb thermometer",
+      "Humidity (with dry bulb)"
+     ],
+     [
+      "Maximum thermometer",
+      "Highest temperature reached"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Humidity, Precipitation and Air Velocity",
+   "id": "humidity",
+   "intro": "Humidity is the moisture in air; warm air can hold more. It is expressed as absolute or relative humidity, and judged against the dew point. Park also describes rain gauges, anemometers and wind vanes.",
+   "points": [
+    "<b>Absolute humidity</b>: weight of water vapour per unit volume of air (g/m³ or g/kg).",
+    "<b>Relative humidity</b> = actual vapour content ÷ saturation capacity at that temperature × 100. Cooling air raises RH; warming lowers it. Very low RH dries skin and airways.",
+    "<b>Dew point</b>: temperature to which air must cool (pressure and moisture unchanged) to become saturated; frost point if over ice.",
+    "Instruments: dry and wet bulb hygrometer with psychrometric charts (air should pass the wet bulb at about 5 m/s); <b>sling psychrometer</b> whirled at 4 revolutions/s; <b>Assmann psychrometer</b> with clockwork fan, usable in sunshine.",
+    "Humidity is highest in early morning and lowest around 15:00 hours.",
+    "Precipitation (rain, snow, hail, dew, frost) is measured by the <b>Symon's rain gauge</b>: 5-inch funnel, rim level and one foot above ground, in the open.",
+    "Air velocity: cup <b>anemometer</b> at 10 m height (m/s); Kata detects speeds as low as 10 ft/min. Calm ≈0.5 m/s; storm 15–20; gale 25–30; hurricane above 30. Wind direction by wind vane at 10 m."
+   ],
+   "cards": [
+    {
+     "f": "Define relative humidity.",
+     "b": "Actual water vapour ÷ water vapour needed to saturate the air at that temperature, as a percentage."
+    },
+    {
+     "f": "Define dew point.",
+     "b": "The temperature at which air, cooled without change in moisture or pressure, becomes saturated."
+    },
+    {
+     "f": "Rain gauge approved in India?",
+     "b": "Symon's rain gauge (5-inch funnel, rim 1 ft above ground)."
+    },
+    {
+     "f": "Instrument for wind speed?",
+     "b": "Cup anemometer, mounted at 10 m."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "If the wet and dry bulb thermometers read the same, the relative humidity is:",
+     "o": [
+      "0%",
+      "50%",
+      "75%",
+      "100%"
+     ],
+     "a": 3,
+     "why": "No evaporation means the air is saturated."
+    },
+    {
+     "q": "Which psychrometer can be used in strong sunshine?",
+     "o": [
+      "Sling psychrometer",
+      "Assmann psychrometer",
+      "Kata thermometer",
+      "Barograph"
+     ],
+     "a": 1,
+     "why": "The Assmann type shields its bulbs from solar radiation and uses a fan."
+    }
+   ]
+  },
+  {
+   "h": "Housing",
+   "id": "housing",
+   "intro": "Housing today means the whole <b>residential environment</b>: the building, its surroundings and community services. Poor housing and overcrowding spread respiratory and skin infections and harm mental health. India's standards come from the Environmental Hygiene Committee (EHC, 1947).",
+   "points": [
+    "Social goals: sanitary shelter, space for family life, access to community facilities, participation in community life, and economic stability.",
+    "WHO criteria for healthful housing: physical protection, facilities for cooking, eating, washing and excretion, design that prevents communicable disease, protection from noise and pollution, safety from hazards and toxic materials, and support for mental and social well-being.",
+    "<b>Site</b>: elevated, well drained, away from breeding places and nuisances; subsoil water below 10 ft (3 m); avoid 'made soil' for 20–25 years. <b>Set back</b>: built-up area ≤1/3 of plot in rural areas, up to 2/3 in urban areas.",
+    "<b>Floor</b>: impervious, smooth, damp-proof; plinth 2–3 ft. <b>Walls</b>: strong, low heat capacity, smooth (9-inch brick). <b>Roof</b>: at least 10 ft high.",
+    "<b>Rooms</b>: at least two living rooms. Floor area: 120 sq ft for more than one person, 100 sq ft for one; per person not less than 50 sq ft (optimum 100). <b>Cubic space</b>: at least 500 c.ft per person, preferably 1,000.",
+    "<b>Windows</b>: at least two per living room, sill ≤3 ft, window area 1/5 of floor area; doors + windows 2/5. Daylight factor above 1% over half the floor. Separate kitchen, sanitary privy, daily refuse removal, safe water.",
+    "Rural extras: window area ≥10% of floor, sanitary well within a quarter mile, cattle shed at least 25 ft away (8 × 4 ft per animal).",
+    "Housing-linked diseases: respiratory (TB, influenza, diphtheria, measles), skin (scabies, ringworm, leprosy), plague (rats), arthropod nuisance, accidents and psychosocial problems. Park mentions Indira Awas Yojana (per Park 27th ed.; now PMAY-Gramin – check current schemes)."
+   ],
+   "table": {
+    "head": [
+     "Overcrowding standard",
+     "Limit"
+    ],
+    "rows": [
+     [
+      "1 room",
+      "2 persons"
+     ],
+     [
+      "2 rooms",
+      "3 persons"
+     ],
+     [
+      "3 rooms",
+      "5 persons"
+     ],
+     [
+      "4 rooms",
+      "7 persons"
+     ],
+     [
+      "5 or more rooms",
+      "10 persons (+2 per extra room)"
+     ],
+     [
+      "Room ≥110 sq ft",
+      "2 persons"
+     ],
+     [
+      "Room 90–100 sq ft",
+      "1½ persons"
+     ],
+     [
+      "Room 70–90 sq ft",
+      "1 person"
+     ],
+     [
+      "Room 50–70 sq ft",
+      "½ person"
+     ],
+     [
+      "Room <50 sq ft",
+      "Nil"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Sex separation criterion of overcrowding?",
+     "b": "Two persons over 9 years, of opposite sex and not husband and wife, must sleep in the same room."
+    },
+    {
+     "f": "How are babies and children counted in overcrowding?",
+     "b": "Infants under 12 months not counted; children 1–10 years count as half."
+    },
+    {
+     "f": "Minimum floor area per person in living rooms?",
+     "b": "50 sq ft (optimum 100 sq ft)."
+    },
+    {
+     "f": "Window area as a fraction of floor area?",
+     "b": "One-fifth (doors + windows two-fifths)."
+    },
+    {
+     "f": "Worked example: family of 2 adults + 2 children (age 4 and 7) + 1 infant in 2 rooms. Overcrowded?",
+     "b": "Units = 2 + ½ + ½ + 0 = 3; two rooms allow 3 persons → just within the limit (check sex separation too)."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "According to persons-per-room standards, 3 rooms can house:",
+     "o": [
+      "3 persons",
+      "4 persons",
+      "5 persons",
+      "7 persons"
+     ],
+     "a": 2,
+     "why": "1→2, 2→3, 3→5, 4→7, 5+→10."
+    },
+    {
+     "q": "Minimum height of the roof recommended (without air conditioning) is:",
+     "o": [
+      "8 ft",
+      "10 ft",
+      "12 ft",
+      "14 ft"
+     ],
+     "a": 1,
+     "why": "Roof height should not be less than 10 ft (3 m)."
+    },
+    {
+     "q": "In rural areas the built-up area should not exceed:",
+     "o": [
+      "One-fourth",
+      "One-third",
+      "Half",
+      "Two-thirds"
+     ],
+     "a": 1,
+     "why": "One-third in rural areas; up to two-thirds in costly urban land."
+    }
+   ],
+   "match": {
+    "q": "Match the housing element to the EHC standard",
+    "pairs": [
+     [
+      "Plinth height",
+      "2–3 ft"
+     ],
+     [
+      "Subsoil water",
+      "Below 10 ft"
+     ],
+     [
+      "Cubic space per person",
+      "At least 500 c.ft"
+     ],
+     [
+      "Cattle shed distance (rural)",
+      "At least 25 ft"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Disposal of Wastes – Solid Wastes",
+   "id": "solid-wastes",
+   "intro": "Solid waste (refuse) includes garbage, rubbish, ash, demolition debris, sewage sludge, dead animals and manure – ideally no nightsoil. Left lying about it breeds flies and rats and pollutes soil and water. Good disposal needs storage, collection and a sound final method.",
+   "points": [
+    "Daily per capita solid waste ranges from <b>0.25 to 2.5 kg</b> across countries, depending on diet, lifestyle and urbanisation.",
+    "Hazards of accumulated refuse: fly breeding, rodents, pathogens carried back to food, soil and water pollution, and ugly smelly heaps. Poor refuse disposal correlates with vector-borne disease.",
+    "Sources: street refuse, market refuse, stable litter, industrial refuse and domestic refuse (ash, rubbish, garbage). <b>Garbage</b> (food waste) ferments and needs quick removal.",
+    "<b>Storage</b>: galvanised steel bin with a tight lid; Indian output roughly 1/10–1/20 c.ft per person per day. Public bins sit on a platform raised 2–3 inches.",
+    "<b>Collection</b>: house-to-house collection is best (recommended by the EHC, 1949); open carts should give way to closed vans.",
+    "Methods: dumping, <b>controlled tipping (sanitary landfill)</b>, incineration, composting, manure pits and burial. WHO (1967) condemned open dumping as most insanitary.",
+    "<b>Sanitary landfill</b>: refuse placed in a trench, compacted and covered with earth daily (trench, ramp or area method). Trench 2–3 m deep, 4–12 m wide; about 1 acre/year per 10,000 people. Area method layers 2–2.5 m with at least 30 cm earth seal. Temperature exceeds 60°C within 7 days; stabilises in 4–6 months.",
+    "<b>Incineration</b>: method of choice where land is scarce and for hospital refuse; little used in India because the refuse has much fine ash and burning wastes manure value."
+   ],
+   "cards": [
+    {
+     "f": "Most satisfactory refuse disposal method where land is available?",
+     "b": "Controlled tipping (sanitary landfill)."
+    },
+    {
+     "f": "Best method for hospital refuse?",
+     "b": "Incineration."
+    },
+    {
+     "f": "Three methods of sanitary landfill?",
+     "b": "Trench, ramp and area methods."
+    },
+    {
+     "f": "Land needed for landfill (trench, 2 m fill)?",
+     "b": "About 1 acre per year per 10,000 population."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The method of refuse disposal condemned by WHO as most insanitary is:",
+     "o": [
+      "Composting",
+      "Open dumping",
+      "Incineration",
+      "Sanitary landfill"
+     ],
+     "a": 1,
+     "why": "Dumping exposes refuse to flies, rats, wind and causes water pollution."
+    },
+    {
+     "q": "In controlled tipping, temperature rises above 60°C within:",
+     "o": [
+      "24 hours",
+      "7 days",
+      "1 month",
+      "6 months"
+     ],
+     "a": 1,
+     "why": "Bacterial action heats the mass within a week, killing pathogens."
+    }
+   ],
+   "match": {
+    "q": "Match the refuse term to its content",
+    "pairs": [
+     [
+      "Garbage",
+      "Food and kitchen waste"
+     ],
+     [
+      "Rubbish",
+      "Paper, glass, metal, wood"
+     ],
+     [
+      "Stable litter",
+      "Animal droppings and fodder"
+     ],
+     [
+      "Street refuse",
+      "Leaves, paper, litter"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Composting, manure pits and burial",
+   "id": "composting",
+   "intro": "Composting disposes of refuse and nightsoil together and turns them into useful manure. Heat of 60°C or more kills fly eggs, larvae, weed seeds and pathogens. India developed the anaerobic <b>Bangalore method</b>.",
+   "points": [
+    "<b>Bangalore method</b> (hot fermentation, anaerobic; ICAR/IISc): trenches 90 cm deep, 1.5–2.5 m broad, 4.5–10 m long, at least 800 m from the city.",
+    "Layering: 15 cm refuse, then 5 cm nightsoil, alternating until 30 cm above ground; top layer of refuse at least 25 cm, then earth cover.",
+    "Heat above 60°C within 7 days, lasting 2–3 weeks; compost ready in <b>4–6 months</b>.",
+    "EHC (1949) did not recommend composting for towns above 100,000; larger towns should have sewers.",
+    "<b>Mechanical composting</b> (aerobic): salvage, pulverise to under 2 inches, mix with sludge or nightsoil, control C:N ratio, temperature, moisture, pH and aeration – done in <b>4–6 weeks</b>.",
+    "<b>Manure pits</b> for villages: dump garbage, dung and leaves and cover with earth daily; two pits alternate; manure in 5–6 months.",
+    "<b>Burial</b> for small camps: trench 1.5 m wide, 2 m deep; cover daily with 20–30 cm earth; fill when 40 cm from top. 1 m of trench per 200 people lasts about a week."
+   ],
+   "cards": [
+    {
+     "f": "Bangalore method is aerobic or anaerobic?",
+     "b": "Anaerobic (hot fermentation process)."
+    },
+    {
+     "f": "Time for compost by the Bangalore method?",
+     "b": "4–6 months."
+    },
+    {
+     "f": "Time for mechanical composting?",
+     "b": "4–6 weeks."
+    },
+    {
+     "f": "Ratio of refuse to nightsoil layers in Bangalore method?",
+     "b": "15 cm refuse : 5 cm nightsoil."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Depth of trenches in the Bangalore method of composting is:",
+     "o": [
+      "30 cm",
+      "90 cm",
+      "2 m",
+      "3 m"
+     ],
+     "a": 1,
+     "why": "Trenches are 90 cm (3 ft); deeper trenches decompose slowly."
+    },
+    {
+     "q": "Which is an aerobic composting method?",
+     "o": [
+      "Bangalore method",
+      "Mechanical composting",
+      "Manure pit",
+      "Burial"
+     ],
+     "a": 1,
+     "why": "Mechanical composting controls aeration and finishes in 4–6 weeks."
+    }
+   ],
+   "order": {
+    "q": "Order the layers in a Bangalore compost trench from bottom to top",
+    "items": [
+     "15 cm refuse at the bottom",
+     "5 cm nightsoil",
+     "Alternate refuse and nightsoil layers",
+     "Top refuse layer at least 25 cm",
+     "Cover with excavated earth"
+    ]
+   }
+  },
+  {
+   "h": "Excreta Disposal",
+   "id": "excreta-disposal",
+   "intro": "Human excreta is a major source of infection. Poor disposal pollutes soil, water and food and breeds flies, spreading typhoid, cholera, dysentery, hookworm, ascariasis and hepatitis. The answer is a <b>sanitation barrier</b> – a sanitary latrine – between faeces and the new host.",
+   "points": [
+    "Faecal-oral routes: water, fingers, flies, soil and food (the 'F-diagram'). The most effective break is segregating faeces.",
+    "<b>Unsewered areas</b>: service latrines (conservancy, no longer used), sanitary latrines (bore hole, dug pit, water-seal – PRAI, RCA, Sulabh – septic tank, aqua privy) and camp latrines (shallow trench, deep trench, pit, bore hole).",
+    "<b>Sewered areas</b>: water carriage system with primary and secondary treatment, or other methods (sea/river outfall, sewage farming, oxidation ponds).",
+    "<b>Sanitary latrine criteria</b>: no contamination of ground or surface water, no soil pollution, no access for flies, rodents and animals, and no odour or unsightliness.",
+    "Water-seal latrines block flies and smells. The <b>RCA</b> type (Research-cum-Action Projects, Ministry of Health) is recommended over PRAI (Lucknow).",
+    "Any latrine should be at least <b>15 m</b> from a water source and at a lower level.",
+    "<b>RCA details</b>: squatting slab 90 cm square, 5 cm thick; pan 42.5 cm long; trap 7.5 cm diameter with <b>2 cm water seal</b>; connecting pipe at least 1 m (indirect type); pit 75 cm diameter, 3–3.5 m deep; flush with 1–2 litres.",
+    "Indirect type is preferred: when the pit fills, the pipe is simply turned to a second pit."
+   ],
+   "cards": [
+    {
+     "f": "Depth of water seal in an RCA latrine?",
+     "b": "2 cm (3/4 inch)."
+    },
+    {
+     "f": "Dimensions of the RCA latrine pit?",
+     "b": "About 75 cm diameter, 3–3.5 m deep."
+    },
+    {
+     "f": "Why is the indirect type RCA latrine preferred?",
+     "b": "When one pit fills, the connecting pipe is redirected into a second pit."
+    },
+    {
+     "f": "Five routes in the faecal-oral cycle?",
+     "b": "Water, fingers, flies, soil and food."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The water seal in an RCA latrine is:",
+     "o": [
+      "0.5 cm",
+      "2 cm",
+      "5 cm",
+      "7.5 cm"
+     ],
+     "a": 1,
+     "why": "A 2 cm (3/4 inch) seal keeps out flies and odour."
+    },
+    {
+     "q": "A latrine should be located at least how far from a water source?",
+     "o": [
+      "5 m",
+      "10 m",
+      "15 m",
+      "30 m"
+     ],
+     "a": 2,
+     "why": "15 m (50 ft), and at a lower elevation."
+    },
+    {
+     "q": "The most effective point to break faecal-borne disease transmission is:",
+     "o": [
+      "Fly control",
+      "Treating patients",
+      "Segregation of faeces",
+      "Food hygiene"
+     ],
+     "a": 2,
+     "why": "A sanitary latrine acts as a barrier before agents reach any route."
+    }
+   ],
+   "match": {
+    "q": "Match the latrine part to its RCA specification",
+    "pairs": [
+     [
+      "Squatting slab",
+      "90 cm square, 5 cm thick"
+     ],
+     [
+      "Trap diameter",
+      "7.5 cm"
+     ],
+     [
+      "Connecting pipe",
+      "At least 1 m"
+     ],
+     [
+      "Pit depth",
+      "3–3.5 m"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Septic tank, aqua privy and other latrines",
+   "id": "septic-tank",
+   "intro": "A septic tank serves houses and institutions with piped water but no sewer. Purification happens in two stages: <b>anaerobic digestion</b> inside the tank and <b>aerobic oxidation</b> in the soil. The aqua privy works the same way on a smaller scale.",
+   "points": [
+    "Design: capacity 20–30 gallons (2.5–5 c.ft) per user, minimum 500 gallons; length twice breadth; depth 1.5–2 m; liquid depth 1.2 m; air space at least 30 cm; submerged inlet and outlet; manhole cover.",
+    "Retention period in India: <b>24 hours</b> (too long gives septic effluent, too short gives poor treatment). Not suitable for large communities.",
+    "Working: solids settle as <b>sludge</b>, grease floats as <b>scum</b>; anaerobic bacteria digest them, releasing methane. The <b>effluent</b> still carries germs, cysts and ova and is led into perforated pipes in 90 cm trenches for soil oxidation.",
+    "Maintenance: avoid soaps and disinfectants like phenol; <b>desludge at least once a year</b>; seed a new tank with ripe sludge after filling with water.",
+    "<b>Aqua privy</b>: watertight tank under the latrine with a drop pipe dipping into water; about 1 m³ for a small family (cleaning every 6 years or more); needs a vent above the roof; effluent treated like septic tank effluent.",
+    "<b>Sulabh Shauchalaya</b>: low-cost pour-flush water-seal latrine connected to a 3-ft square pit; needs very little water; excreta becomes manure. Sulabh International also runs pay-per-use community toilets.",
+    "<b>Chemical closet</b>: metal tank with formaldehyde and quaternary ammonium compounds; of limited use in India.",
+    "<b>Bio-toilets</b> (Indian Railways–DRDO): anaerobic bacterial inoculum turns faeces into biogas and water; effluent chlorinated; no desludging needed (per Park 27th ed.)."
+   ],
+   "cards": [
+    {
+     "f": "Retention period of a septic tank in India?",
+     "b": "24 hours."
+    },
+    {
+     "f": "Two stages of purification in a septic tank system?",
+     "b": "Anaerobic digestion in the tank; aerobic oxidation in the subsoil."
+    },
+    {
+     "f": "How often should a septic tank be desludged?",
+     "b": "At least once a year."
+    },
+    {
+     "f": "Why avoid phenol and soap water in a septic tank?",
+     "b": "They kill the bacteria needed for digestion."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The first stage of purification in a septic tank is:",
+     "o": [
+      "Aerobic oxidation",
+      "Anaerobic digestion",
+      "Chlorination",
+      "Filtration"
+     ],
+     "a": 1,
+     "why": "Solids are broken down by anaerobic bacteria and fungi inside the tank."
+    },
+    {
+     "q": "Minimum air space between liquid level and the cover of a septic tank is:",
+     "o": [
+      "5 cm",
+      "15 cm",
+      "30 cm",
+      "1 m"
+     ],
+     "a": 2,
+     "why": "At least 30 cm (12 inches)."
+    }
+   ]
+  },
+  {
+   "h": "Water carriage system and sewage",
+   "id": "sewerage",
+   "intro": "In crowded cities excreta and waste water are carried away through underground <b>sewers</b>. A sewerage system needs a piped water supply. Sewage is 99.9% water, but its small organic fraction creates the oxygen demand and the smell.",
+   "points": [
+    "Combined sewers carry sewage and storm water; <b>separate</b> systems (storm water excluded) are preferred today. India's first sewers were laid in Calcutta in 1867.",
+    "Parts: household fittings (water closet, urinal, basin), house drain (about 10 cm), street/trunk sewers (at least 22.5 cm, laid about 3 m deep for a self-cleansing velocity of 2–3 ft/s) and appurtenances.",
+    "Flushing cisterns hold about 15 litres and work by siphon. Manholes at changes of direction, junctions, and every 100 m on straight runs (risk of gas poisoning for workers). Traps keep out sewer gas and catch grit and grease.",
+    "Sewers are designed to serve one generation (30 years).",
+    "<b>Sewage</b> contains excreta; <b>sullage</b> is waste water without excreta (kitchen, bathroom). Average 24-hour flow is the <b>dry weather flow</b>.",
+    "One gram of faeces holds about 1,000 million <i>E. coli</i>; an adult passes about 100 g faeces a day.",
+    "<b>BOD</b>: oxygen taken up by a sample over 5 days at 20°C through aerobic breakdown of organic matter. BOD 300 mg/L or more = strong sewage; 100 mg/L = weak. Suspended solids: 500 mg/L strong, 100 mg/L weak. <b>COD</b> uses a chemical oxidiser (useful when toxic wastes are present).",
+    "Aerobic decomposition gives CO₂, water, nitrates and sulphates; anaerobic decomposition gives methane, ammonia, CO₂ and hydrogen."
+   ],
+   "cards": [
+    {
+     "f": "Define BOD.",
+     "b": "Oxygen absorbed by a sample over 5 days at 20°C for aerobic breakdown of its organic matter."
+    },
+    {
+     "f": "BOD of strong sewage?",
+     "b": "300 mg/L or more (weak: about 100 mg/L)."
+    },
+    {
+     "f": "Sewage vs sullage?",
+     "b": "Sewage contains human excreta; sullage is waste water without excreta."
+    },
+    {
+     "f": "What is dry weather flow?",
+     "b": "The average volume of sewage flowing through sewers in 24 hours."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Standard BOD test is done for:",
+     "o": [
+      "1 day at 37°C",
+      "5 days at 20°C",
+      "3 days at 22°C",
+      "7 days at 30°C"
+     ],
+     "a": 1,
+     "why": "BOD₅ at 20°C is the standard."
+    },
+    {
+     "q": "Manholes on long straight sewers are placed about every:",
+     "o": [
+      "10 m",
+      "30 m",
+      "100 m",
+      "500 m"
+     ],
+     "a": 2,
+     "why": "At distances of about 100 m, plus at bends and junctions."
+    }
+   ]
+  },
+  {
+   "h": "Modern Sewage Treatment",
+   "id": "sewage-treatment",
+   "intro": "Modern plants use biology: anaerobic digestion in <b>primary treatment</b> and aerobic oxidation in <b>secondary treatment</b>. The aim is to stabilise organic matter and produce an effluent safe for land, river or sea.",
+   "points": [
+    "<b>Screening</b>: bars about 5 cm apart catch rags, wood and dead animals.",
+    "<b>Grit chamber</b>: 10–20 m long; velocity about 1 ft/s; detention 30–60 seconds; sand and gravel settle, organic matter passes on.",
+    "<b>Primary sedimentation</b>: holds 1/4–1/3 of dry weather flow; 6–8 hours; 50–70% of solids settle as sludge; coliforms fall 30–40%.",
+    "<b>Trickling (percolating) filter</b>: bed of stones 1–2 m deep; effluent sprayed by rotating arms; oxidised by the <b>zoogleal layer</b>. 'Filter' is a misnomer – the action is biological. Sloughed matter ('humus') settles in humus tanks.",
+    "<b>Activated sludge process</b>: the aeration tank is its heart; effluent mixed with 20–30% return sludge and aerated 6–8 hours (diffused air preferred). Typhoid and cholera organisms are destroyed. One acre does the work of 10 acres of trickling filter – suits big cities.",
+    "<b>Secondary sedimentation</b>: 2–3 hours; the sludge (activated sludge) is inoffensive and rich in nitrogen and phosphates.",
+    "<b>Sludge digestion</b>: 1 million gallons of sewage yields 15–20 tons of sludge (95% water). Anaerobic digestion over 3–4 weeks gives methane (fuel) and a good manure. Sludge may also go to sea or be composted.",
+    "Effluent standard (Royal Commission, 1908): suspended solids ≤30 mg/L and BOD ≤20 mg/L, assuming 8:1 dilution; raised in parts of the UK to 10 mg/L each. Effluent may also irrigate land (e.g. Okhla, Delhi)."
+   ],
+   "cards": [
+    {
+     "f": "Heart of the activated sludge process?",
+     "b": "The aeration tank."
+    },
+    {
+     "f": "Royal Commission standard for sewage effluent?",
+     "b": "Suspended solids ≤30 mg/L; 5-day BOD ≤20 mg/L (the 30:20 standard)."
+    },
+    {
+     "f": "Why is the trickling 'filter' a misnomer?",
+     "b": "Purification is biological oxidation by the zoogleal layer, not filtration."
+    },
+    {
+     "f": "Detention time in primary sedimentation tank?",
+     "b": "About 6–8 hours."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The Royal Commission standard for effluent BOD is:",
+     "o": [
+      "10 mg/L",
+      "20 mg/L",
+      "30 mg/L",
+      "100 mg/L"
+     ],
+     "a": 1,
+     "why": "BOD 20 mg/L and suspended solids 30 mg/L."
+    },
+    {
+     "q": "Proportion of return (activated) sludge mixed with incoming effluent is:",
+     "o": [
+      "5%",
+      "20–30%",
+      "50%",
+      "75%"
+     ],
+     "a": 1,
+     "why": "About 20–30% of rich aerobic bacterial sludge seeds the aeration tank."
+    },
+    {
+     "q": "The main function of the grit chamber is to remove:",
+     "o": [
+      "Floating objects",
+      "Sand and gravel",
+      "Fats and grease",
+      "Dissolved organics"
+     ],
+     "a": 1,
+     "why": "Heavier inorganic solids settle while organic matter passes on."
+    }
+   ],
+   "order": {
+    "q": "Arrange the stages of modern sewage treatment",
+    "items": [
+     "Screening",
+     "Grit chamber",
+     "Primary sedimentation",
+     "Trickling filter or activated sludge aeration",
+     "Secondary sedimentation",
+     "Sludge digestion and effluent disposal"
+    ]
+   }
+  },
+  {
+   "h": "Other methods of sewage disposal",
+   "id": "other-sewage-methods",
+   "intro": "Smaller towns and coastal cities often use simpler options: sea or river outfall, sewage farming, oxidation ponds and oxidation ditches. Park also covers why villagers resist latrines and why drainage matters.",
+   "points": [
+    "<b>Sea outfall</b>: dilution in sea water (about two-thirds of untreated Greater Mumbai sewage goes to the Arabian Sea); discharge into deep water at many points prevents wash-back.",
+    "<b>River outfall</b>: raw sewage must never be discharged; the degree of treatment depends on the river's dilution.",
+    "<b>Sewage farming</b> (broad irrigation): one acre per 100–300 people; ridges and furrows; grow fodder, potatoes or tall fruit trees – not vegetables eaten raw. Poor management causes 'sewage sickness' of land.",
+    "<b>Oxidation (waste stabilisation) pond</b>: shallow pool 1–1.5 m deep needing <b>algae, bacteria and sunlight</b>. Bacteria oxidise organic matter; algae use the CO₂ and release oxygen. Bhilai had the first large installation (100,000 people).",
+    "<b>Oxidation ditches</b> and aerated lagoons use mechanical rotors. For 5,000–20,000 people a ditch needs about 1 acre versus 22 acres for a pond.",
+    "Villagers reject latrines because of smell, flies, the feeling they are dirty, cost, ignorance of disease spread and the daily habit of open defecation – the answer is health education with demonstration and service.",
+    "Poor urban drainage brings floods, faecal-oral infections and mosquito breeding; drains are a cheap, permanent, eco-friendly mosquito control measure."
+   ],
+   "cards": [
+    {
+     "f": "Three essentials of an oxidation pond?",
+     "b": "Algae, bacteria and sunlight."
+    },
+    {
+     "f": "Depth of an oxidation pond?",
+     "b": "1–1.5 m."
+    },
+    {
+     "f": "Land needed for sewage farming?",
+     "b": "About 1 acre per 100–300 persons."
+    },
+    {
+     "f": "What is 'sewage sickness'?",
+     "b": "Clogged, stinking land on a badly managed sewage farm lacking aeration and rest."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Oxygen in an oxidation pond comes mainly from:",
+     "o": [
+      "The atmosphere",
+      "Algae in sunlight",
+      "Mechanical aerators",
+      "Bacteria"
+     ],
+     "a": 1,
+     "why": "Algal photosynthesis supplies most of the oxygen, so cloudy weather lowers efficiency."
+    },
+    {
+     "q": "Which crop should NOT be grown on a sewage farm?",
+     "o": [
+      "Fodder grass",
+      "Potatoes",
+      "Plantain",
+      "Tomatoes"
+     ],
+     "a": 3,
+     "why": "Vegetables likely to be eaten raw, like tomatoes, are excluded."
+    }
+   ]
+  },
+  {
+   "h": "Medical Entomology",
+   "id": "medical-entomology",
+   "intro": "Arthropods are the most numerous animals around us, and some carry serious diseases. Medical entomology studies those of health importance: insects, arachnids (ticks, mites) and crustaceans (Cyclops). Understanding how they transmit disease guides control.",
+   "points": [
+    "Insects: 3 pairs of legs, 1 pair antennae, head-thorax-abdomen, usually wings. Arachnids: 4 pairs of legs, no antennae, no wings. Crustaceans: 5 pairs of legs, 2 pairs antennae, aquatic.",
+    "<b>Direct contact</b>: scabies, pediculosis. <b>Mechanical</b>: housefly carrying typhoid, dysentery, trachoma.",
+    "<b>Biological – propagative</b>: agent multiplies, no cyclical change (plague bacilli in rat flea). <b>Cyclo-propagative</b>: changes and multiplies (malaria parasite in Anopheles). <b>Cyclo-developmental</b>: changes but does not multiply (filaria in Culex, guineaworm in Cyclops).",
+    "<b>Extrinsic incubation period</b>: time for the agent to develop in the vector (about 10–14 days for malaria and filaria).",
+    "Definitive host = sexual cycle (mosquito in malaria); intermediate host = asexual cycle (mosquito in filaria, Cyclops in guineaworm). <b>Infestation</b> = lodgement of arthropods on the body or clothing.",
+    "Control principles: <b>environmental</b> (most permanent – source reduction, drainage, water management), <b>chemical</b> (resistance in over 100 species), <b>biological</b> (Gambusia, Coelomomyces fungi), <b>genetic</b> (sterile male, cytoplasmic incompatibility, chromosomal translocation) and newer methods (growth regulators, chemosterilants, pheromones).",
+    "Today's policy is <b>integrated vector control</b>: combine methods for the best result with least effort and no over-reliance on any one."
+   ],
+   "table": {
+    "head": [
+     "Arthropod",
+     "Diseases transmitted"
+    ],
+    "rows": [
+     [
+      "Mosquito",
+      "Malaria, filaria, JE, dengue, yellow fever, chikungunya"
+     ],
+     [
+      "Housefly",
+      "Typhoid, diarrhoea, dysentery, cholera, polio, trachoma, yaws"
+     ],
+     [
+      "Sandfly",
+      "Kala-azar, oriental sore, sandfly fever, Oroya fever"
+     ],
+     [
+      "Tsetse fly",
+      "Sleeping sickness"
+     ],
+     [
+      "Louse",
+      "Epidemic typhus, relapsing fever, trench fever"
+     ],
+     [
+      "Rat flea",
+      "Plague, endemic typhus, chiggerosis, H. diminuta"
+     ],
+     [
+      "Blackfly",
+      "Onchocerciasis"
+     ],
+     [
+      "Reduviid bug",
+      "Chagas disease"
+     ],
+     [
+      "Hard tick",
+      "Tick typhus, KFD, tularaemia, tick paralysis, babesiosis"
+     ],
+     [
+      "Soft tick",
+      "Q fever, relapsing fever"
+     ],
+     [
+      "Trombiculid mite",
+      "Scrub typhus, rickettsial pox"
+     ],
+     [
+      "Itch mite",
+      "Scabies"
+     ],
+     [
+      "Cyclops",
+      "Guineaworm, fish tapeworm"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Cyclo-developmental transmission – example?",
+     "b": "Filarial parasite in Culex; guineaworm in Cyclops (change without multiplication)."
+    },
+    {
+     "f": "Propagative transmission – example?",
+     "b": "Plague bacilli multiplying in the rat flea."
+    },
+    {
+     "f": "Define extrinsic incubation period.",
+     "b": "Time needed for the agent to develop in the vector until it becomes infective."
+    },
+    {
+     "f": "Most permanent approach to vector control?",
+     "b": "Environmental control (source reduction)."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Malaria parasite in the Anopheles mosquito is an example of:",
+     "o": [
+      "Propagative",
+      "Cyclo-propagative",
+      "Cyclo-developmental",
+      "Mechanical"
+     ],
+     "a": 1,
+     "why": "The parasite both undergoes its sexual cycle and multiplies in the mosquito."
+    },
+    {
+     "q": "The intermediate host in guineaworm disease is:",
+     "o": [
+      "Snail",
+      "Cyclops",
+      "Fish",
+      "Man"
+     ],
+     "a": 1,
+     "why": "Cyclops harbours the larval (developmental) stage."
+    },
+    {
+     "q": "Arachnids differ from insects in having:",
+     "o": [
+      "3 pairs of legs and antennae",
+      "4 pairs of legs and no antennae",
+      "5 pairs of legs",
+      "Wings"
+     ],
+     "a": 1,
+     "why": "Ticks and mites carry 4 leg pairs and lack antennae."
+    }
+   ],
+   "match": {
+    "q": "Match the transmission type to its example",
+    "pairs": [
+     [
+      "Direct contact",
+      "Scabies"
+     ],
+     [
+      "Mechanical",
+      "Housefly and typhoid"
+     ],
+     [
+      "Propagative",
+      "Plague in rat flea"
+     ],
+     [
+      "Cyclo-propagative",
+      "Malaria in Anopheles"
+     ],
+     [
+      "Cyclo-developmental",
+      "Filaria in Culex"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Mosquito",
+   "id": "mosquito",
+   "intro": "Mosquitoes are the single most important insect family for human health. India's four disease-related groups are <b>Anopheles, Culex, Aedes and Mansonia</b>. Telling them apart at each life stage is classic exam material.",
+   "points": [
+    "Body: head (compound eyes, proboscis, palps, antennae – bushy in males), thorax (one pair of wings with scale fringe, three pairs of legs) and abdomen (10 segments). The buzz comes from wing beats.",
+    "Life cycle (complete metamorphosis): egg 1–2 days → larva 5–7 days (four instars) → pupa 1–2 days (comma-shaped, breathes through trumpets, does not feed) → adult. Egg to adult in <b>7–10 days</b>; adults live about 2 weeks (range 8–34 days).",
+    "Eggs: Anopheles singly, boat-shaped with lateral floats; Culex in rafts; Aedes singly, cigar-shaped, no floats; Mansonia in star-shaped clusters under leaves of <i>Pistia</i>.",
+    "<b>Gonotrophic cycle</b>: blood meal to egg-laying, about 48 hours in the humid tropics.",
+    "Malaria vectors in India: <i>An. culicifacies</i> and <i>philippinensis</i> (plains), <i>fluviatilis</i> and <i>minimus</i> (foothills), <i>stephensi</i> and <i>sundaicus</i> (coast), plus <i>leucosphyrus</i>.",
+    "<b>Culex fatigans</b> (quinquefasciatus): domestic nuisance mosquito and vector of Bancroftian filariasis; breeds in dirty water (drains, cesspools, septic tanks); flies up to 11 km; bites around midnight.",
+    "<b>Aedes aegypti</b> ('tiger mosquito', white stripes): first proven vector of a virus (yellow fever); breeds in artificial containers; daytime biter; flight range under 100 m. Ports keep a 400 m mosquito-free zone and an Aedes aegypti index of zero.",
+    "<b>Mansonia</b>: larvae and pupae attach to roots of <i>Pistia</i> and water hyacinth for air – control by removing the plants. Habits: only females bite (every 2–3 days); anthropophilic vs zoophilic; endophilic vs exophilic; Anopheles like clean water, Culex dirty water, Aedes containers."
+   ],
+   "table": {
+    "head": [
+     "Stage",
+     "Anopheles",
+     "Culicines (Culex, Aedes, Mansonia)"
+    ],
+    "rows": [
+     [
+      "Eggs",
+      "Laid singly, boat-shaped, lateral floats",
+      "Rafts/clusters (Aedes singly), no floats"
+     ],
+     [
+      "Larva",
+      "Parallel to surface, no siphon, palmate hairs",
+      "Head down at an angle, siphon tube present"
+     ],
+     [
+      "Pupa",
+      "Short broad siphon",
+      "Long narrow siphon"
+     ],
+     [
+      "Adult at rest",
+      "Body at an angle to surface",
+      "Hunch-backed, parallel"
+     ],
+     [
+      "Wings",
+      "Spotted",
+      "Unspotted"
+     ],
+     [
+      "Palps",
+      "Long in both sexes",
+      "Short in female"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "How does an Anopheles larva rest?",
+     "b": "Parallel to the water surface; no siphon tube."
+    },
+    {
+     "f": "Vector of Bancroftian filariasis in India?",
+     "b": "Culex fatigans (quinquefasciatus)."
+    },
+    {
+     "f": "Flight range of Aedes aegypti?",
+     "b": "Usually less than 100 metres."
+    },
+    {
+     "f": "Mosquito-free zone around international ports?",
+     "b": "400 metres."
+    },
+    {
+     "f": "Define gonotrophic cycle.",
+     "b": "Interval from blood meal to egg-laying – about 48 hours in the tropics."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which mosquito's eggs have lateral floats?",
+     "o": [
+      "Culex",
+      "Aedes",
+      "Anopheles",
+      "Mansonia"
+     ],
+     "a": 2,
+     "why": "Anopheles eggs are boat-shaped with lateral floats."
+    },
+    {
+     "q": "Larvae obtaining air from roots of aquatic plants belong to:",
+     "o": [
+      "Anopheles",
+      "Culex",
+      "Aedes",
+      "Mansonia"
+     ],
+     "a": 3,
+     "why": "Mansonia larvae pierce Pistia and hyacinth rootlets with their siphons."
+    },
+    {
+     "q": "Which Anopheles species is an urban/coastal malaria vector breeding in wells and overhead tanks?",
+     "o": [
+      "An. minimus",
+      "An. stephensi",
+      "An. fluviatilis",
+      "An. philippinensis"
+     ],
+     "a": 1,
+     "why": "An. stephensi (with An. sundaicus) is listed for coastal areas; Abate is used against it in wells."
+    }
+   ],
+   "match": {
+    "q": "Match the mosquito to its breeding site",
+    "pairs": [
+     [
+      "Anopheles",
+      "Clean water"
+     ],
+     [
+      "Culex",
+      "Dirty, polluted water"
+     ],
+     [
+      "Aedes",
+      "Artificial containers"
+     ],
+     [
+      "Mansonia",
+      "Ponds with Pistia / hyacinth"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Mosquito Control Measures",
+   "id": "mosquito-control",
+   "intro": "Experts favour an <b>integrated approach</b> that combines methods and avoids over-using insecticides. Control works against larvae, against adults, and by protecting people from bites. Source reduction gives permanent results.",
+   "points": [
+    "<b>Anti-larval – environmental</b>: source reduction by filling, levelling and drainage; water management (intermittent irrigation); changing salinity. Tailor to species – remove containers for Aedes, cesspools for Culex, aquatic plants for Mansonia.",
+    "<b>Mineral oils</b>: film cuts off air supply and is toxic; 40–90 L/hectare, applied weekly. Kills fish and spoils drinking water.",
+    "<b>Paris green</b> (copper acetoarsenite, ≥50% arsenious oxide): stomach poison; mainly kills surface-feeding Anopheles larvae; 2% dust (2 kg in 98 kg diluent), particle size 20–25 µm, dose 1 kg per hectare; safe for fish at that dose.",
+    "<b>Synthetic larvicides</b>: fenthion, chlorpyrifos and <b>Abate</b> (temephos – 1 ppm, least toxic). Organochlorines are not used as larvicides.",
+    "<b>Biological</b>: larvivorous fish – <i>Gambusia affinis</i> and <i>Lebistes reticulatus</i> (guppy).",
+    "<b>Anti-adult – residual sprays</b>: DDT 1–2 g/m², 1–3 times a year (effective 6–12 months); where resistant – malathion 2 g/m², propoxur (OMS-33) 2 g/m², lindane 0.5 g/m² (about 3 months each). (Per Park 27th ed.; check current NVBDCP insecticide policy.)",
+    "<b>Space sprays</b>: pyrethrum extract (0.1% pyrethrins, 1 oz per 1,000 c.ft, rooms shut 30 min) – instant kill, no residual effect; ULV fogging with malathion or fenitrothion. Genetic control is still at research stage.",
+    "<b>Personal protection</b>: white rectangular net with holes not over 0.0475 inch (about 150 holes per sq inch); screening with 16-mesh copper/bronze gauze; repellents – DEET (active 18–20 h against <i>C. fatigans</i>), indalone, dimethyl phthalate."
+   ],
+   "table": {
+    "head": [
+     "Residual insecticide",
+     "Dose (g/m²)",
+     "Duration (months)"
+    ],
+    "rows": [
+     [
+      "DDT",
+      "1–2",
+      "6–12"
+     ],
+     [
+      "Lindane",
+      "0.5",
+      "3"
+     ],
+     [
+      "Malathion",
+      "2",
+      "3"
+     ],
+     [
+      "Propoxur (OMS-33)",
+      "2",
+      "3"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Dose of Paris green for larviciding?",
+     "b": "1 kg actual Paris green per hectare, as a 2% dust."
+    },
+    {
+     "f": "Abate (temephos) larvicidal concentration?",
+     "b": "1 ppm – very effective and least toxic."
+    },
+    {
+     "f": "DDT residual spray dose?",
+     "b": "1–2 g/m², lasting 6–12 months."
+    },
+    {
+     "f": "Maximum hole size in a mosquito net?",
+     "b": "0.0475 inch (about 150 holes per square inch)."
+    },
+    {
+     "f": "Why apply larvicidal oil once a week?",
+     "b": "The aquatic life cycle takes about 8 days, so weekly oiling catches every brood."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Paris green kills mainly Anopheles larvae because they are:",
+     "o": [
+      "Bottom feeders",
+      "Surface feeders",
+      "Predators",
+      "Resistant to oil"
+     ],
+     "a": 1,
+     "why": "It is a stomach poison that floats; Anopheles larvae feed at the surface."
+    },
+    {
+     "q": "Which is NOT recommended as a larvicide?",
+     "o": [
+      "Abate",
+      "Fenthion",
+      "DDT",
+      "Chlorpyrifos"
+     ],
+     "a": 2,
+     "why": "Organochlorines cause water contamination and resistance, so they are not used for larviciding."
+    },
+    {
+     "q": "Pyrethrum space sprays have:",
+     "o": [
+      "Long residual action",
+      "Instant knock-down but no residual action",
+      "Only larvicidal action",
+      "Repellent action only"
+     ],
+     "a": 1,
+     "why": "Pyrethrins kill on contact but reinfestation soon follows."
+    }
+   ],
+   "match": {
+    "q": "Match the control method to its category",
+    "pairs": [
+     [
+      "Filling and drainage",
+      "Anti-larval (environmental)"
+     ],
+     [
+      "Gambusia fish",
+      "Anti-larval (biological)"
+     ],
+     [
+      "DDT indoor spraying",
+      "Anti-adult (residual)"
+     ],
+     [
+      "ULV malathion fogging",
+      "Anti-adult (space spray)"
+     ],
+     [
+      "DEET",
+      "Protection from bites"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Houseflies",
+   "id": "houseflies",
+   "intro": "Houseflies are the commonest insects living alongside people, and their numbers are an index of insanitation. They do not bite but carry germs mechanically on their bodies, in their vomit and in their droppings.",
+   "points": [
+    "Indian species: <i>Musca domestica, M. vicina, M. nebulo, M. sorbens</i>. Mouse-grey body; thorax with 2–4 dark stripes; sticky pads and hairs on the legs.",
+    "Life cycle (complete): egg (120–150 per batch, 600–900 in life; hatch 8–24 h, even 3 h in Indian summer) → larva/maggot (2–7 days) → pupa (3–6 days) → adult. Whole cycle 5–6 days in Indian summer; adults live up to 15 days in summer, 25 in winter.",
+    "Preferred breeding sites in order: fresh horse manure, human excreta, other animal manure, garbage, rotting fruit/vegetables, refuse dumps, ground soaked with liquid wastes.",
+    "Habits that spread disease: cannot eat solids so vomits on food; restless movement between filth and food; frequent defecation; rests on vertical surfaces; usually stays near breeding places but may travel up to 4 miles.",
+    "Diseases: typhoid, paratyphoid, diarrhoea, dysentery, cholera, amoebiasis, helminths, polio, conjunctivitis, trachoma, anthrax, yaws. Houseflies are called 'porters of infection'.",
+    "<b>Environmental control is best</b>: covered bins, proper refuse disposal, sanitary latrines, stopping open defecation, disposal of animal dung, general cleanliness.",
+    "Insecticides (supplement, not substitute): residual sprays (DDT, methoxychlor, lindane, chlordane; for resistant flies diazinon, dimethoate, fenthion, malathion, ronnel), baits with sugar, impregnated cords (effective 1–6 months), space sprays and larvicides (speed up resistance). Flies first showed DDT resistance in 1948.",
+    "Also: sticky fly papers (resin + castor oil), screening with 14-mesh gauze, and health education to build 'fly consciousness'."
+   ],
+   "cards": [
+    {
+     "f": "Most preferred breeding site of houseflies?",
+     "b": "Fresh horse manure, then human excreta."
+    },
+    {
+     "f": "Why are flies called 'porters of infection'?",
+     "b": "They carry microbes mechanically on their legs and body hairs."
+    },
+    {
+     "f": "Mesh size of screens that keeps out houseflies?",
+     "b": "14 meshes to the inch."
+    },
+    {
+     "f": "Egg-to-adult time in Indian summer?",
+     "b": "About 5–6 days."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Houseflies transmit disease mainly by:",
+     "o": [
+      "Biting",
+      "Mechanical transmission",
+      "Cyclo-propagative transmission",
+      "Transovarian transmission"
+     ],
+     "a": 1,
+     "why": "They carry agents on body parts, vomit drops and faeces."
+    },
+    {
+     "q": "The best method of controlling houseflies is:",
+     "o": [
+      "DDT spraying",
+      "Fly papers",
+      "Environmental sanitation",
+      "Baits"
+     ],
+     "a": 2,
+     "why": "Insecticides are only a supplement; removing breeding places is permanent."
+    }
+   ]
+  },
+  {
+   "h": "Sandflies",
+   "id": "sandflies",
+   "intro": "Sandflies are tiny, hairy, brown insects that hop rather than fly. <i>Phlebotomus argentipes</i> is India's vector of <b>kala-azar</b>. They stay close to breeding places, so control is comparatively easy.",
+   "points": [
+    "About 1.5–2.5 mm long – smaller than mosquitoes; densely hairy body and wings; wings upright and lance-shaped; second longitudinal vein branches twice (first fork mid-wing); long legs.",
+    "Only females bite (blood meal every third or fourth day); males feed on plant juices.",
+    "Life cycle: eggs in damp dark places near cattle sheds and poultry (hatch in about 7 days) → hairy larva (about 2 weeks) → pupa (about 1 week) → adult (lives about 2 weeks).",
+    "Nocturnal biters; by day they hide in wall cracks, tree holes, stables and store rooms. They rarely go beyond <b>50 yards</b> from breeding places.",
+    "Diseases: <i>P. argentipes</i> – kala-azar; <i>P. papatasii</i> – sandfly fever and oriental sore; <i>P. sergenti</i> – oriental sore; <i>S. punjabensis</i> – sandfly fever. Also Oroya fever.",
+    "Control: DDT 1–2 g/m² (residue lasts 1–2 years; Park notes no DDT resistance) or lindane 0.25 g/m² (about 3 months) in houses and cattle sheds (per Park 27th ed.; check current kala-azar elimination guidelines).",
+    "Sanitation: clear vegetation within 50 yards, fill cracks and crevices, keep cattle sheds and poultry away from homes."
+   ],
+   "cards": [
+    {
+     "f": "Vector of kala-azar in India?",
+     "b": "Phlebotomus argentipes."
+    },
+    {
+     "f": "How far do sandflies usually range?",
+     "b": "Within about 50 yards of their breeding places."
+    },
+    {
+     "f": "Two features distinguishing sandflies from mosquitoes?",
+     "b": "Hairy body with upright lanceolate wings; they hop rather than fly (also smaller, longer legs)."
+    },
+    {
+     "f": "Diseases spread by P. papatasii?",
+     "b": "Sandfly fever and oriental sore."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Sandflies breed in:",
+     "o": [
+      "Clean water",
+      "Damp dark cracks near cattle sheds",
+      "Artificial containers",
+      "Hill streams"
+     ],
+     "a": 1,
+     "why": "Eggs are laid in damp, dark places rich in organic matter near animal shelters."
+    },
+    {
+     "q": "Sandfly control is relatively easy because:",
+     "o": [
+      "They are resistant to nothing",
+      "They have a short flight range",
+      "They breed only in water",
+      "They live only 2 days"
+     ],
+     "a": 1,
+     "why": "They stay within about 50 yards of where they breed."
+    }
+   ]
+  },
+  {
+   "h": "Tsetse Flies",
+   "id": "tsetse",
+   "intro": "Tsetse flies (<i>Glossina</i>) are African blood-suckers that transmit <b>sleeping sickness</b> (trypanosomiasis). They are not found in India but are a standard entomology topic.",
+   "points": [
+    "Yellow or dark brown, about half an inch long; wings fold over each other like scissor blades; rigid, piercing proboscis. Infested regions are 'fly belts'.",
+    "Unusual life cycle: the female gives birth to a single live larva every 10 days; it burrows about an inch into soil and pupates within hours; pupal stage 20–40 days; adults live under 100 days.",
+    "Four species dangerous to man: <i>G. palpalis</i> and <i>G. tachinoides</i> (riverine, attracted to man) and <i>G. morsitans</i> and <i>G. pallidipes</i> (savannah, prefer game).",
+    "Both sexes bite, mostly by day; they seldom enter houses but follow travellers.",
+    "Control: insecticides (DDT 25%, dieldrin 18–20%, aerial spraying; no resistance reported), clearing vegetation (most widely used), game destruction (abandoned) and sterile male release (research)."
+   ],
+   "cards": [
+    {
+     "f": "Disease spread by tsetse flies?",
+     "b": "African trypanosomiasis (sleeping sickness)."
+    },
+    {
+     "f": "What is unusual about tsetse reproduction?",
+     "b": "The female gives birth to one live larva at a time (about every 10 days)."
+    },
+    {
+     "f": "Riverine tsetse species?",
+     "b": "G. palpalis and G. tachinoides."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The most widely adopted technique of tsetse control is:",
+     "o": [
+      "Game destruction",
+      "Clearing of vegetation",
+      "Larvicides",
+      "Bed nets"
+     ],
+     "a": 1,
+     "why": "Bush clearing, especially combined with insecticides, is the main method."
+    },
+    {
+     "q": "Which tsetse species are called savannah species?",
+     "o": [
+      "G. palpalis and G. tachinoides",
+      "G. morsitans and G. pallidipes",
+      "G. fuscipes only",
+      "All Glossina"
+     ],
+     "a": 1,
+     "why": "They breed in savannah woodland and prefer game animals."
+    }
+   ]
+  },
+  {
+   "h": "Blackflies",
+   "id": "blackflies",
+   "intro": "Blackflies (Simuliidae) are small, stout, often black flies that bite man and animals. They transmit <b>onchocerciasis</b> (river blindness) in Africa and the Americas.",
+   "points": [
+    "Short stout legs, broad wings and short proboscis. The Indian species is <i>Simulium indicum</i>, breeding in hill streams.",
+    "Eggs are laid on submerged stones and weeds; larvae cling to stones about a foot deep (3–4 weeks); pupae develop in water (1–3 weeks).",
+    "Adults can range about 100 miles, so adult control is impractical – control targets larvae.",
+    "<b>Abate</b> added to rivers weekly at 0.05–0.1 mg/L for 10 minutes kills larvae without harming mammals or other aquatic life."
+   ],
+   "cards": [
+    {
+     "f": "Disease transmitted by blackflies?",
+     "b": "Onchocerciasis (river blindness)."
+    },
+    {
+     "f": "Why is blackfly control directed at larvae?",
+     "b": "Adults fly about 100 miles, making adult control impractical."
+    },
+    {
+     "f": "Larvicide for blackflies and dose?",
+     "b": "Abate, 0.05–0.1 mg/L weekly for 10 minutes."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Blackfly larvae are found in:",
+     "o": [
+      "Stagnant drains",
+      "Fast-flowing streams attached to stones",
+      "Tree holes",
+      "Dry soil"
+     ],
+     "a": 1,
+     "why": "They attach to submerged stones and plants in running water."
+    },
+    {
+     "q": "Simulium transmits:",
+     "o": [
+      "Loiasis",
+      "Onchocerciasis",
+      "Leishmaniasis",
+      "Chagas disease"
+     ],
+     "a": 1,
+     "why": "Blackflies are vectors of Onchocerca volvulus."
+    }
+   ]
+  },
+  {
+   "h": "Lice",
+   "id": "lice",
+   "intro": "Three lice infest humans: the <b>head louse</b>, <b>body louse</b> and <b>crab (pubic) louse</b>. The body louse carries epidemic typhus, relapsing fever and trench fever. Lice thrive where hygiene is poor and clothing is seldom changed.",
+   "points": [
+    "Flattened wingless insects; head with 5-jointed antennae and sucking mouthparts; fused square thorax with clawed legs; 9-segment abdomen (pointed in males, bilobed in females).",
+    "Life cycle (incomplete metamorphosis): egg ('nit', cemented to hair or clothing seams; up to 300 per female, 4–9 a day; hatch in 6–9 days, not below 22°C) → nymph (3 moults, 10–15 days) → adult (lives 30–50 days). Whole cycle 15–17 days.",
+    "Spread by direct contact (overcrowding, schoolchildren) and indirectly by clothes, bedding and combs. Lice leave a host with fever or a cold body.",
+    "Diseases: epidemic typhus (<i>R. prowazekii</i>), relapsing fever (<i>Borrelia recurrentis</i>), trench fever (<i>R. quintana</i>), and dermatitis from scratching.",
+    "<b>Crab louse</b>: small square body, head set into thorax, huge claws; very sluggish; found in pubic and perineal hair; not proven to carry disease.",
+    "Treatment: head and crab lice – <b>0.5% malathion lotion</b> for 12–24 h (or carbaryl dust). Body lice – <b>1% malathion powder</b> or carbaryl (resistance to DDT and HCH). Mass delousing: about 50 g powder per person blown into clothing; repeat after 7 days.",
+    "Long-term: personal hygiene – daily bathing, hot washing and ironing of clothes and linen, autoclaving bedding where needed."
+   ],
+   "cards": [
+    {
+     "f": "Three diseases carried by the body louse?",
+     "b": "Epidemic typhus, relapsing fever and trench fever."
+    },
+    {
+     "f": "What are nits?",
+     "b": "Louse eggs cemented to hair or clothing seams."
+    },
+    {
+     "f": "Treatment for head lice (Park)?",
+     "b": "0.5% malathion lotion left on 12–24 hours."
+    },
+    {
+     "f": "Does the crab louse transmit disease?",
+     "b": "Not proven to carry any disease."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Trench fever is caused by:",
+     "o": [
+      "R. prowazekii",
+      "R. quintana",
+      "Borrelia recurrentis",
+      "R. typhi"
+     ],
+     "a": 1,
+     "why": "Rickettsia (Bartonella) quintana causes trench fever, spread by body lice."
+    },
+    {
+     "q": "Louse eggs do not hatch below:",
+     "o": [
+      "10°C",
+      "15°C",
+      "22°C",
+      "30°C"
+     ],
+     "a": 2,
+     "why": "Park gives 22°C (71.6°F) as the lower limit for hatching."
+    }
+   ],
+   "match": {
+    "q": "Match the louse-borne disease to its agent",
+    "pairs": [
+     [
+      "Epidemic typhus",
+      "Rickettsia prowazekii"
+     ],
+     [
+      "Relapsing fever",
+      "Borrelia recurrentis"
+     ],
+     [
+      "Trench fever",
+      "Rickettsia quintana"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Fleas",
+   "id": "fleas",
+   "intro": "Fleas are small, wingless, side-to-side flattened blood-suckers that jump. Rat fleas, especially <i>Xenopsylla cheopis</i>, transmit <b>plague</b> and murine typhus. Flea indices help judge plague risk.",
+   "points": [
+    "Public health fleas: oriental rat fleas (<i>X. cheopis, X. astia, X. braziliensis</i>), temperate rat flea (<i>Nosopsyllus fasciatus</i>, rare in India), human flea (<i>Pulex irritans</i>), dog/cat fleas (<i>Ctenocephalides</i>), sand flea (<i>Tunga penetrans</i>).",
+    "Body: conical head without neck, piercing mouthparts, 3 thoracic segments with strong legs, 10-segment abdomen; spermatheca shape identifies the species.",
+    "Life cycle (complete): egg (300–400 per life; hatch in 2–7 days) → larva (about 2 weeks, feeds on debris and adult flea faeces) → pupa in cocoon (1–2 weeks) → adult. Cycle can finish in 3 weeks; adults live about a month, infected fleas up to a year.",
+    "Both sexes bite, about daily. Vertical jump about 4 inches when starved; horizontal under 6 inches. Carried passively by hosts, vehicles, people, grain, cotton and gunny bags.",
+    "Flea indices: <b>general flea index</b> (average fleas of all species per rodent), <b>specific flea index</b> (e.g. cheopis index), percentage incidence of species, and rodent infestation rate. Specific indices are more meaningful.",
+    "Transmission: mainly by bite of <b>'blocked' fleas</b> (plague bacilli block the proventriculus, so the hungry flea bites repeatedly and regurgitates bacilli); also mechanical and via faeces rubbed in.",
+    "Control: 10% DDT dust on rat runs and burrows (about 30 g per burrow); where resistant – carbaryl, diazinon 2% or malathion 5%; repellents (DEET, benzyl benzoate); always follow with rodent control.",
+    "<b>Sand flea</b> (jigger/chigoe): female burrows into skin of feet causing ulcers, tetanus or gas gangrene; Africa and America; recorded but not established in western India."
+   ],
+   "cards": [
+    {
+     "f": "Define general flea index.",
+     "b": "Mean count of fleas (all species together) per rodent examined."
+    },
+    {
+     "f": "What is a 'blocked' flea?",
+     "b": "A flea whose proventriculus is blocked by multiplying plague bacilli; it bites repeatedly and injects bacilli."
+    },
+    {
+     "f": "Main vector of plague in India?",
+     "b": "Xenopsylla cheopis (also X. astia)."
+    },
+    {
+     "f": "Insecticide dust for flea control?",
+     "b": "10% DDT dust (carbaryl, diazinon or malathion where resistant)."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Plague is chiefly transmitted by:",
+     "o": [
+      "Flea faeces",
+      "Bite of blocked fleas",
+      "Inhalation only",
+      "Mechanical carriage"
+     ],
+     "a": 1,
+     "why": "Blocked fleas regurgitate bacilli into the bite wound."
+    },
+    {
+     "q": "Which flea index is most significant for plague risk?",
+     "o": [
+      "General flea index",
+      "Specific flea index",
+      "Rodent infestation rate",
+      "Human flea index"
+     ],
+     "a": 1,
+     "why": "Specific indices like the cheopis index are more meaningful than overall indices."
+    },
+    {
+     "q": "Flea control should always be followed by:",
+     "o": [
+      "Rodent control",
+      "Mass vaccination",
+      "Chlorination",
+      "Fogging"
+     ],
+     "a": 0,
+     "why": "Killing rats first would release infected fleas to seek human hosts; flea control comes first, then rodent control."
+    }
+   ]
+  },
+  {
+   "h": "Reduviid Bugs",
+   "id": "reduviid-bugs",
+   "intro": "Reduviid (cone-nose) bugs are large winged bugs that feed on blood. In Latin America they transmit <i>Trypanosoma cruzi</i>, causing <b>Chagas disease</b>. They occur in India but are not known to spread disease here.",
+   "points": [
+    "About an inch or more long; adults winged; feed only on blood of animals including man.",
+    "Bites may cause intense itching, nausea, flushing and palpitations.",
+    "They hide in cracks of walls and ceilings of poor houses and animal shelters, coming out only to feed.",
+    "Control: residual spraying with HCH (0.5 g/m²) or dieldrin (1 g/m²), and better housing."
+   ],
+   "cards": [
+    {
+     "f": "Disease transmitted by reduviid bugs?",
+     "b": "Chagas disease (Trypanosoma cruzi)."
+    },
+    {
+     "f": "Are reduviid bugs disease vectors in India?",
+     "b": "They occur in India but are not incriminated in any disease."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Reduviid bugs transmit:",
+     "o": [
+      "Sleeping sickness",
+      "Chagas disease",
+      "Kala-azar",
+      "Onchocerciasis"
+     ],
+     "a": 1,
+     "why": "They carry T. cruzi, the agent of Chagas disease."
+    },
+    {
+     "q": "Where do reduviid bugs usually hide?",
+     "o": [
+      "In water",
+      "In cracks of walls and ceilings",
+      "On cattle",
+      "In soil burrows"
+     ],
+     "a": 1,
+     "why": "Primitive housing with cracks provides ideal shelter."
+    }
+   ]
+  },
+  {
+   "h": "Ticks and Mites",
+   "id": "ticks-mites",
+   "intro": "Ticks and mites (order Acarina) are blood-sucking arachnids with four pairs of legs and no antennae. <b>Hard ticks</b> transmit KFD and tick typhus; <b>soft ticks</b> relapsing fever and Q fever; <b>trombiculid mites</b> scrub typhus.",
+   "points": [
+    "Hard ticks (Ixodidae) have a dorsal shield (<b>scutum</b>) and a visible head in front; soft ticks (Argasidae) have no scutum and the head lies underneath.",
+    "Hard ticks feed day and night, cannot stand starvation and stay on the host; soft ticks feed at night, survive months of starvation and hide in crevices.",
+    "Life cycle: egg → larva (3 pairs of legs) → nymph (4 pairs, no genital pore) → adult. Hard ticks lay hundreds to thousands of eggs at once then die; soft ticks lay 20–100 in batches. Egg to adult: about 2 months (hard), 9–10 months (soft).",
+    "Infection persists from stage to stage (<b>transstadial</b>) and through eggs (<b>transovarian</b>). Tick saliva contains a neurotoxin (tick paralysis).",
+    "Hard-tick diseases: tick typhus (Rocky Mountain spotted fever), viral encephalitis, Colorado tick fever, KFD (<i>Haemaphysalis spinigera</i>), tularaemia, tick paralysis, babesiosis. Soft-tick (<i>Ornithodoros moubata</i>): relapsing fever, Q fever (and KFD).",
+    "<b>Trombiculid mites</b>: <i>Leptotrombidium deliense</i> and <i>L. akamushi</i> transmit scrub typhus. Only the larva (chigger, orange, 3 pairs of legs) bites; nymph (brick-red) and adult live on plants and soil.",
+    "Control: insecticides (DDT, chlordane, dieldrin, lindane, malathion, toxaphene at 1–2 lb/acre), treat dogs and their premises, fill cracks, reduce rodent hosts, repellent-treated clothing (indalone, DEET, benzyl benzoate), self-examination and careful tick removal without breaking mouthparts."
+   ],
+   "table": {
+    "head": [
+     "Feature",
+     "Hard tick (Ixodidae)",
+     "Soft tick (Argasidae)"
+    ],
+    "rows": [
+     [
+      "Scutum",
+      "Present (whole back in male, front part in female)",
+      "Absent"
+     ],
+     [
+      "Head",
+      "Anterior, visible from above",
+      "Ventral, hidden"
+     ],
+     [
+      "Eggs",
+      "Hundreds–thousands at once",
+      "20–100 per batch over time"
+     ],
+     [
+      "Nymphal stages",
+      "One",
+      "Five"
+     ],
+     [
+      "Starvation",
+      "Cannot withstand",
+      "Withstands a year or more"
+     ],
+     [
+      "Diseases",
+      "Tick typhus, KFD, tularaemia, tick paralysis, babesiosis",
+      "Relapsing fever, Q fever"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "Vector of Kyasanur Forest Disease?",
+     "b": "Hard tick Haemaphysalis spinigera."
+    },
+    {
+     "f": "Vector of scrub typhus?",
+     "b": "Larva (chigger) of trombiculid mites, Leptotrombidium deliense / akamushi."
+    },
+    {
+     "f": "Which stage of the trombiculid mite bites?",
+     "b": "Only the larva."
+    },
+    {
+     "f": "Transovarian transmission?",
+     "b": "Passage of infection from the female tick through eggs to the next generation."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Soft ticks transmit:",
+     "o": [
+      "Tick typhus",
+      "Relapsing fever",
+      "Scrub typhus",
+      "Tularaemia"
+     ],
+     "a": 1,
+     "why": "Ornithodoros moubata transmits relapsing fever; soft ticks also carry Q fever."
+    },
+    {
+     "q": "The scutum is:",
+     "o": [
+      "Present in soft ticks",
+      "The dorsal shield of hard ticks",
+      "A mite's mouthpart",
+      "A flea organ"
+     ],
+     "a": 1,
+     "why": "The chitinous dorsal shield is the hallmark of hard ticks."
+    },
+    {
+     "q": "Number of nymphal stages in a hard tick:",
+     "o": [
+      "One",
+      "Three",
+      "Five",
+      "Seven"
+     ],
+     "a": 0,
+     "why": "Hard ticks have one nymphal stage; soft ticks have five."
+    }
+   ]
+  },
+  {
+   "h": "Itch mite (scabies)",
+   "id": "itch-mite",
+   "intro": "The itch mite, <i>Sarcoptes scabiei</i>, burrows into the skin and causes <b>scabies</b>. Its discovery in 1687 made scabies the first human disease with a known cause. It spreads within families, so the whole household is treated together.",
+   "points": [
+    "About 0.4 mm, tortoise-shaped, just visible; two pairs of legs in front with suckers and two behind with bristles. Animal mites look the same but cannot thrive on human skin.",
+    "Life cycle: female burrows in stratum corneum, lays up to 30 eggs (2–3 a day) and dies at the end of the burrow; eggs hatch in 3–4 days; larvae (3 pairs of legs) enter hair follicles; nymphs become adults in 6–8 days; cycle 10–15 days; adults live 1–2 months.",
+    "Spread: close contact (shared bed, children playing, nursing) – a familial infection; sometimes via clothes and bedding.",
+    "Sites: hands and wrists (63%), extensor elbows (10.9%), axillae, buttocks, lower abdomen, feet, breasts in women, genitals in men, palms in infants.",
+    "Diagnosis: itching worse at night, follicular lesions, secondary crusted papules and pustules, other family members affected, mite seen in skin scrapings.",
+    "Treatment (whole family at once, after a hot soapy scrub): <b>benzyl benzoate 25%</b> below the chin (head too in babies), repeat after 12 h, bath after another 12 h, change and wash clothes; not more than two applications a week. Alternatives: gamma-HCH 0.5–1% (per Park; check current guidelines), tetmosol 5% (three days), sulphur ointment 2.5–10% for 4 days."
+   ],
+   "cards": [
+    {
+     "f": "Commonest site of scabies lesions?",
+     "b": "Hands and wrists (about 63%)."
+    },
+    {
+     "f": "Concentration of benzyl benzoate used?",
+     "b": "25%."
+    },
+    {
+     "f": "Why treat the whole family at once?",
+     "b": "Scabies spreads by close household contact; untreated members reinfect others."
+    },
+    {
+     "f": "Classic symptom of scabies?",
+     "b": "Itching that is worse at night."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Benzyl benzoate should not be applied more than:",
+     "o": [
+      "Once a month",
+      "Twice a week",
+      "Daily for 2 weeks",
+      "Four times a day"
+     ],
+     "a": 1,
+     "why": "Excess use causes irritant dermatitis."
+    },
+    {
+     "q": "Scabies was the first human disease with a known cause because the mite was discovered in:",
+     "o": [
+      "1687",
+      "1796",
+      "1882",
+      "1910"
+     ],
+     "a": 0,
+     "why": "The itch mite was identified in 1687."
+    }
+   ]
+  },
+  {
+   "h": "Cyclops",
+   "id": "cyclops",
+   "intro": "Cyclops (water flea) is a tiny freshwater crustacean, about 1 mm long. It is the intermediate host of <b>guineaworm</b> and of the fish tapeworm. Safe water supply is the permanent solution.",
+   "points": [
+    "Pear-shaped translucent body with a forked tail, two antenna pairs, five leg pairs and a single eye spot; moves in jerks; lives about 3 months.",
+    "People get guineaworm (dracunculiasis) by drinking water with infected Cyclops; Cyclops is also an intermediate host of <i>Diphyllobothrium latum</i> (rare in India).",
+    "<b>Physical</b>: straining through fine cloth; heating to 60°C kills Cyclops – good for individual protection.",
+    "<b>Chemical</b>: chlorine 5 ppm (then dechlorinate), lime 4 g per gallon, or <b>Abate 1 mg/L</b>.",
+    "<b>Biological</b>: barbel fish and Gambusia eat Cyclops – used successfully in parts of Karnataka.",
+    "Permanent control: piped water or tube wells, abolishing step wells and providing sanitary wells. (India was certified free of guineaworm in 2000 – check current status.)"
+   ],
+   "cards": [
+    {
+     "f": "Temperature that kills Cyclops?",
+     "b": "60°C."
+    },
+    {
+     "f": "Abate concentration to kill Cyclops?",
+     "b": "1 mg/L."
+    },
+    {
+     "f": "Chlorine dose that kills Cyclops?",
+     "b": "5 ppm (excess then removed by dechlorination)."
+    },
+    {
+     "f": "Most satisfactory permanent control of Cyclops?",
+     "b": "Piped water or tube wells; abolish step wells."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Simplest individual method to remove Cyclops from drinking water:",
+     "o": [
+      "Chlorination",
+      "Straining through cloth",
+      "Boiling to 100°C for 30 minutes",
+      "Adding lime"
+     ],
+     "a": 1,
+     "why": "Cyclops are large enough to be strained out with fine cloth."
+    },
+    {
+     "q": "Cyclops has how many pairs of legs?",
+     "o": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "a": 2,
+     "why": "As a crustacean it has five pairs of legs and two pairs of antennae."
+    }
+   ]
+  },
+  {
+   "h": "Insecticides",
+   "id": "insecticides",
+   "intro": "Insecticides brought one of public health's great victories, controlling malaria, plague and typhus. They act as <b>contact poisons</b>, <b>stomach poisons</b> or <b>fumigants</b>, and chemically fall into organochlorines, organophosphates and carbamates.",
+   "points": [
+    "Contact: pyrethrum, DDT, HCH, dieldrin. Stomach: Paris green, sodium fluoride. Fumigants: SO₂, HCN, methyl bromide. The categories overlap.",
+    "Group I – organochlorines: DDT, HCH, dieldrin, chlordane, methoxychlor. Group II – organophosphates: malathion, fenthion, chlorpyrifos, Abate, diazinon. Group III – carbamates: propoxur, carbaryl.",
+    "<b>DDT</b>: synthesised 1874 (Zeidler), insecticidal property found 1939 (Paul Müller). Technical DDT has 70–80% p,p' isomer. Contact nerve poison, slow-acting, residual effect up to 18 months (less on mud walls), no repellent action. Residual dose 100–200 mg/sq ft (5% suspension, 1 gallon per 1,000 sq ft); 5–10% dust for lice, fleas, ticks.",
+    "DDT is a persistent environmental pollutant and restricted in many countries, yet WHO held indoor use for malaria to be safe (per Park 27th ed.; check current Stockholm Convention and NVBDCP policy).",
+    "<b>HCH (BHC)</b>: synthesised by Faraday (1825); gamma isomer active (technical 13–16%; lindane = 99% gamma); more insecticidal than DDT but residual effect only about 3 months; also vapour action; dose 25–50 mg gamma-HCH/sq ft.",
+    "<b>Malathion</b>: least toxic organophosphate; 100–200 mg/sq ft every 3 months; ULV spray for dengue and encephalitis epidemics. <b>Abate (temephos)</b>: used against <i>An. stephensi</i> in wells at ≤1 ppm; weak adulticide. <b>Fenthion</b>: 100 mg/sq ft; strong larvicide (1 ppm against <i>C. fatigans</i>). <b>Diazinon</b>: contact plus fumigant, more toxic to man. <b>Dichlorvos (DDVP)</b>: volatile, aircraft disinfection. <b>Propoxur</b>: for DDT- and dieldrin-resistant anophelines.",
+    "<b>Pyrethrum</b> (from <i>Chrysanthemum cinerariifolium</i>, grown in Kashmir, Shimla, Nilgiris): pyrethrins I and II and cinerins I and II; instant kill, no residual action. WHO standard aircraft aerosol: 1.6% pyrethrum extract + 3% DDT at 10 g per 1,000 c.ft.",
+    "Synthetic pyrethroids (up to 10 times more potent), rotenone (Derris roots, 4–5%), mineral oils, and Paris green (helped eradicate <i>An. gambiae</i> from Brazil, 1940)."
+   ],
+   "cards": [
+    {
+     "f": "Who discovered the insecticidal property of DDT, and when?",
+     "b": "Paul Müller, 1939."
+    },
+    {
+     "f": "What is lindane?",
+     "b": "HCH containing 99% gamma isomer."
+    },
+    {
+     "f": "Least toxic organophosphate?",
+     "b": "Malathion."
+    },
+    {
+     "f": "Residual action of DDT vs HCH?",
+     "b": "DDT up to about 18 months; HCH about 3 months."
+    },
+    {
+     "f": "Source plant of pyrethrum?",
+     "b": "Chrysanthemum cinerariifolium flowers."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Paris green acts as a:",
+     "o": [
+      "Contact poison",
+      "Stomach poison",
+      "Fumigant",
+      "Repellent"
+     ],
+     "a": 1,
+     "why": "It must be ingested by larvae to kill them."
+    },
+    {
+     "q": "Which is a carbamate insecticide?",
+     "o": [
+      "Malathion",
+      "Propoxur",
+      "Dieldrin",
+      "Fenthion"
+     ],
+     "a": 1,
+     "why": "Propoxur and carbaryl are carbamates."
+    },
+    {
+     "q": "The active isomer of HCH is:",
+     "o": [
+      "Alpha",
+      "Beta",
+      "Gamma",
+      "Delta"
+     ],
+     "a": 2,
+     "why": "Gamma-HCH (lindane) is the insecticidal fraction."
+    }
+   ],
+   "match": {
+    "q": "Match the insecticide to its chemical group",
+    "pairs": [
+     [
+      "DDT",
+      "Organochlorine"
+     ],
+     [
+      "Malathion",
+      "Organophosphorus"
+     ],
+     [
+      "Propoxur",
+      "Carbamate"
+     ],
+     [
+      "Pyrethrum",
+      "Natural (plant) contact poison"
+     ],
+     [
+      "Paris green",
+      "Stomach poison (inorganic)"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Insecticide Resistance",
+   "id": "insecticide-resistance",
+   "intro": "Heavy use of synthetic insecticides, including in agriculture, has bred resistant vectors worldwide. Resistant species rose from 2 in 1946 to 81 in 1962 and 134 by 1980. Park also covers how insecticide poisoning is treated.",
+   "points": [
+    "WHO (1957) definition: a strain of insects develops the ability to tolerate doses that would kill most individuals of a normal population of the same species.",
+    "Mechanisms: <b>biochemical</b> (enzymes detoxify the insecticide) and <b>genetic</b> (single or multiple genes passed on).",
+    "Organochlorine resistance comes in two groups: DDT and its analogues (e.g. methoxychlor), and HCH–dieldrin. Resistance to one group does not cover the other; insects resistant to both show <b>double resistance</b>.",
+    "Then the switch is to organophosphates or carbamates – costlier, and <b>cross-resistance</b> exists between most carbamates and organophosphates.",
+    "<b>Organochlorine toxicity</b>: nerve excitability, tremors, convulsions. DDT is least toxic (human LD about 250 mg/kg); gamma-HCH about twice and dieldrin 5–8 times as toxic. Dieldrin is absorbed through skin. Treat with barbiturates (phenobarbitone), gastric lavage; avoid oils and fats.",
+    "<b>Organophosphate/carbamate toxicity</b>: cholinesterase inhibition → acetylcholine build-up: headache, sweating, salivation, urination, defecation, paralysis of respiration. Antidote: <b>atropine 1–2 mg IM</b>, repeated every 30 min as needed, plus an oxime (2-PAM iodide or chloride, P2S); remove clothes and wash skin.",
+    "India regulates pesticides under the Insecticides Act."
+   ],
+   "cards": [
+    {
+     "f": "WHO definition of insecticide resistance (gist)?",
+     "b": "A strain's ability to tolerate doses lethal to most individuals of a normal population of that species."
+    },
+    {
+     "f": "What is double resistance?",
+     "b": "Resistance to both DDT-group and HCH–dieldrin-group organochlorines."
+    },
+    {
+     "f": "Specific antidote for organophosphate poisoning?",
+     "b": "Atropine (with an oxime such as pralidoxime)."
+    },
+    {
+     "f": "Treatment of organochlorine poisoning?",
+     "b": "Barbiturates (phenobarbitone) and stomach wash; no oils or fats."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "A mosquito resistant to DDT is also likely resistant to:",
+     "o": [
+      "HCH",
+      "Dieldrin",
+      "Methoxychlor",
+      "Malathion"
+     ],
+     "a": 2,
+     "why": "Methoxychlor is a DDT analogue; HCH and dieldrin form a separate group."
+    },
+    {
+     "q": "Which organochlorine is absorbed through the skin and causes poisoning most often?",
+     "o": [
+      "DDT",
+      "HCH",
+      "Dieldrin",
+      "Methoxychlor"
+     ],
+     "a": 2,
+     "why": "Dieldrin is skin-absorbed and 5–8 times as toxic as DDT."
+    },
+    {
+     "q": "Organophosphates act by:",
+     "o": [
+      "Blocking sodium channels",
+      "Inhibiting cholinesterase",
+      "Uncoupling oxidative phosphorylation",
+      "Anticoagulant action"
+     ],
+     "a": 1,
+     "why": "Acetylcholine accumulates at synapses when cholinesterase is inhibited."
+    }
+   ]
+  },
+  {
+   "h": "Rodents",
+   "id": "rodents",
+   "intro": "Rats and mice damage buildings and food and act as reservoirs of plague, typhus, leptospirosis and many other infections. A female rat can have about 100 offspring a year. <b>Sanitation</b> is the foundation of rodent control; other methods only support it.",
+   "points": [
+    "Domestic rodents: black (roof) rat <i>Rattus rattus</i> (climber, infests ships and roofs), Norway rat <i>R. norvegicus</i> (semi-domestic, sewers and drains) and house mouse <i>Mus musculus</i>.",
+    "Wild rodents in India: <i>Tatera indica</i> (natural reservoir of plague), <i>Bandicota bengalensis</i>, <i>B. indica</i>, <i>Millardia meltada</i> and others.",
+    "Rodent-linked diseases: bacterial (plague, tularaemia, salmonellosis), viral (Lassa fever, haemorrhagic fevers), rickettsial (scrub typhus, murine typhus, rickettsial pox), parasitic (<i>H. diminuta</i>, leishmaniasis, trichinosis, Chagas) and others (rat-bite fever, leptospirosis).",
+    "<b>Sanitation</b>: deny food, water and shelter – proper garbage disposal, food storage, rat-proof buildings and godowns, sealing burrows with concrete.",
+    "<b>Trapping</b>: traps numbering at least 5% of the human population; Haffkine 'wonder trap' catches up to 25 rats; rats soon become trap-shy.",
+    "<b>Single-dose rodenticides</b>: zinc phosphide (1:10 with flour + oil; kills in about 3 hours; recommended for large-scale use – handle with gloves), barium carbonate (1:4 with flour; weak, now discouraged). Too dangerous: arsenic trioxide, phosphorus, thallium, ANTU.",
+    "<b>Multiple-dose anticoagulants</b>: warfarin, diphacinone, coumafuryl, pindone – internal bleeding and death in 4–10 days; resistance has appeared in Norway rats in Europe.",
+    "<b>Fumigation</b>: calcium cyanide (cyanogas) pumped into burrows (about 2 oz each, then sealed) releases HCN that kills rats and fleas; ships use cyanogas or SO₂. Chemosterilants are experimental."
+   ],
+   "cards": [
+    {
+     "f": "Natural reservoir of plague among wild rodents in India?",
+     "b": "Tatera indica (the Indian gerbil)."
+    },
+    {
+     "f": "Recommended number of traps?",
+     "b": "At least 5% of the human population."
+    },
+    {
+     "f": "Ratio of zinc phosphide to flour?",
+     "b": "1:10 (barium carbonate 1:4)."
+    },
+    {
+     "f": "How do anticoagulant rodenticides kill?",
+     "b": "Repeated feeding causes internal haemorrhage; death in 4–10 days."
+    },
+    {
+     "f": "Fumigant used for rat burrows in India?",
+     "b": "Calcium cyanide (cyanogas) via a foot pump."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which rodenticide is recommended for large-scale use in India?",
+     "o": [
+      "Barium carbonate",
+      "Zinc phosphide",
+      "Thallium sulphate",
+      "ANTU"
+     ],
+     "a": 1,
+     "why": "Good safety record, low cost and high effectiveness."
+    },
+    {
+     "q": "Warfarin is a:",
+     "o": [
+      "Single-dose poison",
+      "Multiple-dose anticoagulant",
+      "Fumigant",
+      "Chemosterilant"
+     ],
+     "a": 1,
+     "why": "Anticoagulants need repeated feeding over several days."
+    },
+    {
+     "q": "The most effective long-term measure against rats is:",
+     "o": [
+      "Trapping",
+      "Rodenticides",
+      "Environmental sanitation",
+      "Fumigation"
+     ],
+     "a": 2,
+     "why": "Denying food, water and shelter gives permanent control."
+    }
+   ],
+   "match": {
+    "q": "Match the rodent control agent to its type",
+    "pairs": [
+     [
+      "Zinc phosphide",
+      "Single-dose (acute) poison"
+     ],
+     [
+      "Warfarin",
+      "Multiple-dose anticoagulant"
+     ],
+     [
+      "Cyanogas",
+      "Fumigant"
+     ],
+     [
+      "Wonder trap",
+      "Trapping"
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Zoonoses",
+   "id": "zoonoses",
+   "intro": "Zoonoses are infections naturally passed between vertebrate animals and humans (FAO/WHO, 1967). WHO lists more than 150. India, with the world's largest animal population and close human–animal contact, carries a heavy zoonotic burden.",
+   "points": [
+    "Agents may be viruses, bacteria, rickettsiae, fungi, helminths, protozoa or arthropods.",
+    "India holds roughly 11% of the world's animal population; brucellosis, rabies, tuberculosis, leptospirosis and hydatid disease occur widely, but only rabies is well mapped. The NCDC, Delhi coordinates studies.",
+    "Bacterial examples: anthrax (herbivores), brucellosis (cattle, goats, sheep), Q fever, leptospirosis (rodents), plague (rodents), bovine TB.",
+    "Viral examples: rabies (dogs, jackals, bats, mongoose), Japanese encephalitis (wild birds, pigs), yellow fever (monkeys), Lassa fever (multimammate rat), monkeypox.",
+    "Protozoal: leishmaniasis (dogs), toxoplasmosis (cats), trypanosomiasis, babesiosis. Helminthic: echinococcosis (dogs), taeniasis (cattle, pigs), trichinellosis, clonorchiasis, schistosomiasis.",
+    "Control: <b>in animals</b> (diagnosis, treatment, destruction, quarantine, vaccination), <b>of vehicles</b> (food hygiene, safe animal products, carcass disposal, disinfection) and <b>in man</b> (immunisation and chemoprophylaxis of high-risk groups, early diagnosis, health education).",
+    "Park ends by urging an integrated, multi-agency approach (UNEP, UNESCO's MAB, WHO's Environmental Health Criteria Programme, the 1981–1990 Water Decade) – today this is called <b>One Health</b>."
+   ],
+   "table": {
+    "head": [
+     "Zoonosis",
+     "Main animal source"
+    ],
+    "rows": [
+     [
+      "Rabies",
+      "Dogs, jackals, foxes, bats, mongoose"
+     ],
+     [
+      "Brucellosis",
+      "Cattle, goats, sheep, pigs, camels"
+     ],
+     [
+      "Plague",
+      "Rodents"
+     ],
+     [
+      "Leptospirosis",
+      "Rodents, other mammals"
+     ],
+     [
+      "Japanese encephalitis",
+      "Wild birds (pigs amplify)"
+     ],
+     [
+      "Toxoplasmosis",
+      "Cats"
+     ],
+     [
+      "Hydatid disease",
+      "Dogs"
+     ],
+     [
+      "Taeniasis",
+      "Cattle, pigs"
+     ]
+    ]
+   },
+   "cards": [
+    {
+     "f": "FAO/WHO definition of zoonoses?",
+     "b": "Diseases and infections naturally transmitted between vertebrate animals and man."
+    },
+    {
+     "f": "How many zoonoses does WHO record?",
+     "b": "More than 150."
+    },
+    {
+     "f": "Three arms of zoonosis control?",
+     "b": "Control in animals, control of vehicles of transmission, prevention and treatment in man."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Lassa fever is acquired from:",
+     "o": [
+      "Monkeys",
+      "Multimammate rat",
+      "Bats",
+      "Dogs"
+     ],
+     "a": 1,
+     "why": "The multimammate rat (Mastomys) is the reservoir."
+    },
+    {
+     "q": "Hydatid disease in man is acquired mainly from:",
+     "o": [
+      "Cats",
+      "Dogs",
+      "Pigs",
+      "Birds"
+     ],
+     "a": 1,
+     "why": "Dogs are the definitive host of Echinococcus granulosus."
+    }
+   ],
+   "match": {
+    "q": "Match the zoonosis to its animal source",
+    "pairs": [
+     [
+      "Toxoplasmosis",
+      "Cats"
+     ],
+     [
+      "Yellow fever",
+      "Monkeys"
+     ],
+     [
+      "Anthrax",
+      "Herbivores"
+     ],
+     [
+      "Plague",
+      "Rodents"
+     ]
+    ]
+   }
+  }
+ ]
+}

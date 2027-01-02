@@ -1,0 +1,1029 @@
+{
+  "id": "spm-20",
+  "book": "park",
+  "n": 20,
+  "title": "Mental Health",
+  "summary": "What mental health is, how common mental disorders are in India and the world, their types, causes and warning signs, how services are organised, and the epidemiology, prevention and treatment of alcohol, tobacco and drug dependence.",
+  "news": [
+    "mental health",
+    "depression",
+    "suicide",
+    "schizophrenia",
+    "dementia",
+    "national mental health programme",
+    "tele-manas",
+    "alcohol",
+    "tobacco",
+    "drug abuse",
+    "substance use",
+    "opioids",
+    "cannabis",
+    "nicotine",
+    "de-addiction",
+    "mental healthcare act",
+    "stigma",
+    "anxiety"
+  ],
+  "pages": "PDF pages 962–971",
+  "sections": [
+    {
+      "h": "Introduction",
+      "id": "introduction",
+      "intro": "Health includes the mind as well as the body. Mental health is a balanced personality that lets a person live in harmony with others, with the community and with social institutions.",
+      "points": [
+        "'A sound mind in a sound body' has been a social ideal for centuries; Indian sages sought emotional balance by mastering the mind.",
+        "Mental health covers how a person relates to other people, to the community, and to institutions that shape work, leisure, money and security.",
+        "WHO definition: a state of well-being in which a person realises their own abilities, copes with normal life stress, works productively and contributes to the community.",
+        "Promoting, protecting and restoring mental health is a concern for individuals, communities and whole societies."
+      ],
+      "cards": [
+        {
+          "f": "WHO definition of mental health (four parts)?",
+          "b": "Realising one's abilities, coping with normal stresses, working productively, contributing to the community."
+        },
+        {
+          "f": "Is mental health only about relations between persons?",
+          "b": "No: it also covers relations with the community, society and its institutions."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is NOT part of the WHO definition of mental health?",
+          "o": [
+            "Coping with normal stress",
+            "Working productively",
+            "Absence of all worry",
+            "Contributing to the community"
+          ],
+          "a": 2,
+          "why": "Some worry is normal; the definition stresses coping, not a worry-free life."
+        }
+      ]
+    },
+    {
+      "h": "Problem statement",
+      "id": "problem-statement",
+      "intro": "Mental disorders occur in every country and social group. India's National Mental Health Survey (2015–16) gave the first nationally representative picture of the burden and the treatment gap.",
+      "points": [
+        "Global estimates quoted: depression 300 million, bipolar disorder 60 million, schizophrenia and other psychoses 23 million, dementia 50 million (per Park 27th ed.; check current WHO figures).",
+        "NMHS 2015–16 (12 states): nearly 150 million Indians aged 13+ may need mental health services.",
+        "Adult (18+) current mental morbidity about 10.6% (excluding tobacco use disorder); lifetime prevalence about 13.7%.",
+        "Problems are commoner in urban areas; about 7.3% of young adolescents had a disorder.",
+        "Neurotic and stress-related disorders affected women about twice as often as men.",
+        "Alcohol use disorder in adult men 4.6%; illicit drug use disorders 0.6%.",
+        "Under 2% had severe mental illness (psychosis, bipolar), and about half of them had moderate to severe disability; 0.9% were at high suicide risk.",
+        "Median monthly spending on care ranged from INR 1,000 to 2,500 depending on the condition."
+      ],
+      "cards": [
+        {
+          "f": "Current adult mental morbidity in NMHS 2015–16?",
+          "b": "About 10.6% (lifetime 13.7%)."
+        },
+        {
+          "f": "People aged 13+ needing mental health services in India (NMHS)?",
+          "b": "Nearly 150 million."
+        },
+        {
+          "f": "Proportion at high risk of suicide (NMHS)?",
+          "b": "0.9%."
+        },
+        {
+          "f": "Which sex had twice the rate of neurotic and stress disorders?",
+          "b": "Women."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "According to NMHS 2015–16, mental health problems were more common in:",
+          "o": [
+            "Rural areas",
+            "Urban areas",
+            "Tribal areas",
+            "Equal everywhere"
+          ],
+          "a": 1,
+          "why": "The survey found higher prevalence in urban metros."
+        },
+        {
+          "q": "The NMHS estimate of lifetime prevalence of mental disorders among adults was about:",
+          "o": [
+            "2%",
+            "7.3%",
+            "13.7%",
+            "25%"
+          ],
+          "a": 2,
+          "why": "Current 10.6%, lifetime 13.7%."
+        }
+      ]
+    },
+    {
+      "h": "Characteristics of a mentally healthy person",
+      "id": "characteristics",
+      "intro": "Being mentally healthy is more than not being mentally ill. Park describes three features: feeling good about oneself, feeling right towards others, and being able to meet life's demands.",
+      "points": [
+        "<b>Comfortable with self</b>: feels secure and adequate, judges own ability realistically, accepts shortcomings, has self-respect.",
+        "<b>Right towards others</b>: can love and take interest in others, keeps lasting friendships, belongs to a group without losing identity, trusts people and feels responsible for neighbours.",
+        "<b>Meets the demands of life</b>: tackles problems as they come, thinks and decides independently, sets realistic goals, carries daily responsibilities, is not overwhelmed by fear, anger, love or guilt."
+      ],
+      "cards": [
+        {
+          "f": "Three characteristics of a mentally healthy person?",
+          "b": "Feels comfortable about self; feels right towards others; able to meet the demands of life."
+        },
+        {
+          "f": "Does a mentally healthy person overestimate their ability?",
+          "b": "No: they neither over- nor underestimate it, and accept their shortcomings."
+        }
+      ],
+      "match": {
+        "q": "Match the behaviour to the characteristic",
+        "pairs": [
+          [
+            "Accepts own shortcomings",
+            "Comfortable about self"
+          ],
+          [
+            "Keeps lasting friendships",
+            "Feels right towards others"
+          ],
+          [
+            "Sets reasonable goals",
+            "Meets the demands of life"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "'Belongs to a group yet keeps an identity of their own' describes which feature?",
+          "o": [
+            "Comfortable about self",
+            "Feels right towards others",
+            "Meets demands of life",
+            "Self-actualisation"
+          ],
+          "a": 1,
+          "why": "It concerns relationships with others."
+        }
+      ]
+    },
+    {
+      "h": "Warning signals of poor mental health",
+      "id": "warning-signals",
+      "intro": "William Menninger drew up a short self-check of questions to take one's 'mental health pulse'. A definite 'yes' to any one of them means help is needed.",
+      "points": [
+        "Constant worrying, or poor concentration with no clear reason.",
+        "Persistent unhappiness without cause; frequent loss of temper.",
+        "Regular insomnia; disabling mood swings between depression and elation.",
+        "Dislike of being with people; being upset when routine is disturbed; children constantly irritating you.",
+        "Chronic bitterness; fear without real cause; always believing you are right and others wrong.",
+        "Many aches and pains with no physical cause found by doctors."
+      ],
+      "cards": [
+        {
+          "f": "Who devised the warning-signal questions?",
+          "b": "William C. Menninger (Menninger Foundation, Kansas)."
+        },
+        {
+          "f": "How many questions in Menninger's list?",
+          "b": "Thirteen."
+        },
+        {
+          "f": "When is help needed according to Menninger?",
+          "b": "If the answer to any one question is definitely 'yes'."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which of these is one of Menninger's warning signals?",
+          "o": [
+            "Enjoying company",
+            "Many aches with no physical cause",
+            "Setting goals",
+            "Occasional sadness after a loss"
+          ],
+          "a": 1,
+          "why": "Unexplained bodily complaints are listed as a warning sign."
+        }
+      ]
+    },
+    {
+      "h": "Types of mental illness",
+      "id": "types",
+      "intro": "Mental disorders are clinically significant changes in thinking, mood or behaviour with distress or impaired functioning. A single odd episode does not make a disorder. ICD-10 groups them into eleven categories; Park also uses the older major/minor split.",
+      "points": [
+        "ICD-10 groups: organic (dementia, delirium); psychoactive substance use; schizophrenia and delusional disorders; mood (affective) disorders; neurotic, stress-related and somatoform disorders.",
+        "Also: behavioural syndromes with physical factors (eating and sleep disorders); adult personality disorders; mental retardation; disorders of psychological development (autism); childhood-onset behavioural disorders (hyperkinetic, conduct, tic); unspecified.",
+        "ICD-10 is now succeeded by ICD-11 (per Park 27th ed.; check current classification).",
+        "<b>Major illnesses (psychoses)</b>: out of touch with reality. Schizophrenia (lives in own dream world), manic-depressive psychosis (swings from excitement to depression), paranoia (extreme suspicion and systematised delusions).",
+        "<b>Minor illnesses</b>: neurosis (abnormal reaction to life situations, e.g. morbid fears, obsessions, compulsions; not seen as 'insane') and personality/character disorders (rooted in unhappy childhood experiences)."
+      ],
+      "cards": [
+        {
+          "f": "Three major psychoses listed by Park?",
+          "b": "Schizophrenia, manic-depressive psychosis, paranoia."
+        },
+        {
+          "f": "Two groups of minor mental illness?",
+          "b": "Neurosis (psychoneurosis) and personality/character disorders."
+        },
+        {
+          "f": "ICD-10 group for obsessive-compulsive disorder?",
+          "b": "Neurotic, stress-related and somatoform disorders."
+        }
+      ],
+      "match": {
+        "q": "Match the example to its ICD-10 group",
+        "pairs": [
+          [
+            "Delirium",
+            "Organic mental disorders"
+          ],
+          [
+            "Opioid dependence",
+            "Psychoactive substance use"
+          ],
+          [
+            "Bipolar affective disorder",
+            "Mood (affective) disorders"
+          ],
+          [
+            "Generalised anxiety disorder",
+            "Neurotic, stress-related, somatoform"
+          ],
+          [
+            "Childhood autism",
+            "Disorders of psychological development"
+          ],
+          [
+            "Conduct disorder",
+            "Childhood and adolescent onset disorders"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "A patient with extreme suspicion and a growing system of delusions has:",
+          "o": [
+            "Neurosis",
+            "Paranoia",
+            "Personality disorder",
+            "Mental retardation"
+          ],
+          "a": 1,
+          "why": "Paranoia is marked by undue suspicion and delusions."
+        },
+        {
+          "q": "Which is a minor mental illness?",
+          "o": [
+            "Schizophrenia",
+            "Manic-depressive psychosis",
+            "Obsessive-compulsive neurosis",
+            "Paranoia"
+          ],
+          "a": 2,
+          "why": "Neuroses are the minor group; the others are psychoses."
+        }
+      ]
+    },
+    {
+      "h": "Causes of mental ill-health",
+      "id": "causes",
+      "intro": "Like physical illness, mental illness has many causes across agent, host and environment. Park groups them into organic conditions, heredity, social factors and other environmental exposures.",
+      "points": [
+        "<b>Organic</b>: cerebral arteriosclerosis, tumours, metabolic, neurological and endocrine disease, and chronic illness such as TB, leprosy and epilepsy.",
+        "<b>Heredity</b>: a child of two schizophrenic parents is about 40 times more likely to develop schizophrenia.",
+        "<b>Social pathology</b>: stress, frustration, unhappy marriage, broken homes, poverty, urbanisation, industrialisation, changing family structure, migration, economic insecurity, cruelty, rejection and neglect.",
+        "<b>Toxins</b>: carbon disulphide, mercury, manganese, tin, lead.",
+        "<b>Drugs</b>: barbiturates, alcohol, griseofulvin.",
+        "<b>Nutrition and minerals</b>: thiamine and pyridoxine deficiency; iodine deficiency.",
+        "<b>Infections</b> around birth (e.g. measles, rubella), <b>trauma</b> (road and work accidents) and <b>radiation</b> during brain development."
+      ],
+      "cards": [
+        {
+          "f": "Risk of schizophrenia in a child of two schizophrenic parents?",
+          "b": "About 40 times that of a child of healthy parents."
+        },
+        {
+          "f": "Name two metals that can cause abnormal behaviour.",
+          "b": "Mercury and manganese (also lead, tin)."
+        },
+        {
+          "f": "Vitamin deficiencies linked to mental ill-health?",
+          "b": "Thiamine and pyridoxine."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Iodine deficiency as a cause of mental ill-health falls under:",
+          "o": [
+            "Heredity",
+            "Social pathology",
+            "Minerals (environmental)",
+            "Toxic substances"
+          ],
+          "a": 2,
+          "why": "Park lists iodine under mineral deficiencies."
+        }
+      ]
+    },
+    {
+      "h": "Crucial points in the lifecycle of human beings",
+      "id": "lifecycle",
+      "intro": "Some stages of life are especially important for mental health. Basic human needs stay the same throughout life; only their weight changes with age.",
+      "points": [
+        "<b>Prenatal</b>: pregnancy can be stressful and women need emotional as well as physical support.",
+        "<b>First 5 years</b>: mental health is rooted in a warm, close and continuous bond with mother and father; broken homes are linked with behaviour disorders.",
+        "<b>School child</b>: school practices, teacher–pupil relations and classroom climate shape mental health; child guidance clinics help children with emotional problems.",
+        "<b>Adolescence</b>: a stormy transition; needs are to be needed, growing independence, adjustment to the opposite sex and re-examining elders' beliefs.",
+        "<b>Old age</b>: organic brain disease, economic insecurity, homelessness and loss of status cause illness.",
+        "Lifelong needs: affection, belonging, independence, achievement, recognition, personal worth and self-actualisation.",
+        "Mental disorders interact with other diseases: depression predisposes to MI and diabetes, which in turn raise depression risk.",
+        "Mental, neurological and substance use disorders make up about 13% of the global disease burden; depression alone 4.3%, and 11% of years lived with disability. Lost output 2011–2030 estimated at US$16.3 trillion. People with mental disorders face stigma, poverty, homelessness and rights violations; the UN disability rights convention (CRPD) protects them."
+      ],
+      "cards": [
+        {
+          "f": "Four basic needs of adolescents per Park?",
+          "b": "To be needed, increasing independence, adjustment to the opposite sex, rethinking elders' beliefs."
+        },
+        {
+          "f": "Share of global disease burden from mental, neurological and substance use disorders?",
+          "b": "About 13% (depression alone 4.3%)."
+        },
+        {
+          "f": "Seven lifelong human needs?",
+          "b": "Affection, belonging, independence, achievement, recognition, personal worth, self-actualisation."
+        }
+      ],
+      "order": {
+        "q": "Arrange the crucial life stages in order",
+        "items": [
+          "Prenatal period",
+          "First 5 years of life",
+          "School child",
+          "Adolescence",
+          "Old age"
+        ]
+      },
+      "quiz": [
+        {
+          "q": "The roots of mental health lie mainly in:",
+          "o": [
+            "Old age",
+            "Early childhood",
+            "Adult working life",
+            "Retirement"
+          ],
+          "a": 1,
+          "why": "A warm, continuous bond with parents in the first five years is key."
+        },
+        {
+          "q": "Depression accounts for about what share of all years lived with disability worldwide?",
+          "o": [
+            "1%",
+            "4.3%",
+            "11%",
+            "25%"
+          ],
+          "a": 2,
+          "why": "Park quotes 11% of YLDs (4.3% of total burden)."
+        }
+      ]
+    },
+    {
+      "h": "Mental health services",
+      "id": "services",
+      "intro": "Community mental health services aim at promotion and prevention as well as early diagnosis and treatment. Since about 95% of psychiatric cases can be managed near home, services are being merged with general health care.",
+      "points": [
+        "Six components: early diagnosis and treatment; rehabilitation; group and individual psychotherapy; mental health education; modern psychoactive drugs; after-care.",
+        "About 95% of psychiatric patients can be treated close to home, with or without admission, so psychiatric services are integrated with other health services.",
+        "Community Mental Health Programme elements: in-patient, out-patient, partial hospitalisation, emergency, diagnostic, pre-care and after-care (foster homes, home visits), education, training, research and evaluation.",
+        "India's National Mental Health Programme and the Mental Healthcare Act are dealt with in Park's chapter on health programmes; newer services such as the Tele-MANAS helpline (2022) post-date it (check current guidelines)."
+      ],
+      "cards": [
+        {
+          "f": "Six components of mental health services?",
+          "b": "Early diagnosis and treatment, rehabilitation, psychotherapy, mental health education, psychoactive drugs, after-care."
+        },
+        {
+          "f": "Why integrate psychiatry with general health services?",
+          "b": "About 95% of psychiatric cases can be treated near home."
+        },
+        {
+          "f": "Name three elements of the Community Mental Health Programme.",
+          "b": "Any of: in-patient, out-patient, partial hospitalisation, emergency, diagnostic, pre/after-care, education, training, research."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What proportion of psychiatric cases can be treated close to home per Park?",
+          "o": [
+            "25%",
+            "50%",
+            "75%",
+            "95%"
+          ],
+          "a": 3,
+          "why": "This is the basis for integrating mental health into general services."
+        }
+      ]
+    },
+    {
+      "h": "Alcoholism and drug dependence: definitions and agent factors",
+      "id": "drug-dependence",
+      "intro": "WHO defines a drug very broadly, and separates abuse (harmful non-medical use) from dependence (a compulsion to keep taking it). ICD-10 lists ten classes of psychoactive substance.",
+      "points": [
+        "<b>Drug</b> (WHO): any substance that, taken into the body, can change one or more of its functions.",
+        "<b>Drug abuse</b>: taking a drug on one's own for non-medical reasons in amounts or frequency that impair functioning and cause physical, mental or social harm.",
+        "<b>Drug dependence</b>: a psychic and sometimes physical state from drug–body interaction, always with a compulsion to take the drug continuously or periodically, for its effects or to avoid withdrawal discomfort. One person may depend on several drugs.",
+        "ICD-10 classes: alcohol, opioids, cannabinoids, sedatives/hypnotics, cocaine, other stimulants incl. caffeine, hallucinogens, tobacco, volatile solvents, other/multiple substances.",
+        "The WHO Expert Committee (1992) added tobacco and suggested including performance enhancers such as anabolic steroids (ICD-10 F55, abuse of non-dependence-producing substances).",
+        "Steroid misuse causes mood swings, aggression and paranoia; withdrawal brings fatigue, low mood, restlessness and insomnia."
+      ],
+      "cards": [
+        {
+          "f": "Abuse vs dependence?",
+          "b": "Abuse: harmful non-medical self-use. Dependence: a compulsion to keep taking the drug, psychic and sometimes physical."
+        },
+        {
+          "f": "ICD-10 code for abuse of non-dependence-producing substances (e.g. steroids)?",
+          "b": "F55."
+        },
+        {
+          "f": "How many drug classes in ICD-10's list?",
+          "b": "Ten, from alcohol to combined use of several substances."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The key feature always present in drug dependence is:",
+          "o": [
+            "Physical withdrawal",
+            "Tolerance",
+            "A compulsion to take the drug",
+            "Injection use"
+          ],
+          "a": 2,
+          "why": "Physical dependence is only 'sometimes' present; compulsion is always there."
+        }
+      ]
+    },
+    {
+      "h": "Drugs in common use",
+      "id": "common-drugs",
+      "intro": "Park describes the commonly misused drugs one by one. Learn each drug's main effect and whether it produces tolerance, psychic dependence or physical dependence.",
+      "points": [
+        "<b>Amphetamines</b>: synthetic, adrenaline-like stimulants (Benzedrine, Dexedrine, Methedrine); used medically for obesity, narcolepsy and some child behaviour disorders; usual dose 10–30 mg/day. 'Superman drugs'; quick, strong psychic dependence at high doses.",
+        "<b>Cocaine</b>: from coca leaves; once a local anaesthetic; CNS stimulant causing excitement and hallucinations; Park says it causes no tolerance or physical dependence; current evidence (ICD-11, DSM-5) recognises cocaine dependence with tolerance and a withdrawal (crash) state. Coca chewing is common in Bolivia and Peru.",
+        "<b>Barbiturates</b>: sedatives in sleeping pills; short-acting ones (pentobarbital, secobarbital) preferred by users; both physical and psychic dependence.",
+        "<b>Cannabis</b>: perhaps the most widely used; resin = hashish/charas, dried leaves = bhang, resin from small leaves and bracts = ganja; 'marijuana' in the USA. Smoked effect in minutes, lasts 1–4 hours; dreamy euphoria, altered time and space sense; psychic dependence only.",
+        "<b>Heroin</b> and other narcotics (morphine, codeine, methadone, pethidine): strong early psychic dependence with craving; tolerance develops fast.",
+        "<b>LSD</b>: made by Hofmann (Sandoz) in 1938, effects found 1943. 20–25 µg causes changes, 100–250 µg intense depersonalisation; colours 'heard', time slowed. No physical dependence or withdrawal syndrome."
+      ],
+      "table": {
+        "head": [
+          "Drug",
+          "Main action",
+          "Dependence (per Park)"
+        ],
+        "rows": [
+          [
+            "Amphetamines",
+            "Stimulant",
+            "Psychic, rapid with large doses"
+          ],
+          [
+            "Cocaine",
+            "Stimulant, hallucinations",
+            "No tolerance, no physical dependence"
+          ],
+          [
+            "Barbiturates",
+            "Sedative",
+            "Physical and psychic"
+          ],
+          [
+            "Cannabis",
+            "Dreamy euphoria",
+            "Psychic"
+          ],
+          [
+            "Heroin/narcotics",
+            "Analgesic, euphoria",
+            "Strong psychic, rapid tolerance"
+          ],
+          [
+            "LSD",
+            "Hallucinogen",
+            "No physical dependence"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "f": "Bhang vs ganja vs charas?",
+          "b": "Bhang: dried leaves and shoots. Ganja: resinous mass from small leaves and bracts. Charas/hashish: resin from flowering tops of the female plant."
+        },
+        {
+          "f": "Why are amphetamines called 'superman drugs'?",
+          "b": "They boost confidence, energy and endurance."
+        },
+        {
+          "f": "Which addiction does Park call perhaps the worst?",
+          "b": "Heroin, because of craving."
+        },
+        {
+          "f": "Who synthesised LSD and when?",
+          "b": "Hofmann at Sandoz, 1938 (effects noticed 1943)."
+        }
+      ],
+      "match": {
+        "q": "Match the drug to its feature",
+        "pairs": [
+          [
+            "Amphetamine",
+            "Superman drug"
+          ],
+          [
+            "Cocaine",
+            "Coca leaves, former local anaesthetic"
+          ],
+          [
+            "Barbiturate",
+            "Sleeping pills"
+          ],
+          [
+            "Cannabis",
+            "Bhang, ganja, charas"
+          ],
+          [
+            "Heroin",
+            "Craving and rapid tolerance"
+          ],
+          [
+            "LSD",
+            "Colours are heard"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "Which drug, per Park, produces no physical dependence and no withdrawal syndrome?",
+          "o": [
+            "Heroin",
+            "Barbiturates",
+            "LSD",
+            "Alcohol"
+          ],
+          "a": 2,
+          "why": "LSD has no addiction liability in the physical sense."
+        },
+        {
+          "q": "Bhang is prepared from:",
+          "o": [
+            "Resin of flowering tops",
+            "Dried leaves and flowering shoots",
+            "Coca leaves",
+            "Poppy husk"
+          ],
+          "a": 1,
+          "why": "Bhang is the dried leaf preparation; resin gives charas."
+        }
+      ]
+    },
+    {
+      "h": "Alcohol",
+      "id": "alcohol",
+      "intro": "Alcohol is a CNS depressant and the one drug where getting intoxicated by choice is widely tolerated by society. It causes a huge share of deaths and disability through injuries, liver, heart and cancer.",
+      "points": [
+        "Acts as sedative, tranquilliser, hypnotic or anaesthetic depending on dose; it is a primary and continuous depressant, not a stimulant.",
+        "Absorbed from stomach and small intestine; detectable in blood within 2–3 minutes, peak about 1 hour; food slows absorption.",
+        "Psychic dependence mild to strong; physical dependence develops slowly.",
+        "2016: about 3 million deaths and 132.6 million DALYs (5.1% of all DALYs); men 2.3 million deaths, women 0.7 million (per Park 27th ed.; check current WHO figures).",
+        "Alcohol deaths by cause: injuries 28.7%, digestive 21.3%, cardiovascular 19%, infections 12.9%, cancers 12.6%.",
+        "Per capita consumption (15+) rose from 5.5 L (2005) to 6.4 L (2016); spirits 44.8%, beer 34.3%, wine 11.7%. Heavy episodic drinking (60 g+ at one sitting monthly) fell from 22.6% to 18.2%, peaking at 20–24 years.",
+        "Harms: cirrhosis, toxic psychosis, gastritis, pancreatitis, cardiomyopathy, neuropathy; cancers of mouth, pharynx, larynx, oesophagus; suicide, accidents, violence, family breakdown, crime. Also risky sex and HIV.",
+        "WHO-backed strategies: regulate marketing (esp. to youth), restrict availability, drink-driving policies, taxes and pricing, awareness, affordable treatment, screening and brief intervention in health services."
+      ],
+      "cards": [
+        {
+          "f": "Alcohol: stimulant or depressant?",
+          "b": "A primary and continuous CNS depressant."
+        },
+        {
+          "f": "Time to peak blood alcohol?",
+          "b": "About 1 hour (detectable in 2–3 minutes)."
+        },
+        {
+          "f": "Definition of heavy episodic drinking used by WHO?",
+          "b": "60 g or more of pure alcohol on one occasion at least monthly."
+        },
+        {
+          "f": "Largest cause group of alcohol-attributable deaths (2016)?",
+          "b": "Injuries (28.7%)."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is NOT among WHO's cost-effective alcohol strategies listed by Park?",
+          "o": [
+            "Taxation and pricing",
+            "Drink-driving policies",
+            "Free distribution of low-alcohol beer",
+            "Screening and brief intervention"
+          ],
+          "a": 2,
+          "why": "The list covers marketing, availability, drink-driving, price, awareness, treatment and brief intervention."
+        },
+        {
+          "q": "The presence of food in the stomach:",
+          "o": [
+            "Speeds alcohol absorption",
+            "Slows alcohol absorption",
+            "Has no effect",
+            "Converts alcohol to acetone"
+          ],
+          "a": 1,
+          "why": "Food dilutes alcohol and delays absorption."
+        }
+      ]
+    },
+    {
+      "h": "Tobacco",
+      "id": "tobacco",
+      "intro": "Tobacco is legal everywhere yet kills more people than all other psychoactive substances combined. Harm extends to non-smokers through second-hand smoke, and India has a very large smokeless tobacco burden.",
+      "points": [
+        "About 7 million deaths a year: over 6 million from direct use, about 890,000 from second-hand smoke; about four-fifths of 1.1 billion smokers are in low- and middle-income countries (per Park 27th ed.; check current WHO figures).",
+        "Youth smoking is linked with peer pressure, smoking parents and siblings (four times the risk if both parents and an older sibling smoke), and working outside home.",
+        "Women: worse oral contraceptive side-effects, osteoporosis, reduced fertility, miscarriage; in pregnancy, bleeding, growth retardation and babies about 200 g lighter.",
+        "<b>Passive smoking</b>: smoke from the burning tip plus exhaled smoke. Hirayama (1981) showed higher lung cancer in non-smoking Japanese wives of smokers; also heart disease and stroke.",
+        "The long lag misleads people: US men's lung cancer rose about twentyfold from 1945 to 1985 after smoking had become common; half of tobacco deaths occur at 35–69 years, losing about 25 years of life.",
+        "WHO: 20.2% of people aged 15+ smoked in 2015; at least 367 million smokeless users, 82% of them in the South-East Asia Region.",
+        "<b>GATS-2 India (2016–17)</b>: any tobacco use 28.6% (down from 34.6% in GATS-1); smoking 10.7% (men 19%, women 2%); any use men 42.4%, women 14.2%; khaini and bidi most common (per Park 27th ed.; check newer surveys).",
+        "Withdrawal: irritability, anxiety, craving, poor sleep, headache, tremor, lethargy for 4–6 weeks; craving for months."
+      ],
+      "table": {
+        "head": [
+          "GATS-2 India (2016–17) indicator",
+          "Value"
+        ],
+        "rows": [
+          [
+            "Any tobacco use (adults)",
+            "28.6%"
+          ],
+          [
+            "GATS-1 (2009–10) any use",
+            "34.6%"
+          ],
+          [
+            "Current smokers: men / women / all",
+            "19.0% / 2.0% / 10.7%"
+          ],
+          [
+            "Any tobacco: men / women",
+            "42.4% / 14.2%"
+          ],
+          [
+            "Most used products",
+            "Khaini and bidi"
+          ],
+          [
+            "Indoor workers exposed to second-hand smoke",
+            "3 in 10"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "f": "Who first showed the danger of passive smoking?",
+          "b": "Takeshi Hirayama, 1981, in non-smoking Japanese wives of smokers."
+        },
+        {
+          "f": "Average birth-weight deficit in babies of smoking mothers?",
+          "b": "About 200 g."
+        },
+        {
+          "f": "Tobacco use prevalence in GATS-2 India?",
+          "b": "28.6% of adults (down from 34.6% in GATS-1)."
+        },
+        {
+          "f": "How long do nicotine withdrawal symptoms last?",
+          "b": "About 4–6 weeks; craving can last months."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which region has about 82% of the world's smokeless tobacco users?",
+          "o": [
+            "Europe",
+            "Americas",
+            "South-East Asia",
+            "Africa"
+          ],
+          "a": 2,
+          "why": "SEAR has about 301 million of 367 million users."
+        },
+        {
+          "q": "Most commonly used tobacco products in India per GATS-2:",
+          "o": [
+            "Cigarettes and cigars",
+            "Khaini and bidi",
+            "Hookah and snuff",
+            "Gutkha and pipes"
+          ],
+          "a": 1,
+          "why": "GATS-2 found khaini and bidi most used."
+        }
+      ]
+    },
+    {
+      "h": "Volatile solvents and caffeine",
+      "id": "solvents-caffeine",
+      "intro": "Inhalants are cheap, easy to obtain and can kill even on first use. Caffeine is the world's most widely used drug and causes its own syndrome at high intake.",
+      "points": [
+        "<b>Solvents sniffed</b>: glue, petrol, paint thinner, ether, nitrous oxide, chloroform, correction fluid and cleaning fluids.",
+        "They depress the CNS like alcohol: euphoria, then confusion, disorientation and ataxia; petrol and toluene may cause grandiosity, delusions and hallucinations; high doses cause fits, coma and death.",
+        "Chronic use damages brain, nerves, kidney, liver, heart and marrow; leaded petrol can cause lead encephalopathy.",
+        "<b>Caffeine per 180 ml cup</b>: coffee: brewed 80–140 mg, instant 60–100 mg, decaf 1–6 mg; tea: leaf 30–80 mg, bag 25–75 mg; cocoa 10–50 mg; 12 oz cola 30–65 mg.",
+        "Caffeinism (usually over 500 mg/day): anxiety, agitation, insomnia, palpitations, gut upset. Withdrawal: headache, irritability, lethargy, sometimes nausea."
+      ],
+      "cards": [
+        {
+          "f": "Intake usually linked with caffeinism?",
+          "b": "More than 500 mg of caffeine a day."
+        },
+        {
+          "f": "Caffeine in a cup of brewed coffee?",
+          "b": "About 80–140 mg."
+        },
+        {
+          "f": "Why is solvent sniffing especially dangerous?",
+          "b": "It can cause death even on the first occasion."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Lead encephalopathy may follow sniffing of:",
+          "o": [
+            "Glue",
+            "Leaded petrol",
+            "Nitrous oxide",
+            "Chloroform"
+          ],
+          "a": 1,
+          "why": "Park links leaded gasoline sniffing to lead encephalopathy."
+        }
+      ]
+    },
+    {
+      "h": "Host and environmental factors",
+      "id": "host-environment",
+      "intro": "Why some people turn to drugs depends on personal motives and on the social setting. Recognising the signs of addiction early helps families and health workers act.",
+      "points": [
+        "Host motives reported: pleasure, curiosity, adventure, self-discovery and escape; many users show social and psychological maladjustment.",
+        "Users are getting younger, and multiple-drug use is increasing, especially where drug abuse is a recent problem.",
+        "Signs of addiction: loss of interest in sport and routine, weight loss, unsteady gait and tremor, red puffy eyes, slurred speech, injection marks, drowsiness or insomnia, mood swings, poor memory, syringes or odd packets at home.",
+        "Environmental factors: rapid social change, long education, media, affluence and rejection of parental values; users often belong to a small antisocial subculture.",
+        "High-risk settings: unemployment, migration to cities, living away from home, weak parental control, broken or single-parent homes, early school leaving, early exposure, large cities, drug-trading areas, gangs, high-crime areas, certain jobs (tourism, drug trade)."
+      ],
+      "cards": [
+        {
+          "f": "Name four physical signs of drug addiction.",
+          "b": "Weight loss, red puffy eyes, slurred speech, injection marks (also tremor, unsteady gait)."
+        },
+        {
+          "f": "Give four social risk factors for drug abuse.",
+          "b": "Unemployment, broken homes, early school leaving, living in drug-selling areas."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Multiple-drug use is more common where:",
+          "o": [
+            "Drug use is long established",
+            "Drug abuse is a recent occurrence",
+            "Drugs are fully legal",
+            "Only alcohol is available"
+          ],
+          "a": 1,
+          "why": "Long-standing drug cultures tend to settle on a single drug."
+        }
+      ]
+    },
+    {
+      "h": "Magnitude of substance abuse in India",
+      "id": "india-magnitude",
+      "intro": "The national survey of 2017–18 (Ministry of Social Justice and Empowerment, 2019) measured substance use across every state. Alcohol leads, followed by cannabis and opioids.",
+      "points": [
+        "<b>Alcohol</b>: 14.6% of people aged 10–75 (about 16 crore); men 27.3%, women 1.6%; country liquor and IMFL about 30% each. 5.2% problem users, 2.7% dependent.",
+        "<b>Cannabis</b>: 2.8% (3.1 crore) in the past year; bhang 2%, ganja/charas 1.2%; about 72 lakh problem and 25 lakh dependent users. Highest in UP, Punjab, Sikkim, Chhattisgarh, Delhi.",
+        "<b>Opioids</b>: 2.1% (2.3 crore), including opium/doda, heroin/smack and pharmaceutical opioids; about 77 lakh problem and 28 lakh dependent users.",
+        "<b>Sedatives and inhalants</b>: 0.2% need help for sedatives; about 4.6 lakh children and 18 lakh adults need help for inhalants.",
+        "<b>People who inject drugs</b>: about 8.5 lakh, mainly heroin (46%) and pharmaceutical opioids (46%); many report risky injecting.",
+        "These are 2019 report figures (per Park 27th ed.; check current surveys)."
+      ],
+      "cards": [
+        {
+          "f": "Most commonly used psychoactive substance in India?",
+          "b": "Alcohol (14.6% of 10–75 year olds)."
+        },
+        {
+          "f": "Estimated number of people who inject drugs in India?",
+          "b": "About 8.5 lakh."
+        },
+        {
+          "f": "Alcohol use in men vs women (national survey)?",
+          "b": "27.3% vs 1.6%."
+        }
+      ],
+      "match": {
+        "q": "Match the substance to its national prevalence",
+        "pairs": [
+          [
+            "Alcohol",
+            "14.6%"
+          ],
+          [
+            "Cannabis",
+            "2.8%"
+          ],
+          [
+            "Opioids",
+            "2.1%"
+          ],
+          [
+            "Sedatives needing help",
+            "0.2%"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "The second most commonly used substance in India after alcohol is:",
+          "o": [
+            "Opioids",
+            "Cannabis",
+            "Inhalants",
+            "Cocaine"
+          ],
+          "a": 1,
+          "why": "Cannabis 2.8% vs opioids 2.1%."
+        }
+      ]
+    },
+    {
+      "h": "Prevention",
+      "id": "prevention",
+      "intro": "Prevention must be realistic: attitudes and environments change slowly. Park describes legal, educational and community approaches, which work best together.",
+      "points": [
+        "<b>Legal</b>: laws can regulate how a drug is made, sold, prescribed and priced, when it is sold and where it is used; ban or restrict tobacco and alcohol advertising.",
+        "Anti-smoking laws: no sales to minors, limit vending machines, no smoking in schools and public places, curb ads aimed at teens, compulsory health education and pack warnings.",
+        "Raising the legal drinking age helps; mandatory jail for drunken driving has not worked well.",
+        "<b>Educational</b>: school programmes and media campaigns. Messages should be clear, from a credible source, specific, new to the audience and able to prompt discussion or action, and part of a wider plan.",
+        "<b>Community</b>: brings prevention into daily life and primary health care; communities bear the burden of drug problems.",
+        "Alternative activities such as teen centres, sports, music, religion, arts and environmental work; NGOs play a key role.",
+        "Alienation in a group of young people should be read as a warning of actual or potential drug use and prompt analysis and action."
+      ],
+      "cards": [
+        {
+          "f": "Three approaches to prevention of drug dependence?",
+          "b": "Legal, educational and community approaches."
+        },
+        {
+          "f": "Features of an effective educational message?",
+          "b": "Clear, credible source, specific advice, new information, prompts discussion or action."
+        },
+        {
+          "f": "Example of a community 'alternative activity'?",
+          "b": "Teen centres with sports, music or arts."
+        }
+      ],
+      "match": {
+        "q": "Match the measure to its approach",
+        "pairs": [
+          [
+            "Ban sale of tobacco to minors",
+            "Legal"
+          ],
+          [
+            "School awareness programme",
+            "Educational"
+          ],
+          [
+            "Teen sports centre",
+            "Community"
+          ],
+          [
+            "Health warning on packets",
+            "Legal"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "Which measure has NOT been very effective according to Park?",
+          "o": [
+            "Tobacco advertising bans",
+            "Mandatory jail for drunken driving",
+            "Raising minimum drinking age",
+            "Pack warnings"
+          ],
+          "a": 1,
+          "why": "Park notes mandatory jail sentences have had limited effect."
+        }
+      ]
+    },
+    {
+      "h": "Treatment and rehabilitation",
+      "id": "treatment",
+      "intro": "Treatment begins only when the user comes forward, and most lack motivation. Medical care comes first, followed by counselling, a break from the old group and long-term rehabilitation.",
+      "points": [
+        "Alcoholics often deny the problem; relapse is common with every treatment method.",
+        "Medical steps: identify and motivate addicts, detoxify (needs hospital), counsel and follow up after detox (clinic and home visits), then rehabilitate.",
+        "Change the environment (home, school, friends): without a complete break from the drug-using group, relapse is almost certain (Park: 100%).",
+        "Psychotherapy is valuable; psychologists and sociologists should join the team.",
+        "Rehabilitation is long; it needs a calm, non-judgemental community, vocational training and sheltered work.",
+        "Registration, diagnosis, treatment and after-care should be built into a community's health and social services."
+      ],
+      "cards": [
+        {
+          "f": "Four steps of medical management of drug addiction?",
+          "b": "Identification and motivation, detoxification, post-detox counselling and follow-up, rehabilitation."
+        },
+        {
+          "f": "Relapse chance if the addict does not break from the group (per Park)?",
+          "b": "100%."
+        }
+      ],
+      "order": {
+        "q": "Put the steps of medical management of drug addiction in order",
+        "items": [
+          "Identify the addict and motivate for detoxification",
+          "Detoxification in hospital",
+          "Post-detoxification counselling and follow-up",
+          "Rehabilitation"
+        ]
+      },
+      "quiz": [
+        {
+          "q": "Which step of addiction management usually requires hospitalisation?",
+          "o": [
+            "Identification",
+            "Detoxification",
+            "Follow-up",
+            "Vocational training"
+          ],
+          "a": 1,
+          "why": "Park states detoxification requires admission."
+        }
+      ]
+    },
+    {
+      "h": "Comprehensive mental health action plan 2013–2020",
+      "id": "action-plan",
+      "intro": "WHO's action plan sets a vision of a world where mental health is valued and people with mental disorders enjoy full rights and timely, quality care. It has four objectives with global targets.",
+      "points": [
+        "Vision: mental health valued, promoted and protected; disorders prevented; affected people get culturally appropriate care and live free of stigma.",
+        "Goal: promote well-being, prevent disorders, provide care, enhance recovery, protect human rights and cut mortality, morbidity and disability.",
+        "Objective 1: strengthen leadership and governance.",
+        "Objective 2: provide comprehensive, integrated community-based mental health and social care.",
+        "Objective 3: implement promotion and prevention strategies.",
+        "Objective 4: strengthen information systems, evidence and research.",
+        "The plan was later extended to 2030 by the World Health Assembly (per Park 27th ed.; check current WHO documents)."
+      ],
+      "cards": [
+        {
+          "f": "Four objectives of the WHO mental health action plan?",
+          "b": "Leadership and governance; community-based care; promotion and prevention; information, evidence and research."
+        },
+        {
+          "f": "Original period of the plan?",
+          "b": "2013–2020."
+        }
+      ],
+      "order": {
+        "q": "Arrange the four objectives of the action plan in their listed order",
+        "items": [
+          "Leadership and governance",
+          "Comprehensive community-based services",
+          "Promotion and prevention",
+          "Information systems, evidence and research"
+        ]
+      },
+      "quiz": [
+        {
+          "q": "Which is NOT an objective of the WHO mental health action plan?",
+          "o": [
+            "Leadership and governance",
+            "Community-based care",
+            "Building more mental hospitals",
+            "Information and research"
+          ],
+          "a": 2,
+          "why": "The plan favours community-based care, not institutions."
+        }
+      ]
+    }
+  ]
+}

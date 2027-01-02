@@ -1,0 +1,249 @@
+{
+  "id": "epi-03",
+  "book": "gordis",
+  "n": 3,
+  "title": "The Occurrence of Disease: I. Disease Surveillance and Measures of Morbidity",
+  "summary": "How surveillance systems track disease, and how to measure morbidity with incidence, person-time, attack rate and prevalence, including their pitfalls and how they relate to each other.",
+  "news": ["surveillance", "idsp", "ihip", "incidence", "prevalence", "notifiable diseases", "disease burden", "nfhs", "gis", "diabetes prevalence", "tuberculosis notification"],
+  "pages": "PDF pages 55–78",
+  "sections": [
+    {
+      "h": "Surveillance",
+      "id": "surveillance",
+      "intro": "Surveillance is the ongoing, systematic gathering, analysis and interpretation of health data, fed back quickly to those who must act. It is the backbone of public health. Most of our knowledge of disease frequency comes from it.",
+      "points": [
+        "Purpose: spot changes in disease frequency or risk factors, guide planning, and evaluate programmes.",
+        "Once focused on infections, it now covers birth defects, NCDs, injuries, environmental toxins and disaster-related illness.",
+        "The key feature is <b>action</b>: data must reach those who can respond, in time.",
+        "India's <b>Integrated Disease Surveillance Programme (IDSP)</b>, now on the IHIP digital platform, collects S (syndromic), P (presumptive) and L (laboratory) forms weekly.",
+        "New tools include digital and social-media signals, e.g. tracking influenza through internet searches."
+      ],
+      "cards": [
+        {"f": "Four parts of surveillance?", "b": "Ongoing systematic collection, analysis, interpretation, and timely dissemination for action."},
+        {"f": "What are IDSP's S, P and L forms?", "b": "Syndromic (health workers), Presumptive (clinicians), Laboratory-confirmed cases."},
+        {"f": "Is surveillance only for infections?", "b": "No. It also tracks NCDs, injuries, malformations and environmental hazards."}
+      ],
+      "quiz": [
+        {"q": "The element that distinguishes surveillance from mere data collection is:", "o": ["Large samples", "Timely use of data for action", "Laboratory testing", "Random sampling"], "a": 1, "why": "Surveillance is 'information for action'; data must reach decision makers."}
+      ]
+    },
+    {
+      "h": "Passive and Active Surveillance",
+      "id": "passive-active",
+      "intro": "In passive surveillance, the health system waits for reports to arrive. In active surveillance, staff go out and search for cases. Each has trade-offs of cost and completeness.",
+      "points": [
+        "<b>Passive:</b> relies on routine or mandated reporting by providers; cheap and easy to set up.",
+        "Passive data tend to be <b>incomplete</b> (under-reporting); small local outbreaks may be diluted in large totals.",
+        "Keep reporting forms short and simple to improve passive reporting.",
+        "<b>Active:</b> project staff visit clinics, labs or homes regularly to find cases; more complete but costly.",
+        "Active surveillance is used during outbreaks, for eradication programmes, or short periods (e.g. AFP surveillance for polio with active search in hospitals; house-to-house fever search in malaria).",
+        "Notifiable diseases in India include TB (notification mandatory since 2012) and several epidemic-prone infections."
+      ],
+      "cards": [
+        {"f": "Main weakness of passive surveillance?", "b": "Under-reporting and incompleteness."},
+        {"f": "Main weakness of active surveillance?", "b": "Costly and labour intensive."},
+        {"f": "Example of active surveillance in India?", "b": "Active search for acute flaccid paralysis cases in hospitals under polio surveillance."}
+      ],
+      "match": {"q": "Passive or active?", "pairs": [["Doctors mail notification forms", "Passive"], ["ASHA visits every house searching for fever cases", "Active"], ["Lab sends routine dengue reports", "Passive"], ["Team calls hospitals weekly to ask about AFP cases", "Active"]]},
+      "quiz": [
+        {"q": "During polio eradication, officers visit hospitals to look for AFP cases. This is:", "o": ["Passive", "Active", "Sentinel only", "Syndromic only"], "a": 1, "why": "Staff actively seek out cases instead of waiting for reports."}
+      ]
+    },
+    {
+      "h": "Stages of Disease in an Individual and in a Population",
+      "id": "stages-of-disease",
+      "intro": "A person moves through stages: exposure, biological onset, symptoms, seeking care, diagnosis, treatment. In a population, only some people reach each stage. What we count depends on which stage our data source captures.",
+      "points": [
+        "Individual course: biological onset → symptoms → seeks care → diagnosis → treatment → outcome.",
+        "In the population, many with disease never have symptoms, and many with symptoms never seek care.",
+        "Hospital or clinic data see only those who sought care: the <b>tip of the iceberg</b>.",
+        "Community surveys can find undiagnosed cases, e.g. many hypertensives in NFHS did not know their status.",
+        "Always ask: at which stage was this count made?"
+      ],
+      "cards": [
+        {"f": "Why do hospital data underestimate disease?", "b": "They capture only people who had symptoms and sought care."},
+        {"f": "What is the 'iceberg' of disease?", "b": "Visible clinical cases are a small part; a large hidden mass is undiagnosed or subclinical."}
+      ],
+      "order": {"q": "Put the stages of disease in an individual in order", "items": ["Biological onset", "Symptoms appear", "Person seeks care", "Diagnosis made", "Treatment given"]},
+      "quiz": [
+        {"q": "A district's hypertension count is based only on OPD registers. This will most likely:", "o": ["Overestimate", "Underestimate", "Be exact", "Measure incidence only"], "a": 1, "why": "Many hypertensives have no symptoms and never attend OPD."}
+      ]
+    },
+    {
+      "h": "Incidence Rate",
+      "id": "incidence-rate",
+      "intro": "Incidence measures how fast <b>new</b> cases arise in a population at risk over a set time. It is the key measure of risk. Everyone in the denominator must be able to develop the disease.",
+      "points": [
+        "<b>Incidence (cumulative incidence, risk)</b> = new cases during a period ÷ population at risk at the start of that period (often × 1,000).",
+        "Only <b>new</b> cases count; people who already have the disease are excluded from the denominator.",
+        "A time period must always be stated, e.g. per 1,000 per year.",
+        "The <b>onset date</b> matters; for diseases with vague onset, a rule is needed (e.g. date of diagnosis).",
+        "People in the denominator must be <b>at risk</b>: exclude those already ill or unable to get the disease (e.g. women after hysterectomy for uterine cancer).",
+        "Incidence is a measure of <b>risk</b>, used to study causes."
+      ],
+      "cards": [
+        {"f": "Numerator of incidence?", "b": "Number of new cases occurring in the period."},
+        {"f": "Denominator of cumulative incidence?", "b": "Population at risk at the start of the period (disease-free)."},
+        {"f": "Worked: 2,000 disease-free adults followed 1 year, 40 develop diabetes. Incidence?", "b": "40/2,000 = 20 per 1,000 per year."},
+        {"f": "Why exclude existing cases from the denominator?", "b": "They cannot become new cases, so they are not at risk."}
+      ],
+      "quiz": [
+        {"q": "Which must always be specified with an incidence figure?", "o": ["Age only", "Time period", "Hospital name", "Sample size only"], "a": 1, "why": "Incidence is a rate of new cases over a defined time."},
+        {"q": "To study the causes of a disease we prefer:", "o": ["Prevalence", "Incidence", "Proportional mortality", "Case count only"], "a": 1, "why": "Incidence reflects risk of developing disease; prevalence mixes in duration."}
+      ],
+      "lesson": "rates"
+    },
+    {
+      "h": "When All People Are Not Observed for the Full Time Period: Person-Time",
+      "id": "person-time",
+      "intro": "In real studies people join late, drop out or die. Counting each person's time at risk solves this. The incidence density uses person-time as its denominator.",
+      "points": [
+        "<b>Person-time</b> = sum of time each person was observed and at risk (e.g. person-years).",
+        "<b>Incidence density (incidence rate)</b> = new cases ÷ total person-time at risk.",
+        "A person stops contributing time when they develop the disease, die, or are lost to follow-up.",
+        "Assumption: risk is roughly constant over time, so 10 people for 1 year ≈ 1 person for 10 years.",
+        "Units: per person-year, per 1,000 person-years."
+      ],
+      "cards": [
+        {"f": "Define person-year.", "b": "One person observed at risk for one year (or two people for six months each, etc.)."},
+        {"f": "Worked: A followed 2 yrs, B 3 yrs, C 1 yr then got disease. Rate?", "b": "1 case ÷ 6 person-years = 0.167 per person-year (167 per 1,000 PY)."},
+        {"f": "When does a person stop contributing person-time?", "b": "On developing the disease, dying, or being lost to follow-up."}
+      ],
+      "quiz": [
+        {"q": "Five workers: 4 followed 5 years each disease-free; 1 developed asthma after 2 years. Incidence density?", "o": ["1/5", "1/22 person-years", "1/25 person-years", "5/22"], "a": 1, "why": "Person-time = 20 + 2 = 22 PY; 1 case → 1/22 PY."},
+        {"q": "Person-time denominators assume:", "o": ["Risk is constant over follow-up time", "Everyone is followed the same time", "No one drops out", "Disease is rare"], "a": 0, "why": "Pooling time treats each year as equivalent in risk."}
+      ],
+      "lesson": "rates"
+    },
+    {
+      "h": "Identifying New Cases in Order to Calculate Incidence",
+      "id": "identifying-new-cases",
+      "intro": "To measure incidence we first need a disease-free group. So we screen a population at baseline, set aside existing cases, and follow only those free of disease. New cases found later give incidence.",
+      "points": [
+        "Step 1: examine the whole population at baseline.",
+        "Step 2: remove those who already have the disease (these give <b>prevalence</b>).",
+        "Step 3: follow the disease-free group over time.",
+        "Step 4: count new cases and divide by the disease-free group (or person-time).",
+        "The baseline survey gives prevalence; follow-up gives incidence."
+      ],
+      "cards": [
+        {"f": "What does the baseline survey of a cohort give?", "b": "Prevalence of existing disease."},
+        {"f": "Who is followed to measure incidence?", "b": "Only those free of the disease at baseline."}
+      ],
+      "order": {"q": "Order the steps to measure incidence", "items": ["Examine the whole population", "Identify existing cases", "Exclude existing cases", "Follow the disease-free group", "Count new cases and compute incidence"]},
+      "quiz": [
+        {"q": "In a TB study, people found with TB at the first survey are:", "o": ["Counted as incident cases", "Excluded from incidence calculation", "Added to the denominator", "Ignored completely"], "a": 1, "why": "They are prevalent cases and are not at risk of becoming new cases."}
+      ]
+    },
+    {
+      "h": "Attack Rate",
+      "id": "attack-rate",
+      "intro": "The attack rate is an incidence used for short, well-defined exposures such as an outbreak. The time window is implied rather than stated.",
+      "points": [
+        "Attack rate = people who become ill ÷ population at risk during the outbreak period.",
+        "It is a form of cumulative incidence over a short period.",
+        "Useful for comparing groups with different exposures (e.g. ate vs did not eat a food).",
+        "Strictly, it is a proportion, not a true rate."
+      ],
+      "cards": [
+        {"f": "Is attack rate a true rate?", "b": "No, it is a proportion (cumulative incidence) over a short, implied time."},
+        {"f": "Worked: 300 attend a langar, 60 get diarrhoea. Attack rate?", "b": "60/300 = 20%."}
+      ],
+      "quiz": [
+        {"q": "Attack rate is best described as:", "o": ["Prevalence", "Cumulative incidence in an outbreak", "Mortality rate", "Incidence density"], "a": 1, "why": "It measures new cases among those at risk over a short outbreak period."}
+      ],
+      "lesson": "rates"
+    },
+    {
+      "h": "Prevalence",
+      "id": "prevalence",
+      "intro": "Prevalence counts everyone who has the disease, new and old, at a point or during a period. It measures burden, not risk. It is what planners need for beds, drugs and staff.",
+      "points": [
+        "<b>Point prevalence</b> = people with the disease at one point in time ÷ total population at that time.",
+        "<b>Period prevalence</b> = people who had the disease at any time during a period ÷ average population in that period; includes cases present at the start plus new cases.",
+        "<b>Lifetime prevalence</b> = people who have ever had the condition; often used in surveys of mental illness or asthma.",
+        "Prevalence is a proportion; it has no time unit but must say when it was measured.",
+        "Prevalence is influenced by both incidence and duration, so it is poor for studying causes.",
+        "Useful for planning: e.g. NFHS-5 anaemia prevalence guides Anaemia Mukt Bharat supplies."
+      ],
+      "cards": [
+        {"f": "Point vs period prevalence?", "b": "Point: cases at one instant. Period: cases at any time in an interval (existing + new)."},
+        {"f": "Worked: survey of 5,000 adults finds 450 with hypertension. Point prevalence?", "b": "450/5,000 = 9%."},
+        {"f": "Why is prevalence poor for aetiology?", "b": "It depends on duration as well as incidence; survival factors get mixed with causes."},
+        {"f": "Survey question 'Have you ever had asthma?' measures…?", "b": "Lifetime (cumulative) prevalence."}
+      ],
+      "match": {"q": "Match the measure to its numerator", "pairs": [["Incidence", "New cases in a period"], ["Point prevalence", "All cases at one time"], ["Period prevalence", "All cases during a period"], ["Attack rate", "New cases during an outbreak"]]},
+      "quiz": [
+        {"q": "Which measure is most useful for planning how many insulin doses a district needs?", "o": ["Incidence", "Prevalence", "Case fatality", "Attack rate"], "a": 1, "why": "All existing patients, not just new ones, need insulin."},
+        {"q": "A new drug keeps patients with a chronic disease alive longer without curing them. Prevalence will:", "o": ["Fall", "Rise", "Stay the same", "Become zero"], "a": 1, "why": "Longer duration with the same incidence increases prevalence."}
+      ],
+      "lesson": "rates"
+    },
+    {
+      "h": "Problems With Incidence and Prevalence Measurements",
+      "id": "problems",
+      "intro": "Rates are only as good as their numerators and denominators. Differences in case definitions, counting errors and unclear populations can create false differences between places or over time.",
+      "points": [
+        "<b>Numerator problems:</b> who counts as a case? Different criteria (e.g. different equations for kidney function, or DSM vs ICD for dementia) give different prevalence.",
+        "Interview surveys have errors: recall failure, reluctance to report, misunderstanding questions, or proxies answering.",
+        "<b>Denominator problems:</b> census undercounts (often of migrants or the poor) and unclear definition of who is at risk.",
+        "Exclude people not at risk, e.g. women after hysterectomy when measuring uterine cancer incidence.",
+        "<b>Hospital data problems:</b> admissions are selective, records are made for care not research, and the population at risk (catchment) is unknown.",
+        "Standard case definitions (as in IDSP) make comparisons valid."
+      ],
+      "cards": [
+        {"f": "Why does case definition matter?", "b": "Stricter or looser criteria change the number of cases and thus the rate."},
+        {"f": "Key weakness of hospital data for rates?", "b": "The population from which patients come (denominator) is usually unknown, and admissions are selective."},
+        {"f": "Give one source of error in interview surveys.", "b": "Poor recall, social desirability (hiding stigmatised illness), or proxy respondents."}
+      ],
+      "quiz": [
+        {"q": "Two states report very different dementia prevalence. First thing to check?", "o": ["Climate", "Whether the same case definition was used", "Number of hospitals", "Literacy rate"], "a": 1, "why": "Different diagnostic criteria can produce large artificial differences."},
+        {"q": "Hospital admissions are a poor source of incidence mainly because:", "o": ["They are always wrong", "Denominator and selection are unclear", "They include too many patients", "They use ICD codes"], "a": 1, "why": "We do not know the population at risk and who chooses to attend."}
+      ]
+    },
+    {
+      "h": "Relationship Between Incidence and Prevalence",
+      "id": "incidence-prevalence",
+      "intro": "Think of prevalence as water in a tank. New cases (incidence) flow in; cures and deaths flow out. When inflow and outflow are steady, prevalence equals incidence times average duration.",
+      "points": [
+        "<b>P ≈ I × D</b> (in a steady state, when prevalence is low).",
+        "Prevalence rises if incidence rises or duration lengthens (e.g. better survival with treatment).",
+        "Prevalence falls with faster cure or faster death.",
+        "A disease with low incidence but long duration (diabetes) can have high prevalence; a disease with high incidence but short duration (common cold) has low point prevalence.",
+        "Duration can be estimated as D = P ÷ I.",
+        "Worked: incidence of a chronic condition is 10 per 1,000 per year; average duration 8 years → prevalence ≈ 80 per 1,000."
+      ],
+      "cards": [
+        {"f": "Formula linking prevalence, incidence and duration?", "b": "P ≈ I × D (steady state, low prevalence)."},
+        {"f": "Effect of a new life-prolonging but non-curative treatment?", "b": "Duration rises, so prevalence rises."},
+        {"f": "Worked: P = 2%, I = 0.5% per year. Average duration?", "b": "D = P/I = 2/0.5 = 4 years."},
+        {"f": "Why is point prevalence of the common cold low despite high incidence?", "b": "Its duration is very short."}
+      ],
+      "quiz": [
+        {"q": "Incidence 4 per 1,000/year, average duration 5 years. Prevalence?", "o": ["0.8 per 1,000", "9 per 1,000", "20 per 1,000", "1.25 per 1,000"], "a": 2, "why": "P = I × D = 4 × 5 = 20 per 1,000."},
+        {"q": "Which change lowers prevalence?", "o": ["Longer survival", "More new cases", "Faster cure", "Immigration of cases"], "a": 2, "why": "Faster cure shortens duration and drains the 'tank'."}
+      ],
+      "lesson": "rates"
+    },
+    {
+      "h": "Geographic Information System",
+      "id": "gis",
+      "intro": "Mapping cases shows where disease clusters. From Snow's cholera map to modern GIS, maps turn data into clues. GIS layers disease data with environment, services and social factors.",
+      "points": [
+        "<b>Spot maps</b> plot each case at its location; clusters suggest a local source.",
+        "Spot maps show numbers, not rates; a cluster may simply reflect more people living there.",
+        "<b>GIS</b> links cases to layers such as water sources, roads, alcohol outlets or income levels.",
+        "Example: mapping alcohol outlet density against violence or STIs in a city.",
+        "In India, GIS is used for malaria and dengue hotspot mapping and for planning health facility locations.",
+        "Maps help target control measures, e.g. focal spraying or ring vaccination."
+      ],
+      "cards": [
+        {"f": "Main limitation of a spot map?", "b": "It shows counts, not rates; it ignores how many people live in each area."},
+        {"f": "What does GIS add to spot maps?", "b": "Layers of environmental, social and service data for spatial analysis."}
+      ],
+      "quiz": [
+        {"q": "A spot map shows many dengue cases in one ward. Before calling it a hotspot you should:", "o": ["Check population size to compute a rate", "Spray immediately everywhere", "Ignore it", "Count hospitals"], "a": 0, "why": "More cases may just reflect more residents; rates are needed."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1132 @@
+{
+  "id": "spm-22",
+  "book": "park",
+  "n": 22,
+  "title": "Communication for Health Education",
+  "summary": "How the communication process works, its types and barriers, the functions of health communication, and the approaches, models, contents, principles, methods, planning and organisation of health education in India.",
+  "news": [
+    "health education",
+    "health communication",
+    "behaviour change communication",
+    "social and behaviour change",
+    "iec",
+    "health literacy",
+    "misinformation",
+    "infodemic",
+    "mass media campaign",
+    "community participation",
+    "health promotion",
+    "social media health",
+    "counselling",
+    "folk media",
+    "digital health"
+  ],
+  "pages": "PDF pages 987–1000",
+  "sections": [
+    {
+      "h": "Introduction",
+      "id": "introduction",
+      "intro": "Communication is a two-way exchange of ideas, feelings and information. In health, its purpose is to change behaviour and enable informed participation, so it is closely tied to education.",
+      "points": [
+        "Communication covers all the ways people stay in touch with one another; it is more than passing on facts.",
+        "It has become an interdisciplinary science drawing heavily on the social sciences.",
+        "Its ultimate aim is change in the receiver, which can be <b>cognitive</b> (knowledge), <b>affective</b> (attitudes and behaviour) or <b>psychomotor</b> (skills). These are the learning objectives.",
+        "Key skills: speaking, writing, listening, reading and reasoning; all are needed by health educators.",
+        "Developing countries are using the 'communication revolution' to bring health information to families so they can act for themselves."
+      ],
+      "cards": [
+        {
+          "f": "Three domains of learning objectives?",
+          "b": "Cognitive (knowledge), affective (attitudes/behaviour), psychomotor (skills)."
+        },
+        {
+          "f": "What is the ultimate goal of communication?",
+          "b": "A change in the desired direction in the person who receives it."
+        }
+      ],
+      "match": {
+        "q": "Match the learning domain to the change",
+        "pairs": [
+          [
+            "Cognitive",
+            "Increase in knowledge"
+          ],
+          [
+            "Affective",
+            "Change in attitudes and behaviour"
+          ],
+          [
+            "Psychomotor",
+            "New skills acquired"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "A mother learning to prepare ORS correctly is an objective in which domain?",
+          "o": [
+            "Cognitive",
+            "Affective",
+            "Psychomotor",
+            "Social"
+          ],
+          "a": 2,
+          "why": "Acquiring a practical skill is psychomotor."
+        }
+      ]
+    },
+    {
+      "h": "The communication process",
+      "id": "communication-process",
+      "intro": "Communication has five components: sender, receiver, message, channel and feedback. Each must work for a health message to lead to action.",
+      "points": [
+        "<b>Sender</b>: the originator. Must know their objectives, audience, message, channels and own abilities and limits; impact depends on status, knowledge and prestige.",
+        "<b>Receiver</b>: without an audience, communication is just noise. A <i>controlled</i> audience shares a common interest (homogeneous); an <i>uncontrolled</i> (free) audience gathers out of curiosity. The more homogeneous, the better.",
+        "<b>Message</b>: the content (words, pictures, signs). A good message fits the objective, meets felt needs, is clear, specific, accurate, timely, adequate, suited to the audience and culturally appropriate.",
+        "<b>Channels</b>: the 'physical bridges' between sender and receiver. Three media systems: interpersonal, mass media and folk media.",
+        "<i>Interpersonal</i> (face to face) is the most persuasive and best for undecided people; mass media messages are debated in interpersonal networks before the community accepts or rejects them.",
+        "<i>Mass media</i> (TV, radio, print) reach many people quickly but are one-way, have poor feedback and rarely change established behaviour.",
+        "<i>Folk media</i>: folk songs, dances, drama, Nautanki (UP), Burrakatha (Andhra Pradesh), Harikatha (western India); close to rural cultural values.",
+        "<b>Feedback</b>: the audience's reaction flowing back to the sender, letting the message be modified. Immediate in interpersonal, delayed in mass communication; obtained through polls, attitude surveys and interviews."
+      ],
+      "cards": [
+        {
+          "f": "Five components of the communication process?",
+          "b": "Sender, receiver, message, channel, feedback."
+        },
+        {
+          "f": "Controlled vs uncontrolled audience?",
+          "b": "Controlled: held together by common interest (homogeneous). Uncontrolled: gathered out of curiosity."
+        },
+        {
+          "f": "Three media systems?",
+          "b": "Interpersonal, mass media, traditional/folk media."
+        },
+        {
+          "f": "Which channel is most persuasive?",
+          "b": "Interpersonal (face-to-face) communication."
+        }
+      ],
+      "order": {
+        "q": "Put the components of the communication process in sequence",
+        "items": [
+          "Sender (source)",
+          "Message (content)",
+          "Channel (medium)",
+          "Receiver (audience)",
+          "Feedback (effect)"
+        ]
+      },
+      "match": {
+        "q": "Match the folk medium to its region",
+        "pairs": [
+          [
+            "Nautanki",
+            "Uttar Pradesh"
+          ],
+          [
+            "Burrakatha",
+            "Andhra Pradesh"
+          ],
+          [
+            "Harikatha",
+            "Western India"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "A major limitation of mass media is:",
+          "o": [
+            "Small reach",
+            "Poorly organised feedback",
+            "High cost per person reached",
+            "Only works in villages"
+          ],
+          "a": 1,
+          "why": "Mass media are one-way, centre to periphery, with weak feedback."
+        },
+        {
+          "q": "Which audience gives the best chance of effective communication?",
+          "o": [
+            "Large mixed crowd",
+            "Homogeneous group",
+            "Passers-by at a fair",
+            "Uncontrolled audience"
+          ],
+          "a": 1,
+          "why": "The more homogeneous the audience, the more effective the message."
+        }
+      ]
+    },
+    {
+      "h": "Types of communication",
+      "id": "types",
+      "intro": "Communication can be one-way or two-way, spoken or unspoken, formal or informal, visual or electronic. Each type suits different situations.",
+      "points": [
+        "<b>One-way (didactic)</b>, e.g. classroom lecture: knowledge imposed, authoritative learning, little participation, no feedback, does not change behaviour.",
+        "<b>Two-way (Socratic)</b>: audience asks questions and adds ideas; learning is active and democratic and more likely to change behaviour.",
+        "<b>Verbal</b>: word of mouth is the oldest form and persuasive; written communication may be less so.",
+        "<b>Non-verbal</b>: posture, gestures, facial expressions; silence can say more than words.",
+        "<b>Formal</b> (follows lines of authority) vs <b>informal</b> ('grapevine', gossip); the grapevine grows when formal channels fail to inform.",
+        "<b>Visual</b>: charts, graphs, pictograms, tables, maps, posters.",
+        "<b>Telecommunication and internet</b>: radio, TV and internet are mass media; the telephone is point-to-point and closer to interpersonal communication."
+      ],
+      "cards": [
+        {
+          "f": "Didactic vs Socratic method?",
+          "b": "Didactic: one-way (lecture). Socratic: two-way, audience participates."
+        },
+        {
+          "f": "Another name for informal communication?",
+          "b": "The grapevine."
+        },
+        {
+          "f": "Why is the telephone closer to interpersonal communication?",
+          "b": "It is point-to-point between two people, not broadcast."
+        }
+      ],
+      "match": {
+        "q": "Match the example to the type of communication",
+        "pairs": [
+          [
+            "Classroom lecture",
+            "One-way (didactic)"
+          ],
+          [
+            "Question-and-answer session",
+            "Two-way (Socratic)"
+          ],
+          [
+            "A frown or a smile",
+            "Non-verbal"
+          ],
+          [
+            "Office gossip",
+            "Informal (grapevine)"
+          ],
+          [
+            "Pictogram",
+            "Visual"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "Which is NOT a drawback of the didactic method?",
+          "o": [
+            "No feedback",
+            "Knowledge is imposed",
+            "Active democratic learning",
+            "Little participation"
+          ],
+          "a": 2,
+          "why": "Active democratic learning is a feature of the Socratic method."
+        }
+      ]
+    },
+    {
+      "h": "Barriers of communication",
+      "id": "barriers",
+      "intro": "Health education often fails because of barriers between educator and community. Park groups them into four kinds, and they must be identified and removed.",
+      "points": [
+        "<b>Physiological</b>: problems with hearing or expression.",
+        "<b>Psychological</b>: emotional disturbance, neurosis, level of intelligence, language and comprehension problems.",
+        "<b>Environmental</b>: noise, poor visibility, crowding.",
+        "<b>Cultural</b>: illiteracy, knowledge level, customs, beliefs, religion, attitudes, class differences, language variation, gaps between foreigners and nationals or urban-trained staff and rural people.",
+        "Social and cultural barriers can block behaviour change even where services are freely available."
+      ],
+      "cards": [
+        {
+          "f": "Four types of communication barrier?",
+          "b": "Physiological, psychological, environmental, cultural."
+        },
+        {
+          "f": "Noise in a crowded OPD is which barrier?",
+          "b": "Environmental."
+        }
+      ],
+      "match": {
+        "q": "Match the barrier to its type",
+        "pairs": [
+          [
+            "Hearing loss",
+            "Physiological"
+          ],
+          [
+            "Anxiety or neurosis",
+            "Psychological"
+          ],
+          [
+            "Loud traffic noise",
+            "Environmental"
+          ],
+          [
+            "Religious belief against a practice",
+            "Cultural"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "A city-trained doctor failing to connect with villagers because of different customs faces a:",
+          "o": [
+            "Physiological barrier",
+            "Environmental barrier",
+            "Cultural barrier",
+            "Psychological barrier"
+          ],
+          "a": 2,
+          "why": "Urban–rural gaps in customs and beliefs are cultural barriers."
+        }
+      ]
+    },
+    {
+      "h": "Health communication",
+      "id": "health-communication",
+      "intro": "Health communication is often used as another name for health education, the foundation of preventive care. Park lists eight functions it must serve.",
+      "points": [
+        "<b>Information</b>: the primary function. Right information removes ignorance and prejudice, raises awareness and turns unfelt needs into felt needs and felt needs into demands. But information alone seldom changes behaviour.",
+        "<b>Education</b>: increases knowledge; it is assumed knowledge shapes attitudes and attitudes shape behaviour. Education alone is not enough; people also need access to proven preventive measures.",
+        "<b>Motivation</b>: the inner drive to act; covers interest, evaluation and decision. It fades with time; quickest gains come from patient education (chronic illness, surgery, childbirth).",
+        "<b>Persuasion</b>: a conscious attempt to change another's beliefs or behaviour without force; more effective than coercion. Deliberate manipulation becomes propaganda or brainwashing.",
+        "<b>Counselling</b>: helps people understand and tackle their problems; implies choice, unlike advising, which directs. A counsellor informs, gains trust, listens, empathises and helps solve problems.",
+        "<b>Raising morale</b>: morale is a team's ability to pull together persistently; vertical and horizontal communication is the first step.",
+        "<b>Health development</b>: communication spreads knowledge of development goals; its role is supportive.",
+        "<b>Health organisation</b>: communication is the lifeblood of an organisation. Vertical (downward or upward) and horizontal (between equals); key to intra- and intersectoral coordination."
+      ],
+      "cards": [
+        {
+          "f": "Eight functions of health communication?",
+          "b": "Information, education, motivation, persuasion, counselling, raising morale, health development, organisation."
+        },
+        {
+          "f": "Counselling vs advising?",
+          "b": "Counselling offers choice and support; advising directs people with do's and don'ts."
+        },
+        {
+          "f": "When does persuasion become propaganda?",
+          "b": "When it is deliberately used to manipulate feelings, attitudes and beliefs."
+        },
+        {
+          "f": "Where does motivation give the quickest pay-off?",
+          "b": "In patient education (chronic illness, disability, surgery, childbirth)."
+        }
+      ],
+      "match": {
+        "q": "Match the function to its description",
+        "pairs": [
+          [
+            "Information",
+            "Turns unfelt needs into felt needs"
+          ],
+          [
+            "Motivation",
+            "Inner drive to act"
+          ],
+          [
+            "Persuasion",
+            "Influence without force"
+          ],
+          [
+            "Counselling",
+            "Choice, not force"
+          ],
+          [
+            "Raising morale",
+            "Team pulling together"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "The primary function of health communication is:",
+          "o": [
+            "Persuasion",
+            "Information",
+            "Counselling",
+            "Organisation"
+          ],
+          "a": 1,
+          "why": "Providing scientific health information comes first."
+        },
+        {
+          "q": "Communication between two medical officers of equal rank is:",
+          "o": [
+            "Downward",
+            "Upward",
+            "Horizontal",
+            "Informal only"
+          ],
+          "a": 2,
+          "why": "Horizontal (cross) communication occurs between equals."
+        }
+      ]
+    },
+    {
+      "h": "Health education",
+      "id": "health-education",
+      "intro": "There is no single definition of health education, but all stress learning that leads to healthy behaviour. The Alma-Ata Declaration (1978) shifted it towards people's participation and self-reliance.",
+      "points": [
+        "Definitions: translating what is known about health into healthy behaviour through education; the process by which people learn to behave in ways that promote, maintain or restore health (John Last); learning opportunities that help voluntary healthy changes in behaviour (Green).",
+        "US National Conference on Preventive Medicine: health education informs, motivates and helps people adopt healthy practices, advocates environmental change and conducts training and research.",
+        "Post-Alma-Ata definition: encouraging people to want to be healthy, know how to stay healthy, do what they can alone and together, and seek help when needed.",
+        "Target behaviours can be those of individuals, groups (families, professionals, institutions) or whole communities.",
+        "Changing concepts: prevention to promotion of healthy lifestyles; individual behaviour to the social environment; participation to involvement; and promoting self-reliance.",
+        "Aims (WHO 1969 and Alma-Ata): adopt and sustain healthy lifestyles; use health services properly; build interest, knowledge, skills and attitudes for rational decisions; foster self-reliance and participation at every step.",
+        "Educational objectives should be precise and stated as knowledge, behaviour or actions to be mastered.",
+        "Role of providers: help people identify problems and set priorities, make information accessible, suggest alternative solutions, and ensure access to proven preventive measures."
+      ],
+      "cards": [
+        {
+          "f": "John Last's definition of health education (gist)?",
+          "b": "The process by which people learn to behave in ways that promote, maintain or restore health."
+        },
+        {
+          "f": "Four shifts in health education after Alma-Ata?",
+          "b": "Prevention → healthy lifestyles; individual → social environment; participation → involvement; promoting self-reliance."
+        },
+        {
+          "f": "Is education alone enough for optimum health?",
+          "b": "No: people also need access to proven preventive measures."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Alma-Ata Declaration changed health education mainly by stressing:",
+          "o": [
+            "Hospital care",
+            "Individual and community participation",
+            "Mass media only",
+            "Legislation"
+          ],
+          "a": 1,
+          "why": "Participation and self-reliance became central."
+        },
+        {
+          "q": "After Alma-Ata, the focus moved from modifying individual behaviour to modifying:",
+          "o": [
+            "Drug policy",
+            "The social environment",
+            "Hospital design",
+            "Medical curricula"
+          ],
+          "a": 1,
+          "why": "Behaviour is shaped by the social environment in which people live."
+        }
+      ]
+    },
+    {
+      "h": "Approach to health education",
+      "id": "approaches",
+      "intro": "Park describes four approaches: regulatory, service, health education and primary health care. Health education is also clearly different from propaganda.",
+      "points": [
+        "<b>Regulatory (managed prevention)</b>: laws and controls, e.g. Child Marriage Restraint Act, compulsory seat belts. Quick but often fails (alcohol prohibition, the 1976 sterilisation drive); cannot legislate personal choices like diet or smoking. Useful in emergencies, epidemics, fairs and festivals.",
+        "<b>Service approach</b>: Basic Health Services of the 1960s brought services to the doorstep. Failed because not based on felt needs, e.g. free water-seal latrines left unused.",
+        "<b>Health education approach</b>: informs and encourages people to make their own healthy choices; democratic; results slow but lasting; best started early with the young.",
+        "<b>Primary health care approach</b>: starts from the people, with full participation in planning and delivery, community involvement and intersectoral coordination; aims at self-reliance.",
+        "<b>Education vs propaganda</b> (Central Health Education Bureau): education is active, makes people think, appeals to reason, builds reflective behaviour and individuality, and is behaviour-centred; propaganda is spoon-fed, uses slogans, appeals to emotion, aims at impulsive action and is information-centred."
+      ],
+      "table": {
+        "head": [
+          "Health education",
+          "Propaganda"
+        ],
+        "rows": [
+          [
+            "Knowledge actively acquired",
+            "Knowledge instilled, passively received"
+          ],
+          [
+            "Makes people think",
+            "Discourages thinking with slogans"
+          ],
+          [
+            "Disciplines primitive desires",
+            "Stimulates primitive desires"
+          ],
+          [
+            "Reflective behaviour",
+            "Reflex, impulsive action"
+          ],
+          [
+            "Appeals to reason",
+            "Appeals to emotion"
+          ],
+          [
+            "Develops individuality",
+            "Produces standard patterns"
+          ],
+          [
+            "Behaviour-centred",
+            "Information-centred"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "f": "Four approaches to health education?",
+          "b": "Regulatory, service, health education, primary health care."
+        },
+        {
+          "f": "Why did the service approach fail?",
+          "b": "It was not based on people's felt needs (e.g. free latrines unused)."
+        },
+        {
+          "f": "When are laws useful in health education?",
+          "b": "In emergencies and limited situations such as epidemics, fairs and festivals."
+        }
+      ],
+      "match": {
+        "q": "Match the example to the approach",
+        "pairs": [
+          [
+            "Compulsory seat belts",
+            "Regulatory"
+          ],
+          [
+            "Free latrines at the doorstep",
+            "Service"
+          ],
+          [
+            "Informed choice to quit smoking",
+            "Health education"
+          ],
+          [
+            "Community plans its own health services",
+            "Primary health care"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "Distribution of free water-seal latrines that villagers did not use illustrates failure of the:",
+          "o": [
+            "Regulatory approach",
+            "Service approach",
+            "Primary health care approach",
+            "Social intervention model"
+          ],
+          "a": 1,
+          "why": "The service approach ignored felt needs."
+        },
+        {
+          "q": "Propaganda differs from health education because propaganda:",
+          "o": [
+            "Appeals to reason",
+            "Develops reflective behaviour",
+            "Appeals to emotion",
+            "Is behaviour-centred"
+          ],
+          "a": 2,
+          "why": "Propaganda works on emotion and impulse, not reasoning."
+        }
+      ]
+    },
+    {
+      "h": "Models of health education",
+      "id": "models",
+      "intro": "Health education has moved through three models. Each arose when the previous one failed to close the gap between knowing and doing.",
+      "points": [
+        "<b>Medical model</b>: rests on passing on scientific facts and on curing disease as the doctor defines it; ignored social, cultural and psychological factors, so knowledge did not become behaviour.",
+        "<b>Motivation model</b>: adoption of a new idea is a process in three stages: <b>awareness</b>, <b>motivation</b> (interest, evaluation, decision-making) and <b>action</b> (adoption).",
+        "In evaluation, the person weighs social, psychological and economic aspects, often consulting friends; interpersonal support is vital at decision time.",
+        "When the new behaviour becomes part of one's own values it is called <b>internalisation</b>. Stages may be skipped, and people in one community may be at different stages; adoption starts slowly then speeds up.",
+        "<b>Social intervention model</b>: for complex problems (smoking, small family norm, age at marriage, dowry) it is the social environment, not just the individual, that must change. People try new things once their group 'legitimates' them.",
+        "A combined strategy using all methods works better than reliance on one."
+      ],
+      "cards": [
+        {
+          "f": "Three stages of the adoption (motivation) model?",
+          "b": "Awareness → Motivation (interest, evaluation, decision) → Action (adoption)."
+        },
+        {
+          "f": "What is internalisation?",
+          "b": "When a newly adopted behaviour becomes part of the person's own value system."
+        },
+        {
+          "f": "Key weakness of the medical model?",
+          "b": "Knowing the facts did not lead people to change what they did."
+        },
+        {
+          "f": "Why is group support important for vasectomy adoption?",
+          "b": "People accept a new practice more readily once their group approves (legitimates) it."
+        }
+      ],
+      "order": {
+        "q": "Arrange the steps of the adoption process in order",
+        "items": [
+          "Awareness",
+          "Interest",
+          "Evaluation",
+          "Decision-making",
+          "Adoption (action)"
+        ]
+      },
+      "quiz": [
+        {
+          "q": "Stages of interest, evaluation and decision-making together make up:",
+          "o": [
+            "Awareness",
+            "Motivation",
+            "Action",
+            "Internalisation"
+          ],
+          "a": 1,
+          "why": "Motivation spans interest, evaluation and decision-making."
+        },
+        {
+          "q": "Raising the age of marriage in a community needs mainly the:",
+          "o": [
+            "Medical model",
+            "Motivation model",
+            "Social intervention model",
+            "Didactic method"
+          ],
+          "a": 2,
+          "why": "Such norms depend on the social environment, not the individual alone."
+        }
+      ]
+    },
+    {
+      "h": "Contents of health education",
+      "id": "contents",
+      "intro": "Health education reaches well beyond the health sector. Park divides its content into eight areas, with schools and young people as the main targets.",
+      "points": [
+        "<b>Human biology</b>: body structure and function, fitness, rest, effects of alcohol, tobacco and drugs, reproductive biology. UNICEF (1989) listed facts every family should know: child spacing, breastfeeding, safe motherhood, immunisation, weaning and growth, diarrhoea, respiratory infections, hygiene. Schools are the best place.",
+        "<b>Nutrition</b>: guide balanced diet choices and remove food prejudices, not teach calorie jargon; tackle weaning myths and intra-family food allocation; diet is linked to obesity, diabetes and CVD.",
+        "<b>Hygiene</b>: personal (bathing, handwashing after toilet, nails, teeth, cough and spit habits) from early childhood; environmental (domestic and community). Sanitation facilities are useless if unused, so education must accompany them.",
+        "<b>Family health</b>: the family is the first line of defence; promote self-reliance in childbearing, child-rearing and self-care.",
+        "<b>Disease prevention and control</b>: drugs alone will not solve the problem; educating people about local endemic diseases is the first of the eight essential elements of primary health care.",
+        "<b>Mental health</b>: help people stay well at critical times: after childbirth, school entry, secondary school, career choice, marriage and widowhood.",
+        "<b>Prevention of accidents</b>: at home, on roads and at work; carelessness is the main factor.",
+        "<b>Use of health services</b>: tell people what services exist (screening, immunisation, family planning) and when to seek care."
+      ],
+      "cards": [
+        {
+          "f": "Eight content areas of health education?",
+          "b": "Human biology, nutrition, hygiene, family health, disease prevention and control, mental health, accident prevention, use of health services."
+        },
+        {
+          "f": "Best place to teach human biology?",
+          "b": "The school, through a sequential health curriculum."
+        },
+        {
+          "f": "Three areas where accidents occur?",
+          "b": "Home, road and workplace."
+        }
+      ],
+      "match": {
+        "q": "Match the topic to its content area",
+        "pairs": [
+          [
+            "Handwashing after toilet",
+            "Hygiene"
+          ],
+          [
+            "Weaning practices",
+            "Nutrition"
+          ],
+          [
+            "Support at widowhood",
+            "Mental health"
+          ],
+          [
+            "Road safety",
+            "Prevention of accidents"
+          ],
+          [
+            "Knowing about immunisation sessions",
+            "Use of health services"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "Teaching people how to prevent and control local endemic diseases is which element of primary health care?",
+          "o": [
+            "First",
+            "Third",
+            "Fifth",
+            "Eighth"
+          ],
+          "a": 0,
+          "why": "It is listed first among the eight essential elements."
+        }
+      ]
+    },
+    {
+      "h": "Principles of health education",
+      "id": "principles",
+      "intro": "Health education cannot simply be 'given'; it draws on how people learn. Park lists twelve principles taken from the behavioural sciences.",
+      "points": [
+        "<b>Credibility</b>: the message must be trusted: factual and in tune with local culture.",
+        "<b>Interest</b>: base programmes on felt needs, not vague slogans like 'be healthy'; help people recognise needs they are not aware of.",
+        "<b>Participation</b>: active learning; people help identify problems and solutions. Alma-Ata calls it a right and a duty.",
+        "<b>Motivation</b>: primary motives (hunger, sex, survival) are inborn; secondary ones (praise, rivalry, rewards, recognition) come from outside. Incentives may be positive (carrot) or negative (stick). Motivation spreads: men who have had vasectomy are its best promoters.",
+        "<b>Comprehension</b>: use words people understand (a village woman may never have seen a teaspoon).",
+        "<b>Reinforcement</b>: repeat at intervals and in different ways, or people slip back.",
+        "<b>Learning by doing</b>: the Chinese proverb says what we only hear is soon forgotten, what we see is remembered, and what we do is truly understood. <b>Known to unknown</b>: concrete to abstract, simple to complex, particular to general; hang new ideas on existing knowledge.",
+        "<b>Setting an example</b>, <b>good human relations</b>, <b>feedback</b> (adjust message and channel) and <b>leaders</b> (headman, teacher, political worker as agents of change)."
+      ],
+      "cards": [
+        {
+          "f": "Primary vs secondary motives?",
+          "b": "Primary: inborn drives (hunger, sex, survival). Secondary: created by outside incentives (praise, reward, rivalry, recognition)."
+        },
+        {
+          "f": "Which principle does the Chinese proverb 'if I do, I know' illustrate?",
+          "b": "Learning by doing."
+        },
+        {
+          "f": "Why use local leaders in health education?",
+          "b": "People learn best from those they respect; convinced leaders act as agents of change."
+        },
+        {
+          "f": "A smoking doctor teaching about tobacco violates which principle?",
+          "b": "Setting an example."
+        }
+      ],
+      "match": {
+        "q": "Match the situation to the principle",
+        "pairs": [
+          [
+            "Message based on felt needs",
+            "Interest"
+          ],
+          [
+            "Repeating the message at intervals",
+            "Reinforcement"
+          ],
+          [
+            "Avoiding jargon like 'starchy foods'",
+            "Comprehension"
+          ],
+          [
+            "Village headman convinced first",
+            "Leaders"
+          ],
+          [
+            "Starting from what people already know",
+            "Known to unknown"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "Telling an overweight woman she will look better if she loses weight uses which principle?",
+          "o": [
+            "Credibility",
+            "Motivation",
+            "Reinforcement",
+            "Comprehension"
+          ],
+          "a": 1,
+          "why": "It offers an incentive that appeals to her own desire."
+        },
+        {
+          "q": "'A felt need' is linked to which principle?",
+          "o": [
+            "Interest",
+            "Feedback",
+            "Leaders",
+            "Setting an example"
+          ],
+          "a": 0,
+          "why": "People attend to what interests them, i.e. their felt needs."
+        }
+      ]
+    },
+    {
+      "h": "Practice of health education: audio-visual aids",
+      "id": "av-aids",
+      "intro": "Educational material should catch attention, give new knowledge, spark discussion and reinforce what people already know. Audio-visual aids are essential, but they are a means, not an end.",
+      "points": [
+        "They simplify unfamiliar ideas, help where words fail, reinforce learning through more than one sense and prevent monotony.",
+        "<b>Auditory aids</b>: radio, tape recorder, microphone, amplifier, earphones.",
+        "<b>Visual aids without projection</b>: chalkboard, leaflets, posters, charts, flannelgraph, exhibits, models, specimens.",
+        "<b>Visual aids with projection</b>: slides, film strips.",
+        "<b>Combined audio-visual aids</b>: television, sound films, slide–tape combinations.",
+        "Know each aid's advantages and limits before using it."
+      ],
+      "cards": [
+        {
+          "f": "Three groups of audio-visual aids?",
+          "b": "Auditory, visual (with or without projection), combined audio-visual."
+        },
+        {
+          "f": "Is a flannelgraph a projected or non-projected aid?",
+          "b": "Non-projected visual aid."
+        }
+      ],
+      "match": {
+        "q": "Match the aid to its group",
+        "pairs": [
+          [
+            "Tape recorder",
+            "Auditory"
+          ],
+          [
+            "Flannelgraph",
+            "Visual, no projection"
+          ],
+          [
+            "Slides",
+            "Visual, projected"
+          ],
+          [
+            "Television",
+            "Combined audio-visual"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "Film strips are classified as:",
+          "o": [
+            "Auditory aids",
+            "Visual aids requiring projection",
+            "Visual aids not requiring projection",
+            "Combined A-V aids"
+          ],
+          "a": 1,
+          "why": "They need a projector and carry no sound."
+        }
+      ]
+    },
+    {
+      "h": "Methods in health communication: individual and group approach",
+      "id": "methods-individual-group",
+      "intro": "Methods fall into individual, group and mass approaches, chosen by objective, target behaviour and budget. Personal methods change habits more readily; mass media reach more people.",
+      "points": [
+        "<b>Individual approach</b> (personal contact, home visits, personal letters): doctors and nurses use the patient's visit to teach; a doctor's hint can outlast volumes of print. Allows discussion and persuasion but reaches few.",
+        "<b>Lecture (chalk and talk)</b>: group of no more than 30, talk of 15–20 minutes; aided by flip charts (about 25 × 30 cm), flannelgraph (cheap, portable), exhibits, films. Drawback: passive learning, little effect on behaviour.",
+        "<b>Demonstration</b>: step-by-step showing of a skill (ORS, latrine building, well disinfection); 'seeing is believing' and 'learning by doing'; high motivational value.",
+        "<b>Group discussion</b>: 6–12 members seated in a circle, with a leader and a recorder; good for long-term compliance (quitting smoking, weight loss); group decisions bind members. Limits: shy members silent, some dominate, drifting off topic.",
+        "<b>Panel discussion</b>: 4–8 qualified speakers plus a chairman discuss before an audience, with no set order or speeches; audience joins later.",
+        "<b>Symposium</b>: a series of short expert talks on aspects of one subject, no discussion among speakers; audience questions and chairman's summary at the end.",
+        "<b>Workshop</b>: several sessions (commonly at least four), individual work within small groups with consultants; participants leave with a plan of action.",
+        "<b>Role play</b> (socio-drama): group acts out a situation, ideal size about 25, followed by discussion; useful for human-relations problems and school children. <b>Conferences and seminars</b>: half-day to one week, regional to national."
+      ],
+      "table": {
+        "head": [
+          "Method",
+          "Group size / format",
+          "Key feature"
+        ],
+        "rows": [
+          [
+            "Lecture",
+            "Up to 30; 15–20 min",
+            "One-way; add A-V aids"
+          ],
+          [
+            "Demonstration",
+            "Target group",
+            "Shows a skill step by step"
+          ],
+          [
+            "Group discussion",
+            "6–12, in a circle",
+            "Leader + recorder; binding group decisions"
+          ],
+          [
+            "Panel discussion",
+            "4–8 experts + chairman",
+            "Informal talk before audience"
+          ],
+          [
+            "Symposium",
+            "Series of experts",
+            "Separate talks, no inter-speaker discussion"
+          ],
+          [
+            "Workshop",
+            "4+ meetings, small groups",
+            "Ends with a plan of action"
+          ],
+          [
+            "Role play",
+            "About 25",
+            "Drama followed by discussion"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "f": "Ideal size for group discussion?",
+          "b": "6 to 12 members."
+        },
+        {
+          "f": "Panel discussion vs symposium?",
+          "b": "Panel: 4–8 experts discuss informally together. Symposium: experts give separate talks without discussing among themselves."
+        },
+        {
+          "f": "Maximum group size and talk length for a lecture?",
+          "b": "About 30 people; 15–20 minutes."
+        },
+        {
+          "f": "Ideal size for role play?",
+          "b": "About 25."
+        }
+      ],
+      "match": {
+        "q": "Match the health education method to its description",
+        "pairs": [
+          [
+            "Lecture",
+            "Chalk and talk to up to 30 people"
+          ],
+          [
+            "Demonstration",
+            "Step-by-step showing of a skill"
+          ],
+          [
+            "Group discussion",
+            "6–12 people in a circle with a leader"
+          ],
+          [
+            "Panel discussion",
+            "4–8 experts converse before an audience"
+          ],
+          [
+            "Symposium",
+            "Series of speeches, no discussion among speakers"
+          ],
+          [
+            "Workshop",
+            "Series of meetings ending in a plan of action"
+          ],
+          [
+            "Role play",
+            "Socio-drama followed by discussion"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "Teaching mothers to prepare ORS is best done by:",
+          "o": [
+            "Lecture",
+            "Symposium",
+            "Demonstration",
+            "Poster"
+          ],
+          "a": 2,
+          "why": "A skill is best learned by seeing and doing."
+        },
+        {
+          "q": "Which method is considered valuable where long-term compliance is needed, as in smoking cessation?",
+          "o": [
+            "Symposium",
+            "Group discussion",
+            "Poster",
+            "Radio talk"
+          ],
+          "a": 1,
+          "why": "Group decisions have a binding effect on members."
+        },
+        {
+          "q": "The success of a panel discussion depends mostly on the:",
+          "o": [
+            "Recorder",
+            "Audience size",
+            "Chairman",
+            "Projector"
+          ],
+          "a": 2,
+          "why": "The chairman keeps the discussion going and develops the train of thought."
+        }
+      ]
+    },
+    {
+      "h": "Mass approach: education of the general public",
+      "id": "mass-approach",
+      "intro": "Only mass media can reach a whole community. They are one-way and cannot change behaviour on their own, so they work best combined with personal methods.",
+      "points": [
+        "Mass media create political will, raise health awareness, set norms, deliver technical messages and foster community involvement.",
+        "<b>Television</b>: most popular; creates awareness and shapes opinion; one-way, only an aid to teaching.",
+        "<b>Radio</b>: in nearly every home, broader reach than TV in many developing countries, reaches illiterate people, cheaper than TV; purely didactic.",
+        "<b>Internet</b>: instant worldwide exchange by e-mail and chat; WHO and Ministry of Health information online; huge potential.",
+        "<b>Newspapers</b>: most widely spread literature; should carry factual, detailed material; low rural readership due to illiteracy.",
+        "<b>Printed material</b> (pamphlets, booklets): detailed, cheap, can be shared; only for readers. <b>Direct mailing</b> to village leaders and panchayats is the most personal of mass methods.",
+        "<b>Posters</b>: simple, eye-catching; short messages in streets, more detail at bus stops and clinics; match the topic to the current problem (hepatitis posters during a hepatitis outbreak); change often; little effect on behaviour.",
+        "<b>Health museums and exhibitions</b>: photos attract more than graphics, lit 3-D models more still; combine personal and impersonal methods. <b>Folk media</b>: keertan, katha, folk songs, dances, puppet shows, ghazals and qawwalis."
+      ],
+      "table": {
+        "head": [
+          "Mass media (TV, radio, press)",
+          "Personal communication (interpersonal, group)"
+        ],
+        "rows": [
+          [
+            "Reach the widest population",
+            "Build on warmth and understanding"
+          ],
+          [
+            "Grab public attention",
+            "Allow questions, fears and involvement"
+          ],
+          [
+            "Support short intensive campaigns",
+            "Change personal habits more readily"
+          ],
+          [
+            "Work better with above-average education",
+            "Work better with average or lower education"
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "f": "Which mass medium is the most personal?",
+          "b": "Direct mailing (to village leaders, panchayats, opinion leaders)."
+        },
+        {
+          "f": "Which is more influential among less-educated people: mass media or personal communication?",
+          "b": "Personal communication."
+        },
+        {
+          "f": "What attracts more visitors in an exhibition: photos or graphics?",
+          "b": "Photos (3-D lit models even more)."
+        }
+      ],
+      "match": {
+        "q": "Match the mass medium to its feature",
+        "pairs": [
+          [
+            "Radio",
+            "Cheaper than TV, reaches illiterates"
+          ],
+          [
+            "Newspaper",
+            "Low rural readership"
+          ],
+          [
+            "Direct mailing",
+            "Most personal mass medium"
+          ],
+          [
+            "Poster",
+            "Must be taken in at a glance"
+          ],
+          [
+            "Health exhibition",
+            "Mix of personal and impersonal methods"
+          ]
+        ]
+      },
+      "quiz": [
+        {
+          "q": "Mass media are generally:",
+          "o": [
+            "Sufficient alone to change behaviour",
+            "Inadequate alone to change behaviour",
+            "Two-way channels",
+            "Useless for awareness"
+          ],
+          "a": 1,
+          "why": "They should be combined with interpersonal methods."
+        },
+        {
+          "q": "During a viral hepatitis outbreak, posters should be about:",
+          "o": [
+            "Cholera",
+            "Viral hepatitis",
+            "Family planning",
+            "Malaria"
+          ],
+          "a": 1,
+          "why": "Right message, right place, right time."
+        }
+      ]
+    },
+    {
+      "h": "Planning and management",
+      "id": "planning",
+      "intro": "Health education is always planned as part of a specific programme and fitted to local social, cultural, political and economic conditions. It follows the usual steps of scientific planning and needs continuous evaluation.",
+      "points": [
+        "Collect information on problems as the community sees them, then identify the problem.",
+        "Set priorities, then goals and measurable objectives.",
+        "Assess resources and consider possible solutions.",
+        "Prepare an action plan: what, when and by whom.",
+        "Implement, then monitor and evaluate achievement of objectives, and reassess the planning process.",
+        "Evaluation measures effects on knowledge, attitudes, behaviour and client satisfaction."
+      ],
+      "cards": [
+        {
+          "f": "Three questions an action plan must answer?",
+          "b": "What will be done, when, and by whom."
+        },
+        {
+          "f": "What does evaluation of health education measure?",
+          "b": "Knowledge, attitudes, behaviour change and consumer satisfaction against the objectives."
+        }
+      ],
+      "order": {
+        "q": "Arrange the steps of health education planning in order",
+        "items": [
+          "Collect information on problems as seen by the community",
+          "Identify the problem",
+          "Decide priorities",
+          "Set goals and measurable objectives",
+          "Assess resources",
+          "Consider possible solutions",
+          "Prepare a plan of action",
+          "Implement the plan",
+          "Monitor and evaluate",
+          "Reassess the planning process"
+        ]
+      },
+      "quiz": [
+        {
+          "q": "Which step comes immediately after setting goals and objectives?",
+          "o": [
+            "Implementation",
+            "Assessment of resources",
+            "Identifying the problem",
+            "Evaluation"
+          ],
+          "a": 1,
+          "why": "Resources are assessed before solutions and the action plan."
+        }
+      ]
+    },
+    {
+      "h": "Administration and organization",
+      "id": "administration",
+      "intro": "Government guides public health education, supported by media agencies, voluntary bodies and international organisations. Ultimately, health education is everyone's job.",
+      "points": [
+        "<b>Central Health Education Bureau</b> (CHEB), set up in 1956 in the Ministry of Health, New Delhi, promotes and coordinates health education; many states have their own bureaux.",
+        "Other official agencies: Doordarshan, All India Radio, the Press Information Bureau and DAVP; voluntary agencies such as the Indian Red Cross.",
+        "International Union for Health Education, headquartered in Paris; its South-East Asia Regional Bureau (1983) is in Bangalore.",
+        "WHO has a division of Health Education and Health Promotion to strengthen national capacity.",
+        "Parents, teachers, friends, doctors, nurses and NGOs all play a part; India cannot rely only on trained health educators.",
+        "Agency names such as DAVP have since changed (DAVP was merged in 2017 into a new outreach bureau, now called the Central Bureau of Communication) (per Park 27th ed.; check current structures)."
+      ],
+      "cards": [
+        {
+          "f": "When and where was the Central Health Education Bureau set up?",
+          "b": "1956, in the Ministry of Health, New Delhi."
+        },
+        {
+          "f": "Headquarters of the International Union for Health Education?",
+          "b": "Paris (SEA Regional Bureau at Bangalore, 1983)."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Central Health Education Bureau was established in:",
+          "o": [
+            "1946",
+            "1956",
+            "1978",
+            "1983"
+          ],
+          "a": 1,
+          "why": "CHEB dates from 1956."
+        }
+      ]
+    }
+  ]
+}

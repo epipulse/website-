@@ -1,0 +1,663 @@
+{
+  "id": "spm-02",
+  "book": "park",
+  "n": 2,
+  "title": "Concept of Health and Disease",
+  "summary": "What health is, how we measure it, what determines it, how disease arises and progresses, and how the levels of prevention and modes of intervention map onto the natural history of disease.",
+  "news": ["human development index", "health index", "niti aayog", "daly", "life expectancy", "infant mortality", "maternal mortality", "social determinants of health", "right to health", "universal health coverage", "health promotion", "disease eradication", "polio eradication", "surveillance", "primordial prevention", "icd-11", "kerala health", "ayushman bharat", "health and wellness centre"],
+  "pages": "PDF pages 18–64",
+  "sections": [
+    {
+      "h": "Concept of health",
+      "id": "concept-of-health",
+      "intro": "Every culture has its own idea of health – from 'no disease' to 'harmony with self, society and cosmos'. Modern medicine has studied disease far more than health, so health remains hard to define and harder to measure.",
+      "points": [
+        "Oldest definition: health = absence of disease. Some cultures equate health with harmony.",
+        "We still lack clarity on determinants of health, a precise definition and a single yardstick to measure it.",
+        "Health is now accepted as a basic human right and a goal for every society.",
+        "30th World Health Assembly (1977) set Health for All by 2000; UN (1979) accepted health as part of socio-economic development.",
+        "MDGs (2000) and SDGs (2015) keep health at the centre of development."
+      ],
+      "cards": [
+        {"f": "Oldest definition of health?", "b": "Absence of disease."},
+        {"f": "When was Health for All by 2000 adopted as a goal?", "b": "30th World Health Assembly, 1977."}
+      ],
+      "quiz": [
+        {"q": "Health for All by 2000 was resolved by the World Health Assembly in:", "o": ["1948", "1977", "1986", "2000"], "a": 1, "why": "The 30th WHA in 1977."}
+      ]
+    },
+    {
+      "h": "Changing concepts",
+      "id": "changing-concepts",
+      "intro": "Ideas about health have moved from a narrow machine view of the body to a holistic, multi-sector view. Park describes four concepts in sequence.",
+      "points": [
+        "<b>Biomedical</b>: health = absence of disease; body as a machine, doctor as mechanic; rooted in germ theory. Ignores social, psychological and environmental factors.",
+        "<b>Ecological</b>: health = dynamic balance between people and their environment; disease = maladjustment. Dubos: continuous adaptation to the environment.",
+        "<b>Psychosocial</b>: health is moulded by culture, economics, politics, social ties and the mind – so it is both biological and social.",
+        "<b>Holistic</b>: synthesis of all the above; sound mind in a sound body, family and environment; every sector (agriculture, education, housing, industry) affects health.",
+        "The biomedical model, though successful in treatment, could not solve malnutrition, chronic disease, accidents or pollution."
+      ],
+      "order": {"q": "Put the concepts of health in the order they developed", "items": ["Biomedical concept", "Ecological concept", "Psychosocial concept", "Holistic concept"]},
+      "match": {"q": "Match the concept to its core idea", "pairs": [["Biomedical", "Body as a machine; health = no disease"], ["Ecological", "Balance between man and environment"], ["Psychosocial", "Social and cultural factors shape health"], ["Holistic", "Synthesis; all sectors affect health"]]},
+      "cards": [
+        {"f": "Main criticism of the biomedical concept?", "b": "It ignores environmental, social, psychological and cultural determinants."},
+        {"f": "Two issues raised by the ecological concept?", "b": "Imperfect man and imperfect environment."}
+      ],
+      "quiz": [
+        {"q": "Which concept sees health as a moving balance between people and their surroundings?", "o": ["Biomedical", "Ecological", "Psychosocial", "Holistic"], "a": 1, "why": "Ecologists saw disease as maladjustment to the environment."}
+      ]
+    },
+    {
+      "h": "Definition of health",
+      "id": "definition",
+      "intro": "The WHO definition is the best known, but it is an ideal rather than something we can measure. WHO therefore also offered an operational definition.",
+      "points": [
+        "WHO (1948, preamble to its constitution): health is complete physical, mental and social well-being, not just freedom from disease or infirmity.",
+        "Later expanded to include being able to live a productive life, socially and economically.",
+        "Criticism: too broad; health is better seen as a continuous process of adjustment than a fixed state.",
+        "Strength: sets the standard of <b>positive health</b> and a goal for nations.",
+        "<b>Operational definition</b> (narrow sense): no obvious evidence of disease, normal functioning for age, sex and region, and organs working in balance (homeostasis).",
+        "New philosophy: health is a human right, intersectoral, part of development, central to quality of life, a social investment and a worldwide goal."
+      ],
+      "cards": [
+        {"f": "Three dimensions in the WHO definition?", "b": "Physical, mental and social."},
+        {"f": "Why is the WHO definition not operational?", "b": "It cannot be measured directly."},
+        {"f": "Year of the WHO definition?", "b": "1948."}
+      ],
+      "quiz": [
+        {"q": "The WHO definition of health is criticised mainly because it is:", "o": ["Too narrow", "Not measurable / too broad", "Only biomedical", "Outdated by germ theory"], "a": 1, "why": "It describes an ideal state that cannot be directly measured."}
+      ]
+    },
+    {
+      "h": "Dimensions of health",
+      "id": "dimensions",
+      "intro": "Health has many dimensions that interact with each other. WHO names three; Park adds spiritual, emotional, vocational and others.",
+      "points": [
+        "<b>Physical</b>: the body working at its best – good complexion, clean skin, bright eyes, good appetite, sound sleep, coordinated movement, normal vital signs.",
+        "Physical health is assessed by self-assessment, health status inquiries, biochemical tests, nutrition and dietary assessment, and clinical examination.",
+        "<b>Mental</b>: a balanced response to life's stresses; not just absence of mental illness. Mentally healthy people are free of internal conflict, adjust well, accept criticism, show self-control and solve problems intelligently.",
+        "<b>Social</b>: quantity and quality of a person's relationships and involvement in the community; social skills and a sense of belonging.",
+        "<b>Spiritual</b>: meaning and purpose in life, principles, ethics, and connection to something beyond oneself.",
+        "<b>Emotional</b>: relates to feeling (while mental relates to knowing/cognition).",
+        "<b>Vocational</b>: fulfilment through work; losing a job or retiring can harm health.",
+        "Others: philosophical, cultural, socio-economic, environmental, educational, nutritional, curative and preventive dimensions."
+      ],
+      "match": {"q": "Match the dimension to its description", "pairs": [["Mental", "Balanced response to stress; cognition"], ["Emotional", "Feeling"], ["Spiritual", "Purpose and meaning in life"], ["Vocational", "Satisfaction from work"], ["Social", "Relationships and community ties"]]},
+      "cards": [
+        {"f": "Mental vs emotional health?", "b": "Mental health relates to knowing (cognition); emotional health relates to feeling."},
+        {"f": "Give 3 ways to evaluate physical health.", "b": "Self-assessment, clinical examination, biochemical/lab tests (also nutritional and dietary assessment)."},
+        {"f": "Which dimension is hit when someone loses their job?", "b": "Vocational (and often mental and social)."}
+      ],
+      "quiz": [
+        {"q": "Which dimension of health deals with meaning and purpose in life?", "o": ["Social", "Vocational", "Spiritual", "Physical"], "a": 2, "why": "Spiritual health concerns purpose, principles and ethics."}
+      ]
+    },
+    {
+      "h": "Positive health and health as a relative concept",
+      "id": "positive-health",
+      "intro": "Positive health is the ideal described by WHO – full physical, mental and social wellbeing. In reality people live and work in imperfect environments, so health is always relative.",
+      "points": [
+        "Positive health means the body and mind work in harmony with the environment, reaching full potential.",
+        "It is an ideal rarely reached; Dubos called it a mirage because we live in a changing world.",
+        "Health is relative: what counts as healthy varies with age, sex, community, region and expectations.",
+        "Many people with minor ailments still consider themselves healthy.",
+        "Health is therefore a goal to strive for, not a state gained once and for all."
+      ],
+      "cards": [
+        {"f": "Who described positive health as a mirage?", "b": "René Dubos."},
+        {"f": "Why is health 'relative'?", "b": "Norms vary with age, sex, culture and setting; there is no absolute standard."}
+      ],
+      "quiz": [
+        {"q": "Positive health is best described as:", "o": ["Absence of disease", "An ideal state of complete well-being", "Normal lab results", "Having health insurance"], "a": 1, "why": "It is the WHO ideal of full well-being, seldom fully reached."}
+      ]
+    },
+    {
+      "h": "Concept of well-being",
+      "id": "well-being",
+      "intro": "Well-being has an objective side (standard or level of living) and a subjective side (quality of life). Composite indices like PQLI and HDI try to capture it in one number.",
+      "points": [
+        "<b>Standard of living</b>: usual spending, goods and services – education, employment, food, housing, comforts; compared mainly by per capita GNP.",
+        "<b>Level of living</b> (UN term): nine components – health, food consumption, housing, clothing, education, work and its conditions, social security, leisure and recreation, human rights. Health is the most important.",
+        "<b>Quality of life</b>: the subjective component; a person's own sense of happiness and satisfaction with life's concerns.",
+        "<b>PQLI</b>: simple average of literacy, infant mortality and life expectancy at 1 year, each placed on a 0–100 scale. Excludes income: Kerala and Sri Lanka have low income but high PQLI.",
+        "<b>HDI</b>: geometric mean of three dimension indices – long and healthy life (life expectancy at birth), knowledge (mean and expected years of schooling), a decent living standard (per capita GNI in PPP dollars). Range 0–1.",
+        "HDI goalposts: life expectancy 20–85 years; mean schooling 0–15; expected schooling 0–18; GNI $100–$75,000 (log scale).",
+        "Dimension index = (actual − minimum) / (maximum − minimum).",
+        "HDI bands: low &lt;0.550, medium 0.550–0.699, high 0.700–0.799, very high ≥0.800. India 2019: 0.645, rank 131, medium (per Park 27th ed.; check current UNDP report)."
+      ],
+      "table": {"head": ["Step (India 2019 example)", "Working", "Result"], "rows": [
+        ["Life expectancy index", "(69.7 − 20) / (85 − 20)", "0.764"],
+        ["Mean schooling index", "6.5 / 15", "0.433"],
+        ["Expected schooling index", "12.2 / 18", "0.677"],
+        ["Education index", "average of the two", "0.555"],
+        ["Income index", "[ln 6,681 − ln 100] / [ln 75,000 − ln 100]", "0.634"],
+        ["HDI", "cube root of (0.764 × 0.555 × 0.634)", "0.645"]
+      ]},
+      "order": {"q": "Order the steps to compute HDI", "items": ["Collect the four indicator values", "Convert each to a 0–1 index using goalposts", "Combine the two schooling indices into the education index", "Take the geometric mean of health, education and income indices", "Classify the country into an HDI band"]},
+      "cards": [
+        {"f": "Three components of PQLI?", "b": "Infant mortality, life expectancy at age 1, literacy."},
+        {"f": "Three dimensions of HDI?", "b": "Long and healthy life, knowledge, decent standard of living."},
+        {"f": "Is HDI an arithmetic or geometric mean?", "b": "Geometric mean of the three dimension indices."},
+        {"f": "Objective vs subjective well-being?", "b": "Objective = standard/level of living; subjective = quality of life."},
+        {"f": "Minimum goalpost for life expectancy in HDI?", "b": "20 years (maximum 85)."}
+      ],
+      "quiz": [
+        {"q": "Which is NOT a component of PQLI?", "o": ["Infant mortality", "Literacy", "Per capita GNP", "Life expectancy at age one"], "a": 2, "why": "PQLI deliberately leaves out income."},
+        {"q": "A country with HDI 0.72 falls in which category?", "o": ["Low", "Medium", "High", "Very high"], "a": 2, "why": "0.700–0.799 is high human development."},
+        {"q": "Life expectancy 52.5 years. Life expectancy index (goalposts 20–85) is:", "o": ["0.40", "0.50", "0.62", "0.75"], "a": 1, "why": "(52.5 − 20)/(85 − 20) = 32.5/65 = 0.50."}
+      ]
+    },
+    {
+      "h": "Spectrum of health",
+      "id": "spectrum",
+      "intro": "Health and disease are not two boxes but points on a continuum. People move up and down this scale throughout life.",
+      "points": [
+        "Top of the spectrum: positive health; bottom: death.",
+        "In between: better health, freedom from sickness, unrecognised sickness, mild sickness, severe sickness.",
+        "The shift from health to illness is usually gradual; the boundary is a matter of judgement.",
+        "Health is dynamic – maximum health today may be less tomorrow; it must be constantly renewed.",
+        "As long as we are alive, some degree of health remains."
+      ],
+      "order": {"q": "Arrange the health–sickness spectrum from best to worst", "items": ["Positive health", "Better health", "Freedom from sickness", "Unrecognised sickness", "Mild sickness", "Severe sickness", "Death"]},
+      "cards": [
+        {"f": "Lowest point of the health spectrum?", "b": "Death."},
+        {"f": "Main message of the spectral concept?", "b": "Health is dynamic and graded, not a fixed yes/no state."}
+      ],
+      "quiz": [
+        {"q": "The spectral concept of health emphasises that health is:", "o": ["Static", "Dynamic", "Absolute", "Purely genetic"], "a": 1, "why": "Health fluctuates continuously along a continuum."}
+      ]
+    },
+    {
+      "h": "Determinants of health",
+      "id": "determinants",
+      "intro": "Health results from many interacting factors – inside the person and in the society around them. Medicine is only one contributor.",
+      "points": [
+        "<b>Biological</b>: genes fixed at conception; genetic diseases, screening and gene therapy.",
+        "<b>Behavioural and socio-cultural</b>: lifestyle – habits like smoking and alcohol learnt through family, peers, school and media.",
+        "<b>Environment</b>: internal (body systems) and external – physical, biological and psychosocial.",
+        "<b>Socio-economic</b>: economic status, education (especially female literacy, as in Kerala), occupation, and political system.",
+        "<b>Health services</b>: must be equitable, accessible, affordable and acceptable – the essence of primary health care. Health care by itself does not produce good health.",
+        "<b>Ageing of the population</b>: over 1.4 billion people expected to be 60 or older by 2020, most in developing countries.",
+        "<b>Gender</b>: Global Commission on Women's Health set up in 1993.",
+        "<b>Other</b>: information and communication technology; health-related sectors like agriculture, education and social welfare."
+      ],
+      "match": {"q": "Match the example to its determinant", "pairs": [["Down syndrome", "Biological"], ["Smoking habit", "Behavioural"], ["Female literacy", "Socio-economic"], ["Safe water supply", "Environment / health services"], ["Elderly population growth", "Ageing"]]},
+      "cards": [
+        {"f": "List 4 major determinants of health.", "b": "Biological, behavioural/socio-cultural, environmental, socio-economic (plus health services, ageing, gender, others)."},
+        {"f": "Which education indicator matters most for health?", "b": "Female literacy."},
+        {"f": "Does more medical care mean better health?", "b": "Not necessarily – GNP correlates with life expectancy, but doctor density does not strongly."}
+      ],
+      "quiz": [
+        {"q": "Lifestyle-related habits like smoking fall under which determinant?", "o": ["Biological", "Behavioural and socio-cultural", "Health services", "Genetic"], "a": 1, "why": "Lifestyle is learnt behaviour shaped by social interaction."}
+      ]
+    },
+    {
+      "h": "Ecology of health",
+      "id": "ecology",
+      "intro": "Ecology (from Greek <i>oikos</i>, house) is the study of how living things relate to each other and their surroundings. Health depends on keeping this relationship in balance.",
+      "points": [
+        "Disease often follows human disruption of ecology – deforestation, dams, urbanisation, irrigation.",
+        "Examples: irrigation projects spreading malaria and schistosomiasis; forest clearing and Kyasanur forest disease.",
+        "Human ecology looks at people, their culture and their environment together.",
+        "Restoring and protecting ecological balance is a route to better health.",
+        "The ecological view supports intersectoral action beyond the health sector."
+      ],
+      "cards": [
+        {"f": "Origin of the word ecology?", "b": "Greek 'oikos' meaning house."},
+        {"f": "Example of man-made ecological change causing disease?", "b": "Irrigation and dams increasing malaria or schistosomiasis."}
+      ],
+      "quiz": [
+        {"q": "The word 'ecology' is derived from 'oikos', meaning:", "o": ["Life", "House", "Earth", "Water"], "a": 1, "why": "Oikos is Greek for house or household."}
+      ]
+    },
+    {
+      "h": "Right to health",
+      "id": "right-to-health",
+      "intro": "WHO's constitution first recognised health internationally as a human right. Rights bring duties for States to respect, protect and fulfil them.",
+      "points": [
+        "WHO constitution: the highest attainable standard of health is a fundamental right of every person, regardless of race, religion, politics or economic and social status.",
+        "ICESCR (the UN covenant on economic, social and cultural rights) is the main legal instrument for the right to health.",
+        "The right covers timely health care and underlying determinants – safe water, sanitation, food, housing, healthy working conditions, information.",
+        "It does not mean a right to be healthy, but a right to the conditions and services needed for health.",
+        "States must progressively realise it and avoid discrimination."
+      ],
+      "cards": [
+        {"f": "Which document first recognised health as a right internationally?", "b": "The WHO constitution."},
+        {"f": "Central treaty on the right to health?", "b": "ICESCR – the UN covenant on economic, social and cultural rights."}
+      ],
+      "quiz": [
+        {"q": "The right to health includes:", "o": ["Only hospital treatment", "Health care and underlying determinants like water and sanitation", "A guarantee of never falling ill", "Free private hospitals"], "a": 1, "why": "It spans both care and the conditions needed for health."}
+      ]
+    },
+    {
+      "h": "Responsibility for health",
+      "id": "responsibility",
+      "intro": "Health is not only the doctor's or the government's job. Park describes four levels of responsibility.",
+      "points": [
+        "<b>Individual</b>: self-care – what people do for themselves (diet, exercise, avoiding tobacco, self-monitoring like BP or glucose).",
+        "<b>Community</b>: community participation in planning and running health services; village health workers and ASHAs are examples.",
+        "<b>State</b>: constitutional duty of governments to provide health services and protect health.",
+        "<b>International</b>: WHO and other agencies; global action against diseases that cross borders.",
+        "Self-care is a key part of primary health care and reduces dependence on health workers."
+      ],
+      "match": {"q": "Match the level of responsibility to its example", "pairs": [["Individual", "Self-monitoring of blood glucose"], ["Community", "ASHA selected by the village"], ["State", "Government health services"], ["International", "WHO-coordinated eradication campaigns"]]},
+      "cards": [
+        {"f": "Four levels of responsibility for health?", "b": "Individual, community, State and international."},
+        {"f": "What is self-care?", "b": "Health activities people undertake for themselves, e.g. lifestyle choices and self-monitoring."}
+      ],
+      "quiz": [
+        {"q": "ASHA is an example of which level of responsibility for health?", "o": ["Individual", "Community", "International", "Private sector"], "a": 1, "why": "She is a community-based worker chosen from and accountable to the village."}
+      ]
+    },
+    {
+      "h": "Health and development",
+      "id": "health-development",
+      "intro": "Health and development feed each other. Economic growth alone is not enough; social policies decide whether growth turns into better health.",
+      "points": [
+        "Health is both an outcome of development and an input into it – a healthy workforce is productive.",
+        "Poverty and ill-health form a vicious circle.",
+        "Development should be human-centred: health and well-being are its ultimate goal; the health sector is one subsystem of the wider socio-economic system.",
+        "<b>Kerala lesson</b>: strong political commitment, female literacy and equitable services give high health status even without high income.",
+        "Kerala is often used as a yardstick for judging health status in India."
+      ],
+      "cards": [
+        {"f": "What does Kerala show?", "b": "High health status is possible at modest income with equitable social development and political commitment."},
+        {"f": "Health and development – which causes which?", "b": "Both – they reinforce each other."}
+      ],
+      "quiz": [
+        {"q": "The 'Kerala model' demonstrates that good health:", "o": ["Requires high per capita income", "Can be achieved at modest income with social investment", "Depends only on hospitals", "Is mainly genetic"], "a": 1, "why": "Education, equity and political will drove Kerala's results."}
+      ]
+    },
+    {
+      "h": "Indicators of health",
+      "id": "indicators",
+      "intro": "We cannot measure health directly, so we use indicators – variables that reflect health and show change over time. A single indicator is never enough; we build a profile.",
+      "points": [
+        "An ideal indicator is valid, reliable/objective, sensitive, specific, feasible and relevant.",
+        "An <b>indicator</b> is a single measure; an <b>index</b> combines several indicators.",
+        "Park's 12 groups: mortality, morbidity, disability, nutritional status, health care delivery, utilisation, social and mental health, environmental, socio-economic, health policy, quality of life, and other (social, basic needs) indicators.",
+        "<b>Mortality</b>: CDR, life expectancy, age-specific death rates, IMR (deaths under 1 year per 1000 live births – best single indicator of health and socio-economic status), child death rate (1–4 y), under-5 proportionate mortality, adult mortality (15–60 y), MMR, disease-specific rates, proportional mortality, case fatality rate, YPLL.",
+        "<b>Morbidity</b>: incidence, prevalence, notification, OPD attendance, admissions, length of stay, sickness absence.",
+        "<b>Disability</b>: event-type (restricted activity days, bed-disability days, work-loss days) and person-type (limitation of mobility or activity).",
+        "<b>Nutritional</b>: anthropometry of under-fives, height at school entry, low birth weight (&lt;2.5 kg).",
+        "<b>Utilisation</b>: full immunisation, ANC coverage, contraceptive use, bed occupancy, average length of stay, bed turnover.",
+        "<b>Health policy</b>: the key sign of political commitment is resource allocation – share of GNP spent on health and on primary health care.",
+        "<b>Socio-economic</b>: population growth, GNP per capita, unemployment, dependency ratio, literacy (esp. female), family size, persons per room, calorie availability."
+      ],
+      "match": {"q": "Match the indicator to its group", "pairs": [["Infant mortality rate", "Mortality"], ["Bed-disability days", "Disability"], ["Low birth weight prevalence", "Nutritional status"], ["Bed occupancy rate", "Utilisation"], ["Doctor–population ratio", "Health care delivery"], ["Dependency ratio", "Socio-economic"]]},
+      "cards": [
+        {"f": "Best single indicator of a population's health and socio-economic level?", "b": "Infant mortality rate."},
+        {"f": "Six qualities of an ideal indicator?", "b": "Valid, reliable, sensitive, specific, feasible, relevant."},
+        {"f": "Case fatality rate measures…?", "b": "Killing power (severity/virulence) of a disease: deaths from the disease ÷ cases × 100."},
+        {"f": "YPLL of a 30-year-old dying in a crash (cut-off 75)?", "b": "45 years."},
+        {"f": "Bed occupancy rate formula?", "b": "Mean number of in-patients per day ÷ mean number of beds."}
+      ],
+      "quiz": [
+        {"q": "Adult mortality rate refers to the probability of dying between ages:", "o": ["1–4", "5–14", "15–60", "60–75"], "a": 2, "why": "It captures deaths in the main working-age years."},
+        {"q": "Work-loss days are which type of disability indicator?", "o": ["Person-type", "Event-type", "Nutritional", "Utilisation"], "a": 1, "why": "Restricted activity, bed-disability and work-loss days are event-type."}
+      ],
+      "lesson": "mortality"
+    },
+    {
+      "h": "Indicators of health: HALE, QALY, DALY",
+      "id": "summary-measures",
+      "intro": "Modern summary measures combine death and disability into a single figure, letting us compare diseases that kill with those that disable.",
+      "points": [
+        "<b>HALE</b> (health-adjusted life expectancy, earlier called DALE): life expectancy at birth adjusted for years spent in poor health.",
+        "<b>QALY</b>: one year in perfect health = 1; death = 0. Used to judge value for money of interventions.",
+        "<b>DFLE</b> (disability-free or active life expectancy): average years lived without disability.",
+        "<b>DALY</b> = YLL + YLD; one DALY = one year of healthy life lost. Developed by Harvard for the World Bank (1990), adopted by WHO (2000).",
+        "YLL = deaths at each age × standard remaining life expectancy (Japanese life expectancy used as standard).",
+        "YLD = incident cases × average duration × disability weight (0 = perfect health, 1 = dead).",
+        "DALYs revealed the large burden of psychiatric conditions – big share of disability, tiny share of deaths."
+      ],
+      "cards": [
+        {"f": "DALY formula?", "b": "DALY = YLL + YLD."},
+        {"f": "One QALY means?", "b": "One year lived in perfect health."},
+        {"f": "Which country's life expectancy is the standard for YLL?", "b": "Japan."},
+        {"f": "Old name of HALE?", "b": "DALE – disability-adjusted life expectancy."}
+      ],
+      "quiz": [
+        {"q": "A person lives 2 years at a utility of 0.5. QALYs gained:", "o": ["0.5", "1", "2", "2.5"], "a": 1, "why": "2 × 0.5 = 1 QALY."},
+        {"q": "DALY combines:", "o": ["Incidence and prevalence", "Years of life lost and years lived with disability", "Birth and death rates", "QALY and HALE"], "a": 1, "why": "DALY = YLL + YLD."}
+      ]
+    },
+    {
+      "h": "Special indicator series and Health Index of India",
+      "id": "indicator-series",
+      "intro": "Global agendas come with their own indicator lists. India's NITI Aayog ranks states with a composite Health Index.",
+      "points": [
+        "Health for All indicators (WHO): health policy, social and economic, provision of health care, and health status indicators.",
+        "MDG indicators and now SDG indicators track progress towards global goals.",
+        "WHO's global reference list of 100 core indicators spans health status, risk factors, coverage of services and health-system measures.",
+        "<b>NITI Aayog Health Index</b>: states grouped as larger states, smaller states and UTs for fair comparison.",
+        "Three weighted domains: health outcomes (70%), governance and information (12%), key inputs and processes (18%) (per Park 27th ed.; check current NITI Aayog round).",
+        "Developed vs developing regions differ sharply in rural population, income, literacy, fertility and mortality – a central concern of social medicine."
+      ],
+      "table": {"head": ["Health Index domain", "Weight"], "rows": [["Health outcomes", "70%"], ["Governance and information", "12%"], ["Key inputs and processes", "18%"]]},
+      "cards": [
+        {"f": "Who publishes India's state Health Index?", "b": "NITI Aayog."},
+        {"f": "Which Health Index domain carries most weight?", "b": "Health outcomes (70%)."},
+        {"f": "Four categories of WHO's HFA indicators?", "b": "Health policy, social/economic, health care provision, health status."}
+      ],
+      "quiz": [
+        {"q": "In NITI Aayog's Health Index, 'key inputs and processes' carries a weight of:", "o": ["12%", "18%", "30%", "70%"], "a": 1, "why": "Outcomes 70%, governance 12%, inputs/processes 18%."}
+      ],
+      "tool": {"href": "public_health_news.html", "text": "Latest public health news"}
+    },
+    {
+      "h": "The urban-rural divide in health and development",
+      "id": "urban-rural",
+      "intro": "Within India, health and development differ widely between cities and villages. Rural areas lag in services, income and outcomes.",
+      "points": [
+        "Rural India has higher IMR, MMR and fertility and lower life expectancy than urban India.",
+        "Literacy, especially female literacy, is lower in rural areas.",
+        "Access to safe drinking water, sanitation and clean cooking fuel is poorer in villages.",
+        "Doctors and hospital beds are concentrated in cities; rural posts remain vacant.",
+        "Urban slums, however, show health problems comparable to or worse than villages.",
+        "Narrowing this gap is a core aim of primary health care and national health missions."
+      ],
+      "cards": [
+        {"f": "Name two indicators that are worse in rural India.", "b": "IMR and MMR (also fertility, literacy, sanitation)."},
+        {"f": "Which urban group has rural-like health problems?", "b": "Slum dwellers."}
+      ],
+      "quiz": [
+        {"q": "Compared with urban India, rural India generally has:", "o": ["Lower IMR", "Higher IMR", "More doctors per population", "Higher female literacy"], "a": 1, "why": "Infant mortality remains higher in rural areas."}
+      ]
+    },
+    {
+      "h": "Health service philosophies",
+      "id": "health-service",
+      "intro": "Health care is broader than medical care. It is organised at three levels and delivered by teams, not doctors alone.",
+      "points": [
+        "<b>Health care</b>: all services by health agents to promote, maintain, monitor or restore health. <b>Medical care</b> (doctor-provided personal services) is a subset.",
+        "Qualities of good health care: appropriateness, comprehensiveness, adequacy, availability, accessibility, affordability and feasibility.",
+        "<b>Health system</b>: all organisations, people and actions whose main aim is to improve health.",
+        "<b>Primary level</b>: first contact, closest to people – PHCs and sub-centres in India.",
+        "<b>Secondary level</b>: first referral – CHCs and district hospitals; mostly curative.",
+        "<b>Tertiary level</b>: super-specialist care, teaching and planning – regional and central institutions.",
+        "<b>Health team</b>: doctors, nurses, health assistants, ASHAs and others sharing common goals. WHO no longer uses 'paramedical'; an auxiliary has less than full professional training and works under supervision."
+      ],
+      "match": {"q": "Match the facility to its level of care", "pairs": [["Sub-centre / PHC", "Primary"], ["Community health centre / district hospital", "Secondary"], ["AIIMS / regional medical college", "Tertiary"]]},
+      "cards": [
+        {"f": "Is medical care the same as health care?", "b": "No – medical care is a subset of health care."},
+        {"f": "First referral level in India?", "b": "Secondary level – CHCs and district hospitals."},
+        {"f": "Define an auxiliary health worker.", "b": "A worker with less than full professional qualification who is supervised by a professional."}
+      ],
+      "quiz": [
+        {"q": "Community health centres in India provide which level of care?", "o": ["Primary", "Secondary", "Tertiary", "Quaternary"], "a": 1, "why": "CHCs are first referral units at the secondary level."}
+      ]
+    },
+    {
+      "h": "Health for All",
+      "id": "health-for-all",
+      "intro": "Health for All remains the guiding goal of public health. Park links it to health promotion, the MDGs and SDGs, health policy and health services research.",
+      "points": [
+        "Health for All: a level of health permitting a socially and economically productive life; PHC is the key approach.",
+        "<b>Health promotion</b> (Ottawa Charter, 1986): enabling people to increase control over and improve their health; strategies include healthy public policy, supportive environments, community action, personal skills and reorienting services.",
+        "MDGs (2000–2015) and SDGs (2015–2030) carry the agenda forward; SDG 3 focuses on health.",
+        "<b>Health policy</b>: a country's stated intentions and priorities for health, e.g. India's National Health Policies (1983, 2002, 2017).",
+        "<b>Health services research</b>: studies how services work – their organisation, cost, quality and effectiveness – to guide planning."
+      ],
+      "cards": [
+        {"f": "Which charter defined health promotion?", "b": "Ottawa Charter, 1986."},
+        {"f": "Years of India's National Health Policies?", "b": "1983, 2002 and 2017."},
+        {"f": "What is health services research?", "b": "Research on how health services are organised, delivered, financed and how well they work."}
+      ],
+      "quiz": [
+        {"q": "The Ottawa Charter is associated with:", "o": ["Primary health care", "Health promotion", "Disease eradication", "Family planning"], "a": 1, "why": "It was the first international conference on health promotion (1986)."}
+      ]
+    },
+    {
+      "h": "Concept of disease",
+      "id": "concept-of-disease",
+      "intro": "Disease is easier to describe than health, yet still has several meanings. Park distinguishes disease, illness and sickness.",
+      "points": [
+        "Disease: a maladjustment of the organism to its environment, or a disturbance of normal structure or function.",
+        "Ecological view: disease as a disturbed balance between people and environment.",
+        "<b>Disease</b> = the doctor's, physiological view (objective).",
+        "<b>Illness</b> = the person's subjective experience of feeling unwell.",
+        "<b>Sickness</b> = the social role – how others see the person and the dysfunction in society.",
+        "A person can have disease without illness (e.g. early hypertension) or illness without identifiable disease."
+      ],
+      "match": {"q": "Match the term to its meaning (Susser)", "pairs": [["Disease", "Physiological dysfunction"], ["Illness", "Subjective state of feeling unwell"], ["Sickness", "Social dysfunction / role"]]},
+      "cards": [
+        {"f": "Disease vs illness vs sickness?", "b": "Disease = objective dysfunction; illness = subjective feeling; sickness = social role."},
+        {"f": "Example of disease without illness?", "b": "Early asymptomatic hypertension or diabetes."}
+      ],
+      "quiz": [
+        {"q": "'Sickness' refers to:", "o": ["Physiological dysfunction", "Subjective feeling", "A state of social dysfunction", "Laboratory abnormality"], "a": 2, "why": "Sickness is the social role assumed during illness."}
+      ]
+    },
+    {
+      "h": "Concept of causation",
+      "id": "causation",
+      "intro": "Theories of causation moved from supernatural ideas to single germs and then to many interacting causes. Each model is useful in its own setting.",
+      "points": [
+        "<b>Germ theory</b>: one agent → one disease (agent → man → disease). Good for infections, weak for chronic disease.",
+        "<b>Epidemiological triad</b>: agent, host and environment interact; disease arises when their balance is disturbed.",
+        "<b>Multifactorial causation</b>: several factors act together (Pettenkofer's idea revived); e.g. heart disease from diet, smoking, BP, stress, genes.",
+        "<b>Web of causation</b> (MacMahon and Pugh): a chain of causes connecting many predisposing factors; suited to chronic disease.",
+        "The web shows we need not know every link – breaking one link can prevent disease.",
+        "Causative factors include necessary causes and contributory or risk factors."
+      ],
+      "match": {"q": "Match the model to its best use", "pairs": [["Germ theory", "Single-agent infections"], ["Epidemiological triad", "Agent–host–environment balance"], ["Web of causation", "Chronic diseases with many linked causes"]]},
+      "cards": [
+        {"f": "Three components of the epidemiological triad?", "b": "Agent, host, environment."},
+        {"f": "Who proposed the web of causation?", "b": "MacMahon and Pugh."},
+        {"f": "Practical lesson of the web of causation?", "b": "Cutting even one strand can prevent the disease."}
+      ],
+      "quiz": [
+        {"q": "The web of causation is most suitable for studying:", "o": ["Cholera", "Measles", "Coronary heart disease", "Rabies"], "a": 2, "why": "Chronic diseases have many interacting causes."}
+      ]
+    },
+    {
+      "h": "Natural history of disease",
+      "id": "natural-history",
+      "intro": "The natural history is the course a disease takes from start to end if left alone. It has two phases, and every phase offers a chance to intervene.",
+      "points": [
+        "<b>Prepathogenesis phase</b>: disease agent not yet in the host, but agent, host and environment are interacting; the person is at risk.",
+        "<b>Pathogenesis phase</b>: starts when the agent enters the host (or the process starts); goes through incubation or latency, early and advanced disease, then recovery, disability or death.",
+        "Natural history is best learnt from cohort studies and from community rather than hospital data.",
+        "<b>Agent factors</b>: biological, nutrient, physical, chemical, mechanical, absence/insufficiency/excess of a factor, and social agents.",
+        "<b>Host factors</b> (intrinsic): demographic (age, sex, ethnicity), biological (genes, immunity), social and economic, lifestyle.",
+        "<b>Environmental factors</b> (extrinsic): physical, biological and psychosocial environment."
+      ],
+      "order": {"q": "Put the stages of natural history in order", "items": ["Interaction of agent, host and environment (prepathogenesis)", "Entry of agent / onset of pathological change", "Incubation / latent period", "Early clinical disease", "Advanced disease", "Recovery, disability or death"]},
+      "match": {"q": "Match the agent to its category", "pairs": [["Plasmodium", "Biological"], ["Excess fat intake", "Nutrient"], ["Radiation", "Physical"], ["Lead", "Chemical"], ["Chronic friction", "Mechanical"], ["Poverty", "Social"]]},
+      "cards": [
+        {"f": "Two phases of natural history?", "b": "Prepathogenesis and pathogenesis."},
+        {"f": "Best study design to learn natural history?", "b": "Longitudinal (cohort) studies."},
+        {"f": "Host factors are intrinsic or extrinsic?", "b": "Intrinsic; environment factors are extrinsic."}
+      ],
+      "quiz": [
+        {"q": "The period before the agent enters the host is called:", "o": ["Incubation period", "Prepathogenesis phase", "Pathogenesis phase", "Latent period"], "a": 1, "why": "Prepathogenesis is the pre-disease stage where risk exists."}
+      ]
+    },
+    {
+      "h": "Risk factors",
+      "id": "risk-factors",
+      "intro": "A risk factor is something linked with a higher chance of developing a disease. Identifying risk factors and risk groups lets us act before disease appears.",
+      "points": [
+        "Risk factor: an attribute or exposure associated with increased probability of disease, not necessarily a cause.",
+        "Can be modifiable (smoking, BP, cholesterol, obesity) or non-modifiable (age, sex, family history).",
+        "Usually identified through observational studies and judged by strength of association.",
+        "<b>Risk groups</b>: people with special vulnerability – e.g. pregnant women, infants, elderly, migrants.",
+        "<b>Spectrum of disease</b>: the range from subclinical infection to severe illness and death.",
+        "<b>Iceberg of disease</b>: visible clinical cases are the tip; subclinical, undiagnosed and carrier states lie hidden below."
+      ],
+      "cards": [
+        {"f": "Is a risk factor always a cause?", "b": "No – it is associated with higher probability; causality needs further evidence."},
+        {"f": "Give two modifiable risk factors for CHD.", "b": "Smoking and high blood pressure (also cholesterol, obesity, inactivity)."},
+        {"f": "What lies below the waterline of the disease iceberg?", "b": "Subclinical, undiagnosed and carrier cases."}
+      ],
+      "quiz": [
+        {"q": "Which is a non-modifiable risk factor?", "o": ["Smoking", "Obesity", "Age", "Physical inactivity"], "a": 2, "why": "Age cannot be changed."}
+      ]
+    },
+    {
+      "h": "Concepts of control",
+      "id": "control",
+      "intro": "Control, elimination and eradication are steps of increasing ambition. Monitoring, surveillance and evaluation tell us how well control is working.",
+      "points": [
+        "<b>Control</b>: reduce incidence, duration, spread and effects of disease to a level where it is no longer a major public health problem.",
+        "<b>Elimination</b>: interrupt transmission in a large geographical region; the agent may persist elsewhere.",
+        "<b>Eradication</b>: termination of all transmission by extermination of the infectious agent worldwide. Smallpox is the only disease eradicated so far.",
+        "<b>Monitoring</b>: routine performance of measurements to detect change in health status or environment; a continuous check on activities.",
+        "<b>Surveillance</b>: continuous scrutiny of disease occurrence with data collection, analysis, interpretation and dissemination for action.",
+        "<b>Sentinel surveillance</b>: reporting from selected sites to detect missing cases and supplement notified data.",
+        "<b>Evaluation</b>: measures whether objectives are met – relevance, adequacy, accessibility, acceptability, effectiveness, efficiency, impact."
+      ],
+      "order": {"q": "Arrange from least to most ambitious", "items": ["Control", "Elimination", "Eradication"]},
+      "match": {"q": "Match the term to its example", "pairs": [["Eradication", "Smallpox"], ["Elimination", "Interruption of transmission in a region"], ["Sentinel surveillance", "Reporting from selected sites"], ["Monitoring", "Routine measurement of performance"]]},
+      "cards": [
+        {"f": "Only human disease eradicated so far?", "b": "Smallpox."},
+        {"f": "Elimination vs eradication?", "b": "Elimination = transmission stopped in a region; eradication = agent removed worldwide."},
+        {"f": "Purpose of sentinel surveillance?", "b": "To find cases missed by routine notification."}
+      ],
+      "quiz": [
+        {"q": "Ending all transmission everywhere by wiping out the infectious agent is called:", "o": ["Control", "Elimination", "Eradication", "Surveillance"], "a": 2, "why": "Eradication is the absolute, global end of the agent."},
+        {"q": "Surveillance differs from monitoring because it:", "o": ["Is a one-time survey", "Includes analysis and action on disease data", "Only measures inputs", "Is done by the community only"], "a": 1, "why": "Surveillance is information for action."}
+      ]
+    },
+    {
+      "h": "Concepts of prevention",
+      "id": "prevention",
+      "intro": "Prevention aims to stop disease from starting, catch it early, or limit its effects. Park describes four levels, each matched to a phase of natural history.",
+      "points": [
+        "<b>Primordial prevention</b>: stop risk factors from emerging in populations where they have not yet appeared – e.g. promoting healthy diet and activity in children. Main tool: health education.",
+        "<b>Primary prevention</b>: action before disease starts (prepathogenesis). Two approaches: <b>population (mass) strategy</b> and <b>high-risk strategy</b>.",
+        "Primary prevention uses health promotion and specific protection.",
+        "<b>Secondary prevention</b>: halt disease at its early stage (early pathogenesis) through early diagnosis and adequate treatment, e.g. screening, case-finding.",
+        "Secondary prevention is costlier and less effective than primary prevention but important in chronic diseases.",
+        "<b>Tertiary prevention</b>: in late pathogenesis – disability limitation and rehabilitation to reduce impairment and handicap.",
+        "Each level has a target: primordial → total population; primary → total population/selected groups/healthy people; secondary → patients; tertiary → patients with established disease."
+      ],
+      "table": {"head": ["Level", "Phase of disease", "Aim", "Mode of intervention"], "rows": [
+        ["Primordial", "Before risk factors appear", "Prevent emergence of risk factors", "Health education, healthy lifestyles"],
+        ["Primary", "Prepathogenesis", "Prevent onset", "Health promotion, specific protection"],
+        ["Secondary", "Early pathogenesis", "Halt progression", "Early diagnosis and treatment"],
+        ["Tertiary", "Late pathogenesis", "Reduce disability", "Disability limitation, rehabilitation"]
+      ]},
+      "match": {"q": "Match the action to its level of prevention", "pairs": [["School programme against junk food", "Primordial"], ["Measles vaccination", "Primary"], ["Pap smear screening", "Secondary"], ["Physiotherapy after stroke", "Tertiary"]]},
+      "cards": [
+        {"f": "Which level of prevention targets risk factors before they appear?", "b": "Primordial prevention."},
+        {"f": "Two strategies of primary prevention?", "b": "Population (mass) strategy and high-risk strategy."},
+        {"f": "Screening is which level of prevention?", "b": "Secondary."}
+      ],
+      "quiz": [
+        {"q": "Immunisation is an example of:", "o": ["Primordial prevention", "Primary prevention", "Secondary prevention", "Tertiary prevention"], "a": 1, "why": "It is specific protection in the prepathogenesis phase."},
+        {"q": "Early diagnosis and treatment belong to:", "o": ["Primary prevention", "Secondary prevention", "Tertiary prevention", "Primordial prevention"], "a": 1, "why": "They act at the early pathogenesis stage."}
+      ]
+    },
+    {
+      "h": "Modes of intervention",
+      "id": "modes-of-intervention",
+      "intro": "An intervention is any attempt to break the chain of events in the disease process. Park lists five modes that line up with the levels of prevention.",
+      "points": [
+        "<b>1. Health promotion</b>: health education, environmental modification, nutritional interventions, lifestyle and behaviour change. Not aimed at any single disease.",
+        "<b>2. Specific protection</b>: immunisation, chemoprophylaxis, specific nutrients, protection against occupational hazards and accidents, carcinogens, allergens, and safe water and food.",
+        "<b>3. Early diagnosis and treatment</b>: screening, case-finding, prompt effective treatment – the main tool in diseases like TB and leprosy.",
+        "<b>4. Disability limitation</b>: prevent or halt the transition from disease to impairment, disability and handicap.",
+        "Sequence: disease → <b>impairment</b> (loss of structure/function) → <b>disability</b> (restricted activity) → <b>handicap</b> (social disadvantage). Example: accident → loss of foot → cannot walk → unemployed.",
+        "<b>5. Rehabilitation</b>: restore the person to the highest possible level of function – medical, vocational, social and psychological rehabilitation.",
+        "Examples of rehabilitation: artificial limbs, vocational training, schools for the blind, reconstructive surgery in leprosy."
+      ],
+      "order": {"q": "Order the sequence from disease to handicap", "items": ["Disease", "Impairment", "Disability", "Handicap"]},
+      "match": {"q": "Match the intervention to the mode", "pairs": [["Iodised salt", "Specific protection"], ["Health education on hand-washing", "Health promotion"], ["Sputum testing of chest symptomatics", "Early diagnosis and treatment"], ["Artificial limb fitting", "Rehabilitation"], ["Treating eye infection to prevent blindness", "Disability limitation"]]},
+      "cards": [
+        {"f": "Five modes of intervention?", "b": "Health promotion, specific protection, early diagnosis and treatment, disability limitation, rehabilitation."},
+        {"f": "Impairment vs disability vs handicap?", "b": "Impairment = lost structure/function; disability = reduced ability to perform activities; handicap = social disadvantage."},
+        {"f": "Four types of rehabilitation?", "b": "Medical, vocational, social, psychological."}
+      ],
+      "quiz": [
+        {"q": "A man loses his foot in an accident and cannot walk. 'Cannot walk' is:", "o": ["Impairment", "Disability", "Handicap", "Rehabilitation"], "a": 1, "why": "Loss of foot is impairment; inability to walk is disability; unemployment is handicap."},
+        {"q": "Immunisation is which mode of intervention?", "o": ["Health promotion", "Specific protection", "Early diagnosis", "Disability limitation"], "a": 1, "why": "It protects against a specific disease."}
+      ]
+    },
+    {
+      "h": "Changing pattern of disease",
+      "id": "changing-pattern",
+      "intro": "As countries develop, causes of death shift from infections and maternal and child problems to chronic non-communicable diseases and injuries. India now carries both burdens.",
+      "points": [
+        "Developed countries: leading causes are ischaemic heart disease, stroke, cancer, chronic lung disease and injuries.",
+        "Developing countries: infections, diarrhoea, perinatal conditions and malnutrition persist while NCDs rise.",
+        "India faces a <b>double burden</b>: unfinished infectious disease agenda plus rapidly growing NCDs and injuries.",
+        "Drivers: ageing, urbanisation, changing diet, tobacco, physical inactivity, pollution.",
+        "New and re-emerging infections (HIV, drug-resistant TB, COVID-19) add to the load.",
+        "This shift needs a health system that covers both acute and chronic care."
+      ],
+      "cards": [
+        {"f": "What is the 'double burden of disease'?", "b": "Communicable diseases continue while NCDs and injuries rise at the same time."},
+        {"f": "Leading cause of death in developed countries?", "b": "Ischaemic heart disease."}
+      ],
+      "quiz": [
+        {"q": "The term 'double burden of disease' in India refers to:", "o": ["Two epidemics of malaria", "Coexistence of communicable diseases and NCDs", "Male and female disease", "Urban and rural hospitals"], "a": 1, "why": "Old infectious problems persist as NCDs grow."}
+      ]
+    },
+    {
+      "h": "Population medicine",
+      "id": "population-medicine",
+      "intro": "Several overlapping terms describe medicine aimed at groups rather than individuals. Understanding how they differ is a frequent exam question.",
+      "points": [
+        "<b>Hygiene</b>: the science of health and its preservation (from Hygiea).",
+        "<b>Public health</b>: organised community effort to prevent disease, prolong life and promote health.",
+        "<b>Preventive medicine</b>: applied to healthy people; personal and anticipatory; includes primary, secondary and tertiary prevention.",
+        "<b>Community health</b>: health of the community as a whole, including services delivered to the population.",
+        "<b>Social medicine</b>: studies health in relation to social factors and the social consequences of disease.",
+        "<b>Community medicine</b>: the modern umbrella term – measuring needs, planning services, teaching and research for populations.",
+        "<b>Community-oriented primary care (COPC)</b>: combining care of individual patients with responsibility for the health of a defined community."
+      ],
+      "cards": [
+        {"f": "Preventive vs public health?", "b": "Preventive medicine is more personal and individual-focused; public health works through organised community effort."},
+        {"f": "What is COPC?", "b": "Primary care that also takes responsibility for the health of a defined community."}
+      ],
+      "quiz": [
+        {"q": "The discipline concerned with the social causes and consequences of disease is:", "o": ["Hygiene", "Social medicine", "Pathology", "Clinical medicine"], "a": 1, "why": "Social medicine links health with society."}
+      ]
+    },
+    {
+      "h": "Hospital and community",
+      "id": "hospital-community",
+      "intro": "Hospitals see only a selected, often late, portion of disease. The community physician works with whole populations, diagnosing and treating the community.",
+      "points": [
+        "Hospital patients are a biased sample – referral, severity and access decide who comes in.",
+        "Functions of the physician now include curative, preventive, promotive and rehabilitative roles, plus education and leadership.",
+        "<b>Community diagnosis</b>: identifying the health problems and needs of a community using epidemiological data (like clinical diagnosis for an individual).",
+        "<b>Community treatment</b>: the planned response – programmes, services and intersectoral action – to the community diagnosis.",
+        "Hospitals should be part of the community health system, linked with primary care and outreach."
+      ],
+      "match": {"q": "Match clinical to community medicine", "pairs": [["Clinical diagnosis", "Community diagnosis"], ["Treating a patient", "Community treatment / health programme"], ["Patient", "Community"], ["Follow-up of patient", "Evaluation of programme"]]},
+      "cards": [
+        {"f": "What is community diagnosis?", "b": "Identifying a community's main health problems and their causes from epidemiological data."},
+        {"f": "Why are hospital data biased?", "b": "Only selected, often severe or referred cases reach hospitals."}
+      ],
+      "quiz": [
+        {"q": "Community diagnosis relies mainly on:", "o": ["Individual clinical examination", "Epidemiological data", "Imaging", "Autopsy"], "a": 1, "why": "It describes a population's health problems using epidemiology."}
+      ]
+    },
+    {
+      "h": "Disease classification",
+      "id": "icd",
+      "intro": "To compare disease data across places and years we need a common classification. WHO's International Classification of Diseases (ICD) is that global standard.",
+      "points": [
+        "John Graunt (17th century) arranged diseases alphabetically in the Bills of Mortality.",
+        "Axes of classification: body part, causative agent, type of morbid change, type of functional disturbance.",
+        "ICD revised roughly every 10 years; 6th revision (1948) extended it to morbidity; ICD-10 came into effect 1 January 1993.",
+        "<b>ICD-11</b>: adopted by WHA in 2019, effective 1 January 2022; digital, free, multilingual; over 55,000 entities.",
+        "ICD-11 has 26 chapters plus a functioning assessment section (V) and extension codes (X); chapter 26 is a supplementary Traditional Medicine module.",
+        "New in ICD-11: a chapter on conditions related to sexual health (gender incongruence moved here, out of mental disorders); hoarding disorder and compulsive sexual behaviour added.",
+        "ICD links to related classifications such as ICD-O (oncology) and ICF (functioning)."
+      ],
+      "cards": [
+        {"f": "When did ICD-11 come into effect?", "b": "1 January 2022 (adopted by WHA in 2019)."},
+        {"f": "Which ICD revision first covered morbidity?", "b": "The 6th revision, 1948."},
+        {"f": "Where is gender incongruence classified in ICD-11?", "b": "In the new chapter on conditions related to sexual health."},
+        {"f": "Who first listed diseases in Bills of Mortality?", "b": "John Graunt."}
+      ],
+      "quiz": [
+        {"q": "ICD-11 came into effect on:", "o": ["1 January 1993", "1 January 2019", "1 January 2022", "1 January 2025"], "a": 2, "why": "It was adopted in 2019 and effective from 2022."}
+      ]
+    }
+  ]
+}

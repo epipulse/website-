@@ -1,0 +1,652 @@
+{
+  "id": "spm-09",
+  "book": "park",
+  "n": 9,
+  "title": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+  "summary": "Care of mothers before, during and after childbirth, care of newborns and children as they grow, the indicators that measure maternal and child health, and the special needs of adolescents and the elderly.",
+  "news": ["maternal mortality", "infant mortality", "neonatal mortality", "srs bulletin", "antenatal care", "institutional delivery", "janani suraksha yojana", "low birth weight", "kangaroo mother care", "breastfeeding", "stunting", "child malnutrition", "growth monitoring", "icds", "anganwadi", "poshan", "rbsk", "school health", "adolescent health", "juvenile justice", "elderly care", "ageing", "imnci", "newborn care", "nfhs-5"],
+  "pages": "PDF pages 601–696",
+  "sections": [
+    {
+      "h": "Social obstetrics",
+      "id": "social-obstetrics",
+      "intro": "Mothers and children form more than half of India's population and are especially vulnerable. Social obstetrics studies how social and environmental factors shape childbearing and the health of mother and baby. Three problems dominate: malnutrition, infection and uncontrolled reproduction.",
+      "points": [
+        "Women of childbearing age and children under 15 together make up about 57.5% of India's population (per Park 27th ed.).",
+        "Risk for the mother is tied to childbearing; for the child, to growth, development and survival.",
+        "Social obstetrics looks at the interplay of social factors (poverty, literacy, customs) with reproduction.",
+        "<b>Malnutrition</b>: low maternal weight and anaemia lead to low birth weight and maternal death.",
+        "<b>Infection</b>: diarrhoea, respiratory infections, tetanus and sepsis; prevented by immunization, hygiene and sanitation.",
+        "<b>Uncontrolled reproduction</b>: too many, too early, too close and too late pregnancies raise risks, especially after the 4th pregnancy.",
+        "Maternal and child health (MCH) covers promotive, preventive, curative and rehabilitative care for mothers and children."
+      ],
+      "cards": [
+        {"f": "Three main MCH problems (Park)?", "b": "Malnutrition, infection, uncontrolled reproduction."},
+        {"f": "What is social obstetrics?", "b": "Study of how social and environmental factors affect reproduction and maternal-child health."},
+        {"f": "Why are mothers and children a priority group?", "b": "They are numerous and at special risk, and most of their deaths are preventable."}
+      ],
+      "quiz": [
+        {"q": "Which is NOT one of Park's three main problems in MCH?", "o": ["Malnutrition", "Infection", "Uncontrolled reproduction", "Road accidents"], "a": 3, "why": "The three are malnutrition, infection and uncontrolled reproduction."}
+      ]
+    },
+    {
+      "h": "Antenatal care",
+      "id": "antenatal-care",
+      "intro": "Antenatal care is the care of a woman through pregnancy. It aims to keep mother and foetus healthy, pick out high-risk women early and prepare the family for a safe delivery. In India at least four visits are the minimum target.",
+      "points": [
+        "Objectives: keep the mother healthy, detect and manage high-risk cases, prevent complications, reduce fear of delivery, lower maternal and infant deaths, teach childcare and promote family planning.",
+        "Visit 1: within 12 weeks (registration); visit 2: 14–26 weeks; visit 3: 28–34 weeks (ideally with the PHC medical officer); visit 4: 36 weeks to term.",
+        "Each visit: weight, blood pressure, abdominal examination, haemoglobin and urine tests (albumin, sugar).",
+        "A gain of more than 3 kg within one month points towards pre-eclampsia; poor gain suggests growth retardation.",
+        "Iron and folic acid: 100 mg elemental iron + 500 mcg folic acid daily for at least 100 days (per Park 27th ed.; current guidelines use 60 mg iron for prophylaxis, 180 days).",
+        "Immunization against tetanus (now Td): two doses, or one booster if immunized in a recent pregnancy.",
+        "Tests include blood group and Rh, VDRL/RPR, HIV and blood sugar.",
+        "Prenatal advice: diet, personal hygiene, rest, avoiding drugs and radiation, and preparing for delivery; inform about Janani Suraksha Yojana."
+      ],
+      "cards": [
+        {"f": "Minimum number of antenatal visits in India?", "b": "Four."},
+        {"f": "Timing of the first antenatal visit?", "b": "Within 12 weeks, as soon as pregnancy is suspected."},
+        {"f": "IFA dose for pregnant women (Park)?", "b": "100 mg elemental iron + 500 mcg folic acid daily for 100 days."},
+        {"f": "Which visit should be with the PHC medical officer?", "b": "The 3rd visit, at 28–34 weeks."},
+        {"f": "Warning sign of rapid weight gain?", "b": "Over 3 kg in a month suggests pre-eclampsia."}
+      ],
+      "order": {"q": "Put the four antenatal visits in order", "items": ["Within 12 weeks: registration", "14–26 weeks", "28–34 weeks (PHC medical officer)", "36 weeks to term"]},
+      "quiz": [
+        {"q": "The second antenatal visit in the Indian schedule falls at:", "o": ["8–12 weeks", "14–26 weeks", "28–34 weeks", "36–40 weeks"], "a": 1, "why": "Visit 2 is recommended between 14 and 26 weeks."},
+        {"q": "The main aim of antenatal care is to:", "o": ["Conduct ultrasound for all", "Identify high-risk mothers early", "Give vitamins", "Fix the date of delivery"], "a": 1, "why": "Finding high-risk women early lets them get skilled care in time."}
+      ]
+    },
+    {
+      "h": "Risk approach",
+      "id": "risk-approach",
+      "intro": "Not every pregnancy carries the same risk. The risk approach picks out women who need skilled, higher-level care while continuing basic care for all. It helps use scarce resources where they matter most.",
+      "points": [
+        "Elderly primigravida (30 years or more) and short primi (140 cm or less).",
+        "Malpresentation (breech, transverse lie), twins and hydramnios.",
+        "Antepartum haemorrhage, threatened abortion, pre-eclampsia and eclampsia.",
+        "Anaemia.",
+        "Bad obstetric history: previous stillbirth, intrauterine death, manual removal of placenta, previous caesarean or instrumental delivery.",
+        "Grand multipara who is also older; prolonged pregnancy (14 days beyond the expected date).",
+        "Pregnancy with general disease: heart disease, diabetes, TB, kidney or liver disease."
+      ],
+      "cards": [
+        {"f": "Elderly primi is defined as?", "b": "First pregnancy at 30 years or more."},
+        {"f": "Height cut-off for short-statured primi?", "b": "140 cm or below."},
+        {"f": "When is a pregnancy 'prolonged' in the risk list?", "b": "14 days after the expected date of delivery."}
+      ],
+      "quiz": [
+        {"q": "Which of these is a high-risk pregnancy?", "o": ["Primi aged 24, height 155 cm", "Second gravida with normal history", "Primi aged 32", "Multigravida aged 26 with Hb 12 g/dL"], "a": 2, "why": "A first pregnancy at 30 or more (elderly primi) is high risk."}
+      ]
+    },
+    {
+      "h": "Intranatal care",
+      "id": "intranatal-care",
+      "intro": "Even a normal birth can turn dangerous within minutes. Intranatal care aims for a clean, safe delivery by a skilled attendant, with quick referral if problems arise. Cleanliness prevents maternal sepsis and neonatal tetanus.",
+      "points": [
+        "Goals: thorough asepsis, minimal injury to mother and baby, readiness to handle complications, and care of the newborn at birth.",
+        "The 'five cleans': clean hands, clean delivery surface, clean blade to cut the cord, clean cord tie, and nothing applied to the cord stump.",
+        "Home deliveries need a trained attendant and a clean delivery kit; institutional delivery is promoted for all.",
+        "Danger signs needing referral: prolonged labour, heavy bleeding, fits, malpresentation, cord prolapse, fever.",
+        "Janani Suraksha Yojana and Janani Shishu Suraksha Karyakram support free institutional delivery (per Park 27th ed.; check current scheme details)."
+      ],
+      "cards": [
+        {"f": "What are the 'cleans' of delivery?", "b": "Clean hands, surface, blade, cord tie, and no application on the cord stump."},
+        {"f": "Two risks from unclean delivery?", "b": "Puerperal sepsis in the mother and tetanus neonatorum in the baby."}
+      ],
+      "quiz": [
+        {"q": "Neonatal tetanus is best prevented by:", "o": ["Antibiotics to all newborns", "Clean delivery and maternal tetanus immunization", "Early bathing", "BCG at birth"], "a": 1, "why": "Clean cord care and maternal tetanus vaccination prevent it."}
+      ]
+    },
+    {
+      "h": "Postnatal care",
+      "id": "postnatal-care",
+      "intro": "The weeks after delivery are risky for both mother and newborn. Postnatal care checks recovery, supports breastfeeding, offers contraception and catches problems such as bleeding, infection and anaemia.",
+      "points": [
+        "Objectives: prevent complications, restore the mother's health, check breastfeeding, provide family planning and give basic health education.",
+        "Health workers should make at least 3 to 6 postnatal visits.",
+        "Common complications: puerperal sepsis, thrombophlebitis, secondary haemorrhage, urinary infection.",
+        "Late postnatal problems: subinvolution, retroverted or prolapsed uterus, cervicitis.",
+        "Routine haemoglobin check; treat anaemia with iron.",
+        "Nutrition: a nursing mother needs extra energy and protein.",
+        "Birth spacing advice: IUD, lactational amenorrhoea or progestogen-only methods suit the postnatal period."
+      ],
+      "cards": [
+        {"f": "Minimum postnatal visits by health workers?", "b": "3 to 6 visits."},
+        {"f": "Name two late postnatal findings.", "b": "Subinvolution of the uterus; uterine prolapse (also cervicitis)."},
+        {"f": "What is perinatology?", "b": "The shared obstetric–paediatric care of mother and newborn around birth."}
+      ],
+      "quiz": [
+        {"q": "Which is NOT an objective of postnatal care?", "o": ["Check breastfeeding", "Provide family planning", "Confirm pregnancy", "Prevent puerperal complications"], "a": 2, "why": "Pregnancy confirmation belongs to antenatal care."}
+      ]
+    },
+    {
+      "h": "Neonatal care",
+      "id": "neonatal-care",
+      "intro": "The first four weeks, and especially the first day, are the most dangerous time of life. Simple steps at birth (breathing, warmth, cord care, early breastfeeding) save most newborn lives.",
+      "points": [
+        "Neonatal period: birth to 28 days; infancy: birth to 1 year.",
+        "Clear the airway first so the baby breathes in the first minute.",
+        "<b>Apgar score</b> at 1 and 5 minutes: heart rate, respiration, muscle tone, reflex response, colour; each scored 0–2.",
+        "Apgar 7–10 normal (perfect 9–10); 4–6 moderately depressed; 0–3 severely depressed; below 5 needs prompt action.",
+        "Cord: cut with a sterile blade, tie with a sterile tie, keep dry and clean.",
+        "Eyes cleaned at birth; keep skin clean; delay the first bath.",
+        "Keep the baby warm: dry, wrap and keep with the mother to avoid hypothermia.",
+        "Start breastfeeding within one hour; colostrum is rich in antibodies and vitamin A."
+      ],
+      "cards": [
+        {"f": "Five signs in the Apgar score?", "b": "Heart rate, respiratory effort, muscle tone, reflex response, colour."},
+        {"f": "When is Apgar scored?", "b": "At 1 minute and at 5 minutes after birth."},
+        {"f": "Apgar score meaning severe depression?", "b": "0–3."},
+        {"f": "When should breastfeeding start?", "b": "Within one hour of birth."}
+      ],
+      "table": {"head": ["Sign", "0", "1", "2"], "rows": [["Heart rate", "Absent", "Below 100/min", "Over 100/min"], ["Respiratory effort", "Absent", "Slow, irregular", "Good, crying"], ["Muscle tone", "Limp", "Some flexion", "Active movement"], ["Reflex response", "None", "Grimace", "Cry/cough"], ["Colour", "Blue or pale", "Body pink, limbs blue", "Fully pink"]]},
+      "quiz": [
+        {"q": "A baby at 1 minute has heart rate 90, weak cry, some flexion, grimace and blue limbs with pink body. Apgar score?", "o": ["3", "5", "7", "9"], "a": 1, "why": "Each sign scores 1: total 5."},
+        {"q": "The most important first step in newborn care is:", "o": ["Weighing", "Bathing", "Clearing the airway", "Vitamin K injection"], "a": 2, "why": "Breathing must be established immediately."}
+      ]
+    },
+    {
+      "h": "Measuring the baby and neonatal screening",
+      "id": "measuring-baby",
+      "intro": "Birth weight, length and head size are quick, reliable checks on a newborn's health and maturity. Screening at birth finds treatable conditions before they cause damage.",
+      "points": [
+        "Weigh within the first hour of life, before the early weight loss after birth.",
+        "Average Indian term baby: about 2.7–2.9 kg.",
+        "Head circumference at birth is about 34 cm, roughly 2 cm more than the chest; they become equal by 6–9 months.",
+        "Length at birth is about 50 cm.",
+        "Screening aims to find treatable genetic, metabolic and developmental problems and to offer genetic counselling.",
+        "Apgar score and clinical examination screen every baby; cord blood can be kept for 7 days for typing and Coombs test.",
+        "Specific tests include congenital hypothyroidism, phenylketonuria, G6PD deficiency and congenital hip dislocation."
+      ],
+      "cards": [
+        {"f": "Head circumference at birth?", "b": "About 34 cm."},
+        {"f": "When do head and chest circumference become equal?", "b": "By 6–9 months."},
+        {"f": "Why weigh in the first hour?", "b": "Before the normal postnatal weight loss begins."}
+      ],
+      "quiz": [
+        {"q": "In a severely malnourished child, the chest overtaking the head circumference is:", "o": ["Earlier than normal", "Delayed", "Unchanged", "Never occurs"], "a": 1, "why": "Poor chest growth delays the crossover, sometimes by 3–4 years."}
+      ]
+    },
+    {
+      "h": "Low birth weight",
+      "id": "lbw",
+      "intro": "Birth weight is the single most important factor in a newborn's survival and growth. Low birth weight comes from being born too early or growing too little in the womb; in India, poor foetal growth is the bigger cause.",
+      "points": [
+        "<b>Definition</b>: birth weight below 2.5 kg (up to and including 2499 g), ideally measured in the first hour.",
+        "Two groups: preterm (before 37 completed weeks) and small-for-date (foetal growth retardation).",
+        "India has the largest number of preterm births in the world.",
+        "Causes: maternal malnutrition and anaemia, young age, short spacing, infections, hypertension, smoking, heavy work, poverty.",
+        "LBW babies face higher death, infection, hypothermia, stunting and poorer development.",
+        "Direct prevention: better maternal diet (even 500 kcal and 10 g protein extra in late pregnancy raised birth weight by about 300 g in an Indian study), treating anaemia, preventing infections.",
+        "Indirect prevention: family planning, better income, education and sanitation.",
+        "Treatment: warmth, feeding (breast milk), infection prevention and, if needed, special newborn care units."
+      ],
+      "cards": [
+        {"f": "Definition of low birth weight?", "b": "Less than 2500 g at birth."},
+        {"f": "Definition of preterm?", "b": "Born before 37 completed weeks of gestation."},
+        {"f": "Main cause of LBW in India?", "b": "Foetal growth retardation (small-for-date)."},
+        {"f": "Effect of 500 kcal extra in late pregnancy (Indian study)?", "b": "Babies about 300 g heavier."}
+      ],
+      "quiz": [
+        {"q": "A baby weighing exactly 2500 g at birth is:", "o": ["Low birth weight", "Normal birth weight", "Very low birth weight", "Preterm"], "a": 1, "why": "LBW is below 2500 g (up to 2499 g)."},
+        {"q": "In countries with a high proportion of LBW, the main cause is:", "o": ["Prematurity", "Foetal growth retardation", "Twins", "Congenital anomalies"], "a": 1, "why": "Where LBW is common, poor growth in the womb dominates."}
+      ]
+    },
+    {
+      "h": "Kangaroo mother care",
+      "id": "kmc",
+      "intro": "Kangaroo mother care was started in Colombia in 1979 to care for small babies when incubators were crowded and infections common. It uses the mother's body as the baby's warmer and food source.",
+      "points": [
+        "Skin-to-skin contact with the baby on the mother's chest.",
+        "Nutrition through exclusive breastfeeding.",
+        "Earlier discharge with ambulatory follow-up.",
+        "Support for the mother and family.",
+        "Benefits: warmth, fewer infections, better weight gain, bonding and lower mortality.",
+        "Babies needing more help receive incubator care (temperature, humidity, oxygen) in special units."
+      ],
+      "cards": [
+        {"f": "Where and when was KMC introduced?", "b": "Colombia, 1979."},
+        {"f": "Four components of KMC?", "b": "Skin-to-skin contact, breastfeeding, early discharge with follow-up, support for the family."}
+      ],
+      "quiz": [
+        {"q": "The key element of kangaroo mother care is:", "o": ["Incubator", "Skin-to-skin contact", "Formula feeding", "Phototherapy"], "a": 1, "why": "The mother's body warms the baby through direct skin contact."}
+      ]
+    },
+    {
+      "h": "Feeding of infants",
+      "id": "infant-feeding",
+      "intro": "Breast milk is the best and safest food for babies. India's policy promotes exclusive breastfeeding for six months and continued breastfeeding with complementary foods up to two years or beyond. Artificial feeding carries risks of infection and poor nutrition.",
+      "points": [
+        "Exclusive breastfeeding for the first 6 months; start complementary food at 6 months; continue breastfeeding to 2 years or more.",
+        "Colostrum (first milk) is rich in protein, antibodies and vitamin A.",
+        "Breast milk gives ideal nutrients, anti-infective factors (IgA, lactoferrin, lysozyme), bonding and spacing benefits.",
+        "Human milk has less protein but more lactose than cow's milk, which suits the infant kidney and brain.",
+        "The IMS Act controls how formula, feeding bottles and baby foods are promoted and sold.",
+        "If artificial feeding is unavoidable, it must be clean, correctly diluted and preferably given by cup and spoon.",
+        "Complementary foods should be energy-dense, hygienic and given frequently."
+      ],
+      "cards": [
+        {"f": "Duration of exclusive breastfeeding?", "b": "First 6 months."},
+        {"f": "Breastfeed up to what age?", "b": "2 years or beyond, with complementary foods."},
+        {"f": "Why is cow's milk less suitable for infants?", "b": "More protein and minerals, less lactose; harder on the kidney and gut."},
+        {"f": "Law controlling baby food marketing in India?", "b": "Infant Milk Substitutes (IMS) Act."}
+      ],
+      "quiz": [
+        {"q": "Complementary feeding should begin at:", "o": ["2 months", "4 months", "6 months", "9 months"], "a": 2, "why": "Current policy is exclusive breastfeeding to 6 months, then complementary foods."}
+      ]
+    },
+    {
+      "h": "Growth and development",
+      "id": "growth-development",
+      "intro": "Growth is an increase in size; development is gain in skill and function. Both are measured against standards to spot problems early. Weight is the single most sensitive measure of growth.",
+      "points": [
+        "Weigh monthly in the first year, every 2 months in the second, then every 3 months up to 5 years.",
+        "A baby should gain at least 500 g a month in the first 3 months; about 1 kg a month is common early on.",
+        "Healthy babies double birth weight by about 5 months, treble it by 1 year and quadruple it by 2 years.",
+        "Length is about 50 cm at birth and roughly 75 cm at one year.",
+        "Other measures: height, head and chest circumference, mid-arm circumference.",
+        "Development has four fields: motor, personal-social, adaptive and language; milestones are averages, so small delays can be normal.",
+        "Persistent delay in milestones should prompt checking for developmental disability."
+      ],
+      "cards": [
+        {"f": "Birth weight doubles by?", "b": "About 5 months."},
+        {"f": "Birth weight trebles by?", "b": "About 1 year."},
+        {"f": "Best single measure of physical growth?", "b": "Weight and rate of weight gain."},
+        {"f": "Four fields of development?", "b": "Motor, personal-social, adaptive, language."}
+      ],
+      "quiz": [
+        {"q": "A baby born at 3 kg would be expected to weigh about how much at 1 year?", "o": ["6 kg", "9 kg", "12 kg", "15 kg"], "a": 1, "why": "Birth weight roughly triples by the first birthday."},
+        {"q": "How often should a child be weighed in the second year?", "o": ["Weekly", "Monthly", "Every 2 months", "Every 6 months"], "a": 2, "why": "Park advises 2-monthly weighing in year two."}
+      ],
+      "tool": {"href": "growth_calculator.html", "text": "Child growth calculator"}
+    },
+    {
+      "h": "The growth chart",
+      "id": "growth-chart",
+      "intro": "The growth chart, first designed by David Morley and adapted by WHO, plots a child's weight over time. The direction of the curve matters more than any single point. WHO Child Growth Standards (2006) are now used worldwide.",
+      "points": [
+        "It is a longitudinal record for growth monitoring: a flat or falling curve is a warning.",
+        "Weight-for-age is used because weight changes quickly; height cannot go down, whereas weight can.",
+        "WHO standards (2006) came from a multicentre study of breastfed children in six countries, including India.",
+        "Uses: growth monitoring, early diagnosis of malnutrition, planning and policy, educating mothers, and guiding action.",
+        "Each child should have a personal chart kept by the mother."
+      ],
+      "cards": [
+        {"f": "Who designed the road-to-health chart?", "b": "David Morley."},
+        {"f": "Why weight-for-age on the chart?", "b": "Weight is the most sensitive sign of change in growth."},
+        {"f": "What matters most on a growth chart?", "b": "The direction of the curve over time."}
+      ],
+      "quiz": [
+        {"q": "A child's growth curve has stayed flat for 3 months. This suggests:", "o": ["Normal growth", "Growth faltering", "Obesity", "Measurement error only"], "a": 1, "why": "Failure to gain weight over time is growth faltering."}
+      ]
+    },
+    {
+      "h": "Care of the pre-school child",
+      "id": "preschool",
+      "intro": "Children aged 1 to 5 years are vulnerable to malnutrition, infections and accidents. Their care combines nutrition, immunization, growth monitoring, early learning and a safe home.",
+      "points": [
+        "Main problems: protein-energy malnutrition, diarrhoea, respiratory infections, worms and accidents.",
+        "Regular growth monitoring and complete immunization.",
+        "Vitamin A prophylaxis, iron-folic acid and deworming as per national schedules.",
+        "Pre-school education and play through anganwadis.",
+        "Safe environment to prevent burns, falls, drowning and poisoning."
+      ],
+      "cards": [
+        {"f": "Age range of the pre-school child?", "b": "1 to 5 years (up to 6 in some programmes)."},
+        {"f": "Where do Indian pre-schoolers get early learning and food?", "b": "Anganwadi centres under ICDS."}
+      ],
+      "quiz": [
+        {"q": "Which is a major cause of death in the pre-school child?", "o": ["Congenital anomaly", "Diarrhoea and respiratory infection", "Birth asphyxia", "Cancer"], "a": 1, "why": "Infections and malnutrition dominate at this age."}
+      ]
+    },
+    {
+      "h": "Child health problems",
+      "id": "child-health-problems",
+      "intro": "Most childhood illness in India comes from a few linked problems. Low birth weight, malnutrition and infection feed one another, so programmes tackle them together.",
+      "points": [
+        "Low birth weight.",
+        "Malnutrition: stunting, wasting, underweight and micronutrient deficiencies.",
+        "Infections: diarrhoea, pneumonia, measles, malaria, worms.",
+        "Accidents and injuries.",
+        "Behavioural and learning problems.",
+        "Poverty, illiteracy and poor sanitation underlie all of them."
+      ],
+      "cards": [
+        {"f": "The vicious circle in child health?", "b": "Malnutrition lowers immunity → more infection → worse malnutrition."},
+        {"f": "Name three major child health problems.", "b": "Low birth weight, malnutrition, infections."}
+      ],
+      "quiz": [
+        {"q": "The malnutrition–infection cycle means that:", "o": ["They are unrelated", "Each worsens the other", "Infection prevents malnutrition", "Only nutrition matters"], "a": 1, "why": "Poor nutrition weakens defences and infection worsens nutrition."}
+      ]
+    },
+    {
+      "h": "Rights of the women and children",
+      "id": "rights",
+      "intro": "International declarations and Indian policies set out the rights of women and children to survival, protection and development. India's National Policy for Children commits the state to these goals.",
+      "points": [
+        "The UN adopted a declaration on children's rights in 1959 and a binding convention on them in 1989.",
+        "Park gives 14 November as Universal Children's Day, set up by UN resolution in 1954 with UNICEF promoting it (the UN itself now marks 20 November).",
+        "National Policy for Children (1974) adopted in August 1974; a revised policy followed in 2013.",
+        "National Plan of Action for Children sets goals for survival, health, nutrition, education and protection.",
+        "Child health goals in Park include lowering IMR, NMR, U5MR and stunting, and full immunization (per Park 27th ed.; check current SDG/NHP targets)."
+      ],
+      "cards": [
+        {"f": "Year of the UN Convention on the Rights of the Child?", "b": "1989."},
+        {"f": "Universal Children's Day as per Park?", "b": "14 November (UN now marks 20 November)."},
+        {"f": "India's first National Policy for Children?", "b": "1974."}
+      ],
+      "quiz": [
+        {"q": "The UN's declaration on children's rights was adopted in:", "o": ["1948", "1959", "1974", "1989"], "a": 1, "why": "The declaration dates from 1959; the convention from 1989."}
+      ]
+    },
+    {
+      "h": "Delivering the MCH services",
+      "id": "delivering-mch",
+      "intro": "MCH services reach people through the primary health care network, from ASHAs and sub-centres to district hospitals. Strategies like RMNCH+A link care across the life cycle.",
+      "points": [
+        "Village level: ASHA, anganwadi worker and Village Health and Nutrition Days.",
+        "Sub-centre (ANM), PHC, CHC (first referral unit) and district hospital form the chain.",
+        "The ANM estimates expected pregnancies from population and birth rate to plan supplies.",
+        "Name-based tracking of pregnant women and children (MCTS) follows up ANC and immunization.",
+        "RMNCH+A (and later RMNCAH+N) covers reproductive, maternal, newborn, child and adolescent health with nutrition.",
+        "Three delays cause many maternal deaths: deciding to seek care, reaching care and receiving care."
+      ],
+      "cards": [
+        {"f": "What are the 'three delays'?", "b": "Delay in deciding to seek care, in reaching a facility, and in getting treatment there."},
+        {"f": "Expected births in an area of 5000 with CBR 20?", "b": "100 per year (5000 × 20 ÷ 1000)."},
+        {"f": "What does RMNCH+A stand for?", "b": "Reproductive, Maternal, Newborn, Child and Adolescent Health."}
+      ],
+      "quiz": [
+        {"q": "An ANM serves 6000 people; CBR is 18 per 1000. About how many births should she expect each year?", "o": ["18", "60", "108", "180"], "a": 2, "why": "6000 × 18 ÷ 1000 = 108."}
+      ]
+    },
+    {
+      "h": "Indicators of MCH care",
+      "id": "mch-indicators",
+      "intro": "MCH care is judged by how many mothers and children die and from what. The key indicators are the maternal mortality ratio and the family of infant and child mortality rates. Learn to calculate each by hand.",
+      "points": [
+        "<b>Maternal death</b> (WHO): death while pregnant or within 42 days of the end of pregnancy, from a cause linked to or aggravated by the pregnancy or how it was managed; accidents and incidental causes do not count.",
+        "<b>Maternal mortality ratio</b> = maternal deaths ÷ live births × 100,000.",
+        "Direct obstetric deaths (haemorrhage, hypertensive disorders, sepsis, obstructed labour, unsafe abortion) vs indirect deaths (anaemia, heart disease worsened by pregnancy).",
+        "MMR levels: high 300–499, very high 500–999, extremely high 1000 or more.",
+        "India's MMR: 97 per 100,000 live births (2018–20, SRS) (per Park 27th ed.).",
+        "Global MMR was about 211 in 2017; SDG target is below 70 by 2030.",
+        "Other MCH indicators: stillbirth, perinatal, neonatal, post-neonatal, infant, 1–4 year and under-5 mortality, plus coverage of ANC and skilled birth attendance."
+      ],
+      "cards": [
+        {"f": "Time limit in the definition of maternal death?", "b": "Within 42 days of termination of pregnancy."},
+        {"f": "Denominator of MMR?", "b": "Live births (per 100,000)."},
+        {"f": "India's MMR (2018–20)?", "b": "97 per 100,000 live births."},
+        {"f": "SDG target for global MMR?", "b": "Below 70 per 100,000 live births by 2030."},
+        {"f": "Example of an indirect maternal death?", "b": "Death from pre-existing heart disease worsened by pregnancy."}
+      ],
+      "quiz": [
+        {"q": "A district records 24 maternal deaths and 20,000 live births in a year. MMR?", "o": ["12", "24", "120", "1200"], "a": 2, "why": "24 ÷ 20,000 × 100,000 = 120 per 100,000 live births."},
+        {"q": "Death of a pregnant woman in a road accident is classified as:", "o": ["Direct maternal death", "Indirect maternal death", "Not a maternal death", "Late maternal death"], "a": 2, "why": "Accidental or incidental causes are excluded."}
+      ],
+      "lesson": "mortality"
+    },
+    {
+      "h": "Mortality in infancy and childhood: stillbirth, perinatal and neonatal",
+      "id": "perinatal-neonatal",
+      "intro": "Deaths around birth reflect the quality of care for mothers and newborns. Each rate uses a slightly different window and denominator, a favourite exam trap.",
+      "points": [
+        "<b>Stillbirth rate</b> = foetal deaths weighing 1000 g or more (about 28 weeks) ÷ total births (live + still) × 1000.",
+        "<b>Perinatal period</b>: 28 weeks of gestation to the 7th day after birth.",
+        "<b>PMR</b> = (late foetal deaths + early neonatal deaths in first week) ÷ (live births + late foetal deaths) × 1000; WHO's version uses live births alone as denominator.",
+        "About two-thirds of perinatal deaths are in babies under 2500 g; main causes: asphyxia, LBW, birth trauma and infections.",
+        "<b>Neonatal mortality rate</b> = deaths under 28 days ÷ live births × 1000; split into early (0–7 days) and late (7–28 days).",
+        "Leading neonatal causes in India: prematurity and LBW (about half), birth asphyxia and trauma, sepsis and pneumonia.",
+        "India aims for NMR of 16 and a single-digit stillbirth rate by 2025 (per Park 27th ed.)."
+      ],
+      "cards": [
+        {"f": "Denominator of stillbirth rate?", "b": "Total births: live births + stillbirths."},
+        {"f": "Perinatal period spans?", "b": "28 weeks of gestation to 7 days after birth."},
+        {"f": "Neonatal period?", "b": "First 28 completed days of life."},
+        {"f": "Commonest cause of neonatal death in India?", "b": "Prematurity and low birth weight."}
+      ],
+      "match": {"q": "Match each rate to its denominator", "pairs": [["Stillbirth rate", "Live births + stillbirths"], ["Perinatal mortality rate", "Live births + late foetal deaths"], ["Neonatal mortality rate", "Live births"], ["Maternal mortality ratio", "Live births (× 100,000)"]]},
+      "quiz": [
+        {"q": "In a year there are 1960 live births, 40 stillbirths and 30 first-week deaths. PMR?", "o": ["15", "20", "35", "36"], "a": 2, "why": "(40 + 30) ÷ (1960 + 40) × 1000 = 35."}
+      ]
+    },
+    {
+      "h": "Infant mortality rate",
+      "id": "imr",
+      "intro": "IMR is the most widely used single indicator of a community's health and living standards. Infant deaths form the largest single age group of deaths, and their causes differ from those in adults.",
+      "points": [
+        "<b>IMR</b> = deaths under 1 year in a year ÷ live births in the same year × 1000.",
+        "Neonatal deaths make up about two-thirds of infant deaths in India.",
+        "India's IMR about 28 per 1000 live births in 2020; world about 27 (per Park 27th ed.).",
+        "Post-neonatal mortality (28 days to 1 year) about 8 per 1000 in India in 2020; mainly environmental causes like diarrhoea and pneumonia.",
+        "Biological factors: birth weight, age and parity of the mother, birth spacing, multiple births, family size.",
+        "Economic factors: poverty lowers access to food, housing and care.",
+        "Cultural and social factors: breastfeeding, female literacy, early marriage, sex bias, poor sanitation, untrained birth attendants.",
+        "Reduction strategies: antenatal care, institutional delivery, breastfeeding, immunization, ORS, ICDS and family planning."
+      ],
+      "cards": [
+        {"f": "IMR formula?", "b": "Infant deaths (under 1 yr) ÷ live births in same year × 1000."},
+        {"f": "Why is IMR a key indicator?", "b": "It reflects community health, living standards and MCH service effectiveness."},
+        {"f": "Post-neonatal deaths are mostly due to?", "b": "Environmental factors: infections, diarrhoea, pneumonia, malnutrition."}
+      ],
+      "quiz": [
+        {"q": "A block records 3000 live births and 84 deaths under one year. IMR?", "o": ["2.8", "28", "36", "84"], "a": 1, "why": "84 ÷ 3000 × 1000 = 28 per 1000 live births."},
+        {"q": "Neonatal deaths are mainly due to:", "o": ["Environmental causes", "Endogenous (biological) causes", "Accidents", "Malnutrition only"], "a": 1, "why": "Early deaths arise mostly from prematurity, LBW, asphyxia and birth problems."}
+      ]
+    },
+    {
+      "h": "1-4 year mortality, under-5 mortality and child survival index",
+      "id": "u5mr",
+      "intro": "After infancy, deaths reflect the child's environment: nutrition, hygiene, infections and accidents. Under-5 mortality is the main global yardstick of child survival.",
+      "points": [
+        "<b>Child (1–4 year) death rate</b> = deaths aged 1–4 ÷ mid-year children aged 1–4 × 1000 (excludes infant deaths).",
+        "<b>Under-5 mortality rate</b> = deaths under 5 years ÷ live births × 1000.",
+        "Global U5MR fell from 126 (1990) to 33 (2020); India's was about 33 in 2020 (per Park 27th ed.).",
+        "Boys have a slightly higher chance of dying before 5 than girls, globally.",
+        "<b>Child survival index</b> = (1000 − U5MR) ÷ 10: the percentage surviving to age 5.",
+        "Leading under-5 killers: neonatal causes, pneumonia, diarrhoea, malaria, measles, with malnutrition underlying many."
+      ],
+      "cards": [
+        {"f": "Child survival index formula?", "b": "(1000 − U5MR) ÷ 10."},
+        {"f": "Denominator of U5MR?", "b": "Live births."},
+        {"f": "Denominator of the 1–4 year death rate?", "b": "Mid-year population of children aged 1–4."}
+      ],
+      "quiz": [
+        {"q": "If U5MR is 40 per 1000 live births, the child survival index is:", "o": ["4%", "60%", "96%", "99.6%"], "a": 2, "why": "(1000 − 40) ÷ 10 = 96% survive to age 5."}
+      ]
+    },
+    {
+      "h": "Integrated management of childhood illness (IMCI)",
+      "id": "imci",
+      "intro": "Sick children often have more than one problem at once. IMCI gives health workers a simple, combined way to assess, classify and treat the main childhood illnesses. India's version, IMNCI, adds the newborn.",
+      "points": [
+        "Three components: better health worker skills, stronger health systems, and better family and community practices.",
+        "Clinical steps: assess, classify (colour-coded: pink = urgent referral, yellow = specific treatment, green = home care), identify treatment, treat, counsel, follow up.",
+        "Young infant (up to 2 months): check for very severe disease, local bacterial infection, jaundice, diarrhoea, feeding problems and low weight.",
+        "Child 2 months–5 years: check general danger signs first (unable to drink or breastfeed, vomits everything, convulsions, lethargic or unconscious).",
+        "Then check cough/difficult breathing, diarrhoea, fever (malaria, measles), ear problems, malnutrition and anaemia, and immunization status.",
+        "Acute malnutrition: MUAC below 115 mm = severe; 115–125 mm = moderate.",
+        "Diarrhoea plans: A (home fluids), B (ORS for some dehydration), C (rapid IV fluids for severe dehydration)."
+      ],
+      "cards": [
+        {"f": "General danger signs in IMCI?", "b": "Unable to drink/breastfeed, vomits everything, convulsions, lethargic or unconscious."},
+        {"f": "Colour meaning urgent referral?", "b": "Pink."},
+        {"f": "MUAC cut-off for severe acute malnutrition?", "b": "Below 115 mm."},
+        {"f": "Plan B in diarrhoea is for?", "b": "Some dehydration: ORS under supervision."}
+      ],
+      "order": {"q": "Order the IMCI case management steps", "items": ["Assess", "Classify", "Identify treatment", "Treat", "Counsel", "Follow up"]},
+      "quiz": [
+        {"q": "A 2-year-old has MUAC of 110 mm and no complications. Classification?", "o": ["No acute malnutrition", "Moderate acute malnutrition", "Uncomplicated severe acute malnutrition", "Normal"], "a": 2, "why": "MUAC under 115 mm without complications = uncomplicated SAM."}
+      ]
+    },
+    {
+      "h": "Congenital malformations",
+      "id": "congenital",
+      "intro": "Congenital disorders are decided before or at birth and can usually be recognised early in life. Some are obvious at once, others appear only later. Many can be prevented.",
+      "points": [
+        "Some are seen at birth (cleft lip/palate), some when walking starts (hip dislocation), some much later (patent ductus arteriosus).",
+        "Causes: genetic, environmental (infections, drugs, radiation, alcohol) and multifactorial.",
+        "Teratogenic infections: rubella, CMV, toxoplasma, syphilis, Zika.",
+        "Prevention: rubella vaccination, periconceptional folic acid against neural tube defects, avoiding teratogenic drugs and alcohol, iodine sufficiency.",
+        "Genetic counselling, prenatal diagnosis and newborn screening reduce burden."
+      ],
+      "cards": [
+        {"f": "Periconceptional folic acid prevents?", "b": "Neural tube defects."},
+        {"f": "Vaccine that prevents a major cause of congenital defects?", "b": "Rubella (MR) vaccine."}
+      ],
+      "quiz": [
+        {"q": "Which congenital defect may only be detected when the child begins to walk?", "o": ["Cleft palate", "Congenital hip dislocation", "Anencephaly", "Spina bifida"], "a": 1, "why": "Hip dislocation often escapes notice until walking starts."}
+      ]
+    },
+    {
+      "h": "School health service",
+      "id": "school-health",
+      "intro": "School-age children are a large, reachable group. School health services protect their health, catch defects early and build lifelong habits. India now combines this with RBSK screening and school health and wellness ambassadors.",
+      "points": [
+        "Common problems: malnutrition, infections, worms, dental caries, eye (refractive) and ear defects, skin disease, behaviour problems.",
+        "Objectives: promote positive health, prevent disease, detect and treat defects early with follow-up, build health awareness, and provide a healthy school environment.",
+        "Aspects: health appraisal of pupils and staff, remedial measures and follow-up, communicable disease prevention, healthful environment, nutrition (mid-day meal), first aid, mental, dental and eye health, health education, education of children with disabilities, and school health records.",
+        "Weekly iron-folic acid and twice-yearly albendazole (National Deworming Days, 10 February and 10 August).",
+        "Health and Wellness Ambassadors in schools under Ayushman Bharat (per Park 27th ed.)."
+      ],
+      "cards": [
+        {"f": "National Deworming Days?", "b": "10 February and 10 August."},
+        {"f": "Who should health appraisal cover in schools?", "b": "Students, teachers and other school staff."},
+        {"f": "Five objectives of school health service?", "b": "Positive health, disease prevention, early detection/treatment, health awareness, healthy environment."}
+      ],
+      "quiz": [
+        {"q": "Which is NOT an objective of the school health service?", "o": ["Promotion of positive health", "Early diagnosis of defects", "Teaching the syllabus", "Healthful school environment"], "a": 2, "why": "Academic teaching is not a school health objective."}
+      ]
+    },
+    {
+      "h": "Handicapped children",
+      "id": "handicapped",
+      "intro": "A child with a disability needs early identification, treatment and inclusion in school and society. India's RBSK screens children for the '4 Ds' and links them to care.",
+      "points": [
+        "RBSK (Rashtriya Bal Swasthya Karyakram) covers birth to 18 years.",
+        "The 4 Ds screened for: birth defects, deficiencies, diseases, and developmental delay (including disability).",
+        "District Early Intervention Centres (DEIC) handle 0–6 years and serve as referral points.",
+        "The Rights of Persons with Disabilities Act (2016) lists 21 disabilities, adding speech and language disability, specific learning disability, acid attack victims and three blood disorders (thalassaemia, haemophilia, sickle cell disease).",
+        "Causes: congenital, birth injury, infections (polio, meningitis), malnutrition, accidents.",
+        "Rehabilitation: medical, educational, vocational and social."
+      ],
+      "cards": [
+        {"f": "The 4 Ds of RBSK?", "b": "Defects at birth, Deficiencies, Diseases, Development delays."},
+        {"f": "Age range covered by RBSK?", "b": "Birth to 18 years."},
+        {"f": "Number of disabilities in the RPwD Act 2016?", "b": "21."}
+      ],
+      "quiz": [
+        {"q": "Which blood disorder is listed as a disability under the 2016 Act?", "o": ["Iron-deficiency anaemia", "Thalassaemia", "Leukaemia", "Polycythaemia"], "a": 1, "why": "Thalassaemia, haemophilia and sickle cell disease were added."}
+      ]
+    },
+    {
+      "h": "Behaviour problems",
+      "id": "behaviour",
+      "intro": "Children's behaviour problems often reflect troubles at home or school. Early recognition and guidance can prevent them growing into serious disorders.",
+      "points": [
+        "Antisocial: stealing, lying, cruelty, destructiveness.",
+        "Habit disorders, e.g. sucking the thumb, biting nails, wetting the bed.",
+        "Personality problems: jealousy, temper tantrums, shyness, fears and anxieties.",
+        "Psychosomatic complaints: headache, asthma attacks, tremors.",
+        "Educational difficulties and school refusal.",
+        "Child guidance clinics involve parents, teachers, psychologists and doctors."
+      ],
+      "cards": [
+        {"f": "Bed-wetting falls in which group?", "b": "Habit disorders."},
+        {"f": "Temper tantrums are an example of?", "b": "Personality disorders (Park's grouping)."}
+      ],
+      "match": {"q": "Match the behaviour to its category", "pairs": [["Stealing", "Antisocial"], ["Nail-biting", "Habit disorder"], ["Temper tantrum", "Personality disorder"], ["Recurrent headache", "Psychosomatic"]]},
+      "quiz": [
+        {"q": "Thumb-sucking in a school child is classed as:", "o": ["Antisocial behaviour", "Habit disorder", "Psychosis", "Learning disability"], "a": 1, "why": "Thumb-sucking is a habit disorder."}
+      ]
+    },
+    {
+      "h": "Juvenile delinquency",
+      "id": "juvenile",
+      "intro": "A juvenile delinquent is a young person whose conduct breaks the law. Causes lie in family breakdown, poverty and poor supervision, so prevention and rehabilitation work better than punishment.",
+      "points": [
+        "Causes: broken homes, parental neglect or cruelty, poverty, bad company, urban slums, lack of recreation.",
+        "The Children Act 1960 gave way to the Juvenile Justice Act 1986 (in force from 2 October 1987).",
+        "JJ Act principle: no child should ever be put in jail or police lock-up.",
+        "Later laws (JJ Act 2000 and 2015) set the juvenile age at under 18 and created Juvenile Justice Boards and Child Welfare Committees.",
+        "Services: observation homes, special homes, children's homes, after-care and probation.",
+        "Prevention: strong families, schooling, recreation and child guidance."
+      ],
+      "cards": [
+        {"f": "Act that replaced all Children's Acts in India?", "b": "Juvenile Justice Act, 1986."},
+        {"f": "Key principle of the JJ Act?", "b": "No child is to be kept in jail or police lock-up."}
+      ],
+      "quiz": [
+        {"q": "The Juvenile Justice Act 1986 came into force on:", "o": ["26 January 1987", "2 October 1987", "15 August 1986", "1 April 1988"], "a": 1, "why": "It took effect on 2 October 1987."}
+      ]
+    },
+    {
+      "h": "Social welfare programmes: Integrated Child Development Services (ICDS)",
+      "id": "icds",
+      "intro": "ICDS is India's biggest child welfare scheme, started in 1975 with 33 experimental projects. It delivers a package of nutrition, health and early education through the anganwadi worker.",
+      "points": [
+        "Beneficiaries: children under 6, pregnant and nursing women, women 15–45 and adolescent girls.",
+        "Six services: supplementary nutrition, immunization, health check-up, referral, pre-school (non-formal) education, and nutrition and health education.",
+        "Supplementary nutrition: children 6–72 months 500 kcal and 12–15 g protein; severely malnourished 800 kcal and 20–25 g protein; pregnant/nursing women 600 kcal and 18–20 g protein.",
+        "Anganwadi worker: local woman, the focal point of services.",
+        "A CDPO oversees about 4 supervisors (mukhya sevikas) and 100 AWWs; each supervisor guides 20–25 anganwadis.",
+        "Impact: better birth weight, less malnutrition, higher immunization and lower child mortality in covered areas."
+      ],
+      "cards": [
+        {"f": "Year ICDS began?", "b": "1975 (33 experimental projects)."},
+        {"f": "Supplementary nutrition for a child 6–72 months?", "b": "500 kcal and 12–15 g protein daily."},
+        {"f": "For a pregnant woman?", "b": "600 kcal and 18–20 g protein."},
+        {"f": "For a severely malnourished child?", "b": "800 kcal and 20–25 g protein."}
+      ],
+      "match": {"q": "Match the ICDS beneficiary to the supplement", "pairs": [["Child 6–72 months", "500 kcal, 12–15 g protein"], ["Severely malnourished child", "800 kcal, 20–25 g protein"], ["Pregnant or nursing woman", "600 kcal, 18–20 g protein"]]},
+      "quiz": [
+        {"q": "Which service is NOT part of ICDS?", "o": ["Supplementary nutrition", "Pre-school education", "Immunization", "Free surgery"], "a": 3, "why": "ICDS provides six services; surgery is not one of them."}
+      ]
+    },
+    {
+      "h": "Health of adolescents",
+      "id": "adolescents",
+      "intro": "Adolescence (10–19 years) is a time of rapid physical, mental and social change. Early marriage and pregnancy, infections and risky behaviour threaten health and future chances, especially for girls.",
+      "points": [
+        "Adolescent: 10–19 years; youth: 15–24; young people: 10–24.",
+        "Adolescent mothers face more anaemia, growth-retarded babies, preterm births and maternal death.",
+        "Early childbearing cuts short girls' education and narrows the gap between generations, speeding population growth.",
+        "Falling age at menarche, later marriage and weaker supervision increase sexual risk, STIs and unsafe abortion.",
+        "Approaches: inform and sensitise, advocate policies, research, youth-friendly services, involve young people and expand girls' education."
+      ],
+      "cards": [
+        {"f": "WHO age range for adolescence?", "b": "10–19 years."},
+        {"f": "Who are 'young people'?", "b": "Those aged 10–24."},
+        {"f": "Risks of adolescent pregnancy?", "b": "Anaemia, LBW/preterm babies, obstructed labour and maternal death."}
+      ],
+      "quiz": [
+        {"q": "'Youth' by WHO definition refers to ages:", "o": ["10–19", "15–24", "10–24", "18–30"], "a": 1, "why": "Youth is 15–24; adolescence 10–19; young people 10–24."}
+      ]
+    },
+    {
+      "h": "Preventive medicine and geriatrics",
+      "id": "geriatrics",
+      "intro": "Ageing is natural, but its problems can be prevented, delayed or eased. Gerontology studies ageing; geriatrics is care of the aged. India's elderly population is growing fast and needs health, income and social support.",
+      "points": [
+        "Problems of ageing itself: cataract, glaucoma, nerve deafness, osteoporosis, emphysema and mental changes.",
+        "Chronic illness: heart and vessel disease, cancer (e.g. prostate after 65), accidents and fractures (neck of femur), diabetes, joint and respiratory disease, prostate enlargement.",
+        "Psychological problems: memory loss, rigidity, sexual adjustment, emotional disorders and depression.",
+        "Healthy ageing: good diet, exercise, healthy weight, no smoking, little alcohol, and social activity.",
+        "National Policy on Older Persons (1999); Indira Gandhi National Old Age Pension Scheme (2007) for BPL people over 65.",
+        "HelpAge India is the largest voluntary body for the elderly.",
+        "Prevention in the elderly: screening (BP, diabetes, cancers), vaccines (influenza, pneumococcal, tetanus), fall prevention and rehabilitation.",
+        "The community must fight the 'triple evils' of old age: poverty, loneliness and ill-health."
+      ],
+      "cards": [
+        {"f": "Gerontology vs geriatrics?", "b": "Gerontology = study of ageing; geriatrics = clinical care of the aged."},
+        {"f": "Triple evils of old age?", "b": "Poverty, loneliness and ill-health."},
+        {"f": "Year of India's National Policy on Older Persons?", "b": "1999."},
+        {"f": "A common fracture in the elderly?", "b": "Fracture neck of femur."}
+      ],
+      "quiz": [
+        {"q": "Which is a disability 'incident to' the ageing process (Park)?", "o": ["Senile cataract", "Tuberculosis", "Malaria", "Measles"], "a": 0, "why": "Senile cataract is listed as a direct effect of ageing."},
+        {"q": "Fall prevention in an elderly person is an example of:", "o": ["Primordial prevention", "Primary/injury prevention", "Tertiary only", "Screening"], "a": 1, "why": "Preventing falls stops injury before it happens."}
+      ]
+    }
+  ]
+}

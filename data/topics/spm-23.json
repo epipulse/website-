@@ -1,0 +1,435 @@
+{
+  "id": "spm-23",
+  "book": "park",
+  "n": 23,
+  "title": "Health Planning and Management",
+  "summary": "How health plans are made, run and judged — the planning cycle, management techniques such as PERT and cost-effectiveness, National Health Policy 2017, the Centre–State–district health system, Panchayati Raj, evaluation of services and milestones in Indian public health.",
+  "news": ["national health policy", "niti aayog", "health budget", "universal health coverage", "ayushman bharat", "national health mission", "health ministry", "dghs", "central council of health", "panchayati raj", "out-of-pocket expenditure", "health planning", "health system strengthening", "iphs", "public health management cadre", "health financing", "district health"],
+  "pages": "PDF pages 1001–1016",
+  "sections": [
+    {
+      "h": "Health Planning and Management",
+      "id": "intro",
+      "intro": "Planning looks ahead to tomorrow; management handles today. With demand for health care always larger than the money and staff available, careful planning and good management are what turn limited resources into better health.",
+      "points": [
+        "<b>Why plan?</b> (1) to fit scarce resources to many problems; (2) to cut out waste and duplicated spending; (3) to choose the best route to a clearly stated objective.",
+        "In its widest sense planning has three steps: <b>formulate the plan → carry it out → evaluate it</b>.",
+        "Planning is teamwork: the team includes health specialists plus economists, statisticians, sociologists and management experts.",
+        "Rising demand for care against limited resources is the main reason health planning and management have become so important."
+      ],
+      "cards": [
+        {"f": "Three purposes of planning?", "b": "Match limited resources to many problems; eliminate wasteful or duplicated spending; find the best course of action for a defined objective."},
+        {"f": "Three broad steps of planning?", "b": "Plan formulation, execution, evaluation."},
+        {"f": "Planning vs management in one line?", "b": "Planning is for tomorrow; management is for today."}
+      ],
+      "quiz": [
+        {"q": "Which is NOT a purpose of planning?", "o": ["Match limited resources with many problems", "Eliminate duplication of expenditure", "Increase total demand for services", "Choose the best course of action"], "a": 2, "why": "Planning tries to meet needs efficiently, not to inflate demand."}
+      ]
+    },
+    {
+      "h": "Development planning and health planning",
+      "id": "health-planning",
+      "intro": "Health planning sits inside national development planning, where health competes with agriculture, education, industry, transport and other sectors for the same resources. Its job is to define problems, find unmet needs and line up resources against agreed priorities.",
+      "points": [
+        "<b>National development planning:</b> continuous, coordinated planning for investing a country's men, money and materials to achieve the fastest possible economic and social development. The national plan is a bundle of sectoral plans.",
+        "<b>National health planning</b> (definition in essence): an orderly process of identifying community health problems and unmet needs, surveying resources, setting realistic priority goals, and planning the administrative action to reach them.",
+        "<b>Health needs</b> = gaps in health that need preventive, curative, control or eradication action (e.g. safe water, nutrition, immunisation, family planning).",
+        "Needs seen by people differ from needs seen by experts: some are not perceived at all, some vaguely, some only after contact with new ways of life. In a democracy, felt needs surface as <b>demands</b>.",
+        "<b>Resources</b> = people, money, materials, skills, know-how, techniques and time. Without planning they are easily wasted."
+      ],
+      "cards": [
+        {"f": "Define health needs.", "b": "Deficiencies in health requiring preventive, curative, control or eradication measures."},
+        {"f": "Need vs demand?", "b": "Need is a health deficiency (may be unperceived); demand is a need that people feel and express, often conditioned by aspirations."},
+        {"f": "List the 'resources' in health planning.", "b": "People (manpower), money, materials, skills, know-how, techniques and time."}
+      ],
+      "quiz": [
+        {"q": "Health planning in a country is best described as:", "o": ["Separate from national planning", "A part of national development planning", "Only the job of hospitals", "Only about buying equipment"], "a": 1, "why": "Health is one sector among many in the national development plan."},
+        {"q": "A need that people feel and express, e.g. asking for a new hospital, is called a:", "o": ["Target", "Demand", "Goal", "Resource"], "a": 1, "why": "Felt needs presented by the people become demands."}
+      ]
+    },
+    {
+      "h": "Objectives, targets and goals; Plan; Pre-planning",
+      "id": "objectives",
+      "intro": "The words objective, target and goal come from the military and sports worlds, and they mean different things. A plan turns them into action, and some preconditions must be in place before planning can even begin.",
+      "points": [
+        "<b>Objective:</b> a precise planned end-point — it is either achieved or not. Objectives deal with the problem itself.",
+        "<b>Target:</b> usually a discrete activity (e.g. number of blood smears collected or vasectomies done) that allows degrees of achievement. Targets deal with the factors involved in the problem.",
+        "<b>Goal:</b> the ultimate desired state. Not bound by time or current resources and not necessarily attainable; broad at the highest level. A goal states what, how much, for whom, where and by when.",
+        "<b>Plan</b> = a blueprint for action with five elements: <b>objectives, policies, programmes, schedules and budget</b>. Programme = sequence of activities to implement policies; schedule = time sequence of work; procedures = rules for doing work; policies = guiding principles (expectations, not commands).",
+        "<b>Pre-planning preconditions:</b> (a) government interest / political will; (b) legislation (e.g. MTP Act, 1971); (c) an organisation for planning (Planning Commission, now NITI Aayog); (d) administrative capacity (Central and State Health Ministries)."
+      ],
+      "cards": [
+        {"f": "Objective vs target?", "b": "Objective: precise, achieved or not, concerns the problem itself. Target: discrete activity, allows degree of achievement, concerns contributing factors."},
+        {"f": "Is a goal always attainable?", "b": "No — goals are not limited by time or resources and may not be fully attainable."},
+        {"f": "Five elements of a plan?", "b": "Objectives, policies, programmes, schedules, budget."},
+        {"f": "Four preconditions of pre-planning?", "b": "Political will, legislation, planning organisation, administrative capacity."}
+      ],
+      "match": {"q": "Match the term to the example", "pairs": [["Target", "Collect 10,000 blood smears this year"], ["Goal", "Health for All"], ["Objective", "Interrupt local malaria transmission in a district"], ["Schedule", "Timetable for the immunisation drive"], ["Legislation (pre-planning)", "MTP Act, 1971"]]},
+      "quiz": [
+        {"q": "Which term refers to a discrete activity that permits degrees of achievement?", "o": ["Goal", "Objective", "Target", "Policy"], "a": 2, "why": "Targets (e.g. number of vasectomies) can be partly achieved."},
+        {"q": "Which is NOT one of the five elements of a plan?", "o": ["Objectives", "Budget", "Schedules", "Evaluation report"], "a": 3, "why": "The elements are objectives, policies, programmes, schedules and budget."}
+      ]
+    },
+    {
+      "h": "Planning cycle",
+      "id": "planning-cycle",
+      "intro": "Planning is a cycle of linked steps: study the situation, decide what you want, count what you have, rank the problems, write the plan, run it, watch it and judge it — then start again with what you learned.",
+      "points": [
+        "<b>1. Analysis of the health situation</b> — minimum data: population by age and sex; morbidity and mortality; epidemiology and geography of diseases; public and private facilities; manpower; training facilities; people's attitudes and beliefs. This reveals problems, needs and demands.",
+        "<b>2. Establishment of objectives and goals</b> — at every level; general at the top, detailed lower down; short- or long-term; they guide action and later serve as the yardstick.",
+        "<b>3. Assessment of resources</b> — balance what is needed against what is (or will be) available.",
+        "<b>4. Fixing priorities</b> — because resources are always short. Consider cost, mortality and morbidity, diseases preventable cheaply, saving young lives, and political/community pressures. Alternative plans are then compared for feasibility.",
+        "<b>5. Write-up of the formulated plan</b> — inputs linked to expected outputs; each stage costed and timed; working guidance for implementers; a built-in evaluation system.",
+        "<b>6. Programming and implementation</b> — needs effective organisation, clear roles, delegation of authority, trained and supervised staff, good communication. Shortfalls (e.g. delayed supplies) often appear here.",
+        "<b>7. Monitoring</b> — day-to-day follow-up during implementation to keep activities on schedule and correct deviations.",
+        "<b>8. Evaluation</b> — judges achievement of objectives, adequacy, efficiency and acceptance; concerned with final outcomes; allows priorities and resources to be reallocated."
+      ],
+      "cards": [
+        {"f": "First step of the planning cycle?", "b": "Analysis of the health situation."},
+        {"f": "Monitoring vs evaluation?", "b": "Monitoring: continuous day-to-day tracking of activities during implementation. Evaluation: assessment of outcomes and achievement of objectives."},
+        {"f": "Why fix priorities?", "b": "Resources always fall short of total requirements."},
+        {"f": "At which stage do shortcomings often appear in practice?", "b": "Programming and implementation."}
+      ],
+      "order": {"q": "Put the steps of the planning cycle in order", "items": ["Analysis of the health situation", "Establishment of objectives and goals", "Assessment of resources", "Fixing priorities", "Write-up of formulated plan", "Programming and implementation", "Monitoring", "Evaluation"]},
+      "quiz": [
+        {"q": "Tracking activities daily while they are being carried out, to keep them on schedule, is called:", "o": ["Evaluation", "Monitoring", "Pre-planning", "Surveillance"], "a": 1, "why": "Monitoring is continuous observation of ongoing activities."},
+        {"q": "Which step comes immediately after assessment of resources?", "o": ["Fixing priorities", "Monitoring", "Analysis of the health situation", "Evaluation"], "a": 0, "why": "Once problems, objectives and resources are known, priorities are set."}
+      ]
+    },
+    {
+      "h": "Management",
+      "id": "management",
+      "intro": "Management is often confused with administration or organisation. A common view: administration means getting things done, while management means using people, materials and money purposefully and effectively to reach a set objective.",
+      "points": [
+        "<b>Four basic management activities:</b> (i) <b>planning</b> — deciding what to do; (ii) <b>organising</b> — building the framework so groups can work; (iii) <b>communicating</b> — motivating people; (iv) <b>monitoring/controlling</b> — checking that work progresses well.",
+        "Management techniques from business, industry and defence are being applied to health care by WHO and governments to improve efficiency.",
+        "Techniques fall into two families: those based on <b>behavioural sciences</b> and <b>quantitative methods</b>."
+      ],
+      "cards": [
+        {"f": "Definition of management (in essence)?", "b": "Purposeful and effective use of resources — manpower, materials, finances — to fulfil a predetermined objective."},
+        {"f": "Four basic activities of management?", "b": "Planning, organising, communicating (motivating), monitoring (controlling)."}
+      ],
+      "order": {"q": "Put the four basic management activities in their usual sequence", "items": ["Planning", "Organising", "Communicating", "Monitoring (controlling)"]},
+      "quiz": [
+        {"q": "Ensuring that work is going well and on track belongs to which management function?", "o": ["Planning", "Organising", "Communicating", "Controlling"], "a": 3, "why": "Monitoring/controlling checks progress."}
+      ]
+    },
+    {
+      "h": "Management methods based on behavioural sciences",
+      "id": "behavioural",
+      "intro": "The first family of management techniques deals with people and organisations: how they are structured, staffed, linked by communication and informed, and how objectives are shared out.",
+      "points": [
+        "<b>1. Organisational design</b> — the organisation must fit the current situation and the people's needs; review it every few years as problems and technology change. Poor organisation wastes resources.",
+        "<b>2. Personnel management</b> — skilful use of human resources: good selection, training, motivation, clear roles, incentives, promotion, well-designed health teams, and avoiding 'square pegs in round holes'.",
+        "<b>3. Communication</b> — blocks occur between doctor and patient, doctor and nurse, seniors and juniors, directorate and ministry, ministry and other ministries; they delay reports, statistics, supplies, salaries and remedial action. Fix them with proper vertical and horizontal channels.",
+        "<b>4. Information systems</b> — collect, classify, transmit, store, retrieve, transform and display information; tailored to management needs; feed monitoring and evaluation; computers help.",
+        "<b>5. Management by objectives (MBO)</b> — each unit and sub-unit sets its own objectives and short-term plan of action."
+      ],
+      "cards": [
+        {"f": "What does 'square pegs in round holes' warn against?", "b": "Giving administrative burdens to professional staff unsuited to them by training, selection or inclination."},
+        {"f": "What is MBO?", "b": "Management by objectives: each unit/sub-unit sets objectives and prepares its own (usually short-term) action plan."},
+        {"f": "Functions of an information system?", "b": "Collecting, classifying, sending, storing, retrieving, transforming and displaying information."}
+      ],
+      "match": {"q": "Match the behavioural technique to its focus", "pairs": [["Organisational design", "Structure suited to current needs"], ["Personnel management", "Selection, training and motivation of staff"], ["Communication", "Vertical and horizontal channels"], ["Management by objectives", "Each unit sets its own objectives"]]},
+      "quiz": [
+        {"q": "Delays in release of salaries and supplies are mainly attributed to weaknesses in:", "o": ["Cost accounting", "Communication", "Network analysis", "Work sampling"], "a": 1, "why": "Communication barriers cause such delays in health ministries."}
+      ]
+    },
+    {
+      "h": "Quantitative methods",
+      "id": "quantitative",
+      "intro": "The second family of techniques comes from economics, operations research and budgeting. They help compare programmes by cost and result, and plan complex projects in time.",
+      "points": [
+        "<b>Cost-benefit analysis</b> — compares programme costs with benefits, both in <b>money</b>. Drawback: health benefits (deaths or illness prevented) are hard to price.",
+        "<b>Cost-effectiveness analysis</b> — benefits in <b>health results</b> (lives saved, disease-free days); more useful in health than cost-benefit.",
+        "<b>Cost accounting</b> — records costs by purpose; used for cost control, allocating people and money, and pricing/reimbursement.",
+        "<b>Input-output analysis</b> — inputs (staff, money, materials, time) vs outputs (cases treated, lives saved, inoculations); shows effect of changing inputs.",
+        "<b>Model</b> — a simplified abstraction of reality showing how factors affect each other.",
+        "<b>Systems analysis</b> — study the problem, set objectives, find alternatives, compare their cost-effectiveness and choose the best.",
+        "<b>Network analysis</b> — a diagram of every event and activity needed to reach the end objective. <b>PERT</b> (Programme Evaluation and Review Technique) uses an arrow diagram to schedule and monitor. <b>CPM</b>: the longest path through the network is the <b>critical path</b>; any delay on it delays the whole project.",
+        "<b>PPBS</b> (Planning-Programming-Budgeting System) groups activities into programmes tied to objectives to allocate resources best; the <b>zero-based budget</b> makes every item justify itself afresh each year. <b>Work sampling</b> observes staff activities at set or random intervals to judge staffing and job design. <b>Decision making</b> is like differential diagnosis — take decisions where the best information is, never on incomplete data."
+      ],
+      "cards": [
+        {"f": "Cost-benefit vs cost-effectiveness?", "b": "Cost-benefit: benefits in money. Cost-effectiveness: benefits in health outcomes (e.g. lives saved)."},
+        {"f": "What is the critical path?", "b": "The longest path through the network; a delay in any activity on it delays the whole project."},
+        {"f": "Expand PERT.", "b": "Programme Evaluation and Review Technique."},
+        {"f": "Zero-based budgeting?", "b": "Every budget starts at zero each year and must be justified in full."},
+        {"f": "What does work sampling measure?", "b": "Types of activities staff perform and time taken, by observing at set or random intervals."},
+        {"f": "Try it: tasks A (3 days) → C (4 days) and B (5 days) → C. C needs both A and B. Critical path?", "b": "B → C = 9 days (longer than A → C = 7 days). Delay in B delays the project; A has 2 days of slack."}
+      ],
+      "match": {"q": "Match the technique to its key idea", "pairs": [["Cost-benefit analysis", "Benefits expressed in rupees"], ["Cost-effectiveness analysis", "Benefits expressed as lives saved"], ["CPM", "Longest path decides project time"], ["PPBS", "Budget grouped by programmes and objectives"], ["Work sampling", "Observing staff activities at intervals"], ["Input-output analysis", "Resources used vs results produced"]]},
+      "quiz": [
+        {"q": "The management technique most suitable for health because benefits need not be given a money value is:", "o": ["Cost-benefit analysis", "Cost-effectiveness analysis", "Cost accounting", "Zero budgeting"], "a": 1, "why": "Cost-effectiveness expresses benefit as health results."},
+        {"q": "In network analysis, a delay in an activity on the critical path will:", "o": ["Have no effect", "Delay the whole project", "Shorten the project", "Only affect costs"], "a": 1, "why": "The critical path has no slack."},
+        {"q": "A housewife timing each dish so the whole meal is ready together is using the principle of:", "o": ["PERT", "MBO", "Cost accounting", "Systems audit"], "a": 0, "why": "Park's classic illustration of PERT-style scheduling."}
+      ]
+    },
+    {
+      "h": "National Health Policy-2017",
+      "id": "nhp-2017",
+      "intro": "NHP 2017 followed the 1983 and 2002 policies. It responded to a changing scene: more NCDs, a fast-growing health industry, catastrophic health spending pushing families into poverty, and a larger fiscal capacity from economic growth.",
+      "points": [
+        "<b>Aim:</b> to inform, clarify, strengthen and prioritise the government's role in shaping the health system — investment, organisation of services, prevention and cross-sectoral promotion, technology, human resources, medical pluralism, knowledge, financial protection and regulation.",
+        "Quantitative goals are grouped under three heads: <b>(A) health status and programme impact; (B) performance of health systems; (C) strengthening of health systems</b>.",
+        "<b>A – Health status:</b> life expectancy 67.5 → 70 by 2025; TFR 2.1 by 2025; U5MR 23 by 2025; MMR 100 by 2020; IMR 28 by 2019; NMR 16 and single-digit stillbirth rate by 2025; HIV 90:90:90 by 2020; elimination of leprosy (2018), kala-azar and lymphatic filariasis in endemic pockets (2017); TB cure rate >85% and elimination by 2025; blindness prevalence 0.25/1000 by 2025; premature NCD mortality down 25% by 2025 (per Park 27th ed.; several deadlines have passed — check current status).",
+        "<b>B – Performance:</b> public facility use up 50% by 2025; ANC and skilled birth attendance above 90%; over 90% of newborns fully immunised by age 1; family planning need met above 90%; 80% of known hypertensives and diabetics with controlled disease by 2025.",
+        "<b>Cross-sectoral:</b> tobacco use down 15% by 2020 and 30% by 2025; stunting down 40% by 2025; safe water and sanitation for all by 2020 (Swachh Bharat); occupational injury among agricultural workers halved.",
+        "<b>C – Strengthening:</b> government health spending from 1.15% to <b>2.5% of GDP by 2025</b>; states to spend more than 8% of their budgets on health by 2020; catastrophic expenditure down 25% by 2025; IPHS-level staff and facilities in high-priority districts; district electronic databases and disease registries by 2020; a national health information network by 2025."
+      ],
+      "cards": [
+        {"f": "NHP 2017 target for government health spending?", "b": "2.5% of GDP by 2025 (from 1.15%)."},
+        {"f": "Three components of NHP 2017 goals?", "b": "Health status and programme impact; health systems performance; health systems strengthening."},
+        {"f": "NHP 2017 IMR target?", "b": "28 by 2019."},
+        {"f": "NHP 2017 MMR target?", "b": "100 by 2020."},
+        {"f": "What is the HIV 90:90:90 target?", "b": "90% of PLHIV know status; 90% of diagnosed on sustained ART; 90% of those on ART virally suppressed (by 2020)."},
+        {"f": "State health spending target in NHP 2017?", "b": "More than 8% of the state budget by 2020."}
+      ],
+      "table": {"head": ["Indicator", "NHP 2017 target"], "rows": [["Life expectancy", "70 years by 2025"], ["TFR", "2.1 by 2025"], ["U5MR", "23 by 2025"], ["IMR", "28 by 2019"], ["MMR", "100 by 2020"], ["NMR", "16 by 2025"], ["Blindness prevalence", "0.25 per 1000 by 2025"], ["Govt health spending", "2.5% of GDP by 2025"]]},
+      "match": {"q": "Match the NHP 2017 indicator to its target", "pairs": [["IMR", "28 by 2019"], ["MMR", "100 by 2020"], ["U5MR", "23 by 2025"], ["Premature NCD mortality", "25% reduction by 2025"], ["Stunting", "40% reduction by 2025"]]},
+      "quiz": [
+        {"q": "NHP 2017 aims to raise public health expenditure to what share of GDP by 2025?", "o": ["1.15%", "2.5%", "5%", "8%"], "a": 1, "why": "From 1.15% to 2.5% of GDP."},
+        {"q": "Which previous national health policies preceded NHP 2017?", "o": ["1946 and 1983", "1983 and 2002", "1992 and 2005", "2002 and 2013"], "a": 1, "why": "NHP 1983 and NHP 2002."}
+      ]
+    },
+    {
+      "h": "Health planning in India",
+      "id": "planning-india",
+      "intro": "India's health planning is built into national socio-economic planning. Guidance came from a long line of committees starting with Bhore (1946), and Alma-Ata made primary health care the core of the system.",
+      "points": [
+        "The national goal was Health for All by 2000, with primary health care as the central focus.",
+        "<b>Planning Commission</b> (1950): assessed the country's material, capital and human resources and drafted the Five Year Plans. A Perspective Planning Division (1957) projected 20–25 years ahead. It had a Chairman, Deputy Chairman and 5 members and worked through Programme Advisers, a General Secretariat and Technical Divisions.",
+        "<b>NITI Aayog</b> (National Institution for Transforming India) replaced the Planning Commission on <b>1 January 2015</b> as a policy think-tank giving strategic and technical advice to the Centre and states, monitoring programmes and building capacity.",
+        "<b>Health sub-sectors for planning:</b> water supply and sanitation; communicable disease control; medical education, training and research; medical care (hospitals, dispensaries, PHCs); public health services; family planning; indigenous systems of medicine.",
+        "A <b>Bureau of Planning</b> was set up in the Health Ministry in 1965 to compile national health Five Year Plans; plans are implemented at Centre, State, district, block and village levels."
+      ],
+      "cards": [
+        {"f": "When did NITI Aayog replace the Planning Commission?", "b": "1 January 2015."},
+        {"f": "Year the Planning Commission was set up?", "b": "1950."},
+        {"f": "Which committee gave the earliest guidelines for national health planning?", "b": "Bhore Committee, 1946."},
+        {"f": "Bureau of Planning in the Health Ministry was set up in?", "b": "1965."}
+      ],
+      "quiz": [
+        {"q": "NITI Aayog is primarily a:", "o": ["Funding bank", "Policy think-tank", "Hospital network", "Drug regulator"], "a": 1, "why": "It advises governments strategically and monitors programmes."},
+        {"q": "Which is NOT one of Park's health sub-sectors for planning?", "o": ["Water supply and sanitation", "Family planning", "Indigenous systems of medicine", "Defence production"], "a": 3, "why": "Defence is not a health sub-sector."}
+      ]
+    },
+    {
+      "h": "Five Year Plans",
+      "id": "five-year-plans",
+      "intro": "The Five Year Plans aimed to rebuild rural India, lay industrial foundations and balance development across regions. Health was valued as a driver of productive manpower. The 12th Plan (2012–17) was the last; NITI Aayog's Three Year Action Agenda followed.",
+      "points": [
+        "<b>Broad health objectives across plans:</b> control or eradicate major communicable diseases; strengthen basic services via PHCs and subcentres; population control; develop health manpower.",
+        "<b>12th Plan (2012–2017)</b>: long-term aim of <b>Universal Health Coverage</b> — assured access to a defined essential package of medicines and treatment at affordable cost, free for a large share of people.",
+        "The High Level Expert Group (HLEG) described UHC as equitable access for all citizens to affordable, accountable, quality promotive, preventive, curative and rehabilitative services, with government as guarantor and enabler though not necessarily the only provider.",
+        "UHC in two parallel tracks: (1) clinical services in an Essential Health Package financed by government (public system plus contracted private providers); (2) universal free preventive and public health interventions (immunisation, ANC, IFA, deworming, iodised salt, vitamin A, contraceptives, ORS, TB/leprosy treatment, 108 ambulance, etc.).",
+        "<b>12th Plan disease goals:</b> TB incidence and mortality halved; leprosy prevalence <1/10,000; malaria annual incidence <1/1,000; filariasis <1% microfilaria rate; dengue CFR <1%; JE mortality down 30%; kala-azar elimination by 2015 (<1/10,000 in all blocks); HIV new infections to zero.",
+        "<b>NITI Aayog's Three Year Action Agenda (covering 2017–18 to 2019–20)</b> goals for 2020: MMR 120; IMR 30; U5MR 38; TFR 2.1; TB incidence 130/100,000; malaria API <1 in 90% of districts; eliminate kala-azar and LF; premature NCD deaths down by a quarter of NFHS-4 levels; out-of-pocket spending down to 50% of total health expenditure (per Park 27th ed.; check later achievements)."
+      ],
+      "cards": [
+        {"f": "Which was the last Five Year Plan?", "b": "The 12th Plan (2012–2017)."},
+        {"f": "Long-term objective of the 12th Plan in health?", "b": "Universal Health Coverage."},
+        {"f": "12th Plan malaria goal?", "b": "Annual incidence below 1 per 1,000."},
+        {"f": "Three Year Action Agenda target for out-of-pocket spending?", "b": "50% of total health expenditure by 2020 (from 62.4% in 2014)."},
+        {"f": "12th Plan leprosy goal?", "b": "Prevalence <1/10,000 and zero incidence in all districts."}
+      ],
+      "match": {"q": "Match the disease to its 12th Plan goal", "pairs": [["Tuberculosis", "Halve incidence and mortality"], ["Dengue", "Case fatality below 1%"], ["Japanese encephalitis", "Mortality down 30%"], ["Filariasis", "Microfilaria rate below 1%"], ["Kala-azar", "Elimination by 2015"]]},
+      "quiz": [
+        {"q": "The 12th Five Year Plan's long-term health objective was:", "o": ["Smallpox eradication", "Universal Health Coverage", "Population stabilisation by 2000", "Privatisation of hospitals"], "a": 1, "why": "UHC, as defined by the High Level Expert Group."},
+        {"q": "Which body's Three Year Action Agenda replaced the Five Year Plan process?", "o": ["Planning Commission", "NITI Aayog", "ICMR", "Central Council of Health"], "a": 1, "why": "NITI Aayog prepared vision, strategy and action agenda documents."}
+      ]
+    },
+    {
+      "h": "Health system in India: at the Centre",
+      "id": "centre",
+      "intro": "Under the Constitution, health is mainly a State matter, so each State runs its own delivery system. The Centre sets policy, plans, guides, funds and coordinates. The health system has three links — Central, State and local — and at the Centre three official organs.",
+      "points": [
+        "<b>Three central organs:</b> (1) the Union Health and Family Welfare Ministry; (2) Directorate General of Health Services (DGHS); (3) Central Council of Health and Family Welfare.",
+        "<b>Union Ministry:</b> headed by a Cabinet Minister, with a Minister of State and Deputy Minister; Department of Health and Department of Family Welfare (created 1966), each under a Secretary (per Park 27th ed.; the ministry now has Departments of Health & FW and Health Research).",
+        "<b>Functions</b> are set by the Seventh Schedule (Article 246). <b>Union list:</b> international health and port quarantine; central institutes (AIIHPH Kolkata, NCDC Delhi); research; regulating medical, pharmacy, dental and nursing professions; drug standards; census and statistics; immigration/emigration; labour in mines and oil fields; coordination. <b>Concurrent list:</b> preventing spread of communicable disease between states; food adulteration; drugs and poisons; vital statistics; labour welfare; minor ports; economic and social planning; population control and family planning.",
+        "<b>DGHS:</b> the DG advises the Union Government as its chief expert on medical and public health matters. Three units: hospitals and medical care, public health, and general administration. Functions include quarantine at major ports and airports, drug standards (Drugs Controller), medical store depots, PG training in national institutes, some medical colleges, research via ICMR (founded 1911), CGHS, national health programmes, Central Health Education Bureau, Central Bureau of Health Intelligence (1961) and the National Medical Library (1966).",
+        "<b>Central Council of Health:</b> set up by Presidential Order on <b>9 August 1952</b> under <b>Article 263</b>; chaired by the Union Health Minister with State Health Ministers as members. It recommends broad policy, proposes legislation, advises on grants-in-aid to States and sets up bodies for Centre–State cooperation."
+      ],
+      "cards": [
+        {"f": "Three official central organs of India's health system?", "b": "Union Ministry of Health and FW, DGHS, Central Council of Health and FW."},
+        {"f": "Central Council of Health: date and article?", "b": "Set up on 9 August 1952 by Presidential Order, under Article 263."},
+        {"f": "Who chairs the Central Council of Health?", "b": "The Union Health Minister; State Health Ministers are members."},
+        {"f": "Principal adviser to the Union Government on medical and public health matters?", "b": "Director General of Health Services."},
+        {"f": "Is 'vital statistics' a Union or Concurrent subject?", "b": "Concurrent list."},
+        {"f": "Year the Central Bureau of Health Intelligence was set up?", "b": "1961."}
+      ],
+      "match": {"q": "Union list or Concurrent list?", "pairs": [["Port quarantine", "Union list"], ["Drug standards", "Union list"], ["Prevention of food adulteration", "Concurrent list"], ["Population control and family planning", "Concurrent list"], ["Census", "Union list"], ["Control of drugs and poisons", "Concurrent list"]]},
+      "quiz": [
+        {"q": "The Central Council of Health was constituted under which Article?", "o": ["Article 21", "Article 47", "Article 246", "Article 263"], "a": 3, "why": "Presidential Order of 9 August 1952 under Article 263."},
+        {"q": "Which of these is on the Concurrent list?", "o": ["International health relations", "Vital statistics", "Census", "Immigration"], "a": 1, "why": "Vital statistics is shared; the others are Union subjects."}
+      ]
+    },
+    {
+      "h": "At the State level",
+      "id": "state",
+      "intro": "The State is the final authority for all health services in its territory. Public health autonomy for provinces began in 1919 and has broadly continued since the Constitution came into force in 1950.",
+      "points": [
+        "History: Montagu–Chelmsford reforms (1919) gave provinces autonomy in public health; by 1921–22 all had some public health organisation; the Government of India Act 1935 split subjects into federal, concurrent and state lists.",
+        "Each State/UT runs its own health administration with a Health Ministry and a Health Directorate (Park: 28 States and 9 UTs — per Park 27th ed.; the current count is 28 States and 8 UTs).",
+        "<b>State Ministry:</b> headed by the Minister of Health and FW; the Health Secretariat is led by a Secretary (IAS officer). Bhore's suggestion that the Director of Health Services also be Secretary was never implemented.",
+        "<b>State Health Directorate:</b> medical and public health departments were once separate; Bhore (1946) urged integration. West Bengal created the first Director of Health Services post (August 1947); Maharashtra completed integration in May 1970.",
+        "The Director of Health Services (or Health and FW) is the State's top technical adviser; deputies may be <b>regional</b> (all branches within an area) or <b>functional</b> (a specialty such as MCH, TB, leprosy). Some States now have a separate Director of Medical Education.",
+        "Public health engineering usually sits in the Public Works Department; experts recommend placing it in the Health Department."
+      ],
+      "cards": [
+        {"f": "First State to create the post of Director of Health Services?", "b": "West Bengal, August 1947."},
+        {"f": "Regional vs functional deputy directors?", "b": "Regional: inspect all public health branches in an area. Functional: specialists in one branch (MCH, TB, etc.)."},
+        {"f": "Reform that first gave provinces autonomy in public health?", "b": "Montagu–Chelmsford reforms, 1919."}
+      ],
+      "order": {"q": "Put these State-level milestones in order", "items": ["Montagu–Chelmsford reforms give provinces public health autonomy (1919)", "Government of India Act divides subjects (1935)", "Bhore Committee recommends integration (1946)", "West Bengal creates Director of Health Services (1947)", "Maharashtra completes integration (1970)"]},
+      "quiz": [
+        {"q": "Under India's Constitution, the ultimate authority for health services within a State is the:", "o": ["Union Health Ministry", "State Government", "WHO", "Central Council of Health"], "a": 1, "why": "Health delivery is largely a State subject."}
+      ]
+    },
+    {
+      "h": "At the District level",
+      "id": "district",
+      "intro": "The district, under a Collector, is India's principal administrative unit. Districts vary hugely in size and population and contain several layers of rural and urban administration.",
+      "points": [
+        "Park cites <b>718 districts</b> (2020) (per Park 27th ed.; the number has since grown).",
+        "<b>Six types of administrative areas</b> in a district: sub-divisions; tahsils/taluks; community development blocks; municipalities and corporations; villages; panchayats.",
+        "A tahsil covers about 200–600 villages. A CD <b>block</b> (since 1952) has about <b>100 villages and 80,000–1,20,000 people</b> under a Block Development Officer.",
+        "<b>Urban local bodies:</b> town area committees (5,000–10,000 population); municipal boards (10,000–2 lakh; 3–5 year term; roads, sanitation, water, lighting, hospitals, schools, birth and death registration); corporations (above 2 lakh; headed by a Mayor; executive includes Commissioner and Health Officer).",
+        "Health being a State matter, district set-ups differ from State to State. Under the Multipurpose Workers scheme, a CMO supported by three deputies, each handling one-third of the district was suggested; the Working Group on Health for All 2000 proposed converting district hospitals into District Health Centres for about 1 million people each."
+      ],
+      "cards": [
+        {"f": "Population and villages in a CD block?", "b": "About 100 villages and 80,000–1,20,000 people."},
+        {"f": "Population range for a municipal board?", "b": "10,000 to 2 lakh."},
+        {"f": "Who heads a municipal corporation?", "b": "The Mayor."},
+        {"f": "Who heads a district?", "b": "The Collector."}
+      ],
+      "match": {"q": "Match the urban body to its population range", "pairs": [["Town area committee", "5,000–10,000"], ["Municipal board", "10,000–2 lakh"], ["Corporation", "Above 2 lakh"]]},
+      "quiz": [
+        {"q": "A community development block has roughly how many villages?", "o": ["10", "100", "600", "1,000"], "a": 1, "why": "About 100 villages, 80,000–1,20,000 population."},
+        {"q": "Which is NOT one of the six administrative areas of a district?", "o": ["Tahsil", "CD block", "Panchayat", "Health sub-centre"], "a": 3, "why": "Sub-centres are health facilities, not administrative areas."}
+      ]
+    },
+    {
+      "h": "Panchayati Raj",
+      "id": "panchayati-raj",
+      "intro": "Panchayati Raj is the three-tier system of rural local self-government linking the village to the district. Development programmes are channelled through it, deepening democracy and people's participation.",
+      "points": [
+        "<b>Three tiers:</b> Panchayat (village) → Panchayat Samiti (block) → Zilla Parishad (district).",
+        "<b>Village level</b> has three bodies: <b>Gram Sabha</b> (all adults of the village; meets at least twice a year; considers taxes, the annual programme, elects the panchayat); <b>Gram Panchayat</b> (executive arm; 15–30 members; covers 5,000–15,000 people; 3–4 year term; headed by an elected Sarpanch/Mukhiya with a Panchayat Secretary); <b>Nyaya Panchayat</b> (justice).",
+        "<b>Block level — Panchayat Samiti / Janpada Panchayat:</b> all Sarpanches of the block, local MLAs and MPs, and representatives of women, SC, ST and cooperatives. The BDO is ex-officio secretary. Main job: running the community development programme; Stage I and II funds flow through it.",
+        "<b>District level — Zilla Parishad:</b> heads of Panchayat Samitis, district MPs and MLAs, representatives of SC, ST and women, and two experienced persons; 40–70 members; the Collector is a non-voting member. Mainly supervisory and coordinating; in Gujarat, district health officers work under it."
+      ],
+      "cards": [
+        {"f": "Three tiers of Panchayati Raj?", "b": "Gram Panchayat (village), Panchayat Samiti (block), Zilla Parishad (district)."},
+        {"f": "What is the Gram Sabha?", "b": "Assembly of all adults of a village; meets at least twice a year."},
+        {"f": "Ex-officio secretary of the Panchayat Samiti?", "b": "The Block Development Officer."},
+        {"f": "Collector's role in the Zilla Parishad?", "b": "Non-voting member."}
+      ],
+      "match": {"q": "Match the Panchayati Raj body to its level", "pairs": [["Gram Panchayat", "Village"], ["Panchayat Samiti", "Block"], ["Zilla Parishad", "District"], ["Gram Sabha", "All adult villagers"]]},
+      "quiz": [
+        {"q": "The executive organ of the Gram Sabha is the:", "o": ["Nyaya Panchayat", "Gram Panchayat", "Zilla Parishad", "Panchayat Samiti"], "a": 1, "why": "The Gram Panchayat executes the Gram Sabha's decisions."},
+        {"q": "The Gram Sabha must meet at least:", "o": ["Once a month", "Twice a year", "Once in 5 years", "Every week"], "a": 1, "why": "At least twice a year."}
+      ]
+    },
+    {
+      "h": "Rural development",
+      "id": "rural-development",
+      "intro": "Village improvement and rural reconstruction became comprehensive only in recent decades. India's two landmark efforts were the Community Development Programme and the Integrated Rural Development Programme, with the village level worker as the link.",
+      "points": [
+        "<b>Community development</b> (UN idea in essence): uniting people's own efforts with government to improve economic, social and cultural conditions and link communities to national life.",
+        "<b>Community Development Programme</b> launched on <b>2 October 1952</b> (First Plan) for all-round rural development — hailed as a people's own programme — against poverty, disease and illiteracy. Blocks of about 100 villages and 1 lakh people; about 6,000 blocks, each under a BDO.",
+        "Activities: agriculture, communications, education, health and sanitation (PHCs and subcentres), self-help housing, social welfare, rural crafts training. Stage I (5 years, Rs 12 lakh) then Stage II (5 years, Rs 5 lakh); after 10 years States took over funding.",
+        "The CDP did not remove rural poverty; benefits largely missed weaker sections.",
+        "<b>IRDP</b> (April 1978): assets, skills, bank loans and subsidies to the rural poor (labourers, small farmers, artisans) via the District Rural Development Agency. TRYSEM, SITRA, DWCRA and Ganga Kalyan Yojana were merged into it; the approach shifted to Self-Help Groups (per Park 27th ed.; now succeeded by later schemes such as NRLM).",
+        "<b>Village level worker (gram sevak):</b> a multipurpose worker for about 10 villages and 5,000–6,000 people who lives among them, learns their felt needs and links them with government."
+      ],
+      "cards": [
+        {"f": "Date of launch of the Community Development Programme?", "b": "2 October 1952."},
+        {"f": "When was IRDP launched?", "b": "April 1978."},
+        {"f": "Agency implementing IRDP?", "b": "District Rural Development Agency (DRDA)."},
+        {"f": "Coverage of a gram sevak?", "b": "About 10 villages and 5,000–6,000 people."},
+        {"f": "Funding for a CD block in Stage I and Stage II?", "b": "Rs 12 lakh (Stage I, 5 years) and Rs 5 lakh (Stage II, 5 years)."}
+      ],
+      "quiz": [
+        {"q": "The three ills the Community Development Programme aimed to end were:", "o": ["Poverty, disease, illiteracy", "War, famine, pestilence", "Malaria, TB, leprosy", "Unemployment, inflation, debt"], "a": 0, "why": "Poverty, disease and illiteracy."},
+        {"q": "Schemes like TRYSEM and DWCRA were merged into:", "o": ["ICDS", "IRDP", "NRHM", "CGHS"], "a": 1, "why": "They were integrated into IRDP in the Ninth Plan."}
+      ]
+    },
+    {
+      "h": "Evaluation of health services",
+      "id": "evaluation",
+      "intro": "As health services grow more complex, people ask about their quality, coverage and real health benefit. Evaluation answers these questions through a set sequence of steps and three classic levels: structure, process and outcome.",
+      "points": [
+        "<b>Seven general steps:</b> (1) decide what to evaluate; (2) set standards and criteria; (3) plan the methodology; (4) gather information; (5) analyse results; (6) take action; (7) re-evaluate.",
+        "<b>Structure evaluation:</b> do facilities, equipment, staff and organisation meet an accepted standard?",
+        "<b>Process evaluation:</b> how well are activities — recognition, diagnosis, treatment, prevention — carried out compared with a standard? Systematic review of doctors' or nurses' performance is a <b>medical (nursing) audit</b>.",
+        "<b>Outcome evaluation:</b> do users get measurable benefit (better survival, less disability)? Traditional outcomes are the <b>'5 Ds'</b>: disease, discomfort, dissatisfaction, disability, death.",
+        "Example criteria: structural — buildings and equipment; process — every pregnant woman gets a set number of check-ups, a lab technician examines a set number of smears; outcome — cure, death, disability, satisfaction, quitting smoking.",
+        "Results should be fed back quickly and discussed; evaluation must lead to action (change priorities, revise objectives, start new services) and is continuous."
+      ],
+      "cards": [
+        {"f": "Three types of evaluation?", "b": "Structure, process, outcome."},
+        {"f": "The '5 Ds' of outcome?", "b": "Disease, discomfort, dissatisfaction, disability, death."},
+        {"f": "What is a medical audit?", "b": "An objective, systematic evaluation of physician performance — a process evaluation."},
+        {"f": "Last step of evaluation?", "b": "Re-evaluation — evaluation is ongoing."}
+      ],
+      "order": {"q": "Put the general steps of evaluation in order", "items": ["Determine what is to be evaluated", "Establish standards and criteria", "Plan the methodology", "Gather information", "Analyse the results", "Take action", "Re-evaluate"]},
+      "match": {"q": "Structure, process or outcome?", "pairs": [["Number of beds and equipment in a CHC", "Structure"], ["Medical audit of case sheets", "Process"], ["Reduction in neonatal deaths", "Outcome"], ["Patient satisfaction after discharge", "Outcome"]]},
+      "quiz": [
+        {"q": "A medical audit is an example of evaluation of:", "o": ["Structure", "Process", "Outcome", "Impact"], "a": 1, "why": "It examines how care is delivered compared with standards."},
+        {"q": "Which is NOT one of the '5 Ds'?", "o": ["Disease", "Disability", "Distance", "Death"], "a": 2, "why": "The 5 Ds are disease, discomfort, dissatisfaction, disability, death."}
+      ]
+    },
+    {
+      "h": "Elements of evaluation",
+      "id": "elements-evaluation",
+      "intro": "Evaluation is perhaps the hardest task in health services. Park lists seven elements to judge any programme, service or institution — from whether it is needed at all to its wider effect on society.",
+      "points": [
+        "<b>Relevance</b> — is the service needed at all? (smallpox vaccination is now irrelevant).",
+        "<b>Adequacy</b> — has enough attention been given to planned courses of action (e.g. staff matched to workload)?",
+        "<b>Accessibility</b> — proportion of the population expected to use a facility; barriers are physical (distance, time), economic (fares, fees) or socio-cultural (caste, language).",
+        "<b>Acceptability</b> — a service may be accessible yet not acceptable (e.g. vasectomy, rectal cancer screening).",
+        "<b>Effectiveness</b> — extent to which the problem is prevented or reduced; ultimately, fall in morbidity and mortality.",
+        "<b>Efficiency</b> — how well resources (money, men, materials, time) produce that effectiveness: immunisations vs norm, bed occupancy, cost per patient.",
+        "<b>Impact</b> — overall effect on health and socio-economic development (malaria control improved agriculture and industry; full immunisation should cut vaccine-preventable disease; village water supply should cut diarrhoea)."
+      ],
+      "cards": [
+        {"f": "Effectiveness vs efficiency?", "b": "Effectiveness: how far objectives are achieved (problem reduced). Efficiency: how economically resources are used to achieve that."},
+        {"f": "Give an example of an accessible but unacceptable service.", "b": "Male sterilisation, or screening for rectal cancer."},
+        {"f": "Three types of barriers to accessibility?", "b": "Physical, economic, social/cultural."},
+        {"f": "Example of an irrelevant service today?", "b": "Smallpox vaccination — the disease is eradicated."}
+      ],
+      "match": {"q": "Match the element of evaluation to the example", "pairs": [["Relevance", "Smallpox vaccination no longer needed"], ["Accessibility", "Village 30 km from the nearest PHC"], ["Acceptability", "Men refusing vasectomy"], ["Efficiency", "Cost per patient treated"], ["Impact", "Malaria control boosting farm output"], ["Effectiveness", "Fall in disease incidence after a programme"]]},
+      "quiz": [
+        {"q": "Bed occupancy rate and cost per patient treated measure:", "o": ["Relevance", "Efficiency", "Acceptability", "Impact"], "a": 1, "why": "They show how well resources are used."},
+        {"q": "The ultimate measure of effectiveness of a health programme is:", "o": ["Number of staff", "Reduction in morbidity and mortality", "Budget spent", "Number of meetings held"], "a": 1, "why": "Effectiveness is judged by health benefit."}
+      ]
+    },
+    {
+      "h": "History of public health in India",
+      "id": "history",
+      "intro": "India's public health story runs from the planned drains of the Indus Valley to Ayushman Bharat. Knowing the key dates helps in exams and shows how today's programmes evolved.",
+      "points": [
+        "<b>Early history:</b> Mohenjodaro and Harappa (about 3000 BC) had planned drainage, brick houses and public baths. Ayurveda and Siddha arose around the Aryan period; the Manu Samhita set rules for personal hygiene and diet. 'Sarve Jana Sukhino Bhavatu' expressed the ideal of health for all.",
+        "Post-Vedic period (600 BC–600 AD): Buddhism and Jainism; medical teaching at Taxila and Nalanda; hospitals for people and animals, expanded under Ashoka. Unani medicine came with Muslim rulers around 1000 AD.",
+        "After independence (1947), India aimed for a welfare state; the <b>Bhore Committee</b> report shaped most early planning.",
+        "<b>1980s:</b> 1980 smallpox eradication declared (8 May); 1983 first National Health Policy approved, NLEP; 1984 Bhopal gas tragedy; 1985 Universal Immunization Programme; 1986 Environment (Protection) Act; 1987 National AIDS Control Programme.",
+        "<b>1990s:</b> 1992 CSSM; 1993 RNTCP pilot with DOTS; 1994 plague returns; 1995–96 Pulse Polio; 1996 target-free family planning, PNDT Act in force; 1997 RCH Programme.",
+        "<b>2000s:</b> 2000 National Population Policy, guineaworm-free; 2002 NHP; 2003 COTPA, NVBDCP; 2004 IDSP, low-osmolarity ORS; 2005 NRHM, JSY, leprosy elimination target met; 2006 WHO growth standards.",
+        "<b>2010s–2021:</b> 2013 NHM and RMNCH+A; 2014 polio-free, Mission Indradhanush; 2015 NITI Aayog, IPV introduced, Swachh Bharat; 2016 SDGs, tOPV→bOPV switch; 2017 NHP; 2018 Ayushman Bharat; 2019 RNTCP renamed NTEP; 2020 National Medical Commission replaces MCI; 2021 digital health ID (per Park 27th ed.; check later events)."
+      ],
+      "cards": [
+        {"f": "Year smallpox was declared eradicated?", "b": "1980 (8 May, World Health Assembly)."},
+        {"f": "Year of the Bhopal gas tragedy?", "b": "1984 (night of 2–3 December)."},
+        {"f": "Year the Universal Immunization Programme began?", "b": "1985."},
+        {"f": "Year India was declared polio-free?", "b": "2014."},
+        {"f": "Year NRHM and JSY were launched?", "b": "2005."},
+        {"f": "When was RNTCP renamed NTEP?", "b": "2019."}
+      ],
+      "order": {"q": "Put these events in chronological order", "items": ["Universal Immunization Programme (1985)", "RCH Programme launched (1997)", "National Rural Health Mission (2005)", "India declared polio-free (2014)", "Ayushman Bharat launched (2018)", "National Medical Commission replaces MCI (2020)"]},
+      "quiz": [
+        {"q": "The National Rural Health Mission was launched in:", "o": ["1997", "2002", "2005", "2013"], "a": 2, "why": "NRHM, along with JSY, began in 2005."},
+        {"q": "Which ancient sites show evidence of planned drainage around 3000 BC?", "o": ["Taxila and Nalanda", "Mohenjodaro and Harappa", "Ajanta and Ellora", "Sanchi and Sarnath"], "a": 1, "why": "Indus Valley cities had drains and public baths."}
+      ]
+    }
+  ]
+}

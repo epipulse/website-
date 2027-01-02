@@ -1,0 +1,581 @@
+{
+  "id": "spm-08",
+  "book": "park",
+  "n": 8,
+  "title": "Demography and Family Planning",
+  "summary": "How populations grow and change, the indicators used to measure fertility and population structure, and the contraceptive methods and programmes India uses to achieve population stabilisation.",
+  "news": ["population", "census", "fertility rate", "family planning", "contraception", "sex ratio", "demographic dividend", "ageing population", "population stabilisation", "mission parivar vikas", "antara injectable", "chhaya pill", "vasectomy", "sterilization", "mtp act", "abortion law", "nfhs", "srs bulletin", "urbanization", "literacy", "life expectancy", "unfpa", "world population day"],
+  "pages": "PDF pages 559–600",
+  "sections": [
+    {
+      "h": "Demographic cycle",
+      "id": "demographic-cycle",
+      "intro": "Demography is the scientific study of human populations: their size, make-up and spread over space. Births, deaths, marriage, migration and social mobility keep reshaping a population. Looking back from 1650, nations seem to move through five stages as birth and death rates fall at different times.",
+      "points": [
+        "Three things demographers watch: change in size, composition (age, sex) and distribution in space.",
+        "Five demographic processes: fertility, mortality, marriage, migration and social mobility.",
+        "Main Indian data sources: census, National Sample Survey, vital registration (SRS/CRS) and special demographic studies.",
+        "Stage 1 <b>high stationary</b>: high births, high deaths, little growth (India until about 1920).",
+        "Stage 2 <b>early expanding</b>: deaths start to fall while births stay high.",
+        "Stage 3 <b>late expanding</b>: deaths fall further and births begin to fall, but births still outnumber deaths (India is here).",
+        "Stage 4 <b>low stationary</b>: low births and low deaths, population nearly steady (most industrialised nations).",
+        "Stage 5 <b>declining</b>: births drop below deaths and numbers shrink (some East European countries)."
+      ],
+      "cards": [
+        {"f": "Which demographic stage is India in?", "b": "Third stage: late expanding."},
+        {"f": "What defines the declining stage?", "b": "Birth rate falls below the death rate, so the population shrinks."},
+        {"f": "Until when was India in the high stationary stage?", "b": "Till about 1920."},
+        {"f": "Name the five demographic processes.", "b": "Fertility, mortality, marriage, migration, social mobility."}
+      ],
+      "order": {"q": "Arrange the stages of the demographic cycle", "items": ["High stationary", "Early expanding", "Late expanding", "Low stationary", "Declining"]},
+      "quiz": [
+        {"q": "A country where the death rate is falling but the birth rate is still unchanged is in which stage?", "o": ["High stationary", "Early expanding", "Late expanding", "Low stationary"], "a": 1, "why": "Early expanding = falling deaths with unchanged high births."},
+        {"q": "Which is NOT one of the demographic processes?", "o": ["Migration", "Marriage", "Morbidity", "Social mobility"], "a": 2, "why": "Morbidity is a health measure, not one of the five demographic processes."}
+      ]
+    },
+    {
+      "h": "World population trends",
+      "id": "world-trends",
+      "intro": "World population grew slowly for most of history and then exploded after 1800. Each extra billion has arrived faster than the one before, though the yearly growth rate has been falling since about 1970. The growth rate decides how quickly a population doubles.",
+      "points": [
+        "First billion took all of history up to 1800; the seventh came in 2011 and eight billion was projected for November 2022.",
+        "Growth rate = crude birth rate minus crude death rate (ignoring migration).",
+        "Global growth peaked near 1.9% around 1970 and was about 1.1% in 2022.",
+        "Rough doubling time: growth of 0.5% doubles a population in about 140 years; 3% doubles it in about 20–25 years.",
+        "Population growth has <b>momentum</b>: age structure and marriage customs keep numbers rising even after fertility falls.",
+        "About three-quarters of humanity lives in developing countries; India was projected to overtake China as most populous (per Park 27th ed.; this has since happened in 2023)."
+      ],
+      "cards": [
+        {"f": "Formula for annual growth rate (no migration)?", "b": "Crude birth rate − crude death rate."},
+        {"f": "Growth of 2.0–2.5% a year is called?", "b": "'Explosive' growth; doubling in about 28–35 years."},
+        {"f": "What is population momentum?", "b": "Continued growth after fertility falls, because of a large young population entering reproductive ages."}
+      ],
+      "table": {"head": ["Annual growth rate", "Rating", "Approx. doubling time"], "rows": [["Under 0.5%", "Slow", "Over 139 years"], ["0.5–1.0%", "Moderate", "139–70 years"], ["1.0–1.5%", "Rapid", "70–47 years"], ["1.5–2.0%", "Very rapid", "47–35 years"], ["2.0–2.5%", "Explosive", "35–28 years"]]},
+      "quiz": [
+        {"q": "A population growing at 1.5–2.0% per year is described as having:", "o": ["Slow growth", "Moderate growth", "Very rapid growth", "Explosive growth"], "a": 2, "why": "Park's scale labels 1.5–2.0% as very rapid growth."}
+      ]
+    },
+    {
+      "h": "Demographic trends in India",
+      "id": "india-trends",
+      "intro": "India holds about 17.5% of the world's people on roughly 2.4% of its land. Its population has risen without a break since 1921, called the 'big divide'. Fertility varies hugely between states, so national averages hide very different situations.",
+      "points": [
+        "Demographic indicators split into <b>population statistics</b> (size, sex ratio, density, dependency ratio) and <b>vital statistics</b> (birth, death, growth rates, life expectancy, fertility).",
+        "Census 2011 counted about 1,210 million; mid-2022 estimate about 1,412 million (per Park 27th ed.).",
+        "1921 is the 'big divide': after it, each decade added more people than the last.",
+        "Population doubled from 1901 (238 million) to 1961, and doubled again by 1991 in only 30 years.",
+        "Decadal growth was highest around 1961–1981 (about 24–25%) and fell to 17.6% in 2001–2011.",
+        "Uttar Pradesh, Maharashtra and Bihar are the three most populous states.",
+        "States are grouped by TFR: very high focus (TFR 3.0 or more), high focus (above 2.1 but below 3.0) and non-high focus (2.1 or less).",
+        "Southern states are at or below replacement fertility; high-fertility northern states will largely decide when India stabilises."
+      ],
+      "cards": [
+        {"f": "Why is 1921 called the 'big divide'?", "b": "From then on, each decade added a larger absolute number of people than before."},
+        {"f": "India's share of world land vs population?", "b": "About 2.4% of land, about 17.5% of people."},
+        {"f": "TFR cut-off for a 'very high focus' state?", "b": "3.0 or above."}
+      ],
+      "quiz": [
+        {"q": "Which of these is a vital statistic rather than a population statistic?", "o": ["Sex ratio", "Density", "Dependency ratio", "Birth rate"], "a": 3, "why": "Birth rate measures a vital event; the others describe the population's structure."}
+      ]
+    },
+    {
+      "h": "Age and sex composition, population pyramid and sex ratio",
+      "id": "age-sex",
+      "intro": "The age and sex make-up of a population decides its future births, workforce and care needs. A population pyramid shows this at a glance. India's sex ratio has long been unfavourable to women, a warning sign of gender discrimination.",
+      "points": [
+        "Population pyramid: males on one side, females on the other, youngest at the base.",
+        "Developing countries like India have a broad base and narrow top; developed countries (e.g. Switzerland) look more like a column.",
+        "Sex ratio in India = females per 1000 males (many other countries use males per 100 females).",
+        "Sex ratio at birth for India (2018–20) about 907; highest in Kerala (974), lowest in Uttarakhand (844) (per Park 27th ed.).",
+        "Child sex ratio (0–6 years) fell from 927 (2001) to 914 (2011), the lowest since 1961.",
+        "A low sex ratio points to son preference, neglect of girls, female foeticide and higher female mortality.",
+        "The share of children under 15 is falling while the elderly share is rising."
+      ],
+      "cards": [
+        {"f": "How is sex ratio defined in India?", "b": "Number of females per 1000 males."},
+        {"f": "Child sex ratio in Census 2011?", "b": "914 (0–6 years)."},
+        {"f": "Shape of India's pyramid?", "b": "Broad base, tapering top: typical of a young, growing population."},
+        {"f": "What is 'female deficit syndrome'?", "b": "A persistently low number of females relative to males, reflecting social bias against girls."}
+      ],
+      "quiz": [
+        {"q": "The child sex ratio in India refers to which age group?", "o": ["0–1 year", "0–4 years", "0–6 years", "0–14 years"], "a": 2, "why": "Census child sex ratio is measured for 0–6 years."}
+      ]
+    },
+    {
+      "h": "Dependency ratio",
+      "id": "dependency",
+      "intro": "The dependency ratio compares people usually too young or too old to work with the working-age group. It shows the burden carried by earners. Falling fertility first lowers it, opening a window called the demographic bonus.",
+      "points": [
+        "Total dependency ratio = (population 0–14 + population 65 and above) ÷ population 15–64 × 100.",
+        "It splits into young-age (0–14) and old-age (65+) dependency ratios.",
+        "Worked example (India, mid-2020): (26.2 + 6.6) ÷ 67.3 × 100 ≈ 48.7%.",
+        "Young-age ratio about 38.3% and old-age ratio about 9.8% for India in 2020 (per Park 27th ed.).",
+        "<b>Demographic bonus (dividend)</b>: the period when dependency falls because fewer children are born, before ageing pushes it up again.",
+        "<b>Demographic burden</b>: a rise in total dependency, mostly from more elderly people.",
+        "The ratio is crude: it ignores working elderly, working children and unemployed adults."
+      ],
+      "cards": [
+        {"f": "Formula for total dependency ratio?", "b": "(0–14 + 65+) / (15–64) × 100."},
+        {"f": "What is the demographic bonus?", "b": "A phase of low dependency after fertility falls, good for economic growth if used well."},
+        {"f": "What mainly drives demographic burden later?", "b": "A rising old-age dependency ratio."}
+      ],
+      "quiz": [
+        {"q": "A town has 300 children (0–14), 100 elderly (65+) and 800 adults (15–64). Total dependency ratio?", "o": ["33%", "40%", "50%", "60%"], "a": 2, "why": "(300 + 100) ÷ 800 × 100 = 50%."}
+      ]
+    },
+    {
+      "h": "Density of population, urbanization and family size",
+      "id": "density-urban",
+      "intro": "Density tells how crowded a land is, and urbanization tells how many live in towns. Family size in demography means the number of children a woman has borne, not the number of people in the house.",
+      "points": [
+        "Density = persons per square kilometre; India rose from 77 (1901) to 382 (2011) and about 464 in 2020.",
+        "Census 'urban' = statutory towns, plus places with at least 5,000 people, at least 390 persons per sq km (1000 per sq mile), clear urban features and three-quarters of adult men in non-farm work.",
+        "About one-third of Indians are urban (roughly 34.5% in 2019, per Park 27th ed.).",
+        "Town growth comes from natural increase plus rural-to-urban migration for jobs and services.",
+        "<b>Completed family size</b> = total children borne by a woman through her reproductive years; TFR approximates it.",
+        "The programme aims at a two-child norm to reach NRR = 1."
+      ],
+      "cards": [
+        {"f": "Density of population in Census 2011?", "b": "382 persons per sq km."},
+        {"f": "What does 'family size' mean in demography?", "b": "How many children a woman has given birth to so far."},
+        {"f": "Which indicator approximates completed family size?", "b": "Total fertility rate."}
+      ],
+      "quiz": [
+        {"q": "Completed family size is best estimated by:", "o": ["Crude birth rate", "General fertility rate", "Total fertility rate", "Net reproduction rate"], "a": 2, "why": "TFR sums fertility across all reproductive ages, giving children per woman."}
+      ]
+    },
+    {
+      "h": "Literacy and education",
+      "id": "literacy",
+      "intro": "Education, especially of women, is closely tied to lower fertility and better health. Census counts someone literate only if they can read as well as write, with understanding, in some language.",
+      "points": [
+        "From Census 1991 onward literacy is measured among people aged 7 years and above.",
+        "Crude literacy rate = literates ÷ total population × 100.",
+        "Effective literacy rate = literates aged 7+ ÷ population aged 7+ × 100.",
+        "Census 2011: overall 74.04%, males 82.14%, females 65.46%.",
+        "Kerala tops (about 93.9%); Bihar is lowest among states (about 63.8%).",
+        "The number of illiterates fell by about 31 million between 2001 and 2011, and the gender gap narrowed."
+      ],
+      "cards": [
+        {"f": "Who is literate in the census?", "b": "Someone aged 7 or more who can both read and write, with understanding, in some language."},
+        {"f": "Effective vs crude literacy rate?", "b": "Effective uses population aged 7+ as denominator; crude uses the whole population."},
+        {"f": "India's literacy rate, Census 2011?", "b": "74.04%."}
+      ],
+      "quiz": [
+        {"q": "A person who can read but not write is counted in the census as:", "o": ["Literate", "Semi-literate", "Illiterate", "Functionally literate"], "a": 2, "why": "Both reading and writing with understanding are required."}
+      ]
+    },
+    {
+      "h": "Life expectancy",
+      "id": "life-expectancy",
+      "intro": "Life expectancy at any age is the mean number of extra years a person can expect, if current death rates continue. It is one of the best single summaries of a country's health and development.",
+      "points": [
+        "Life expectancy at birth in India rose from about 24 years (1901) to about 64 (men) and 67 (women) by 2011.",
+        "Around 2020 Park gives India about 68 years for males and 70 for females (per Park 27th ed.).",
+        "Women outlive men in most countries.",
+        "Japan leads the world (about 81 years for men, 87 for women in 2020).",
+        "Longer lives mean planning services for chronic and old-age diseases."
+      ],
+      "cards": [
+        {"f": "Define life expectancy at birth.", "b": "Average years a newborn would live if current age-specific death rates stayed the same."},
+        {"f": "Which country leads in life expectancy (Park)?", "b": "Japan."}
+      ],
+      "quiz": [
+        {"q": "Life expectancy is calculated from:", "o": ["Birth rates", "A life table of age-specific death rates", "Census literacy", "Fertility rates"], "a": 1, "why": "It comes from life-table analysis of age-specific mortality."}
+      ]
+    },
+    {
+      "h": "Fertility",
+      "id": "fertility",
+      "intro": "Fertility means actual childbearing, as opposed to fecundity, the biological ability to bear children. A woman's reproductive span is roughly 15 to 45 years. Many social and economic factors push Indian fertility up or down.",
+      "points": [
+        "<b>Age at marriage</b>: earlier marriage means more births; the legal minimum is 18 for girls and 21 for boys (Child Marriage Restraint Act amendment, 1978).",
+        "<b>Duration of married life</b>: most births happen in the first 5–15 years of marriage, so family planning should start early.",
+        "<b>Spacing</b>: delaying each birth lowers total fertility.",
+        "<b>Education</b>: fertility falls with more schooling; NFHS-5 shows about one child more for women with no schooling than for high-school educated women.",
+        "<b>Economic status</b>: inverse relation; 'development is the best contraceptive' (Bucharest, 1974).",
+        "<b>Religion and caste</b>, <b>nutrition</b>, <b>family planning</b> and customs such as breastfeeding and widow remarriage also matter."
+      ],
+      "cards": [
+        {"f": "Fertility vs fecundity?", "b": "Fertility = actual births; fecundity = physiological capacity to reproduce."},
+        {"f": "Legal age at marriage in India (Park)?", "b": "18 years for females, 21 for males."},
+        {"f": "Slogan from the 1974 Bucharest conference?", "b": "Development is the best contraceptive."}
+      ],
+      "quiz": [
+        {"q": "Which factor has an inverse relationship with fertility?", "o": ["Early marriage", "Female education", "Universality of marriage", "Son preference"], "a": 1, "why": "More schooling for women is linked to fewer children."}
+      ]
+    },
+    {
+      "h": "Fertility related statistics",
+      "id": "fertility-stats",
+      "intro": "Fertility can be measured crudely or precisely depending on the denominator. The narrower the denominator is to women actually at risk of childbirth, the better the measure. Stillbirths and abortions are left out of fertility measures.",
+      "points": [
+        "Crude birth rate uses the whole mid-year population, so it is a weak measure of fertility.",
+        "GFR restricts the denominator to women aged 15–44 (or 49); GMFR restricts it further to married women.",
+        "TFR = 5 × sum of 5-year ASFRs ÷ 1000; it gives children per woman.",
+        "GRR counts only daughters and assumes no mortality; NRR counts daughters and allows for mortality.",
+        "<b>NRR = 1</b> means each woman is replaced by one daughter: roughly the two-child norm.",
+        "Child–woman ratio is used where birth registration is poor, using census data.",
+        "India's CBR fell from about 49 (1901–11) to about 19 (2020); TFR fell from 3.6 (1991) to 2.0 (2020) (per Park 27th ed.)."
+      ],
+      "table": {"head": ["Indicator", "Numerator", "Denominator"], "rows": [["Crude birth rate", "Live births in year", "Mid-year population (× 1000)"], ["General fertility rate", "Live births in year", "Women 15–44/49 (× 1000)"], ["General marital fertility rate", "Live births in year", "Married women 15–49 (× 1000)"], ["Age-specific fertility rate", "Births to women of an age group", "Women in that age group (× 1000)"], ["Total fertility rate", "5 × sum of ASFRs", "÷ 1000 (children per woman)"], ["Gross reproduction rate", "5 × sum of ASFRs for female births", "÷ 1000 (daughters per woman, no deaths)"], ["Net reproduction rate", "Daughters a newborn girl will bear", "Allowing for mortality"], ["Child–woman ratio", "Children 0–4 years", "Women 15–44/49 (× 1000)"], ["Abortion ratio", "Abortions", "Live births in same period"]]},
+      "cards": [
+        {"f": "Why is GFR better than CBR?", "b": "Its denominator is limited to women of childbearing age."},
+        {"f": "What does NRR = 1 mean?", "b": "Replacement level: each woman leaves one daughter; about the two-child norm."},
+        {"f": "GRR vs NRR?", "b": "GRR ignores mortality; NRR takes mortality of daughters into account."},
+        {"f": "Which measure uses no birth registration data?", "b": "Child–woman ratio (from census)."}
+      ],
+      "match": {"q": "Match the fertility indicator to its denominator", "pairs": [["Crude birth rate", "Total mid-year population"], ["General fertility rate", "Women aged 15–44/49"], ["General marital fertility rate", "Married women 15–49"], ["Child–woman ratio", "Women of childbearing age (children 0–4 on top)"]]},
+      "quiz": [
+        {"q": "ASFRs (per 1000) for seven 5-year groups sum to 400. What is the TFR?", "o": ["0.4", "2.0", "4.0", "20"], "a": 1, "why": "TFR = 5 × 400 ÷ 1000 = 2.0 children per woman."},
+        {"q": "Which indicator is regarded as the demographic goal for population stabilisation?", "o": ["CBR of 21", "NRR of 1", "GFR of 100", "GRR of 2"], "a": 1, "why": "NRR = 1 signals replacement-level fertility."}
+      ]
+    },
+    {
+      "h": "Family planning",
+      "id": "family-planning",
+      "intro": "Family planning is much wider than birth control. It is a voluntary way of life that helps couples have wanted children at the right time and avoid unwanted ones. It protects the health of mothers, foetuses and children.",
+      "points": [
+        "Aims: avoid unwanted births, bring about wanted births, space pregnancies, time births to parental age and decide the number of children.",
+        "Recognised as a basic human right at Tehran (1968) and reaffirmed at Bucharest (1974).",
+        "Scope (WHO) includes spacing, infertility advice, parenthood and sex education, cervical cancer screening, genetic and marriage counselling, pregnancy tests and adoption services.",
+        "Maternal risk rises with each pregnancy beyond the third and with age below 20 or above 30–35.",
+        "A birth interval of 2–3 years lowers child mortality and malnutrition.",
+        "<b>Eligible couple</b>: currently married, wife aged 15–45; about 150–180 per 1000 population in India.",
+        "<b>Couple protection rate (CPR)</b>: % of eligible couples effectively protected by an approved method; CPR above 60% is needed to reach NRR = 1.",
+        "Target couples, once those with 2–3 children, now include newly married couples, so 'eligible couple' is the preferred term."
+      ],
+      "cards": [
+        {"f": "Who is an eligible couple?", "b": "A currently married couple with the wife aged 15–45 years."},
+        {"f": "CPR needed for NRR = 1?", "b": "More than 60%."},
+        {"f": "Recommended birth interval for child survival?", "b": "2–3 years."},
+        {"f": "Symbol of the Indian programme?", "b": "The inverted red triangle."},
+        {"f": "Basic document for organising FP work?", "b": "The eligible couple register."}
+      ],
+      "quiz": [
+        {"q": "Couple protection rate is defined as the percentage of:", "o": ["All couples using condoms", "Eligible couples effectively protected by an approved method", "Women sterilised", "Married women aged 15–49 using any method"], "a": 1, "why": "CPR refers to eligible couples effectively protected by approved methods."},
+        {"q": "A village has 1000 people. Roughly how many eligible couples would you expect?", "o": ["20–40", "60–80", "150–180", "300–350"], "a": 2, "why": "Park estimates about 150–180 eligible couples per 1000 population."}
+      ]
+    },
+    {
+      "h": "National Population Policy 2000",
+      "id": "npp-2000",
+      "intro": "India's first population policy came in 1976 and was revised in 1977, when the programme was renamed Family Welfare. NPP 2000 dropped targets in favour of voluntary, informed choice and a broad reproductive and child health package.",
+      "points": [
+        "Immediate aim: meet the unmet need for contraception, health infrastructure and RCH services.",
+        "Medium-term aim: bring TFR to replacement level by 2010; long-term: stable population by 2045 consistent with growth and environment.",
+        "Goals for 2010 included IMR below 30 per 1000 live births and MMR below 100 per 100,000 live births.",
+        "Also: 80% institutional deliveries, 100% deliveries by trained persons, and 100% registration of births, deaths, marriages and pregnancies.",
+        "Free, compulsory schooling up to age 14 and dropouts below 20%.",
+        "Promote marriage of girls not before 18 and preferably after 20.",
+        "Implemented through panchayats and nagar palikas; the 2011 census showed the 2010 population goal was missed (per Park 27th ed.)."
+      ],
+      "cards": [
+        {"f": "NPP 2000 target for IMR by 2010?", "b": "Below 30 per 1000 live births."},
+        {"f": "NPP 2000 target for MMR by 2010?", "b": "Below 100 per 100,000 live births."},
+        {"f": "Key shift in NPP 2000?", "b": "Target-free approach with informed, voluntary choice."},
+        {"f": "Long-term objective of NPP 2000?", "b": "Stable population by 2045."}
+      ],
+      "quiz": [
+        {"q": "NPP 2000 aimed at what percentage of institutional deliveries by 2010?", "o": ["50%", "60%", "80%", "100%"], "a": 2, "why": "The goal was 80% institutional and 100% trained-attendant deliveries."}
+      ]
+    },
+    {
+      "h": "Contraceptive methods",
+      "id": "contraceptive-methods",
+      "intro": "No single contraceptive suits everyone, so the 'ideal contraceptive' is a myth. Programmes instead offer a 'cafeteria' of choices. Methods split into spacing (temporary) and terminal (permanent) groups.",
+      "points": [
+        "An ideal method would be safe, effective, cheap, reversible, long-acting, independent of coitus and need little supervision: none meets all.",
+        "Spacing methods: barrier, intrauterine devices, hormonal, post-conceptional and miscellaneous methods.",
+        "Terminal methods: male sterilization (vasectomy) and female sterilization (tubectomy).",
+        "Real-world effectiveness depends on correct, continued use, not just the method itself.",
+        "Barrier methods (especially condoms) also protect against STIs."
+      ],
+      "cards": [
+        {"f": "What is the 'cafeteria approach'?", "b": "Offering all methods so each person chooses what suits them."},
+        {"f": "Two broad groups of contraceptives?", "b": "Spacing methods and terminal methods."},
+        {"f": "Which method also protects against STIs?", "b": "Condom (barrier method)."}
+      ],
+      "match": {"q": "Match each method to its group", "pairs": [["Condom", "Barrier"], ["Cu-T 380A", "Intrauterine device"], ["DMPA injection", "Hormonal"], ["Menstrual regulation", "Post-conceptional"], ["Vasectomy", "Terminal"]]},
+      "quiz": [
+        {"q": "Which is a terminal method?", "o": ["Centchroman", "Tubectomy", "Progestasert", "Diaphragm"], "a": 1, "why": "Tubectomy permanently ends fertility."}
+      ]
+    },
+    {
+      "h": "Barrier methods",
+      "id": "barrier",
+      "intro": "Barrier methods stop sperm from reaching the ovum by a physical or chemical block. They are safe, used only when needed, and condoms add protection against sexually transmitted infections.",
+      "points": [
+        "Physical barriers: condom (Nirodh), diaphragm (Dutch cap), cervical cap, vaginal sponge.",
+        "Chemical barriers: spermicidal foams, creams, jellies and suppositories.",
+        "Condom: cheap, easy, no side effects, protects against STIs/HIV; may slip or tear, and a fresh one is needed each time.",
+        "Condom failure rates vary a lot; with careful use at every act they can be as low as 2–3 per 100 woman-years.",
+        "Diaphragm: used with spermicide and left in at least 6 hours after intercourse; failure about 6–12 per 100 woman-years.",
+        "Vaginal sponge: polyurethane with spermicide; used alone, chemical methods have high failure rates."
+      ],
+      "cards": [
+        {"f": "Minimum time to keep a diaphragm in after sex?", "b": "At least 6 hours."},
+        {"f": "Condom brand supplied free in India?", "b": "Nirodh."},
+        {"f": "Main advantage of condoms over other spacing methods?", "b": "Protection against STIs including HIV."}
+      ],
+      "quiz": [
+        {"q": "A diaphragm should always be used together with:", "o": ["Condom", "Spermicidal jelly", "Oral pill", "IUD"], "a": 1, "why": "The diaphragm holds spermicide against the cervix."}
+      ]
+    },
+    {
+      "h": "Intra uterine devices",
+      "id": "iud",
+      "intro": "IUDs are small devices placed in the uterus for long-term, reversible spacing. They have moved from inert plastic loops to copper and then hormone-releasing devices. Once inserted they need no daily action.",
+      "points": [
+        "First generation (inert): Lippes loop. Second generation (copper): Cu-7, Cu-T 200, Cu-T 220C, Cu-T 380A, Nova-T, Multiload 250/375. Third generation (hormonal): Progestasert, LNG-IUS.",
+        "Numbers in the names give the copper surface area in sq mm.",
+        "Cu-T 380A is approved for 10 years (India: IUCD 380A for 10 years, IUCD 375 for 5 years).",
+        "Action: local foreign-body reaction and copper ions that impair sperm and implantation; hormonal IUDs also thicken cervical mucus.",
+        "Best time to insert: during or soon after menstruation, or post-partum (PPIUCD) and post-abortion.",
+        "Common problems: bleeding (commonest reason for removal), pain, pelvic infection, uterine perforation, expulsion, and ectopic pregnancy if it fails.",
+        "Avoid with suspected pregnancy, pelvic inflammatory disease, unexplained vaginal bleeding, or genital cancer.",
+        "A copper IUD inserted within 5 days of unprotected sex also works as emergency contraception."
+      ],
+      "cards": [
+        {"f": "How long is Cu-T 380A approved for?", "b": "10 years."},
+        {"f": "Commonest side effect of IUDs?", "b": "Increased or irregular vaginal bleeding."},
+        {"f": "What does '380' in Cu-T 380A mean?", "b": "380 sq mm of copper surface area."},
+        {"f": "Example of a third-generation IUD?", "b": "Progestasert or levonorgestrel IUD (LNG-IUS)."}
+      ],
+      "match": {"q": "Match the IUD to its generation", "pairs": [["Lippes loop", "First (inert)"], ["Cu-T 380A", "Second (copper)"], ["Progestasert", "Third (hormonal)"]]},
+      "quiz": [
+        {"q": "Which is an absolute contraindication to IUD insertion?", "o": ["Previous caesarean", "Active pelvic inflammatory disease", "Nulliparity", "Breastfeeding"], "a": 1, "why": "Inserting a device into an infected pelvis risks serious spread of infection."},
+        {"q": "The most common reason women have an IUD removed is:", "o": ["Perforation", "Expulsion", "Bleeding", "Ectopic pregnancy"], "a": 2, "why": "Bleeding and pain are the leading causes of removal."}
+      ]
+    },
+    {
+      "h": "Hormonal contraceptives",
+      "id": "hormonal",
+      "intro": "Hormonal methods use synthetic oestrogen and/or progestogen to stop ovulation or make the genital tract hostile to sperm. They come as pills, injections, implants and rings. India's basket also includes the non-hormonal weekly pill Centchroman.",
+      "points": [
+        "Combined pill (Mala-N free; Mala-D socially marketed): levonorgestrel 0.15 mg + ethinyl oestradiol 0.03 mg; 21 active tablets and 7 iron tablets.",
+        "Combined pill works mainly by suppressing ovulation; it is highly effective when taken correctly.",
+        "Benefits include less anaemia, fewer ovarian cysts and lower ovarian and endometrial cancer risk; risks include thromboembolism, especially in smokers over 35.",
+        "Progestogen-only pill suits breastfeeding mothers but must be taken at the same time daily.",
+        "Emergency contraception: levonorgestrel within 72 hours (Park gives 0.75 mg, repeated after 12 hours; a single 1.5 mg dose is now standard), or a copper IUD within 5 days.",
+        "DMPA (Antara): 150 mg intramuscularly every 3 months; NET-EN every 2 months.",
+        "Implants (e.g. Norplant) give over 5 years of reversible protection.",
+        "Centchroman (Chhaya): non-steroidal; twice a week for the first 3 months, then once a week."
+      ],
+      "cards": [
+        {"f": "Dose and interval of DMPA?", "b": "150 mg IM every 3 months."},
+        {"f": "How is Chhaya taken?", "b": "Twice weekly for 3 months, then once weekly."},
+        {"f": "Time window for hormonal emergency contraception?", "b": "Within 72 hours of unprotected sex."},
+        {"f": "Which pill is preferred during breastfeeding?", "b": "Progestogen-only pill."},
+        {"f": "Under which programme is injectable MPA provided?", "b": "Antara programme."}
+      ],
+      "quiz": [
+        {"q": "Main mode of action of the combined oral pill:", "o": ["Spermicidal action", "Inhibition of ovulation", "Blocking the fallopian tube", "Foreign-body reaction"], "a": 1, "why": "Oestrogen and progestogen suppress the mid-cycle hormone surge that triggers ovulation."},
+        {"q": "Centchroman differs from most pills because it is:", "o": ["A daily pill", "Non-steroidal", "An injectable", "A male pill"], "a": 1, "why": "Centchroman is a non-hormonal (non-steroidal) oral contraceptive."}
+      ]
+    },
+    {
+      "h": "Post-conceptional methods",
+      "id": "post-conceptional",
+      "intro": "These methods end an early pregnancy rather than prevent it. They include menstrual regulation, menstrual induction and abortion, and are governed in India by the MTP Act.",
+      "points": [
+        "Menstrual regulation: aspiration of uterine contents within 6–14 days of a missed period.",
+        "Menstrual induction: prostaglandin placed in the uterus to bring on bleeding.",
+        "Abortion may be spontaneous or induced; unsafe induced abortion is a major cause of maternal death.",
+        "Early (first-trimester) abortion is far safer than late abortion."
+      ],
+      "cards": [
+        {"f": "Time frame for menstrual regulation?", "b": "Within 6–14 days of a missed period."},
+        {"f": "Drug used in menstrual induction?", "b": "Prostaglandin F2α, instilled into the uterus."}
+      ],
+      "quiz": [
+        {"q": "Menstrual regulation is done by:", "o": ["Oral pills", "Aspiration of uterine contents", "Laparoscopy", "Dilatation and curettage in the second trimester"], "a": 1, "why": "It is aspiration of the uterine contents shortly after a missed period."}
+      ]
+    },
+    {
+      "h": "The Medical Termination of Pregnancy Act 1971",
+      "id": "mtp-act",
+      "intro": "India legalised abortion under defined conditions through the MTP Act 1971, in force from 1 April 1972. The Act sets out when a pregnancy may be ended, who can do it and where. Later amendments extended the time limit.",
+      "points": [
+        "Grounds: medical (risk to the woman's life or health), eugenic (serious foetal abnormality), humanitarian (pregnancy after rape), socio-economic, and failure of a contraceptive.",
+        "Original limit: 20 weeks; amended (Park dates it to 2020; the MTP Amendment Act was passed in 2021) to allow up to 24 weeks for special categories.",
+        "A 2022 Supreme Court ruling extended the 20–24 week provision for change in marital status to unmarried women as well.",
+        "Only a registered medical practitioner with prescribed experience or training in obstetrics and gynaecology may perform it.",
+        "Place: a government hospital or a site approved by government or a district-level committee.",
+        "Consent of the woman alone is needed; a guardian consents if she is under 18 or mentally ill.",
+        "The Act helps cut deaths from illegal abortion and offers a chance to start contraception."
+      ],
+      "cards": [
+        {"f": "When did the MTP Act come into force?", "b": "1 April 1972."},
+        {"f": "Whose consent is required for MTP of an adult?", "b": "Only the woman's."},
+        {"f": "Upper limit after the amendment (special categories)?", "b": "24 weeks."},
+        {"f": "Three things the MTP Act lays down?", "b": "When a pregnancy can be ended, who can do it, and where."}
+      ],
+      "quiz": [
+        {"q": "Which is NOT a ground for MTP under the Act?", "o": ["Pregnancy from rape", "Contraceptive failure in a married woman", "Sex of the foetus", "Risk to the mother's life"], "a": 2, "why": "Sex selection is illegal (PCPNDT Act) and is not a ground for MTP."}
+      ]
+    },
+    {
+      "h": "Miscellaneous (natural methods)",
+      "id": "natural-methods",
+      "intro": "Some methods need no devices or drugs. They depend on the couple's motivation and knowledge of the menstrual cycle, so failure rates are high.",
+      "points": [
+        "Abstinence and coitus interruptus (withdrawal): free but unreliable, as pre-ejaculate may contain sperm.",
+        "Safe period (calendar/rhythm method): ovulation occurs 12–16 days before the next period.",
+        "Fertile window = shortest cycle − 18 days to longest cycle − 10 days.",
+        "Basal body temperature rises by about 0.3–0.5 °C after ovulation.",
+        "Cervical mucus (Billings) method: clear, slippery mucus marks the fertile days.",
+        "Breastfeeding (lactational amenorrhoea) gives some protection in the early months after birth."
+      ],
+      "cards": [
+        {"f": "Cycles vary from 26 to 31 days. Fertile period?", "b": "Day 8 (26 − 18) to day 21 (31 − 10)."},
+        {"f": "Formula for first fertile day?", "b": "Shortest cycle minus 18."},
+        {"f": "Formula for last fertile day?", "b": "Longest cycle minus 10."}
+      ],
+      "quiz": [
+        {"q": "A woman's cycles range from 28 to 32 days. Her fertile period by the calendar method is:", "o": ["Day 8–20", "Day 10–22", "Day 12–24", "Day 14–18"], "a": 1, "why": "28 − 18 = 10 and 32 − 10 = 22."}
+      ]
+    },
+    {
+      "h": "Terminal methods",
+      "id": "terminal",
+      "intro": "Sterilization is the most popular method in India and is meant to be permanent. It suits couples who have completed their family. Female sterilization far outnumbers vasectomy, though vasectomy is simpler and safer.",
+      "points": [
+        "Vasectomy: at least 1 cm of each vas is removed and the ends tied and turned back to prevent rejoining.",
+        "The man is not sterile immediately: about 30 ejaculations (or until semen is sperm-free) must pass, so another method is used meanwhile.",
+        "Non-scalpel vasectomy: no incision, no stitches, faster recovery.",
+        "Vasectomy does not reduce sperm production or hormones; failure is mostly due to recanalisation.",
+        "Female sterilization: laparoscopy (gas-filled abdomen, rings/clips on tubes) or minilaparotomy (2.5–3 cm incision, local anaesthesia, suited to post-partum).",
+        "Government compensation schemes cover wage loss for acceptors (per Park 27th ed.; check current rates)."
+      ],
+      "cards": [
+        {"f": "When is a man sterile after vasectomy?", "b": "After about 30 ejaculations / when semen shows no sperm."},
+        {"f": "Length of vas removed in vasectomy?", "b": "At least 1 cm."},
+        {"f": "Which tubectomy method suits the post-partum period?", "b": "Minilaparotomy."},
+        {"f": "What is NSV?", "b": "Non-scalpel vasectomy: no incision, no stitches."}
+      ],
+      "quiz": [
+        {"q": "After vasectomy, the couple should use another method until:", "o": ["The wound heals (1 week)", "Semen analysis shows no sperm", "One month passes", "The next menstrual period"], "a": 1, "why": "Stored sperm remain in the tract until about 30 ejaculations have cleared them."}
+      ]
+    },
+    {
+      "h": "Evaluation of contraceptive methods",
+      "id": "pearl-index",
+      "intro": "How well a contraceptive works is judged by counting unplanned pregnancies during its use. The Pearl index is the classic measure; life-table analysis is more refined.",
+      "points": [
+        "<b>Pearl index</b> = failures per 100 woman-years (HWY) of exposure.",
+        "Formula: (total accidental pregnancies × 1200) ÷ total months of exposure.",
+        "Pearl index hides the fall in failure rates over time, since most failures happen early.",
+        "Life-table analysis gives failure rates for each month of use and handles different durations fairly."
+      ],
+      "cards": [
+        {"f": "Pearl index formula?", "b": "Accidental pregnancies × 1200 ÷ total months of exposure."},
+        {"f": "Unit of the Pearl index?", "b": "Failures per 100 woman-years (HWY)."},
+        {"f": "Better alternative to Pearl index?", "b": "Life-table analysis."}
+      ],
+      "quiz": [
+        {"q": "100 women use a method for 12 months each; 3 become pregnant. Pearl index?", "o": ["0.3", "3", "12", "36"], "a": 1, "why": "3 × 1200 ÷ 1200 months = 3 per 100 woman-years."}
+      ]
+    },
+    {
+      "h": "Delivery system",
+      "id": "delivery-system",
+      "intro": "Family planning is delivered through the general health system, funded fully by the Centre as a centrally sponsored scheme. Village-level workers such as ASHAs carry services to the doorstep.",
+      "points": [
+        "Centre funds 100% and controls planning, training, research and evaluation.",
+        "Services flow from district hospitals and CHCs down to PHCs, sub-centres and ASHAs.",
+        "Spacing basket: Mala-N, Chhaya, condoms, IUCD 380A (10 years) and 375 (5 years), injectable MPA (Antara).",
+        "Limiting methods: minilap, laparoscopic tubectomy, conventional and non-scalpel vasectomy; plus emergency pills.",
+        "ASHAs get incentives for delaying the first birth 2 years after marriage and spacing 3 years after the first child (ESB scheme).",
+        "Home delivery of contraceptives by ASHAs and pregnancy test kits at sub-centres.",
+        "<b>Mission Parivar Vikas</b>: launched in 146 high-TFR districts to boost access to contraception (per Park 27th ed.)."
+      ],
+      "cards": [
+        {"f": "Spacing target under the ESB scheme?", "b": "2 years after marriage; 3 years after the first child."},
+        {"f": "Where was Mission Parivar Vikas launched?", "b": "146 high-TFR districts."},
+        {"f": "IUCD 375 protects for how long?", "b": "5 years."}
+      ],
+      "quiz": [
+        {"q": "Mission Parivar Vikas targets districts with:", "o": ["High IMR", "High TFR", "Low sex ratio", "High HIV prevalence"], "a": 1, "why": "It focuses on districts with high total fertility rates."}
+      ]
+    },
+    {
+      "h": "Sociology of family planning",
+      "id": "sociology",
+      "intro": "The family is society's basic unit, and its size affects living standards. Unchecked growth swallows the gains of development. Acceptance of family planning depends on culture, religion, education and women's status.",
+      "points": [
+        "Rapid growth absorbs the gains of five-year plans in basic consumption.",
+        "Son preference, customs and belief that children are God's gift slow acceptance.",
+        "Women's education and status are strong drivers of small families.",
+        "Communication and motivation work best through trusted local workers."
+      ],
+      "cards": [
+        {"f": "Why does population growth hurt development?", "b": "Extra people use up the gains of development in basic needs."},
+        {"f": "A major social barrier to small families in India?", "b": "Son preference."}
+      ],
+      "quiz": [
+        {"q": "Which social change most strongly favours small families?", "o": ["Early marriage", "Female education", "Joint family", "Son preference"], "a": 1, "why": "Educated women marry later and want fewer children."}
+      ]
+    },
+    {
+      "h": "Voluntary organizations",
+      "id": "voluntary-orgs",
+      "intro": "Non-governmental and international agencies support India's family welfare work with funds, research and outreach.",
+      "points": [
+        "Family Planning Association of India (FPAI) is a leading national voluntary body.",
+        "International partners include UNFPA, USAID, WHO, UNICEF and the World Bank.",
+        "NGOs help reach urban slums, tribal and hill areas where government services are thin."
+      ],
+      "cards": [
+        {"f": "UN agency for population activities?", "b": "UNFPA (United Nations Population Fund)."},
+        {"f": "Major Indian voluntary FP body?", "b": "Family Planning Association of India."}
+      ],
+      "quiz": [
+        {"q": "UNFPA is mainly concerned with:", "o": ["Food security", "Population and reproductive health", "Child labour", "Water supply"], "a": 1, "why": "UNFPA is the UN population and reproductive health agency."}
+      ]
+    },
+    {
+      "h": "National Family Welfare Programme",
+      "id": "nfwp",
+      "intro": "India was the first country in the world to launch an official family planning programme, in 1952. It has shifted from clinics to extension education, from targets to choice, and from family planning to reproductive and child health.",
+      "points": [
+        "1952: programme launched (clinic approach).",
+        "Third Plan (1961–66): family planning called the centre of planned development; extension education approach adopted.",
+        "1965: Lippes loop introduced; 1977: renamed Family Welfare Programme.",
+        "1996: target-free (community needs assessment) approach.",
+        "1997: merged into the Reproductive and Child Health (RCH) programme; now part of RMNCH+A under the National Health Mission.",
+        "Fertility fell from about 6 children per woman in the 1950s to about 2.2 by 2018 (per Park 27th ed.)."
+      ],
+      "cards": [
+        {"f": "Year India began its family planning programme?", "b": "1952, the first in the world."},
+        {"f": "When was it renamed Family Welfare Programme?", "b": "1977."},
+        {"f": "Target-free approach introduced in?", "b": "1996."}
+      ],
+      "order": {"q": "Put these milestones in order", "items": ["Programme launched (1952)", "Extension education approach (Third Plan)", "Lippes loop introduced (1965)", "Renamed Family Welfare (1977)", "Target-free approach (1996)", "RCH programme (1997)"]},
+      "quiz": [
+        {"q": "India's family planning programme started in:", "o": ["1947", "1952", "1965", "1977"], "a": 1, "why": "India launched the world's first official programme in 1952."}
+      ]
+    },
+    {
+      "h": "Evaluation of family planning",
+      "id": "evaluation",
+      "intro": "Evaluation compares what a programme achieved with agreed standards so it can be improved. A WHO Expert Committee (1975) described five types of evaluation.",
+      "points": [
+        "1. Evaluation of <b>need</b>: health, demographic and socio-economic need (e.g. high maternal mortality).",
+        "2. Evaluation of <b>plans</b>: are they feasible and adequate?",
+        "3. Evaluation of <b>performance</b>: services delivered, acceptors, continuation.",
+        "4. Evaluation of <b>impact</b>: effect on births, fertility and health.",
+        "5. Evaluation of <b>cost</b>: cost-effectiveness and cost-benefit.",
+        "Common performance indicators: acceptors by method, CPR, continuation rates; impact indicators: CBR, TFR, NRR."
+      ],
+      "cards": [
+        {"f": "Five types of FP evaluation (WHO 1975)?", "b": "Need, plans, performance, impact, cost."},
+        {"f": "An impact indicator of FP?", "b": "Fall in CBR or TFR."}
+      ],
+      "order": {"q": "Order the WHO types of family planning evaluation as listed", "items": ["Need", "Plans", "Performance", "Impact", "Cost"]},
+      "quiz": [
+        {"q": "A fall in the crude birth rate after a programme is an evaluation of:", "o": ["Need", "Plans", "Performance", "Impact"], "a": 3, "why": "Change in fertility is the programme's impact."}
+      ]
+    }
+  ]
+}

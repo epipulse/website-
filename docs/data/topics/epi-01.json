@@ -1,0 +1,265 @@
+{
+  "id": "epi-01",
+  "book": "gordis",
+  "n": 1,
+  "title": "Introduction",
+  "summary": "What epidemiology is, what it tries to achieve, and how classic observations by Semmelweis, Jenner and Snow turned population data into prevention.",
+  "news": ["epidemiology", "public health", "cholera", "smallpox", "hand hygiene", "non-communicable diseases", "prevention", "disease burden", "surveillance"],
+  "pages": "PDF pages 16–33",
+  "sections": [
+    {
+      "h": "What Is Epidemiology?",
+      "id": "what-is-epidemiology",
+      "intro": "Illness is not spread evenly across people. Some groups fall sick far more than others because of their genes, surroundings and habits. Epidemiology is the science that measures who gets ill, where and when, and then asks why.",
+      "points": [
+        "Core idea: health and disease are <b>not random</b> in a population; they follow patterns.",
+        "Epidemiology looks at <b>distribution</b> (person, place, time) and <b>determinants</b> (causes and risk factors).",
+        "The modern definition also includes <b>applying</b> the findings to control health problems, not just describing them.",
+        "Causes are usually a mix of genetic, environmental, behavioural and social factors acting together.",
+        "The unit of study is a <b>population</b>, while clinical medicine looks after the individual patient."
+      ],
+      "cards": [
+        {"f": "Two key words in the definition of epidemiology?", "b": "Distribution (who, where, when) and determinants (why)."},
+        {"f": "What makes the modern definition broader?", "b": "It adds the use of findings to control health problems in the community."},
+        {"f": "Population or patient: which is the epidemiologist's 'patient'?", "b": "The population or community."}
+      ],
+      "match": {"q": "Match the epidemiology question to what it studies", "pairs": [["Who is affected?", "Person"], ["Where are cases clustered?", "Place"], ["When did cases rise?", "Time"], ["Why did it happen?", "Determinants"]]},
+      "quiz": [
+        {"q": "Which statement best reflects the premise of epidemiology?", "o": ["Disease strikes people at random", "Disease follows patterns linked to identifiable factors", "Only genes decide who falls ill", "Epidemiology studies only infections"], "a": 1, "why": "Epidemiology rests on the idea that illness clusters in groups for reasons we can find."},
+        {"q": "The 'determinants' part of epidemiology refers to:", "o": ["Counting cases", "Drawing maps", "Factors that cause or influence disease", "Hospital records"], "a": 2, "why": "Determinants are the causes and risk factors behind the pattern."}
+      ]
+    },
+    {
+      "h": "Objectives of Epidemiology",
+      "id": "objectives",
+      "intro": "Epidemiology serves five practical aims. Each one feeds into planning and prevention. Remember them as Cause, Burden, Course, Evaluate, Policy.",
+      "points": [
+        "<b>Aetiology:</b> find the cause of a disease and its risk factors so we can prevent it.",
+        "<b>Extent:</b> measure how much illness a community carries, so services and staff can be planned.",
+        "<b>Natural history and prognosis:</b> describe how a disease runs its course, to compare against new treatments.",
+        "<b>Evaluation:</b> test whether preventive, therapeutic and health-care delivery measures actually work.",
+        "<b>Policy:</b> give a sound base for public policy and regulation on health and environment.",
+        "Indian example: NFHS and ICMR–INDIAB surveys estimate the burden of diabetes and anaemia, guiding programmes like NPCDCS/NP-NCD and Anaemia Mukt Bharat."
+      ],
+      "cards": [
+        {"f": "First objective of epidemiology?", "b": "To identify the cause (aetiology) and risk factors of disease."},
+        {"f": "Why measure the extent of disease?", "b": "To plan health services, facilities and workforce."},
+        {"f": "Why define natural history quantitatively?", "b": "It gives a baseline to judge whether new treatments or prevention improve outcomes."},
+        {"f": "Is epidemiology used for policy?", "b": "Yes, it provides evidence for laws and regulations, e.g. tobacco control."}
+      ],
+      "order": {"q": "Arrange the objectives in the order they are usually listed", "items": ["Identify aetiology and risk factors", "Measure the extent (burden) of disease", "Study natural history and prognosis", "Evaluate preventive and therapeutic measures", "Provide a base for public policy"]},
+      "quiz": [
+        {"q": "A study checks whether screening men with PSA improves survival. Which objective is this?", "o": ["Aetiology", "Burden", "Evaluation of interventions", "Natural history"], "a": 2, "why": "It is judging whether a preventive measure works."},
+        {"q": "Estimating how many dialysis units a state needs uses which objective?", "o": ["Extent of disease", "Aetiology", "Policy only", "Prognosis only"], "a": 0, "why": "Knowing the burden of kidney failure guides planning of facilities."}
+      ]
+    },
+    {
+      "h": "Changing Patterns of Community Health Problems",
+      "id": "changing-patterns",
+      "intro": "The main killers in a country change over time. In early 1900s USA, infections like pneumonia, tuberculosis and diarrhoea led the list. Today heart disease and cancer lead. India is now in the middle of the same shift.",
+      "points": [
+        "Over the last century, leading causes of death moved from <b>infectious</b> to <b>chronic non-communicable</b> diseases.",
+        "Heart disease and cancer now head the list in high-income countries; Alzheimer disease and unintentional injuries have also risen.",
+        "New problems such as HIV/AIDS and opioid overdoses can appear and climb the list quickly.",
+        "This shift is called the <b>epidemiologic transition</b>.",
+        "India faces a <b>double burden</b>: TB, dengue and diarrhoea persist while NCDs now cause most deaths.",
+        "Changing patterns mean public-health priorities and training must change too."
+      ],
+      "cards": [
+        {"f": "Top causes of death in the USA around 1900?", "b": "Infections: pneumonia/influenza, tuberculosis, diarrhoea/enteritis."},
+        {"f": "Top causes today in high-income countries?", "b": "Heart disease and cancer."},
+        {"f": "What is India's 'double burden'?", "b": "Continuing infectious disease alongside a rising load of chronic NCDs."}
+      ],
+      "quiz": [
+        {"q": "The move from infections to chronic disease as leading causes of death is called:", "o": ["Demographic dividend", "Epidemiologic transition", "Secular trend only", "Herd effect"], "a": 1, "why": "Epidemiologic transition describes this change in the disease pattern."}
+      ]
+    },
+    {
+      "h": "Epidemiology and Prevention",
+      "id": "epidemiology-and-prevention",
+      "intro": "A key use of epidemiology is prevention. Knowing risk factors lets us act before disease appears, or catch it early. Prevention is classed by when in the disease course we act.",
+      "points": [
+        "<b>Primary prevention:</b> stop disease from starting, e.g. immunisation, reducing salt, quitting tobacco.",
+        "<b>Secondary prevention:</b> detect disease early, before symptoms, when treatment works better, e.g. screening for cervical cancer with VIA or Pap smear.",
+        "<b>Tertiary prevention:</b> reduce complications and disability in people who already have clinical disease, e.g. rehabilitation after stroke.",
+        "Some diseases can be prevented even before the exact cause is known, if a risk factor is found (Snow and cholera).",
+        "Prevention needs evidence that the intervention works, which is itself an epidemiologic question."
+      ],
+      "cards": [
+        {"f": "Measles vaccination is which level of prevention?", "b": "Primary: it stops the disease from occurring."},
+        {"f": "Screening diabetics for retinopathy is which level?", "b": "Secondary: early detection before vision loss."},
+        {"f": "Physiotherapy after a stroke is which level?", "b": "Tertiary: limits disability from established disease."}
+      ],
+      "match": {"q": "Match the activity to the level of prevention", "pairs": [["Iodised salt", "Primary"], ["Mammography", "Secondary"], ["Cardiac rehabilitation", "Tertiary"], ["Helmet laws", "Primary"]]},
+      "quiz": [
+        {"q": "Oral cancer screening by visual inspection in a PHC is:", "o": ["Primary", "Secondary", "Tertiary", "Primordial"], "a": 1, "why": "It detects disease at an early stage, which is secondary prevention."},
+        {"q": "Which is tertiary prevention?", "o": ["Hepatitis B vaccine", "Foot care to prevent amputation in a diabetic with neuropathy", "Tobacco tax", "Pap smear"], "a": 1, "why": "The disease is already present; care aims to prevent disability."}
+      ]
+    },
+    {
+      "h": "Two Approaches to Prevention: A Different View",
+      "id": "two-approaches",
+      "intro": "Geoffrey Rose contrasted two strategies. We can target the few people at very high risk, or shift the whole population's risk a little. Surprisingly, the second often prevents more disease.",
+      "points": [
+        "<b>High-risk approach:</b> find people with high levels of a risk factor (e.g. very high BP) and treat them.",
+        "<b>Population approach:</b> lower the average level of the risk factor in everyone (e.g. salt reduction in packaged food).",
+        "Most cases often come from the large number of people at <b>moderate</b> risk, not the small high-risk group.",
+        "A small shift in the population mean can prevent more cases than treating only the top tail.",
+        "<b>Prevention paradox:</b> a measure that brings big benefit to the community may offer little to each individual.",
+        "Both approaches are complementary; India's salt and trans-fat regulations are population measures, while NCD screening at Ayushman Arogya Mandirs is high-risk."
+      ],
+      "cards": [
+        {"f": "What is the prevention paradox?", "b": "A population-wide measure gives large total benefit but little benefit to each person, so individuals may feel little motivation."},
+        {"f": "Why can the population approach prevent more cases?", "b": "Because most cases arise from the many people at average or moderate risk."},
+        {"f": "Example of a high-risk approach?", "b": "Statins for people with very high cardiovascular risk found at screening."}
+      ],
+      "quiz": [
+        {"q": "Reducing salt in all bread and namkeen is an example of:", "o": ["High-risk approach", "Population approach", "Tertiary prevention", "Case finding"], "a": 1, "why": "It shifts risk for everyone, not just high-risk people."},
+        {"q": "The prevention paradox means:", "o": ["Prevention never works", "Great community benefit but small individual benefit", "Only high-risk people benefit", "Treatment is better than prevention"], "a": 1, "why": "Many people each gain a little, adding up to a large total."}
+      ]
+    },
+    {
+      "h": "Epidemiologic Approach",
+      "id": "epidemiologic-approach",
+      "intro": "Epidemiologists work in two steps. First they check whether an exposure and a disease tend to go together. Then they ask whether that association is causal.",
+      "points": [
+        "<b>Step 1:</b> Observe whether an exposure and a disease occur together more often than chance (an association).",
+        "<b>Step 2:</b> Judge whether the association is causal, after ruling out chance, bias and confounding.",
+        "Comparisons are central: disease rates in exposed vs unexposed, or exposure levels in cases vs controls.",
+        "Data may come from existing records, from surveys, or from studies specially designed to answer the question.",
+        "Causal inference uses guidelines such as temporality, strength, dose–response and consistency (covered in Chapter 14)."
+      ],
+      "cards": [
+        {"f": "Two steps of the epidemiologic approach?", "b": "1) Find an association. 2) Decide whether it is causal."},
+        {"f": "Before calling an association causal, rule out…?", "b": "Chance, bias and confounding."}
+      ],
+      "order": {"q": "Put the epidemiologic approach in sequence", "items": ["Notice a pattern of disease", "Compare exposed and unexposed groups", "Find an association", "Rule out chance, bias and confounding", "Infer whether the link is causal"]},
+      "quiz": [
+        {"q": "Finding that smokers have more lung cancer proves causation by itself. True?", "o": ["Yes", "No, it shows an association first", "Only in cohort studies", "Only if p < 0.05"], "a": 1, "why": "An association must be tested further before concluding cause."}
+      ]
+    },
+    {
+      "h": "Epidemiology and Clinical Practice",
+      "id": "clinical-practice",
+      "intro": "Bedside medicine relies on population data more than we notice. Diagnosis, choice of treatment and prognosis all draw on epidemiologic evidence.",
+      "points": [
+        "<b>Diagnosis:</b> what counts as 'normal' for BP, glucose or Hb comes from population distributions.",
+        "<b>Prognosis:</b> telling a patient their likely outcome uses survival data from groups of similar patients.",
+        "<b>Treatment choice:</b> relies on results of randomised trials.",
+        "Knowing how common a disease is (prevalence) changes how likely a positive test is a true positive.",
+        "Clinical observations, such as a cluster of unusual cases, often start epidemiologic investigations (e.g. early reports of AIDS)."
+      ],
+      "cards": [
+        {"f": "How does epidemiology help define 'normal'?", "b": "By describing the distribution of values in healthy populations and outcomes at each level."},
+        {"f": "Source of prognosis figures given to patients?", "b": "Follow-up data on groups of patients with the same disease."}
+      ],
+      "quiz": [
+        {"q": "A doctor tells a patient that 80% of people with her stage of cancer live 5 years. This uses:", "o": ["Clinical intuition only", "Population-based survival data", "Laboratory data", "Genetics only"], "a": 1, "why": "Prognosis is estimated from groups of similar patients."}
+      ]
+    },
+    {
+      "h": "Ignáz Semmelweis and Childbed Fever",
+      "id": "semmelweis",
+      "intro": "In 1840s Vienna, one maternity clinic had far more deaths from childbed (puerperal) fever than the other. Semmelweis compared the two and traced the difference to doctors and students coming from autopsies. Handwashing with chlorinated lime cut deaths sharply.",
+      "points": [
+        "The <b>First Clinic</b> was staffed by doctors and students; the <b>Second Clinic</b> by midwives.",
+        "Maternal deaths were several times higher in the First Clinic.",
+        "A colleague died of a fever like childbed fever after a scalpel cut at autopsy, giving Semmelweis the clue.",
+        "He reasoned that 'cadaveric particles' on hands were carried to women in labour.",
+        "Handwashing in chlorinated lime solution before examining women brought mortality down dramatically.",
+        "His ideas were resisted at the time; poor hand hygiene among health workers remains a problem today, including in Indian hospitals."
+      ],
+      "cards": [
+        {"f": "What did the two Vienna clinics differ in?", "b": "Who worked there: doctors/students (First) vs midwives (Second)."},
+        {"f": "What intervention did Semmelweis introduce?", "b": "Handwashing with chlorinated lime before examining patients."},
+        {"f": "Epidemiologic lesson from Semmelweis?", "b": "Comparing rates between groups can reveal a cause and a cure even before the germ is identified."}
+      ],
+      "order": {"q": "Sequence Semmelweis's reasoning", "items": ["Notice higher deaths in the First Clinic", "Compare features of the two clinics", "Link deaths to staff coming from autopsies", "Introduce handwashing with chlorinated lime", "Observe a fall in maternal deaths"]},
+      "quiz": [
+        {"q": "Semmelweis's approach is a classic example of:", "o": ["Laboratory research", "Comparing disease rates between groups to find a cause", "Randomised trial", "Genetic study"], "a": 1, "why": "He compared mortality in two clinics and acted on the difference."}
+      ]
+    },
+    {
+      "h": "Edward Jenner and Smallpox",
+      "id": "jenner",
+      "intro": "Jenner noticed that milkmaids who had caught cowpox seemed protected from smallpox. In 1796 he tested this by inoculating a boy with cowpox and later exposing him to smallpox. This led to vaccination and, much later, global eradication.",
+      "points": [
+        "Observation: dairy workers with cowpox rarely got smallpox.",
+        "Jenner inoculated James Phipps with material from a cowpox lesion, then challenged him with smallpox; he did not fall ill.",
+        "The word 'vaccine' comes from <i>vacca</i>, Latin for cow.",
+        "Jenner acted without knowing viruses existed; the observation was enough to prevent disease.",
+        "WHO launched an intensified eradication drive in 1967; the last natural case occurred in Somalia in 1977 and eradication was declared in 1980.",
+        "India was declared smallpox-free in 1977 after intense search-and-containment work."
+      ],
+      "cards": [
+        {"f": "What clue did Jenner follow?", "b": "People who had cowpox seemed immune to smallpox."},
+        {"f": "When was smallpox declared eradicated?", "b": "1980, by the World Health Assembly."},
+        {"f": "Strategy that finished smallpox?", "b": "Surveillance with search and ring containment (vaccinating contacts)."}
+      ],
+      "quiz": [
+        {"q": "Jenner's work shows that prevention can succeed:", "o": ["Only after the agent is isolated", "Even before the agent is known", "Only with antibiotics", "Only through sanitation"], "a": 1, "why": "He prevented smallpox without knowing about viruses."}
+      ]
+    },
+    {
+      "h": "John Snow and Cholera",
+      "id": "snow",
+      "intro": "In 1850s London, John Snow linked cholera deaths to the water people drank. He compared households supplied by two water companies, one drawing sewage-polluted water from the Thames. Deaths were far higher among its customers.",
+      "points": [
+        "Snow first noted that cholera deaths were higher in low-lying areas near the river, which some took to support the miasma theory.",
+        "He mapped deaths around the <b>Broad Street pump</b> in Soho and argued the pump water was the source.",
+        "In a 'natural experiment', the Southwark & Vauxhall company drew water downstream (polluted) while Lambeth had moved upstream (cleaner).",
+        "Cholera death rates per 10,000 houses were many times higher for Southwark & Vauxhall customers.",
+        "Snow proposed a living agent spread by water, about 30 years before <i>Vibrio cholerae</i> was identified.",
+        "Lesson for India: safe water and sanitation (Jal Jeevan Mission, Swachh Bharat) remain the core of cholera control."
+      ],
+      "cards": [
+        {"f": "What did Snow compare?", "b": "Cholera deaths in houses supplied by two different water companies."},
+        {"f": "Why is it called a natural experiment?", "b": "Households were 'assigned' to water sources by circumstance, not by the researcher, yet otherwise similar."},
+        {"f": "What famous action is linked to Snow?", "b": "Removal of the handle of the Broad Street pump."}
+      ],
+      "quiz": [
+        {"q": "Snow's study of water companies most resembles:", "o": ["A case report", "A natural experiment comparing exposed and unexposed", "A randomised trial", "A cross-sectional survey of attitudes"], "a": 1, "why": "Exposure to polluted water varied naturally between otherwise similar households."},
+        {"q": "The first theory Snow had to counter was:", "o": ["Germ theory", "Miasma (bad air) theory", "Genetic theory", "Vector theory"], "a": 1, "why": "Many believed cholera came from foul air near the river."}
+      ]
+    },
+    {
+      "h": "When the Frequency of a Disease Declines, Who Deserves the Credit?",
+      "id": "who-deserves-credit",
+      "intro": "Deaths from TB, measles and many infections fell long before specific drugs or vaccines arrived. Better nutrition, housing and sanitation did much of the work. So we must be careful before crediting medical care for every decline.",
+      "points": [
+        "Tuberculosis death rates in England and Wales fell steadily from the mid-1800s, well before streptomycin and BCG.",
+        "Similar early declines were seen for measles, whooping cough, scarlet fever and rheumatic fever.",
+        "Social and environmental improvements (less crowding, better food, clean water) drove much of this fall.",
+        "Specific medical measures often added only a small further drop when they arrived.",
+        "Declines can also reflect changes in the organism's virulence or in how cases are recorded.",
+        "Lesson: evaluate interventions carefully, using proper comparisons, instead of assuming credit."
+      ],
+      "cards": [
+        {"f": "Did TB mortality start falling after antibiotics?", "b": "No, it was falling for decades before effective drugs and BCG."},
+        {"f": "Main drivers of early declines in infectious disease deaths?", "b": "Improved living standards: nutrition, housing, sanitation."}
+      ],
+      "quiz": [
+        {"q": "A falling trend in deaths from a disease:", "o": ["Always proves the new drug works", "May reflect social change, virulence or reporting changes", "Means the disease is eradicated", "Is never meaningful"], "a": 1, "why": "Several explanations compete; a proper comparison is needed."}
+      ]
+    },
+    {
+      "h": "Integrating Prevention and Treatment",
+      "id": "integrating",
+      "intro": "Prevention and treatment are often seen as rivals for money and attention. In reality they work as one continuum. Good health systems combine both.",
+      "points": [
+        "Treatment can itself prevent disease in others, e.g. treating TB cases cuts transmission; antiretroviral therapy reduces HIV spread.",
+        "Prevention reduces the number who need costly treatment.",
+        "Screening links the two: it finds disease early so treatment works better.",
+        "Epidemiology evaluates both types of intervention with the same tools.",
+        "India's Ayushman Bharat combines health and wellness centres (prevention, screening) with hospital insurance (treatment)."
+      ],
+      "cards": [
+        {"f": "Give an example where treatment is also prevention.", "b": "Treating sputum-positive TB patients reduces spread to contacts."},
+        {"f": "Why is splitting prevention and treatment unhelpful?", "b": "Both form one continuum of care and reinforce each other."}
+      ],
+      "quiz": [
+        {"q": "'Treatment as prevention' for HIV refers to:", "o": ["Vaccines", "ART reducing viral load and transmission", "Condom social marketing", "Screening blood"], "a": 1, "why": "Suppressing viral load with ART lowers onward transmission."}
+      ]
+    }
+  ]
+}

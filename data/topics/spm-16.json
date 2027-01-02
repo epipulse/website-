@@ -1,0 +1,174 @@
+{
+  "id": "spm-16",
+  "book": "park",
+  "n": 16,
+  "title": "Hospital Waste Management",
+  "summary": "What counts as bio-medical waste, who is put at risk by it, how it is treated and disposed of, and how India's Bio-Medical Waste Management Rules 2016 sort it into colour-coded bins.",
+  "news": ["biomedical waste", "bio-medical waste rules", "hospital waste", "healthcare waste", "incineration", "plasma pyrolysis", "needle stick injury", "sharps", "cpcb", "pollution control board", "covid-19 waste", "mercury", "cytotoxic drugs", "waste segregation", "medical plastic"],
+  "pages": "PDF pages 920–925",
+  "sections": [
+    {
+      "h": "Definition and sources of healthcare waste",
+      "id": "definition",
+      "intro": "Waste from hospitals and clinics can infect or injure people far more readily than household refuse, so it needs its own handling system. Indian law calls it <b>bio-medical waste</b>. Most of it is actually harmless; the danger lies in a smaller, hazardous fraction.",
+      "points": [
+        "Bio-medical waste (Indian definition, first framed in the 1998 Rules): any waste produced while diagnosing, treating or immunising humans or animals, in related research, or while making or testing biologicals.",
+        "Roughly <b>75–90%</b> of what a health facility throws away is general, non-risk waste, similar to domestic garbage (mostly from offices, kitchens and housekeeping).",
+        "The remaining <b>10–25%</b> is hazardous and can cause infection, injury or poisoning.",
+        "Generators include government and private hospitals, nursing homes, clinics of doctors and dentists, dispensaries and PHCs.",
+        "Also covered: blood banks, laboratories, mortuaries, animal houses, slaughter houses, vaccination centres, research bodies and biotechnology units.",
+        "Every such establishment falls under the Bio-Medical Waste (BMW) Rules."
+      ],
+      "cards": [
+        {"f": "What share of hospital waste is hazardous?", "b": "Only about 10–25%; the other 75–90% is general waste."},
+        {"f": "Three activities that make waste 'bio-medical' under the Indian definition?", "b": "Diagnosis, treatment or immunisation of humans or animals (plus related research and production or testing of biologicals)."},
+        {"f": "Is a slaughter house a bio-medical waste generator?", "b": "Yes. Slaughter houses and animal houses are both listed."}
+      ],
+      "quiz": [
+        {"q": "What proportion of waste from a healthcare facility is usually non-hazardous?", "o": ["10–25%", "30–40%", "50–60%", "75–90%"], "a": 3, "why": "Most hospital waste comes from administration and housekeeping and is like household waste."},
+        {"q": "Which of these is NOT named as a source of bio-medical waste?", "o": ["Blood bank", "Mortuary", "Vaccinating centre", "Textile mill"], "a": 3, "why": "A textile mill does not diagnose, treat or immunise, so its waste is industrial, not bio-medical."}
+      ]
+    },
+    {
+      "h": "Healthcare waste generation",
+      "id": "generation",
+      "intro": "How much waste a facility makes depends on its type, speciality, how many disposables it uses and how many patients are day-care. Poorer countries generate less per bed than rich ones. WHO gives a rough breakdown for planning where local surveys are lacking.",
+      "points": [
+        "WHO planning estimate: about <b>80%</b> general waste, <b>15%</b> pathological and infectious, <b>3%</b> chemical and pharmaceutical, <b>1%</b> sharps, and under 1% special waste (radioactive, cytotoxic, pressurised containers, broken thermometers, batteries).",
+        "The general 80% can go into the normal municipal waste stream.",
+        "A NEERI study of large hospitals in four Indian metros (1993–96) found general waste (food, sweepings) made up just over half, with paper and rags about 15% each and plastics about 10%.",
+        "A Bangalore survey: government hospitals produced ½ to 4 kg per bed daily, private hospitals ½ to 2 kg and nursing homes ½ to 1 kg.",
+        "In that city, nearly half the hospital waste was infectious, yet only about 30% of hospitals separated infectious from non-infectious waste (older survey; per Park 27th ed.; check current data)."
+      ],
+      "table": {"head": ["Waste type (WHO planning estimate)", "Approximate share"], "rows": [["General (non-risk)", "80%"], ["Pathological and infectious", "15%"], ["Chemical and pharmaceutical", "3%"], ["Sharps", "1%"], ["Special (radioactive, cytotoxic, pressurised cans, thermometers, batteries)", "< 1%"]]},
+      "cards": [
+        {"f": "Share of sharps in healthcare waste (WHO estimate)?", "b": "About 1%."},
+        {"f": "Share of pathological and infectious waste?", "b": "About 15%."},
+        {"f": "Which Indian institute studied hospital waste composition in the metros?", "b": "NEERI (National Environmental Engineering Research Institute), Nagpur."}
+      ],
+      "match": {"q": "Match the waste type to its approximate share", "pairs": [["General waste", "80%"], ["Pathological and infectious", "15%"], ["Chemical and pharmaceutical", "3%"], ["Sharps", "1%"]]},
+      "quiz": [
+        {"q": "According to WHO's planning estimate, chemical and pharmaceutical waste forms about:", "o": ["1%", "3%", "15%", "25%"], "a": 1, "why": "The WHO split is 80 / 15 / 3 / 1 / <1 for general, infectious, chemical-pharmaceutical, sharps and special waste."}
+      ]
+    },
+    {
+      "h": "Health hazards of healthcare waste",
+      "id": "hazards",
+      "intro": "Hospital waste is risky because it may carry germs, toxic chemicals, sharp objects, genotoxic drugs or radioactivity. Anyone who makes, handles or comes near badly managed waste can be harmed, not just hospital staff.",
+      "points": [
+        "Groups at risk: doctors, nurses, ward staff and maintenance workers; patients; visitors; laundry and waste-transport workers; and workers at landfills and incinerators, including ragpickers.",
+        "<b>Infectious waste and sharps</b>: germs enter through needle pricks, cuts, mucous membranes, breathing or swallowing. Transmission of <b>HIV, hepatitis B and hepatitis C</b> through such waste is well documented; drug-resistant bacteria add to the risk.",
+        "<b>Chemical and pharmaceutical waste</b>: many agents are toxic, corrosive, flammable or explosive. Disinfectants matter most because they are used in bulk and can form toxic by-products.",
+        "<b>Genotoxic (cytotoxic) waste</b>: harm depends on the drug's toxicity and how long and how much a worker is exposed; routes are inhaled dust or aerosols, skin absorption and contaminated food.",
+        "<b>Radioactive waste</b>: effects range from headache, dizziness and vomiting to serious illness, and it can damage genetic material.",
+        "<b>Public sensitivity</b>: people are deeply upset by the sight of hospital waste, especially body parts."
+      ],
+      "cards": [
+        {"f": "Three infections with strong evidence of spread through healthcare waste?", "b": "HIV, hepatitis B and hepatitis C."},
+        {"f": "Why are disinfectants singled out among chemical wastes?", "b": "They are used in large amounts, are often corrosive, and reactive ones can form highly toxic secondary compounds."},
+        {"f": "Main routes of exposure to genotoxic waste?", "b": "Breathing in dust or aerosols, absorption through skin, and eating food contaminated with cytotoxic material."},
+        {"f": "Besides health risk, what other concern does anatomical waste raise?", "b": "Public sensitivity: its visual impact upsets people."}
+      ],
+      "quiz": [
+        {"q": "The main route of exposure to genotoxic waste is:", "o": ["Needle-stick only", "Inhalation of dust or aerosols", "Vector bites", "Ionising radiation"], "a": 1, "why": "Park lists inhalation of dust or aerosols first, followed by skin absorption and ingestion."},
+        {"q": "Which worker group is exposed to hospital waste OUTSIDE the hospital?", "o": ["Ward nurses", "Operation theatre staff", "Landfill workers and ragpickers", "Pharmacists"], "a": 2, "why": "Waste-disposal sites expose landfill and incinerator workers and scavengers."}
+      ]
+    },
+    {
+      "h": "Treatment and disposal technologies for healthcare waste",
+      "id": "treatment",
+      "intro": "Incineration was long the default for hazardous hospital waste and is still common, but non-burn options are gaining ground. The right choice depends on the waste type, local resources and risk. Think of it as matching each waste stream to a method.",
+      "points": [
+        "<b>Incineration</b>: high-temperature dry oxidation that turns burnable organic waste into ash, sharply cutting volume and weight. Best for waste that cannot be reused, recycled or landfilled. Suitable waste burns well: heating value above 2000 kcal/kg (single-chamber) or 3500 kcal/kg (pyrolytic), combustible matter over 60%, non-combustible solids under 5%, fines under 20%, moisture under 30%.",
+        "Never incinerate: pressurised gas cylinders, large amounts of reactive chemicals, silver salts and X-ray or photographic waste, PVC and other halogenated plastics, waste rich in mercury or cadmium (broken thermometers, batteries), and sealed ampoules or those with heavy metals.",
+        "Three incinerator types: <b>double-chamber pyrolytic</b> (good for infectious waste), <b>single-chamber with static grate</b> (only if pyrolytic is unaffordable) and <b>rotary kiln</b> (high temperature; can break down genotoxic and heat-resistant chemicals).",
+        "<b>Chemical disinfection</b>: chemicals kill or inactivate germs (disinfection, not sterilisation). Best for liquid waste such as blood, urine, stools and hospital sewage.",
+        "<b>Wet thermal (steam) treatment</b>: shredded waste exposed to high-pressure steam, like an autoclave. Not for anatomical parts, carcasses, chemicals or drugs. <b>Screw-feed</b> dry heat in a rotating auger cuts volume by 80% and weight by 20–35%; fine for infectious waste and sharps, not for pathological, cytotoxic or radioactive waste.",
+        "<b>Microwave irradiation</b> at about 2450 MHz heats the water in waste so heat kills the microbes; its efficiency must be checked regularly with bacterial and viral tests.",
+        "<b>Land disposal</b>: never in open dumps. A sanitary landfill is acceptable when no treatment is possible because it isolates waste, is engineered in advance, is staffed, and covers waste daily.",
+        "<b>Inertization</b>: mix waste (mainly pharmaceuticals) with cement and lime so toxins cannot leach into water. Typical mix: 65% drug waste, 15% lime, 15% cement, 5% water."
+      ],
+      "table": {"head": ["Method", "Strength", "Weakness"], "rows": [
+        ["Rotary kiln", "Handles all infectious and most chemical and drug waste", "Costly to build and run"],
+        ["Pyrolytic incinerator", "Very high disinfection; suits infectious and most chemical waste", "Does not fully destroy cytotoxics; fairly costly"],
+        ["Single-chamber incinerator", "Good disinfection, big volume cut, cheap, simple to operate", "Heavy air pollution; slag and soot removal; poor on heat-resistant drugs"],
+        ["Drum or brick incinerator", "Very cheap; reduces bulk", "Kills only 99% of microbes; black smoke and toxic gases"],
+        ["Chemical disinfection", "Very effective when well run; some chemicals cheap", "Needs skilled staff; hazardous chemicals; unsuitable for drugs and chemicals"],
+        ["Wet thermal (autoclave)", "Environment friendly; low cost", "Shredders break down; not for anatomical, drug or chemical waste"],
+        ["Microwave", "Good disinfection; volume cut; environment friendly", "Fairly costly; maintenance problems"],
+        ["Encapsulation", "Simple, cheap, safe; works for drugs", "Not for non-sharp infectious waste"],
+        ["Safe burying", "Cheap", "Safe only with restricted access and precautions"],
+        ["Inertization", "Fairly cheap", "Not for infectious waste"]
+      ]},
+      "order": {"q": "Arrange the UNCED (1992) waste measures from first priority to last resort", "items": ["Prevent and minimise waste production", "Reuse or recycle as far as possible", "Treat by safe, environmentally sound methods", "Dispose of the final residue in a carefully designed landfill"]},
+      "cards": [
+        {"f": "Which incinerator can destroy genotoxic and heat-resistant chemicals?", "b": "The rotary kiln, because it runs at very high temperature."},
+        {"f": "Why should PVC not be incinerated?", "b": "It is a halogenated plastic; burning it releases toxic gases."},
+        {"f": "Typical inertization mix?", "b": "65% pharmaceutical waste, 15% lime, 15% cement, 5% water."},
+        {"f": "Chemical disinfection suits which waste best?", "b": "Liquid waste: blood, urine, stools, hospital sewage."},
+        {"f": "Volume and weight reduction by screw-feed technology?", "b": "About 80% by volume and 20–35% by weight."},
+        {"f": "Maximum moisture content for waste to be suitable for incineration?", "b": "Below 30%."}
+      ],
+      "quiz": [
+        {"q": "Which of the following should NOT be incinerated?", "o": ["Soiled dressings", "Human anatomical waste", "Broken mercury thermometers", "Expired antibiotics"], "a": 2, "why": "Burning waste with high mercury or cadmium releases toxic metal vapour."},
+        {"q": "Inertization is NOT suitable for:", "o": ["Expired medicines", "Infectious waste", "Pharmaceutical residues", "Chemical residues"], "a": 1, "why": "Inertization locks chemicals in cement but does not disinfect; it is not applicable to infectious waste."},
+        {"q": "Wet thermal (steam) treatment is inappropriate for:", "o": ["Shredded infectious waste", "Used gloves", "Animal carcasses", "Plastic tubing"], "a": 2, "why": "Steam does not suit anatomical waste or carcasses, nor chemical and drug waste."}
+      ]
+    },
+    {
+      "h": "Bio-Medical Waste Management in India",
+      "id": "bmw-india",
+      "intro": "India first regulated hospital waste through the Bio-Medical Waste (Management and Handling) Rules of 1998. These were replaced by the <b>Bio-Medical Waste Management Rules, 2016</b>, in force from 28 March 2016. The core idea: separate waste at the point where it is produced into colour-coded bags and containers, each with a fixed treatment route.",
+      "points": [
+        "The 1998 Rules came into force on 28 July 1998 under the Ministry of Environment and Forests and applied to anyone generating, storing, transporting, treating or handling bio-medical waste.",
+        "The 2016 Rules use four colour categories: <b>Yellow, Red, White (translucent) and Blue</b>. All bags must be non-chlorinated (Park 27th ed. describes the 2016 Rules; they have since been amended, e.g. 2018 and 2019 — check current guidelines).",
+        "Chemical treatment standard: at least 10% sodium hypochlorite with 30% residual chlorine for 20 minutes, or an equivalent that achieves a log<sub>10</sub> 4 reduction of microbes.",
+        "No chemical pre-treatment before incineration, except for microbiological, laboratory and highly infectious waste, which must first be sterilised or disinfected on site (WHO or NACO guidelines).",
+        "Cytotoxic drugs and vials go back to the manufacturer, or are incinerated or plasma-pyrolysed above <b>1200 °C</b>; never hand them to unauthorised people.",
+        "A dead foetus below the viability period counts as anatomical waste: yellow bag, handed over with a copy of the MTP certificate.",
+        "Deep burial is allowed only in rural or remote areas that cannot reach a shared (common) treatment facility, and only with prior approval.",
+        "Shredding or mutilation must prevent reuse. Syringes are mutilated or needles cut. Household bio-medical waste is bagged separately and handed to municipal collectors. Containers carry a non-washable biohazard or cytotoxic label."
+      ],
+      "table": {"head": ["Colour", "What goes in", "Container", "Treatment / disposal"], "rows": [
+        ["Yellow", "Human and animal anatomical waste; soiled items (dressings, plaster casts, swabs, blood bags with residue); expired or discarded and cytotoxic drugs; chemical waste; contaminated linen and mattresses; microbiology and lab waste (cultures, specimens, vaccines)", "Yellow non-chlorinated plastic bags or containers (lab waste: autoclave-safe bags)", "Incineration, plasma pyrolysis or deep burial (where allowed); soiled waste may be autoclaved or microwaved then shredded if no incinerator; cytotoxics above 1200 °C; lab waste pre-treated on site"],
+        ["Yellow (liquid)", "Chemical liquid waste: used disinfectants, X-ray developer, formalin, aspirated fluids, lab and floor washings", "Separate collection system leading to effluent treatment", "Recover resources, pre-treat, then discharge within prescribed norms"],
+        ["Red", "Contaminated recyclable plastics: tubing, bottles, IV sets, catheters, urine bags, syringes without needles, vacutainers, gloves", "Red non-chlorinated bags or containers", "Autoclave or microwave/hydroclave, then shred; send to authorised recyclers or energy recovery. Never to landfill"],
+        ["White (translucent)", "Sharps and metals: needles, syringes with fixed needles, scalpels, blades", "Puncture-proof, leak-proof, tamper-proof container", "Autoclave or dry heat, then shred or encapsulate; to iron foundries, sanitary landfill or a sharps pit"],
+        ["Blue", "Broken or discarded contaminated glass (vials, ampoules — not cytotoxic); metallic body implants", "Cardboard boxes with blue marking", "Wash and disinfect (hypochlorite) or autoclave/microwave, then recycle"]
+      ]},
+      "match": {"q": "Match the item to the correct bin under the BMW Rules 2016", "pairs": [["Placenta", "Yellow"], ["Used IV set", "Red"], ["Scalpel blade", "White (translucent)"], ["Broken glass ampoule", "Blue"], ["Expired antibiotic", "Yellow"]]},
+      "cards": [
+        {"f": "When did the BMW Management Rules 2016 come into force?", "b": "28 March 2016 (replacing the 1998 Rules)."},
+        {"f": "Which bin for a used urinary catheter?", "b": "Red: contaminated recyclable plastic."},
+        {"f": "Which container for needles?", "b": "White translucent puncture-proof, leak-proof, tamper-proof container."},
+        {"f": "Hypochlorite standard for chemical treatment?", "b": "At least 10% sodium hypochlorite with 30% residual chlorine for 20 minutes (log<sub>10</sub> 4 kill)."},
+        {"f": "Temperature for destroying cytotoxic drugs?", "b": "Above 1200 °C (incineration or plasma pyrolysis)."},
+        {"f": "Where may deep burial be used?", "b": "Only in rural or remote areas without a common treatment facility, with prior approval."}
+      ],
+      "quiz": [
+        {"q": "Under the BMW Rules 2016, a used syringe with a fixed needle goes into the:", "o": ["Red bag", "Yellow bag", "White translucent container", "Blue box"], "a": 2, "why": "Anything with a needle attached is a sharp and belongs in the puncture-proof white container."},
+        {"q": "Red-category plastic waste must NOT be sent to:", "o": ["Authorised recyclers", "Energy recovery", "Landfill sites", "Plastic-to-fuel units"], "a": 2, "why": "The Rules say treated plastic should not go to landfill."},
+        {"q": "Metallic body implants are placed in:", "o": ["Yellow bag", "Red bag", "White container", "Blue-marked cardboard box"], "a": 3, "why": "Blue category covers glassware and metallic body implants."}
+      ]
+    },
+    {
+      "h": "COVID-19 and healthcare waste",
+      "id": "covid-waste",
+      "intro": "The pandemic produced a surge of potentially infected waste, putting waste handlers and sanitation staff at extra risk. National guidelines (revised up to 2022) added a few simple safeguards on top of the usual rules.",
+      "points": [
+        "Use colour-coded bins with foot-operated lids so no one touches them by hand.",
+        "Keep general solid waste free of patients' secretions and body fluids; tie wet and dry waste bags firmly.",
+        "Waste from COVID-19 isolation wards goes into <b>double-layered bags</b> for strength and leak-proofing.",
+        "Label these bags <b>\"COVID-19 Waste\"</b>.",
+        "All handlers must wash hands and wear gloves, masks and other PPE (per Park 27th ed., based on the 2022 revision; check current guidelines)."
+      ],
+      "cards": [
+        {"f": "Why double bags for COVID-19 ward waste?", "b": "To give extra strength and prevent leaks."},
+        {"f": "What label goes on COVID-19 ward waste bags?", "b": "\"COVID-19 Waste\"."}
+      ],
+      "quiz": [
+        {"q": "Which measure was advised for waste from COVID-19 isolation wards?", "o": ["Open bins", "Double-layered bags", "Burning on site in open pits", "Mixing with general waste"], "a": 1, "why": "Two bags give strength and stop leaks; bins should be foot-operated."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "id": "epi-06",
+  "book": "gordis",
+  "n": 6,
+  "title": "The Natural History of Disease: Ways of Expressing Prognosis",
+  "summary": "Ways to express prognosis: case fatality, person-years, five-year survival, life tables and Kaplan–Meier curves, their assumptions, stage migration, median and relative survival, and whether survival data can be generalised.",
+  "news": ["cancer survival", "prognosis", "kaplan-meier", "cancer registry", "icmr ncrp", "oral cancer", "breast cancer", "survival rate", "tb treatment outcome"],
+  "pages": "PDF pages 137–162",
+  "sections": [
+    {
+      "h": "Prognosis and the Starting Point",
+      "id": "prognosis-start",
+      "intro": "Prognosis is the likely course and outcome of a disease. To measure it we must agree on when to start the clock. Diagnosis date is usually used, because onset is often unknown.",
+      "points": [
+        "Prognosis can be expressed as deaths, survival, or other outcomes like recurrence or disability.",
+        "Possible starting points: biological onset, first symptom, diagnosis, or start of treatment.",
+        "Biological onset is rarely known; date of diagnosis or start of treatment is most practical.",
+        "Earlier diagnosis (e.g. through screening) moves the starting point earlier and makes survival look longer even if death is not delayed.",
+        "Prognosis data help patients, guide treatment choices and act as a baseline for judging new therapies."
+      ],
+      "cards": [
+        {"f": "Most commonly used starting point for survival?", "b": "Date of diagnosis (or start of treatment)."},
+        {"f": "Why does early diagnosis inflate survival figures?", "b": "The clock starts earlier, adding apparent survival time (lead time)."}
+      ],
+      "quiz": [
+        {"q": "Why is biological onset rarely used as the start of survival time?", "o": ["It is too early", "It is usually unknown", "It gives negative values", "It is illegal"], "a": 1, "why": "We rarely know when disease truly began in a person."}
+      ]
+    },
+    {
+      "h": "Case-Fatality",
+      "id": "case-fatality",
+      "intro": "Case fatality is the simplest measure of prognosis. It suits acute diseases where death, if it comes, comes soon. For chronic diseases it is less useful.",
+      "points": [
+        "Case-fatality = deaths among people with the disease ÷ people with the disease (within a stated time).",
+        "Ideal for short acute illness: e.g. cholera, acute MI, snakebite.",
+        "Less useful for chronic disease because deaths happen over many years and from other causes.",
+        "It expresses severity of disease in those affected, not risk in the population."
+      ],
+      "cards": [
+        {"f": "Case fatality is best for which diseases?", "b": "Acute, short-duration diseases with early deaths."},
+        {"f": "Worked: 250 acute MI admissions; 30 die within 30 days. 30-day CFR?", "b": "30/250 = 12%."}
+      ],
+      "quiz": [
+        {"q": "Case fatality is a poor measure of prognosis for:", "o": ["Cholera", "Acute MI", "Type 2 diabetes", "Snakebite"], "a": 2, "why": "Diabetes deaths occur over decades and from many causes."}
+      ],
+      "lesson": "mortality"
+    },
+    {
+      "h": "Person-Years",
+      "id": "person-years",
+      "intro": "When people are followed for different lengths of time, we add up each person's time at risk. Deaths per person-year then gives a rate. It assumes each year of follow-up carries the same risk.",
+      "points": [
+        "Mortality rate = deaths ÷ total person-years of observation.",
+        "People contribute time until death, loss to follow-up, or study end.",
+        "Assumption: risk is constant across follow-up; early years and late years are treated as equal.",
+        "This can mislead when risk is high early (e.g. just after surgery) and low later."
+      ],
+      "cards": [
+        {"f": "Worked: 100 patients followed a total of 250 person-years; 10 die. Rate?", "b": "10/250 = 40 per 1,000 person-years."},
+        {"f": "Main weakness of person-years?", "b": "It assumes risk is constant over time, which is often false."}
+      ],
+      "quiz": [
+        {"q": "Person-years of 1 person for 10 years equals 10 people for 1 year only if:", "o": ["Risk is constant over time", "All die", "Sample is random", "Disease is rare"], "a": 0, "why": "Pooling assumes risk does not change with time since diagnosis."}
+      ],
+      "lesson": "rates"
+    },
+    {
+      "h": "Five-Year Survival",
+      "id": "five-year-survival",
+      "intro": "Five-year survival is the percentage of patients alive five years after diagnosis or treatment. It is widely used for cancer. But five years is arbitrary, and the figure hides what happens in between.",
+      "points": [
+        "5-year survival = patients alive 5 years after start ÷ patients at start × 100.",
+        "The number 5 has no biological magic; it is a convention.",
+        "Two diseases with the same 5-year survival can differ greatly in when deaths occur (early vs late).",
+        "Earlier diagnosis (screening) can raise 5-year survival without any true benefit—<b>lead time</b>.",
+        "Patients treated less than 5 years ago cannot contribute, so new treatments take years to assess: life tables solve this."
+      ],
+      "cards": [
+        {"f": "Key limitation of 5-year survival?", "b": "It ignores the timing of deaths within the 5 years and is distorted by earlier diagnosis."},
+        {"f": "What is lead time?", "b": "The interval by which diagnosis is advanced by screening or early detection."}
+      ],
+      "quiz": [
+        {"q": "Screening finds cancers 2 years earlier but death occurs at the same age. 5-year survival will:", "o": ["Fall", "Rise falsely", "Stay the same", "Become 100%"], "a": 1, "why": "Lead time adds years of 'survival' without delaying death."}
+      ]
+    },
+    {
+      "h": "Observed Survival: Rationale for the Life Table",
+      "id": "life-table-rationale",
+      "intro": "Patients enter a study at different times, so each is followed for a different length. A life table uses all available follow-up, year by year. It breaks survival into a chain of yearly probabilities.",
+      "points": [
+        "Patients treated in later years have shorter follow-up; excluding them wastes data.",
+        "The life table calculates, for each interval, the probability of surviving that interval given survival to its start.",
+        "Cumulative survival to year <i>k</i> = product of yearly survival probabilities up to <i>k</i>.",
+        "E.g. P(survive 2 years) = P(survive year 1) × P(survive year 2 | survived year 1).",
+        "This allows estimates of 5-year survival even when some patients have only 1–2 years of follow-up."
+      ],
+      "cards": [
+        {"f": "Core idea of the life table?", "b": "Cumulative survival = product of conditional survival probabilities for each interval."},
+        {"f": "Worked: P(year 1) = 0.8; P(year 2 | alive at 1) = 0.9. 2-year survival?", "b": "0.8 × 0.9 = 0.72 = 72%."}
+      ],
+      "quiz": [
+        {"q": "Survival probabilities for years 1, 2 and 3 are 0.9, 0.8 and 0.9. Cumulative 3-year survival?", "o": ["0.648", "0.87", "2.6", "0.72"], "a": 0, "why": "0.9 × 0.8 × 0.9 = 0.648."}
+      ],
+      "lesson": "survival"
+    },
+    {
+      "h": "Calculating a Life Table",
+      "id": "calculating-life-table",
+      "intro": "The actuarial life table uses fixed intervals, usually years. Withdrawals during an interval are counted as being at risk for half the interval. Then each interval's survival is multiplied through.",
+      "points": [
+        "Columns: interval; alive at start (l<sub>x</sub>); died during interval (d<sub>x</sub>); withdrew during interval (w<sub>x</sub>).",
+        "Effective number at risk = l<sub>x</sub> − w<sub>x</sub>/2 (withdrawals assumed to leave mid-interval).",
+        "Probability of death in interval q<sub>x</sub> = d<sub>x</sub> ÷ (l<sub>x</sub> − w<sub>x</sub>/2).",
+        "Probability of surviving interval p<sub>x</sub> = 1 − q<sub>x</sub>.",
+        "Cumulative survival P<sub>k</sub> = p<sub>1</sub> × p<sub>2</sub> × … × p<sub>k</sub>.",
+        "Withdrawals include those lost to follow-up and those still alive when the study ends."
+      ],
+      "cards": [
+        {"f": "Why subtract half the withdrawals?", "b": "Leavers are assumed to drop out evenly, so each one counts as exposed for roughly half of that period."},
+        {"f": "Worked: 200 alive at start, 20 die, 40 withdraw. q<sub>x</sub>?", "b": "Effective at risk = 200 − 20 = 180; q = 20/180 = 0.111; p = 0.889."},
+        {"f": "What counts as a withdrawal?", "b": "Lost to follow-up, or alive at the end of the study (censored)."}
+      ],
+      "order": {"q": "Order the steps for one row of an actuarial life table", "items": ["Record number alive at start of interval", "Record deaths and withdrawals in the interval", "Subtract half the withdrawals to get effective number at risk", "Divide deaths by effective number at risk (q)", "Compute p = 1 − q", "Multiply by previous cumulative survival"]},
+      "table": {"head": ["Year", "Alive at start", "Died", "Withdrew", "At risk (l − w/2)", "q", "p", "Cumulative P"], "rows": [["1", "100", "10", "10", "95", "0.105", "0.895", "0.895"], ["2", "80", "8", "12", "74", "0.108", "0.892", "0.798"], ["3", "60", "6", "14", "53", "0.113", "0.887", "0.708"]]},
+      "quiz": [
+        {"q": "Interval starts with 120 patients; 12 die, 24 withdraw. Probability of dying in the interval?", "o": ["12/120", "12/108", "12/96", "24/120"], "a": 1, "why": "Effective at risk = 120 − 24/2 = 108; q = 12/108."}
+      ],
+      "lesson": "survival"
+    },
+    {
+      "h": "The Kaplan-Meier Method",
+      "id": "kaplan-meier",
+      "intro": "Kaplan–Meier does not use fixed intervals. It recalculates survival at each moment a death occurs. The result is a step-shaped curve that drops at each death.",
+      "points": [
+        "Survival is computed only at the exact times deaths occur.",
+        "At each death time: probability of surviving = (number at risk − deaths) ÷ number at risk.",
+        "Cumulative survival = product of all these probabilities up to that time.",
+        "Censored patients (lost or still alive at end) are removed from the 'at risk' count after their last contact, without causing a step.",
+        "Curves are compared between groups, e.g. with the log-rank test.",
+        "Best for small studies with exact event times; widely used in clinical trials."
+      ],
+      "cards": [
+        {"f": "When is survival recalculated in Kaplan–Meier?", "b": "At each time a death (event) occurs."},
+        {"f": "Worked: 10 patients; death at month 4 (10 at risk), another at month 7 (8 at risk after 1 censored). Survival at 7 months?", "b": "(9/10) × (7/8) = 0.9 × 0.875 = 0.7875."},
+        {"f": "How are censored patients shown on a KM plot?", "b": "As tick marks; they reduce the number at risk but do not create a step."}
+      ],
+      "order": {"q": "Order the Kaplan–Meier steps", "items": ["Sort patients by time of death or censoring", "At each death time, count number at risk", "Compute (at risk − deaths)/at risk", "Multiply by previous cumulative survival", "Remove censored patients from later risk sets"]},
+      "quiz": [
+        {"q": "Main difference of KM from the actuarial life table?", "o": ["KM uses fixed yearly intervals", "KM computes survival at each event time", "KM ignores censoring", "KM needs no data on deaths"], "a": 1, "why": "Intervals are defined by actual death times, not fixed periods."}
+      ],
+      "lesson": "survival"
+    },
+    {
+      "h": "Assumptions Made in Using Life Tables",
+      "id": "assumptions",
+      "intro": "Life tables pool patients treated over many years. This only works if certain conditions hold. Violating them biases the survival estimate.",
+      "points": [
+        "<b>No secular change:</b> survival does not change over the calendar years of enrolment (e.g. no major new treatment midway).",
+        "<b>Losses are like those who stay:</b> patients lost to follow-up have the same prognosis as those followed.",
+        "If sicker patients drop out (e.g. moved home to die), survival will be overestimated.",
+        "Actuarial method assumes withdrawals occur evenly through the interval.",
+        "Check the assumption by comparing survival of early and late enrollees."
+      ],
+      "cards": [
+        {"f": "Two key assumptions of life tables?", "b": "No secular change in survival over enrolment period; those lost to follow-up resemble those who remain."},
+        {"f": "Effect if patients lost to follow-up are sicker?", "b": "Survival is overestimated."}
+      ],
+      "quiz": [
+        {"q": "A new drug was introduced midway through enrolment. Which assumption is at risk?", "o": ["Losses resemble those followed", "No secular change in survival", "Constant incidence", "Random sampling"], "a": 1, "why": "Later enrollees may survive longer, breaking the no-secular-change assumption."}
+      ]
+    },
+    {
+      "h": "Apparent Effects on Prognosis of Improvements in Diagnosis",
+      "id": "stage-migration",
+      "intro": "Better imaging can make every stage's survival look better while overall survival stays the same. This is stage migration, also called the Will Rogers phenomenon. Sensitive tests move small hidden metastases into the advanced stage.",
+      "points": [
+        "New diagnostic tools (e.g. CT, PET) find small metastases previously missed.",
+        "Patients with these tiny metastases are moved from the 'early' to the 'advanced' stage.",
+        "They were the worst of the early group and the best of the advanced group.",
+        "Result: survival improves in <b>both</b> stages, though no individual lives longer.",
+        "Named after Will Rogers' joke that migrants leaving Oklahoma raised the average intelligence of both states.",
+        "Lesson: compare stage-specific survival over time with caution."
+      ],
+      "cards": [
+        {"f": "What is the Will Rogers phenomenon?", "b": "Stage migration from better diagnosis makes survival in each stage improve, with no real change overall."},
+        {"f": "Who moves in stage migration?", "b": "Patients with small, previously undetected metastases move from early to advanced stage."}
+      ],
+      "quiz": [
+        {"q": "After PET scans were introduced, survival for both stage I and stage III lung cancer rose, but overall survival did not. Likely explanation?", "o": ["Better chemotherapy", "Stage migration", "Lead time only", "Random error"], "a": 1, "why": "Reclassification shifts the best of one group into another, raising both averages."}
+      ]
+    },
+    {
+      "h": "Median Survival Time",
+      "id": "median-survival",
+      "intro": "Median survival is the time by which half the patients have died. It is read off the survival curve at 50%. Unlike the mean, it is not pulled up by a few long survivors.",
+      "points": [
+        "Median survival = time at which cumulative survival reaches 50%.",
+        "Can be estimated once half the group has died; no need to wait for everyone.",
+        "Less affected by extreme values than the mean.",
+        "Useful for diseases with poor prognosis, e.g. pancreatic cancer, glioblastoma."
+      ],
+      "cards": [
+        {"f": "Define median survival time.", "b": "The time by which 50% of patients have died."},
+        {"f": "Why prefer median over mean survival?", "b": "It is not distorted by a few very long survivors and can be calculated before everyone dies."}
+      ],
+      "quiz": [
+        {"q": "On a KM curve, median survival is read where the curve crosses:", "o": ["100%", "75%", "50%", "0%"], "a": 2, "why": "By definition, half the group has died at the median."}
+      ]
+    },
+    {
+      "h": "Relative Survival",
+      "id": "relative-survival",
+      "intro": "Some patients die of causes unrelated to their disease. Relative survival compares observed survival with what would be expected in people of the same age and sex without the disease. It isolates the excess risk from the disease.",
+      "points": [
+        "<b>Relative survival = observed survival ÷ expected survival</b> (in a comparable general population).",
+        "Especially useful in older patients where deaths from other causes are common.",
+        "Relative survival near 100% means the disease adds little extra mortality.",
+        "Cancer registries (including India's Population-Based Cancer Registries) often report relative survival."
+      ],
+      "cards": [
+        {"f": "Formula for relative survival?", "b": "Observed survival ÷ expected survival in a similar disease-free population."},
+        {"f": "Worked: 5-year observed survival 60%; expected for same age 80%. Relative survival?", "b": "60/80 = 75%."}
+      ],
+      "quiz": [
+        {"q": "Relative survival is most useful when:", "o": ["Patients are young", "Many deaths are from unrelated causes, as in the elderly", "There are no deaths", "Disease is infectious"], "a": 1, "why": "It removes background mortality so the disease's own effect shows."}
+      ]
+    },
+    {
+      "h": "Generalizability of Survival Data",
+      "id": "generalizability",
+      "intro": "Survival figures from a famous referral hospital may not apply to patients in a district hospital. Who was studied shapes the numbers.",
+      "points": [
+        "Referral centres see selected patients: sometimes sicker, sometimes fitter and better resourced.",
+        "Hospital-based data may not represent all patients in the community.",
+        "Population-based registries give more representative survival estimates.",
+        "Always ask: which patients, where, when, and treated how?",
+        "Five approaches to expressing prognosis: case fatality, 5-year survival, observed (life-table/KM) survival, median survival time, relative survival."
+      ],
+      "cards": [
+        {"f": "Best source for representative survival data?", "b": "Population-based disease registries."},
+        {"f": "Name the five ways to express prognosis.", "b": "CFR; survival at five years; life-table or KM curves; the median time to death; and relative survival."}
+      ],
+      "match": {"q": "Match the prognosis measure to its best use", "pairs": [["Case fatality", "Acute short illness"], ["Median survival", "Poor-prognosis disease"], ["Relative survival", "Elderly with competing deaths"], ["Kaplan–Meier", "Small trials with exact event times"]]},
+      "quiz": [
+        {"q": "Survival reported from a tertiary cancer centre may not apply to rural patients because:", "o": ["Statistics differ by region", "Patients at referral centres are selected", "Survival is always lower in cities", "Registries are inaccurate"], "a": 1, "why": "Referral patterns select particular patients, limiting generalisability."}
+      ]
+    }
+  ]
+}

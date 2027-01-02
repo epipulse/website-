@@ -1,0 +1,195 @@
+{
+  "id": "epi-17",
+  "book": "gordis",
+  "n": 17,
+  "title": "Using Epidemiology to Evaluate Health Services",
+  "summary": "How epidemiologic methods judge whether health services work: Donabedian's structure–process–outcome, efficacy versus effectiveness versus efficiency, evaluation with group data (avoidable mortality, health indicators) and with individual data (randomized and non-randomized designs), and case-control evaluations.",
+  "news": ["health services", "programme evaluation", "ayushman bharat", "quality of care", "health indicators", "hmis", "nqas", "kayakalp", "health system"],
+  "pages": "PDF pages 347–366",
+  "sections": [
+    {
+      "h": "The Evaluation Cycle",
+      "id": "evaluation-cycle",
+      "intro": "Evaluating a health programme follows a cycle: gather baseline data, implement the programme, evaluate it, and then adjust activities based on what was learned. Evaluation must be planned, not an afterthought.",
+      "points": [
+        "Stages: baseline data → implementation → evaluation → further programme activities.",
+        "Without baseline data we cannot measure change.",
+        "Evaluators who run the programme may be biased, consciously or not; independent evaluation helps.",
+        "Rigorous design is needed to separate programme effects from other changes happening at the same time.",
+        "Indian example: evaluating Janani Suraksha Yojana's effect on institutional deliveries and maternal outcomes."
+      ],
+      "cards": [
+        {"f": "Four stages of programme evaluation?", "b": "Baseline data, implementation, evaluation, and further programme activities based on results."},
+        {"f": "Why is baseline data essential?", "b": "It provides the starting point against which change is measured."}
+      ],
+      "order": {"q": "Order the stages of programme evaluation", "items": ["Collect baseline data", "Implement the programme", "Evaluate the programme", "Modify or expand programme activities"]},
+      "quiz": [
+        {"q": "A district starts a new hypertension programme without measuring current control rates. The main problem is:", "o": ["No budget", "No baseline for comparison", "No staff", "Too many patients"], "a": 1, "why": "Change cannot be judged without a starting point."}
+      ]
+    },
+    {
+      "h": "Studies of Process and Outcome",
+      "id": "process-outcome",
+      "intro": "Donabedian's model judges quality by structure, process and outcome. Process asks whether care was delivered properly. Outcome asks whether patients actually ended up healthier.",
+      "points": [
+        "<b>Structure:</b> facilities, staff, equipment, financing.",
+        "<b>Process:</b> what is done—e.g. proportion of diabetics with annual HbA1c, proportion of pregnant women with 4 ANC visits.",
+        "Process measures assume the process leads to better outcomes; this must be proven.",
+        "<b>Outcome:</b> changes in health status—mortality, morbidity, disability, quality of life, patient satisfaction.",
+        "Outcomes are what matter most but may take years and depend on many factors besides care.",
+        "End points must be chosen carefully, e.g. for a vaccine: antibody levels, disease incidence, deaths."
+      ],
+      "cards": [
+        {"f": "Donabedian's three dimensions of quality?", "b": "Structure, process, outcome."},
+        {"f": "Example of a process measure?", "b": "Percentage of TB patients tested for drug resistance (e.g. with CBNAAT/Truenat)."},
+        {"f": "Example of an outcome measure?", "b": "TB treatment success rate or mortality."}
+      ],
+      "match": {"q": "Structure, process or outcome?", "pairs": [["Number of ventilators in a district hospital", "Structure"], ["Percent of births attended by skilled staff", "Process"], ["Maternal mortality ratio", "Outcome"], ["Number of trained ANMs", "Structure"]]},
+      "quiz": [
+        {"q": "The proportion of children receiving ORS during diarrhoea is a:", "o": ["Structure measure", "Process measure", "Outcome measure", "Efficiency measure"], "a": 1, "why": "It reflects what care was provided."}
+      ]
+    },
+    {
+      "h": "Efficacy, Effectiveness, and Efficiency",
+      "id": "three-e",
+      "intro": "These three words answer three questions. Can it work? Does it work in practice? Is it worth the cost?",
+      "points": [
+        "<b>Efficacy:</b> does the intervention work under ideal, controlled conditions (usually an RCT)?",
+        "<b>Effectiveness:</b> does it work in real-life conditions, with imperfect adherence and delivery?",
+        "<b>Efficiency:</b> what are the costs relative to benefits; could resources achieve more elsewhere?",
+        "An efficacious intervention may not be effective if people cannot access or use it (e.g. cold chain failures for vaccines).",
+        "Efficiency analyses include cost-effectiveness and cost-benefit studies."
+      ],
+      "cards": [
+        {"f": "Efficacy vs effectiveness?", "b": "Efficacy: works in ideal trial settings. Effectiveness: works in routine real-world use."},
+        {"f": "What does efficiency ask?", "b": "Is the benefit worth the cost, compared with other uses of the resources?"}
+      ],
+      "match": {"q": "Match the question to the term", "pairs": [["Can it work under ideal conditions?", "Efficacy"], ["Does it work in routine programmes?", "Effectiveness"], ["Is it worth the money?", "Efficiency"]]},
+      "quiz": [
+        {"q": "A rotavirus vaccine shows 60% protection in a trial but much less in districts with poor cold chain. The trial measured:", "o": ["Effectiveness", "Efficacy", "Efficiency", "Coverage"], "a": 1, "why": "The trial's controlled setting measures efficacy."}
+      ]
+    },
+    {
+      "h": "Comparing Epidemiologic Studies of Disease Etiology and Epidemiologic Research Evaluating Effectiveness of Health Services",
+      "id": "etiology-vs-evaluation",
+      "intro": "Evaluation studies use the same designs as aetiologic studies, but the 'exposure' is a health service. This brings special problems, especially confounding by indication.",
+      "points": [
+        "In evaluation, exposure = receiving a service (e.g. vaccine, screening, prenatal care).",
+        "Outcome = health status change.",
+        "People who receive a service differ from those who don't (health-seeking behaviour, severity).",
+        "<b>Confounding by indication:</b> sicker patients are more likely to receive certain treatments, making treatment look harmful.",
+        "Severity of illness must be measured and adjusted for."
+      ],
+      "cards": [
+        {"f": "What is the 'exposure' in health services research?", "b": "Receipt of a health service or programme."},
+        {"f": "What is confounding by indication?", "b": "The reason a patient receives a treatment (e.g. severity) is itself linked to outcome."}
+      ],
+      "quiz": [
+        {"q": "ICU patients given a new drug have higher mortality than those not given it. First suspect:", "o": ["Drug toxicity", "Confounding by indication (sicker patients get the drug)", "Recall bias", "Surveillance bias"], "a": 1, "why": "The drug may be given preferentially to the sickest patients."}
+      ]
+    },
+    {
+      "h": "Evaluation Using Group Data",
+      "id": "group-data",
+      "intro": "Group (ecologic) data compare areas or time periods using routine statistics. They are cheap and quick. But they cannot link services to outcomes in the same individuals.",
+      "points": [
+        "Compare outcomes across regions with different service levels, or before and after a programme.",
+        "New data sources: internet search trends and crowd-sourced symptom reports for influenza (e.g. Google Flu Trends, which later overestimated flu).",
+        "<b>Outcomes research:</b> uses large administrative and insurance databases to assess outcomes of care in real practice.",
+        "Biases: ecologic fallacy, confounding, differences in coding between areas.",
+        "Example of bias: studies of prenatal care visits and low birth weight—women who deliver early have less time for visits, and women who seek care differ from those who don't."
+      ],
+      "cards": [
+        {"f": "Main weakness of group-data evaluations?", "b": "We don't know if the individuals who got the service are those with better outcomes (ecologic fallacy)."},
+        {"f": "What is outcomes research?", "b": "Study of results of health care in routine practice, often using large administrative databases."},
+        {"f": "Why can the number of prenatal visits mislead as a measure of care?", "b": "Preterm births give less time for visits, so fewer visits can reflect early delivery rather than cause it."}
+      ],
+      "quiz": [
+        {"q": "Women with more ANC visits have fewer preterm births. One bias is:", "o": ["Women delivering at term simply had more time for visits", "Recall bias", "Lead time", "Kappa"], "a": 0, "why": "Gestation length affects the number of visits possible."}
+      ]
+    },
+    {
+      "h": "Two Indices Used in Ecologic Studies of Health Services",
+      "id": "two-indices",
+      "intro": "Two tools help judge health services at the population level. Avoidable mortality counts deaths that good care or prevention should prevent. Health indicators track key measures over time.",
+      "points": [
+        "<b>Avoidable mortality:</b> deaths from causes that should not occur with timely, effective prevention (preventable) or health care (amenable).",
+        "Assumption: avoidable deaths vary inversely with availability, access and quality of care.",
+        "Examples: deaths from appendicitis, childhood vaccine-preventable diseases, treatable cancers, maternal deaths.",
+        "<b>Health indicators:</b> selected measures (e.g. Healthy People leading health indicators) developed in phases: selection, pilot testing, full testing, implementation.",
+        "India tracks indicators via HMIS, NFHS and the NITI Aayog Health Index; SDG 3 targets include MMR and under-5 mortality."
+      ],
+      "cards": [
+        {"f": "Define avoidable mortality.", "b": "Deaths that should not occur given timely and effective prevention or medical care."},
+        {"f": "Preventable vs amenable deaths?", "b": "Preventable: avoidable through public health/prevention. Amenable: avoidable through timely health care."},
+        {"f": "Four phases in developing a health indicator?", "b": "Selection, pilot testing, full testing and tuning, full implementation."}
+      ],
+      "quiz": [
+        {"q": "Deaths from acute appendicitis in young adults are an example of:", "o": ["Unavoidable mortality", "Amenable (avoidable) mortality", "Proportionate mortality", "Infant mortality"], "a": 1, "why": "Timely surgery should prevent nearly all such deaths."}
+      ]
+    },
+    {
+      "h": "Evaluation Using Individual Data: Randomized Designs",
+      "id": "randomized-designs",
+      "intro": "The strongest evaluations randomize individuals or groups to receive a service or not. This removes selection bias about who uses services.",
+      "points": [
+        "Randomize individuals, or whole clusters (villages, schools, PHCs) in cluster randomized trials.",
+        "Cluster trials suit community interventions and reduce contamination between groups.",
+        "Ethical and practical limits: hard to withhold established services; step-wedge designs roll out to all over time.",
+        "Example: Indian cluster trials of home-based newborn care (e.g. Gadchiroli model) informed the HBNC programme."
+      ],
+      "cards": [
+        {"f": "Why use cluster randomization in health services?", "b": "Interventions are delivered to groups, and it limits contamination between arms."},
+        {"f": "What is a stepped-wedge design?", "b": "All clusters eventually get the intervention, but the start time is randomized."}
+      ],
+      "quiz": [
+        {"q": "Randomizing villages, not individuals, to a new ASHA training package is a:", "o": ["Case-control study", "Cluster randomized trial", "Cohort study", "Ecologic study"], "a": 1, "why": "Groups, not individuals, are the units of randomization."}
+      ]
+    },
+    {
+      "h": "Nonrandomized Designs",
+      "id": "nonrandomized-designs",
+      "intro": "When randomization is not possible, several non-random comparisons are used. Each has built-in weaknesses that must be recognised.",
+      "points": [
+        "<b>Before–after (historical controls):</b> compare outcomes before and after a programme; other secular changes may explain differences.",
+        "<b>Simultaneous non-randomized (programme vs no programme):</b> compare areas with and without a programme; areas may differ in other ways.",
+        "<b>Utilizers vs non-utilizers:</b> those who use a service are self-selected and often healthier or more health-conscious.",
+        "Volume–outcome studies (e.g. hospitals doing more surgeries have lower operative mortality) also rely on non-random comparisons.",
+        "<b>Eligible vs ineligible populations:</b> compare people who qualify for a programme with those who don't; avoids self-selection but groups may differ.",
+        "<b>Combination designs:</b> e.g. comparing rheumatic fever incidence before and after comprehensive care in eligible vs non-eligible Baltimore census tracts—combining before–after with eligible–ineligible."
+      ],
+      "cards": [
+        {"f": "Problem with comparing utilizers and non-utilizers?", "b": "Self-selection: users differ in health behaviour and risk."},
+        {"f": "Problem with before–after designs?", "b": "Other changes over time may explain the difference."},
+        {"f": "Advantage of eligible vs ineligible comparison?", "b": "Avoids self-selection bias of comparing users with non-users."},
+        {"f": "What did the Baltimore rheumatic fever study show?", "b": "Incidence fell markedly in tracts eligible for comprehensive care but not in ineligible tracts."}
+      ],
+      "match": {"q": "Match the design to its main weakness", "pairs": [["Before–after", "Secular trends"], ["Programme vs no-programme area", "Areas differ in other ways"], ["Users vs non-users", "Self-selection"], ["Eligible vs ineligible", "Groups may differ in baseline risk"]]},
+      "quiz": [
+        {"q": "Women who attend screening have lower cancer death rates than non-attenders. The main bias is:", "o": ["Lead time", "Self-selection (volunteer) bias", "Recall bias", "Confounding by indication"], "a": 1, "why": "Attenders are generally healthier and more health-aware."},
+        {"q": "Combining before–after with eligible–ineligible comparisons strengthens evaluation because:", "o": ["It randomizes", "Secular trends are seen in the ineligible group", "It increases sample size only", "It removes measurement error"], "a": 1, "why": "The ineligible group shows what happened without the programme over the same time."}
+      ]
+    },
+    {
+      "h": "Case-Control Studies",
+      "id": "case-control-evaluation",
+      "intro": "A case-control design can evaluate prevention and screening. Cases are people who developed the outcome (e.g. advanced cancer); the 'exposure' is having received the service.",
+      "points": [
+        "Cases: people with the outcome the service aims to prevent (e.g. death from cervical cancer).",
+        "Exposure: receipt of the preventive service (e.g. prior screening).",
+        "If the service works, cases will be less likely to have received it than controls.",
+        "Must define exposure time windows carefully (e.g. screening before symptoms appeared).",
+        "Stratify by severity and other prognostic factors; beware self-selection.",
+        "Used to estimate vaccine effectiveness (test-negative design) during outbreaks."
+      ],
+      "cards": [
+        {"f": "In a case-control evaluation of screening, what is the 'exposure'?", "b": "Having been screened in the relevant period before diagnosis."},
+        {"f": "If screening works, what would you expect?", "b": "Lower proportion screened among cases than among controls (OR < 1)."}
+      ],
+      "quiz": [
+        {"q": "OR = 0.4 for prior Pap screening among women dying of cervical cancer vs controls suggests:", "o": ["Screening increases risk", "Screening is associated with 60% lower odds of death", "No association", "Recall bias only"], "a": 1, "why": "OR below 1 means exposure (screening) is protective."}
+      ],
+      "lesson": "casecontrol"
+    }
+  ]
+}

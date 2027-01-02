@@ -1,0 +1,209 @@
+{
+  "id": "epi-12",
+  "book": "gordis",
+  "n": 12,
+  "title": "Estimating Risk: Is There an Association?",
+  "summary": "Absolute risk, relative risk and the odds ratio: how to calculate them from cohort and case-control studies, how to interpret values above and below 1, when the odds ratio approximates relative risk, and the matched-pair odds ratio.",
+  "news": ["relative risk", "odds ratio", "risk factor", "tobacco", "air pollution", "association", "epidemiological study"],
+  "pages": "PDF pages 254–272",
+  "sections": [
+    {
+      "h": "Absolute Risk",
+      "id": "absolute-risk",
+      "intro": "Absolute risk is simply the incidence of disease in a group. It tells a person their chance of getting the disease over a time. But by itself it cannot show whether an exposure matters.",
+      "points": [
+        "Absolute risk = incidence of disease in a population over a stated period.",
+        "Example: 5-year risk of diabetes in a group of adults = 8%.",
+        "It does not compare groups, so it cannot tell whether exposure is linked to disease.",
+        "Patients and policy makers often understand absolute risk more easily than ratios."
+      ],
+      "cards": [
+        {"f": "What is absolute risk?", "b": "The incidence (probability) of disease in a group over a period."},
+        {"f": "Why is absolute risk alone not enough to judge association?", "b": "It has no comparison group (exposed vs unexposed)."}
+      ],
+      "quiz": [
+        {"q": "Knowing that 2% of smokers develop a disease in 10 years tells you:", "o": ["Smoking causes the disease", "The absolute risk in smokers", "The relative risk", "The odds ratio"], "a": 1, "why": "Without non-smokers' risk, no comparison is possible."}
+      ]
+    },
+    {
+      "h": "How Do We Determine Whether a Certain Disease Is Associated With a Certain Exposure?",
+      "id": "determining-association",
+      "intro": "To test an association we compare groups. We can compare disease risk in exposed vs unexposed people, or exposure in diseased vs non-diseased people. The comparison uses the familiar 2×2 table.",
+      "points": [
+        "Two basic approaches: compare risk by exposure (cohort) or exposure by disease (case-control).",
+        "In a food outbreak, compare attack rates in those who ate vs did not eat each item.",
+        "Difference between groups can be expressed as a ratio (relative) or a difference (absolute).",
+        "The 2×2 table layout: rows exposure (yes/no), columns disease (yes/no); cells a, b, c, d."
+      ],
+      "cards": [
+        {"f": "Two ways to compare groups for association?", "b": "Ratio of risks (relative) or difference of risks (absolute)."},
+        {"f": "In a 2×2 table, what is cell a?", "b": "Exposed people who have the disease."}
+      ],
+      "quiz": [
+        {"q": "To decide which food caused an outbreak, the best comparison is:", "o": ["Number ill overall", "Attack rate in eaters vs non-eaters of each food", "Prevalence", "Case fatality"], "a": 1, "why": "The food with the largest difference or ratio in attack rates is suspect."}
+      ]
+    },
+    {
+      "h": "Relative Risk",
+      "id": "relative-risk",
+      "intro": "Relative risk compares the risk in exposed people with the risk in unexposed people. It tells us how many times more likely the exposed are to develop the disease. It is the key measure of strength of association.",
+      "points": [
+        "<b>RR = incidence in exposed ÷ incidence in unexposed</b> = [a/(a + b)] ÷ [c/(c + d)].",
+        "<b>RR = 1:</b> risk is the same; no association.",
+        "<b>RR > 1:</b> risk is higher in exposed; positive association (possible cause).",
+        "<b>RR < 1:</b> risk is lower in exposed; negative association (possible protection), e.g. exercise and CHD.",
+        "The further RR is from 1, the stronger the association.",
+        "RR needs incidence data, so it comes directly from cohort studies and trials."
+      ],
+      "cards": [
+        {"f": "RR formula?", "b": "[a/(a + b)] ÷ [c/(c + d)]."},
+        {"f": "RR of 0.5 means?", "b": "Exposed have half the risk of unexposed—a protective association."},
+        {"f": "RR of 1 means?", "b": "No association between exposure and disease."},
+        {"f": "Worked: hypertensive 60/1,000 stroke; normotensive 15/1,000. RR?", "b": "60/15 = 4."}
+      ],
+      "match": {"q": "Match the RR value to its meaning", "pairs": [["RR = 1", "No association"], ["RR = 3", "Exposed have 3 times the risk"], ["RR = 0.4", "Exposure appears protective"], ["RR = 1.1", "Weak positive association"]]},
+      "quiz": [
+        {"q": "Among 2,000 alcohol users, 100 develop liver disease; among 8,000 non-users, 40 do. RR?", "o": ["2.5", "10", "5", "0.1"], "a": 1, "why": "Risk exposed = 0.05, unexposed = 0.005; RR = 10."},
+        {"q": "A cohort finds RR = 0.6 for regular walking and diabetes. Interpretation?", "o": ["Walking raises risk by 60%", "Walkers have 40% lower risk", "No association", "Walking causes diabetes"], "a": 1, "why": "RR below 1 means lower risk in the exposed: 1 − 0.6 = 40% less."}
+      ],
+      "lesson": "cohort"
+    },
+    {
+      "h": "Ways of Calculating Excess Risk",
+      "id": "excess-risk",
+      "intro": "Excess risk in the exposed can be expressed as a ratio (how many times) or a difference (how much extra). The ratio speaks to causation; the difference speaks to public-health impact.",
+      "points": [
+        "<b>Ratio:</b> relative risk = risk exposed ÷ risk unexposed.",
+        "<b>Difference:</b> risk exposed − risk unexposed (attributable risk, see Chapter 13).",
+        "Two exposures can have the same RR but very different absolute differences if baseline risks differ.",
+        "Example: RR 2 with baseline risk 1/1,000 gives 1 extra case per 1,000; with baseline 100/1,000 gives 100 extra per 1,000."
+      ],
+      "cards": [
+        {"f": "Which excess-risk measure helps judge causation?", "b": "The ratio (relative risk)."},
+        {"f": "Which excess-risk measure helps judge public-health impact?", "b": "The difference (attributable risk)."}
+      ],
+      "quiz": [
+        {"q": "Exposure A: 20 vs 10 per 1,000. Exposure B: 2 vs 1 per 1,000. Which statement is true?", "o": ["Same RR, different risk difference", "Different RR, same difference", "Both identical", "B has higher impact"], "a": 0, "why": "Both RR = 2, but differences are 10 vs 1 per 1,000."}
+      ]
+    },
+    {
+      "h": "Calculating the Relative Risk in Cohort Studies",
+      "id": "rr-cohort",
+      "intro": "In a cohort study we know who was exposed and we follow both groups. So we can calculate incidence in each group directly and divide.",
+      "points": [
+        "Step 1: incidence in exposed = a/(a + b).",
+        "Step 2: incidence in unexposed = c/(c + d).",
+        "Step 3: RR = step 1 ÷ step 2.",
+        "Example: 3,000 smokers, 84 CHD; 5,000 non-smokers, 87 CHD → 28.0 vs 17.4 per 1,000 → RR ≈ 1.61.",
+        "RR can also be computed with person-time incidence rates (rate ratio)."
+      ],
+      "cards": [
+        {"f": "Worked: 3,000 smokers with 84 CHD; 5,000 non-smokers with 87 CHD. RR?", "b": "28.0/17.4 ≈ 1.61."},
+        {"f": "Can RR be computed directly from a case-control study?", "b": "No; incidence is unknown. Use the odds ratio."}
+      ],
+      "order": {"q": "Order the steps to compute RR in a cohort study", "items": ["Set up the 2×2 table by exposure", "Calculate incidence in the exposed", "Calculate incidence in the unexposed", "Divide exposed incidence by unexposed incidence", "Interpret relative to 1"]},
+      "quiz": [
+        {"q": "Exposed: 40 cases among 400. Unexposed: 20 among 800. RR?", "o": ["2", "4", "0.25", "20"], "a": 1, "why": "0.10 ÷ 0.025 = 4."}
+      ],
+      "lesson": "cohort"
+    },
+    {
+      "h": "Odds Ratio in Cohort Studies",
+      "id": "or-cohort",
+      "intro": "Odds are the ratio of the probability an event happens to the probability it does not. In a cohort, we can compute the odds of disease in exposed and unexposed and take their ratio.",
+      "points": [
+        "<b>Odds</b> = P(event) ÷ [1 − P(event)]. A 20% chance means odds of 0.2/0.8 = 1:4.",
+        "Odds of disease in exposed = a/b; in unexposed = c/d.",
+        "<b>OR (disease odds ratio) = (a/b) ÷ (c/d) = ad/bc</b>.",
+        "When disease is rare, a/b ≈ a/(a + b), so OR ≈ RR."
+      ],
+      "cards": [
+        {"f": "Convert probability 0.25 to odds.", "b": "0.25/0.75 = 1/3 (1:3)."},
+        {"f": "Odds of disease in the exposed?", "b": "a/b."},
+        {"f": "Why does OR ≈ RR for rare diseases?", "b": "When a is tiny, a/b is close to a/(a + b)."}
+      ],
+      "quiz": [
+        {"q": "Probability of an outcome is 0.5. The odds are:", "o": ["0.5", "1", "2", "0.25"], "a": 1, "why": "0.5/0.5 = 1 (even odds)."}
+      ]
+    },
+    {
+      "h": "Odds Ratio in a Case-Control Study",
+      "id": "or-case-control",
+      "intro": "In a case-control study we cannot compute risk, but we can compute the odds that cases were exposed and the odds that controls were exposed. Their ratio, the exposure odds ratio, equals ad/bc—the same cross-product as in a cohort.",
+      "points": [
+        "Odds of exposure among cases = a/c; among controls = b/d.",
+        "<b>Exposure OR = (a/c) ÷ (b/d) = ad/bc</b>.",
+        "The exposure OR equals the disease OR, so case-control studies estimate the same quantity as cohorts.",
+        "OR = 1: no association; >1: positive; <1: negative (protective)."
+      ],
+      "cards": [
+        {"f": "Odds of exposure among cases?", "b": "a/c."},
+        {"f": "Cross-product formula for OR?", "b": "ad/bc."},
+        {"f": "Worked: cases 90 exposed/10 not; controls 60 exposed/40 not. OR?", "b": "(90 × 40)/(10 × 60) = 3,600/600 = 6."}
+      ],
+      "quiz": [
+        {"q": "Among 150 TB cases, 90 had diabetes; among 300 controls, 60 had diabetes. OR?", "o": ["3", "6", "1.5", "2"], "a": 1, "why": "a = 90, c = 60, b = 60, d = 240; OR = (90 × 240)/(60 × 60) = 21,600/3,600 = 6."}
+      ],
+      "lesson": "casecontrol"
+    },
+    {
+      "h": "When Is the Odds Ratio a Good Estimate of the Relative Risk?",
+      "id": "or-approximates-rr",
+      "intro": "The OR approximates the RR under certain conditions. The most important: the disease must be rare. Good case and control selection also matters.",
+      "points": [
+        "The cases studied should mirror every patient with the illness in that community.",
+        "The controls should mirror the disease-free people of that same community.",
+        "The disease must be <b>infrequent</b> (the rare disease assumption, roughly under 10%).",
+        "When disease is common, OR is further from 1 than RR (exaggerates the association).",
+        "Example: risk 40% vs 20% → RR = 2, but OR = (0.4/0.6)/(0.2/0.8) = 2.67."
+      ],
+      "cards": [
+        {"f": "Three conditions for OR ≈ RR?", "b": "Representative cases, representative controls, rare disease."},
+        {"f": "Effect of a common outcome on OR vs RR?", "b": "OR overstates the RR (moves further from 1)."}
+      ],
+      "quiz": [
+        {"q": "OR is a poor estimate of RR when:", "o": ["Disease is rare", "Disease is common", "Controls are population-based", "Cases are incident"], "a": 1, "why": "The rare disease assumption fails, so OR exaggerates."}
+      ]
+    },
+    {
+      "h": "Calculating the Odds Ratio in an Unmatched Case-Control Study",
+      "id": "or-unmatched",
+      "intro": "In an unmatched study, cases and controls are chosen independently. Put them into a 2×2 table and take the cross-product.",
+      "points": [
+        "Build the table: exposed cases a, exposed controls b, unexposed cases c, unexposed controls d.",
+        "OR = ad/bc.",
+        "Check the direction: a and d are the 'agreeing' cells (exposed cases, unexposed controls).",
+        "Indian example: biomass fuel use and COPD in women—cases with COPD vs controls without."
+      ],
+      "cards": [
+        {"f": "Worked: 50 COPD cases, 35 used biomass; 100 controls, 30 used biomass. OR?", "b": "a = 35, c = 15, b = 30, d = 70 → (35 × 70)/(30 × 15) = 2,450/450 ≈ 5.4."}
+      ],
+      "quiz": [
+        {"q": "a = 20, b = 10, c = 30, d = 60. OR?", "o": ["4", "0.25", "2", "6"], "a": 0, "why": "(20 × 60)/(10 × 30) = 1,200/300 = 4."}
+      ],
+      "lesson": "casecontrol"
+    },
+    {
+      "h": "Calculating the Odds Ratio in a Matched-Pairs Case-Control Study",
+      "id": "or-matched",
+      "intro": "In a matched study, each case is paired with a control. We analyse pairs, not individuals. Only discordant pairs—where case and control differ in exposure—carry information.",
+      "points": [
+        "Four pair types: both exposed; case only exposed; control only exposed; neither exposed.",
+        "Concordant pairs (both or neither exposed) tell us nothing about the association.",
+        "<b>Matched OR = (pairs where only the case was exposed) ÷ (pairs where only the control was exposed)</b>.",
+        "Often written as b/c in the pair table (note: different cell labels from the unmatched table).",
+        "Using an unmatched analysis on matched data biases the OR toward 1."
+      ],
+      "cards": [
+        {"f": "Which pairs are used for the matched OR?", "b": "Discordant pairs only."},
+        {"f": "Worked: case-only exposed 45 pairs; control-only exposed 15 pairs. OR?", "b": "45/15 = 3."},
+        {"f": "Why are concordant pairs ignored?", "b": "Case and control have the same exposure, so they give no contrast."}
+      ],
+      "table": {"head": ["", "Control exposed", "Control not exposed"], "rows": [["Case exposed", "Concordant (both)", "Discordant: case only"], ["Case not exposed", "Discordant: control only", "Concordant (neither)"]]},
+      "quiz": [
+        {"q": "In 200 matched pairs: both exposed 50; case only 60; control only 20; neither 70. Matched OR?", "o": ["3", "1.2", "0.33", "2.5"], "a": 0, "why": "OR = 60/20 = 3."}
+      ],
+      "lesson": "casecontrol"
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "id": "spm-04",
+  "book": "park",
+  "n": 4,
+  "title": "Screening for Disease",
+  "summary": "How we look for hidden disease in people who feel well, how to judge whether a disease and a test are worth screening for, and how to calculate sensitivity, specificity and predictive values by hand.",
+  "news": ["screening", "cancer screening", "cervical cancer", "breast cancer", "diabetes screening", "hypertension screening", "newborn screening", "tuberculosis screening", "sickle cell", "hpv test", "mammography", "ncd screening", "ayushman arogya mandir"],
+  "pages": "PDF pages 156–163",
+  "sections": [
+    {
+      "h": "Iceberg phenomenon of disease",
+      "id": "iceberg",
+      "intro": "What doctors see in hospitals is only a small part of the disease present in a community. Most cases of conditions like diabetes and hypertension sit unnoticed in people who have not come for care. Screening exists to reach this hidden mass.",
+      "points": [
+        "The visible tip = cases that reach the clinician; the submerged base = undiagnosed cases, subclinical infections and carriers.",
+        "The iceberg idea describes the journey from subclinical to overt disease better than the plain 'spectrum of disease'.",
+        "Finding and controlling the hidden part is a major task of preventive medicine.",
+        "Hospital data therefore give a distorted picture of how common a disease really is in the population.",
+        "Diseases with a large submerged part (diabetes, hypertension, anaemia, TB) are natural candidates for screening."
+      ],
+      "cards": [
+        {"f": "What does the 'tip' of the iceberg represent?", "b": "Clinically apparent cases seen by doctors."},
+        {"f": "What lies in the submerged part?", "b": "Subclinical cases, carriers and undiagnosed cases in the community."},
+        {"f": "Why is hospital data misleading for community burden?", "b": "It captures only people who sought care, missing most of the hidden disease."}
+      ],
+      "quiz": [
+        {"q": "The submerged part of the disease iceberg mainly includes:", "o": ["Hospitalised cases", "Deaths", "Undiagnosed and subclinical cases", "Notified cases"], "a": 2, "why": "The hidden base is disease the health system has not yet detected."}
+      ]
+    },
+    {
+      "h": "Concept of screening",
+      "id": "concept",
+      "intro": "Screening is an active hunt for disease or defects that people do not yet know they have. It uses quick, simple tests on apparently healthy people, so that doctors' time is saved for diagnosis and treatment of those who test positive.",
+      "points": [
+        "Working definition: searching for unrecognised disease or defect in apparently healthy people using rapidly applied tests, examinations or procedures.",
+        "Grew out of the annual health check-up, redesigned to reach large numbers cheaply.",
+        "Technicians can perform the test; the physician mainly interprets results.",
+        "Compared with a periodic health examination, screening can be applied widely, costs less and needs little physician time.",
+        "Early programmes targeted single diseases (TB, syphilis) or groups (antenatal mothers, school children, workers).",
+        "A screening test is <b>not</b> a diagnosis: positives must be referred for a diagnostic work-up."
+      ],
+      "cards": [
+        {"f": "Three features that separate screening from a periodic health examination?", "b": "Wide applicability, low cost, minimal physician time."},
+        {"f": "Who is screened?", "b": "Apparently healthy people who are not seeking care for that condition."},
+        {"f": "What happens to a screen-positive person?", "b": "Referral for confirmatory diagnostic tests and, if confirmed, treatment."}
+      ],
+      "quiz": [
+        {"q": "Screening is best described as:", "o": ["Treating patients with symptoms", "Searching for unrecognised disease in apparently healthy people", "Confirming a diagnosis in a sick patient", "Registering births and deaths"], "a": 1, "why": "Screening targets people who feel well and have not sought care."}
+      ]
+    },
+    {
+      "h": "Screening and diagnostic tests",
+      "id": "screen-vs-diag",
+      "intro": "A screening test sorts people into 'probably has it' and 'probably does not'. A diagnostic test decides, for an individual patient, whether disease is actually present. The two work in sequence, not in competition.",
+      "points": [
+        "Screening: on apparently healthy groups; diagnosis: on individuals who are ill or have indications.",
+        "Screening uses a single cut-off or criterion; diagnosis weighs many symptoms, signs and lab results.",
+        "Screening is cheaper and less accurate; diagnostic tests are costlier and more accurate.",
+        "Screening results are not a basis for treatment; diagnostic results are.",
+        "In screening the initiative comes from the health agency; in diagnosis it comes from the patient with a complaint.",
+        "Some tests serve both roles (e.g. haemoglobin for anaemia, glucose tolerance test)."
+      ],
+      "table": {"head": ["Feature", "Screening test", "Diagnostic test"], "rows": [
+        ["Who", "Apparently healthy people, in groups", "Sick individuals or those with indications"],
+        ["Basis", "One criterion / cut-off", "Whole clinical picture plus labs"],
+        ["Accuracy", "Lower", "Higher"],
+        ["Cost", "Lower", "Higher"],
+        ["Leads to treatment?", "No – leads to referral", "Yes"],
+        ["Who starts it", "Investigator or health agency", "Patient with a complaint"]
+      ]},
+      "match": {"q": "Match each feature to the type of test", "pairs": [["Initiated by the health agency", "Screening test"], ["Basis for treatment", "Diagnostic test"], ["Single cut-off point", "Screening test"], ["Sum of all clinical evidence", "Diagnostic test"]]},
+      "cards": [
+        {"f": "Give a test used for both screening and diagnosis.", "b": "Haemoglobin estimation for anaemia; glucose tolerance test."},
+        {"f": "Who takes the initiative in screening?", "b": "The investigator or the agency providing care, not the patient."}
+      ],
+      "quiz": [
+        {"q": "Which is TRUE of a screening test compared with a diagnostic test?", "o": ["More expensive", "Basis for treatment", "Applied to groups of apparently healthy people", "Initiated by a patient's complaint"], "a": 2, "why": "Screening is group-based, cheap and not used directly for treatment."}
+      ]
+    },
+    {
+      "h": "Concept of lead time",
+      "id": "lead-time",
+      "intro": "Screening only helps when it catches disease early enough to change the outcome. Lead time is the head start screening gives: how much earlier the disease is diagnosed than it would have been otherwise.",
+      "points": [
+        "Lead time = interval between diagnosis by early detection (screening) and the usual time of diagnosis.",
+        "Each disease has a 'final critical point' after which treatment no longer reverses the process or damage is permanent.",
+        "Screening is worthwhile only if detection happens before that final critical point.",
+        "Diseases with an obvious, sudden onset gain nothing from screening.",
+        "Best targets: conditions with a long gap between biological onset and the critical point.",
+        "Benefit of a programme = outcome with earliest detection (B) minus usual outcome (A); costs must be weighed against this."
+      ],
+      "order": {"q": "Put the events in the natural history of a screen-detectable disease in order", "items": ["Biological onset of disease", "First possible point of detection (screening time)", "Final critical point", "Usual time of diagnosis (symptoms)", "Outcome"]},
+      "cards": [
+        {"f": "Define lead time.", "b": "The extra time gained by diagnosing disease through screening rather than through usual symptom-led diagnosis."},
+        {"f": "What is the 'final critical point'?", "b": "The stage beyond which treatment cannot reverse disease or prevent permanent damage."},
+        {"f": "Why screen only before the critical point?", "b": "Detection after it does not improve the outcome; it only makes the patient aware earlier."}
+      ],
+      "quiz": [
+        {"q": "Lead time refers to:", "o": ["Time from exposure to infection", "Time gained by earlier diagnosis through screening", "Time from diagnosis to death", "Incubation period"], "a": 1, "why": "It is the head start between screening detection and usual diagnosis."},
+        {"q": "Screening is of LEAST value for a disease that:", "o": ["Has a long asymptomatic phase", "Has an effective early treatment", "Has an abrupt, obvious onset", "Is common"], "a": 2, "why": "There is no hidden phase to detect early."}
+      ]
+    },
+    {
+      "h": "Aims and objectives",
+      "id": "aims",
+      "intro": "The aim is to pick out, from a large healthy-looking group, those who probably have the disease or are at higher risk, and bring them under medical care. The hope is that earlier treatment changes the natural history for many of them.",
+      "points": [
+        "Outcome of screening: apparently normal (re-screen periodically) or apparently abnormal.",
+        "Apparently abnormal people are further sorted: normal (periodic re-screen), intermediate (surveillance), abnormal (treatment).",
+        "<b>Screening</b> (strict sense): testing people not seeking care, e.g. HIV testing of blood donors, newborn screening, premarital syphilis testing.",
+        "<b>Case-finding</b>: using tests to detect disease in people who came to the health system for another reason, e.g. VDRL in pregnant women, sputum in chest symptomatics.",
+        "<b>Diagnostic tests</b>: used in patients with symptoms to confirm or exclude disease.",
+        "The same test can serve screening, case-finding or diagnosis depending on context."
+      ],
+      "match": {"q": "Match the activity to its example", "pairs": [["Screening", "HIV testing of blood donors"], ["Case-finding", "VDRL test in antenatal women"], ["Diagnostic test", "VDRL in a patient with lesions of secondary syphilis"]]},
+      "cards": [
+        {"f": "Case-finding vs screening?", "b": "Case-finding tests people already in contact with health care for other reasons; screening tests people not seeking care."},
+        {"f": "What happens to 'intermediate' screenees?", "b": "They are kept under surveillance."}
+      ],
+      "quiz": [
+        {"q": "Testing pregnant women attending ANC with VDRL is an example of:", "o": ["Mass screening", "Case-finding", "Diagnostic testing", "Research screening"], "a": 1, "why": "They are in the health system for another reason (pregnancy)."}
+      ]
+    },
+    {
+      "h": "Uses of screening",
+      "id": "uses",
+      "intro": "Screening serves four broad purposes. It can benefit the person screened, protect other people, generate research data, or create teaching opportunities.",
+      "points": [
+        "<b>Case detection (prescriptive screening)</b>: people screened for their own benefit, e.g. neonatal screening, bacteriuria in pregnancy, cervical and breast cancer, PKU, iron-deficiency anaemia.",
+        "Because the health team starts case detection, it carries a duty to ensure early treatment.",
+        "<b>Control of disease (prospective screening)</b>: people screened for others' benefit, e.g. immigrants for TB and syphilis, streptococcal infection to prevent rheumatic fever.",
+        "<b>Research</b>: an initial screen gives prevalence, repeat screens give incidence; useful where natural history is unclear (cancer, hypertension).",
+        "In research screening, participants must be told that follow-up treatment may not be provided.",
+        "<b>Education</b>: programmes such as diabetes screening raise public awareness and train health staff."
+      ],
+      "match": {"q": "Match the use to its other name or example", "pairs": [["Case detection", "Prescriptive screening"], ["Control of disease", "Prospective screening"], ["Research", "Repeat screens give incidence"], ["Educational", "Raises public awareness"]]},
+      "cards": [
+        {"f": "Prescriptive screening is for whose benefit?", "b": "The person being screened."},
+        {"f": "Prospective screening is for whose benefit?", "b": "Others – the community, e.g. screening immigrants for TB."},
+        {"f": "How can screening measure incidence?", "b": "First screen = prevalence; new cases found on repeat screening of the same group = incidence."}
+      ],
+      "quiz": [
+        {"q": "Screening immigrants for tuberculosis is an example of:", "o": ["Prescriptive screening", "Prospective screening", "Multiphasic screening", "Case-finding"], "a": 1, "why": "The aim is to protect the host population."}
+      ]
+    },
+    {
+      "h": "Types of screening",
+      "id": "types",
+      "intro": "Park lists three types: mass, high-risk (selective) and multiphasic. The trend is away from screening everyone and towards targeting groups where yield is high.",
+      "points": [
+        "<b>Mass screening</b>: whole population or a large sub-group (e.g. all adults), regardless of individual risk. Useless unless backed by treatment that changes outcome.",
+        "<b>High-risk / selective screening</b>: targets groups identified by epidemiology as high-risk, giving more cases per test.",
+        "Examples: cervical cancer screening in lower socio-economic groups; screening family members of patients with diabetes, hypertension or breast cancer.",
+        "Screening can extend to <b>risk factors</b> (e.g. serum cholesterol, BP) that precede disease, allowing prevention before disease starts.",
+        "<b>Multiphasic screening</b>: several tests given together to many people at one sitting (questionnaire, exam, blood/urine tests, lung function, audiometry, vision).",
+        "Trials in the UK and USA found no fall in mortality or morbidity from multiphasic screening, only higher costs; many of its tests are unvalidated."
+      ],
+      "match": {"q": "Match the type to its description", "pairs": [["Mass screening", "Whole population regardless of risk"], ["Selective screening", "Groups at high risk"], ["Multiphasic screening", "Many tests at one time"]]},
+      "cards": [
+        {"f": "Which type gives the highest yield?", "b": "High-risk (selective) screening."},
+        {"f": "What did trials show about multiphasic screening?", "b": "No reduction in mortality or morbidity, but higher costs."},
+        {"f": "Example of screening for a risk factor?", "b": "Measuring serum cholesterol to identify people at high risk of coronary heart disease."}
+      ],
+      "quiz": [
+        {"q": "Application of two or more screening tests together to many people at one time is called:", "o": ["Mass screening", "Selective screening", "Multiphasic screening", "Serial testing"], "a": 2, "why": "That is the definition of multiphasic screening."}
+      ]
+    },
+    {
+      "h": "Criteria for screening",
+      "id": "criteria",
+      "intro": "Before starting a programme, we must justify it ethically, scientifically and, ideally, financially. The criteria fall into two groups: those about the disease and those about the test.",
+      "points": [
+        "Disease must be an important health problem, usually with high prevalence.",
+        "There must be a recognisable latent or early asymptomatic stage.",
+        "Natural history, including progression from latent to declared disease, must be well understood.",
+        "A test must exist that detects disease before signs and symptoms; facilities must exist to confirm diagnosis.",
+        "An effective treatment must be available, with an agreed policy on whom to treat (e.g. borderline BP or diabetes).",
+        "There must be good evidence that early detection and treatment reduce morbidity and mortality.",
+        "Expected benefits (e.g. lives saved) must outweigh the risks and costs.",
+        "Only after the disease criteria are met do we choose a test."
+      ],
+      "order": {"q": "Arrange the logical order of questions before launching a screening programme", "items": ["Is the disease an important health problem?", "Is there a detectable early asymptomatic stage?", "Is there a valid, acceptable test?", "Are diagnostic facilities and effective treatment available?", "Do the benefits exceed risks and costs?"]},
+      "cards": [
+        {"f": "Two broad groups of screening criteria?", "b": "Criteria for the disease and criteria for the test."},
+        {"f": "Why must natural history be known?", "b": "To know the stage at which the disease stops being reversible."},
+        {"f": "Why is an 'agreed policy on whom to treat' needed?", "b": "Borderline results (e.g. mild BP elevation) must be handled consistently."}
+      ],
+      "quiz": [
+        {"q": "Which is NOT a criterion for a disease to be suitable for screening?", "o": ["Recognisable early asymptomatic stage", "Effective treatment available", "Disease is rare and self-limiting", "Natural history understood"], "a": 2, "why": "A rare, self-limiting disease gains nothing from screening."}
+      ]
+    },
+    {
+      "h": "Screening test: acceptability and repeatability",
+      "id": "test-reliability",
+      "intro": "A good screening test must be acceptable to people, repeatable and valid, and ideally also simple, safe, quick, cheap and high-yielding. These qualities often conflict, so choosing a test is a compromise.",
+      "points": [
+        "<b>Acceptability</b>: painful, uncomfortable or embarrassing tests (e.g. rectal or vaginal examination) get poor uptake in mass campaigns.",
+        "<b>Repeatability</b> (reliability, precision, reproducibility): same result when repeated on the same person under the same conditions.",
+        "Three sources of poor repeatability: observer variation, biological (subject) variation, and technical errors.",
+        "<b>Intra-observer</b> variation: one observer gets different readings on the same subject; reduced by averaging several readings.",
+        "<b>Inter-observer</b> variation: different observers disagree, e.g. one finds malaria parasites on a slide and another does not.",
+        "Observer error is reduced by standardised procedures, intensive training and independent assessment by two or more observers.",
+        "Biological variation: real changes in the person, variation in how patients report symptoms, and <b>regression to the mean</b> (extreme values drift towards average on re-testing).",
+        "Technical errors: faulty instruments, wrong calibration, poor reagents, or an unsuitable test."
+      ],
+      "match": {"q": "Match the example to the source of variation", "pairs": [["Same doctor, two different BP readings at one sitting", "Intra-observer variation"], ["Two pathologists disagree on one slide", "Inter-observer variation"], ["Very high BP falls on repeat visit without treatment", "Regression to the mean"], ["Wrongly calibrated glucometer", "Technical error"]]},
+      "cards": [
+        {"f": "Other names for repeatability?", "b": "Reliability, precision, reproducibility."},
+        {"f": "How is observer variation checked vs biological variation?", "b": "Observer variation: re-measure in the same session. Biological variation: re-measure on different days."},
+        {"f": "Why does regression to the mean matter in drug trials?", "b": "Extreme baseline values tend to fall anyway, which can be mistaken for a treatment effect."},
+        {"f": "Which statistic measures agreement between observers beyond chance?", "b": "Cohen's kappa (see the kappa lesson)."}
+      ],
+      "quiz": [
+        {"q": "Regression to the mean is an example of:", "o": ["Observer variation", "Biological (subject) variation", "Technical error", "Selection bias"], "a": 1, "why": "It arises from natural fluctuation of a variable within a person."},
+        {"q": "Blood pressure measurement is poorly reproducible mainly because:", "o": ["Only observer error affects it", "It is affected by observer, subject and technical variation", "Sphygmomanometers are always faulty", "BP is a categorical variable"], "a": 1, "why": "All three sources of variation act on BP readings."}
+      ],
+      "lesson": "kappa"
+    },
+    {
+      "h": "Validity (accuracy): sensitivity and specificity",
+      "id": "validity",
+      "intro": "Validity asks whether a test measures what it claims to, i.e. how well it separates diseased from non-diseased people. It has two parts: sensitivity and specificity. Both come from the 2×2 table of test result against true diagnosis.",
+      "points": [
+        "2×2 table: a = true positives, b = false positives, c = false negatives, d = true negatives.",
+        "<b>Sensitivity</b> = a/(a+c) × 100: proportion of diseased people the test correctly calls positive. Term introduced by Yerushalmy in the 1940s.",
+        "<b>Specificity</b> = d/(b+d) × 100: proportion of disease-free people the test correctly calls negative.",
+        "False-negative % = c/(a+c) × 100 = 100 − sensitivity; false-positive % = b/(b+d) × 100 = 100 − specificity.",
+        "Example in Park: CAT scan is both more sensitive (97.5%) and more specific (95%) than EEG (90% and 85%) for brain tumour.",
+        "For continuous measures (blood sugar, BP) diseased and healthy distributions overlap, so sensitivity and specificity move in opposite directions as the cut-off changes.",
+        "At a 2-hour post-prandial glucose cut-off of 180 mg/100 ml, sensitivity is 50% and specificity 99.8%; lowering the cut-off raises sensitivity and lowers specificity.",
+        "An ideal test is 100% sensitive and 100% specific; real tests never are."
+      ],
+      "table": {"head": ["Test result", "Disease present", "Disease absent", "Total"], "rows": [
+        ["Positive", "a (true +)", "b (false +)", "a+b"],
+        ["Negative", "c (false −)", "d (true −)", "c+d"],
+        ["Total", "a+c", "b+d", "N"]
+      ]},
+      "cards": [
+        {"f": "Sensitivity formula?", "b": "a/(a+c) × 100 – true positives among all diseased."},
+        {"f": "Specificity formula?", "b": "d/(b+d) × 100 – true negatives among all non-diseased."},
+        {"f": "A test with 90% sensitivity – what does it mean?", "b": "90 of every 100 diseased people test positive; 10 are missed (false negatives)."},
+        {"f": "Lowering a cut-off for blood glucose does what?", "b": "Increases sensitivity, decreases specificity (more false positives)."},
+        {"f": "Who coined 'sensitivity'?", "b": "Yerushalmy, in the 1940s."}
+      ],
+      "quiz": [
+        {"q": "In a 2×2 table, sensitivity is calculated as:", "o": ["a/(a+b)", "a/(a+c)", "d/(b+d)", "d/(c+d)"], "a": 1, "why": "True positives divided by all who have the disease."},
+        {"q": "Of 40 patients with brain tumour, 36 test positive on EEG. Sensitivity is:", "o": ["36%", "85%", "90%", "97.5%"], "a": 2, "why": "36/40 × 100 = 90%."},
+        {"q": "Raising the cut-off level of a screening test usually:", "o": ["Raises sensitivity", "Raises specificity", "Raises both", "Changes neither"], "a": 1, "why": "Fewer people are called positive, so false positives fall and specificity rises."}
+      ],
+      "lesson": "screen"
+    },
+    {
+      "h": "Predictive accuracy",
+      "id": "predictive",
+      "intro": "Sensitivity and specificity describe the test. Predictive values answer the patient's question: 'I tested positive – how likely is it that I really have the disease?' They depend on sensitivity, specificity and, crucially, prevalence.",
+      "points": [
+        "<b>PPV</b> = a/(a+b) × 100: proportion of positives who truly have the disease.",
+        "<b>NPV</b> = d/(c+d) × 100: proportion of negatives who are truly disease-free.",
+        "The more common the disease, the higher the PPV; as prevalence falls, PPV falls.",
+        "Park's worked example (N = 10,000; a=40, b=20, c=100, d=9,840): sensitivity 28.57%, specificity 99.79%, PPV 66.66%, NPV 98.9%.",
+        "Gram-stained cervical smear for gonorrhoea (sensitivity 50%, specificity 90%): PPV is 21%, 47% and 63% at prevalence 5%, 15% and 25%.",
+        "So at 5% prevalence, about 79% of positive smears are false positives.",
+        "Lesson: screen high-prevalence (high-risk) groups to get a useful PPV."
+      ],
+      "table": {"head": ["Prevalence", "True + (a)", "False + (b)", "PPV"], "rows": [
+        ["5%", "25", "95", "21%"],
+        ["15%", "75", "85", "47%"],
+        ["25%", "125", "75", "63%"]
+      ]},
+      "cards": [
+        {"f": "PPV formula?", "b": "a/(a+b) × 100."},
+        {"f": "NPV formula?", "b": "d/(c+d) × 100."},
+        {"f": "Which measure changes with prevalence: sensitivity or PPV?", "b": "PPV (and NPV). Sensitivity and specificity are properties of the test."},
+        {"f": "Effect of low prevalence on PPV?", "b": "PPV falls – most positives become false positives."}
+      ],
+      "quiz": [
+        {"q": "The predictive value of a positive test rises when:", "o": ["Prevalence falls", "Prevalence rises", "Sensitivity falls", "Sample size rises"], "a": 1, "why": "More true cases among those tested means more positives are genuine."},
+        {"q": "A test gives 60 positives, of whom 40 truly have disease. PPV is:", "o": ["28.6%", "40%", "66.7%", "99.8%"], "a": 2, "why": "40/60 × 100 = 66.7%."}
+      ],
+      "lesson": "screen"
+    },
+    {
+      "h": "False negatives and positives",
+      "id": "false-results",
+      "intro": "Epidemiologists think in sensitivity and specificity; clinicians think in wrong answers given to real people. Both kinds of error carry costs.",
+      "points": [
+        "<b>False negative</b>: a diseased person is told they are fine – false reassurance; they may ignore symptoms and delay treatment.",
+        "False negatives are dangerous when the disease is serious and the test will not be repeated soon.",
+        "High sensitivity → few false negatives.",
+        "<b>False positive</b>: a healthy person is told they may have disease – extra tests, anxiety, discomfort and expense.",
+        "High specificity → few false positives.",
+        "Many false positives overload diagnostic services and damage the credibility of the programme."
+      ],
+      "match": {"q": "Match the error to its consequence", "pairs": [["False negative", "False reassurance and delayed treatment"], ["False positive", "Unnecessary tests and anxiety"], ["High sensitivity", "Few false negatives"], ["High specificity", "Few false positives"]]},
+      "cards": [
+        {"f": "Which error gives 'false reassurance'?", "b": "False negative."},
+        {"f": "To reduce false positives, choose a test with high…?", "b": "Specificity."}
+      ],
+      "quiz": [
+        {"q": "A test with very high sensitivity will have few:", "o": ["True positives", "False positives", "False negatives", "True negatives"], "a": 2, "why": "High sensitivity means almost no diseased person is missed."}
+      ]
+    },
+    {
+      "h": "Yield and combination of tests",
+      "id": "yield-combination",
+      "intro": "Yield is how much previously unknown disease a programme actually uncovers. Combining tests in sequence or together lets us trade sensitivity for specificity as needed.",
+      "points": [
+        "<b>Yield</b> depends on sensitivity, specificity, prevalence and how many people take part.",
+        "Restricting a diabetes screen to people over 40 raises yield; targeting high-risk groups generally does the same.",
+        "<b>Series (sequential) testing</b>: only those positive on the first test get the second; raises specificity and PPV, lowers overall sensitivity.",
+        "Park's example: syphilis screening with a sensitive RPR test first, then confirming RPR-positives with the more specific FTA-ABS.",
+        "<b>Parallel (simultaneous) testing</b>: positive on either test counts as positive; raises sensitivity, lowers specificity.",
+        "Rule of thumb: first test sensitive (catch everyone), second test specific (weed out false positives)."
+      ],
+      "order": {"q": "Order the steps of two-stage syphilis screening", "items": ["Test everyone with RPR (sensitive)", "Select RPR-positive people", "Test them with FTA-ABS (specific)", "Treat FTA-ABS positives as true cases"]},
+      "cards": [
+        {"f": "Define yield.", "b": "The amount of previously unrecognised disease diagnosed because of the screening effort."},
+        {"f": "Series testing increases…?", "b": "Specificity (and PPV), at the cost of sensitivity."},
+        {"f": "Parallel testing increases…?", "b": "Sensitivity, at the cost of specificity."}
+      ],
+      "quiz": [
+        {"q": "Which step would most increase the yield of a diabetes screening programme?", "o": ["Screen all school children", "Screen adults above 40 years", "Use a less sensitive test", "Screen only once in 20 years"], "a": 1, "why": "Targeting a higher-prevalence group finds more cases per test."},
+        {"q": "Using RPR followed by FTA-ABS on RPR positives is an example of:", "o": ["Parallel testing", "Series testing", "Multiphasic screening", "Mass screening"], "a": 1, "why": "The second test is applied only to first-test positives."}
+      ]
+    },
+    {
+      "h": "The problem of the borderline",
+      "id": "borderline",
+      "intro": "Where do we draw the line between normal and diseased? For many body measurements there is no natural gap, so the cut-off is a decision based on the disease, its prevalence and the cost of each type of error.",
+      "points": [
+        "<b>Bimodal</b> distribution (e.g. phenylketonuria): two humps overlap; the crossing point is often used as cut-off because it minimises total misclassification.",
+        "<b>Unimodal</b> distribution (BP, blood sugar, cholesterol): values form one continuous curve with no clear dividing line.",
+        "A low cut-off makes the test very sensitive (few missed cases, many false positives); a high cut-off makes it more specific.",
+        "High prevalence → set the screening level lower to gain sensitivity.",
+        "Lethal disease where early detection clearly helps (cervical or breast cancer) → favour sensitivity; false positives can be cleared later.",
+        "Common disease where early treatment changes little (Park's example: diabetes) → favour specificity so services are not swamped.",
+        "PPV is a useful guide when choosing a cut-off.",
+        "Other issues: those at highest risk often do not attend; accurate tests cost more; screening must fit into existing services; risks must be explained; follow-up is essential."
+      ],
+      "cards": [
+        {"f": "Cut-off for a bimodal distribution?", "b": "Usually the point where the two curves cross – minimises false positives plus false negatives."},
+        {"f": "When should sensitivity be favoured?", "b": "When the disease is serious and early treatment clearly improves prognosis."},
+        {"f": "When should specificity be favoured?", "b": "When false positives must be avoided, e.g. a common disease where early treatment adds little."},
+        {"f": "Garfield's three groups of screenees?", "b": "Well, asymptomatic-sick and sick."}
+      ],
+      "quiz": [
+        {"q": "For a highly fatal cancer where early treatment improves survival, the screening cut-off should favour:", "o": ["Specificity", "Sensitivity", "Neither", "Low yield"], "a": 1, "why": "Missing a case is far worse than a false alarm that diagnosis can clear."},
+        {"q": "Blood pressure in a population shows which type of distribution?", "o": ["Bimodal", "Unimodal", "Rectangular", "U-shaped"], "a": 1, "why": "Physiological variables like BP form a single continuous curve."}
+      ]
+    },
+    {
+      "h": "Evaluation of screening programmes",
+      "id": "evaluation",
+      "intro": "Many screening tests were adopted simply because early detection seemed obviously good. The modern view is that a programme must prove its worth before being rolled out.",
+      "points": [
+        "<b>Randomised controlled trial</b>: ideal – one random group is screened, the other is not; run in the real programme setting with the same staff and equipment.",
+        "For rare diseases with long latency (e.g. cancer) an RCT may need tens of thousands followed for 10–20 years, which is costly.",
+        "<b>Uncontrolled trials</b>: compare survival of screen-detected cases with unscreened patients (e.g. early cervical cancer screening studies).",
+        "Survival comparisons can be inflated by lead time, so they must be read with care.",
+        "<b>Other methods</b>: case-control studies and comparing trends between areas with different screening coverage.",
+        "Common screening targets in Park: pregnancy (anaemia, hypertension, Rh, syphilis, HIV, neural tube defects, Down's), infancy (CDH, hypothyroidism, hearing, vision), adults (hypertension, diabetes, cancer, cholesterol), elderly (glaucoma, cataract, nutrition)."
+      ],
+      "match": {"q": "Match the life stage to a typical screening test", "pairs": [["Pregnancy", "VDRL for syphilis"], ["Infancy", "Congenital hypothyroidism"], ["Middle age", "Hypertension"], ["Elderly", "Glaucoma"]]},
+      "cards": [
+        {"f": "Best design to evaluate a screening programme?", "b": "Randomised controlled trial."},
+        {"f": "Why are cancer screening RCTs hard?", "b": "Need very large numbers followed for 10–20 years with near-perfect records."},
+        {"f": "Two non-RCT ways to evaluate screening?", "b": "Case-control studies; comparing trends across areas with different coverage."}
+      ],
+      "quiz": [
+        {"q": "The ideal method to evaluate a screening programme is:", "o": ["Cross-sectional survey", "Randomised controlled trial", "Case report", "Ecological study"], "a": 1, "why": "Randomisation removes lead-time and selection biases."}
+      ],
+      "tool": {"href": "research_basics.html", "text": "Research basics: study designs"}
+    }
+  ]
+}

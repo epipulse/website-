@@ -1,0 +1,95 @@
+{
+  "id": "epi-09",
+  "book": "gordis",
+  "n": 9,
+  "title": "Comparing Cohort and Case-Control Studies",
+  "summary": "A side-by-side review of cohort and case-control designs: what each compares, what each can measure, when each is best, and their main problems—plus a recap of cross-sectional and nested designs.",
+  "news": ["study design", "cohort study", "case-control study", "observational research", "evidence-based medicine"],
+  "pages": "PDF pages 207–210",
+  "sections": [
+    {
+      "h": "Groups Compared in the Two Designs",
+      "id": "groups-compared",
+      "intro": "The single most important difference is what defines the groups. Cohort studies compare exposed with unexposed. Case-control studies compare diseased with non-diseased.",
+      "points": [
+        "<b>Cohort:</b> start with exposed (a + b) and unexposed (c + d); compare <b>incidence</b> a/(a + b) vs c/(c + d).",
+        "<b>Case-control:</b> start with cases (a + c) and controls (b + d); compare <b>proportion exposed</b> a/(a + c) vs b/(b + d).",
+        "Same 2×2 table, read in different directions: cohort reads across rows, case-control down columns.",
+        "Cohort gives relative risk directly; case-control gives the odds ratio.",
+        "Both are observational—the investigator does not assign exposure."
+      ],
+      "cards": [
+        {"f": "What is compared in a cohort study?", "b": "Incidence of disease in exposed vs unexposed."},
+        {"f": "What is compared in a case-control study?", "b": "Proportion exposed among cases vs controls."},
+        {"f": "Which direction is the 2×2 table read for a cohort?", "b": "Across rows (exposed vs unexposed)."}
+      ],
+      "match": {"q": "Cohort or case-control?", "pairs": [["Begins with people with and without disease", "Case-control"], ["Begins with exposed and unexposed", "Cohort"], ["Calculates incidence directly", "Cohort"], ["Usually reports the odds ratio", "Case-control"]]},
+      "quiz": [
+        {"q": "Which design compares the proportion of smokers among lung cancer patients and among people without lung cancer?", "o": ["Cohort", "Case-control", "RCT", "Ecologic"], "a": 1, "why": "Groups are defined by disease; exposure proportions are compared."}
+      ],
+      "lesson": "casecontrol"
+    },
+    {
+      "h": "Detailed Comparison: Prospective Cohort, Retrospective Cohort and Case-Control",
+      "id": "detailed-comparison",
+      "intro": "A comparison table helps pick the right design. Rows cover study groups, measures, timing, cost and weaknesses. Learn the 'best when' row well for exams.",
+      "points": [
+        "Cohort (either type) is <b>best when the exposure is rare</b> and disease is common among the exposed.",
+        "Case-control is <b>best when the disease is rare</b> and exposure is common among cases.",
+        "Prospective cohorts: costly and long; risk of losses; changing criteria over time.",
+        "Retrospective cohorts: cheaper and faster but depend on past records.",
+        "Case-control: cheap, quick, few subjects; biases in exposure recall and control selection.",
+        "Cohort: can study many outcomes of one exposure. Case-control: can study many exposures for one outcome."
+      ],
+      "cards": [
+        {"f": "Design of choice for a rare exposure?", "b": "Cohort study."},
+        {"f": "Design of choice for a rare disease?", "b": "Case-control study."},
+        {"f": "Many outcomes from one exposure—which design?", "b": "Cohort."},
+        {"f": "Many exposures for one outcome—which design?", "b": "Case-control."}
+      ],
+      "table": {"head": ["Feature", "Prospective cohort", "Retrospective cohort", "Case-control"], "rows": [["Groups", "Exposed vs unexposed", "Exposed vs unexposed (from records)", "Cases vs controls"], ["Measures", "Incidence, RR, AR", "Incidence, RR, AR", "Odds ratio"], ["Best when", "Exposure rare", "Exposure rare", "Disease rare"], ["Time/cost", "Long, expensive", "Shorter, cheaper", "Short, cheap"], ["Main problem", "Losses, changing criteria", "Poor-quality old records", "Recall and control-selection bias"]]},
+      "quiz": [
+        {"q": "To study many possible causes of a rare birth defect, choose:", "o": ["Prospective cohort", "Case-control", "Retrospective cohort", "Trial"], "a": 1, "why": "Rare outcome plus multiple exposures favours case-control."},
+        {"q": "To study several health effects of working in a rare dye factory, choose:", "o": ["Case-control", "Cohort", "Cross-sectional only", "Case series"], "a": 1, "why": "Rare exposure and multiple outcomes favour a cohort."}
+      ]
+    },
+    {
+      "h": "Strengths and Weaknesses of Each Design",
+      "id": "strengths-weaknesses",
+      "intro": "Each design buys some strengths at the cost of others. Cohorts win on temporality and validity of exposure data. Case-control studies win on speed, cost and rare diseases.",
+      "points": [
+        "Cohort: incidence in both groups → direct RR; temporality clear in prospective cohorts.",
+        "Cohort: less recall bias for exposure; but greater potential bias in assessing outcomes (observers may know exposure).",
+        "Cohort: large samples and long follow-up; impractical for rare diseases.",
+        "Case-control: inexpensive, few subjects, good for rare diseases, several exposures and their interactions.",
+        "Case-control: exposure data prone to recall bias; controls hard to choose well."
+      ],
+      "cards": [
+        {"f": "Which design is more exposed to bias in outcome assessment?", "b": "Cohort studies (outcomes judged with exposure known)."},
+        {"f": "Which design is more exposed to recall bias?", "b": "Case-control studies."}
+      ],
+      "quiz": [
+        {"q": "A key advantage of prospective cohort over case-control is:", "o": ["Lower cost", "Better evidence on temporal sequence", "Fewer subjects", "Faster results"], "a": 1, "why": "Exposure is measured before disease appears."}
+      ]
+    },
+    {
+      "h": "Other Designs: Cross-Sectional and Nested Studies",
+      "id": "other-designs",
+      "intro": "Between and within these main designs sit others. Cross-sectional studies measure exposure and disease together. Nested case-control studies borrow the strengths of both cohort and case-control.",
+      "points": [
+        "<b>Cross-sectional:</b> exposure and disease measured at the same time; gives prevalence; temporality unclear.",
+        "<b>Nested case-control:</b> cases and controls drawn from a defined cohort; baseline data and specimens already collected.",
+        "Nested designs cut laboratory costs by testing stored samples of only a subset.",
+        "Design choice depends on the question, resources, rarity of exposure and disease, and time available."
+      ],
+      "cards": [
+        {"f": "What does a nested case-control study borrow from a cohort?", "b": "Prospectively collected exposure data and specimens."},
+        {"f": "Cross-sectional studies give which measure?", "b": "Prevalence."}
+      ],
+      "order": {"q": "Rank these designs from weakest to strongest for showing that exposure preceded disease", "items": ["Cross-sectional", "Case-control", "Nested case-control", "Prospective cohort"]},
+      "quiz": [
+        {"q": "Which design uses stored baseline samples to test only cases and selected controls?", "o": ["Ecologic", "Nested case-control", "Cross-sectional", "Case series"], "a": 1, "why": "It is efficient because only a subset is tested."}
+      ]
+    }
+  ]
+}

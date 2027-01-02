@@ -4,7 +4,7 @@ description: "z, t, chi-square and F tables for hand calculation, computed exact
 toc: false
 ---
 
-<link rel="stylesheet" href="biostats/biostats.css?v=1">
+<link rel="stylesheet" href="biostats/biostats.css?v=2">
 <style>:root{--bc:#475569;--bt:#eef1f5}.bio-big{font-size:.82rem}.bio-big td{padding:.15rem .4rem}</style>
 
 ```{=html}
@@ -14,5 +14,5 @@ toc: false
 ```
 
 <script src="biostats/stats.js?v=1"></script>
-<script src="biostats/engine.js?v=1"></script>
+<script src="biostats/engine.js?v=2"></script>
 <script src="biostats/hub.js?v=1"></script>

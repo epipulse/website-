@@ -1,0 +1,248 @@
+{
+  "id": "spm-24",
+  "book": "park",
+  "n": 24,
+  "title": "Essential Medicines and Counterfeit Medicines",
+  "summary": "What makes a medicine 'essential', how India builds its National List of Essential Medicines (NLEM 2022), how substandard and falsified medicines are recognised, and who regulates drug quality in India.",
+  "news": ["essential medicines", "nlem", "national list of essential medicines", "counterfeit drugs", "substandard medicines", "falsified medicines", "spurious drugs", "cdsco", "dcgi", "drug regulation", "pharmacovigilance", "adverse drug reaction", "drug prices", "nppa", "jan aushadhi", "generic medicines", "cough syrup contamination", "antimicrobial resistance", "drugs and cosmetics act"],
+  "pages": "PDF pages 1017–1029",
+  "sections": [
+    {
+      "h": "The concept of essential medicines",
+      "id": "concept",
+      "intro": "Essential medicines are the small set of drugs a country needs most to handle its main health problems. The idea comes from WHO. Each country picks its own list, because disease patterns and budgets differ.",
+      "points": [
+        "<b>Definition (WHO):</b> medicines that meet the <b>priority health care needs</b> of a population.",
+        "They should be available <b>at all times</b>, in enough quantity, in the right dosage forms, with assured quality and proper information.",
+        "They should be <b>affordable</b> for both the individual and the community.",
+        "The concept is <b>flexible</b>: deciding which medicines count as essential is a <b>national responsibility</b>.",
+        "Choosing a <b>limited, carefully selected</b> range of drugs improves quality of care and drug management.",
+        "A short list also makes prescribing better and uses scarce health money more cost-effectively."
+      ],
+      "cards": [
+        {"f": "Essential medicines — one-line definition", "b": "Drugs that satisfy the priority health needs of a population, available at all times, of assured quality, at an affordable price."},
+        {"f": "Who decides which medicines are essential for India?", "b": "The country itself. WHO gives the concept and a model list; each nation prepares its own list."},
+        {"f": "Three benefits of selecting a limited list", "b": "Better quality of care, better medicine management (including quality of prescribing) and more cost-effective use of resources."},
+        {"f": "Which organisation introduced the essential medicines concept?", "b": "The World Health Organization (WHO)."}
+      ],
+      "quiz": [
+        {"q": "Which of the following is NOT part of the WHO idea of an essential medicine?", "o": ["Available at all times", "Assured quality", "Affordable to the community", "Newest patented brand only"], "a": 3, "why": "The concept stresses availability, quality and affordability — not novelty or brand."},
+        {"q": "Selection of which medicines are 'essential' is the responsibility of:", "o": ["WHO headquarters", "Each national government", "Pharmaceutical companies", "The World Bank"], "a": 1, "why": "The concept is adaptable; the actual list is a national decision."}
+      ]
+    },
+    {
+      "h": "National list of essential medicines of India-2022",
+      "id": "nlem-2022",
+      "intro": "India drew up its first essential medicines list in 1996 and has revised it four times since. The list follows the WHO idea but is tailored to India's own disease burden. A medicine enters the list only if it meets a set of criteria.",
+      "points": [
+        "<b>Editions:</b> 1996 (first), then revised in 2003, 2011, 2015 and <b>2022</b> (per Park 27th ed.; check whether a newer edition has been released).",
+        "Medicines are grouped by <b>therapeutic use</b>, so a drug with several uses (e.g. morphine, paracetamol) can appear in more than one section.",
+        "India's list differs from the WHO Model List because national circumstances differ.",
+        "Drugs used in <b>national health programmes</b> and for <b>emerging and re-emerging infections</b> are included.",
+        "<b>Key criteria:</b> licensed in India; useful for a public health problem in India; proven efficacy and safety; cost-effective; in line with current treatment guidelines; stable in Indian storage conditions.",
+        "<b>Cost</b> is judged on the <b>whole course of treatment</b>, not on the price of one tablet.",
+        "<b>Fixed-dose combinations</b> are usually left out unless they clearly beat the single drugs given separately (better efficacy, fewer side effects or better compliance).",
+        "Each medicine is tagged by <b>level of care</b>: <b>P</b> (primary), <b>S</b> (secondary), <b>T</b> (tertiary), since facilities and staff skills differ at each level."
+      ],
+      "cards": [
+        {"f": "Year of India's first NLEM", "b": "1996."},
+        {"f": "Revisions of NLEM", "b": "2003, 2011, 2015 and 2022."},
+        {"f": "What do P, S and T mean in the NLEM?", "b": "Level of health care at which the medicine should be available: Primary, Secondary, Tertiary."},
+        {"f": "Are fixed-dose combinations (FDCs) included?", "b": "Generally no — only if the combination has a clear, proven advantage over the separate ingredients."},
+        {"f": "How is cost judged for inclusion?", "b": "By the total cost of the full treatment, not the unit price."},
+        {"f": "Why can one drug appear in several sections?", "b": "Because the list is arranged by therapeutic use, and some drugs have more than one use."}
+      ],
+      "order": {"q": "Put the editions of India's National List of Essential Medicines in order", "items": ["1996", "2003", "2011", "2015", "2022"]},
+      "quiz": [
+        {"q": "Which of the following is a criterion for including a medicine in India's NLEM?", "o": ["Unit price below ₹10", "Available only as a branded product", "Stable under Indian storage conditions", "Approved in the USA"], "a": 2, "why": "Stability in Indian storage conditions is one of the listed criteria; approval must be in India, not abroad."},
+        {"q": "In the NLEM, a fixed-dose combination is included when:", "o": ["It is cheaper per tablet", "It has proven advantage over the separate drugs", "It is widely sold", "Never, under any condition"], "a": 1, "why": "FDCs are normally excluded unless they clearly improve efficacy, safety or compliance."},
+        {"q": "The letter 'S' against a medicine in the NLEM indicates:", "o": ["Schedule H drug", "Secondary level of health care", "Syrup formulation", "Sterile preparation"], "a": 1, "why": "P, S and T mark the level of health care: primary, secondary, tertiary."}
+      ]
+    },
+    {
+      "h": "Dosage forms/formulations of a medicine",
+      "id": "dosage-forms",
+      "intro": "The same medicine may come in several forms — tablet, syrup, injection or cream. The NLEM names the form and strength for each drug. Knowing the forms helps you pick the right one for children and the elderly.",
+      "points": [
+        "<b>Oral solids:</b> tablets, capsules and sachets.",
+        "<b>Immediate-release tablets</b> include uncoated, film-coated, sugar-coated, chewable, crushable and dispersible types.",
+        "<b>Enteric-coated</b> tablets are a <b>modified-release</b> form.",
+        "Chewable, crushable and dispersible tablets are handy for <b>children and older adults</b>.",
+        "In the list, a capsule means a <b>hard gelatin</b> capsule unless stated otherwise; soft gelatin capsules also exist.",
+        "<b>Oral liquids:</b> syrups, suspensions and elixirs. <b>Injectables:</b> ready solutions, powders for reconstitution and special systems such as depot or liposomal preparations.",
+        "<b>Topicals:</b> ointments, creams, lotions and drops."
+      ],
+      "cards": [
+        {"f": "Enteric coating — immediate or modified release?", "b": "Modified release."},
+        {"f": "Default capsule type in the NLEM", "b": "Hard gelatin capsule, unless another type is specified."},
+        {"f": "Tablet types easier for children and the elderly", "b": "Chewable, crushable and dispersible tablets."},
+        {"f": "Examples of special injectable delivery systems", "b": "Depot injections and liposomal / lipid-complex preparations (e.g. liposomal amphotericin B)."}
+      ],
+      "match": {"q": "Match the dosage form to its group", "pairs": [["Dispersible tablet", "Oral solid"], ["Elixir", "Oral liquid"], ["Liposomal preparation", "Injectable"], ["Lotion", "Topical"]]},
+      "quiz": [
+        {"q": "Which tablet type is a modified-release form?", "o": ["Film-coated", "Dispersible", "Enteric-coated", "Chewable"], "a": 2, "why": "Enteric coating delays release until the drug passes the stomach."}
+      ]
+    },
+    {
+      "h": "Monitoring of medicine safety and pharmacovigilance",
+      "id": "pharmacovigilance",
+      "intro": "Drugs that looked safe in trials can still cause harm once millions of people use them. Pharmacovigilance is the watch kept on medicines after they reach the market. It finds new side effects, measures their risk and passes the message on.",
+      "points": [
+        "Safety monitoring is a key part of <b>surveillance of medicine use</b>.",
+        "<b>Three aims:</b> detect new, previously unknown adverse effects; <b>quantify</b> their risk; <b>communicate</b> findings to regulators, health workers and, where needed, the public.",
+        "<b>Voluntary (spontaneous) reporting</b> of adverse effects is the backbone of the <b>WHO Programme for International Drug Monitoring</b>.",
+        "Such reporting has uncovered many side effects that were not known before.",
+        "The size of a risk is usually measured with <b>observational studies</b>: case-control, cohort and case-population designs.",
+        "In India, adverse drug reactions are reported under the <b>Pharmacovigilance Programme of India (PvPI)</b> — not described in this chapter; check current guidelines."
+      ],
+      "cards": [
+        {"f": "Pharmacovigilance — three aims", "b": "Identify new adverse effects, quantify their risk, and communicate it to regulators, professionals and the public."},
+        {"f": "Basis of the WHO international drug monitoring programme", "b": "Voluntary (spontaneous) reporting of adverse drug effects."},
+        {"f": "Study designs used to measure the size of an adverse-effect risk", "b": "Observational designs — case-control, cohort and case-population studies."}
+      ],
+      "order": {"q": "Arrange the pharmacovigilance cycle", "items": ["Adverse effect noticed and reported voluntarily", "Signal of a new, unrecognised effect identified", "Risk quantified with observational studies", "Findings communicated to regulators, health workers and public"]},
+      "quiz": [
+        {"q": "The WHO international drug monitoring programme relies mainly on:", "o": ["Randomised trials", "Voluntary reporting of adverse effects", "Post-mortem studies", "Animal experiments"], "a": 1, "why": "Spontaneous reports from health workers are the core of the WHO programme."},
+        {"q": "Which design is commonly used to estimate how large an adverse-drug-effect risk is?", "o": ["Case-control study", "Case report", "Ecological poster", "Editorial"], "a": 0, "why": "Observational designs such as case-control and cohort studies quantify the risk."}
+      ]
+    },
+    {
+      "h": "National List of Essential Medicines - 2022 (the list)",
+      "id": "nlem-structure",
+      "intro": "The 2022 list is arranged in 27 therapeutic sections, with drugs in alphabetical order inside each. For every drug it gives the level of care (P, S, T) and the dosage forms and strengths. You do not need to memorise doses — learn the structure and the notable entries.",
+      "points": [
+        "<b>27 sections</b>, from anaesthetic agents (Section 1) to medicines for <b>COVID-19 management</b> (Section 27).",
+        "Each entry lists: medicine name, <b>level of care</b> (P/S/T) and <b>dosage form with strength</b>. A <b>(p)</b> tag marks a paediatric formulation.",
+        "<b>Section 27 (COVID-19):</b> dexamethasone, enoxaparin, methylprednisolone, paracetamol and oxygen.",
+        "<b>Newer TB drugs</b> bedaquiline and delamanid appear, restricted to the <b>tertiary</b> level.",
+        "HIV section includes <b>dolutegravir</b> and the fixed combination tenofovir + lamivudine + dolutegravir (one of the few FDCs accepted).",
+        "Other notable entries: insulin glargine, teneligliptin, tenecteplase, dabigatran, ivermectin, rotavirus vaccine, nicotine replacement therapy and ormeloxifene (Centchroman).",
+        "<b>Mefloquine</b> is listed only for chemoprophylaxis of long-term travellers such as military troops moving from low- to high-endemic areas; doxycycline is listed for malaria prophylaxis.",
+        "Contraceptives cover oral pills, emergency pill, ormeloxifene, copper IUD, a levonorgestrel-releasing IUD (52 mg, tertiary level) and condoms."
+      ],
+      "table": {
+        "head": ["Section", "Therapeutic group", "Examples (not exhaustive)"],
+        "rows": [
+          ["1", "Anaesthetic agents", "Ketamine, propofol, lignocaine"],
+          ["2", "Analgesics, antipyretics, NSAIDs, anti-gout, DMARDs", "Paracetamol, morphine, methotrexate"],
+          ["3", "Antiallergics and anaphylaxis", "Adrenaline, cetirizine"],
+          ["4", "Antidotes for poisoning / envenomation", "Atropine, pralidoxime, snake venom antiserum"],
+          ["5", "Neurological disorders", "Phenytoin, levetiracetam, levodopa + carbidopa"],
+          ["6", "Anti-infectives (incl. TB, HIV, malaria, hepatitis)", "Amoxicillin, bedaquiline, dolutegravir, artesunate"],
+          ["7", "Anti-cancer, immunosuppressives, palliative care", "Imatinib, tacrolimus, oral morphine"],
+          ["8", "Medicines affecting blood", "Iron + folic acid, heparin, warfarin"],
+          ["9", "Blood products and plasma substitutes", "Packed RBCs, factor VIII"],
+          ["10", "Cardiovascular", "Amlodipine, telmisartan, atorvastatin"],
+          ["11", "Dermatological (topical)", "Permethrin, silver sulphadiazine"],
+          ["12", "Diagnostic agents", "Fluorescein strips, iohexol"],
+          ["13", "Dialysis components", "Haemodialysis fluid"],
+          ["14", "Antiseptics and disinfectants", "Povidone iodine, chlorhexidine"],
+          ["15", "Diuretics", "Furosemide, mannitol"],
+          ["16", "Ear, nose and throat", "Xylometazoline drops"],
+          ["17", "Gastrointestinal", "ORS, zinc, omeprazole"],
+          ["18", "Hormones, endocrine, contraceptives", "Metformin, insulin, levothyroxine, condom"],
+          ["19", "Immunologicals", "BCG, pentavalent, rabies vaccine, anti-D"],
+          ["20", "Neonatal care", "Caffeine, surfactant"],
+          ["21", "Ophthalmological", "Timolol, atropine drops"],
+          ["22", "Oxytocics and antioxytocics", "Oxytocin, misoprostol, nifedipine"],
+          ["23", "Psychiatric disorders", "Escitalopram, lithium, buprenorphine"],
+          ["24", "Respiratory tract", "Salbutamol, budesonide + formoterol"],
+          ["25", "Water, electrolyte and acid–base solutions", "Ringer lactate, normal saline"],
+          ["26", "Vitamins and minerals", "Vitamin A, cholecalciferol"],
+          ["27", "COVID-19 management", "Dexamethasone, enoxaparin, oxygen"]
+        ]
+      },
+      "cards": [
+        {"f": "How many sections in NLEM 2022?", "b": "27 therapeutic sections."},
+        {"f": "What is the last (27th) section?", "b": "Medicines for COVID-19 management."},
+        {"f": "What does the tag (p) mean?", "b": "A paediatric formulation of the medicine."},
+        {"f": "At which level are bedaquiline and delamanid listed?", "b": "Tertiary (T) only."},
+        {"f": "Restricted indication for mefloquine in NLEM", "b": "Chemoprophylaxis only, for long-term travellers (e.g. military) going from low- to high-endemic areas."}
+      ],
+      "match": {"q": "Match the medicine to its NLEM section", "pairs": [["Pralidoxime", "Antidotes"], ["Surfactant", "Neonatal care"], ["Tenecteplase", "Cardiovascular"], ["Ormeloxifene", "Hormones and contraceptives"], ["Oxygen", "COVID-19 management (also anaesthesia)"]]},
+      "quiz": [
+        {"q": "Which of these is in Section 27 (COVID-19 management) of NLEM 2022?", "o": ["Remdesivir", "Dexamethasone", "Ivermectin", "Hydroxychloroquine"], "a": 1, "why": "Section 27 lists dexamethasone, enoxaparin, methylprednisolone, paracetamol and oxygen."},
+        {"q": "Within each NLEM section, medicines are arranged:", "o": ["By price", "Alphabetically", "By date of approval", "By manufacturer"], "a": 1, "why": "Drugs are listed in alphabetical order within sections."}
+      ]
+    },
+    {
+      "h": "Counterfeit medicines",
+      "id": "counterfeit",
+      "intro": "A fake or poor-quality medicine can fail to cure, cause harm, or breed drug resistance. WHO separates these products into substandard, falsified and unregistered types. Online and informal sources raise the risk.",
+      "points": [
+        "<b>Counterfeit (WHO, older term):</b> made with intent to deceive — wrong label or expiry date, no active ingredient, wrong ingredient, or too little of the right one. Both branded and generic products can be faked.",
+        "<b>Substandard ('out of specification'):</b> authorised products that fail their quality standards, specifications or both.",
+        "<b>Falsified:</b> products that deliberately misrepresent their identity, composition or source.",
+        "<b>Unregistered / unlicensed:</b> products not evaluated or approved by the national or regional regulator for that market.",
+        "Fakes often contain fillers such as <b>chalk or corn/potato starch</b>; some contain toxic chemicals or lethal doses of a wrong drug.",
+        "<b>Antimalarials and antibiotics</b> are among the most commonly reported; roughly <b>1 in 10</b> medical products circulating in LMICs is substandard or falsified (WHO 2018 estimate, per Park 27th ed.; check current data).",
+        "They worsen <b>antimicrobial resistance</b>.",
+        "<b>Warning signs for buyers:</b> spam e-mail adverts, no verification logo or certificate, spelling and grammar errors on packs, websites with no physical address or landline, and sites selling prescription-only drugs without a prescription."
+      ],
+      "cards": [
+        {"f": "Substandard vs falsified", "b": "Substandard = authorised product failing quality specs. Falsified = deliberately misrepresents identity, composition or source."},
+        {"f": "Unregistered medical product", "b": "One not evaluated or approved by the national/regional regulator for the market where it is sold."},
+        {"f": "Drug classes most often reported as substandard/falsified", "b": "Antimalarials and antibiotics."},
+        {"f": "Share of substandard/falsified products in LMICs (WHO estimate)", "b": "About 10%."},
+        {"f": "Common fillers found in fake medicines", "b": "Chalk, corn starch, potato starch."}
+      ],
+      "match": {"q": "Match the WHO category to its meaning", "pairs": [["Substandard", "Authorised but fails quality specifications"], ["Falsified", "Deliberately misrepresents identity, composition or source"], ["Unregistered", "Not approved by the regulator for that market"]]},
+      "quiz": [
+        {"q": "An authorised antibiotic batch fails a dissolution test. WHO would call it:", "o": ["Falsified", "Substandard", "Unregistered", "Counterfeit by intent"], "a": 1, "why": "It is a genuine, authorised product that is out of specification."},
+        {"q": "Which is a warning sign of an unsafe online pharmacy?", "o": ["Shows a physical address and landline", "Sells prescription-only drugs without a prescription", "Displays a verification certificate", "Asks for a doctor's prescription"], "a": 1, "why": "Selling prescription-only medicines without a prescription is a red flag."}
+      ]
+    },
+    {
+      "h": "Identifying a sub-standard or falsified medical product",
+      "id": "identifying",
+      "intro": "Some fakes look exactly like the real product, but many can be caught with simple checks. WHO has set up global systems to track them. Long-term control needs strong laws, a capable regulator and real enforcement.",
+      "points": [
+        "<b>Check the pack:</b> condition, spelling and grammar.",
+        "<b>Check dates:</b> manufacture and expiry dates on the outer box should match those on the inner strip or bottle.",
+        "<b>Check the medicine:</b> no discolouration, breakdown or odd smell.",
+        "If a drug seems not to work or causes a reaction, <b>tell the pharmacist or doctor</b> quickly, and <b>report</b> suspect products to the national regulator.",
+        "<b>WHO initiatives:</b> IMPACT (International Medical Products Anti-Counterfeiting Taskforce) in <b>2006</b>; <b>Global Surveillance and Monitoring System</b> in <b>2013</b> for structured country reporting.",
+        "<b>Control measures:</b> regulatory action, cooperation among law-enforcement agencies, cheap and simple authenticity markers, international surveillance, and education of patients and health workers.",
+        "<b>Legislation</b> is the base of drug regulation, backed by a well-resourced national regulator controlling manufacture, import, distribution and sale.",
+        "Laws need <b>enforcement</b>: anti-corruption strategies and cooperation between regulators, police, customs and courts."
+      ],
+      "cards": [
+        {"f": "IMPACT — year and body", "b": "2006, launched by WHO: International Medical Products Anti-Counterfeiting Taskforce."},
+        {"f": "WHO Global Surveillance and Monitoring System — year", "b": "2013."},
+        {"f": "Date check to spot a fake", "b": "Outer-pack manufacture and expiry dates should match the inner packaging."},
+        {"f": "Agencies that must cooperate to enforce drug law", "b": "Drug regulators, police, customs and the judiciary."}
+      ],
+      "order": {"q": "Order the WHO anti-falsification initiatives by year", "items": ["IMPACT taskforce launched (2006)", "Global Surveillance and Monitoring System launched (2013)"]},
+      "quiz": [
+        {"q": "The year in which WHO started its Global Surveillance and Monitoring System for substandard and falsified products:", "o": ["2000", "2006", "2013", "2020"], "a": 2, "why": "IMPACT came in 2006; the Global Surveillance and Monitoring System in 2013."},
+        {"q": "Which is NOT a recommended check for a suspected falsified medicine?", "o": ["Packaging spelling errors", "Matching outer and inner dates", "Unusual smell or colour", "Tasting a crushed tablet"], "a": 3, "why": "Visual and packaging checks and reporting are advised — never tasting."}
+      ]
+    },
+    {
+      "h": "Quality control in drug sector in India",
+      "id": "cdsco",
+      "intro": "In India, drug quality is governed by the Drugs and Cosmetics Act, 1940 and its Rules of 1945. At the centre, the Central Drugs Standard Control Organization (CDSCO) works at the centre, with State Drug Control Organizations in the states. Together they oversee safety, efficacy and quality of drugs.",
+      "points": [
+        "<b>Legal base:</b> Drugs and Cosmetics Act, 1940 and Drugs and Cosmetics Rules, 1945 — these also cover cosmetics.",
+        "<b>CDSCO</b> is part of the DGHS under the Union Health Ministry and is headed by the <b>Drugs Controller General of India (DCGI)</b>.",
+        "States have their own Drug Control Organizations, usually headed by a <b>State Drug Controller</b>.",
+        "<b>CDSCO functions:</b> quality control of imported drugs; coordinating state drug authorities; approving new drugs for import or manufacture; setting standards and rules.",
+        "CDSCO is the <b>Central Licence Approving Authority</b> for four product groups: blood and its products, IV fluids (large-volume parenterals), vaccines and sera, and rDNA-derived products.",
+        "<b>Network:</b> 6 zonal offices (Mumbai, Ghaziabad, Kolkata, Hyderabad, Ahmedabad, Chennai), 6 sub-zonal offices, 16 port offices and 7 laboratories (per Park 27th ed.; check current CDSCO figures).",
+        "Zonal officers inspect manufacturing units, blood banks and testing labs, alone or with state authorities; port offices watch drug imports and exports."
+      ],
+      "cards": [
+        {"f": "Main law on drug quality in India", "b": "Drugs and Cosmetics Act, 1940 (with Drugs and Cosmetics Rules, 1945)."},
+        {"f": "Head of CDSCO", "b": "Drugs Controller General of India (DCGI)."},
+        {"f": "Products for which CDSCO is the Central Licence Approving Authority", "b": "Whole blood and blood products, large-volume parenterals, sera and vaccines, rDNA products."},
+        {"f": "CDSCO zonal office cities", "b": "Mumbai, Ghaziabad, Kolkata, Hyderabad, Ahmedabad, Chennai."},
+        {"f": "Who monitors drug imports and exports?", "b": "CDSCO port offices."}
+      ],
+      "match": {"q": "Match the body to its role", "pairs": [["DCGI", "Heads CDSCO"], ["State Drug Controller", "Heads state drug control"], ["Port offices", "Monitor import and export of drugs"], ["Zonal offices", "Inspect manufacturing units and blood banks"]]},
+      "quiz": [
+        {"q": "The Drugs and Cosmetics Act was passed in:", "o": ["1940", "1945", "1948", "1985"], "a": 0, "why": "The Act is of 1940; the Rules followed in 1945."},
+        {"q": "CDSCO acts as Central Licence Approving Authority for all EXCEPT:", "o": ["Vaccines", "Large-volume parenterals", "Blood products", "Ordinary paracetamol tablets"], "a": 3, "why": "Routine drugs are licensed by state authorities; CDSCO licenses blood products, IV fluids, sera/vaccines and rDNA products."}
+      ]
+    }
+  ]
+}

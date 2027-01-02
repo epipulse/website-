@@ -1,0 +1,291 @@
+{
+  "id": "spm-17",
+  "book": "park",
+  "n": 17,
+  "title": "Disaster Management",
+  "summary": "What disasters are, how they harm health, and how the health sector responds, rebuilds, mitigates and prepares — from triage at the scene to India's NDMA framework.",
+  "news": ["disaster", "flood", "cyclone", "earthquake", "landslide", "heatwave", "tsunami", "drought", "ndma", "ndrf", "disaster management", "mass casualty", "triage", "cloudburst", "gas leak", "chemical disaster", "climate change", "imd warning", "evacuation", "relief camp"],
+  "pages": "PDF pages 926–934",
+  "sections": [
+    {
+      "h": "Disaster: definitions",
+      "id": "definitions",
+      "intro": "A disaster is not just a big event; it is an event that overwhelms a community's own ability to cope. Whether a hazard becomes a disaster depends on how exposed and vulnerable people are and how much capacity they have to respond. India, with its varied terrain and climate, is among the most disaster-prone countries.",
+      "points": [
+        "<b>UNISDR (2009)</b>: a serious disruption of a community's functioning, with widespread human, material, economic or environmental losses that exceed what the community can handle with its own resources.",
+        "Disaster = hazard exposure + vulnerability + too little capacity to reduce or cope with the consequences.",
+        "<b>Disaster Management Act 2005 (India)</b>: a catastrophe or grave occurrence from natural or man-made causes, accident or negligence, causing major loss of life, suffering, property or environmental damage, beyond the coping capacity of the affected area.",
+        "<b>Hazard</b>: any dangerous process, substance, condition or human activity with the potential to kill, injure, damage property or disrupt services.",
+        "Disasters displace, kill and injure people, raise epidemic risk, damage infrastructure and set back development.",
+        "More people are affected by disasters today not because the events are stronger or more frequent, but because <b>vulnerability is growing</b>. For every recorded disaster there are about 20 smaller, unrecorded local emergencies."
+      ],
+      "cards": [
+        {"f": "Key phrase that separates a disaster from an emergency?", "b": "The losses exceed the affected community's ability to cope with its own resources."},
+        {"f": "Which Indian law defines disaster?", "b": "The Disaster Management Act, 2005."},
+        {"f": "Why are more people affected by disasters now?", "b": "Vulnerability is rising (population growth, scarce resources), not the intensity or frequency of the events."}
+      ],
+      "quiz": [
+        {"q": "According to UNISDR, a disaster is determined chiefly by:", "o": ["The number of deaths above 100", "The event exceeding the community's coping capacity", "The magnitude on the Richter scale", "Declaration by the government"], "a": 1, "why": "The definition centres on losses beyond what the community can manage with its own resources."}
+      ]
+    },
+    {
+      "h": "Types of Disasters",
+      "id": "types",
+      "intro": "Disasters arise from natural hazards, human activity, or both. Human factors like urbanisation and climate change often make natural disasters worse. The DesInventar system groups natural hazards into five categories, though real disasters often mix types and trigger secondary ones.",
+      "points": [
+        "<b>Geophysical</b>: earthquake and earth movement, volcano, tsunami (long waves from an undersea quake, eruption or landslide that slow and steepen near shore).",
+        "<b>Hydrological</b>: floods including flash floods, landslides (avalanche, debris or mud flow, rockfall), wave action.",
+        "<b>Meteorological</b>: cyclone, storm surge, tornado, cold wave, heatwave, fog, frost, hail, lightning, heavy rain, sand or dust storm, blizzard.",
+        "<b>Climatological</b>: drought, extreme heat or cold, forest fire, glacial lake outburst, subsidence.",
+        "<b>Biological</b>: epidemics (viral, bacterial, parasitic, fungal, prion) and insect infestations.",
+        "<b>Human-induced</b>: industrial, road, rail, air and sea accidents, building collapse, fires, mine flooding, oil spills; chemical, biological, radiological and nuclear (<b>CBRN</b>) hazards; terrorism; and war, where damage is the goal.",
+        "The IPCC has shown that human-caused climate change has increased the frequency and intensity of extreme weather."
+      ],
+      "match": {"q": "Match the hazard to its DesInventar category", "pairs": [["Tsunami", "Geophysical"], ["Flash flood", "Hydrological"], ["Cyclone", "Meteorological"], ["Drought", "Climatological"], ["Epidemic", "Biological"]]},
+      "cards": [
+        {"f": "What does CBRN stand for?", "b": "Chemical, biological, radiological and nuclear hazards."},
+        {"f": "Is a glacial lake outburst hydrological or climatological (DesInventar)?", "b": "Climatological."},
+        {"f": "Why is warfare a special category of disaster?", "b": "Because causing damage is the deliberate aim."}
+      ],
+      "quiz": [
+        {"q": "A landslide is classified by DesInventar as:", "o": ["Geophysical", "Hydrological", "Meteorological", "Climatological"], "a": 1, "why": "Landslides, avalanches and mud flows fall under hydrological hazards."},
+        {"q": "Insect infestation is a ___ hazard.", "o": ["Climatological", "Biological", "Human-induced", "Meteorological"], "a": 1, "why": "Biological hazards include epidemics and insect infestations."}
+      ]
+    },
+    {
+      "h": "Health effects of disasters",
+      "id": "effects",
+      "intro": "Each disaster type hurts people in its own way. Some can be forecast hours or days ahead (cyclones, floods); earthquakes strike without warning. The balance of deaths versus injuries depends on the event, population density, preparedness and warning time.",
+      "points": [
+        "Injuries outnumber deaths in explosions, earthquakes, cyclones and hurricanes, fires and tornadoes; deaths outnumber injuries in floods, tidal waves, volcanic eruptions, avalanches and landslides.",
+        "<b>Earthquakes</b>: high mortality from falling debris, far higher indoors. Night quakes are deadlier and cause pelvic, chest and spine fractures (people in bed); daytime quakes injure arms and skull more.",
+        "<b>Volcanoes</b>: mudslides and glowing clouds cause mass deaths, plus burns and suffocation.",
+        "<b>Floods</b>: high mortality only with sudden floods (flash floods, dam bursts, tidal waves); hypothermia in cold weather.",
+        "<b>Cyclones</b>: deaths stay low unless tidal waves occur; wind-borne objects and collapsing houses cause injuries.",
+        "<b>Drought and famine</b>: protein-energy malnutrition and vitamin A deficiency (xerophthalmia, blindness); measles, respiratory infections and diarrhoea push up infant deaths; migrants in crowded camps spread TB, malaria and parasites.",
+        "Post-disaster morbidity falls into four types: <b>injuries, emotional stress, epidemics, and rise in diseases already endemic</b>."
+      ],
+      "table": {"head": ["Effect", "Earthquake", "High wind (no flood)", "Tidal wave / flash flood", "Slow flood"], "rows": [
+        ["Deaths", "Many", "Few", "Many", "Few"],
+        ["Severe injuries", "Many", "Moderate", "Few", "Few"],
+        ["Damage to water systems", "Severe", "Light", "Severe", "Light"],
+        ["Food shortage", "Rare", "Rare", "Common", "Common"],
+        ["Communicable disease risk", "Possible after all major disasters; rises with crowding and poor sanitation", "", "", ""]
+      ]},
+      "cards": [
+        {"f": "Why are night-time earthquakes more deadly?", "b": "People are indoors and in bed, so buildings collapse on them; pelvic, chest and spine fractures are typical."},
+        {"f": "Four types of morbidity after a disaster?", "b": "Injuries, emotional stress, epidemics, and increase in indigenous (already endemic) diseases."},
+        {"f": "In which disasters do deaths usually exceed injuries?", "b": "Landslides, avalanches, volcanic eruptions, tidal waves and floods."},
+        {"f": "Which vitamin deficiency is a risk in drought-related famine?", "b": "Vitamin A deficiency, leading to xerophthalmia and blindness."}
+      ],
+      "quiz": [
+        {"q": "Injuries typically outnumber deaths in:", "o": ["Avalanches", "Earthquakes", "Volcanic eruptions", "Tidal waves"], "a": 1, "why": "Earthquakes, explosions, cyclones, fires and tornadoes injure more people than they kill."},
+        {"q": "Daytime earthquakes most commonly injure the:", "o": ["Pelvis and spine", "Arms and skull", "Abdomen", "Lower limbs only"], "a": 1, "why": "People are upright and active, so falling objects hit arms and head."}
+      ]
+    },
+    {
+      "h": "Disaster Management",
+      "id": "disaster-management",
+      "intro": "Disaster risk management is the organised use of decisions, institutions, skills and capacities to lessen the impact of hazards. It includes structural and non-structural measures to prevent harm or to limit it. Its three pillars map onto phases of the <b>disaster cycle</b>.",
+      "points": [
+        "Three fundamental aspects: <b>disaster response</b>, <b>disaster preparedness</b> and <b>disaster mitigation</b>.",
+        "Prevention avoids harm altogether; mitigation and preparedness limit it.",
+        "The cycle runs from impact through response and relief, to rehabilitation, then to mitigation and preparedness before the next event.",
+        "Each phase flows into the next — good rehabilitation includes mitigation, and preparedness shapes the next response."
+      ],
+      "order": {"q": "Put the phases of the disaster cycle in order, starting from the event", "items": ["Disaster impact", "Response (search, rescue, first aid, triage)", "Relief phase (outside help arrives)", "Rehabilitation (restoring normal life)", "Mitigation (reducing vulnerability)", "Preparedness (readiness for the next event)"]},
+      "cards": [
+        {"f": "Three fundamental aspects of disaster management?", "b": "Response, preparedness and mitigation."},
+        {"f": "Prevention vs mitigation?", "b": "Prevention stops the hazard from causing harm; mitigation lessens the harm it causes."}
+      ],
+      "quiz": [
+        {"q": "Which phase immediately follows disaster impact?", "o": ["Mitigation", "Preparedness", "Response", "Rehabilitation"], "a": 2, "why": "The greatest need for emergency care is in the first hours, so response comes first."}
+      ]
+    },
+    {
+      "h": "Disaster impact and response",
+      "id": "response",
+      "intro": "Most injuries happen at the moment of impact, so emergency care is needed most in the first few hours. Mass-casualty management moves through search and rescue, first aid, triage and stabilisation, hospital treatment and, if needed, transfer to other hospitals.",
+      "points": [
+        "<b>Search, rescue and first aid</b>: organised services can meet only a fraction of the need; most early help comes from uninjured survivors.",
+        "<b>Field care</b>: casualties reach facilities by any transport, so hospitals must redirect resources — maximise beds and surgery, arrange food and shelter, set up an enquiry desk for relatives, identify victims and provide mortuary space.",
+        "<b>Triage</b>: when casualties overwhelm capacity, \"first come, first treated\" is dropped. Patients are sorted by severity and chance of survival with prompt care, to do the most good for the most people.",
+        "Highest priority goes to those whose outcome can be dramatically changed by simple intensive care; moribund patients needing much effort for doubtful benefit get the lowest.",
+        "Triage starts at the disaster site (for transport priority) and is repeated at the hospital. Minor and moderate injuries are best treated at home; serious cases go to specialised hospitals.",
+        "<b>Tagging</b>: every patient gets a tag recording who they are (name, age, where from), their triage category, the diagnosis and the first treatment given.",
+        "<b>Identification of dead</b>: remove bodies from the scene, move to mortuary, identify, and receive bereaved relatives with respect. Bodies of trauma victims carry minimal disease risk and do not cause typhoid, cholera or plague outbreaks; contamination of water sources may cause gastroenteritis."
+      ],
+      "table": {"head": ["Triage colour", "Meaning"], "rows": [["Red", "High priority for treatment or transfer"], ["Yellow", "Medium priority"], ["Green", "Ambulatory (walking wounded)"], ["Black", "Dead or moribund"]]},
+      "match": {"q": "Match the triage colour to its meaning", "pairs": [["Red", "High priority"], ["Yellow", "Medium priority"], ["Green", "Ambulatory patients"], ["Black", "Dead or moribund"]]},
+      "cards": [
+        {"f": "Who gives most immediate help after a major disaster?", "b": "Uninjured survivors, not organised relief services."},
+        {"f": "Purpose of triage?", "b": "To help as many casualties as possible, as much as possible, when resources are swamped."},
+        {"f": "What goes on a disaster tag?", "b": "Identity (name, age, where from), triage category, diagnosis and first treatment given."},
+        {"f": "Do dead bodies of trauma victims cause cholera or plague outbreaks?", "b": "No; the risk is minimal unless they contaminate water sources."}
+      ],
+      "quiz": [
+        {"q": "In the four-colour triage system, a patient with minor injuries who can walk is tagged:", "o": ["Red", "Yellow", "Green", "Black"], "a": 2, "why": "Green marks ambulatory patients."},
+        {"q": "Which principle is abandoned in mass-casualty triage?", "o": ["Greatest good for greatest number", "First come, first treated", "Reassessment at hospital", "Tagging"], "a": 1, "why": "Priority depends on severity and survival chance, not arrival order."}
+      ]
+    },
+    {
+      "h": "Relief phase",
+      "id": "relief",
+      "intro": "Relief begins when help from outside reaches the area. What supplies are needed depends on the disaster type and what is available locally. Alongside supplies, the health team must watch for and prevent outbreaks, resist pressure for pointless mass vaccination, and protect nutrition.",
+      "points": [
+        "First priority supplies: items to treat casualties and to prevent communicable disease; later, food, blankets, clothing, shelter, sanitation equipment and building material. A rapid damage assessment identifies needs and resources.",
+        "Managing humanitarian supplies has four parts: <b>acquisition, transport, storage and distribution</b>.",
+        "Disasters raise infection risk through: crowding and poor sanitation in camps; population movement; damaged water, sewage and power systems; disrupted control programmes; ecological change favouring vectors; displaced animals carrying zoonoses (e.g. leptospirosis after the 1999 Orissa super cyclone); and new food and water sources.",
+        "<b>Gastroenteritis</b> is the most commonly reported post-disaster illness; ARI is also common. Vector-borne diseases take several weeks to reach epidemic levels.",
+        "Control principles: start public health measures early, set up reliable disease reporting, and investigate every reported outbreak quickly.",
+        "<b>Vaccination</b>: WHO does not recommend mass typhoid or cholera vaccination — it diverts staff, risks unsafe injections and gives false security. Safe water and excreta disposal work better. These vaccines are advised for health workers.",
+        "Mass tetanus vaccination is usually unnecessary; clean wounds well and give a toxoid booster if the last dose was over 5 years ago. Watch for disruption of polio and measles programmes; vaccination policy is decided at senior level.",
+        "<b>Nutrition</b>: infants, children, pregnant and nursing women and the sick are most at risk. Steps: assess food supplies, estimate needs, calculate daily rations, and monitor nutritional status."
+      ],
+      "order": {"q": "Arrange the steps of an emergency food relief programme", "items": ["Assess food supplies after the disaster", "Gauge nutritional needs of the affected population", "Calculate daily rations for large groups", "Monitor nutritional status"]},
+      "cards": [
+        {"f": "Most commonly reported disease after a disaster?", "b": "Gastroenteritis."},
+        {"f": "Four components of managing humanitarian supplies?", "b": "Acquisition, transportation, storage, distribution."},
+        {"f": "Tetanus rule for an injured person after a disaster?", "b": "Toxoid booster if last immunisation was more than 5 years ago, plus proper wound care."},
+        {"f": "Which zoonosis rose after the 1999 Orissa super cyclone floods?", "b": "Leptospirosis."},
+        {"f": "Best practical measure against post-disaster diarrhoeal disease?", "b": "Safe drinking water and proper excreta disposal."}
+      ],
+      "quiz": [
+        {"q": "WHO's stand on mass cholera and typhoid vaccination after a disaster is:", "o": ["Strongly recommended for all", "Not recommended; focus on water and sanitation", "Recommended only for children", "Recommended within 24 hours"], "a": 1, "why": "It diverts workers, risks unsafe injections and breeds false security."},
+        {"q": "Vector-borne disease epidemics after floods typically appear:", "o": ["Within hours", "Within 1–2 days", "After several weeks", "Never"], "a": 2, "why": "Vectors need time to breed in new water collections."}
+      ]
+    },
+    {
+      "h": "Rehabilitation",
+      "id": "rehabilitation",
+      "intro": "The aim of the last phase is to restore pre-disaster conditions, and it starts from day one. Hasty decisions and temporary high-tech care from outside agencies can backfire by raising expectations that cannot be met later. Within weeks, needs shift from casualty care to routine primary care and environmental health.",
+      "points": [
+        "<b>Water supply</b>: survey all public supplies — sources, distribution, remaining capacity, and bacterial and chemical quality. Chlorination is the first priority; raise residual chlorine to about <b>0.2–0.5 mg/L</b>. Clean and disinfect repaired mains and reservoirs; inspect and disinfect water tankers.",
+        "Protect water sources: fence and guard them, keep latrines at a safe distance, ban bathing, washing and animals upstream of intakes, upgrade wells and ration water if yield is low.",
+        "<b>Food safety</b>: poor hygiene is the main cause of food-borne illness; kitchen sanitation and food-handler hygiene in camps are vital.",
+        "<b>Basic sanitation and personal hygiene</b>: provide emergency latrines and washing and bathing facilities.",
+        "<b>Vector control</b>: intensify, especially where these are endemic: mosquito-borne dengue and malaria, rat-borne leptospirosis and rat-bite fever, louse- or flea-borne typhus, and flea-borne plague; flood water breeds mosquitoes.",
+        "Reintegrate survivors, including orphans, through coordinated programmes of health, social welfare and education ministries and NGOs."
+      ],
+      "match": {"q": "Match the vector to the disease of concern after disasters", "pairs": [["Mosquitoes", "Dengue and malaria"], ["Rats", "Leptospirosis"], ["Lice", "Typhus"], ["Fleas", "Plague"]]},
+      "cards": [
+        {"f": "Residual chlorine level advised in emergency water supplies?", "b": "About 0.2–0.5 mg per litre."},
+        {"f": "Main public safety concern in emergency water quality?", "b": "Microbial contamination; chemical contamination is the second concern."},
+        {"f": "Why can external sophisticated medical care harm rehabilitation?", "b": "When it is withdrawn, people are left with expectations the local system cannot meet."}
+      ],
+      "quiz": [
+        {"q": "The first priority for ensuring water quality in an emergency is:", "o": ["Boiling all water", "Chlorination", "Filtration through sand", "Bottled water"], "a": 1, "why": "Chlorination is the most practical and effective disinfection method."}
+      ]
+    },
+    {
+      "h": "Disaster mitigation in health sector",
+      "id": "mitigation",
+      "intro": "Mitigation means acting in advance to stop a hazard becoming an emergency, or to shrink its effects. Most of it works by lowering vulnerability. The health sector's direct job is narrower: keeping its own facilities and public health services safe.",
+      "points": [
+        "General measures: flood-control works, sensible land-use planning, better building codes and protection of vulnerable people and structures.",
+        "Stronger houses, schools and public buildings can sharply cut casualties.",
+        "The health sector's own direct duty is to keep hospitals, clinics and public health services (water and sewerage included) safe.",
+        "Damaged water systems carry both a social cost and a heavy rebuilding cost.",
+        "Mitigation complements preparedness and response."
+      ],
+      "cards": [
+        {"f": "What do most mitigation measures aim to reduce?", "b": "Vulnerability of the system."},
+        {"f": "Direct mitigation responsibility of the health sector?", "b": "Keeping hospitals, clinics and public health services (water and sewerage included) safe."}
+      ],
+      "quiz": [
+        {"q": "Which is a mitigation measure?", "o": ["Triage at the site", "Improved building codes", "Distribution of relief food", "Identification of the dead"], "a": 1, "why": "Building codes reduce future damage; the others are response or relief."}
+      ]
+    },
+    {
+      "h": "Disaster preparedness",
+      "id": "preparedness",
+      "intro": "Preparedness is a long-term development programme that builds a country's overall capacity to manage any emergency, easing the move from relief to recovery to normal development. Its goal is that systems, procedures and resources are already in place when disaster strikes. The community sits at its heart.",
+      "points": [
+        "Why community-based: communities lose most and gain most; first responders come from within; help from outside may take days; local resources pool most easily; affected people should shape assistance.",
+        "National tasks: assess risk; adopt standards; organise communication and warning systems; ensure coordination; arrange funds; run public education; brief the media; and hold simulation exercises.",
+        "<b>Policy development</b>: a formal statement of a course of action that sets long-term goals, assigns responsibility, recommends work practices and sets decision criteria. Policy is usually top-down; implementation bottom-up.",
+        "Six sectors are needed for response and recovery: <b>health, transport, communication, social welfare, search and rescue, and police/security</b>.",
+        "<b>Personal protection (all emergencies)</b>: use the phone only to call for help, follow radio and official instructions, keep a family emergency kit. Better prepared than hurt, informed than disorganised, patient than hasty.",
+        "Floods: switch off electricity, move vulnerable people and goods upstairs, purify suspicious water, evacuate when told; afterwards, return only when allowed, disinfect rooms and utensils, discard food and consumables that touched flood water.",
+        "Storms: pick a shelter in advance, tie down loose objects, stay off roads and water; in lightning avoid trees, fences and cables and crouch low.",
+        "Earthquakes: fix appliances, do drills; during shaking stay inside and move to the centre away from stairs, or stay outside away from buildings; do not re-enter damaged buildings. Toxic fumes: close and seal doors and windows, block air intakes, switch off fans and ACs, store water."
+      ],
+      "match": {"q": "Match the emergency to the correct protective action", "pairs": [["Flood", "Switch off electricity"], ["Thunderstorm outdoors", "Kneel down, avoid trees"], ["Earthquake indoors", "Move to the centre of the building"], ["Toxic gas cloud", "Seal doors and windows"]]},
+      "cards": [
+        {"f": "Six sectors needed for response and recovery?", "b": "Health, transport, communication, social welfare, search and rescue, and police/security."},
+        {"f": "Why avoid using the phone in an emergency?", "b": "To keep lines free for organising the response."},
+        {"f": "During an earthquake, if outdoors?", "b": "Stay outside, away from buildings and electric cables."},
+        {"f": "Four functions of a preparedness policy?", "b": "Set long-term goals, assign responsibility, recommend work practices, set decision criteria."}
+      ],
+      "quiz": [
+        {"q": "The cornerstone of an emergency preparedness programme is:", "o": ["International agencies", "The community", "The military", "The media"], "a": 1, "why": "Community members respond first and have most at stake."},
+        {"q": "Which is advised during an earthquake for people indoors?", "o": ["Run out via the stairs", "Stay inside and move to the centre of the building", "Stand near windows", "Use the lift"], "a": 1, "why": "Stairs may collapse; the central part of the building is safer."}
+      ]
+    },
+    {
+      "h": "Man-made disasters",
+      "id": "man-made",
+      "intro": "Many disasters are caused by human action, accidental or deliberate. Park groups them into sudden disasters, insidious (slow) disasters, and wars and civil conflicts. The key public health response is primary prevention — stopping them from happening at all.",
+      "points": [
+        "<b>Sudden</b>: <b>Bhopal gas tragedy</b> (3 December 1984) — methyl isocyanate leak from the Union Carbide pesticide plant; about 2 million exposed, roughly 3000 dead; wind, temperature inversion, late warning and an unprepared public worsened it. <b>Chernobyl</b> (26 April 1986) — reactor 4 explosion, the largest accidental radioactive release in nuclear power history (iodine-131, caesium, strontium-90).",
+        "<b>Insidious</b>: slow chemical or radiation exposure from weapons plants, labs and factories polluting air, soil and water; also global warming and ozone depletion.",
+        "<b>Wars and civil conflicts</b>: since World War II, roughly 127 wars have killed about 21.8 million people, over half civilians; war-related famine causes more than half of civilian deaths; civil wars are now the main form.",
+        "Prevention: stricter regulation of hazardous plants, siting them away from dense populations, engineering controls (building codes, dam design, containment of toxics), early warning and guarding against human error."
+      ],
+      "match": {"q": "Match the man-made disaster to its agent", "pairs": [["Bhopal 1984", "Methyl isocyanate"], ["Chernobyl 1986", "Radioactive isotopes"], ["Global warming", "Heat-trapping gases"], ["Ozone depletion", "Chlorofluorocarbons"]]},
+      "cards": [
+        {"f": "Gas released in the Bhopal tragedy?", "b": "Methyl isocyanate (MIC), 3 December 1984."},
+        {"f": "Three categories of man-made disasters?", "b": "Sudden, insidious, and wars and civil conflicts."},
+        {"f": "Main public health response to man-made disasters?", "b": "Primary prevention — preventing the event itself."}
+      ],
+      "quiz": [
+        {"q": "The Chernobyl nuclear accident occurred in:", "o": ["1979", "1984", "1986", "1991"], "a": 2, "why": "Reactor 4 failed on 26 April 1986."},
+        {"q": "Global warming is an example of which type of man-made disaster?", "o": ["Sudden", "Insidious", "War", "Natural"], "a": 1, "why": "It builds slowly and continuously over time."}
+      ]
+    },
+    {
+      "h": "Disasters in India",
+      "id": "india",
+      "intro": "India averages about 8 major natural calamities a year, plus frequent rail, mine and factory accidents. Different regions face different hazards. States lead relief work, with the Centre supporting them through a defined administrative structure.",
+      "points": [
+        "Regional pattern: northern hills — snowstorms, landslides, earthquakes; east coast — floods and cyclones (Andhra Pradesh, West Bengal, Odisha); Bihar, Assam and Uttar Pradesh — yearly floods; western desert — droughts.",
+        "Major events (per Park): Odisha super cyclone (29 October 1999), Gujarat earthquake (about 16,480 dead), Indian Ocean tsunami (December 2004), J&amp;K earthquake, Uttarakhand cloudburst floods at Kedarnath (June 2013, about 5748 dead), Kashmir floods (2014), Bhopal gas leak (1984).",
+        "Overall coordination: <b>Ministry of Home Affairs</b>. Top decisions: Cabinet Committee on Security and <b>National Crisis Management Committee</b>.",
+        "<b>NDMA</b> (national) and <b>SDMA</b> (state) were set up under the Disaster Management Act 2005; NDMA prepares plans and leads DM at national level.",
+        "Health: the <b>Emergency Medical Relief</b> wing under DGHS coordinates health activities. NGOs, public education and community involvement are essential.",
+        "Warnings: <b>IMD</b> runs cyclone warning centres (Kolkata, Bhubaneswar, Visakhapatnam, Chennai, Mumbai), radars and satellite imagery; INSAT Disaster Warning System receivers in coastal Tamil Nadu and Andhra Pradesh; SASE, Manali, warns of avalanches 24–48 hours ahead.",
+        "Park states World Disaster Reduction Day falls on the second Wednesday of October (per Park 27th ed.; the UN now marks the International Day for Disaster Risk Reduction on 13 October — check current guidelines)."
+      ],
+      "match": {"q": "Match the agency to its role", "pairs": [["Ministry of Home Affairs", "Overall coordination"], ["NDMA", "National DM plans"], ["IMD", "Cyclone warnings"], ["SASE Manali", "Avalanche warnings"], ["EMR wing, DGHS", "Health coordination"]]},
+      "cards": [
+        {"f": "Which Act created NDMA and SDMAs?", "b": "The Disaster Management Act, 2005."},
+        {"f": "Which ministry has overall charge of disaster management in India?", "b": "The Ministry of Home Affairs."},
+        {"f": "Who is responsible for executing relief work in India's federal set-up?", "b": "State governments; the Centre plays a supporting role."},
+        {"f": "Average number of major natural calamities in India each year?", "b": "About 8."}
+      ],
+      "quiz": [
+        {"q": "The health wing that coordinates disaster health activities in India is the:", "o": ["NCDC", "Emergency Medical Relief wing of DGHS", "ICMR", "NHSRC"], "a": 1, "why": "The EMR wing under DGHS, Ministry of Health and Family Welfare, coordinates health responses."},
+        {"q": "The lead agency for preparing disaster management plans at national level is:", "o": ["IMD", "NDMA", "NCMC", "CCS"], "a": 1, "why": "NDMA is the national lead agency under the 2005 Act."}
+      ]
+    },
+    {
+      "h": "International agencies providing health humanitarian assistance",
+      "id": "agencies",
+      "intro": "Any country may need to help — or be helped by — another after a disaster. Bilateral aid (personnel, supplies or cash) is probably the largest source. UN bodies, inter-governmental bodies and NGOs also run special funds and offices for humanitarian help.",
+      "points": [
+        "<b>UN agencies</b>: OCHA (coordination of humanitarian affairs), WHO, UNICEF, World Food Programme, FAO.",
+        "<b>Inter-governmental</b>: ECHO (the European Community's humanitarian office), the OAS, and regional disaster bodies in Central America and the Caribbean.",
+        "<b>NGOs</b>: CARE, International Committee of the Red Cross, ICVA (voluntary agencies council) and the IFRC (Red Cross and Red Crescent federation).",
+        "Bilateral assistance is considered the most important single source of external aid."
+      ],
+      "match": {"q": "Match the organisation to its type", "pairs": [["OCHA", "UN agency"], ["ECHO", "Inter-governmental"], ["CARE", "NGO"], ["WFP", "UN agency"]]},
+      "cards": [
+        {"f": "Which UN office coordinates humanitarian affairs?", "b": "OCHA — the UN Office for the Coordination of Humanitarian Affairs."},
+        {"f": "Most important source of external disaster aid?", "b": "Bilateral (country-to-country) assistance."}
+      ],
+      "quiz": [
+        {"q": "Which of these is a non-governmental organisation?", "o": ["WFP", "FAO", "International Committee of the Red Cross", "OCHA"], "a": 2, "why": "ICRC, IFRC, CARE and ICVA are NGOs; the others are UN agencies."}
+      ]
+    }
+  ]
+}
