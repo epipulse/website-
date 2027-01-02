@@ -99,10 +99,16 @@
   const svg = name => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${P[name] || P.stethoscope}"/></svg>`;
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
 
+  // the icons a reviewer can pick in admin, with their topic names
+  const LIST = [];
+  TOPICS.forEach(([, ic, label]) => { if (!LIST.some(x => x[0] === ic)) LIST.push([ic, label]); });
+  LIST.push(['stethoscope', 'Public health']);
   function make(it) {
     const words = (it.title || '') + ' ' + (it.summary || '');
-    const [ic, label] = topic(words);
-    const f = figure(it.summary || '') || figure(it.title || '');
+    const picked = LIST.find(x => x[0] === it.pic_icon);             // chosen by a reviewer in admin
+    const [ic, label] = picked || topic(words);
+    const typed = typeof it.pic_fig === 'string' ? it.pic_fig.trim() : '';    // typed by a reviewer: '-' means no figure
+    const f = typed === '-' ? null : typed ? [typed.slice(0, 60), ''] : figure(it.summary || '') || figure(it.title || '');
     const box = document.createElement('div');
     box.className = 'npic';
     let html = `<span class="npic-ic">${svg(ic)}</span><span class="npic-t">`;
@@ -119,5 +125,5 @@
     box.setAttribute('aria-label', label + (f ? ': ' + f[0] + (f[1] && f[1] !== 'amount' ? ' ' + f[1] : '') : ''));
     return box;
   }
-  window.NewsPic = {make, figure, topic};
+  window.NewsPic = {make, figure, topic, list: LIST};
 })();

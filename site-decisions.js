@@ -68,6 +68,8 @@
       if (d && typeof d.sx === 'string') { it.summary = d.sx; it.ai_summary = !!d.sa && !!d.sx; it.edited = true; }      // the reviewer's own words
       if (d && Array.isArray(d.tg)) it.tags = d.tg.map(String).slice(0, 3);     // tags the reviewer left on the card
       if (d && typeof d.tn === 'string' && d.tn.trim()) it.title = d.tn.trim().slice(0, 200);     // title edited by the reviewer (shown only; the card is still found by its first title)
+      if (d && typeof d.pi === 'string') it.pic_icon = d.pi;      // picture icon and key figure chosen by the reviewer
+      if (d && typeof d.pf === 'string') it.pic_fig = d.pf;
       out.push(it);
     });
     return out.filter(x => x.pinned).concat(out.filter(x => !x.pinned));

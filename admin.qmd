@@ -19,6 +19,7 @@ include-in-header:
 <script src="health-tools/ses-calc.js"></script>
 <script src="review-stats.js?v=241224"></script>
 <script src="visits.js?v=261227"></script>
+<script src="news-pictorial.js?v=3"></script>
 <script src="admin-pages.js?v=261225"></script>
 <script src="consortium-api.js?v=2"></script>
 <script src="admin-mentors.js"></script>
@@ -442,7 +443,7 @@ body.rv-full{overflow:hidden}body.rv-full #quarto-header{visibility:hidden}
 .adm-small{text-align:left}
 .adm-search{width:100%;padding:.5rem .9rem;border:1px solid #b7c4bf;border-radius:999px;font:inherit;margin-bottom:.6rem}
 .card .pair{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.card .side{border:1px solid #dfe8e4;border-radius:10px;padding:.6rem;min-width:0}.card .side h3{font-size:1rem;overflow-wrap:anywhere}
-.tip{font-size:.88rem;border-radius:8px;padding:.3rem .6rem;margin:.4rem 0;background:#ecfdf5;color:#065f46}.tip.hide{background:#f5f5f4;color:#57534e}.tag.pick{display:inline-flex;gap:.25rem;align-items:center;background:#eef4ff}.tag-add{font-size:.78rem;border:1px dashed #94a3b8;border-radius:999px;padding:.05rem .5rem;background:#fff;color:#334155;max-width:12rem}.tag-add:disabled{opacity:.45}.tn-edit{margin:.2rem 0 .4rem;font-size:.85rem}.tn-edit summary{cursor:pointer;color:#0e6b61;font-weight:600}.tn-edit input{width:100%;margin-top:.3rem;padding:.35rem .5rem;border:1px solid #cbd5e1;border-radius:6px;font:inherit}
+.tip{font-size:.88rem;border-radius:8px;padding:.3rem .6rem;margin:.4rem 0;background:#ecfdf5;color:#065f46}.tip.hide{background:#f5f5f4;color:#57534e}.tag.pick{display:inline-flex;gap:.25rem;align-items:center;background:#eef4ff}.tag-add{font-size:.78rem;border:1px dashed #94a3b8;border-radius:999px;padding:.05rem .5rem;background:#fff;color:#334155;max-width:12rem}.tag-add:disabled{opacity:.45}.tn-edit{margin:.2rem 0 .4rem;font-size:.85rem}.picbox{margin:.4rem 0}.tn-edit select{width:100%;margin-top:.3rem;padding:.35rem .5rem;border:1px solid #cbd5e1;border-radius:6px;font:inherit}.npic{display:flex;gap:.7rem;align-items:center;background:#f1f7f4;border:1px solid #d6e4de;border-radius:.8rem;padding:.45rem .7rem}.npic-ic svg{width:34px;height:34px;fill:none;stroke:#0e6b61;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;display:block}.npic-t{display:flex;flex-wrap:wrap;align-items:baseline;gap:.15rem .4rem}.npic-n{font-size:1.2rem;color:#0b2f2a}.npic-u{font-size:.85rem;font-weight:600}.npic-k{flex-basis:100%;font-size:.7rem;text-transform:uppercase;letter-spacing:.04em;color:#0e6b61;font-weight:700}.npic-bar{display:inline-flex;gap:2px;flex-basis:100%}.npic-bar i{width:10px;height:6px;border-radius:2px;background:#d6e4de}.npic-bar i.on{background:#0e6b61}.tn-edit summary{cursor:pointer;color:#0e6b61;font-weight:600}.tn-edit input{width:100%;margin-top:.3rem;padding:.35rem .5rem;border:1px solid #cbd5e1;border-radius:6px;font:inherit}
 #tip-bar{margin:.3rem 0 .6rem}#tip-box .hrow{cursor:pointer}
 .card .yn{display:flex;gap:.6rem;margin-top:.8rem}.card .yn button{flex:1}
 .card .nolink{font-size:.88rem;background:#fff7ed;border-radius:8px;padding:.5rem .6rem;margin:.4rem 0}.card .nolink input{width:100%;margin-top:.3rem;padding:.4rem .6rem;border:1px solid #b7c4bf;border-radius:8px;font:inherit}.card .nolink.ask{outline:2px solid #c2410c}
@@ -1198,6 +1199,11 @@ async function decide(item, status, redraw = true) {
     const f = document.querySelector(`.card[data-id="${item.id}"] [data-tn]`), v = f ? f.value.replace(/\s+/g, ' ').trim() : '';
     if (v && v !== item.title) d.tn = v.slice(0, 200);
   }
+  if (item.kind === 'news' && status !== 'hidden') {       // picture icon and key figure, if the reviewer set them
+    const c = document.querySelector(`.card[data-id="${item.id}"]`), pi = c && c.querySelector('[data-pi]'), pf = c && c.querySelector('[data-pf]');
+    if (pi && pi.value) d.pi = pi.value;
+    if (pf && pf.value.trim()) d.pf = pf.value.trim().slice(0, 60);
+  }
   const text = sumOf(item);
   if (item.kind === 'news' && text) d.sm = true;          // the summary was on the card when it was reviewed
   if (status !== 'hidden' && (text !== (item.summary || '') || item.edited)) { d.sx = text; if (item.ai) d.sa = true; }     // written or changed by the reviewer; sa: the AI wrote the first version
@@ -1259,6 +1265,15 @@ $('ed').addEventListener('close', async () => {           // Done, Escape and th
   const box = document.querySelector(`.card[data-id="${item.id}"] .sumbox`); if (box) box.outerHTML = sumHtml(item);      // the rest of the card, with its dates and ticks, stays as it is
   fit();
 });
+// the picture readers see on the news card: worked out from the title and summary, or picked here
+const picOf = (x, pi, pf) => window.NewsPic ? NewsPic.make({title: x.title, summary: sumOf(x), pic_icon: pi, pic_fig: pf}).outerHTML : '';
+const picHtml = x => { if (!window.NewsPic) return ''; const d = decisions[x.id] || {};
+  return `<div class="picbox"><div data-picview>${picOf(x, d.pi, d.pf)}</div><details class="tn-edit"><summary>Edit picture</summary>
+    <select data-pi aria-label="Icon"><option value="">Icon: automatic</option>${NewsPic.list.map(([k, l]) => `<option value="${k}"${d.pi === k ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>
+    <input type="text" data-pf maxlength="60" value="${esc(d.pf || '')}" placeholder="Key figure, e.g. 26 new cases" aria-label="Key figure">
+    <span class="meta">Leave the figure empty to let the page find it in the summary, or type - to show no figure.</span></details></div>`; };
+$('stack').addEventListener('input', e => { const c = e.target.closest('.card'); if (!c || !e.target.matches('[data-pi],[data-pf]')) return;
+  const item = pool().find(x => x.id === c.dataset.id), v = c.querySelector('[data-picview]'); if (item && v) v.innerHTML = picOf(item, c.querySelector('[data-pi]').value, c.querySelector('[data-pf]').value); });
 const sumHtml = x => { const t = sumOf(x), mine = drafts[x.id] || (decisions[x.id] && typeof decisions[x.id].sx === 'string') || x.edited;
   return `<div class="sumbox">${t ? `<p class="sum">${mine ? '<small class="mine">Edited</small>' : x.ai ? '<small>AI summary</small>' : ''}${esc(t)}</p>` : ''}<button type="button" class="ed-btn" data-edit>${t ? '✎ Edit summary' : '✎ Write a summary'}</button></div>`; };
 $('stack').addEventListener('click', async e => { const b = e.target.closest('[data-notsame]'); if (!b) return;
@@ -1452,6 +1467,7 @@ function cardHtml0(x) {
     ${tp ? `<p class="tip ${tp.s}"><b>${tp.s === 'keep' ? 'Suggest keep' : 'Suggest hide'}</b>${tp.w ? ': ' + esc(tp.w) : ''}</p>` : ''}
     ${x.kind === 'news' ? tagPick(x, tp) : ''}
     ${sumHtml(x)}
+    ${x.kind === 'news' ? picHtml(x) : ''}
     ${x.kind === 'news' ? alsoHtml(x) : ''}
     ${isOpp ? lapNote(x) : ''}
     ${isOpp && stale(x) ? `<p class="ask-msg"><b>Changed since it was kept:</b> ${esc(Object.entries(x.changed.what).map(([f, v]) => `${({deadline_date: 'closing date', event_start: 'start date', event_end: 'end date', abstract_date: 'abstracts due', open_to: 'open to', open_countries: 'countries'})[f] || f} ${v[0] || 'not stated'} → ${v[1]}`).join('; '))}</p>` : ''}

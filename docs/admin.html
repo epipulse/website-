@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.10">
+<meta name="generator" content="quarto-1.8.27">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,16 +10,10 @@
 
 <title>Epinava admin – Epinava</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -40,15 +34,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="./images/epinava-mark.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-04282c86f0cb49425ce55a7a1d061b96.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-e3555e65a4f4a6a9a83076a7f40fb88f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,13 +71,21 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <!-- The colour of the health day (day-colour.js). Loaded before the page is drawn, so it never flashes green first. -->
+
 <script>
+
 document.write('<script src="' + ((document.querySelector('meta[name="quarto:offset"]') || {}).content || './') + 'day-colour.js?v=261227"><\/script>');
+
 </script>
+
 <!-- PH News app (news-app.js): opened from its icon, hide the website menu before the page is drawn -->
+
 <script>
+
 try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.html$/.test(location.pathname) && (matchMedia('(display-mode: standalone)').matches || navigator.standalone) && (/[?&]app=news/.test(location.search) || sessionStorage.getItem('epi-app') === 'news')) { sessionStorage.setItem('epi-app', 'news'); document.documentElement.classList.add('epi-app'); document.write('<style>html.epi-app #quarto-header,html.epi-app footer.footer,html.epi-app .fd-hero,html.epi-app .fd-about{display:none!important}html.epi-app body{padding-top:0!important}</style>'); } } catch (e) {}
+
 </script>
+
 <meta name="robots" content="noindex, nofollow">
 
 
@@ -92,11 +94,11 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
 <meta property="og:site_name" content="Epinava">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-xl " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-xl " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -104,7 +106,8 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
     <img src="./images/epinava-logo.svg" alt="Epinava: Evidence, Equity, Action" class="navbar-logo dark-content">
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -239,7 +242,6 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
-            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -249,7 +251,7 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content" tabindex="-1">
+<main class="content column-page" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -285,6 +287,7 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
 <script src="health-tools/ses-calc.js"></script>
 <script src="review-stats.js?v=241224"></script>
 <script src="visits.js?v=261227"></script>
+<script src="news-pictorial.js?v=3"></script>
 <script src="admin-pages.js?v=261225"></script>
 <script src="consortium-api.js?v=2"></script>
 <script src="admin-mentors.js"></script>
@@ -708,7 +711,7 @@ body.rv-full{overflow:hidden}body.rv-full #quarto-header{visibility:hidden}
 .adm-small{text-align:left}
 .adm-search{width:100%;padding:.5rem .9rem;border:1px solid #b7c4bf;border-radius:999px;font:inherit;margin-bottom:.6rem}
 .card .pair{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}.card .side{border:1px solid #dfe8e4;border-radius:10px;padding:.6rem;min-width:0}.card .side h3{font-size:1rem;overflow-wrap:anywhere}
-.tip{font-size:.88rem;border-radius:8px;padding:.3rem .6rem;margin:.4rem 0;background:#ecfdf5;color:#065f46}.tip.hide{background:#f5f5f4;color:#57534e}.tag.pick{display:inline-flex;gap:.25rem;align-items:center;background:#eef4ff}.tag-add{font-size:.78rem;border:1px dashed #94a3b8;border-radius:999px;padding:.05rem .5rem;background:#fff;color:#334155;max-width:12rem}.tag-add:disabled{opacity:.45}.tn-edit{margin:.2rem 0 .4rem;font-size:.85rem}.tn-edit summary{cursor:pointer;color:#0e6b61;font-weight:600}.tn-edit input{width:100%;margin-top:.3rem;padding:.35rem .5rem;border:1px solid #cbd5e1;border-radius:6px;font:inherit}
+.tip{font-size:.88rem;border-radius:8px;padding:.3rem .6rem;margin:.4rem 0;background:#ecfdf5;color:#065f46}.tip.hide{background:#f5f5f4;color:#57534e}.tag.pick{display:inline-flex;gap:.25rem;align-items:center;background:#eef4ff}.tag-add{font-size:.78rem;border:1px dashed #94a3b8;border-radius:999px;padding:.05rem .5rem;background:#fff;color:#334155;max-width:12rem}.tag-add:disabled{opacity:.45}.tn-edit{margin:.2rem 0 .4rem;font-size:.85rem}.picbox{margin:.4rem 0}.tn-edit select{width:100%;margin-top:.3rem;padding:.35rem .5rem;border:1px solid #cbd5e1;border-radius:6px;font:inherit}.npic{display:flex;gap:.7rem;align-items:center;background:#f1f7f4;border:1px solid #d6e4de;border-radius:.8rem;padding:.45rem .7rem}.npic-ic svg{width:34px;height:34px;fill:none;stroke:#0e6b61;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;display:block}.npic-t{display:flex;flex-wrap:wrap;align-items:baseline;gap:.15rem .4rem}.npic-n{font-size:1.2rem;color:#0b2f2a}.npic-u{font-size:.85rem;font-weight:600}.npic-k{flex-basis:100%;font-size:.7rem;text-transform:uppercase;letter-spacing:.04em;color:#0e6b61;font-weight:700}.npic-bar{display:inline-flex;gap:2px;flex-basis:100%}.npic-bar i{width:10px;height:6px;border-radius:2px;background:#d6e4de}.npic-bar i.on{background:#0e6b61}.tn-edit summary{cursor:pointer;color:#0e6b61;font-weight:600}.tn-edit input{width:100%;margin-top:.3rem;padding:.35rem .5rem;border:1px solid #cbd5e1;border-radius:6px;font:inherit}
 #tip-bar{margin:.3rem 0 .6rem}#tip-box .hrow{cursor:pointer}
 .card .yn{display:flex;gap:.6rem;margin-top:.8rem}.card .yn button{flex:1}
 .card .nolink{font-size:.88rem;background:#fff7ed;border-radius:8px;padding:.5rem .6rem;margin:.4rem 0}.card .nolink input{width:100%;margin-top:.3rem;padding:.4rem .6rem;border:1px solid #b7c4bf;border-radius:8px;font:inherit}.card .nolink.ask{outline:2px solid #c2410c}
@@ -1464,6 +1467,11 @@ async function decide(item, status, redraw = true) {
     const f = document.querySelector(`.card[data-id="${item.id}"] [data-tn]`), v = f ? f.value.replace(/\s+/g, ' ').trim() : '';
     if (v && v !== item.title) d.tn = v.slice(0, 200);
   }
+  if (item.kind === 'news' && status !== 'hidden') {       // picture icon and key figure, if the reviewer set them
+    const c = document.querySelector(`.card[data-id="${item.id}"]`), pi = c && c.querySelector('[data-pi]'), pf = c && c.querySelector('[data-pf]');
+    if (pi && pi.value) d.pi = pi.value;
+    if (pf && pf.value.trim()) d.pf = pf.value.trim().slice(0, 60);
+  }
   const text = sumOf(item);
   if (item.kind === 'news' && text) d.sm = true;          // the summary was on the card when it was reviewed
   if (status !== 'hidden' && (text !== (item.summary || '') || item.edited)) { d.sx = text; if (item.ai) d.sa = true; }     // written or changed by the reviewer; sa: the AI wrote the first version
@@ -1525,6 +1533,15 @@ $('ed').addEventListener('close', async () => {           // Done, Escape and th
   const box = document.querySelector(`.card[data-id="${item.id}"] .sumbox`); if (box) box.outerHTML = sumHtml(item);      // the rest of the card, with its dates and ticks, stays as it is
   fit();
 });
+// the picture readers see on the news card: worked out from the title and summary, or picked here
+const picOf = (x, pi, pf) => window.NewsPic ? NewsPic.make({title: x.title, summary: sumOf(x), pic_icon: pi, pic_fig: pf}).outerHTML : '';
+const picHtml = x => { if (!window.NewsPic) return ''; const d = decisions[x.id] || {};
+  return `<div class="picbox"><div data-picview>${picOf(x, d.pi, d.pf)}</div><details class="tn-edit"><summary>Edit picture</summary>
+    <select data-pi aria-label="Icon"><option value="">Icon: automatic</option>${NewsPic.list.map(([k, l]) => `<option value="${k}"${d.pi === k ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>
+    <input type="text" data-pf maxlength="60" value="${esc(d.pf || '')}" placeholder="Key figure, e.g. 26 new cases" aria-label="Key figure">
+    <span class="meta">Leave the figure empty to let the page find it in the summary, or type - to show no figure.</span></details></div>`; };
+$('stack').addEventListener('input', e => { const c = e.target.closest('.card'); if (!c || !e.target.matches('[data-pi],[data-pf]')) return;
+  const item = pool().find(x => x.id === c.dataset.id), v = c.querySelector('[data-picview]'); if (item && v) v.innerHTML = picOf(item, c.querySelector('[data-pi]').value, c.querySelector('[data-pf]').value); });
 const sumHtml = x => { const t = sumOf(x), mine = drafts[x.id] || (decisions[x.id] && typeof decisions[x.id].sx === 'string') || x.edited;
   return `<div class="sumbox">${t ? `<p class="sum">${mine ? '<small class="mine">Edited</small>' : x.ai ? '<small>AI summary</small>' : ''}${esc(t)}</p>` : ''}<button type="button" class="ed-btn" data-edit>${t ? '✎ Edit summary' : '✎ Write a summary'}</button></div>`; };
 $('stack').addEventListener('click', async e => { const b = e.target.closest('[data-notsame]'); if (!b) return;
@@ -1718,6 +1735,7 @@ function cardHtml0(x) {
     ${tp ? `<p class="tip ${tp.s}"><b>${tp.s === 'keep' ? 'Suggest keep' : 'Suggest hide'}</b>${tp.w ? ': ' + esc(tp.w) : ''}</p>` : ''}
     ${x.kind === 'news' ? tagPick(x, tp) : ''}
     ${sumHtml(x)}
+    ${x.kind === 'news' ? picHtml(x) : ''}
     ${x.kind === 'news' ? alsoHtml(x) : ''}
     ${isOpp ? lapNote(x) : ''}
     ${isOpp && stale(x) ? `<p class="ask-msg"><b>Changed since it was kept:</b> ${esc(Object.entries(x.changed.what).map(([f, v]) => `${({deadline_date: 'closing date', event_start: 'start date', event_end: 'end date', abstract_date: 'abstracts due', open_to: 'open to', open_countries: 'countries'})[f] || f} ${v[0] || 'not stated'} → ${v[1]}`).join('; '))}</p>` : ''}
@@ -2323,30 +2341,11 @@ document.addEventListener('keydown', e => {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/epinava\.org");
-      const newWindowLabel = "(opens in a new tab)";
-      const newWindowNoteId = "quarto-ext-newwindow-label";
-      // Links reference one hidden label through aria-describedby, so the
-      // announcement never changes their accessible name.
-      var describeNewWindow = (link) => {
-        if (!window.document.getElementById(newWindowNoteId)) {
-          var newWindowNote = window.document.createElement("span");
-          newWindowNote.id = newWindowNoteId;
-          newWindowNote.hidden = true;
-          newWindowNote.textContent = newWindowLabel;
-          window.document.body.appendChild(newWindowNote);
-        }
-        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
-        if (!describedBy.includes(newWindowNoteId)) {
-          describedBy.push(newWindowNoteId);
-          link.setAttribute("aria-describedby", describedBy.join(" "));
-        }
-      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-      window.quartoDecorateExternalLinks = function (root) {
-     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -2360,70 +2359,8 @@ document.addEventListener('keydown', e => {
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
-            describeNewWindow(link);
-          if (!link.classList.contains('no-external-icon')) {
-          }
         }
       }
-      };
-      window.quartoDecorateExternalLinks(window.document);
-    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
-    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
-    const hideOnEscAndFocusOut = {
-      name: 'hideOnEscAndFocusOut',
-      defaultValue: true,
-      fn(instance) {
-        const dismiss = () => {
-          // A show scheduled by the trigger delay would otherwise reopen it
-          instance.clearDelayTimeouts();
-          instance.hide();
-        };
-        const onKeyDown = (event) => {
-          if (event.key !== 'Escape') {
-            return;
-          }
-          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
-          // except an open reveal.js slide menu, which Esc should close too.
-          // The menu handles keys only when its keyboard option is on.
-          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
-            window.Reveal.getConfig().menu?.keyboard !== false;
-          if (!menuHandlesEsc) {
-            event.stopPropagation();
-          }
-          if (instance.popper.contains(window.document.activeElement)) {
-            // Disabled while refocusing so the focus trigger does not reopen it
-            instance.disable();
-            instance.reference.focus();
-            instance.enable();
-          }
-          dismiss();
-        };
-        const onFocusOut = (event) => {
-          const target = event.relatedTarget;
-          if (target && !instance.reference.contains(target) &&
-              !instance.popper.contains(target)) {
-            dismiss();
-          }
-        };
-        // On the trigger too: a click trigger (code-annotations: select) has no
-        // blur handling. Attached for the instance's lifetime so leaving the
-        // trigger also cancels a show still pending on the trigger delay.
-        instance.reference.addEventListener('focusout', onFocusOut);
-        return {
-          onShow() {
-            window.document.addEventListener('keydown', onKeyDown, true);
-            instance.popper.addEventListener('focusout', onFocusOut);
-          },
-          onHide() {
-            window.document.removeEventListener('keydown', onKeyDown, true);
-            instance.popper.removeEventListener('focusout', onFocusOut);
-          },
-          onDestroy() {
-            instance.reference.removeEventListener('focusout', onFocusOut);
-          },
-        };
-      },
-    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -2437,7 +2374,6 @@ document.addEventListener('keydown', e => {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
-        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -2600,54 +2536,44 @@ document.addEventListener('keydown', e => {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          // Each band is positioned against its own containing block, which is
-          // not the offsetParent of the lines, so place it from client rects.
-          const placeBand = (band, firstEl, lastEl, codeBlock) => {
-            const container = band.offsetParent;
-            if (container === null) {
-              return;
-            }
-            const containerRect = container.getBoundingClientRect();
-            // Reveal.js scales slides with a transform, so convert client
-            // pixels back to the CSS pixels of the container.
-            const scale = containerRect.height / container.offsetHeight || 1;
-            const firstRect = firstEl.getBoundingClientRect();
-            const lastRect = lastEl.getBoundingClientRect();
-            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
-            const height = (lastRect.bottom - firstRect.top) / scale;
-            band.style.top = top - 2 + "px";
-            band.style.height = height + 4 + "px";
-            if (codeBlock) {
-              // Without the copy button wrapper, the containing block is wider
-              // than the code block, so span the code block explicitly.
-              const blockRect = codeBlock.getBoundingClientRect();
-              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
-              band.style.width = blockRect.width / scale + "px";
-            }
-          };
+          let top = null;
+          let height = null;
+          let parent = null;
           if (lineIds.length > 0) {
-            const el = window.document.getElementById(lineIds[0]);
-            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const parent = el.parentElement.parentElement;
-            // cook up a div (if necessary) and position it
-            let div = window.document.getElementById("code-annotation-line-highlight");
-            if (div === null) {
-              div = window.document.createElement("div");
-              div.setAttribute("id", "code-annotation-line-highlight");
-              div.style.position = 'absolute';
-              parent.appendChild(div);
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
             }
-            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
-            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-            if (gutterDiv === null) {
-              gutterDiv = window.document.createElement("div");
-              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-              gutterDiv.style.position = 'absolute';
-              const codeCell = window.document.getElementById(targetCell);
-              const gutter = codeCell.querySelector('.code-annotation-gutter');
-              gutter.appendChild(gutterDiv);
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
             }
-            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -2745,9 +2671,6 @@ document.addEventListener('keydown', e => {
       }
     }
   });
-  </script>
-  <script type="application/javascript">
-  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
