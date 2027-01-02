@@ -1,9 +1,43 @@
 {
  "icmr": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
-  "mark": "c79b67846e960616",
+  "last_ok": "2027-01-02T00:15+00:00",
+  "mark": "0e30747f0ff17d59",
   "calls": [
+   {
+    "title": "Expression of Interest (EoI) for DHR/ICMR Health Innovation Immersion Programme for Medical Innovations Patent Mitra/ MedTech Mitra Start-ups, Supported by Stanford Biodesign, USA",
+    "org": "Indian Council of Medical Research (ICMR)",
+    "type": "Funding / call for proposals",
+    "areas": [
+     "Digital health & AI"
+    ],
+    "region": "India",
+    "place": "Several countries",
+    "open_to": "India",
+    "open_countries": "",
+    "audience": [
+     "Start-ups & innovators"
+    ],
+    "supports": [
+     "Innovation & product"
+    ],
+    "govt_college": "",
+    "amount": "",
+    "note": "This program supports medical innovation start-ups for health immersion with Stanford Biodesign support.",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1798810019_eoi_dhr-icmrhealthinnovationimmersionprogramme_01-01-2027.pdf",
+    "source_page": "https://www.icmr.gov.in/call-for-proposals",
+    "deadline_date": "2027-01-15",
+    "rolling": false,
+    "event_start": "",
+    "event_end": "",
+    "abstract_date": "",
+    "source": "Latest call",
+    "direct": true,
+    "original": true,
+    "hold": true,
+    "listed": true,
+    "date": "2027-01-02T00:15+00:00"
+   },
    {
     "title": "Invitation of EoI for Transfer of Technologies",
     "org": "Indian Council of Medical Research (ICMR)",
@@ -19,7 +53,7 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "Invitation for expressions of interest regarding the transfer of technologies.",
+    "note": "This call invites expressions of interest for the transfer of technologies developed by ICMR.",
     "url": "https://www.icmr.gov.in/post/invitation-of-eoi-for-transfer-of-technologies-last-date-january-4-2027",
     "source_page": "https://www.icmr.gov.in/call-for-proposals",
     "deadline_date": "2027-01-04",
@@ -53,7 +87,7 @@
     ],
     "govt_college": "",
     "amount": "",
-    "note": "Call for investigator-initiated small extramural research grants for 2027.",
+    "note": "This call invites small extramural research grants for investigator-initiated projects.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793963029_1_smallanveshangrants2027.pdf",
     "source_page": "https://www.icmr.gov.in/call-for-proposals",
     "deadline_date": "2027-01-20",
@@ -87,7 +121,7 @@
     ],
     "govt_college": "",
     "amount": "",
-    "note": "Call for follow-on small extramural research grants for 2027.",
+    "note": "This call invites follow-on small extramural grants for investigator-initiated research projects.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793962863_2_smallanveshanfollowongrants2027.pdf",
     "source_page": "https://www.icmr.gov.in/call-for-proposals",
     "deadline_date": "2027-01-20",
@@ -121,7 +155,7 @@
     ],
     "govt_college": "",
     "amount": "",
-    "note": "Call for intermediate extramural research grants for 2027.",
+    "note": "This call provides intermediate extramural grants for investigator-initiated research proposals.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793962811_3_intermediatenischayakanveshangrants2027.pdf",
     "source_page": "https://www.icmr.gov.in/call-for-proposals",
     "deadline_date": "2027-01-20",
@@ -155,7 +189,7 @@
     ],
     "govt_college": "",
     "amount": "",
-    "note": "Call for follow-on intermediate extramural research grants for 2027.",
+    "note": "This call provides follow-on intermediate extramural grants for ongoing investigator-initiated research projects.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Call/1793962653_4_intermediatenischayakanveshanfollowongrants2027.pdf",
     "source_page": "https://www.icmr.gov.in/call-for-proposals",
     "deadline_date": "2027-01-20",
@@ -174,9 +208,71 @@
  },
  "birac": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
-  "mark": "a25e0f15d947d165",
+  "last_ok": "2027-01-02T00:15+00:00",
+  "mark": "82c471ce4b6fb89b",
   "calls": [
+   {
+    "title": "BIRAC Announces 26th Call for Proposals under the BIG Scheme",
+    "org": "Biotechnology Industry Research Assistance Council (BIRAC)",
+    "type": "Funding / call for proposals",
+    "areas": [
+     "All areas"
+    ],
+    "region": "India",
+    "place": "India",
+    "open_to": "India",
+    "open_countries": "",
+    "audience": [],
+    "supports": [],
+    "govt_college": "",
+    "amount": "",
+    "note": "BIRAC invites proposals under the BIG scheme to support biotechnology innovation.",
+    "url": "https://birac.nic.in/cfp_view.php?id=33&scheme_type=5",
+    "source_page": "https://birac.nic.in/cfp.php",
+    "deadline_date": "2027-01-31",
+    "rolling": false,
+    "event_start": "",
+    "event_end": "",
+    "abstract_date": "",
+    "source": "Latest call",
+    "direct": true,
+    "original": true,
+    "hold": true,
+    "listed": true,
+    "date": "2027-01-02T00:15+00:00"
+   },
+   {
+    "title": "BIRAC INVITES APPLICATIONS FOR PATENT FACILIATATION UNDER BIRAC-PATH PATENTING & TECHNOLOGY TRANSFER FOR HARNESSING INNOVATIONS",
+    "org": "Biotechnology Industry Research Assistance Council (BIRAC)",
+    "type": "Funding / call for proposals",
+    "areas": [
+     "Digital health & AI"
+    ],
+    "region": "India",
+    "place": "India",
+    "open_to": "India",
+    "open_countries": "",
+    "audience": [],
+    "supports": [
+     "Innovation & product"
+    ],
+    "govt_college": "",
+    "amount": "",
+    "note": "Applications are invited for patent facilitation under the BIRAC-PATH patenting and technology transfer program.",
+    "url": "https://birac.nic.in/cfp_view.php?id=122&scheme_type=53",
+    "source_page": "https://birac.nic.in/cfp.php",
+    "deadline_date": "2027-01-21",
+    "rolling": false,
+    "event_start": "",
+    "event_end": "",
+    "abstract_date": "",
+    "source": "Latest call",
+    "direct": true,
+    "original": true,
+    "hold": true,
+    "listed": true,
+    "date": "2027-01-02T00:15+00:00"
+   },
    {
     "title": "BIRAC Announces Call for Proposals under BIPP",
     "org": "Biotechnology Industry Research Assistance Council (BIRAC)",
@@ -192,7 +288,7 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "This call invites proposals under the BIPP scheme to support biotechnology product innovation and industrial research.",
+    "note": "BIRAC announces a call for proposals under the BIPP scheme.",
     "url": "https://birac.nic.in/cfp_view.php?id=101&scheme_type=1",
     "source_page": "https://birac.nic.in/cfp.php",
     "deadline_date": "2027-01-31",
@@ -222,7 +318,7 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "This call seeks proposals under the PACE scheme to help bridge the gap in product development and commercialization.",
+    "note": "BIRAC invites proposals for funding under the PACE scheme.",
     "url": "https://birac.nic.in/cfp_view.php?id=102&scheme_type=3",
     "source_page": "https://birac.nic.in/cfp.php",
     "deadline_date": "2027-01-31",
@@ -252,40 +348,10 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "This call invites collaborative research and development proposals under the SBIRI scheme for early-stage innovation.",
+    "note": "Proposals are invited under the SBIRI scheme to support industrial research.",
     "url": "https://birac.nic.in/cfp_view.php?id=58&scheme_type=2",
     "source_page": "https://birac.nic.in/cfp.php",
     "deadline_date": "2027-01-31",
-    "rolling": false,
-    "event_start": "",
-    "event_end": "",
-    "abstract_date": "",
-    "source": "Latest call",
-    "direct": true,
-    "original": true,
-    "hold": true,
-    "listed": true,
-    "date": "2026-12-23T23:33+00:00"
-   },
-   {
-    "title": "BIRAC ANNOUNCES NATIONAL CALL FOR PROPOSAL UNDER BIONEST SCHEME",
-    "org": "Biotechnology Industry Research Assistance Council (BIRAC)",
-    "type": "Funding / call for proposals",
-    "areas": [
-     "All areas"
-    ],
-    "region": "India",
-    "place": "India",
-    "open_to": "India",
-    "open_countries": "",
-    "audience": [],
-    "supports": [],
-    "govt_college": "",
-    "amount": "",
-    "note": "This national call invites proposals under the BioNEST scheme to establish biotechnology incubation facilities and infrastructure.",
-    "url": "https://birac.nic.in/cfp_view.php?id=121&scheme_type=9",
-    "source_page": "https://birac.nic.in/cfp.php",
-    "deadline_date": "2026-12-31",
     "rolling": false,
     "event_start": "",
     "event_end": "",
@@ -301,13 +367,13 @@
  },
  "anrf": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "32e0bae1a82fe710",
   "calls": []
  },
  "ihf": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "f6edd61991e39231",
   "calls": [
    {
@@ -346,17 +412,17 @@
   ]
  },
  "azimpremji": {
-  "fails": 9
+  "fails": 10
  },
  "nie": {
-  "fails": 0,
+  "fails": 1,
   "last_ok": "2026-12-31T23:55+00:00",
   "mark": "285609e57280aa04",
   "calls": []
  },
  "wellcome": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "42a877f7c12ab270",
   "calls": [
    {
@@ -515,14 +581,14 @@
  },
  "gc": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "d82751efb0ee3ca9",
   "calls": []
  },
  "gcnetwork": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
-  "mark": "65ed47cef7692bff",
+  "last_ok": "2027-01-02T00:15+00:00",
+  "mark": "2851e7a44abbcc69",
   "calls": [
    {
     "title": "Global Health Travel Awards (GHTA)",
@@ -543,45 +609,11 @@
     ],
     "govt_college": "",
     "amount": "",
-    "note": "Scientists from low- and middle-income countries can receive financial support to attend select 2027 Keystone Symposia conferences in-person.",
+    "note": "",
     "url": "https://www.grandchallenges.org/grant-opportunities",
     "source_page": "https://www.grandchallenges.org/grant-opportunities",
     "deadline_date": "2027-01-09",
     "rolling": false,
-    "event_start": "",
-    "event_end": "",
-    "abstract_date": "",
-    "source": "Latest call",
-    "direct": true,
-    "original": true,
-    "hold": true,
-    "listed": true,
-    "date": "2026-12-23T23:33+00:00"
-   },
-   {
-    "title": "Global Health Awards (GHA)",
-    "org": "Grand Challenges partners",
-    "type": "Funding / call for proposals",
-    "areas": [
-     "All areas"
-    ],
-    "region": "Global",
-    "place": "",
-    "open_to": "Any country",
-    "open_countries": "",
-    "audience": [
-     "Researchers & scientists"
-    ],
-    "supports": [
-     "Workshop & training"
-    ],
-    "govt_college": "",
-    "amount": "",
-    "note": "Free virtual livestream and on-demand access is provided for all 2027 Keystone Symposia conferences.",
-    "url": "https://www.grandchallenges.org/grant-opportunities",
-    "source_page": "https://www.grandchallenges.org/grant-opportunities",
-    "deadline_date": "",
-    "rolling": true,
     "event_start": "",
     "event_end": "",
     "abstract_date": "",
@@ -596,19 +628,19 @@
  },
  "idrc": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "788bb83ec80f4434",
   "calls": []
  },
  "fogarty": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "f7da63d4ac53dad9",
   "calls": []
  },
  "cheyork": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "c41fcd736785e645",
   "calls": [
    {
@@ -684,19 +716,50 @@
  },
  "who": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
-  "mark": "3281f97317283c21",
-  "calls": []
+  "last_ok": "2027-01-02T00:15+00:00",
+  "mark": "31299d9939eb7b23",
+  "calls": [
+   {
+    "title": "WHO Health Emergencies EPI-WIN webinar: Ebola virus disease preparedness and clinical management in the WHO European Region",
+    "org": "World Health Organization",
+    "type": "Webinar / online event",
+    "areas": [
+     "Infectious diseases"
+    ],
+    "region": "Global",
+    "place": "Online",
+    "open_to": "Any country",
+    "open_countries": "",
+    "audience": [],
+    "supports": [],
+    "govt_college": "",
+    "amount": "",
+    "note": "A webinar focusing on Ebola virus disease preparedness and clinical management within the WHO European Region.",
+    "url": "https://www.who.int/news-room/events/detail/2027/01/13/default-calendar/who-health-emergencies-epi-win-webinar-ebola-virus-disease-preparedness-and-clinical-management-in-the-who-european-region",
+    "source_page": "https://www.who.int/news-room/events",
+    "deadline_date": "",
+    "rolling": false,
+    "event_start": "2027-01-13",
+    "event_end": "2027-01-13",
+    "abstract_date": "",
+    "source": "Latest call",
+    "direct": true,
+    "original": true,
+    "hold": true,
+    "listed": true,
+    "date": "2027-01-02T00:15+00:00"
+   }
+  ]
  },
  "iapsm": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
-  "mark": "fe6fc4f7e41ff1fa",
+  "last_ok": "2027-01-02T00:15+00:00",
+  "mark": "01924381bce41aad",
   "calls": []
  },
  "iea": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "046f26082d792b0b",
   "calls": [
    {
@@ -735,7 +798,7 @@
  },
  "apha": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "9ca590d793185548",
   "calls": [
    {
@@ -935,7 +998,7 @@
  },
  "eupha": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "88966a3f8b522fa0",
   "calls": [
    {
@@ -972,7 +1035,7 @@
  },
  "cugh": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "4975be9ab28ca703",
   "calls": [
    {
@@ -1011,7 +1074,7 @@
  },
  "tephinet": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "5ac73e4467fe7e86",
   "calls": [
    {
@@ -1078,7 +1141,7 @@
  },
  "cochrane": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "43da6b2a5f7a90ae",
   "calls": [
    {
@@ -1375,7 +1438,7 @@
  },
  "escmid": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "167ae161e88173f6",
   "calls": [
    {
@@ -1480,28 +1543,28 @@
  },
  "dhrportal": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "66eb988e029c07fd",
   "calls": []
  },
  "ahpsr": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "ab1efbb13f1c4bc1",
   "calls": []
  },
  "icgeb": {
-  "fails": 9
+  "fails": 10
  },
  "twas": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
-  "mark": "779bfd1d7b0667a5",
+  "last_ok": "2027-01-02T00:15+00:00",
+  "mark": "a9cd96edf2c6f717",
   "calls": []
  },
  "ghit": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "0c6fc14fdac22171",
   "calls": [
    {
@@ -1538,13 +1601,13 @@
  },
  "uicc": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "87e3d68834f435cf",
   "calls": []
  },
  "thrasher": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "e4bcad5f61976c28",
   "calls": [
    {
@@ -1583,7 +1646,7 @@
  },
  "gdn": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "ad9fa2826cfc35cb",
   "calls": [
    {
@@ -1620,33 +1683,67 @@
  },
  "cfhf": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "b6a8780a71fd14e6",
   "calls": []
  },
  "belmont": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "191864be83542135",
   "calls": []
  },
  "rstmh": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "fd1da2ff59271280",
   "calls": []
  },
  "akdn": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "e1ab6603e51df318",
   "calls": []
  },
  "icmrjobs": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
-  "mark": "047b1dca3af0917a",
+  "last_ok": "2027-01-02T00:15+00:00",
+  "mark": "2f8148e0b087951c",
   "calls": [
+   {
+    "title": "Advertisement (Advt. No. ICMR-NIVCR/Estt./Consultant(Scientific/Non-Medical )/2026-27/681) for Engagement of one (01) Consultant (Scientific/Non-Medical) on contractual basis at ICMR-NIVCR, Puducherry",
+    "org": "ICMR and its institutes: posts",
+    "type": "Job / post",
+    "areas": [
+     "All areas"
+    ],
+    "region": "India",
+    "place": "India",
+    "open_to": "India",
+    "open_countries": "",
+    "audience": [],
+    "supports": [],
+    "govt_college": "",
+    "amount": "",
+    "note": "Contractual consultant position at ICMR-NIVCR, Puducherry requiring scientific or non-medical qualifications.",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798796084_detailednotification.pdf",
+    "source_page": "https://www.icmr.gov.in/employment-opportunities",
+    "deadline_date": "2027-01-18",
+    "rolling": false,
+    "event_start": "",
+    "event_end": "",
+    "abstract_date": "",
+    "source": "Latest call",
+    "direct": true,
+    "original": true,
+    "hold": true,
+    "listed": true,
+    "date": "2027-01-02T00:15+00:00",
+    "quals": [
+     "PhD / postdoctoral"
+    ],
+    "advert": "read"
+   },
    {
     "title": "Advertisement (Advt. No. Recuritment/Staff-Hiring/01/DeliveryResearch/2024-25) for Engagement of Project Research Scientist -III (Medical) at ICMR Hqrs, New Delhi",
     "org": "ICMR and its institutes: posts",
@@ -1662,7 +1759,7 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "This is a temporary medical research scientist post at ICMR Headquarters in New Delhi requiring a medical background.",
+    "note": "Project Research Scientist position focusing on delivery research for medical candidates at ICMR Headquarters.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798455165_advertisementprs_iiimedical-english.pdf",
     "source_page": "https://www.icmr.gov.in/employment-opportunities",
     "deadline_date": "2027-01-12",
@@ -1699,7 +1796,7 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "ICMR-NITHR in Jabalpur invites applications for various temporary project positions.",
+    "note": "Various temporary project positions available at ICMR-NITHR, Jabalpur.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798087745_advt07english.PDF",
     "source_page": "https://www.icmr.gov.in/employment-opportunities",
     "deadline_date": "2027-01-09",
@@ -1713,6 +1810,38 @@
     "hold": true,
     "listed": true,
     "date": "2026-12-24T23:16+00:00",
+    "quals": [],
+    "advert": "scan"
+   },
+   {
+    "title": "Advertisement for engagement of Young Professionals in TSA-Hybrid Cell, ICMR (No D-11016/IFD Extramural/2026-27/1 (E-300443)",
+    "org": "ICMR and its institutes: posts",
+    "type": "Job / post",
+    "areas": [
+     "All areas"
+    ],
+    "region": "India",
+    "place": "India",
+    "open_to": "India",
+    "open_countries": "",
+    "audience": [],
+    "supports": [],
+    "govt_college": "",
+    "amount": "",
+    "note": "Engagement of Young Professionals in the TSA-Hybrid Cell at ICMR.",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798009757_advertisement_yps_tsa-hybrid_23122026.pdf",
+    "source_page": "https://www.icmr.gov.in/employment-opportunities",
+    "deadline_date": "2027-01-07",
+    "rolling": false,
+    "event_start": "",
+    "event_end": "",
+    "abstract_date": "",
+    "source": "Latest call",
+    "direct": true,
+    "original": true,
+    "hold": true,
+    "listed": true,
+    "date": "2027-01-02T00:15+00:00",
     "quals": [],
     "advert": "scan"
    },
@@ -1731,7 +1860,7 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "ICMR-NIRDH in New Delhi seeks a scientific-medical consultant for a temporary role.",
+    "note": "Consultant position requiring a medical science background at ICMR-NIRDH, New Delhi.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797933456_advertisement1.PDF",
     "source_page": "https://www.icmr.gov.in/employment-opportunities",
     "deadline_date": "2027-01-11",
@@ -1763,7 +1892,7 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "ICMR is engaging consultants for the TSA-Hybrid Cell at its headquarters in New Delhi.",
+    "note": "Consultant roles available in the TSA-Hybrid Cell at ICMR.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797934652_advertisement_consultant_pfms-tsa.pdf",
     "source_page": "https://www.icmr.gov.in/employment-opportunities",
     "deadline_date": "2027-01-06",
@@ -1777,6 +1906,38 @@
     "hold": true,
     "listed": true,
     "date": "2026-12-24T23:16+00:00",
+    "quals": [],
+    "advert": "scan"
+   },
+   {
+    "title": "Advertisement No NIRDH/15(01)/2026 (eoffice no 286635) for the positions of Consultant (Scientific-Non Medical) and Consultant (Scientific Non Medical) - IT at ICMR-NIRDH, New Delhi",
+    "org": "ICMR and its institutes: posts",
+    "type": "Job / post",
+    "areas": [
+     "All areas"
+    ],
+    "region": "India",
+    "place": "India",
+    "open_to": "India",
+    "open_countries": "",
+    "audience": [],
+    "supports": [],
+    "govt_college": "",
+    "amount": "",
+    "note": "Consultant positions for non-medical scientific applicants at ICMR-NIRDH, New Delhi.",
+    "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1797941519_nirdh_posts1.pdf",
+    "source_page": "https://www.icmr.gov.in/employment-opportunities",
+    "deadline_date": "2027-01-05",
+    "rolling": false,
+    "event_start": "",
+    "event_end": "",
+    "abstract_date": "",
+    "source": "Latest call",
+    "direct": true,
+    "original": true,
+    "hold": true,
+    "listed": true,
+    "date": "2027-01-02T00:15+00:00",
     "quals": [],
     "advert": "scan"
    },
@@ -1795,7 +1956,7 @@
     "supports": [],
     "govt_college": "",
     "amount": "",
-    "note": "ICMR-CHAMP in Keylong is recruiting permanent Scientist-C positions including one medical role.",
+    "note": "Permanent Scientist-C positions including medical and non-medical roles for the high altitude medicine and public health center.",
     "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1796207661_advertisement_sc-c_champ_idrone.pdf",
     "source_page": "https://www.icmr.gov.in/employment-opportunities",
     "deadline_date": "2027-01-04",
@@ -1820,19 +1981,19 @@
  },
  "niejobs": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
-  "mark": "e65f7a6badfab4c6",
+  "last_ok": "2027-01-02T00:15+00:00",
+  "mark": "cf7fdf137eb19602",
   "calls": []
  },
  "nihjobs": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "a2f751a57c2a7447",
   "calls": []
  },
  "tephinetjobs": {
   "fails": 0,
-  "last_ok": "2026-12-31T23:55+00:00",
+  "last_ok": "2027-01-02T00:15+00:00",
   "mark": "ddf3067cb0ed0db2",
   "calls": []
  },
