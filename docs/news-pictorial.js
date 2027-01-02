@@ -75,7 +75,7 @@
     [new RegExp('(?:₹|rs\\.?|inr)\\s?' + N + '\\s*-?\\s*(crore|lakh|million|billion)?', 'i'), m => ['₹' + m[1] + (m[2] ? ' ' + m[2] : ''), 'amount']],
     [new RegExp(N + '\\s*(?:(crore|lakh|million|billion|thousand)\\s+)?((?:[A-Za-z][\\w-]*\\s+){0,2}?)(' + UNITS + ')\\b', 'i'), m => [m[1] + (m[2] ? ' ' + m[2] : ''), (m[3] + m[4]).trim()]]
   ];
-  const trim = s => String(s || '').replace(/[.,;]$/, '').replace(/(\s+(?:from|under|to|in|of|the|a|an|by|for|with|since|and|among))+$/i, '').replace(/^(?:from|to|in|by|and)$/i, '');
+  const trim = s => String(s || '').replace(/[.,;]$/, '').replace(/(\s+(?:from|under|to|in|of|the|a|an|by|for|with|since|and|among|between|at|on|as|is|was|were))+$/i, '').replace(/^(?:from|to|in|by|and)$/i, '');
   const year = s => /^(19|20)\d\d$/.test(s);
 
   function figure(text) {
