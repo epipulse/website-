@@ -42,6 +42,256 @@
    "edit": true
   },
   {
+   "f": "biostats-anova.qmd",
+   "u": "biostats-anova.html",
+   "t": "One-way ANOVA",
+   "d": "One-way ANOVA by hand: sums of squares, mean squares, F and the ANOVA table.",
+   "hid": false,
+   "kind": "page",
+   "n": 7,
+   "by": [
+    "Rank (non-parametric) tests",
+    "t-tests"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "biostats-chisquare.qmd",
+   "u": "biostats-chisquare.html",
+   "t": "The chi-square family",
+   "d": "Chi-square test for 2×2 and larger tables, Yates correction, Fisher exact test and McNemar test, by hand.",
+   "hid": false,
+   "kind": "page",
+   "n": 7,
+   "by": [
+    "Proportions",
+    "t-tests"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "biostats-correlation.qmd",
+   "u": "biostats-correlation.html",
+   "t": "Correlation",
+   "d": "Pearson correlation coefficient with its t-test, and Spearman rank correlation, by hand.",
+   "hid": false,
+   "kind": "page",
+   "n": 7,
+   "by": [
+    "Rank (non-parametric) tests",
+    "Linear regression"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "biostats-describe.qmd",
+   "u": "biostats-describe.html",
+   "t": "Describing data",
+   "d": "Learn mean, median, mode, variance, SD, quartiles and IQR step by step, with practice problems checked as you go.",
+   "hid": false,
+   "kind": "page",
+   "n": 7,
+   "by": [
+    "The normal curve and confidence intervals"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "biostats-logistic.qmd",
+   "u": "biostats-logistic.html",
+   "t": "Logistic regression",
+   "d": "Logistic regression step by step: odds, log-odds, odds ratio and its CI, and one Newton-Raphson step by hand.",
+   "hid": false,
+   "kind": "page",
+   "n": 7,
+   "by": [
+    "Multiple regression",
+    "Final test: mixed problems"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "biostats-multiple.qmd",
+   "u": "biostats-multiple.html",
+   "t": "Multiple regression",
+   "d": "Multiple linear regression by hand with matrices: XᵀX, determinant, cofactors, adjugate and the coefficients.",
+   "hid": false,
+   "kind": "page",
+   "n": 7,
+   "by": [
+    "Logistic regression",
+    "Linear regression"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "biostats-normal.qmd",
+   "u": "biostats-normal.html",
+   "t": "The normal curve and confidence intervals",
+   "d": "z-scores, reading the z table, standard error and the 95% confidence interval of a mean, step by step.",
+   "hid": false,
+   "kind": "page",
+   "n": 7,
+   "by": [
+    "Describing data",
+    "How a hypothesis test works"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "biostats-proportions.qmd",
+   "u": "biostats-proportions.html",
+   "t": "Proportions",
+   "d": "Confidence interval of a proportion and the two-proportion z-test, step by step.",
+   "hid": false,
+   "kind": "page",
+   "n": 7,
+   "by": [
+    "The chi-square family",
+    "How a hypothesis test works"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "biostats-rank.qmd",
+   "u": "biostats-rank.html",
+   "t": "Rank (non-parametric) tests",
+   "d": "Mann-Whitney U, Wilcoxon signed-rank and Kruskal-Wallis tests, with ranking step by step.",
+   "hid": false,
+   "kind": "page",
+   "n": 7,
+   "by": [
+    "One-way ANOVA",
+    "Correlation"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "biostats-regression.qmd",
+   "u": "biostats-regression.html",
+   "t": "Linear regression",
+   "d": "Simple linear regression by hand: slope, intercept, residuals, SE of the slope, R², and the matrix form b = (XᵀX)⁻¹Xᵀy.",
+   "hid": false,
+   "kind": "page",
+   "n": 7,
+   "by": [
+    "Correlation",
+    "Multiple regression"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "biostats-tables.qmd",
+   "u": "biostats-tables.html",
+   "t": "Statistical tables",
+   "d": "z, t, chi-square and F tables for hand calculation, computed exactly in your browser. Tap or hover over a value to highlight its row and column.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Final test: mixed problems"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "biostats-test.qmd",
+   "u": "biostats-test.html",
+   "t": "Final test: mixed problems",
+   "d": "Mixed biostatistics problems: choose the right test and why, then calculate it by hand with step-by-step checking.",
+   "hid": false,
+   "kind": "page",
+   "n": 7,
+   "by": [
+    "Logistic regression",
+    "Statistical tables"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "biostats-testing.qmd",
+   "u": "biostats-testing.html",
+   "t": "How a hypothesis test works",
+   "d": "Null hypothesis, alpha, p-value, type I and II errors, power, and the one-sample t-test worked by hand.",
+   "hid": false,
+   "kind": "page",
+   "n": 7,
+   "by": [
+    "The normal curve and confidence intervals",
+    "Proportions"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "biostats-ttests.qmd",
+   "u": "biostats-ttests.html",
+   "t": "t-tests",
+   "d": "Independent (pooled) t-test, Welch t-test and paired t-test worked step by step.",
+   "hid": false,
+   "kind": "page",
+   "n": 7,
+   "by": [
+    "One-way ANOVA",
+    "The chi-square family"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "biostats.qmd",
+   "u": "biostats.html",
+   "t": "Biostatistics, step by step",
+   "d": "An interactive course in medical biostatistics: which test to use and why, and every calculation worked by hand, from the mean to multiple and logistic regression with matrices. Practice problems are checked step by step.",
+   "hid": false,
+   "kind": "page",
+   "n": 16,
+   "by": [
+    "One-way ANOVA",
+    "The chi-square family",
+    "Correlation",
+    "Describing data",
+    "Logistic regression",
+    "Multiple regression",
+    "The normal curve and confidence intervals",
+    "Proportions",
+    "Rank (non-parametric) tests",
+    "Linear regression",
+    "Statistical tables",
+    "Final test: mixed problems",
+    "How a hypothesis test works",
+    "t-tests"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
    "f": "book_appointment.qmd",
    "u": "book_appointment.html",
    "t": "Appointments & Consultations",
@@ -879,6 +1129,10 @@
     {
      "f": "research_basics.qmd",
      "text": "Research basics"
+    },
+    {
+     "f": "biostats.qmd",
+     "text": "Biostatistics, step by step"
     },
     {
      "f": "community_medicine/index.qmd",
