@@ -285,7 +285,9 @@
     "Statistical tables",
     "Final test: mixed problems",
     "How a hypothesis test works",
-    "t-tests"
+    "t-tests",
+    "Epidemiology, interactive",
+    "Community Medicine (PSM), interactive"
    ],
    "foot": false,
    "keep": "",
@@ -583,6 +585,379 @@
    "edit": true
   },
   {
+   "f": "epi-01.qmd",
+   "u": "epi-01.html",
+   "t": "Introduction",
+   "d": "Introduction: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "The Dynamics of Disease Transmission",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-02.qmd",
+   "u": "epi-02.html",
+   "t": "The Dynamics of Disease Transmission",
+   "d": "The Dynamics of Disease Transmission: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Introduction",
+    "The Occurrence of Disease: I. Disease Surveillance and Measures of Morbidity",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-03.qmd",
+   "u": "epi-03.html",
+   "t": "The Occurrence of Disease: I. Disease Surveillance and Measures of Morbidity",
+   "d": "The Occurrence of Disease: I. Disease Surveillance and Measures of Morbidity: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "The Dynamics of Disease Transmission",
+    "The Occurrence of Disease: II. Mortality and Other Measures of Disease Impact",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-04.qmd",
+   "u": "epi-04.html",
+   "t": "The Occurrence of Disease: II. Mortality and Other Measures of Disease Impact",
+   "d": "The Occurrence of Disease: II. Mortality and Other Measures of Disease Impact: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "The Occurrence of Disease: I. Disease Surveillance and Measures of Morbidity",
+    "Assessing the Validity and Reliability of Diagnostic and Screening Tests",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-05.qmd",
+   "u": "epi-05.html",
+   "t": "Assessing the Validity and Reliability of Diagnostic and Screening Tests",
+   "d": "Assessing the Validity and Reliability of Diagnostic and Screening Tests: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "The Occurrence of Disease: II. Mortality and Other Measures of Disease Impact",
+    "The Natural History of Disease: Ways of Expressing Prognosis",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-06.qmd",
+   "u": "epi-06.html",
+   "t": "The Natural History of Disease: Ways of Expressing Prognosis",
+   "d": "The Natural History of Disease: Ways of Expressing Prognosis: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Assessing the Validity and Reliability of Diagnostic and Screening Tests",
+    "Observational Studies",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-07.qmd",
+   "u": "epi-07.html",
+   "t": "Observational Studies",
+   "d": "Observational Studies: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "The Natural History of Disease: Ways of Expressing Prognosis",
+    "Cohort Studies",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-08.qmd",
+   "u": "epi-08.html",
+   "t": "Cohort Studies",
+   "d": "Cohort Studies: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Observational Studies",
+    "Comparing Cohort and Case-Control Studies",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-09.qmd",
+   "u": "epi-09.html",
+   "t": "Comparing Cohort and Case-Control Studies",
+   "d": "Comparing Cohort and Case-Control Studies: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Cohort Studies",
+    "Assessing Preventive and Therapeutic Measures: Randomized Trials",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-10.qmd",
+   "u": "epi-10.html",
+   "t": "Assessing Preventive and Therapeutic Measures: Randomized Trials",
+   "d": "Assessing Preventive and Therapeutic Measures: Randomized Trials: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Comparing Cohort and Case-Control Studies",
+    "Randomized Trials: Some Further Issues",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-11.qmd",
+   "u": "epi-11.html",
+   "t": "Randomized Trials: Some Further Issues",
+   "d": "Randomized Trials: Some Further Issues: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Assessing Preventive and Therapeutic Measures: Randomized Trials",
+    "Estimating Risk: Is There an Association?",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-12.qmd",
+   "u": "epi-12.html",
+   "t": "Estimating Risk: Is There an Association?",
+   "d": "Estimating Risk: Is There an Association?: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Randomized Trials: Some Further Issues",
+    "More on Risk: Estimating the Potential for Prevention",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-13.qmd",
+   "u": "epi-13.html",
+   "t": "More on Risk: Estimating the Potential for Prevention",
+   "d": "More on Risk: Estimating the Potential for Prevention: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Estimating Risk: Is There an Association?",
+    "From Association to Causation: Deriving Inferences From Epidemiologic Studies",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-14.qmd",
+   "u": "epi-14.html",
+   "t": "From Association to Causation: Deriving Inferences From Epidemiologic Studies",
+   "d": "From Association to Causation: Deriving Inferences From Epidemiologic Studies: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "More on Risk: Estimating the Potential for Prevention",
+    "More on Causal Inference: Bias, Confounding, and Interaction",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-15.qmd",
+   "u": "epi-15.html",
+   "t": "More on Causal Inference: Bias, Confounding, and Interaction",
+   "d": "More on Causal Inference: Bias, Confounding, and Interaction: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "From Association to Causation: Deriving Inferences From Epidemiologic Studies",
+    "Identifying the Roles of Genetic and Environmental Factors in Disease Causation",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-16.qmd",
+   "u": "epi-16.html",
+   "t": "Identifying the Roles of Genetic and Environmental Factors in Disease Causation",
+   "d": "Identifying the Roles of Genetic and Environmental Factors in Disease Causation: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "More on Causal Inference: Bias, Confounding, and Interaction",
+    "Using Epidemiology to Evaluate Health Services",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-17.qmd",
+   "u": "epi-17.html",
+   "t": "Using Epidemiology to Evaluate Health Services",
+   "d": "Using Epidemiology to Evaluate Health Services: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Identifying the Roles of Genetic and Environmental Factors in Disease Causation",
+    "Epidemiologic Approach to Evaluating Screening Programs",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-18.qmd",
+   "u": "epi-18.html",
+   "t": "Epidemiologic Approach to Evaluating Screening Programs",
+   "d": "Epidemiologic Approach to Evaluating Screening Programs: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Using Epidemiology to Evaluate Health Services",
+    "Epidemiology and Public Policy",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-19.qmd",
+   "u": "epi-19.html",
+   "t": "Epidemiology and Public Policy",
+   "d": "Epidemiology and Public Policy: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Epidemiologic Approach to Evaluating Screening Programs",
+    "Ethical and Professional Issues in Epidemiology",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi-20.qmd",
+   "u": "epi-20.html",
+   "t": "Ethical and Professional Issues in Epidemiology",
+   "d": "Ethical and Professional Issues in Epidemiology: an interactive chapter with flip cards, activities, quizzes and calculations, following Gordis's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Epidemiology and Public Policy",
+    "Epidemiology, interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "epi.qmd",
+   "u": "epi.html",
+   "t": "Epidemiology, interactive",
+   "d": "Following the chapters of Gordis Epidemiology: every chapter as interactive sections with flip cards, activities, quizzes and step-by-step calculations, written in our own words, with the latest news on each topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 25,
+   "by": [
+    "Introduction",
+    "The Dynamics of Disease Transmission",
+    "The Occurrence of Disease: I. Disease Surveillance and Measures of Morbidity",
+    "The Occurrence of Disease: II. Mortality and Other Measures of Disease Impact",
+    "Assessing the Validity and Reliability of Diagnostic and Screening Tests",
+    "The Natural History of Disease: Ways of Expressing Prognosis",
+    "Observational Studies",
+    "Cohort Studies",
+    "Comparing Cohort and Case-Control Studies",
+    "Assessing Preventive and Therapeutic Measures: Randomized Trials",
+    "Randomized Trials: Some Further Issues",
+    "Estimating Risk: Is There an Association?",
+    "More on Risk: Estimating the Potential for Prevention",
+    "From Association to Causation: Deriving Inferences From Epidemiologic Studies",
+    "More on Causal Inference: Bias, Confounding, and Interaction",
+    "Identifying the Roles of Genetic and Environmental Factors in Disease Causation",
+    "Using Epidemiology to Evaluate Health Services",
+    "Epidemiologic Approach to Evaluating Screening Programs",
+    "Epidemiology and Public Policy",
+    "Ethical and Professional Issues in Epidemiology",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
    "f": "growth_calculator.qmd",
    "u": "growth_calculator.html",
    "t": "Growth calculator",
@@ -816,11 +1191,56 @@
    "kind": "tool",
    "n": 14,
    "by": [
+    "Introduction",
+    "The Dynamics of Disease Transmission",
+    "The Occurrence of Disease: I. Disease Surveillance and Measures of Morbidity",
+    "The Occurrence of Disease: II. Mortality and Other Measures of Disease Impact",
+    "Assessing the Validity and Reliability of Diagnostic and Screening Tests",
+    "The Natural History of Disease: Ways of Expressing Prognosis",
+    "Observational Studies",
+    "Cohort Studies",
+    "Comparing Cohort and Case-Control Studies",
+    "Assessing Preventive and Therapeutic Measures: Randomized Trials",
+    "Randomized Trials: Some Further Issues",
+    "Estimating Risk: Is There an Association?",
+    "More on Risk: Estimating the Potential for Prevention",
+    "From Association to Causation: Deriving Inferences From Epidemiologic Studies",
+    "More on Causal Inference: Bias, Confounding, and Interaction",
+    "Identifying the Roles of Genetic and Environmental Factors in Disease Causation",
+    "Using Epidemiology to Evaluate Health Services",
+    "Epidemiologic Approach to Evaluating Screening Programs",
+    "Epidemiology and Public Policy",
+    "Ethical and Professional Issues in Epidemiology",
     "Epinava",
     "Listen and watch",
     "Funding, Calls & Workshops",
     "My profile",
     "Health Calendar 2027",
+    "Man and Medicine: Towards Health for All",
+    "Concept of Health and Disease",
+    "Principles of Epidemiology and Epidemiologic Methods",
+    "Screening for Disease",
+    "Epidemiology of Communicable Diseases",
+    "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+    "Health Programmes in India",
+    "Demography and Family Planning",
+    "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+    "Health Care of the Community",
+    "Nutrition and Health",
+    "Medicine and Social Sciences",
+    "Tribal Health in India",
+    "Sustainable Development Goals",
+    "Environment and Health",
+    "Hospital Waste Management",
+    "Disaster Management",
+    "Occupational Health",
+    "Genetics and Health",
+    "Mental Health",
+    "Health Information and Basic Medical Statistics",
+    "Communication for Health Education",
+    "Health Planning and Management",
+    "Essential Medicines and Counterfeit Medicines",
+    "International Health",
     "Volunteer with Epinava"
    ],
    "foot": false,
@@ -1002,6 +1422,468 @@
    "edit": true
   },
   {
+   "f": "spm-01.qmd",
+   "u": "spm-01.html",
+   "t": "Man and Medicine: Towards Health for All",
+   "d": "Man and Medicine: Towards Health for All: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Concept of Health and Disease",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-02.qmd",
+   "u": "spm-02.html",
+   "t": "Concept of Health and Disease",
+   "d": "Concept of Health and Disease: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Man and Medicine: Towards Health for All",
+    "Principles of Epidemiology and Epidemiologic Methods",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-03.qmd",
+   "u": "spm-03.html",
+   "t": "Principles of Epidemiology and Epidemiologic Methods",
+   "d": "Principles of Epidemiology and Epidemiologic Methods: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Concept of Health and Disease",
+    "Screening for Disease",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-04.qmd",
+   "u": "spm-04.html",
+   "t": "Screening for Disease",
+   "d": "Screening for Disease: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Principles of Epidemiology and Epidemiologic Methods",
+    "Epidemiology of Communicable Diseases",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-05.qmd",
+   "u": "spm-05.html",
+   "t": "Epidemiology of Communicable Diseases",
+   "d": "Epidemiology of Communicable Diseases: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Screening for Disease",
+    "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-06.qmd",
+   "u": "spm-06.html",
+   "t": "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+   "d": "Epidemiology of Chronic Non-communicable Diseases and Conditions: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Epidemiology of Communicable Diseases",
+    "Health Programmes in India",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-07.qmd",
+   "u": "spm-07.html",
+   "t": "Health Programmes in India",
+   "d": "Health Programmes in India: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+    "Demography and Family Planning",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-08.qmd",
+   "u": "spm-08.html",
+   "t": "Demography and Family Planning",
+   "d": "Demography and Family Planning: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Health Programmes in India",
+    "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-09.qmd",
+   "u": "spm-09.html",
+   "t": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+   "d": "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Demography and Family Planning",
+    "Health Care of the Community",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-10.qmd",
+   "u": "spm-10.html",
+   "t": "Health Care of the Community",
+   "d": "Health Care of the Community: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+    "Nutrition and Health",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-11.qmd",
+   "u": "spm-11.html",
+   "t": "Nutrition and Health",
+   "d": "Nutrition and Health: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Health Care of the Community",
+    "Medicine and Social Sciences",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-12.qmd",
+   "u": "spm-12.html",
+   "t": "Medicine and Social Sciences",
+   "d": "Medicine and Social Sciences: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Nutrition and Health",
+    "Tribal Health in India",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-13.qmd",
+   "u": "spm-13.html",
+   "t": "Tribal Health in India",
+   "d": "Tribal Health in India: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Medicine and Social Sciences",
+    "Sustainable Development Goals",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-14.qmd",
+   "u": "spm-14.html",
+   "t": "Sustainable Development Goals",
+   "d": "Sustainable Development Goals: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Tribal Health in India",
+    "Environment and Health",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-15.qmd",
+   "u": "spm-15.html",
+   "t": "Environment and Health",
+   "d": "Environment and Health: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Sustainable Development Goals",
+    "Hospital Waste Management",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-16.qmd",
+   "u": "spm-16.html",
+   "t": "Hospital Waste Management",
+   "d": "Hospital Waste Management: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Environment and Health",
+    "Disaster Management",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-17.qmd",
+   "u": "spm-17.html",
+   "t": "Disaster Management",
+   "d": "Disaster Management: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Hospital Waste Management",
+    "Occupational Health",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-18.qmd",
+   "u": "spm-18.html",
+   "t": "Occupational Health",
+   "d": "Occupational Health: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Disaster Management",
+    "Genetics and Health",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-19.qmd",
+   "u": "spm-19.html",
+   "t": "Genetics and Health",
+   "d": "Genetics and Health: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Occupational Health",
+    "Mental Health",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-20.qmd",
+   "u": "spm-20.html",
+   "t": "Mental Health",
+   "d": "Mental Health: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Genetics and Health",
+    "Health Information and Basic Medical Statistics",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-21.qmd",
+   "u": "spm-21.html",
+   "t": "Health Information and Basic Medical Statistics",
+   "d": "Health Information and Basic Medical Statistics: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Mental Health",
+    "Communication for Health Education",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-22.qmd",
+   "u": "spm-22.html",
+   "t": "Communication for Health Education",
+   "d": "Communication for Health Education: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Health Information and Basic Medical Statistics",
+    "Health Planning and Management",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-23.qmd",
+   "u": "spm-23.html",
+   "t": "Health Planning and Management",
+   "d": "Health Planning and Management: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Communication for Health Education",
+    "Essential Medicines and Counterfeit Medicines",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-24.qmd",
+   "u": "spm-24.html",
+   "t": "Essential Medicines and Counterfeit Medicines",
+   "d": "Essential Medicines and Counterfeit Medicines: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Health Planning and Management",
+    "International Health",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm-25.qmd",
+   "u": "spm-25.html",
+   "t": "International Health",
+   "d": "International Health: an interactive chapter with flip cards, activities, quizzes and calculations, following Park's headings, written in our own words, with the latest news on the topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 8,
+   "by": [
+    "Essential Medicines and Counterfeit Medicines",
+    "Community Medicine (PSM), interactive"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
+   "f": "spm.qmd",
+   "u": "spm.html",
+   "t": "Community Medicine (PSM), interactive",
+   "d": "Following the chapter and heading order of Park's Textbook: every chapter as interactive sections with flip cards, activities, quizzes and step-by-step calculations, written in our own words, with the latest news on each topic.",
+   "hid": false,
+   "kind": "page",
+   "n": 31,
+   "by": [
+    "Man and Medicine: Towards Health for All",
+    "Concept of Health and Disease",
+    "Principles of Epidemiology and Epidemiologic Methods",
+    "Screening for Disease",
+    "Epidemiology of Communicable Diseases",
+    "Epidemiology of Chronic Non-communicable Diseases and Conditions",
+    "Health Programmes in India",
+    "Demography and Family Planning",
+    "Preventive Medicine in Obstetrics, Paediatrics and Geriatrics",
+    "Health Care of the Community",
+    "Nutrition and Health",
+    "Medicine and Social Sciences",
+    "Tribal Health in India",
+    "Sustainable Development Goals",
+    "Environment and Health",
+    "Hospital Waste Management",
+    "Disaster Management",
+    "Occupational Health",
+    "Genetics and Health",
+    "Mental Health",
+    "Health Information and Basic Medical Statistics",
+    "Communication for Health Education",
+    "Health Planning and Management",
+    "Essential Medicines and Counterfeit Medicines",
+    "International Health"
+   ],
+   "foot": false,
+   "keep": "",
+   "edit": true
+  },
+  {
    "f": "srma_consortium.qmd",
    "u": "srma_consortium.html",
    "t": "SRMA consortium for early career researchers",
@@ -1133,6 +2015,14 @@
     {
      "f": "biostats.qmd",
      "text": "Biostatistics, step by step"
+    },
+    {
+     "f": "epi.qmd",
+     "text": "Epidemiology, interactive"
+    },
+    {
+     "f": "spm.qmd",
+     "text": "Community Medicine (PSM), interactive"
     },
     {
      "f": "community_medicine/index.qmd",
