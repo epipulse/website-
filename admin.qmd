@@ -394,7 +394,8 @@ body.rv-full{overflow:hidden}body.rv-full #quarto-header{visibility:hidden}
 .card .tag.t{background:#fde7d6;color:#9a3412}.card .tag.r{background:#e8eefc;color:#1e3a8a}
 .card h3{margin:0;font-size:1.2rem;line-height:1.35;color:#113f47}
 .card .meta{font-size:.85rem;color:#5f6f69}
-.card .sum{font-size:.92rem;color:#33413d;margin:0;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.card .also{margin:.4rem 0 0;font-size:.85rem;color:#4a5a55}.card .also summary{cursor:pointer;font-weight:600;min-height:32px}.card .also ul{margin:.3rem 0;padding-left:1.1rem}.card .also button{font:inherit;font-size:.8rem;border:1px solid #b7c4bf;background:#fff;border-radius:999px;padding:.1rem .6rem;cursor:pointer}
+.card .sum{white-space:pre-line;font-size:.92rem;color:#33413d;margin:0;display:-webkit-box;-webkit-line-clamp:8;-webkit-box-orient:vertical;overflow:hidden}
 .kw{max-width:520px;margin:.6rem auto 0;display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
 .kw input{flex:1 1 220px;padding:.45rem .8rem;border:1px solid #b7c4bf;border-radius:999px;font:inherit}
 .kw select{flex:1 1 150px;min-width:0;padding:.4rem .6rem;border:1px solid #b7c4bf;border-radius:999px;font:inherit;font-size:.88rem}
@@ -599,7 +600,7 @@ const [newsData, oppData, bakedData, sheetCfg, AW] = await Promise.all([
   fetch('data/awards.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({})),     // award limits: set only in the certificates Sheet
   fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({latest: []})),
 ]);
-news = (newsData.items || []).map(x => ({kind: 'news', id: keyId('news', x.title), title: x.title, url: x.link, org: x.source, date: x.date, label: x.category, summary: x.summary || '', ai: !!x.ai_summary, edited: !!x.edited, lane: OppFields.newsLane(x.category, x.title, x.source)}));
+news = (newsData.items || []).map(x => ({kind: 'news', id: keyId('news', x.title), title: x.title, url: x.link, org: x.source, date: x.date, label: x.category, summary: x.summary || '', ai: !!x.ai_summary, edited: !!x.edited, lane: OppFields.newsLane(x.category, x.title, x.source), sameAs: x.same_as || '', also: x.also || []}));
 const oppCard = x => ({kind: 'opportunity', id: keyId('opportunity', x.title), title: x.title, url: x.url, org: x.org, date: x.date, label: x.type, region: x.region, place: x.place || '', open: x.open_to || '', countries: x.open_countries || '', lane: OppFields.lane(x), areas: OppFields.areas(x.areas), job: OppFields.isJob(x), quals: x.quals || [], advert: x.advert || '', audience: OppFields.audiences(x.audience), supports: x.supports || [], govt_college: x.govt_college || '', type: x.type || '', deadline: x.deadline_date || '', rolling: !!x.rolling, es: x.event_start || '', ee: x.event_end || '', ab: x.abstract_date || '', event: EVENT_RX.test(x.type), conf: /conference|symposium|congress|summit/i.test(x.type + ' ' + x.title), roundup: OppFields.isRoundup(x.title), from: x.from || '', summary: x.summary || x.note || '', edited: !!x.edited, direct: !!x.direct, original: !!x.original, unconfirmed: !!x.unconfirmed, why: x.why || '', changed: x.changed || null, merged: x.merged || [], own: x.own || null, amount: x.amount || ''});
 let robotOpps = [], pairs = {}, extra = {};
 /* ---------- the Sheet is the record ----------
@@ -682,7 +683,10 @@ const inShare0 = x => owner ? showAll || !myLanes() || myLanes().includes(x.lane
 const inShare = x => mineGiven(x) || (!(!owner && heldByOther(x)) && inShare0(x));
 const domains = x => x.kind === 'news' ? OppFields.newsAreas(Object.assign({}, x, {tags: (tip(x) || {}).t})) : x.areas || [];
 const labelFilter = x => (!onlyArea || !['news', 'opportunity'].includes(x.kind) || domains(x).includes(onlyArea)) && (x.kind !== 'opportunity' || x.job || ((!onlyFor || OppFields.forWhom(x).includes(onlyFor)) && (!onlyPays || x.event || OppFields.paysFor(x).includes(onlyPays))));
-const deckItems = d => d === 'news' ? news : opps.filter(x => DECK_OF(x) === d && (d !== 'jobs' || jobsOn()));
+// the same story from another outlet (robot: scripts/news_dupes.py) waits behind its lead card, unless a person said "Not the same story"
+const notSame = (a, b) => ((pairs[[a, b].sort().join('_')] || {}).a) === 'different';
+const folded = x => !!x.sameAs && !notSame(x.id, x.sameAs) && !['approved', 'pinned'].includes((decisions[x.id] || {}).s);
+const deckItems = d => d === 'news' ? news.filter(x => !folded(x)) : opps.filter(x => DECK_OF(x) === d && (d !== 'jobs' || jobsOn()));
 const CARDS = ['news', 'calls', 'events', 'jobs'];
 // two cards that may be one call: the admin is asked once (robot: scripts/dedupe.py)
 const asks = () => (oppData.ask || []).filter(k => !pairs[k]).map(k => { const [a, b] = k.split('_').map(i => opps.find(x => x.id === i)); return a && b && !((decisions[a.id] || {}).s === 'hidden' && (decisions[b.id] || {}).s === 'hidden') ? {kind: 'same', id: k, title: a.title, a, b} : null; }).filter(Boolean);
@@ -696,7 +700,8 @@ function setDraft(id, text) {                              // kept on this phone
   Object.keys(drafts).forEach(k => { if (Date.now() - drafts[k].at > 21 * 864e5) delete drafts[k]; });
   try { localStorage.setItem(DRAFTS, JSON.stringify(drafts)); } catch (_) { /* private window */ }
 }
-const clean = t => String(t || '').replace(/\s+/g, ' ').trim().slice(0, 400);
+const clean = t => String(t || '').replace(/[^\S\n]+/g, ' ').replace(/ *\n[\s]*/g, '\n').trim().slice(0, 400);     // bullet points keep their lines
+const alsoHtml = x => { const rows = news.filter(y => y.sameAs === x.id && !notSame(x.id, y.id)); return rows.length ? `<details class="also"><summary>Same story also in ${rows.length} other card${rows.length > 1 ? 's' : ''}: hidden from the deck</summary><ul>${rows.map(y => `<li><a href="${esc(y.url)}" target="_blank" rel="noopener">${esc(y.title)}</a> <small>${esc(y.org || '')}</small> <button type="button" data-notsame="${esc(y.id)}">Not the same story</button></li>`).join('')}</ul></details>` : ''; };
 const savedSum = x => { const d = decisions[x.id]; return d && typeof d.sx === 'string' ? d.sx : x.summary || ''; };
 const sumOf = x => drafts[x.id] ? clean(drafts[x.id].x) : savedSum(x);
 // kept news whose AI summary was written after the review: nobody has read it yet
@@ -1256,6 +1261,10 @@ $('ed').addEventListener('close', async () => {           // Done, Escape and th
 });
 const sumHtml = x => { const t = sumOf(x), mine = drafts[x.id] || (decisions[x.id] && typeof decisions[x.id].sx === 'string') || x.edited;
   return `<div class="sumbox">${t ? `<p class="sum">${mine ? '<small class="mine">Edited</small>' : x.ai ? '<small>AI summary</small>' : ''}${esc(t)}</p>` : ''}<button type="button" class="ed-btn" data-edit>${t ? '✎ Edit summary' : '✎ Write a summary'}</button></div>`; };
+$('stack').addEventListener('click', async e => { const b = e.target.closest('[data-notsame]'); if (!b) return;
+  const c = b.closest('.card'), k = [c.dataset.id, b.dataset.notsame].sort().join('_'); b.disabled = true;
+  pairs[k] = {a: 'different', at: serverTimestamp(), k: 'news'}; draw();
+  try { await updateDoc(addedRef, {['pairs.' + k]: pairs[k]}); } catch (err) { delete pairs[k]; draw(); msg('Could not save: ' + esc(err.code || err.message)); } });
 $('stack').addEventListener('click', e => { if (!e.target.closest('[data-edit]')) return; const c = e.target.closest('.card'), item = pool().find(x => x.id === c.dataset.id); if (item) editSummary(item); });
 async function decideSame(item, a) {
   pairs[item.id] = {a, at: serverTimestamp(), ta: item.a.title.slice(0, 120), tb: item.b.title.slice(0, 120)}; lastAction = item.id; buildOpps();
@@ -1443,6 +1452,7 @@ function cardHtml0(x) {
     ${tp ? `<p class="tip ${tp.s}"><b>${tp.s === 'keep' ? 'Suggest keep' : 'Suggest hide'}</b>${tp.w ? ': ' + esc(tp.w) : ''}</p>` : ''}
     ${x.kind === 'news' ? tagPick(x, tp) : ''}
     ${sumHtml(x)}
+    ${x.kind === 'news' ? alsoHtml(x) : ''}
     ${isOpp ? lapNote(x) : ''}
     ${isOpp && stale(x) ? `<p class="ask-msg"><b>Changed since it was kept:</b> ${esc(Object.entries(x.changed.what).map(([f, v]) => `${({deadline_date: 'closing date', event_start: 'start date', event_end: 'end date', abstract_date: 'abstracts due', open_to: 'open to', open_countries: 'countries'})[f] || f} ${v[0] || 'not stated'} → ${v[1]}`).join('; '))}</p>` : ''}
     ${x.unconfirmed ? `<div class="nolink"><b>Source not confirmed:</b> ${esc(x.why)}. Readers can't see this card. Paste the funder's or organiser's own page:<input type="url" data-f="ln" placeholder="https://…" aria-label="Official page"></div>` : ''}

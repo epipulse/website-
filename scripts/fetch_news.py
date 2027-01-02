@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT_FILES = [ROOT / "data" / "news.json", ROOT / "docs" / "data" / "news.json"]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import decisions  # noqa: E402  (admin choices from the swipe app, stored in Firebase)
+import news_dupes  # noqa: E402  (one card per story)
 
 
 def add_manual(items):
@@ -49,14 +50,36 @@ def apply_decisions(items, D):
             it["checked"] = True              # a person kept it: the website may show it
         it.pop("edited", None)
         if d.get("s") in ("approved", "pinned") and isinstance(d.get("sx"), str):      # the reviewer's own summary ("" = left out)
-            it["summary"], it["edited"] = d["sx"][:400], True
+            it["summary"], it["edited"] = d["sx"][:500], True
             it.pop("ai_summary", None)
             if d.get("sa") and d["sx"]:
                 it["ai_summary"] = True       # first written by AI, then edited
         out.append(it)
     pinned = [x for x in out if x.get("pinned")]
     rest = sorted((x for x in out if not x.get("pinned")), key=lambda x: x["date"], reverse=True)
-    return pinned + rest
+    out = pinned + rest
+    fold_stories(out)
+    return out
+
+
+NOT_SAME = []            # pairs a person called "Not the same story", passed on to summarise_news.py in news.json
+
+
+def fold_stories(items):
+    """Same story from several outlets: one card (scripts/news_dupes.py). A person's "Not the same story" wins."""
+    try:
+        said_not = {k for k, v in (decisions.load_extra("pairs") or {}).items() if isinstance(v, dict) and v.get("a") == "different"}
+    except Exception:  # Firebase not reachable: fold by the robot's own judgement only
+        said_not = set()
+    NOT_SAME[:] = sorted(said_not)
+    try:        # policy headlines kept in earlier weeks are still on the website: a new report of one is a duplicate too
+        have = {decisions.key_id("news", x["title"]) for x in items}
+        older = [dict(x, checked=True) for x in json.loads(OUT_FILES[0].with_name("policy.json").read_text(encoding="utf-8")).get("items", [])
+                 if decisions.key_id("news", x["title"]) not in have]
+    except (OSError, ValueError):
+        older = []
+    n = news_dupes.fold(older + items, said_not=said_not)
+    print(f"{n} headlines folded into the same story as another card")
 
 
 def write(payload):
@@ -92,7 +115,7 @@ def keep_policy(items, D):
     for id_, x in rows.items():              # their summaries stay with them
         d = D.get(id_) or {}
         if isinstance(d.get("sx"), str):
-            x["summary"], x["edited"], x["ai_summary"] = d["sx"][:400], True, bool(d.get("sa") and d["sx"])
+            x["summary"], x["edited"], x["ai_summary"] = d["sx"][:500], True, bool(d.get("sa") and d["sx"])
         elif not x.get("summary") and not x.get("edited") and (made.get(id_) or {}).get("summary"):
             x["summary"], x["ai_summary"] = made[id_]["summary"], True
     since = (datetime.now(timezone.utc) - timedelta(days=POLICY_DAYS)).isoformat()
@@ -110,6 +133,7 @@ def apply_only():
     payload["items"] = apply_decisions(payload.get("items", []), D)
     keep_policy(payload["items"], D)
     payload["count"] = len(payload["items"])
+    payload["not_same"] = NOT_SAME
     write(payload)
     print(f"Applied admin settings; {payload['count']} items")
 MAX_ITEMS = 160
@@ -237,6 +261,7 @@ def main():
         "count": len(items[:MAX_ITEMS]),
         "errors": errors,
         "items": items[:MAX_ITEMS],
+        "not_same": NOT_SAME,
     }
     write(payload)
     print(f"Wrote {payload['count']} items; feed errors: {errors or 'none'}")

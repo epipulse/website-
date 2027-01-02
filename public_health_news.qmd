@@ -70,7 +70,7 @@ main.content > p{max-width:860px}
 .news-card a:hover{text-decoration:underline}
 .news-meta{font-size:.8rem;color:var(--ep-muted,#5f6f69);display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
 .news-tag{background:#e3efe9;color:#0e6b61;border-radius:999px;padding:.05rem .55rem;font-weight:600}
-.news-summary{font-size:.95rem;line-height:1.5;margin:0;color:#33413d}
+.news-summary{font-size:.95rem;line-height:1.5;margin:0;color:#33413d;white-space:pre-line}
 .news-ai{font-size:.72rem;color:#6b5a1e;background:#fbf1cf;border-radius:4px;padding:0 .35rem;margin-right:.3rem;font-weight:600}
 .brief{background:#f1f7f4;border:1px solid #cfe2da;border-radius:1rem;padding:1rem 1.2rem;margin:1.2rem 0}
 .brief-head{display:flex;justify-content:space-between;gap:.6rem;flex-wrap:wrap;align-items:center}

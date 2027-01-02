@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.10">
+<meta name="generator" content="quarto-1.8.27">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,16 +10,10 @@
 
 <title>Epinava admin – Epinava</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -40,15 +34,15 @@ ul.task-list li input[type="checkbox"] {
 <link href="./images/epinava-mark.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e9d6394690f9b510ffdb9c3c5d610130.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-e3555e65a4f4a6a9a83076a7f40fb88f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,13 +71,21 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 <!-- The colour of the health day (day-colour.js). Loaded before the page is drawn, so it never flashes green first. -->
+
 <script>
+
 document.write('<script src="' + ((document.querySelector('meta[name="quarto:offset"]') || {}).content || './') + 'day-colour.js?v=261227"><\/script>');
+
 </script>
+
 <!-- PH News app (news-app.js): opened from its icon, hide the website menu before the page is drawn -->
+
 <script>
+
 try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.html$/.test(location.pathname) && (matchMedia('(display-mode: standalone)').matches || navigator.standalone) && (/[?&]app=news/.test(location.search) || sessionStorage.getItem('epi-app') === 'news')) { sessionStorage.setItem('epi-app', 'news'); document.documentElement.classList.add('epi-app'); document.write('<style>html.epi-app #quarto-header,html.epi-app footer.footer,html.epi-app .fd-hero,html.epi-app .fd-about{display:none!important}html.epi-app body{padding-top:0!important}</style>'); } } catch (e) {}
+
 </script>
+
 <meta name="robots" content="noindex, nofollow">
 
 
@@ -92,11 +94,11 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
 <meta property="og:site_name" content="Epinava">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-xl " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-xl " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -104,7 +106,8 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
     <img src="./images/epinava-logo.svg" alt="Epinava: Evidence, Equity, Action" class="navbar-logo dark-content">
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -239,7 +242,6 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
-            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -249,7 +251,7 @@ try { if (/\/(public_health_news|listen|opportunities|public_health_calendar)\.h
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content" tabindex="-1">
+<main class="content column-page" id="quarto-document-content">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -660,7 +662,8 @@ body.rv-full{overflow:hidden}body.rv-full #quarto-header{visibility:hidden}
 .card .tag.t{background:#fde7d6;color:#9a3412}.card .tag.r{background:#e8eefc;color:#1e3a8a}
 .card h3{margin:0;font-size:1.2rem;line-height:1.35;color:#113f47}
 .card .meta{font-size:.85rem;color:#5f6f69}
-.card .sum{font-size:.92rem;color:#33413d;margin:0;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.card .also{margin:.4rem 0 0;font-size:.85rem;color:#4a5a55}.card .also summary{cursor:pointer;font-weight:600;min-height:32px}.card .also ul{margin:.3rem 0;padding-left:1.1rem}.card .also button{font:inherit;font-size:.8rem;border:1px solid #b7c4bf;background:#fff;border-radius:999px;padding:.1rem .6rem;cursor:pointer}
+.card .sum{white-space:pre-line;font-size:.92rem;color:#33413d;margin:0;display:-webkit-box;-webkit-line-clamp:8;-webkit-box-orient:vertical;overflow:hidden}
 .kw{max-width:520px;margin:.6rem auto 0;display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
 .kw input{flex:1 1 220px;padding:.45rem .8rem;border:1px solid #b7c4bf;border-radius:999px;font:inherit}
 .kw select{flex:1 1 150px;min-width:0;padding:.4rem .6rem;border:1px solid #b7c4bf;border-radius:999px;font:inherit;font-size:.88rem}
@@ -865,7 +868,7 @@ const [newsData, oppData, bakedData, sheetCfg, AW] = await Promise.all([
   fetch('data/awards.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({})),     // award limits: set only in the certificates Sheet
   fetch('data/opportunities.json', {cache: 'no-cache'}).then(r => r.json()).catch(() => ({latest: []})),
 ]);
-news = (newsData.items || []).map(x => ({kind: 'news', id: keyId('news', x.title), title: x.title, url: x.link, org: x.source, date: x.date, label: x.category, summary: x.summary || '', ai: !!x.ai_summary, edited: !!x.edited, lane: OppFields.newsLane(x.category, x.title, x.source)}));
+news = (newsData.items || []).map(x => ({kind: 'news', id: keyId('news', x.title), title: x.title, url: x.link, org: x.source, date: x.date, label: x.category, summary: x.summary || '', ai: !!x.ai_summary, edited: !!x.edited, lane: OppFields.newsLane(x.category, x.title, x.source), sameAs: x.same_as || '', also: x.also || []}));
 const oppCard = x => ({kind: 'opportunity', id: keyId('opportunity', x.title), title: x.title, url: x.url, org: x.org, date: x.date, label: x.type, region: x.region, place: x.place || '', open: x.open_to || '', countries: x.open_countries || '', lane: OppFields.lane(x), areas: OppFields.areas(x.areas), job: OppFields.isJob(x), quals: x.quals || [], advert: x.advert || '', audience: OppFields.audiences(x.audience), supports: x.supports || [], govt_college: x.govt_college || '', type: x.type || '', deadline: x.deadline_date || '', rolling: !!x.rolling, es: x.event_start || '', ee: x.event_end || '', ab: x.abstract_date || '', event: EVENT_RX.test(x.type), conf: /conference|symposium|congress|summit/i.test(x.type + ' ' + x.title), roundup: OppFields.isRoundup(x.title), from: x.from || '', summary: x.summary || x.note || '', edited: !!x.edited, direct: !!x.direct, original: !!x.original, unconfirmed: !!x.unconfirmed, why: x.why || '', changed: x.changed || null, merged: x.merged || [], own: x.own || null, amount: x.amount || ''});
 let robotOpps = [], pairs = {}, extra = {};
 /* ---------- the Sheet is the record ----------
@@ -948,7 +951,10 @@ const inShare0 = x => owner ? showAll || !myLanes() || myLanes().includes(x.lane
 const inShare = x => mineGiven(x) || (!(!owner && heldByOther(x)) && inShare0(x));
 const domains = x => x.kind === 'news' ? OppFields.newsAreas(Object.assign({}, x, {tags: (tip(x) || {}).t})) : x.areas || [];
 const labelFilter = x => (!onlyArea || !['news', 'opportunity'].includes(x.kind) || domains(x).includes(onlyArea)) && (x.kind !== 'opportunity' || x.job || ((!onlyFor || OppFields.forWhom(x).includes(onlyFor)) && (!onlyPays || x.event || OppFields.paysFor(x).includes(onlyPays))));
-const deckItems = d => d === 'news' ? news : opps.filter(x => DECK_OF(x) === d && (d !== 'jobs' || jobsOn()));
+// the same story from another outlet (robot: scripts/news_dupes.py) waits behind its lead card, unless a person said "Not the same story"
+const notSame = (a, b) => ((pairs[[a, b].sort().join('_')] || {}).a) === 'different';
+const folded = x => !!x.sameAs && !notSame(x.id, x.sameAs) && !['approved', 'pinned'].includes((decisions[x.id] || {}).s);
+const deckItems = d => d === 'news' ? news.filter(x => !folded(x)) : opps.filter(x => DECK_OF(x) === d && (d !== 'jobs' || jobsOn()));
 const CARDS = ['news', 'calls', 'events', 'jobs'];
 // two cards that may be one call: the admin is asked once (robot: scripts/dedupe.py)
 const asks = () => (oppData.ask || []).filter(k => !pairs[k]).map(k => { const [a, b] = k.split('_').map(i => opps.find(x => x.id === i)); return a && b && !((decisions[a.id] || {}).s === 'hidden' && (decisions[b.id] || {}).s === 'hidden') ? {kind: 'same', id: k, title: a.title, a, b} : null; }).filter(Boolean);
@@ -962,7 +968,8 @@ function setDraft(id, text) {                              // kept on this phone
   Object.keys(drafts).forEach(k => { if (Date.now() - drafts[k].at > 21 * 864e5) delete drafts[k]; });
   try { localStorage.setItem(DRAFTS, JSON.stringify(drafts)); } catch (_) { /* private window */ }
 }
-const clean = t => String(t || '').replace(/\s+/g, ' ').trim().slice(0, 400);
+const clean = t => String(t || '').replace(/[^\S\n]+/g, ' ').replace(/ *\n[\s]*/g, '\n').trim().slice(0, 400);     // bullet points keep their lines
+const alsoHtml = x => { const rows = news.filter(y => y.sameAs === x.id && !notSame(x.id, y.id)); return rows.length ? `<details class="also"><summary>Same story also in ${rows.length} other card${rows.length > 1 ? 's' : ''}: hidden from the deck</summary><ul>${rows.map(y => `<li><a href="${esc(y.url)}" target="_blank" rel="noopener">${esc(y.title)}</a> <small>${esc(y.org || '')}</small> <button type="button" data-notsame="${esc(y.id)}">Not the same story</button></li>`).join('')}</ul></details>` : ''; };
 const savedSum = x => { const d = decisions[x.id]; return d && typeof d.sx === 'string' ? d.sx : x.summary || ''; };
 const sumOf = x => drafts[x.id] ? clean(drafts[x.id].x) : savedSum(x);
 // kept news whose AI summary was written after the review: nobody has read it yet
@@ -1522,6 +1529,10 @@ $('ed').addEventListener('close', async () => {           // Done, Escape and th
 });
 const sumHtml = x => { const t = sumOf(x), mine = drafts[x.id] || (decisions[x.id] && typeof decisions[x.id].sx === 'string') || x.edited;
   return `<div class="sumbox">${t ? `<p class="sum">${mine ? '<small class="mine">Edited</small>' : x.ai ? '<small>AI summary</small>' : ''}${esc(t)}</p>` : ''}<button type="button" class="ed-btn" data-edit>${t ? '✎ Edit summary' : '✎ Write a summary'}</button></div>`; };
+$('stack').addEventListener('click', async e => { const b = e.target.closest('[data-notsame]'); if (!b) return;
+  const c = b.closest('.card'), k = [c.dataset.id, b.dataset.notsame].sort().join('_'); b.disabled = true;
+  pairs[k] = {a: 'different', at: serverTimestamp(), k: 'news'}; draw();
+  try { await updateDoc(addedRef, {['pairs.' + k]: pairs[k]}); } catch (err) { delete pairs[k]; draw(); msg('Could not save: ' + esc(err.code || err.message)); } });
 $('stack').addEventListener('click', e => { if (!e.target.closest('[data-edit]')) return; const c = e.target.closest('.card'), item = pool().find(x => x.id === c.dataset.id); if (item) editSummary(item); });
 async function decideSame(item, a) {
   pairs[item.id] = {a, at: serverTimestamp(), ta: item.a.title.slice(0, 120), tb: item.b.title.slice(0, 120)}; lastAction = item.id; buildOpps();
@@ -1709,6 +1720,7 @@ function cardHtml0(x) {
     ${tp ? `<p class="tip ${tp.s}"><b>${tp.s === 'keep' ? 'Suggest keep' : 'Suggest hide'}</b>${tp.w ? ': ' + esc(tp.w) : ''}</p>` : ''}
     ${x.kind === 'news' ? tagPick(x, tp) : ''}
     ${sumHtml(x)}
+    ${x.kind === 'news' ? alsoHtml(x) : ''}
     ${isOpp ? lapNote(x) : ''}
     ${isOpp && stale(x) ? `<p class="ask-msg"><b>Changed since it was kept:</b> ${esc(Object.entries(x.changed.what).map(([f, v]) => `${({deadline_date: 'closing date', event_start: 'start date', event_end: 'end date', abstract_date: 'abstracts due', open_to: 'open to', open_countries: 'countries'})[f] || f} ${v[0] || 'not stated'} → ${v[1]}`).join('; '))}</p>` : ''}
     ${x.unconfirmed ? `<div class="nolink"><b>Source not confirmed:</b> ${esc(x.why)}. Readers can't see this card. Paste the funder's or organiser's own page:<input type="url" data-f="ln" placeholder="https://…" aria-label="Official page"></div>` : ''}
@@ -2313,30 +2325,11 @@ document.addEventListener('keydown', e => {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/epinava\.org");
-      const newWindowLabel = "(opens in a new tab)";
-      const newWindowNoteId = "quarto-ext-newwindow-label";
-      // Links reference one hidden label through aria-describedby, so the
-      // announcement never changes their accessible name.
-      var describeNewWindow = (link) => {
-        if (!window.document.getElementById(newWindowNoteId)) {
-          var newWindowNote = window.document.createElement("span");
-          newWindowNote.id = newWindowNoteId;
-          newWindowNote.hidden = true;
-          newWindowNote.textContent = newWindowLabel;
-          window.document.body.appendChild(newWindowNote);
-        }
-        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
-        if (!describedBy.includes(newWindowNoteId)) {
-          describedBy.push(newWindowNoteId);
-          link.setAttribute("aria-describedby", describedBy.join(" "));
-        }
-      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-      window.quartoDecorateExternalLinks = function (root) {
-     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -2350,70 +2343,8 @@ document.addEventListener('keydown', e => {
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
-            describeNewWindow(link);
-          if (!link.classList.contains('no-external-icon')) {
-          }
         }
       }
-      };
-      window.quartoDecorateExternalLinks(window.document);
-    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
-    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
-    const hideOnEscAndFocusOut = {
-      name: 'hideOnEscAndFocusOut',
-      defaultValue: true,
-      fn(instance) {
-        const dismiss = () => {
-          // A show scheduled by the trigger delay would otherwise reopen it
-          instance.clearDelayTimeouts();
-          instance.hide();
-        };
-        const onKeyDown = (event) => {
-          if (event.key !== 'Escape') {
-            return;
-          }
-          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
-          // except an open reveal.js slide menu, which Esc should close too.
-          // The menu handles keys only when its keyboard option is on.
-          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
-            window.Reveal.getConfig().menu?.keyboard !== false;
-          if (!menuHandlesEsc) {
-            event.stopPropagation();
-          }
-          if (instance.popper.contains(window.document.activeElement)) {
-            // Disabled while refocusing so the focus trigger does not reopen it
-            instance.disable();
-            instance.reference.focus();
-            instance.enable();
-          }
-          dismiss();
-        };
-        const onFocusOut = (event) => {
-          const target = event.relatedTarget;
-          if (target && !instance.reference.contains(target) &&
-              !instance.popper.contains(target)) {
-            dismiss();
-          }
-        };
-        // On the trigger too: a click trigger (code-annotations: select) has no
-        // blur handling. Attached for the instance's lifetime so leaving the
-        // trigger also cancels a show still pending on the trigger delay.
-        instance.reference.addEventListener('focusout', onFocusOut);
-        return {
-          onShow() {
-            window.document.addEventListener('keydown', onKeyDown, true);
-            instance.popper.addEventListener('focusout', onFocusOut);
-          },
-          onHide() {
-            window.document.removeEventListener('keydown', onKeyDown, true);
-            instance.popper.removeEventListener('focusout', onFocusOut);
-          },
-          onDestroy() {
-            instance.reference.removeEventListener('focusout', onFocusOut);
-          },
-        };
-      },
-    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -2427,7 +2358,6 @@ document.addEventListener('keydown', e => {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
-        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -2590,54 +2520,44 @@ document.addEventListener('keydown', e => {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          // Each band is positioned against its own containing block, which is
-          // not the offsetParent of the lines, so place it from client rects.
-          const placeBand = (band, firstEl, lastEl, codeBlock) => {
-            const container = band.offsetParent;
-            if (container === null) {
-              return;
-            }
-            const containerRect = container.getBoundingClientRect();
-            // Reveal.js scales slides with a transform, so convert client
-            // pixels back to the CSS pixels of the container.
-            const scale = containerRect.height / container.offsetHeight || 1;
-            const firstRect = firstEl.getBoundingClientRect();
-            const lastRect = lastEl.getBoundingClientRect();
-            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
-            const height = (lastRect.bottom - firstRect.top) / scale;
-            band.style.top = top - 2 + "px";
-            band.style.height = height + 4 + "px";
-            if (codeBlock) {
-              // Without the copy button wrapper, the containing block is wider
-              // than the code block, so span the code block explicitly.
-              const blockRect = codeBlock.getBoundingClientRect();
-              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
-              band.style.width = blockRect.width / scale + "px";
-            }
-          };
+          let top = null;
+          let height = null;
+          let parent = null;
           if (lineIds.length > 0) {
-            const el = window.document.getElementById(lineIds[0]);
-            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const parent = el.parentElement.parentElement;
-            // cook up a div (if necessary) and position it
-            let div = window.document.getElementById("code-annotation-line-highlight");
-            if (div === null) {
-              div = window.document.createElement("div");
-              div.setAttribute("id", "code-annotation-line-highlight");
-              div.style.position = 'absolute';
-              parent.appendChild(div);
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
             }
-            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
-            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-            if (gutterDiv === null) {
-              gutterDiv = window.document.createElement("div");
-              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-              gutterDiv.style.position = 'absolute';
-              const codeCell = window.document.getElementById(targetCell);
-              const gutter = codeCell.querySelector('.code-annotation-gutter');
-              gutter.appendChild(gutterDiv);
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
             }
-            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -2735,9 +2655,6 @@ document.addEventListener('keydown', e => {
       }
     }
   });
-  </script>
-  <script type="application/javascript">
-  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">

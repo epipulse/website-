@@ -66,7 +66,7 @@ jobs:
 
       - name: Save the summaries
         if: ${{ !cancelled() }}
-        run: scripts/commit_data.sh "Add summaries to news cards" data/news.json docs/data/news.json data/summary_cache.json data/tips.json docs/data/tips.json data/ai_status.json docs/data/ai_status.json
+        run: scripts/commit_data.sh "Add summaries to news cards" data/news.json docs/data/news.json data/summary_cache.json data/news_same.json data/tips.json docs/data/tips.json data/ai_status.json docs/data/ai_status.json
 
       - name: Keep the decisions for today's cards (from Firebase and the Sheet)
         if: ${{ !cancelled() }}
